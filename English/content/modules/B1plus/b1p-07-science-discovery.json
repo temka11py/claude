@@ -1,0 +1,957 @@
+{
+  "id": "b1p-07",
+  "level": "B1+",
+  "order": 7,
+  "title": "Science & Discovery",
+  "topic": "Science",
+  "description": "Talk about inventions, discoveries and research: how great ideas happened, what would have happened if the past had been different, and what you wish were different now.",
+  "descriptionMn": "Шинэ бүтээл, нээлт, судалгааны тухай ярих: агуу санаанууд хэрхэн төрсөн, өнгөрсөн үе өөрөөр эргэсэн бол юу болох байсан, одоо юу өөр байгаасай гэж хүсдэг тухайгаа ярилцах.",
+  "objectives": [
+    { "text": "Use the third conditional to imagine how the past could have been different", "skills": ["grammar", "speaking"] },
+    { "text": "Use wish + past simple (and wish + could) to say how you would like the present to be different", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for science, inventions and research (breakthrough, evidence, come up with, carry out, findings, drawback)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about accidental discoveries and a radio interview with a young inventor", "skills": ["reading", "listening"] },
+    { "text": "Give a short presentation about an invention and give your opinion about research, pronouncing would've, wouldn't have and if I'd naturally", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a short magazine article about an invention you wish existed", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Third conditional", "wish + past simple"],
+    "vocabulary": ["science and discovery", "inventions and inventors", "doing research", "describing technology: benefits and drawbacks"],
+    "reading": "A magazine article about three discoveries that happened by accident",
+    "listening": "A radio interview with a young inventor who has won a science prize",
+    "speaking": "Give a short presentation about an invention that changed the world, and give your opinion about what research should be paid for",
+    "writing": "A short article for a student science magazine: 'The invention I wish existed'",
+    "pronunciation": "Weak 'have' in the third conditional: would've /ˈwʊdəv/, wouldn't have /ˈwʊdntəv/, if I'd"
+  },
+  "grammar": [
+    {
+      "id": "third-conditional",
+      "title": "Third conditional",
+      "level": "B1+",
+      "summary": "We use the third conditional to imagine a different past: something that did not really happen, and its imaginary result. The form is if + past perfect, would have + past participle.",
+      "summaryMn": "Third conditional-ийг өнгөрсөнд бодитоор болоогүй зүйлийг 'хэрэв тэгсэн бол ингэх байсан' гэж төсөөлөн ярихад хэрэглэнэ. Бүтэц: if + past perfect, would have + past participle. Монголоор '…-сан бол …-х байсан' гэдэгтэй дүйнэ. Бодит байдал дээр яг эсрэгээр болсон гэдгийг санаарай: 'If I had studied, I would have passed' = би сураагүй, тэнцээгүй. Монгол хэлэнд нөхцөлийн хэсэгт энгийн өнгөрсөн цаг ордог тул англиар if-тэй хэсэгт past simple эсвэл 'would have' тавих алдаа элбэг гардаг.",
+      "structure": [
+        "If + past perfect, would have + past participle → If Fleming had cleaned his desk, he wouldn't have discovered penicillin.",
+        "The result can come first (then there is no comma) → He wouldn't have discovered penicillin if he had cleaned his desk.",
+        "Negative → If she hadn't missed the bus, she wouldn't have met him.",
+        "Questions → What would you have done if the experiment had failed? · Would you have come if I had invited you?",
+        "Contractions: had → 'd, would → 'd, would have → would've → If I'd known, I'd have told you. (I'd + past participle = I had; I'd + have = I would)",
+        "could have / might have + past participle when the result was possible but not certain → If we had had more money, we could have finished the project. · If he had tried again, it might have worked."
+      ],
+      "usage": [
+        { "use": "To imagine a different past and its result (in reality, the opposite happened)", "example": "If the weather had been better, we would have finished the experiment.", "useMn": "Өнгөрсөн үеийг өөрөөр төсөөлж, үр дүнг нь хэлэх (бодит байдал дээр эсрэгээр болсон)" },
+        { "use": "To express regret or to criticise a past action", "example": "If I had studied harder, I would have passed the exam.", "useMn": "Өнгөрсөн үйлдэлдээ харамсах, эсвэл хэн нэгнийг шүүмжлэх" },
+        { "use": "To express relief: something bad was avoided", "example": "If I hadn't checked the numbers again, I wouldn't have noticed the mistake.", "useMn": "Санаа амрах: муу зүйл болоогүйд баярлах ('азаар…')" },
+        { "use": "With could have or might have, for a result that was only possible", "example": "If they had had better equipment, they might have found a cure sooner.", "useMn": "could have / might have-тай: үр дүн нь гарцаагүй биш, зөвхөн боломжтой байсан үед" }
+      ],
+      "examples": [
+        { "en": "If Percy Spencer hadn't had chocolate in his pocket, he might never have invented the microwave oven.", "note": "He did have chocolate, and he did invent it. 'Might' = it was possible, not certain." },
+        { "en": "I would have called you if I had had your number.", "note": "The result comes first, so there is no comma. 'Had had' is correct: the past perfect of 'have'." },
+        { "en": "If I'd known about the lecture, I'd have come.", "note": "The first 'd = had; the second 'd = would." },
+        { "en": "What would you have studied if you hadn't chosen engineering?", "note": "Question form: would + subject + have + past participle." },
+        { "en": "We could have won the prize if our machine hadn't broken down.", "note": "'Could have' = we had the ability or the chance to win." }
+      ],
+      "contrast": {
+        "with": "Second conditional",
+        "pairs": [
+          { "a": "If I had time, I would help you.", "b": "If I had had time, I would have helped you.", "why": "a = an unreal present: I don't have time now. b = an unreal past: I didn't have time then, so I didn't help.", "whyMn": "a = бодит бус одоо цаг: одоо надад цаг алга. b = бодит бус өнгөрсөн цаг: тэр үед надад цаг байгаагүй тул тусалж чадаагүй." },
+          { "a": "If she knew the answer, she would tell us.", "b": "If she had known the answer, she would have told us.", "why": "a is about now (she doesn't know). b is about the past (she didn't know, and she didn't tell us).", "whyMn": "a нь одоогийн тухай (тэр мэдэхгүй байгаа). b нь өнгөрсний тухай (тэр мэдээгүй, бидэнд хэлээгүй)." },
+          { "a": "If they found a cure, millions of people would live longer.", "b": "If they had found a cure, millions of people would have lived longer.", "why": "a imagines the future: it is still possible. b looks back: they didn't find a cure, and the chance has gone.", "whyMn": "a нь ирээдүйг төсөөлж байна: боломж хэвээрээ. b нь эргэн харж байна: эмчилгээг олоогүй, боломж өнгөрсөн." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "If I would have known, I would have told you.", "right": "If I had known, I would have told you.", "why": "Don't use 'would' in the if-clause. The if-clause takes the past perfect.", "whyMn": "If-тэй хэсэгт 'would' хэрэглэхгүй; тэнд past perfect орно. Монголоор хоёр хэсэг хоёулаа '-сан' хэлбэртэй ('мэдсэн бол хэлэх байсан') тул 'would have'-г хоёр талд нь тавих алдаа түгээмэл." },
+        { "wrong": "If I knew about the lecture yesterday, I would have gone.", "right": "If I had known about the lecture yesterday, I would have gone.", "why": "For an unreal past, use the past perfect (had known), not the past simple.", "whyMn": "Өнгөрсний бодит бус нөхцөлд past simple биш, past perfect (had known) хэрэглэнэ." },
+        { "wrong": "If he had tried again, he would succeeded.", "right": "If he had tried again, he would have succeeded.", "why": "The result needs would + have + past participle. Don't leave out 'have'.", "whyMn": "Үр дүнгийн хэсэгт would + have + past participle орно. 'Have'-ийг орхиж болохгүй." },
+        { "wrong": "If she hadn't helped me, I wouldn't have finish the project.", "right": "If she hadn't helped me, I wouldn't have finished the project.", "why": "After 'would have', use the past participle (finished, gone, seen), not the base form.", "whyMn": "'Would have'-ийн дараа үйл үгийн үндсэн хэлбэр биш, past participle (finished, gone, seen) орно." },
+        { "wrong": "If I had known, I had told you.", "right": "If I had known, I would have told you.", "why": "Only the if-clause takes the past perfect. The result takes 'would have'.", "whyMn": "Past perfect зөвхөн if-тэй хэсэгт орно. Үр дүнгийн хэсэгт 'would have' хэрэглэнэ." },
+        { "wrong": "I would of helped you.", "right": "I would have helped you. / I would've helped you.", "why": "'Would've' sounds like 'would of', but 'of' is never correct here. Write 'would have' or 'would've'.", "whyMn": "'Would've' нь 'would of' шиг сонсогддог ч 'of' гэж бичих нь буруу. 'Would have' эсвэл 'would've' гэж бичнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "If the scientist ___ the window open, nothing would have landed on the dish.", "options": ["hadn't left", "didn't leave", "wouldn't have left"], "answer": 0, "explanation": "The if-clause takes the past perfect: hadn't left." },
+        { "type": "mcq", "prompt": "If we had had more time, we ___ the experiment.", "options": ["would repeat", "had repeated", "would have repeated"], "answer": 2, "explanation": "The result takes would have + past participle." },
+        { "type": "mcq", "prompt": "What ___ if the test had failed?", "options": ["would you do", "would you have done", "had you done"], "answer": 1, "explanation": "Question: would + subject + have + past participle." },
+        { "type": "mcq", "prompt": "In 'If I'd known, I'd have called you', what do the two 'd forms mean?", "options": ["would … had", "had … had", "had … would"], "answer": 2, "explanation": "If I had known, I would have called you." },
+        { "type": "mcq", "prompt": "Which sentence is about the past?", "options": ["If I had the money, I would buy a telescope.", "If I had had the money, I would have bought a telescope.", "If I have the money, I will buy a telescope."], "answer": 1, "explanation": "If + past perfect, would have + past participle = an unreal past: I didn't have the money, so I didn't buy it." },
+        { "type": "mcq", "prompt": "She missed the train, so she wasn't at the meeting. → If she ___ the train, she would have been at the meeting.", "options": ["hadn't missed", "didn't miss", "wouldn't have missed"], "answer": 0, "explanation": "In reality she missed it, so the unreal condition is negative: if she hadn't missed." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "If the chemist ___ (not make) a mistake with the glue, sticky notes would never have been invented.", "answers": ["had not made", "hadn't made"], "explanation": "If-clause: past perfect → hadn't made." },
+        { "type": "gap", "prompt": "If I had saved my work, I ___ (not lose) the whole report.", "answers": ["would not have lost", "wouldn't have lost", "wouldn't've lost"], "explanation": "Result: would have + past participle → wouldn't have lost." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "If I would have seen your message, I would have answered.", "answers": ["If I had seen your message, I would have answered.", "If I'd seen your message, I'd have answered.", "If I had seen your message, I would've answered.", "If I'd seen your message, I would've answered."], "explanation": "No 'would' in the if-clause: If I had seen…" },
+        { "type": "transform", "prompt": "Rewrite as one sentence with 'if'. Begin: If I…", "sentence": "I didn't know about the science fair, so I didn't go.", "answers": ["If I had known about the science fair, I would have gone.", "If I'd known about the science fair, I'd have gone.", "If I had known about the science fair, I would've gone.", "If I'd known about the science fair, I would've gone."], "explanation": "Unreal past: if + past perfect, would have + past participle." },
+        { "type": "transform", "prompt": "Rewrite as one sentence with 'if'. Begin: She would…", "sentence": "She didn't finish her project, so she didn't win the prize.", "answers": ["She would have won the prize if she had finished her project.", "She would've won the prize if she had finished her project.", "She would have won the prize if she'd finished her project.", "She would've won the prize if she'd finished her project."], "explanation": "The result comes first: would have won … if she had finished." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "If he had checked the results, he would noticed the mistake.", "answers": ["If he had checked the results, he would have noticed the mistake.", "If he'd checked the results, he'd have noticed the mistake.", "If he had checked the results, he would've noticed the mistake.", "If he'd checked the results, he would've noticed the mistake."], "explanation": "would + have + past participle: would have noticed." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "wish-past-simple",
+      "title": "wish + past simple",
+      "level": "B1+",
+      "summary": "We use wish + past simple to say that we would like a present situation to be different. The past form does not mean past time here; it shows that the situation is not real.",
+      "summaryMn": "'Wish + past simple' бүтцээр одоогийн байдал өөр байгаасай гэсэн хүслээ илэрхийлнэ: '…-даг ч болоосой', '…байсан ч болоосой'. Энд өнгөрсөн цагийн хэлбэр нь өнгөрсөн үеийг биш, бодит бус байдлыг заана: 'I wish I had a car' = надад одоо машин байхгүй. Монголоор хүслээ '-аасай' хэлбэрээр одоо цагт хэлдэг тул англиар 'I wish I have…' гэж одоо цагаар хэлэх алдаа түгээмэл. Харин биелэх боломжтой ирээдүйн хүсэлд 'wish' биш, 'hope' хэрэглэнэ.",
+      "structure": [
+        "wish + subject + past simple → I wish I had a faster computer. (= I don't have one.)",
+        "Negative → I wish I didn't have so much homework. · I wish it wasn't so expensive.",
+        "wish + could + verb, for abilities and possibilities → I wish I could speak Chinese.",
+        "With 'be', both was and were are possible → I wish I was taller. · I wish it were cheaper. ('Were' is more formal.)",
+        "If only + past simple = a stronger wish → If only I knew the answer!",
+        "The verb 'wish' itself changes in the normal way → She wishes she lived nearer. · They wish they had more time."
+      ],
+      "usage": [
+        { "use": "A present situation that you would like to be different", "example": "I wish I had more free time.", "useMn": "Одоогийн байдал өөр байгаасай гэж хүсэх" },
+        { "use": "An ability that you don't have: wish + could", "example": "I wish I could understand physics.", "useMn": "Өөрт байхгүй чадварыг хүсэх: wish + could" },
+        { "use": "Things about the world that you can't change", "example": "I wish the laboratory was closer to my flat.", "useMn": "Өөрөө өөрчилж чадахгүй зүйлсийн тухай хүсэл" },
+        { "use": "If only…, for a stronger feeling", "example": "If only we had better equipment!", "useMn": "If only…: илүү хүчтэй хүсэл, харамсал ('ядаж л …-сан бол')" }
+      ],
+      "examples": [
+        { "en": "I wish my phone battery lasted longer.", "note": "It doesn't last long now. The past simple shows that the situation is unreal." },
+        { "en": "I wish I didn't live so far from the university.", "note": "Negative: wish + didn't + verb." },
+        { "en": "She wishes she could remember people's names.", "note": "wish + could for an ability that she doesn't have." },
+        { "en": "I wish I were better at maths.", "note": "'Were' after I/he/she/it is more formal; 'was' is also common in conversation." },
+        { "en": "If only this machine existed!", "note": "'If only' is stronger than 'I wish'." }
+      ],
+      "contrast": {
+        "with": "hope",
+        "pairs": [
+          { "a": "I hope the experiment works.", "b": "I wish the experiment worked.", "why": "'Hope' is for something that is possible; we don't know the result yet. 'Wish' + past means that the reality is the opposite: it doesn't work.", "whyMn": "'Hope' нь биелэх боломжтой, үр дүн нь хараахан тодорхойгүй зүйлд хэрэглэгдэнэ. 'Wish' + өнгөрсөн цаг нь бодит байдал эсрэгээрээ (ажиллахгүй байгаа) гэсэн утгатай." },
+          { "a": "I wish I knew the answer.", "b": "I wish I had known the answer.", "why": "wish + past simple = about now (I don't know it). wish + past perfect = a regret about the past (I didn't know it then) — like the third conditional.", "whyMn": "wish + past simple = одоогийн тухай (би мэдэхгүй байна). wish + past perfect = өнгөрсний тухай харамсал (тэр үед мэдээгүй) — third conditional-тай адил." },
+          { "a": "I wish I had a car.", "b": "If I had a car, I would drive to work.", "why": "Both describe an unreal present, and both use the past simple: 'wish' for the wish itself, the second conditional for its imaginary result.", "whyMn": "Хоёулаа бодит бус одоо цагийг заах бөгөөд хоёуланд нь past simple орно: 'wish' нь хүслийг өөрийг нь, second conditional нь түүний төсөөллийн үр дүнг илэрхийлнэ." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "I wish I have more time.", "right": "I wish I had more time.", "why": "After 'wish', use the past simple for a present situation.", "whyMn": "'Wish'-ийн дараа одоогийн байдлын тухай хэлэхдээ past simple хэрэглэнэ. Монголоор 'цаг их байгаасай' гэж одоо цагаар хэлдэг тул 'have' гэж хэлэх алдаа түгээмэл." },
+        { "wrong": "I wish I can play the guitar.", "right": "I wish I could play the guitar.", "why": "After 'wish', 'can' changes to 'could'.", "whyMn": "'Wish'-ийн дараа 'can' нь 'could' болно." },
+        { "wrong": "I wish it doesn't rain so much here.", "right": "I wish it didn't rain so much here.", "why": "The negative is didn't + verb, not don't or doesn't.", "whyMn": "Үгүйсгэх хэлбэр нь don't / doesn't биш, didn't + үйл үг." },
+        { "wrong": "I wish I would be taller.", "right": "I wish I was taller. / I wish I were taller.", "why": "For a present state, use the past simple. Don't say 'I wish I would…' about yourself.", "whyMn": "Одоогийн төлөв байдлын тухайд past simple хэрэглэнэ. Өөрийнхөө тухай 'I wish I would…' гэж хэлэхгүй." },
+        { "wrong": "I wish you will pass your exam tomorrow.", "right": "I hope you pass your exam tomorrow.", "why": "For something that may really happen in the future, use 'hope', not 'wish'.", "whyMn": "Ирээдүйд бодитоор биелж болох зүйлд 'wish' биш, 'hope' хэрэглэнэ. Монголоор хоёуланг нь 'хүсэх, ерөөх' гэж орчуулдаг тул андуурах нь элбэг." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I can't buy a new laptop. I wish I ___ more money.", "options": ["have", "had", "would have"], "answer": 1, "explanation": "A present situation → wish + past simple: had." },
+        { "type": "mcq", "prompt": "I wish I ___ play the piano like you.", "options": ["could", "can", "will"], "answer": 0, "explanation": "An ability that I don't have → wish + could." },
+        { "type": "mcq", "prompt": "It's so noisy in here. I wish my neighbours ___ so loud.", "options": ["aren't", "won't be", "weren't"], "answer": 2, "explanation": "wish + past simple of 'be': weren't." },
+        { "type": "mcq", "prompt": "Good luck tomorrow! I ___ you pass your driving test.", "options": ["hope", "wish", "wished"], "answer": 0, "explanation": "A real possibility in the future → hope, not wish." },
+        { "type": "mcq", "prompt": "'I wish I lived near the sea' means…", "options": ["I lived near the sea in the past.", "I don't live near the sea, but I would like to.", "I'm going to move to the sea."], "answer": 1, "explanation": "wish + past simple describes an unreal present." },
+        { "type": "mcq", "prompt": "She wishes she ___ so far from the university.", "options": ["doesn't live", "won't live", "didn't live"], "answer": 2, "explanation": "Negative: wish + didn't + verb." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I don't know the answer. I wish I ___ (know) it.", "answers": ["knew"], "explanation": "wish + past simple: knew." },
+        { "type": "gap", "prompt": "My phone battery dies by lunchtime. I wish it ___ (last) longer.", "answers": ["lasted"], "explanation": "wish + past simple: lasted." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I wish I can remember people's names.", "answers": ["I wish I could remember people's names."], "explanation": "After 'wish', can → could." },
+        { "type": "transform", "prompt": "Rewrite the sentence. Begin: I wish…", "sentence": "I don't have enough time to read.", "answers": ["I wish I had enough time to read.", "I wish I had more time to read.", "I wish I had time to read."], "explanation": "wish + past simple: I wish I had…" },
+        { "type": "transform", "prompt": "Rewrite the sentence. Begin: I wish…", "sentence": "It's a pity that our laboratory is so small.", "answers": ["I wish our laboratory wasn't so small.", "I wish our laboratory weren't so small.", "I wish our laboratory was not so small.", "I wish our laboratory were not so small.", "I wish our laboratory was bigger.", "I wish our laboratory were bigger.", "I wish our laboratory was larger.", "I wish our laboratory were larger."], "explanation": "wish + past simple of 'be': wasn't / weren't." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I wish you will enjoy the conference next week.", "answers": ["I hope you will enjoy the conference next week.", "I hope you enjoy the conference next week.", "I hope you'll enjoy the conference next week."], "explanation": "For a real future possibility, use 'hope', not 'wish'." }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "would-have-weak",
+      "title": "Would've, wouldn't have, if I'd: the third conditional in natural speech",
+      "category": "weak_forms",
+      "explanation": "In the third conditional, speakers almost never say 'would have' as two strong words. 'Have' becomes weak, /əv/, and joins the word before it: would've /ˈwʊdəv/, could've /ˈkʊdəv/, might've /ˈmaɪtəv/, wouldn't have /ˈwʊdntəv/. In very fast speech it can even be just /ə/, so 'would have' sounds like 'woulda'. In the if-clause, 'had' is usually contracted: If I'd known /ɪf aɪd ˈnəʊn/. The stress falls on the main verbs and on negative words, not on would, have or had. Because /əv/ sounds exactly like 'of', some people write 'would of' — this is always a mistake.",
+      "explanationMn": "Third conditional-д 'would have'-ийг хоёр тод үг болгон дуудах нь бараг үгүй. 'Have' суларч /əv/ болоод өмнөх үгтэйгээ нийлнэ: would've /ˈwʊdəv/, could've /ˈkʊdəv/, might've /ˈmaɪtəv/, wouldn't have /ˈwʊdntəv/. Маш хурдан ярианд бүр /ə/ болж, 'would have' нь 'woulda' ('вүдэ') гэж сонсогдоно. If-тэй хэсэгт 'had' ихэвчлэн хураангуйлагдана: If I'd known /ɪf aɪd ˈnəʊn/. Өргөлт would, have, had дээр биш, үндсэн үйл үг болон үгүйсгэх үг дээр унана. /əv/ нь 'of'-той яг адил сонсогддог тул зарим хүн 'would of' гэж бичдэг — энэ бол үргэлж алдаа.",
+      "items": [
+        { "display": "would have → would've /ˈwʊdəv/ — I would've helped you.", "say": "I would've helped you.", "tip": "Two syllables: WOOD-əv. Don't say a strong 'have'." },
+        { "display": "wouldn't have /ˈwʊdntəv/ — She wouldn't have known.", "say": "She wouldn't have known.", "tip": "WOULDn't is stressed; 'have' is only /əv/." },
+        { "display": "could have → could've /ˈkʊdəv/ — We could've won.", "say": "We could've won.", "tip": "COOD-əv. Stress WON." },
+        { "display": "might have → might've /ˈmaɪtəv/ — It might've worked.", "say": "It might've worked.", "tip": "MIGHT-əv. Stress WORKED." },
+        { "display": "If I had → If I'd /ɪf aɪd/ — If I'd known, …", "say": "If I'd known, I would've told you.", "tip": "The 'd is very short. Listen for the past participle after it: I'd known = I had known." },
+        { "display": "I would have → I'd have /ˈaɪdəv/ — I'd have called you.", "say": "I'd have called you.", "tip": "Here 'd = would, and 'have' is weak again: EYE-dəv." },
+        { "display": "What would you have done? /ˈwɒt wʊdʒu əv ˈdʌn/", "say": "What would you have done?", "tip": "'Would you' often becomes /wʊdʒu/. Stress WHAT and DONE." }
+      ],
+      "shadowing": [
+        { "text": "If I'd known, I would've told you.", "stress": "If I'd KNOWN, I would've TOLD you.", "tip": "'I'd' and 'would've' are quick and weak. The meaning is in KNOWN and TOLD.", "difficult": ["I'd known", "would've"] },
+        { "text": "She wouldn't have passed if she hadn't studied.", "stress": "She WOULDn't have PASSED if she HADn't STUdied.", "tip": "The negative forms are stressed; 'have' is /əv/.", "difficult": ["wouldn't have", "hadn't"] },
+        { "text": "We could've finished if we'd had more time.", "stress": "We could've FINished if we'd had MORE TIME.", "tip": "'We'd had' = we had had. The first 'had' almost disappears.", "difficult": ["could've", "we'd had"] },
+        { "text": "What would you have done?", "stress": "WHAT would you have DONE?", "tip": "Say 'would you have' as one quick group: /wʊdʒu əv/.", "difficult": ["would you have"] }
+      ],
+      "spokenForms": [
+        { "written": "would have", "spoken": "would've /ˈwʊdəv/ (fast: 'woulda')", "note": "You can write 'would've' in informal messages. Never write 'would of' or 'woulda'." },
+        { "written": "If I had known", "spoken": "If I'd known /ɪf aɪd ˈnəʊn/", "note": "The contraction is normal in conversation. Use the full form in formal writing." },
+        { "written": "I would not have gone", "spoken": "I wouldn't have gone /aɪ ˈwʊdntəv ˈɡɒn/", "note": "Three words are spoken as one group. You need to recognise it when you listen, even if you say it more slowly." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-07-l1",
+      "title": "Lucky accidents",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases for science, discovery and invention",
+        "Understand the main idea, details and the writer's message in a longer article about accidental discoveries",
+        "Notice how the third conditional is used to talk about what might not have happened"
+      ],
+      "warmup": {
+        "intro": "Think of something useful that people use every day: a medicine, a kitchen machine, a fastener on your shoes. Who invented it? Do you think it was planned — or was it a lucky accident?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means 'a place where scientists do experiments'?", "options": ["a library", "a museum", "a workshop", "a laboratory"], "answer": 3, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Lucky Accidents: Three Discoveries Nobody Planned'. What do you think it is about?", "options": ["Dangerous mistakes that scientists made in laboratories", "Important discoveries that happened by chance and changed our lives", "How to plan a successful experiment step by step"], "answer": 1, "skill": "reading", "tag": "prediction", "explanation": "'Lucky accidents' and 'nobody planned' suggest discoveries that happened by chance." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "discover", "pos": "verb", "ipa": "/dɪˈskʌvə(r)/",
+          "definition": "to find or learn something for the first time, especially something that nobody knew before",
+          "mn": "нээх, анх удаа олж мэдэх",
+          "examples": ["Alexander Fleming discovered penicillin in 1928.", "I was surprised to discover that the shop had been closed for years."],
+          "collocations": ["discover a new planet", "discover a cure", "discover the truth", "discover that…"],
+          "synonyms": ["find out"], "antonyms": [],
+          "mistake": "Don't confuse 'discover' and 'invent'. You discover something that already exists (a planet, a vaccine, America); you invent something that did not exist before (a machine, a game).",
+          "note": "Noun: discovery — 'an important discovery'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "invent", "pos": "verb", "ipa": "/ɪnˈvent/",
+          "definition": "to design or make something that did not exist before",
+          "mn": "шинээр бүтээх, зохион бүтээх",
+          "examples": ["Who invented the telephone?", "She invented a simple machine that cleans water."],
+          "collocations": ["invent a machine", "invent a new way of doing something", "invent a story", "was invented in…"],
+          "synonyms": ["create"], "antonyms": [],
+          "mistake": "The person is the inventor, the thing is an invention: 'Who is the inventor of the radio?' and 'The radio is a great invention', not 'a great inventor'. The stress is on the second syllable: inVENT.",
+          "note": "Often passive: 'The microwave oven was invented in the 1940s.' Nouns: invention, inventor.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "breakthrough", "pos": "noun", "ipa": "/ˈbreɪkθruː/",
+          "definition": "an important discovery or success that helps to solve a problem or makes progress possible",
+          "mn": "томоохон нээлт, гарц, эрс шинэ ололт",
+          "examples": ["Scientists have made a major breakthrough in the fight against cancer.", "After two years of failure, the team finally had a breakthrough."],
+          "collocations": ["make a breakthrough", "a major breakthrough", "a scientific breakthrough", "a breakthrough in something"],
+          "synonyms": ["advance"], "antonyms": ["setback"],
+          "mistake": "Say 'a breakthrough IN medicine', not 'a breakthrough of medicine'. We 'make' or 'achieve' a breakthrough — we don't 'do' one.",
+          "note": "Written as one word. The verb is two words: 'break through'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "accidentally", "pos": "adverb", "ipa": "/ˌæksɪˈdentəli/",
+          "definition": "by chance, without planning or intending to",
+          "mn": "санамсаргүй, санамсаргүйгээр, санаандгүй",
+          "examples": ["He accidentally left the window open all night.", "She accidentally deleted the whole document."],
+          "collocations": ["accidentally discover", "accidentally delete", "accidentally drop", "accidentally on purpose"],
+          "synonyms": ["by mistake", "by accident"], "antonyms": ["deliberately", "on purpose"],
+          "mistake": "Spelling: accident + ally = accidentally (the middle is -ent-al-ly). Don't write 'accidently'.",
+          "note": "'By accident' means the same, but 'accidentally' goes before the verb: 'I accidentally broke it' = 'I broke it by accident'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "curious", "pos": "adjective", "ipa": "/ˈkjʊəriəs/",
+          "definition": "wanting to know or learn about something",
+          "mn": "сониуч, мэдэх хүсэлтэй",
+          "examples": ["Children are naturally curious about the world.", "I was curious to find out why the machine had stopped."],
+          "collocations": ["curious about something", "curious to know", "a curious child", "naturally curious"],
+          "synonyms": ["interested", "inquisitive"], "antonyms": ["indifferent"],
+          "mistake": "Say 'curious ABOUT something' or 'curious TO do something', not 'curious for' or 'curious of'. Don't confuse it with the noun 'curiosity'.",
+          "note": "'Curious' can also mean 'strange': 'a curious smell'. Noun: curiosity.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "experiment", "pos": "noun / verb", "ipa": "/ɪkˈsperɪmənt/",
+          "definition": "a scientific test that you do to find out if an idea is true; to try new things to see what happens",
+          "mn": "туршилт; туршилт хийх, туршиж үзэх",
+          "examples": ["The students did a simple experiment with ice and salt.", "My brother likes to experiment with new recipes."],
+          "collocations": ["do an experiment", "carry out an experiment", "an experiment on animals", "experiment with something"],
+          "synonyms": ["test", "trial"], "antonyms": [],
+          "mistake": "Don't confuse 'experiment' and 'experience'. An experiment is a test in a laboratory; experience is what you learn from doing things over time. Say 'do' or 'carry out' an experiment, not 'make'.",
+          "note": "The noun and the verb are spelled the same; the verb ends in a clearer /ment/ sound.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "laboratory", "pos": "noun", "ipa": "/ləˈbɒrətri/",
+          "definition": "a room or a building with special equipment where scientists do tests and experiments",
+          "mn": "лаборатори",
+          "examples": ["The new vaccine was tested in a laboratory in Oxford.", "He spent ten years working in a chemistry laboratory."],
+          "collocations": ["a research laboratory", "work in a laboratory", "laboratory equipment", "laboratory tests"],
+          "synonyms": ["lab"], "antonyms": [],
+          "mistake": "Stress: in British English the stress is on the second syllable: laBORatory /ləˈbɒrətri/. Say 'lab' in conversation.",
+          "note": "American English stresses the first syllable: LABoratory /ˈlæbrətɔːri/.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "evidence", "pos": "noun", "ipa": "/ˈevɪdəns/",
+          "definition": "facts or signs that show that something is true or exists",
+          "mn": "нотолгоо, баримт",
+          "examples": ["There is strong evidence that exercise improves memory.", "The police found no evidence that he had been there."],
+          "collocations": ["strong evidence", "evidence of something", "evidence that…", "there is no evidence"],
+          "synonyms": ["proof"], "antonyms": [],
+          "mistake": "'Evidence' is uncountable: 'some evidence', 'a piece of evidence', not 'an evidence' or 'evidences'.",
+          "note": "'Evidence' is the facts that you have; 'proof' means that the evidence is strong enough to show that something is certainly true.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "theory", "pos": "noun", "ipa": "/ˈθɪəri/",
+          "definition": "an idea or set of ideas that tries to explain how or why something happens",
+          "mn": "онол, таамаглал (тайлбар)",
+          "examples": ["Einstein's theory changed the way we think about space and time.", "My theory is that the battery was never charged properly."],
+          "collocations": ["a scientific theory", "a theory about something", "in theory", "develop a theory"],
+          "synonyms": ["idea", "explanation"], "antonyms": ["fact"],
+          "mistake": "A theory is not a proven fact. In science a theory is an explanation supported by evidence; in everyday speech 'my theory is…' just means 'I think that…'. And 'in theory' means that it should work, but may not in practice.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "prove", "pos": "verb", "ipa": "/pruːv/",
+          "definition": "to show by facts or evidence that something is true",
+          "mn": "батлах, нотлох",
+          "examples": ["The experiment proved that the old theory was wrong.", "Nobody has been able to prove that the story is true."],
+          "collocations": ["prove a theory", "prove someone wrong", "prove that…", "prove to be useful"],
+          "synonyms": ["show", "demonstrate"], "antonyms": ["disprove"],
+          "mistake": "Say 'prove THAT something is true' or 'prove something', not 'prove about something'. The past participle can be 'proved' or 'proven'.",
+          "note": "'Prove to be' means 'turn out to be': 'The idea proved to be very useful.' Noun: proof /pruːf/.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "come up with", "pos": "phrasal verb", "ipa": "/ˌkʌm ˈʌp wɪð/",
+          "definition": "to think of an idea, a plan or an answer",
+          "mn": "(санаа, төлөвлөгөө) гаргаж ирэх, санаачлах",
+          "examples": ["Who came up with the idea of the paperclip?", "We need to come up with a better plan before Friday."],
+          "collocations": ["come up with an idea", "come up with a solution", "come up with a plan", "come up with a name"],
+          "synonyms": ["think of"], "antonyms": [],
+          "mistake": "The preposition 'with' is necessary: 'come up with an idea', not 'come up an idea'. The past form is 'came up with'.",
+          "note": "Very common in spoken English, and more informal than 'devise' or 'create'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "genius", "pos": "noun", "ipa": "/ˈdʒiːniəs/",
+          "definition": "a person who is much more intelligent or talented than other people; very great natural ability",
+          "mn": "суутан, гайхалтай авьяас, суут ухаан",
+          "examples": ["Many people think that Einstein was a genius.", "It was a stroke of genius to use a magnet to solve the problem."],
+          "collocations": ["a scientific genius", "a stroke of genius", "a mathematical genius", "an evil genius"],
+          "synonyms": ["brilliant person"], "antonyms": [],
+          "mistake": "'Genius' is a noun. As an adjective, say 'brilliant' or 'ingenious': 'a brilliant idea' (or informally 'a genius idea'), not 'a geniusly idea'.",
+          "note": "The plural is regular: geniuses. 'Genius' is a stronger word than 'clever' or 'talented'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-lucky-accidents",
+        "title": "Lucky Accidents: Three Discoveries Nobody Planned",
+        "genre": "article",
+        "text": [
+          "Most people imagine that great discoveries are made by geniuses who work for years towards a single goal. Sometimes that is true. But some of the most important breakthroughs in history happened by accident, to people who were looking for something completely different.",
+          "In 1928, the Scottish scientist Alexander Fleming left a pile of dishes full of bacteria on a bench in his laboratory in London and went away on holiday. When he came back, he noticed that some mould had grown on one of the dishes — and that around the mould, the bacteria had died. A less curious person would have thrown the dish away. Fleming did some experiments instead, and found that the mould produced a substance that killed many dangerous bacteria. He called it penicillin. It was not until the 1940s, however, that a team in Oxford led by Howard Florey and Ernst Chain turned it into a medicine, which has saved millions of lives since then.",
+          "Our second story is from 1945. Percy Spencer, an American engineer, was testing equipment that produced microwaves for radar when he noticed that the chocolate bar in his pocket had melted. Spencer did not simply complain about the mess. He came up with a theory, and tested it: he put some popcorn near the machine, and it began to jump around. Within a few years, the first microwave ovens were being sold, although they were almost as tall as a person and far too expensive for most families.",
+          "The third story begins in 1941, when the Swiss engineer George de Mestral went for a walk in the mountains with his dog. When they got home, he accidentally discovered that the seeds of a plant called burdock were stuck all over the dog's coat. Out of curiosity, de Mestral looked at one of them under a microscope and saw hundreds of tiny hooks. It took him years to copy this natural design, but eventually he invented the fastener that we now know as Velcro, which is used on shoes, bags and jackets all over the world.",
+          "Do these stories prove that science is mostly luck? Not really. In each case, someone noticed something unusual and asked 'Why?' instead of ignoring it. As the French scientist Louis Pasteur once said, chance favours the prepared mind. Luck may start the story, but curiosity, knowledge and hard work finish it."
+        ],
+        "glossary": [
+          { "term": "mould", "meaning": "a soft green or grey substance that grows on old food or on wet things", "mn": "мөөгөнцөр, мөөгөнцрийн хөгц" },
+          { "term": "bacteria", "meaning": "very small living things, some of which cause disease", "mn": "нян, бактери" },
+          { "term": "burdock", "meaning": "a wild plant with small round seeds that stick to clothes and animals", "mn": "хушуу өвс (наалддаг үртэй ургамал)" },
+          { "term": "fastener", "meaning": "something that holds two things together, for example a button or a zip", "mn": "бэхэлгээ, товч, цахилгаан гэх мэт хоёр зүйлийг холбодог зүйл" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the main idea of the article?", "options": ["Important discoveries often come from luck combined with curiosity and knowledge", "Scientists should work only in modern laboratories", "Penicillin is the most important discovery in history", "Great inventions are usually ignored at first"], "answer": 0, "explanation": "The three stories and the last paragraph show that luck started each story, but curiosity and hard work finished it." },
+          { "type": "tfng", "tag": "detail", "prompt": "Fleming noticed that bacteria had died around some mould on one of his dishes.", "answer": "true", "explanation": "Paragraph 2: 'around the mould, the bacteria had died'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Fleming turned penicillin into a medicine in the 1930s.", "answer": "false", "explanation": "Paragraph 2: it was not until the 1940s that a team in Oxford turned it into a medicine." },
+          { "type": "tfng", "tag": "detail", "prompt": "Percy Spencer sold his first microwave oven to a restaurant.", "answer": "not_given", "explanation": "The article says that ovens were being sold within a few years, but it doesn't say who bought the first one." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, 'A less curious person would have thrown the dish away' means that…", "options": ["Fleming was a very careless person", "Fleming was interested enough to investigate instead of ignoring it", "other scientists were afraid of the bacteria", "the dish was too dirty to use again"], "answer": 1 },
+          { "type": "short", "tag": "detail", "prompt": "What did Spencer put near the machine to test his theory? (1 word)", "answers": ["popcorn", "some popcorn"], "explanation": "Paragraph 3: 'he put some popcorn near the machine'." },
+          { "type": "match", "tag": "detail", "prompt": "Match each person with what they noticed or saw.", "pairs": [["Alexander Fleming", "bacteria that had died near some mould"], ["Percy Spencer", "a chocolate bar that had melted in his pocket"], ["George de Mestral", "tiny hooks on seeds stuck to his dog"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What does the writer think about the role of luck in science?", "options": ["Luck is the only important factor.", "Luck is not important at all.", "Luck is important only for engineers.", "Luck can start a discovery, but it is not enough on its own."], "answer": 3, "explanation": "The last paragraph: 'Luck may start the story, but curiosity, knowledge and hard work finish it.'" },
+          { "type": "order", "tag": "detail", "prompt": "Put the discoveries in the order in which they happened.", "items": ["Fleming finds mould on a dish in his laboratory", "De Mestral looks at seeds from a walk in the mountains", "Spencer notices that his chocolate bar has melted", "The first microwave ovens are sold to the public"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Scientists have made a major ___ in the treatment of malaria, and the new medicine could save thousands of lives.", "answers": ["breakthrough"], "options": ["laboratory", "theory", "breakthrough", "experiment"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence uses 'discover' correctly?", "options": ["Marconi discovered the radio.", "Columbus discovered the telephone.", "Edison discovered the light bulb.", "Scientists discovered a new species of frog."], "answer": 3, "explanation": "You discover something that already exists (a frog species). You invent something new (the radio, the telephone, the light bulb)." },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["carry out", "an experiment"], ["strong", "evidence"], ["come up with", "an idea"], ["a scientific", "theory"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I ___ deleted the file — I pressed the wrong key. (one word)", "answers": ["accidentally"], "options": ["deliberately", "gradually", "accidentally", "eventually"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you are 'curious about' something, you…", "options": ["are afraid of it", "think it is boring", "know everything about it", "want to know more about it"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The experiment ___ that our first idea was wrong. (The word begins with p.)", "answers": ["proved", "proves", "has proved", "had proved", "proven", "has proven", "had proven"] }
+      ]
+    },
+    {
+      "id": "b1p-07-l2",
+      "title": "If it hadn't happened…",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use the third conditional to talk about imaginary results in the past",
+        "Use could have and might have when a result was possible but not certain",
+        "Use research vocabulary: carry out, findings, investigate, analyse, result in",
+        "Tell a story about a moment that changed something for you"
+      ],
+      "warmup": {
+        "intro": "Think about the story of penicillin: Fleming went on holiday and left his dishes on the bench. If he hadn't gone on holiday, would the mould have grown? We can't know — but the third conditional lets us imagine.",
+        "questions": [
+          { "type": "mcq", "prompt": "If Fleming ___ his dishes, he might never have discovered penicillin.", "options": ["cleaned", "would clean", "had cleaned"], "answer": 2, "skill": "grammar", "explanation": "If-clause in an unreal past → past perfect: had cleaned." },
+          { "type": "mcq", "prompt": "'Research' is…", "options": ["careful study to find out new facts", "a place where you buy books", "a type of laboratory equipment"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "research", "pos": "noun / verb", "ipa": "/rɪˈsɜːtʃ/ (noun, British also /ˈriːsɜːtʃ/)",
+          "definition": "careful study of a subject, to discover new facts or to understand it better; to study something carefully",
+          "mn": "судалгаа; судлах, судалгаа хийх",
+          "examples": ["Her research on sleep has been published in a famous journal.", "I'm researching the history of the telephone for my project."],
+          "collocations": ["carry out research", "research into something", "research shows that…", "medical research"],
+          "synonyms": ["study"], "antonyms": [],
+          "mistake": "'Research' is uncountable: 'a lot of research', 'a piece of research', not 'a research' or 'researches'. Say 'research INTO / ON a subject', not 'research about'.",
+          "note": "A person who does research is a researcher. 'Do some research' is also natural before you buy something expensive or plan a trip.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "carry out", "pos": "phrasal verb", "ipa": "/ˌkæri ˈaʊt/",
+          "definition": "to do and complete a piece of work, a test or a plan",
+          "mn": "(ажил, туршилт, төлөвлөгөөг) гүйцэтгэх, хэрэгжүүлэх",
+          "examples": ["The team carried out more than fifty experiments last year.", "A survey is being carried out in schools across the country."],
+          "collocations": ["carry out an experiment", "carry out research", "carry out a survey", "carry out repairs"],
+          "synonyms": ["conduct", "perform"], "antonyms": [],
+          "mistake": "Don't say 'make' for scientific work: 'carry out an experiment', 'do research'. With a pronoun, put it in the middle: 'carry it out', not 'carry out it'.",
+          "note": "More formal than 'do'. 'Conduct' is even more formal.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "findings", "pos": "noun (plural)", "ipa": "/ˈfaɪndɪŋz/",
+          "definition": "the information that a study or an investigation has discovered",
+          "mn": "судалгааны үр дүн, дүгнэлт, олдвор",
+          "examples": ["The findings of the study will be published next month.", "Their findings suggest that drinking water improves concentration."],
+          "collocations": ["research findings", "the findings of a study", "the main findings", "findings suggest that…"],
+          "synonyms": ["results"], "antonyms": [],
+          "mistake": "In this meaning the word is usually plural: 'The findings ARE interesting'. For one result of an investigation, say 'a finding' or 'a result'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "investigate", "pos": "verb", "ipa": "/ɪnˈvestɪɡeɪt/",
+          "definition": "to try to find out the facts about something, to learn the truth about it",
+          "mn": "шалгах, судлан тогтоох, мөрдөн шалгах",
+          "examples": ["Scientists are investigating why bees are disappearing.", "The company has promised to investigate the problem immediately."],
+          "collocations": ["investigate a crime", "investigate the cause", "investigate a complaint", "be investigated"],
+          "synonyms": ["look into", "examine"], "antonyms": [],
+          "mistake": "There is no preposition after it: 'investigate the cause', not 'investigate about the cause' or 'investigate into the cause'. The stress is on the second syllable: inVEStigate.",
+          "note": "Noun: investigation. Person: investigator. Often used for crime, accidents and complaints as well as science.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "analyse", "pos": "verb", "ipa": "/ˈænəlaɪz/",
+          "definition": "to study something carefully, in detail, in order to understand or explain it",
+          "mn": "шинжилж судлах, задлан шинжлэх",
+          "examples": ["The scientists analysed samples of water from fifty rivers.", "It took weeks to analyse all the results."],
+          "collocations": ["analyse data", "analyse the results", "analyse a sample", "analyse a problem"],
+          "synonyms": ["examine"], "antonyms": [],
+          "mistake": "British spelling is 'analyse' (American: analyze), and the noun is 'analysis' /əˈnæləsɪs/ with a different ending. Don't say 'analysis the results'.",
+          "note": "Plural noun: analyses /əˈnæləsiːz/.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "sample", "pos": "noun", "ipa": "/ˈsɑːmpl/",
+          "definition": "a small amount of something that is taken for testing, or to show what the rest is like",
+          "mn": "дээж, жишээ дээж",
+          "examples": ["The doctor took a blood sample for testing.", "They asked a sample of one thousand people about their sleeping habits."],
+          "collocations": ["take a sample", "a blood sample", "a sample of something", "a free sample"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "In British English the vowel is long: /ˈsɑːmpl/, not /ˈsæmpl/. Say 'a sample OF water', not 'a sample from water'.",
+          "note": "A 'sample' in a survey is the group of people who are asked. In shops, a 'free sample' is a small amount that you can try before you buy.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "measure", "pos": "verb", "ipa": "/ˈmeʒə(r)/",
+          "definition": "to find the size, amount or speed of something, using a tool or a standard unit",
+          "mn": "хэмжих",
+          "examples": ["Scientists measure the temperature of the ocean every day.", "I measured the room before I bought the carpet."],
+          "collocations": ["measure the temperature", "measure the length", "measure progress", "measure up to"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Pronunciation: the s is /ʒ/, like in 'television': /ˈmeʒə/, not 'meh-zure'. The noun 'measure' (= action) is different from 'measurement'.",
+          "note": "Noun: measurement — 'The measurements were very accurate.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "result in", "pos": "phrasal verb", "ipa": "/rɪˈzʌlt ɪn/",
+          "definition": "to cause something to happen; to have something as a final result",
+          "mn": "…-д хүргэх, үр дүнд нь …болох",
+          "examples": ["The experiment resulted in a completely new type of plastic.", "Poor planning can result in a lot of wasted time."],
+          "collocations": ["result in failure", "result in success", "result in a change", "result in an accident"],
+          "synonyms": ["lead to", "cause"], "antonyms": ["result from"],
+          "mistake": "Don't mix up the two directions. The cause 'results IN' the effect ('Heavy rain resulted in floods'); the effect 'results FROM' the cause ('The floods resulted from heavy rain').",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "publish", "pos": "verb", "ipa": "/ˈpʌblɪʃ/",
+          "definition": "to print a book or an article, or to put the results of research in a journal, so that the public can read it",
+          "mn": "хэвлэн нийтлэх, (судалгааны үр дүнг) нийтлүүлэх",
+          "examples": ["The results of the study will be published in a scientific journal next month.", "She has published three books about the history of science."],
+          "collocations": ["publish a study", "publish a book", "be published in a journal", "publish a paper"],
+          "synonyms": ["print"], "antonyms": [],
+          "mistake": "Results are published IN a journal, not 'on' or 'at' a journal. Don't confuse 'publish' (to make a text public) with 'public' (an adjective) or 'publicity'.",
+          "note": "Nouns: publication (the act, or a book or article) and publisher (a company that publishes books). Scientists say 'publish or perish' about the pressure to publish papers.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "grammar": "third-conditional",
+      "speaking": {
+        "id": "s-different-past",
+        "type": "story",
+        "prompt": "Tell the story of a moment or a small event that changed something important in your life — for example, a chance meeting, a missed bus, a decision you almost didn't make. Say what happened, and then say what would have happened if it hadn't happened.",
+        "promptMn": "Амьдралд тань чухал өөрчлөлт авчирсан нэг мөч, жижиг үйл явдлын түүхийг ярина уу — жишээ нь санамсаргүй уулзалт, алдсан автобус, бараг гаргаагүй шийдвэр. Юу болсныг хэлж, дараа нь тэр болоогүй бол юу болох байсныг ярина уу.",
+        "points": ["Set the scene: when and where it happened", "Say what happened and what you did", "Say what you would have done if it hadn't happened (third conditional)", "Say what could or might have happened", "Say how you feel about it now"],
+        "phrases": ["It all started when…", "If I hadn't…, I wouldn't have…", "I might never have…", "I could have…, but…", "Looking back, …", "I'm so glad that…"],
+        "targetWords": ["come up with", "discover", "curious", "carry out", "result in"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "It all started when I missed my bus one morning four years ago. I was going to university, and I was very annoyed, so I decided to walk to a different stop. On the way, I noticed a small notice on a lamp post about a free science club for beginners. I was curious, so I went to the first meeting. If I hadn't missed the bus, I wouldn't have seen the notice, and I would never have joined the club. At the club, I met my best friend Tuya, and we started to carry out small experiments together. One of them even resulted in a prize at a student competition! If I hadn't joined, I might have chosen a different course, and I certainly wouldn't have discovered how much I love chemistry. I could have been angry for the whole day, but that small accident changed my life. Looking back, I'm so glad that I missed that bus."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "If the team ___ more money, they could have finished the research earlier.", "options": ["has had", "had had", "would have", "have"], "answer": 1, "explanation": "If-clause in an unreal past → past perfect: had had." },
+        { "type": "mcq", "skill": "grammar", "prompt": "I ___ the lecture if I had known about it.", "options": ["would have attended", "will attend", "attended", "had attended"], "answer": 0, "explanation": "The result in the third conditional takes would have + past participle." },
+        { "type": "gap", "skill": "grammar", "prompt": "If she hadn't checked the data again, she ___ (not notice) the mistake.", "answers": ["wouldn't have noticed", "would not have noticed", "wouldn't've noticed"], "explanation": "Result clause: would + have + past participle (negative)." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "If they had analysed the sample more carefully, they would found the problem.", "answers": ["If they had analysed the sample more carefully, they would have found the problem.", "If they'd analysed the sample more carefully, they'd have found the problem.", "If they had analysed the sample more carefully, they would've found the problem.", "If they'd analysed the sample more carefully, they would've found the problem."], "explanation": "Result clause: would have found." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a sentence.", "answer": "If I had known, I would have told you.", "alternatives": ["I would have told you if I had known."] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'The study resulted in a new medicine' means that…", "options": ["the study was a result of the medicine", "the study was about an old medicine", "a new medicine was the outcome of the study", "the medicine was tested on animals"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b1p-07-l3",
+      "title": "From idea to prototype",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural radio interview about an invention and understand the details and numbers",
+        "Use vocabulary for inventions: prototype, portable, efficient, solar, patent",
+        "Say would've, wouldn't have and if I'd naturally in connected speech",
+        "Give a short presentation about an invention"
+      ],
+      "warmup": {
+        "intro": "Think about an object that you use every day, such as a phone, a bicycle or a kettle. What was the first version like? How has it been improved?",
+        "questions": [
+          { "type": "mcq", "prompt": "A 'prototype' is…", "options": ["the final product that you can buy in a shop", "the first model of something, made to test an idea", "a person who invents things"], "answer": 1, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "Which sentence is correct when you write it?", "options": ["I would of helped you.", "I would have helped you.", "I would had helped you."], "answer": 1, "skill": "grammar", "explanation": "'Would've' sounds like 'would of', but the correct written form is 'would have' or 'would've'." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "prototype", "pos": "noun", "ipa": "/ˈprəʊtətaɪp/",
+          "definition": "the first model of a machine or a product, made so that you can test it before making more",
+          "mn": "анхны загвар, туршилтын загвар",
+          "examples": ["The engineers built a prototype of the new electric bike.", "My first prototype was too heavy, so I had to start again."],
+          "collocations": ["build a prototype", "test a prototype", "a working prototype", "an early prototype"],
+          "synonyms": ["model"], "antonyms": [],
+          "mistake": "Stress: PROtotype — the first syllable is stressed. A prototype is not the same as a 'sample' (a small amount of a product).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "portable", "pos": "adjective", "ipa": "/ˈpɔːtəbl/",
+          "definition": "small and light enough to be carried or moved easily",
+          "mn": "зөөвөрлөх боломжтой, зөөврийн",
+          "examples": ["A portable charger is useful when you are travelling.", "The new speaker is small, portable and waterproof."],
+          "collocations": ["a portable charger", "a portable computer", "a portable heater", "easily portable"],
+          "synonyms": ["mobile", "movable"], "antonyms": ["fixed"],
+          "mistake": "Don't use 'portable' for people or for phones in the sense of 'mobile': say 'mobile phone', not 'portable phone'. 'Portable' describes things that you can carry, like a heater or a speaker.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "efficient", "pos": "adjective", "ipa": "/ɪˈfɪʃnt/",
+          "definition": "working well and quickly, without wasting time, energy or money",
+          "mn": "үр ашигтай, хэмнэлттэй, үр дүнтэй",
+          "examples": ["LED lamps are much more efficient than old light bulbs.", "She is a very efficient manager who never wastes time."],
+          "collocations": ["energy efficient", "an efficient system", "more efficient than…", "highly efficient"],
+          "synonyms": ["productive"], "antonyms": ["inefficient"],
+          "mistake": "'Efficient' is about how well something works with little waste; 'effective' is about whether it works at all. A medicine is 'effective'; a machine that uses little electricity is 'efficient'.",
+          "note": "Noun: efficiency /ɪˈfɪʃnsi/. Adverb: efficiently.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "solar", "pos": "adjective", "ipa": "/ˈsəʊlə(r)/",
+          "definition": "using or relating to the sun and its energy",
+          "mn": "нарны, нарны эрчим хүчээр ажилладаг",
+          "examples": ["Many houses in the countryside now have solar panels on the roof.", "The calculator is solar powered, so it never needs a battery."],
+          "collocations": ["solar panel", "solar power", "solar energy", "solar powered"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Use 'solar' as an adjective before a noun: 'solar energy', not 'sun energy' or 'the energy of sun'.",
+          "note": "The 'solar system' is the sun and the planets around it.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "patent", "pos": "noun / verb", "ipa": "/ˈpeɪtnt/ (also /ˈpætnt/)",
+          "definition": "an official document that gives you the only right to make or sell a new invention for a number of years",
+          "mn": "патент (шинэ бүтээлийг онцгойлон эзэмших эрх); патентлах",
+          "examples": ["She applied for a patent for her new type of battery.", "The company holds more than two hundred patents."],
+          "collocations": ["apply for a patent", "hold a patent", "a patent on something", "patent an invention"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'apply for' or 'take out' a patent — not 'do a patent' or 'make a patent'. Say 'a patent ON or FOR an invention'.",
+          "note": "In British English the first vowel is usually /eɪ/ (PAY-tnt) in 'patent', though /æ/ is also used.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "improve", "pos": "verb", "ipa": "/ɪmˈpruːv/",
+          "definition": "to become better, or to make something better",
+          "mn": "сайжрах, сайжруулах",
+          "examples": ["The new filter has greatly improved the quality of the water.", "My English has improved a lot since I started watching films without subtitles."],
+          "collocations": ["improve your skills", "improve a lot", "improve the quality", "greatly improve"],
+          "synonyms": ["get better", "enhance"], "antonyms": ["get worse", "worsen"],
+          "mistake": "Say 'improve MY English', not 'improve my English level' or 'raise my English'. With 'on' it means to do something better than before: 'improve on last year's result'.",
+          "note": "Noun: improvement — 'a big improvement'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "innovation", "pos": "noun", "ipa": "/ˌɪnəˈveɪʃn/",
+          "definition": "a new idea, method or product; the act of creating new ideas",
+          "mn": "шинэчлэл, шинэ санаа, шинэлэг бүтээл",
+          "examples": ["The touchscreen was a major innovation in mobile phone design.", "Small companies are often the source of innovation."],
+          "collocations": ["a technological innovation", "encourage innovation", "a major innovation", "innovation in something"],
+          "synonyms": ["new idea"], "antonyms": ["tradition"],
+          "mistake": "Innovation is not the same as 'invention'. An invention is something completely new; an innovation can be a new and better way of using something that already exists. 'Innovation' is uncountable when it means the activity.",
+          "note": "Verb: innovate. Adjective: innovative — 'an innovative design'.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "practical", "pos": "adjective", "ipa": "/ˈpræktɪkl/",
+          "definition": "useful and sensible in real situations; concerned with doing things rather than with ideas",
+          "mn": "практик, хэрэглээний, хэрэгцээтэй",
+          "examples": ["A backpack is more practical than a suitcase for a walking holiday.", "Her ideas sound exciting, but are they practical?"],
+          "collocations": ["a practical solution", "practical advice", "practical experience", "a practical person"],
+          "synonyms": ["useful", "sensible"], "antonyms": ["impractical"],
+          "mistake": "'Practical' is not the same as 'practice'. 'Practical' is an adjective ('a practical idea'); 'practice' /ˈpræktɪs/ is the noun in British English ('lots of practice'). The noun phrase 'in practice' means 'in real life'.",
+          "note": "Adverb: practically — informally also means 'almost': 'It's practically free.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "durable", "pos": "adjective", "ipa": "/ˈdjʊərəbl/",
+          "definition": "strong and able to last for a long time without getting damaged",
+          "mn": "бат бөх, удаан эдэлгээтэй",
+          "examples": ["These boots are cheap, but they're not very durable.", "The case is made of a durable plastic that can survive a fall."],
+          "collocations": ["a durable material", "durable and light", "extremely durable", "a durable product"],
+          "synonyms": ["long-lasting", "strong"], "antonyms": ["fragile"],
+          "mistake": "Durable is for objects and materials, not for people. Say 'durable shoes', but a strong person is 'tough'. The stress is on the first syllable: DUrable.",
+          "note": "Noun: durability. 'Consumer durables' are goods like fridges and washing machines, which last for years.",
+          "level": "B2+", "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-young-inventor",
+        "title": "Science Today: the water filter girl",
+        "kind": "interview",
+        "context": "On a radio programme, the presenter Tom talks to seventeen-year-old Amira Khan, who has just won a national prize for young inventors.",
+        "speakers": [
+          { "name": "Tom", "voice": "male", "accent": "en-GB" },
+          { "name": "Amira", "voice": "female", "accent": "en-IN" }
+        ],
+        "lines": [
+          { "speaker": "Tom", "text": "Welcome back to Science Today. My guest this morning is seventeen-year-old Amira Khan, who has just won the national young inventors' prize. Amira, congratulations!" },
+          { "speaker": "Amira", "text": "Thank you, Tom. I'm still a bit shocked, to be honest." },
+          { "speaker": "Tom", "text": "So tell us about your invention." },
+          { "speaker": "Amira", "text": "It's a portable water filter that runs on solar power. It's about the size of a lunchbox, and in one sunny day it can clean enough drinking water for a family of five." },
+          { "speaker": "Tom", "text": "That's a real innovation. Where did the idea come from?" },
+          { "speaker": "Amira", "text": "Well, last summer I stayed with my grandparents in a village, and there was no clean water nearby. People had to boil it over a fire, which uses a lot of wood and takes hours. I thought, there must be a better way. If I hadn't gone there, I would never have come up with the idea." },
+          { "speaker": "Tom", "text": "And how did you get from idea to prototype?" },
+          { "speaker": "Amira", "text": "Slowly! My first prototype didn't work at all. It was too big and too heavy, and the filter got blocked after an hour. I rebuilt it six times. My physics teacher helped a lot, actually. If she hadn't let me use the school laboratory at weekends, I couldn't have tested it properly." },
+          { "speaker": "Tom", "text": "What made the final version better?" },
+          { "speaker": "Amira", "text": "Mainly the filter. I read some research on cheap materials, and I tried charcoal and sand. It's much more efficient now, and it's quite durable. It should last about five years." },
+          { "speaker": "Tom", "text": "Can people buy it yet?" },
+          { "speaker": "Amira", "text": "Not yet. I've applied for a patent, and a small company is interested in making it. The biggest problem is the price. I wish I could make it cheaper, but at the moment each one costs about forty pounds to build." },
+          { "speaker": "Tom", "text": "What advice would you give to other young people with an idea?" },
+          { "speaker": "Amira", "text": "Don't wait for the perfect plan. Start with something practical, make a rough version, and keep improving it. If I'd waited until I was an expert, I would never have started." },
+          { "speaker": "Tom", "text": "Brilliant advice. Amira Khan, thank you, and good luck." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["A school that has won a science competition", "How a company makes solar panels", "Why wood is a bad fuel for cooking", "How a teenager invented a way to clean drinking water"], "answer": 3 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Amira feel about winning the prize?", "options": ["Proud, but a little surprised", "Disappointed that she didn't win more", "Angry about the process", "Indifferent"], "answer": 0 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "How big is Amira's filter?", "options": ["As big as a fridge", "About the size of a lunchbox", "As small as a mobile phone", "As big as a suitcase"], "answer": 1 },
+          { "type": "mcq", "tag": "detail", "prompt": "Where did Amira get the idea for the filter?", "options": ["In her physics lesson", "From a magazine article", "From a visit to her grandparents' village", "From watching a TV programme"], "answer": 2 },
+          { "type": "gap", "tag": "detail", "prompt": "Amira rebuilt her prototype ___ times. (Write the number.)", "answers": ["6", "six"] },
+          { "type": "mcq", "tag": "detail", "prompt": "How did her physics teacher help her?", "options": ["She paid for the materials.", "She wrote the patent application.", "She let her use the school laboratory at weekends.", "She introduced her to a company."], "answer": 2 },
+          { "type": "tfng", "tag": "detail", "prompt": "Amira has already received a patent for her filter.", "answer": "false", "explanation": "She says 'I've applied for a patent' — she hasn't received it yet." },
+          { "type": "tfng", "tag": "detail", "prompt": "Amira plans to study engineering at university.", "answer": "not_given", "explanation": "Her future studies are never mentioned." },
+          { "type": "gap", "tag": "detail", "prompt": "At the moment, each filter costs about ___ pounds to build. (Write the number.)", "answers": ["40", "forty"] },
+          { "type": "tfng", "tag": "detail", "prompt": "Amira thinks that people shouldn't start until their plan is perfect.", "answer": "false", "explanation": "She says: 'Don't wait for the perfect plan.'" }
+        ],
+        "expressions": [
+          { "phrase": "to be honest", "meaning": "used to say what you really think", "mn": "үнэнийг хэлэхэд" },
+          { "phrase": "I'm still a bit shocked.", "meaning": "I haven't completely accepted yet what has happened (a surprised but positive feeling)", "mn": "Би одоо хүртэл бага зэрэг цочирдсон хэвээрээ байна." },
+          { "phrase": "there must be a better way", "meaning": "I am sure that a better method exists", "mn": "Үүнээс илүү сайн арга байгаа байх ёстой." },
+          { "phrase": "a rough version", "meaning": "a first, simple version that is not finished or perfect", "mn": "анхны, дутуу, бүрэн бус хувилбар" },
+          { "phrase": "Brilliant advice.", "meaning": "a very good piece of advice (British, informal)", "mn": "Маш сайхан зөвлөгөө." }
+        ]
+      },
+      "pronunciation": "would-have-weak",
+      "speaking": {
+        "id": "s-invention-talk",
+        "type": "presentation",
+        "prompt": "Give a short presentation about an invention that you think has changed the world — for example the telephone, the bicycle, the internet, antibiotics or the washing machine. Explain what it is, who invented it (if you know), how it changed people's lives, and what life might have been like without it.",
+        "promptMn": "Дэлхийг өөрчилсөн гэж таны үздэг нэг шинэ бүтээлийн тухай богино илтгэл тавина уу — жишээ нь утас, дугуй, интернет, антибиотик, угаалгын машин. Энэ нь юу вэ, хэн бүтээсэн (мэдэж байвал), хүмүүсийн амьдралыг хэрхэн өөрчилсөн, мөн түүнгүйгээр амьдрал ямар байх байсныг тайлбарлана уу.",
+        "points": ["Introduce the invention and say who invented it", "Explain how it works or what it does", "Say how it changed people's lives", "Say what life would have been like without it (third conditional)", "Finish with a short conclusion"],
+        "phrases": ["Today I'd like to talk about…", "It was invented by… in…", "It has made life much easier because…", "If it hadn't been invented, we would have…", "Without it, we couldn't have…", "To sum up, …"],
+        "targetWords": ["invent", "portable", "efficient", "improve", "innovation"],
+        "prepSeconds": 90,
+        "speakSeconds": 120,
+        "sample": "Today I'd like to talk about the bicycle, which I think is one of the best inventions in history. The first bicycles were invented in the nineteenth century, and since then the design has been improved many times. A modern bicycle is light, cheap and very efficient: with the same effort, a person can travel much further on a bicycle than on foot. It has also changed people's lives. In many countries, a bicycle is the only portable form of transport that people can afford. Children can reach school, and farmers can take their products to the market. If the bicycle hadn't been invented, millions of people would have had to walk for hours every day, and cities would be much more polluted today. It is a simple innovation, but it has been extremely successful, and it is still being improved: electric bicycles are now very popular. To sum up, the bicycle shows that the best inventions are often the simplest ones."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A machine that is 'efficient' …", "options": ["is very expensive", "is heavy and difficult to move", "does its job well without wasting energy or time", "has just been invented"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "She has applied for a ___ so that nobody else can copy her invention.", "answers": ["patent"], "options": ["patent", "prototype", "sample", "theory"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["portable", "easy to carry or move"], ["durable", "strong and able to last a long time"], ["solar", "using energy from the sun"], ["prototype", "the first model that you make to test an idea"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "How is 'would have' normally pronounced in 'I would have helped you'?", "options": ["/wʊd hæv/ — two strong words", "/wʊd ɒv/ — with a strong 'of'", "/wʊdz/ — with a /z/ sound", "/ˈwʊdəv/ — 'have' is weak, like 'of'"], "answer": 3, "explanation": "In natural speech, 'have' is weak /əv/ and joins 'would': would've /ˈwʊdəv/." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In 'If I'd known, I'd have called', what do the two 'd's mean?", "options": ["would … would", "had … had", "had … would", "would … had"], "answer": 2, "explanation": "If I had known, I would have called." },
+        { "type": "tfng", "skill": "listening", "prompt": "Amira says that it was easy to make a working filter.", "answer": "false", "explanation": "Her first prototype didn't work, and she rebuilt it six times." }
+      ]
+    },
+    {
+      "id": "b1p-07-l4",
+      "title": "I wish someone would invent it",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use wish + past simple (and wish + could) to talk about unreal present situations",
+        "Use vocabulary for technology and progress: benefit, drawback, potential, cutting-edge, obsolete, ethical",
+        "Use natural expressions about ideas and progress (back to the drawing board, a game changer)",
+        "Write a short magazine article about an invention you wish existed (130–170 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian, we often say a wish in the present: 'Цаг их байгаасай.' In English, the verb after 'wish' goes one step back in time: 'I wish I had more time.' It doesn't mean the past — it means that the situation isn't real.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence means 'I don't have enough free time, but I would like to'?", "options": ["I wish I have more free time.", "I wish I had more free time.", "I wish I would have more free time."], "answer": 1, "skill": "grammar", "explanation": "wish + past simple = a present situation that you would like to be different." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "benefit", "pos": "noun / verb", "ipa": "/ˈbenɪfɪt/",
+          "definition": "a good or helpful result or effect; to get an advantage from something",
+          "mn": "ашиг тус, давуу тал; ашиг хүртэх",
+          "examples": ["One benefit of working from home is that you save time on travelling.", "Patients will benefit from the new treatment."],
+          "collocations": ["health benefits", "the benefits of something", "benefit from something", "for the benefit of…"],
+          "synonyms": ["advantage"], "antonyms": ["drawback", "disadvantage"],
+          "mistake": "Say 'benefit FROM something' or 'the benefit OF something', not 'benefit of' as a verb. The past tense is 'benefited' (or 'benefitted') and has a regular -ed ending.",
+          "note": "Also used for money that the government pays: 'unemployment benefit'. Adjective: beneficial.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "drawback", "pos": "noun", "ipa": "/ˈdrɔːbæk/",
+          "definition": "a disadvantage; something that makes a thing or a plan less good or less useful",
+          "mn": "сул тал, дутагдалтай тал",
+          "examples": ["The main drawback of electric cars is the long charging time.", "The idea is good, but it has one serious drawback: it's too expensive."],
+          "collocations": ["a major drawback", "the main drawback", "a drawback of something", "have a drawback"],
+          "synonyms": ["disadvantage", "downside"], "antonyms": ["benefit", "advantage"],
+          "mistake": "Say 'a drawback OF something', not 'a drawback in something'. It is not the same as 'a setback' (a problem that delays your progress).",
+          "note": "'Downside' is more informal and has the same meaning: 'the downside of living in a city'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "advance", "pos": "noun / verb", "ipa": "/ədˈvɑːns/",
+          "definition": "progress, or a new development in knowledge or technology; to move forward or make progress",
+          "mn": "дэвшил, ахиц; урагшлах, ахиц гаргах",
+          "examples": ["There have been huge advances in medicine over the last fifty years.", "Technology is advancing so quickly that last year's phone already seems old."],
+          "collocations": ["a major advance", "advances in technology", "scientific advances", "advance quickly"],
+          "synonyms": ["progress", "development"], "antonyms": [],
+          "mistake": "Say 'advances IN technology', not 'advances of technology'. Don't confuse it with 'in advance' (= before something happens: 'Please book in advance').",
+          "note": "Adjective: advanced — 'advanced technology'. The pronunciation has a long /ɑː/ in British English.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "potential", "pos": "noun / adjective", "ipa": "/pəˈtenʃl/",
+          "definition": "the ability to develop or succeed in the future; possible, but not yet real",
+          "mn": "боломж, чадавхи; боломжит, ирээдүйд бий болж болох",
+          "examples": ["The new battery has the potential to change the way we travel.", "Scientists are worried about the potential dangers of the new chemical."],
+          "collocations": ["have the potential to do something", "reach your potential", "a potential problem", "a potential customer"],
+          "synonyms": ["possibility", "possible"], "antonyms": [],
+          "mistake": "Say 'the potential TO do something', not 'the potential for doing'. 'Potential' can be a noun (the ability) or an adjective before a noun (a potential risk).",
+          "note": "Adverb: potentially — 'a potentially dangerous drug'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "cutting-edge", "pos": "adjective", "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+          "definition": "using the newest and most advanced ideas or methods",
+          "mn": "хамгийн сүүлийн үеийн, шинэ дэвшилтэт",
+          "examples": ["The hospital uses cutting-edge technology to find cancer early.", "She works for a cutting-edge research company in Singapore."],
+          "collocations": ["cutting-edge technology", "cutting-edge research", "cutting-edge design", "at the cutting edge of something"],
+          "synonyms": ["state-of-the-art", "advanced"], "antonyms": ["outdated", "old-fashioned"],
+          "mistake": "Write it with a hyphen before a noun: 'cutting-edge technology'. As a noun phrase, there is no hyphen: 'at the cutting edge of science'.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "obsolete", "pos": "adjective", "ipa": "/ˈɒbsəliːt/",
+          "definition": "no longer used or needed because something better has been invented",
+          "mn": "хуучирсан, хэрэглээнээс гарсан",
+          "examples": ["DVD players are almost obsolete now that most people stream films.", "Many of the old machines became obsolete within a few years."],
+          "collocations": ["become obsolete", "completely obsolete", "make something obsolete", "an obsolete system"],
+          "synonyms": ["out of date", "outdated"], "antonyms": ["modern", "up to date"],
+          "mistake": "'Obsolete' is stronger than 'old' or 'old-fashioned': an obsolete thing is no longer used at all. Stress: OBsolete — the first syllable is stressed.",
+          "note": "Noun: obsolescence. 'Planned obsolescence' means that a company deliberately makes products that will soon stop working.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "ethical", "pos": "adjective", "ipa": "/ˈeθɪkl/",
+          "definition": "connected with what is right and wrong; morally correct",
+          "mn": "ёс зүйн, ёс суртахууны",
+          "examples": ["Is it ethical to test medicines on animals?", "The company has an ethical policy on where it buys its materials."],
+          "collocations": ["an ethical question", "ethical concerns", "ethical standards", "not ethical"],
+          "synonyms": ["moral"], "antonyms": ["unethical"],
+          "mistake": "Say 'ethical issues', not 'ethic issues'. 'Ethics' (noun) is a subject or a set of beliefs; 'ethical' is the adjective. The th is /θ/, and the stress is on the first syllable: ETHical.",
+          "note": "Often used in discussions about science, business and technology: 'ethical concerns about artificial intelligence'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "side effect", "pos": "noun", "ipa": "/ˈsaɪd ɪˌfekt/",
+          "definition": "an unwanted effect of a medicine or a treatment, in addition to its main effect",
+          "mn": "гаж нөлөө",
+          "examples": ["The tablets can cause side effects such as headaches and tiredness.", "One side effect of the new policy was a rise in prices."],
+          "collocations": ["a serious side effect", "have side effects", "cause side effects", "a side effect of something"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is two words: 'side effect', not 'sideeffect'. Say 'a side effect OF a medicine', and don't mix it up with 'affect' (verb) and 'effect' (noun).",
+          "note": "Used for medicines, but also for any unplanned result of an action: 'a side effect of progress'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "tackle", "pos": "verb", "ipa": "/ˈtækl/",
+          "definition": "to try to deal with a difficult problem",
+          "mn": "(хүнд асуудлыг) шийдвэрлэх, зохицуулахыг оролдох",
+          "examples": ["Governments must do more to tackle climate change.", "The team is working on new ways to tackle the problem of plastic waste."],
+          "collocations": ["tackle a problem", "tackle climate change", "tackle an issue", "tackle the causes of something"],
+          "synonyms": ["deal with", "address"], "antonyms": ["ignore"],
+          "mistake": "'Tackle' takes a direct object: 'tackle the problem', not 'tackle with the problem'. In football it means to try to take the ball from an opponent.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "back to the drawing board", "meaning": "used when a plan has failed and you must start again with a new plan", "mn": "бүх зүйлийг шинээр эхлэх хэрэгтэй боллоо", "register": "informal", "whenToUse": "When an idea or a plan has not worked and you will try a different approach. Natural in conversation and in friendly writing; not in formal reports.", "example": "The first test failed, so it's back to the drawing board for the whole team." },
+        { "phrase": "a game changer", "meaning": "something that completely changes the way that things are done", "mn": "бүх зүйлийг өөрчлөх хүчтэй шинэчлэл, эргэлт", "register": "informal", "whenToUse": "When you talk about a new idea or technology that is so important that it changes a whole area. Very common in news and in business; it can be overused.", "example": "Cheap solar panels have been a real game changer for villages with no electricity." },
+        { "phrase": "Why didn't I think of that?", "meaning": "used to show that you think someone's idea is clever and simple", "mn": "Яагаад би үүнийг бодоогүй юм бол?", "register": "spoken", "whenToUse": "As a reaction to a good, simple idea. You say it to a friend with a smile, as a compliment.", "example": "A bag that turns into a chair? Why didn't I think of that?" },
+        { "phrase": "It's a long shot.", "meaning": "it is not likely to succeed, but it is worth trying", "mn": "Бараг боломжгүй ч оролдож үзэх хэрэгтэй.", "register": "informal", "whenToUse": "When you try something with a small chance of success. Fine in conversation; in writing, use 'it is unlikely to succeed'.", "example": "I don't think they will fund it, but it's a long shot, so we should apply anyway." },
+        { "phrase": "Necessity is the mother of invention.", "meaning": "when people really need something, they find a way to create it", "mn": "Хэрэгцээ бол шинэ бүтээлийн эх.", "register": "neutral", "whenToUse": "A well-known saying, used when a problem has led to a clever invention. It is a fixed expression, so don't change the words.", "example": "She built her first water filter because her village had no clean water — necessity is the mother of invention." }
+      ],
+      "grammar": "wish-past-simple",
+      "writing": {
+        "id": "w-invention-article",
+        "type": "article",
+        "prompt": "A student science magazine is running a competition called 'The invention I wish existed'. Write a short article (130–170 words). Describe a problem in your daily life, say what invention you wish existed and how it would work, and say what the benefits and possible drawbacks would be.",
+        "promptMn": "Оюутны шинжлэх ухааны сэтгүүл 'Миний хүсдэг шинэ бүтээл' нэртэй тэмцээн зарласан. Богино өгүүлэл бичээрэй (130–170 үг). Өдөр тутмын амьдралд тань тулгардаг нэг асуудлыг дүрсэлж, ямар шинэ бүтээл байгаасай гэж хүсэж байгаагаа, түүний ажиллах зарчим, ашиг тус, боломжит сул талыг бичнэ үү.",
+        "register": "neutral",
+        "minWords": 130,
+        "maxWords": 170,
+        "points": ["Give your article a short, interesting title", "Describe the problem (use wish + past simple)", "Describe the invention and how it would work", "Say what the benefits and possible drawbacks would be", "End with a short comment or question for the reader"],
+        "phrases": ["I wish somebody would invent…", "I wish I didn't have to…", "I wish there was a way to…", "It would be a real game changer.", "The main benefit would be…", "The only drawback is that…", "Imagine a world in which…"],
+        "targetWords": ["benefit", "drawback", "potential", "tackle", "cutting-edge"],
+        "sample": "The invention I wish existed\n\nEvery winter in Ulaanbaatar, I spend ten minutes scraping ice from my car, and I wish I didn't have to. I also wish my phone battery lasted longer, but what I really want is a coat that heats itself.\n\nImagine a thin, light coat with a cutting-edge battery in the lining. At the touch of a button, it would warm you up in seconds, and it could keep you warm for a whole day. I wish I could buy one tomorrow!\n\nThe main benefit would be comfort, but there are bigger possibilities too. Such a coat could help people who work outside, or those who cannot afford to heat their homes. It would have the potential to tackle a serious problem.\n\nThe only drawback is that the battery would have to be cheap, safe and easy to charge. If scientists could solve that, it would be a real game changer.\n\nWould you buy one?"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "I wish I ___ speak Japanese. I'd love to work in Tokyo.", "options": ["can", "could", "will", "would"], "answer": 1, "explanation": "An ability that you don't have → wish + could." },
+        { "type": "gap", "skill": "grammar", "prompt": "It's raining again! I wish it ___ (not rain) so often in this city.", "answers": ["didn't rain", "did not rain"], "explanation": "wish + past simple, negative: didn't rain." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["I wish", "I have", "a faster computer", "for my work."], "wrongIndex": 1, "correction": "I had", "explanation": "wish + past simple: I wish I had a faster computer." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'One drawback of the plan is the cost' means that…", "options": ["the cost is the best thing about the plan", "the plan has been completely cancelled", "nobody knows what the plan will cost", "the cost is a disadvantage of the plan"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Floppy disks became ___ when USB sticks were invented.", "answers": ["obsolete"], "options": ["obsolete", "ethical", "portable", "durable"] },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence would be best for the opening of a magazine article about an invention?", "options": ["Hereby I wish to inform you of my idea.", "I am writing to apply for the position.", "Dear friend, how are you?", "Imagine a world in which nobody had to wait for a bus in the rain."], "answer": 3, "explanation": "An article should start in an interesting way and speak to the reader. The other sentences belong in a formal letter or an informal email." }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-river-project",
+      "title": "The Class That Saved a River",
+      "genre": "news",
+      "text": [
+        "When Mr Hassan Ali asked his class of fifteen-year-olds at Greenfield School to carry out a simple science project, he expected a few posters about recycling. Instead, his students ended up changing the way their town looks after its river.",
+        "The idea came from a student called Lina, who had noticed that the river behind the school smelled strange and that there seemed to be fewer fish than before. 'Everybody just said it had always been like that,' she says. 'But I was curious, and I wanted some evidence.'",
+        "With a cheap testing kit that cost less than twenty pounds, the class measured the water at five places along the river every week for three months. They also took samples to a laboratory at the local university, where a researcher helped them to analyse the results. Their findings were clear. The water was clean at the top of the river, but just below a small factory it contained far too much of a chemical that is used for cleaning metal.",
+        "The students did not stop there. They wrote a report with graphs and photographs and sent it to the town council. The council was surprised that school pupils had produced such careful work, and it agreed to investigate. Three months later, the factory admitted that waste had been leaking into the river for years. The company was fined, repaired its pipes and installed a new filter.",
+        "A year later, fish are returning to the river. Mr Ali says that the project taught his students more than science. 'If Lina hadn't asked that question, nobody would have noticed the problem,' he says. 'Now my students know that ordinary people can change things.' Lina has one wish. 'I wish more people were curious about the place where they live,' she says. 'It really is the first step.'"
+      ],
+      "glossary": [
+        { "term": "testing kit", "meaning": "a set of tools and chemicals for testing something, for example water", "mn": "шинжилгээний иж бүрдэл" },
+        { "term": "council", "meaning": "the group of people who are chosen to manage a town or a city", "mn": "хотын зөвлөл, орон нутгийн захиргаа" },
+        { "term": "fined", "meaning": "made to pay money as a punishment", "mn": "торгуулсан" },
+        { "term": "leak", "meaning": "to escape slowly from a hole or a crack", "mn": "гоожих, алдагдах" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["A factory that won an award for protecting the environment", "How a school project led to a polluted river being cleaned up", "Why fish are disappearing from rivers around the world", "A new testing kit for water that costs less than twenty pounds"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "The students tested the water at more than one place along the river.", "answer": "true", "explanation": "Paragraph 3: 'at five places along the river'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The class used very expensive equipment for its tests.", "answer": "false", "explanation": "Paragraph 3: they used 'a cheap testing kit that cost less than twenty pounds'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Lina wants to study chemistry at university.", "answer": "not_given", "explanation": "Lina's plans for her studies are not mentioned." },
+        { "type": "mcq", "tag": "detail", "prompt": "What did the students' findings show?", "options": ["The whole river was dirty.", "The river was clean everywhere.", "The water was dirty only after a factory.", "There were no fish left in the river."], "answer": 2 },
+        { "type": "short", "tag": "detail", "prompt": "For how long did the class test the water? (2 words)", "answers": ["three months", "3 months", "for three months", "for 3 months"], "explanation": "Paragraph 3: 'every week for three months'." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'investigate' means…", "options": ["to ignore the report", "to give prizes to the students", "to close the factory", "to find out the facts about the problem"], "answer": 3 },
+        { "type": "mcq", "tag": "inference", "prompt": "Why was the council surprised?", "options": ["Because the factory had stopped working", "Because the river was already clean", "Because it had not received any report before", "Because school pupils had produced such careful work"], "answer": 3 },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["Lina notices that the river smells strange", "The class measures the water every week", "The students send a report to the council", "The factory repairs its pipes and installs a filter"] }
+      ]
+    },
+    "listening": {
+      "id": "t-science-fair",
+      "title": "Second place at the science fair",
+      "kind": "conversation",
+      "context": "Leila's team has just come second at a school science fair. The next day, her friend Sam asks her about it.",
+      "speakers": [
+        { "name": "Sam", "voice": "male", "accent": "en-AU" },
+        { "name": "Leila", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        { "speaker": "Sam", "text": "Leila! How did the science fair go yesterday? I heard your team came second." },
+        { "speaker": "Leila", "text": "We did, yes! But honestly, I wish we'd come first. We were so close." },
+        { "speaker": "Sam", "text": "Oh no. What happened?" },
+        { "speaker": "Leila", "text": "Well, our robot was brilliant in practice. It could sort coloured balls in under a minute. But on the day, the battery died halfway through the demonstration." },
+        { "speaker": "Sam", "text": "Didn't you have a spare?" },
+        { "speaker": "Leila", "text": "That's the thing. We did, but Marco left it at home. If he'd checked his bag that morning, we would have won, I'm sure of it." },
+        { "speaker": "Sam", "text": "Don't be too hard on him. It's easy to forget things when you're nervous." },
+        { "speaker": "Leila", "text": "I know. And to be fair, if Marco hadn't designed the sorting arm, we wouldn't have got to the final at all. He's a bit of a genius with that kind of thing." },
+        { "speaker": "Sam", "text": "So what did the judges say?" },
+        { "speaker": "Leila", "text": "They loved the idea. One of them said it had real potential for factories, and she suggested that we apply for a small grant to build a better prototype." },
+        { "speaker": "Sam", "text": "That's amazing! Are you going to?" },
+        { "speaker": "Leila", "text": "Definitely. We're meeting on Thursday to plan it. I just wish our school had a bigger workshop, because we built the whole thing on my kitchen table." },
+        { "speaker": "Sam", "text": "Ha! Well, if you get the grant, you could rent a proper space." },
+        { "speaker": "Leila", "text": "Exactly. Fingers crossed." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the conversation mainly about?", "options": ["A teacher who has been unfair to Leila's team", "Leila's plan to leave the school", "Leila's team and their robot at the science fair", "A new workshop at the school"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What went wrong during the demonstration?", "options": ["The sorting arm broke.", "The judges arrived late.", "The robot sorted the wrong colours.", "The battery stopped working."], "answer": 3 },
+        { "type": "mcq", "tag": "detail", "prompt": "Why couldn't the team use a spare battery?", "options": ["It was too expensive.", "Marco had left it at home.", "It was already used up.", "They didn't know where it was."], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "Leila thinks that Marco's design of the sorting arm was not important.", "answer": "false", "explanation": "She says that without it, they wouldn't have reached the final." },
+        { "type": "mcq", "tag": "detail", "prompt": "What did one of the judges say?", "options": ["The robot had potential for factories.", "The robot was too slow.", "The team should build a smaller robot.", "The team should enter a different competition."], "answer": 0 },
+        { "type": "tfng", "tag": "detail", "prompt": "The team will meet at the school on Thursday.", "answer": "not_given", "explanation": "Leila says they are meeting on Thursday, but she doesn't say where." },
+        { "type": "gap", "tag": "detail", "prompt": "Leila wishes her school had a bigger ___.", "answers": ["workshop"] }
+      ],
+      "expressions": [
+        { "phrase": "That's the thing.", "meaning": "used to introduce the real problem or the surprising fact", "mn": "Асуудал нь яг тэр байгаа юм." },
+        { "phrase": "to be fair", "meaning": "used to say something that makes your opinion more balanced", "mn": "Шударга ярихад" },
+        { "phrase": "a bit of a genius", "meaning": "very good at something (informal)", "mn": "нэг төрлийн суутан" },
+        { "phrase": "Fingers crossed.", "meaning": "I hope that it will go well", "mn": "Бүх зүйл сайхан болох болтугай." }
+      ]
+    },
+    "writing": {
+      "id": "t-friend-email",
+      "type": "email_informal",
+      "prompt": "Your English-speaking friend Chris is deciding which subject to study at university and has asked for your advice. Write an email to Chris (110–150 words). Say what you wish you had known when you chose your own course or job, say what you would have done differently if you had known, and give Chris some advice.",
+      "promptMn": "Англи хэлтэй найз Крис их сургуульд ямар мэргэжил сонгохоо шийдэж байгаад танаас зөвлөгөө хүссэн. Крист имэйл бичээрэй (110–150 үг). Өөрийн мэргэжил, ажлаа сонгохдоо юу мэдсэн бол гэж хүсдэг, хэрэв мэдсэн бол юуг өөрөөр хийх байсан, мөн Крист ямар зөвлөгөө өгөхөө бичнэ үү.",
+      "register": "informal",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": ["Open in a friendly way", "Say what you wish you knew (wish + past simple) or had known", "Say what you would have done differently (third conditional)", "Give two pieces of advice", "Close warmly"],
+      "phrases": ["Thanks for your email!", "I wish I had known…", "If I'd known…, I would have…", "I wish I could go back and…", "My advice would be to…", "Let me know what you decide."],
+      "targetWords": ["research", "potential", "benefit", "improve", "practical"],
+      "sample": "Hi Chris,\n\nThanks for your email, and congratulations on getting into so many universities!\n\nHonestly, I wish I'd done more research before I chose my course. I picked economics because my parents liked it, and I didn't really know what the job would be like. If I'd talked to people who worked in the field, I would have chosen something more practical, like engineering. I wish I could go back and talk to my eighteen-year-old self!\n\nMy advice would be to speak to at least two people who do the job that you are interested in. Also, think about the long-term benefits, not just the first year. And remember that you can always improve your skills later.\n\nLet me know what you decide, and good luck!\n\nBest wishes,\nBataa"
+    },
+    "speaking": {
+      "id": "t-research-debate",
+      "type": "debate",
+      "prompt": "Some people say that governments should spend less money on scientific research and more on schools, hospitals and roads. Others say that research is the best investment a country can make. What is your opinion? Give reasons and at least one example, and say what you think the other side would answer.",
+      "promptMn": "Зарим хүн засгийн газар шинжлэх ухааны судалгаанд бага, харин сургууль, эмнэлэг, замд илүү их мөнгө зарцуулах ёстой гэж үздэг. Бусад нь судалгаа бол улсын хийж чадах хамгийн сайн хөрөнгө оруулалт гэдэг. Таны байр суурь юу вэ? Шалтгаан, ядаж нэг жишээ хэлж, эсрэг талынхан юу гэж хариулахыг тань хэлнэ үү.",
+      "points": ["State your opinion clearly", "Give two reasons", "Give an example of research that helped people", "Mention what the other side might say, and answer it", "Finish with a short conclusion"],
+      "phrases": ["In my opinion, …", "The main reason is that…", "A good example is…", "Some people argue that…, but…", "If there hadn't been research into…, we wouldn't have…", "That's why I believe that…"],
+      "targetWords": ["research", "breakthrough", "benefit", "tackle", "investigate"],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "In my opinion, governments should keep spending money on research, and I have two main reasons. The first reason is that research often leads to breakthroughs that nobody could have predicted. A good example is penicillin. If nobody had been interested in studying bacteria, we wouldn't have discovered antibiotics, and millions of people would have died from simple infections. The second reason is that research helps us to tackle problems like climate change, which schools and roads cannot solve. Of course, some people argue that a poor country cannot afford expensive laboratories, and I understand that. Children need good schools, and sick people need hospitals. But money spent on research is also an investment: it can create new industries and new jobs. I wish governments explained this better. That's why I believe that a balance is needed, but research shouldn't be the first thing that is cut."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "If I ___ the instructions carefully, I wouldn't have broken the equipment.", "options": ["read", "would read", "have read", "had read"], "answer": 3 },
+      { "type": "mcq", "skill": "grammar", "prompt": "She ___ the prize if her experiment hadn't failed.", "options": ["would win", "had won", "will win", "would have won"], "answer": 3 },
+      { "type": "gap", "skill": "grammar", "prompt": "If the laboratory ___ (not close), the team would have finished the project.", "answers": ["had not closed", "hadn't closed"], "explanation": "If-clause in an unreal past: past perfect → hadn't closed." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "If I would have known about the deadline, I would have sent the form earlier.", "answers": ["If I had known about the deadline, I would have sent the form earlier.", "If I'd known about the deadline, I'd have sent the form earlier.", "If I had known about the deadline, I would've sent the form earlier.", "If I'd known about the deadline, I would've sent the form earlier."], "explanation": "No 'would' in the if-clause: If I had known…" },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite as one sentence with 'if'. Begin: If I…", "sentence": "I didn't take a coat, so I got wet.", "answers": ["If I had taken a coat, I wouldn't have got wet.", "If I'd taken a coat, I wouldn't have got wet.", "If I had taken a coat, I would not have got wet.", "If I had taken a coat, I wouldn't have gotten wet.", "If I'd taken a coat, I wouldn't have gotten wet.", "If I had taken a coat, I would not have gotten wet."], "explanation": "Unreal past: if + past perfect, would have + past participle." },
+      { "type": "mcq", "skill": "grammar", "prompt": "It's very noisy here. I wish the neighbours ___ so loud.", "options": ["aren't", "won't be", "weren't", "didn't be"], "answer": 2 },
+      { "type": "gap", "skill": "grammar", "prompt": "I'm always short of time. I wish I ___ more time to study.", "answers": ["had"], "options": ["had", "have", "would have"], "explanation": "wish + past simple: had." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: I…", "sentence": "It's a pity that I can't play the violin.", "keyword": "wish", "answers": ["I wish I could play the violin."], "explanation": "wish + could for an ability that you don't have." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Our professor's new article has just been ___ in an international journal.", "options": ["measured", "tackled", "published", "invented"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "This radio is small and light, so it's very ___ — you can carry it anywhere.", "answers": ["portable"], "options": ["ethical", "portable", "obsolete", "durable"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["make", "a breakthrough"], ["apply for", "a patent"], ["tackle", "a problem"], ["carry out", "research"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Please ___ the temperature of the water every hour and write down the numbers. (verb, begins with m)", "answers": ["measure"] }
+    ]
+  }
+}

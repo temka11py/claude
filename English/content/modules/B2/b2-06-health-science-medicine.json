@@ -1,0 +1,1754 @@
+{
+  "id": "b2-06",
+  "level": "B2",
+  "order": 6,
+  "title": "Health, Science & Medicine",
+  "topic": "Medicine",
+  "description": "Discuss medical science and healthcare and speculate about the past: use modals of deduction (must have, can't have, might have) to work out what happened, and should have / shouldn't have to criticise, regret and advise.",
+  "descriptionMn": "Анагаах ухаан, эрүүл мэндийн тогтолцооны талаар ярилцаж, өнгөрсөн үйл явдлын тухай таамаглал дэвшүүлэх: must have, can't have, might have зэрэг модал үгээр юу болсныг дүгнэж, should have / shouldn't have-ээр шүүмжлэх, харамсах, зөвлөх.",
+  "objectives": [
+    { "text": "Speculate about past events with must have, can't have, could have, may have and might have, choosing the modal that matches how certain you are", "skills": ["grammar", "speaking"] },
+    { "text": "Use should have / shouldn't have to criticise past actions, express regret and say what would have been the right thing to do", "skills": ["grammar", "writing", "speaking"] },
+    { "text": "Use B2 vocabulary for medical research (hypothesis, clinical trial, placebo, correlation, replicate)", "skills": ["vocabulary", "reading"] },
+    { "text": "Talk about illness, treatment and healthcare systems accurately (diagnosis, chronic, referral, preventive, screening)", "skills": ["vocabulary", "speaking"] },
+    { "text": "Follow a long article about how medicines are tested and a radio interview about healthcare, and put the stress correctly in medical words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Discuss the challenges facing healthcare and write a formal letter of complaint to a hospital", "skills": ["speaking", "writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Modals of deduction in the past: must have, can't / couldn't have, may / might / could have + past participle (also continuous and passive)",
+      "should have / shouldn't have / ought to have + past participle for criticism, regret and past advice"
+    ],
+    "vocabulary": [
+      "medical research and clinical trials",
+      "illness, infection and treatment",
+      "healthcare systems and public health",
+      "complaints and patient rights"
+    ],
+    "reading": "A long article about how researchers find out whether a medicine really works",
+    "listening": "A radio interview with a doctor about the pressures on healthcare systems and the value of prevention",
+    "speaking": "Speculate about a medical mystery; discuss the challenges facing healthcare in your country",
+    "writing": "A formal letter of complaint to a hospital about a missed diagnosis and poor communication",
+    "pronunciation": "Word stress in medical and scientific words (-ology, -ic / -ical, -ion, -osis)"
+  },
+  "grammar": [
+    {
+      "id": "past-modals-deduction",
+      "title": "Modals of deduction in the past",
+      "level": "B2",
+      "summary": "We use must have, can't have, could have, may have and might have + past participle to say how sure we are about something that happened in the past, when we did not see it ourselves and we are working it out from clues. Must have means 'I am almost sure it happened'; can't have / couldn't have means 'I am almost sure it did not happen'; may / might / could have means 'it is possible'.",
+      "summaryMn": "Өнгөрсөн үед болсон зүйлийг өөрийн нүдээр хараагүй, харин сэжүүрээс дүгнэж байгаа үедээ must have, can't have, could have, may have, might have + үйл үгийн 3-р хэлбэрийг хэрэглэнэ. Must have — 'тэгсэн байх нь гарцаагүй'; can't have / couldn't have — 'тэгээгүй нь гарцаагүй'; may / might / could have — 'тэгсэн байж магадгүй'. Монголоор үүнийг '-сан байх', '-сан байж магадгүй', '-аагүй байх' гэх мэтээр илэрхийлдэг.",
+      "structure": [
+        "must have + past participle = almost certain it happened → The mould must have drifted in through the window. (I'm 95% sure.)",
+        "can't have / couldn't have + past participle = almost certain it did NOT happen → She can't have taken the pills: the box is still full.",
+        "may have / might have / could have + past participle = possible (about 50%) → The infection might have come from the water.",
+        "may not have / might not have + past participle = possibly did not happen → He may not have read the label. (Do not use 'could not have' for this: it means 'impossible'.)",
+        "Continuous: must have been + -ing → She must have been sleeping badly for months. (a longer activity in the past)",
+        "Passive: must have been + past participle → The samples can't have been stored properly.",
+        "Never use 'mustn't have' for a negative deduction: use can't have or couldn't have. And after the modal always use have + past participle: not 'must had', not 'must forgot'."
+      ],
+      "usage": [
+        {
+          "use": "Being almost sure about a past event because of clear evidence",
+          "example": "The patient's temperature was normal this morning, so the fever must have gone down during the night.",
+          "useMn": "Тодорхой нотолгоонд тулж өнгөрсөн явдлын талаар бараг итгэлтэй байх"
+        },
+        { "use": "Saying that something was almost impossible", "example": "He can't have caught the infection at school: it was closed all week.", "useMn": "Ямар нэг зүйл бараг боломжгүй байсныг хэлэх" },
+        { "use": "Suggesting possible explanations when you are not sure", "example": "The test results might have been mixed up, or the machine could have broken.", "useMn": "Итгэлгүй үедээ боломжит тайлбар дэвшүүлэх" },
+        { "use": "Working out causes in science, medicine, detective work and everyday life", "example": "Doctors realised that the illness must have been spread by something people shared.", "useMn": "Шинжлэх ухаан, анагаах ухаан, өдөр тутмын амьдралд шалтгааныг дүгнэх" }
+      ],
+      "examples": [
+        { "en": "Fleming's dish must have been contaminated while he was away.", "note": "must have + past participle: a strong conclusion from the evidence." },
+        { "en": "She can't have heard the alarm: she was wearing headphones.", "note": "can't have: almost certain that it did not happen." },
+        { "en": "The first patients might have recovered without any treatment at all.", "note": "might have: a real possibility, but we can't be sure." },
+        { "en": "He must have been feeling ill for days before he called the doctor.", "note": "must have been + -ing: a continuing situation in the past." },
+        { "en": "The vaccine couldn't have been tested on enough people in such a short time.", "note": "Passive deduction: couldn't have been + past participle." }
+      ],
+      "contrast": {
+        "with": "deduction about the past vs the present, and vs obligation",
+        "pairs": [
+          {
+            "a": "He must be tired. (now)",
+            "b": "He must have been tired. (then)",
+            "why": "Must be / can't be + adjective is a deduction about the present. For the past, add have + past participle (must have been).",
+            "whyMn": "Must be / can't be — одоогийн тухай дүгнэлт. Өнгөрсөн үеийн тухайд have + 3-р хэлбэр нэмнэ (must have been)."
+          },
+          {
+            "a": "She must have left early. (= I'm sure she did)",
+            "b": "She had to leave early. (= she was obliged to)",
+            "why": "Must have + past participle is a deduction. For past obligation, 'must' does not exist, so we say had to.",
+            "whyMn": "Must have + 3-р хэлбэр нь дүгнэлт. Өнгөрсөн үеийн үүрэг, албадлагыг had to-гоор илэрхийлнэ."
+          },
+          {
+            "a": "The drug could have caused the problem. (= it's possible)",
+            "b": "The drug could have saved her. (= it was possible, but it didn't happen)",
+            "why": "Could have has two meanings. In deduction it means 'possibly happened'. In the second sentence it means a missed chance. The context tells you which one.",
+            "whyMn": "Could have-ийн хоёр утга бий: дүгнэлтэд 'магадгүй болсон', хоёр дахь өгүүлбэрт 'боломж байсан ч болоогүй'. Утгыг холбоос өгүүлбэрээс нь ялгана."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "She must had forgotten the medicine.",
+          "right": "She must have forgotten the medicine.",
+          "why": "After a modal verb we use the bare 'have', never 'had', then the past participle.",
+          "whyMn": "Модал үгийн дараа 'have' (had биш) + 3-р хэлбэр ордог. Монголоор '-сан байх' гэж өнгөрсөн цагийг нэг л дагавраар илэрхийлдэг тул модал үгийг өнгөрсөн цагт хувиргах гэж оролддог."
+        },
+        {
+          "wrong": "He mustn't have known about the risks.",
+          "right": "He can't have known about the risks.",
+          "why": "The negative of 'must have' (a deduction) is can't have or couldn't have. 'Mustn't' is used for prohibition (You mustn't smoke here).",
+          "whyMn": "Must have-ийн сөрөг хэлбэр нь can't have / couldn't have. Mustn't нь хориглолтод хэрэглэгдэнэ."
+        },
+        {
+          "wrong": "The infection may be started in the kitchen.",
+          "right": "The infection may have started in the kitchen.",
+          "why": "To talk about the past after may / might / could, use have + past participle, not 'be' + past participle.",
+          "whyMn": "May / might / could-ийн дараа өнгөрсөн явдлын тухайд have + 3-р хэлбэр хэрэглэнэ, 'be' биш."
+        },
+        {
+          "wrong": "They must have been worry about the results.",
+          "right": "They must have been worried about the results.",
+          "why": "Must have been is followed by an adjective (worried) or an -ing form (worrying). 'Worry' is the base verb.",
+          "whyMn": "Must have been-ийн дараа тэмдэг нэр (worried) эсвэл -ing хэлбэр орно, үйл үгийн анхны хэлбэр биш."
+        },
+        {
+          "wrong": "I'm sure she must have probably missed the train.",
+          "right": "She must have missed the train.",
+          "why": "Must have already means 'I'm almost sure'. Adding words such as 'sure' and 'probably' is repetition. Use 'probably' with will or with simple past: She probably missed the train.",
+          "whyMn": "Must have өөрөө 'бараг итгэлтэй' гэсэн утгатай тул sure, probably зэргийг давхар нэмэх шаардлагагүй."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The pharmacy is closed and all the lights are off. The pharmacist ___ home.", "options": ["can't have gone", "must have gone", "should go", "must go"], "answer": 1, "explanation": "Strong conclusion from clear evidence: must have gone." },
+        {
+          "type": "mcq",
+          "prompt": "She was at the clinic all day yesterday, so she ___ the conference in Paris.",
+          "options": ["must have attended", "might attend", "can't have attended", "should have attended"],
+          "answer": 2,
+          "explanation": "She was somewhere else, so it was almost impossible: can't have attended."
+        },
+        {
+          "type": "mcq",
+          "prompt": "I'm not sure why the experiment failed. The samples ___ been contaminated, but I can't be certain.",
+          "options": ["must have", "can't have", "should have", "might have"],
+          "answer": 3,
+          "explanation": "'But I can't be certain' shows it is only a possibility: might have."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "He must have forgotten the dose.",
+            "He must have forgot the dose.",
+            "He must had forgotten the dose.",
+            "He must forgotten the dose."
+          ],
+          "answer": 0,
+          "explanation": "must have + past participle (forgotten)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means that the speaker is almost sure that he did NOT take the pills?",
+          "options": [
+            "He may not have taken the pills.",
+            "He can't have taken the pills.",
+            "He might not have taken the pills.",
+            "He could have taken the pills."
+          ],
+          "answer": 1,
+          "explanation": "Can't have = almost certain it did not happen. May not have / might not have = possibly did not."
+        },
+        { "type": "gap", "prompt": "Look at his tan. He ___ been on holiday somewhere sunny: there's no other explanation.", "answers": ["must have"], "options": ["must have", "can't have", "shouldn't have"], "explanation": "No other explanation = almost certain: must have." }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The streets were wet this morning. It ___ rained during the night.",
+          "answers": ["must have", "may have", "might have", "could have"],
+          "explanation": "Evidence (wet streets) points to rain: must have is the best fit, but may / might / could have are also possible."
+        },
+        { "type": "gap", "prompt": "I saw her at the party at nine, so she ___ been at the hospital then.", "answers": ["can't have", "couldn't have"], "explanation": "She was at the party, so it was impossible: can't / couldn't have." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She must had left her medicine at home.", "answers": ["She must have left her medicine at home."], "explanation": "must have + past participle." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The first patients may be recovered without any treatment.",
+          "answers": [
+            "The first patients may have recovered without any treatment.",
+            "The first patients might have recovered without any treatment."
+          ],
+          "explanation": "Past possibility: may / might + have + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "I'm sure that the laboratory made a mistake.",
+          "keyword": "must",
+          "answers": ["The laboratory must have made a mistake.", "The lab must have made a mistake."],
+          "explanation": "I'm sure = must have + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It is impossible that she saw the doctor on Monday.",
+          "keyword": "can't",
+          "answers": ["She can't have seen the doctor on Monday.", "She cannot have seen the doctor on Monday."],
+          "explanation": "Impossible = can't have + past participle."
+        },
+        { "type": "words", "prompt": "Put the words in the correct order.", "answer": "The infection must have spread very quickly.", "distractors": ["had", "can't"], "explanation": "must have + past participle." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "should-have-regret",
+      "title": "should have / shouldn't have: criticism, regret and advice about the past",
+      "level": "B2",
+      "summary": "Should have + past participle talks about something that was the right thing to do but did not happen: You should have called a doctor. Shouldn't have + past participle talks about something that happened but was a mistake: I shouldn't have eaten so much. We use both to criticise other people, to express regret about our own actions, and to give advice that comes too late. Ought to have has the same meaning.",
+      "summaryMn": "Should have + 3-р хэлбэр нь хийх ёстой байсан ч хийгээгүй зүйлийг илэрхийлнэ: You should have called a doctor. Shouldn't have + 3-р хэлбэр нь хийсэн ч хийх ёсгүй байсан зүйлийг илэрхийлнэ: I shouldn't have eaten so much. Бусдыг шүүмжлэх, өөрийн үйлдэлдээ харамсах, хожимдсон зөвлөгөө өгөхөд хэрэглэнэ. Ought to have-ийн утга мөн адил. Монголоор '-х ёстой байсан', '-ах ёсгүй байсан' гэж орчуулагдана.",
+      "structure": [
+        "should have + past participle = it was the right thing to do, but it didn't happen → You should have rested. (You didn't.)",
+        "shouldn't have + past participle = it happened, but it was wrong → I shouldn't have gone to work with a fever. (I did.)",
+        "ought to have + past participle = should have (a little more formal) → The hospital ought to have warned her about the side effects. (For the negative, use shouldn't have.)",
+        "Continuous: should have been + -ing → I should have been resting, not working.",
+        "Passive: should have been + past participle / shouldn't have been + past participle → The patient should have been told about the risks.",
+        "Questions: Should I have called an ambulance? · Should they have waited? Short answers: Yes, you should (have). / No, you shouldn't (have).",
+        "In speech: should have = /ˈʃʊdəv/ ('should've'). Write 'should have' or 'should've', never 'should of'."
+      ],
+      "usage": [
+        { "use": "Regret about your own past actions", "example": "I should have gone to the doctor much earlier. I left it too long.", "useMn": "Өөрийн өнгөрсөн үйлдэлдээ харамсах" },
+        { "use": "Criticising what someone else did or didn't do", "example": "The nurse shouldn't have given him the wrong medicine.", "useMn": "Бусдын хийсэн, хийгээгүй зүйлийг шүүмжлэх" },
+        { "use": "Advice that comes too late (or hindsight)", "example": "You should have asked for a second opinion before the operation.", "useMn": "Хожимдсон зөвлөгөө" },
+        { "use": "Formal complaints about services", "example": "I should have been informed of the delay, and the results should have been sent to me within a week.", "useMn": "Үйлчилгээний талаарх албан ёсны гомдолд" }
+      ],
+      "examples": [
+        { "en": "We should have checked the dose before giving the injection.", "note": "should have + past participle: the right action was missed." },
+        { "en": "He shouldn't have stopped taking the tablets without asking his doctor.", "note": "shouldn't have: he did it, and it was a mistake." },
+        { "en": "The patients ought to have been told about the delay.", "note": "ought to have been + past participle (passive)." },
+        { "en": "I should have been revising, not watching television.", "note": "should have been + -ing: what you were not doing." },
+        { "en": "Should we have called the doctor earlier? — Yes, I think we should have.", "note": "Question and short answer." }
+      ],
+      "contrast": {
+        "with": "should have vs could have, and shouldn't have vs didn't have to / needn't have",
+        "pairs": [
+          {
+            "a": "You should have rested.",
+            "b": "You could have rested.",
+            "why": "Should have means resting was the right choice, so there is criticism. Could have only says that resting was possible, with no criticism.",
+            "whyMn": "Should have — амрах нь зөв сонголт байсан, тиймээс шүүмжлэл агуулна. Could have — зөвхөн боломжтой байсныг хэлнэ."
+          },
+          {
+            "a": "I shouldn't have gone.",
+            "b": "I didn't have to go.",
+            "why": "Shouldn't have gone = going was a mistake. Didn't have to go = going was not necessary (it may have been fine).",
+            "whyMn": "Shouldn't have gone — явсан нь алдаа. Didn't have to go — явах шаардлагагүй байсан (явсан нь буруу гэсэн үг биш)."
+          },
+          {
+            "a": "You should have called.",
+            "b": "You must have called.",
+            "why": "Should have is about what was right to do (but you didn't). Must have is a deduction: 'I'm sure you called'. Mongolian learners sometimes mix them up.",
+            "whyMn": "Should have — хийх ёстой байсан (гэвч хийгээгүй). Must have — 'чи залгасан байх' гэсэн дүгнэлт."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I should of called the doctor earlier.",
+          "right": "I should have called the doctor earlier.",
+          "why": "'Should've' sounds like 'should of', but the correct written form is should have.",
+          "whyMn": "'Should've' нь 'should of' шиг сонсогддог ч зөв бичгийн хэлбэр нь should have."
+        },
+        { "wrong": "I should have went to the dentist.", "right": "I should have gone to the dentist.", "why": "After have we use the past participle (gone), not the past simple (went).", "whyMn": "Have-ийн дараа 3-р хэлбэр (gone) орно, 2-р хэлбэр (went) биш." },
+        {
+          "wrong": "You should told me about the problem.",
+          "right": "You should have told me about the problem.",
+          "why": "Don't forget 'have'. Should + base verb is for advice about now; should have + past participle is for the past.",
+          "whyMn": "'have'-ийг орхиж болохгүй. Should + анхны хэлбэр одоогийн зөвлөгөө, should have + 3-р хэлбэр өнгөрсөн үеийнх."
+        },
+        {
+          "wrong": "I must have called a doctor, but I didn't.",
+          "right": "I should have called a doctor, but I didn't.",
+          "why": "Must have is a deduction about what probably happened. For a missed duty or regret, use should have.",
+          "whyMn": "Must have нь болсон байх гэсэн таамаг; харамсал, хийгээгүй үүргийг should have-ээр илэрхийлнэ."
+        },
+        {
+          "wrong": "They shouldn't have to give him that medicine. (regret)",
+          "right": "They shouldn't have given him that medicine.",
+          "why": "'shouldn't have to + verb' means 'it is not necessary for them to…' (present or future). For a past mistake, use shouldn't have + past participle.",
+          "whyMn": "'shouldn't have to + үйл үг' нь 'тэдэнд ... хийх шаардлагагүй' гэсэн утгатай. Өнгөрсөн алдааг shouldn't have + 3-р хэлбэрээр илэрхийлнэ."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The doctor told me to rest, but I went to work. I ___ gone to work.", "options": ["can't have", "should have", "must have", "shouldn't have"], "answer": 3, "explanation": "I did it, and it was a mistake: shouldn't have gone." },
+        {
+          "type": "mcq",
+          "prompt": "My uncle ignored the warning signs for months. He ___ a doctor much earlier.",
+          "options": ["should have seen", "should see", "shouldn't have seen", "must have seen"],
+          "answer": 0,
+          "explanation": "Seeing a doctor was the right thing to do, but he didn't: should have seen."
+        },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["I should of called earlier.", "I should have called earlier.", "I should have call earlier.", "I should had called earlier."], "answer": 1, "explanation": "should have + past participle." },
+        {
+          "type": "mcq",
+          "prompt": "I'm sorry I'm late. I ___ the earlier train, but I overslept.",
+          "options": ["should take", "shouldn't have taken", "should have taken", "must have taken"],
+          "answer": 2,
+          "explanation": "Taking the earlier train was the right thing, but it didn't happen."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The hospital sent the results to the wrong address, and now the patient is angry. The hospital ___ the results to that address.",
+          "options": ["mustn't have sent", "should have sent", "can't have sent", "shouldn't have sent"],
+          "answer": 3,
+          "explanation": "They sent them, and it was a mistake: shouldn't have sent."
+        },
+        { "type": "gap", "prompt": "You look exhausted! You ___ stayed up so late.", "answers": ["shouldn't have", "should not have"], "options": ["shouldn't have", "should have", "must have"], "explanation": "You stayed up late, and it was a mistake." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "She felt dizzy after skipping breakfast. She ___ eaten something before the exam.", "answers": ["should have", "ought to have"], "explanation": "Eating was the right thing to do, but she didn't." },
+        { "type": "gap", "prompt": "He drove home after taking strong painkillers. He ___ driven.", "answers": ["shouldn't have", "should not have"], "explanation": "He drove, and it was a dangerous mistake." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "You should of asked for a second opinion.", "answers": ["You should have asked for a second opinion.", "You should've asked for a second opinion."], "explanation": "should have, never should of." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I should have went to the dentist earlier.", "answers": ["I should have gone to the dentist earlier.", "I should've gone to the dentist earlier."], "explanation": "past participle of go = gone." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It was wrong of the doctors not to tell the patient about the risks.",
+          "keyword": "should",
+          "answers": ["The doctors should have told the patient about the risks.", "The patient should have been told about the risks."],
+          "explanation": "Criticism of a missed action: should have + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "I regret eating so much cake.",
+          "keyword": "shouldn't",
+          "answers": ["I shouldn't have eaten so much cake."],
+          "explanation": "Regret about something you did: shouldn't have + past participle."
+        }
+      ],
+      "prerequisites": ["past-modals-deduction"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "medical-word-stress",
+      "title": "Word stress in medical and scientific words",
+      "category": "word_stress",
+      "explanation": "Medical and scientific words are long, and the endings tell you where the main stress falls. (1) Words ending in -ology stress the syllable before -ogy: biOLogy, psyCHOLogy, physiOLogy. (2) Words ending in -ic, -ical and -ics stress the syllable just before the ending: antibiOTic /ˌæntibaɪˈɒtɪk/ (the strongest beat is on 'ot'), CLINical, epiDEMic, pharmaCEUtical. (3) Words ending in -ion are stressed on the syllable before the ending: preSCRIPtion, vaccinAtion, inFECtion. (4) Words ending in -osis and -ysis put the stress on the syllable before the ending: diagNOsis, anALysis. A few words, such as hyPOthesis, must be learnt separately. If the stress is wrong, listeners may not recognise the word even when every sound is correct.",
+      "explanationMn": "Анагаах ухаан, шинжлэх ухааны үгс урт бөгөөд төгсгөл нь өргөлт хаана ордгийг заадаг. (1) -ology төгсгөлтэй үгэнд өргөлт -ogy-ийн өмнөх үетэд: biOLogy, psyCHOLogy. (2) -ic, -ical төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: antibiOTic, CLINical, epiDEMic, pharmaCEUtical. (3) -ion төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: preSCRIPtion, vaccinAtion, inFECtion. (4) -osis, -ysis төгсгөлтэй үгэнд мөн төгсгөлийн өмнөх үетэд: diagNOsis, anALysis. hyPOthesis зэрэг цөөн үгийг тусад нь цээжлэх хэрэгтэй. Өргөлт буруу бол авиа бүр зөв байсан ч сонсогч үгийг таньдаггүй.",
+      "items": [
+        { "display": "biOlogy /baɪˈɒlədʒi/", "say": "biology", "tip": "Stress OL, just before -ogy. The last syllable is weak: /dʒi/." },
+        { "display": "antibiOTic /ˌæntibaɪˈɒtɪk/", "say": "antibiotic", "tip": "Five syllables. The strongest beat is on OT, the syllable before -ic; the first syllable has a lighter secondary stress." },
+        { "display": "diagNOsis /ˌdaɪəɡˈnəʊsɪs/", "say": "diagnosis", "tip": "Stress NO, the syllable before -sis. Compare the verb: DIagnose /ˈdaɪəɡnəʊz/." },
+        { "display": "preSCRIPtion /prɪˈskrɪpʃn/", "say": "prescription", "tip": "Stress SCRIP. The first syllable pre- is weak /prɪ/." },
+        { "display": "vaccinAtion /ˌvæksɪˈneɪʃn/", "say": "vaccination", "tip": "Stress NA. Compare the noun vaccine: VAC-cine /ˈvæksiːn/." },
+        { "display": "CLINical /ˈklɪnɪkl/ · epiDEMic /ˌepɪˈdemɪk/", "say": "clinical epidemic", "tip": "Stress the syllable before -ical and before -ic: CLIN and DEM." },
+        { "display": "pharmaCEUtical /ˌfɑːməˈsjuːtɪkl/", "say": "pharmaceutical", "tip": "Stress CEU. The word is long, but only one syllable is really strong." },
+        { "display": "hyPOthesis /haɪˈpɒθəsɪs/", "say": "hypothesis", "tip": "Stress POTH, the second syllable. Learn this one as an exception to the -sis pattern." }
+      ],
+      "shadowing": [
+        {
+          "text": "The doctor made a diagnosis and prescribed an antibiotic.",
+          "stress": "The DOCtor made a diagNOsis and preSCRIBED an antibiOTic.",
+          "tip": "In a list of actions, the stressed syllables of the key words create the rhythm. Say 'a' and 'an' quickly.",
+          "difficult": ["diagnosis", "prescribed", "antibiotic"]
+        },
+        { "text": "A clinical trial tests a hypothesis about a new treatment.", "stress": "A CLINical TRIal tests a hyPOthesis aBOUT a new TREATment.", "tip": "Stress CLIN and POTH. Keep 'a' and 'about' weak.", "difficult": ["clinical", "hypothesis"] },
+        { "text": "Vaccination programmes have stopped many epidemics.", "stress": "VaccinAtion PROgrammes have STOPPED many EPiDEMics.", "tip": "NA in vaccination and DEM in epidemics carry the stress.", "difficult": ["vaccination", "programmes", "epidemics"] }
+      ],
+      "spokenForms": [
+        { "written": "should have", "spoken": "/ˈʃʊdəv/ ('should've')", "note": "In speech 'have' is weak. This is why some learners write 'should of'. In writing use should have or should've." },
+        { "written": "must have", "spoken": "/ˈmʌstəv/ ('must've')", "note": "Used in speech and informal writing: She must've forgotten. In formal writing use must have." },
+        { "written": "might have", "spoken": "/ˈmaɪtəv/ ('might've')", "note": "Also could've /ˈkʊdəv/ and may have. Never write 'might of' or 'could of'." },
+        { "written": "can't have", "spoken": "/ˈkɑːntəv/ ('can't've')", "note": "In fast speech 'can't have' and 'couldn't have' are shortened; in writing use the full form." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-06-l1",
+      "title": "How do we know it works?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for medical research and clinical trials",
+        "Follow a long article about how medicines are tested and identify the writer's attitude",
+        "Ask sensible questions about health news and research claims"
+      ],
+      "warmup": {
+        "intro": "Think of the last time you read a news headline such as 'New pill cures ...' or 'Common food linked to ...'. Did you believe it? What would you need to know before you trusted it?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "A scientist wants to find out whether a new medicine works. What is the most sensible first step?",
+            "options": [
+              "Give it to every patient in the hospital",
+              "Test it on a group of volunteers and compare them with a group who do not receive it",
+              "Ask a famous person if they like it",
+              "Wait for ten years and do nothing"
+            ],
+            "answer": 1,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'How Do We Know a Medicine Works?'. What is it probably about?",
+            "options": ["The price of medicines", "How to become a doctor", "How researchers test treatments", "Why hospitals are crowded"],
+            "answer": 2,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "The title asks how we can be sure that a treatment works, so the article is about testing."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "hypothesis",
+          "pos": "noun",
+          "ipa": "/haɪˈpɒθəsɪs/",
+          "definition": "an idea or explanation that can be tested to find out whether it is true",
+          "mn": "таамаглал (шалгаж батлах боломжтой шинжлэх ухааны санаа)",
+          "examples": ["The team's hypothesis was that the new drug would lower blood pressure.", "If the results do not support the hypothesis, the researchers have to think again."],
+          "collocations": ["test a hypothesis", "form a hypothesis", "support a hypothesis", "a working hypothesis"],
+          "synonyms": ["assumption"],
+          "antonyms": [],
+          "mistake": "The plural is 'hypotheses' /haɪˈpɒθəsiːz/, not 'hypothesises'. Don't confuse it with 'theory': a hypothesis is an idea to test; a theory is an explanation that already has a lot of evidence.",
+          "note": "Stress the second syllable: hyPOthesis.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "clinical trial",
+          "pos": "noun",
+          "ipa": "/ˌklɪnɪkl ˈtraɪəl/",
+          "definition": "a scientific test in which a new treatment is given to people to find out if it is safe and if it works",
+          "mn": "эмнэлзүйн туршилт (шинэ эмчилгээг хүмүүст туршиж аюулгүй, үр дүнтэй эсэхийг шалгах судалгаа)",
+          "examples": ["The drug is now in a clinical trial involving two thousand patients.", "Thousands of volunteers took part in the clinical trial."],
+          "collocations": ["run a clinical trial", "take part in a clinical trial", "a large-scale clinical trial", "the results of a clinical trial"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'clinical', not 'clinic trial'. 'Clinical' belongs to the treatment of real patients.",
+          "note": "Before a new medicine is approved, it usually goes through several stages (phases) of clinical trials.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "placebo",
+          "pos": "noun",
+          "ipa": "/pləˈsiːbəʊ/",
+          "definition": "a harmless pill or treatment with no active medicine in it, used in a trial so that its effect can be compared with the real treatment",
+          "mn": "плацебо (идэвхтэй бодисгүй хуурамч эм, жинхэнэ эмтэй харьцуулахад хэрэглэнэ)",
+          "examples": ["Half of the patients received the real drug and half received a placebo.", "Some people feel better after taking a placebo because they expect to."],
+          "collocations": ["take a placebo", "the placebo effect", "a placebo group", "a placebo-controlled trial"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Pronounce the c as /s/ and stress the second syllable: plaCEbo /pləˈsiːbəʊ/, not /ˈplækəbəʊ/.",
+          "note": "The 'placebo effect' means that people may feel better simply because they expect to.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "control group",
+          "pos": "noun",
+          "ipa": "/kənˈtrəʊl ɡruːp/",
+          "definition": "the group in an experiment that does not receive the treatment being tested, so that it can be used for comparison",
+          "mn": "хяналтын бүлэг (шинэ эмчилгээ аваагүй, харьцуулахад ашигладаг бүлэг)",
+          "examples": ["The control group took ordinary sugar pills.", "Without a control group, we can't know whether the patients would have recovered anyway."],
+          "collocations": ["the control group", "compared with the control group", "the treatment group and the control group", "assigned to the control group"],
+          "synonyms": [],
+          "antonyms": ["treatment group"],
+          "mistake": "Don't say 'controlling group'. Here 'control' is a noun used like an adjective, and it has no -ing.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "randomised",
+          "pos": "adjective",
+          "ipa": "/ˈrændəmaɪzd/",
+          "definition": "chosen or divided by chance, not by a person's decision",
+          "mn": "санамсаргүй сонгосон, санамсаргүй хуваарилсан",
+          "examples": ["It was a randomised trial, so nobody chose which patients received the new treatment.", "The volunteers were randomised into two groups by a computer."],
+          "collocations": ["a randomised controlled trial", "randomised into two groups", "a randomised study", "randomised to receive the drug"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't mix up 'random' (no pattern) with 'randomised' (made random on purpose, by a method). The noun is 'randomisation'.",
+          "note": "British spelling -ised; American spelling is 'randomized'. In medical papers you will often see the abbreviation RCT (randomised controlled trial).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "participant",
+          "pos": "noun",
+          "ipa": "/pɑːˈtɪsɪpənt/",
+          "definition": "a person who takes part in a study, an event or an activity",
+          "mn": "оролцогч (судалгаа, арга хэмжээнд оролцогч хүн)",
+          "examples": ["Every participant signed a form to show that they understood the risks.", "The study had three hundred participants aged between forty and sixty-five."],
+          "collocations": ["study participants", "recruit participants", "an active participant", "a participant in the trial"],
+          "synonyms": ["volunteer"],
+          "antonyms": ["observer"],
+          "mistake": "The verb is 'participate in', not 'participate to': 'He participated in the trial.'",
+          "note": "In research reports, 'participants' is the usual word for the people who take part.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "outcome",
+          "pos": "noun",
+          "ipa": "/ˈaʊtkʌm/",
+          "definition": "the final result of a process, an action or a treatment",
+          "mn": "эцсийн үр дүн, үр дагавар",
+          "examples": ["Doctors measured the outcome by counting how many patients were still healthy after five years.", "A good outcome often depends on early diagnosis."],
+          "collocations": ["a positive outcome", "the likely outcome", "the final outcome", "patient outcomes"],
+          "synonyms": ["result", "consequence"],
+          "antonyms": [],
+          "mistake": "Don't use 'outcome' for a single test number. 'Results' are the data you get; the 'outcome' is what finally happens, for example whether the patient recovers.",
+          "note": "In healthcare, 'patient outcomes' means how well patients do after treatment.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "correlation",
+          "pos": "noun",
+          "ipa": "/ˌkɒrəˈleɪʃn/",
+          "definition": "a connection between two things that change together; it does not prove that one causes the other",
+          "mn": "хамаарал, уялдаа холбоо (хоёр зүйл хамт өөрчлөгдөх)",
+          "examples": ["Researchers found a strong correlation between sleep and exam results.", "A correlation does not mean that one thing causes the other."],
+          "collocations": ["a strong correlation", "a positive / negative correlation", "a correlation between A and B", "show a correlation"],
+          "synonyms": ["link", "connection"],
+          "antonyms": [],
+          "mistake": "Correlation is not the same as cause. Don't write 'the correlation of the illness is smoking' to mean 'the cause'; use 'cause'.",
+          "note": "Stress the third syllable: correLAtion. The verb is 'correlate'.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "conclusive",
+          "pos": "adjective",
+          "ipa": "/kənˈkluːsɪv/",
+          "definition": "proving something completely, so that there is no doubt",
+          "mn": "эргэлзээгүй нотлох, эцэслэн баталсан, шийдвэрлэх",
+          "examples": ["The evidence is promising, but it is not yet conclusive.", "No single study can give conclusive proof."],
+          "collocations": ["conclusive evidence", "conclusive proof", "far from conclusive", "not conclusive"],
+          "synonyms": ["decisive"],
+          "antonyms": ["inconclusive"],
+          "mistake": "Don't confuse 'conclusive' (proves something) with 'conclusion' (the final idea). The opposite is 'inconclusive', not 'unconclusive'.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "peer-reviewed",
+          "pos": "adjective",
+          "ipa": "/ˌpɪə rɪˈvjuːd/",
+          "definition": "checked by other independent experts in the same field before being published",
+          "mn": "хамт олны шүүмжлэлт хяналтад хамрагдсан (бусад мэргэжилтэн шалгасан)",
+          "examples": ["The study was published in a peer-reviewed journal.", "Be careful with health claims that have not been peer-reviewed."],
+          "collocations": ["a peer-reviewed journal", "peer-reviewed research", "a peer-reviewed paper", "peer review (noun)"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use a hyphen before a noun: 'a peer-reviewed article'. The noun is two words: 'peer review'.",
+          "note": "Peer review is a quality check, not a guarantee that a study is correct.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "replicate",
+          "pos": "verb",
+          "ipa": "/ˈreplɪkeɪt/",
+          "definition": "to repeat a study or experiment and get the same result",
+          "mn": "давтан хийж ижил үр дүнд хүрэх, давтан шалгах",
+          "examples": ["Other teams have been unable to replicate the original results.", "It is important to replicate a surprising finding before accepting it."],
+          "collocations": ["replicate a study", "replicate the results", "fail to replicate", "successfully replicated"],
+          "synonyms": ["repeat", "reproduce"],
+          "antonyms": [],
+          "mistake": "Stress the first syllable: REPlicate /ˈreplɪkeɪt/. The noun is 'replication' (stress on CA).",
+          "note": "It is also used for copying something exactly, but in science it means repeating a test to check it.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pioneering",
+          "pos": "adjective",
+          "ipa": "/ˌpaɪəˈnɪərɪŋ/",
+          "definition": "being the first to use or develop new ideas or methods",
+          "mn": "анхдагч, шинэ замыг нээсэн",
+          "examples": ["James Lind did pioneering work on scurvy in the eighteenth century.", "She is famous for her pioneering research on childhood vaccines."],
+          "collocations": ["pioneering work", "pioneering research", "a pioneering doctor", "pioneering surgery"],
+          "synonyms": ["groundbreaking", "innovative"],
+          "antonyms": [],
+          "mistake": "The noun is 'pioneer': 'She was a pioneer of modern nursing.' Use 'pioneering' before a noun: 'pioneering work', not 'pioneer work'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-how-medicines-tested",
+        "title": "How Do We Know a Medicine Works?",
+        "genre": "article",
+        "text": [
+          "Every week the newspapers announce a miracle: a pill that cures tiredness, a food that prevents cancer, a discovery that 'changes everything'. Before we believe any of it, it is worth asking a simple question: how do researchers actually know that a treatment works? The answer is a method that took hundreds of years to develop.",
+          "One of the first experiments of this kind was carried out in 1747 by James Lind, a Scottish naval surgeon. Sailors on long voyages often suffered from scurvy, a terrible illness that we now know is caused by a lack of vitamin C. Lind chose twelve sick sailors, divided them into six pairs and gave each pair a different remedy. The two men who were given oranges and lemons recovered fastest. His study was tiny by modern standards, but the idea of comparing groups was pioneering.",
+          "A modern clinical trial begins with a hypothesis: a clear idea that can be tested, for example, 'This new drug lowers blood pressure more than the current one.' The participants are then divided into groups by chance, which is called randomisation, so that the researchers cannot, even by accident, put the healthiest patients in one group. One group receives the new treatment. The other, the control group, receives the standard treatment or a placebo, a harmless pill that contains no active medicine. This is necessary because people often feel better simply because they expect to. Without a control group, we would never know how many patients would have recovered anyway.",
+          "Size matters too. In 1954, one of the largest trials in history tested Jonas Salk's polio vaccine on well over a million American children, and some of them received an injection that contained no vaccine at all. When the results were announced in 1955, they were clear enough for the vaccine to be approved and then used widely.",
+          "At the end of a trial, researchers compare the outcome in each group: for instance, how many patients had a heart attack, or how much their blood pressure fell. They also have to be careful about correlation. Two things can rise and fall together without one causing the other: ice cream sales and sunburn both go up in summer, but ice cream does not burn anyone's skin. A good trial is designed to show cause, not just a connection.",
+          "Even then, one study is rarely conclusive. Before a study is published in a respected journal, other independent experts check it. This is called peer review, and although it is not perfect, it removes many weak studies. Other teams will then try to replicate the results. If they get the same answer, confidence grows. If they cannot, the original finding may have been a coincidence.",
+          "So the next time a headline says 'Scientists discover...', ask a few questions. How many participants were there? Was there a control group? Was the study peer-reviewed? Has anyone replicated it? Science rarely works by miracle. It works by patient comparison, repeated again and again."
+        ],
+        "glossary": [
+          { "term": "scurvy", "meaning": "an illness caused by not eating enough fresh fruit and vegetables, which makes the gums and skin bleed", "mn": "цинга (С амин дэмийн дутлаас үүсэх өвчин)" },
+          { "term": "naval", "meaning": "connected with a country's navy or with ships", "mn": "тэнгисийн цэргийн, усан онгоцны" },
+          { "term": "polio", "meaning": "a serious infectious disease that can damage the nerves and cause paralysis", "mn": "полиомиелит (нярай, хүүхдийн саажилт)" },
+          { "term": "coincidence", "meaning": "when two things happen together by chance, with no connection", "mn": "санамсаргүй давхцал" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To describe the history of scurvy",
+              "To show that most medicines were discovered by accident",
+              "To argue that clinical trials cost too much",
+              "To explain how researchers test treatments and how to judge new health claims"
+            ],
+            "answer": 3,
+            "explanation": "The article describes how treatments are tested and ends with questions readers can ask about new claims."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "James Lind gave a different remedy to each pair of sailors.", "answer": "true", "explanation": "Paragraph 2: 'divided them into six pairs and gave each pair a different remedy'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Lind's study included more than a hundred sailors.", "answer": "false", "explanation": "He chose twelve sick sailors." },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer says that Salk's vaccine was approved on the same day that the results were announced.",
+            "answer": "not_given",
+            "explanation": "The text says only that the results were clear enough for the vaccine to be approved, not when."
+          },
+          { "type": "short", "tag": "detail", "prompt": "What is the name for the group that receives the standard treatment or a placebo?", "answers": ["the control group", "control group", "a control group"], "explanation": "Paragraph 3." },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Researchers begin a trial with a testable {1}. Patients are put into groups by chance, and one group receives a {2} instead of the real medicine. Finally, other teams try to {3} the results to check them.",
+            "bank": ["hypothesis", "placebo", "replicate", "outcome", "correlation"],
+            "answers": ["hypothesis", "placebo", "replicate"]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does the ice cream example in paragraph 5 show?",
+            "options": [
+              "Two things can change together without one causing the other.",
+              "Ice cream is bad for your skin.",
+              "Summer is the best time to run a trial.",
+              "Sunburn can be cured by eating cold food."
+            ],
+            "answer": 0,
+            "explanation": "Both rise in summer, but one does not cause the other: that is a correlation without a cause."
+          },
+          {
+            "type": "mcq",
+            "tag": "reference",
+            "prompt": "In paragraph 6, what does 'it' refer to in 'although it is not perfect'?",
+            "options": ["the journal", "peer review", "the study", "the trial"],
+            "answer": 1,
+            "explanation": "'This is called peer review, and although it is not perfect...'"
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to news headlines about medical discoveries?",
+            "options": [
+              "They are usually completely accurate.",
+              "They should always be ignored.",
+              "They should be read carefully and questioned.",
+              "They are written by the researchers themselves."
+            ],
+            "answer": 2,
+            "explanation": "The writer ends by suggesting questions to ask whenever we see such a headline."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Half of the patients were given the real drug, and the other half received a ___.", "answers": ["placebo"], "options": ["placebo", "hypothesis", "outcome", "participant"] },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A 'control group' is…",
+          "options": [
+            "the group that does not receive the treatment being tested",
+            "the group that manages the experiment",
+            "the group with the most serious illness",
+            "the group of doctors who check the results"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["hypothesis", "an idea that can be tested"],
+            ["conclusive", "proving something with no doubt"],
+            ["replicate", "repeat a study and check the result"],
+            ["outcome", "the final result"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "The study was published in a ___ journal, so other experts had checked it.", "options": ["randomised", "peer-reviewed", "conclusive", "pioneering"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "There is a strong ___ between hours of sleep and exam marks, but that doesn't prove that one causes the other.", "answers": ["correlation"] },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "According to the article, why do researchers use a placebo?",
+          "options": [
+            "Because it is cheaper than real medicine",
+            "Because it makes the trial shorter",
+            "Because patients may feel better just because they expect to",
+            "Because doctors dislike giving real medicine"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2-06-l2",
+      "title": "A medical mystery",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use must have, can't have and might have to speculate about what happened in the past",
+        "Choose the right modal for how certain you are, and form continuous and passive deductions",
+        "Use 9 words for illness, infection and treatment (diagnosis, chronic, contagious, outbreak)",
+        "Speculate aloud about a medical mystery using evidence"
+      ],
+      "warmup": {
+        "intro": "Imagine that you arrive home and find the window open and your keys on the floor. What happened? Say what you are sure about and what is only possible. Then try the questions below.",
+        "questions": [
+          { "type": "mcq", "prompt": "'She must have missed the bus.' The speaker is…", "options": ["asking if she missed the bus", "ordering her to miss the bus", "sure that she didn't miss the bus", "almost sure that she missed the bus"], "answer": 3, "skill": "grammar" },
+          { "type": "mcq", "prompt": "Which word means a sudden start of a disease in one place?", "options": ["outbreak", "remedy", "dose", "diagnosis"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "diagnosis",
+          "pos": "noun",
+          "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+          "definition": "a doctor's decision about which illness a person has",
+          "mn": "онош, өвчнийг тодорхойлсон эмчийн дүгнэлт",
+          "examples": ["An early diagnosis gave her a much better chance of recovery.", "The doctor was not sure of the diagnosis, so she ordered more tests."],
+          "collocations": ["make a diagnosis", "an early diagnosis", "an accurate diagnosis", "receive a diagnosis"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The verb is 'diagnose' /ˈdaɪəɡnəʊz/ and you are 'diagnosed with' an illness: 'He was diagnosed with diabetes', not 'diagnosed of diabetes'. The plural is 'diagnoses' /ˌdaɪəɡˈnəʊsiːz/.",
+          "note": "Stress the third syllable in the noun: diagNOsis.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "infection",
+          "pos": "noun",
+          "ipa": "/ɪnˈfekʃn/",
+          "definition": "an illness caused by bacteria or viruses getting into the body",
+          "mn": "халдвар, халдварт өвчин",
+          "examples": ["She had a throat infection and could hardly swallow.", "Washing your hands helps to prevent the spread of infection."],
+          "collocations": ["catch an infection", "a bacterial / viral infection", "a chest infection", "fight off an infection"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Not every illness is an infection. A broken leg or diabetes is not caused by germs, so don't call it an 'infection'. The verb is 'infect': 'The wound became infected.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "antibiotic",
+          "pos": "noun",
+          "ipa": "/ˌæntibaɪˈɒtɪk/",
+          "definition": "a medicine that kills bacteria and cures infections; it does not work against viruses",
+          "mn": "антибиотик (нянгийн эсрэг эм)",
+          "examples": ["The doctor prescribed antibiotics for the chest infection.", "Antibiotics don't work on colds, because colds are caused by viruses."],
+          "collocations": ["take antibiotics", "a course of antibiotics", "resistant to antibiotics", "the overuse of antibiotics"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Antibiotics are for bacteria, not for viruses, so they will not cure a cold or flu. Say 'a course of antibiotics' (plural).",
+          "note": "Usually used in the plural. The word can also be an adjective: 'an antibiotic cream'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "vaccine",
+          "pos": "noun",
+          "ipa": "/ˈvæksiːn/",
+          "definition": "a medicine, usually given by injection, that protects you from a disease",
+          "mn": "вакцин",
+          "examples": ["The flu vaccine is updated every year because the virus changes.", "A vaccine against measles has saved millions of lives."],
+          "collocations": ["have a vaccine", "develop a vaccine", "a vaccine against measles", "the flu vaccine"],
+          "synonyms": ["jab"],
+          "antonyms": [],
+          "mistake": "Stress the first syllable: VAC-cine. The vaccine is the medicine; 'vaccination' is the act of giving or having it.",
+          "note": "'Jab' is the informal British word: 'Have you had your flu jab?'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "chronic",
+          "pos": "adjective",
+          "ipa": "/ˈkrɒnɪk/",
+          "definition": "(of an illness) lasting for a long time or often returning",
+          "mn": "архаг (удаан үргэлжилдэг, давтагддаг өвчин)",
+          "examples": ["Asthma is a chronic condition that many people control with regular medication.", "Chronic back pain makes it hard for him to work."],
+          "collocations": ["a chronic illness", "a chronic condition", "chronic pain", "a chronic shortage"],
+          "synonyms": ["long-term"],
+          "antonyms": ["acute"],
+          "mistake": "'Chronic' does not mean 'severe'. It means long-lasting. A sudden, serious illness is 'acute'.",
+          "note": "Also used outside medicine for a problem that never goes away: 'a chronic shortage of nurses'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "contagious",
+          "pos": "adjective",
+          "ipa": "/kənˈteɪdʒəs/",
+          "definition": "(of a disease) able to be passed from one person to another by touch or close contact",
+          "mn": "халдварладаг, хүнээс хүнд дамждаг",
+          "examples": ["Measles is extremely contagious.", "Is she still contagious, or can I visit her?"],
+          "collocations": ["highly contagious", "a contagious disease", "contagious laughter", "stay at home while contagious"],
+          "synonyms": ["infectious"],
+          "antonyms": [],
+          "mistake": "Don't use 'contagious' for an illness that is inherited. A genetic condition runs in the family, but it is not contagious.",
+          "note": "'Infectious' is very similar. 'Contagious' is also used for feelings: 'Her enthusiasm is contagious.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "outbreak",
+          "pos": "noun",
+          "ipa": "/ˈaʊtbreɪk/",
+          "definition": "the sudden start of a disease, or of violence, in a particular place",
+          "mn": "(өвчин, мөргөлдөөний) гэнэт дэгдэлт, тархалт",
+          "examples": ["The school was closed for a week after an outbreak of flu.", "Health officials are trying to find the source of the outbreak."],
+          "collocations": ["an outbreak of measles", "contain an outbreak", "the outbreak began", "a disease outbreak"],
+          "synonyms": ["epidemic"],
+          "antonyms": [],
+          "mistake": "Say 'an outbreak of + disease' (an outbreak of flu), not 'an outbreak from flu'. The phrasal verb is 'break out': 'A fire broke out.'",
+          "note": "An 'epidemic' is a larger outbreak that spreads quickly through a whole region.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dose",
+          "pos": "noun",
+          "ipa": "/dəʊs/",
+          "definition": "the amount of a medicine that you take at one time",
+          "mn": "эмийн тун, нэг удаагийн хэмжээ",
+          "examples": ["Never take more than the recommended dose.", "The nurse checked the dose carefully before giving the injection."],
+          "collocations": ["the recommended dose", "a high / low dose", "a daily dose", "a dose of medicine"],
+          "synonyms": ["amount"],
+          "antonyms": [],
+          "mistake": "'Dose' is the amount of medicine, not the medicine itself or a single tablet. Too much medicine is an 'overdose'.",
+          "note": "Also used figuratively: 'a dose of reality'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "remedy",
+          "pos": "noun",
+          "ipa": "/ˈremədi/",
+          "definition": "a treatment for a minor illness, especially a natural or traditional one",
+          "mn": "(хөнгөн өвчний) уламжлалт арга, эм, эмчилгээ",
+          "examples": ["Honey and lemon is a traditional remedy for a sore throat.", "Herbal remedies may seem harmless, but you should still ask your doctor."],
+          "collocations": ["a traditional remedy", "a herbal remedy", "a home remedy", "a remedy for a cold"],
+          "synonyms": ["cure", "treatment"],
+          "antonyms": [],
+          "mistake": "Say 'a remedy for a cold', not 'a remedy of / against a cold'. The stress is on the first syllable: REMedy.",
+          "note": "Also used for solving a problem in general: 'There is no easy remedy for the shortage of doctors.'",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "past-modals-deduction",
+      "speaking": {
+        "id": "s-school-outbreak",
+        "type": "describe",
+        "prompt": "Read the facts and speculate about what happened. A primary school with 200 pupils closed for two days after thirty children became ill with stomach pain on Wednesday. FACTS: (1) All the ill children had eaten the school lunch on Tuesday. (2) Children who brought packed lunches were not ill. (3) The school fridge was found to be broken on Wednesday morning. (4) The regular cook was off sick, and a temporary cook prepared Tuesday's lunch. (5) Tests showed that the school's tap water was clean. Use at least five different forms of must have, can't have, might have, could have and may have.",
+        "promptMn": "Баримтуудыг уншаад юу болсон тухай таамаглал дэвшүүл. Анхан шатны сургуулийн 200 сурагчийн гучин хүүхэд Лхагва гарагт гэдэс өвдөж, сургууль хоёр өдөр хаагдсан. БАРИМТ: (1) Өвчтэй хүүхдүүд бүгд Мягмар гарагт сургуулийн хоол идсэн. (2) Гэрээсээ хоол авчирсан хүүхдүүд өвдөөгүй. (3) Лхагва гарагийн өглөө сургуулийн хөргөгч эвдэрсэн байсан. (4) Байнгын тогооч өвчтэй байсан тул Мягмар гарагийн хоолыг түр тогооч хийсэн. (5) Сургуулийн цорго усыг шинжлэхэд цэвэр байсан. Must have, can't have, might have, could have, may have-ийн дор хаяж таван өөр хэлбэр хэрэглэ.",
+        "points": [
+          "What almost certainly happened (must have)",
+          "What was almost impossible (can't have)",
+          "Two or three other possibilities (might have, could have)",
+          "What you would like to find out next"
+        ],
+        "phrases": [
+          "The food must have been…",
+          "It can't have been the water, because…",
+          "The cook might have…",
+          "That would explain why…",
+          "We can't be certain, but…"
+        ],
+        "targetWords": ["outbreak", "infection", "contagious", "diagnosis"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Well, the most likely explanation is that the lunch must have been the problem, because every sick child had eaten it and the children with packed lunches were fine. It can't have been the water, because the tests showed it was clean, and it can't have been a contagious illness that spread from child to child, or the packed-lunch children would have caught it too. So what went wrong in the kitchen? The fridge must have broken on Tuesday or earlier, so some of the food might have been left warm for hours, and bacteria could have grown in it. The temporary cook may not have known that the fridge wasn't working, or he might not have checked the temperature of the food. Of course, we can't be certain. I'd like to know exactly what was on the menu, and whether the doctors made the same diagnosis for all the children. If it was a food infection, the outbreak should stop now that the kitchen is closed."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Asthma is a ___ condition: it can last for many years.", "options": ["contagious", "chronic", "acute", "pioneering"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Doctors prescribed a course of ___ to treat the bacterial infection.", "answers": ["antibiotics"], "options": ["symptoms", "vaccines", "remedies", "antibiotics"] },
+        { "type": "mcq", "skill": "grammar", "prompt": "The test shows that Anna has the flu. She ___ the virus from her brother, who was ill last week.", "options": ["can't have caught", "should catch", "mustn't catch", "must have caught"], "answer": 3 },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The nurse must had made a mistake with the dose.", "answers": ["The nurse must have made a mistake with the dose."] },
+        { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given.", "sentence": "Perhaps the patient took the wrong tablets.", "keyword": "might", "answers": ["The patient might have taken the wrong tablets."] },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses 'dose' correctly?",
+          "options": [
+            "Never take more than the recommended dose.",
+            "She swallowed a dose of tablets.",
+            "He bought three doses at the pharmacy.",
+            "The doctor told me to dose for a week."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2-06-l3",
+      "title": "Under pressure: healthcare today",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed radio interview about the pressures on healthcare systems",
+        "Use 9 words for healthcare and public health (waiting list, referral, preventive, life expectancy, screening)",
+        "Put the stress on the right syllable in medical words ending in -ology, -ic, -ion and -osis",
+        "Discuss the challenges facing healthcare in your country and suggest solutions"
+      ],
+      "warmup": {
+        "intro": "Think about the last time you or someone in your family needed a doctor. How long did you wait for an appointment? Was it easy or difficult to get the care you needed?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "A 'waiting list' for an operation is…",
+            "options": [
+              "a list of operations the hospital offers",
+              "a list of people waiting for treatment",
+              "a list of doctors who are available",
+              "a list of medicines in a pharmacy"
+            ],
+            "answer": 1,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear a doctor talk about healthcare systems. Which problem do you think she will mention?",
+            "options": ["Too many hospitals", "Too many doctors", "Long waits and too few staff", "Cheap medicines"],
+            "answer": 2,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "waiting list",
+          "pos": "noun",
+          "ipa": "/ˈweɪtɪŋ lɪst/",
+          "definition": "a list of people who are waiting for something, especially medical treatment",
+          "mn": "хүлээлгийн жагсаалт, дараалал (эмчилгээ, мэс засал хүлээж буй хүмүүсийн)",
+          "examples": ["She has been on the waiting list for a knee operation for eight months.", "Long waiting lists are the biggest complaint about the hospital."],
+          "collocations": ["be on a waiting list", "join a waiting list", "a long waiting list", "reduce waiting lists"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'on the waiting list', not 'in the waiting list'. A 'queue' is people standing in a line; a 'waiting list' is a written record of people who will be served later.",
+          "note": "Also used for school places, flats and tickets.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "GP",
+          "pos": "noun",
+          "ipa": "/ˌdʒiː ˈpiː/",
+          "definition": "a doctor who treats common illnesses and sends patients to hospital specialists when necessary (short for 'general practitioner')",
+          "mn": "ерөнхий мэргэжлийн эмч (гэр бүлийн эмч, анхан шатны эмч)",
+          "examples": ["I'll make an appointment with my GP about this cough.", "Most patients see their GP first and only go to hospital if necessary."],
+          "collocations": ["see your GP", "register with a GP", "a GP surgery", "a GP appointment"],
+          "synonyms": ["family doctor"],
+          "antonyms": ["specialist"],
+          "mistake": "Don't say 'GP doctor': GP already means doctor. Say 'my GP' or 'I'm going to the doctor's'. In British English a GP's place of work is a 'surgery' (not an operation room).",
+          "note": "Mainly British English. In American English: 'family doctor' or 'primary care physician'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "referral",
+          "pos": "noun",
+          "ipa": "/rɪˈfɜːrəl/",
+          "definition": "the act of sending a patient to a specialist or hospital for further tests or treatment",
+          "mn": "мэргэжлийн эмч, эмнэлэг рүү шилжүүлэх, илгээх",
+          "examples": ["My GP gave me a referral to a heart specialist.", "You need a referral from your doctor before you can see a specialist."],
+          "collocations": ["a referral to a specialist", "need a referral", "a referral letter", "on referral"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The verb is 'refer' and the r is doubled: 'My GP referred me to a specialist', 'referral'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "outpatient",
+          "pos": "noun",
+          "ipa": "/ˈaʊtpeɪʃnt/",
+          "definition": "a patient who visits a hospital for treatment but does not stay there overnight",
+          "mn": "амбулаторийн өвчтөн (эмнэлэгт хэвтдэггүй, ирж үзүүлээд явдаг)",
+          "examples": ["He was treated as an outpatient and went home the same day.", "The outpatient clinic is open from eight until five."],
+          "collocations": ["an outpatient clinic", "an outpatient appointment", "treated as an outpatient", "outpatient surgery"],
+          "synonyms": [],
+          "antonyms": ["inpatient"],
+          "mistake": "Write it as one word: 'outpatient', not 'out patient'. The opposite is 'inpatient' (a patient who stays in hospital).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "preventive",
+          "pos": "adjective",
+          "ipa": "/prɪˈventɪv/",
+          "definition": "intended to stop something, especially an illness, before it happens",
+          "mn": "урьдчилан сэргийлэх",
+          "examples": ["Preventive care, such as regular check-ups, is cheaper than treating serious illness.", "Many governments are investing more in preventive medicine."],
+          "collocations": ["preventive care", "preventive medicine", "preventive measures", "take preventive action"],
+          "synonyms": ["preventative"],
+          "antonyms": [],
+          "mistake": "'Preventive' and 'preventative' are both correct. The verb is 'prevent' and it takes no 'from': 'prevent illness', but 'protect someone from illness'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "life expectancy",
+          "pos": "noun",
+          "ipa": "/ˈlaɪf ɪkˌspektənsi/",
+          "definition": "the number of years that a person is likely to live",
+          "mn": "дундаж наслалт, амьдрах хугацааны дундаж",
+          "examples": ["Life expectancy has risen in most countries over the last century.", "Differences in income can lead to differences in life expectancy, even within one city."],
+          "collocations": ["average life expectancy", "life expectancy at birth", "increase life expectancy", "a high / low life expectancy"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is 'life expectancy', not 'life expectation'. It is an average for a group, not a prediction about one person.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "screening",
+          "pos": "noun",
+          "ipa": "/ˈskriːnɪŋ/",
+          "definition": "tests that look for signs of a disease in people who have no symptoms",
+          "mn": "урьдчилсан үзлэг, эрт илрүүлэх оношилгоо (шинж тэмдэггүй хүмүүст)",
+          "examples": ["Regular screening can find some cancers early, when they are easier to treat.", "The clinic offers free screening for high blood pressure."],
+          "collocations": ["cancer screening", "a screening programme", "attend screening", "a screening test"],
+          "synonyms": ["check-up"],
+          "antonyms": [],
+          "mistake": "Screening is for people who feel healthy. When a person already has symptoms, doctors make a 'diagnosis'. The verb is 'screen someone for a disease'.",
+          "note": "'Screening' also means the showing of a film or TV programme.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "ageing population",
+          "pos": "noun",
+          "ipa": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+          "definition": "a population in which the proportion of older people is growing",
+          "mn": "хөгшрөх хүн ам, ахмад настны эзлэх хувь нэмэгдэж буй хүн ам",
+          "examples": ["An ageing population means that more people need long-term care.", "Japan has one of the most rapidly ageing populations in the world."],
+          "collocations": ["cope with an ageing population", "a rapidly ageing population", "the pressures of an ageing population", "an ageing workforce"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use 'ageing population', not 'aged population' or 'old population'. British spelling is 'ageing'; American spelling is 'aging'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "public health",
+          "pos": "noun",
+          "ipa": "/ˌpʌblɪk ˈhelθ/",
+          "definition": "the health of a whole community, and the services and campaigns that protect it, such as vaccination and clean water",
+          "mn": "олон нийтийн эрүүл мэнд, нийгмийн эрүүл мэнд",
+          "examples": ["Clean water has done more for public health than almost any medicine.", "Public health campaigns have helped to reduce smoking."],
+          "collocations": ["a public health campaign", "public health officials", "a public health emergency", "improve public health"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Public health is about protecting groups of people, not treating one patient. Don't use it to mean 'a state hospital'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-healthcare-pressure",
+        "title": "Healthcare under pressure",
+        "kind": "interview",
+        "context": "On a radio programme, the presenter Tom talks to Dr Nadia Rahman, a GP who also does research in public health, about the pressures on healthcare systems.",
+        "speakers": [
+          { "name": "Tom", "voice": "male", "accent": "en-GB" },
+          { "name": "Nadia", "voice": "female", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Tom", "text": "Healthcare systems all over the world seem to be struggling at the moment. With me to talk about why is Dr Nadia Rahman, who's a GP and also does research in public health. Nadia, welcome." },
+          { "speaker": "Nadia", "text": "Thanks, Tom. Good to be here." },
+          { "speaker": "Tom", "text": "If you had to pick one problem, what would it be?" },
+          { "speaker": "Nadia", "text": "Demand, I think. People are living much longer, which is wonderful, but an ageing population means more people with chronic conditions, like diabetes or heart disease. They need care for years, not just a few weeks." },
+          { "speaker": "Tom", "text": "And that shows up in the waiting lists, doesn't it?" },
+          {
+            "speaker": "Nadia",
+            "text": "It does. In my own surgery I see patients who wait months for a referral to a specialist, and some of them get worse while they're waiting. By the time they're seen, they often need far more treatment than they would have needed if they'd been seen early."
+          },
+          { "speaker": "Tom", "text": "So is it simply a question of money?" },
+          { "speaker": "Nadia", "text": "Partly. More funding would certainly help, but there's also a shortage of staff, and you can't train a doctor or a nurse in a few months. Honestly, I think we should have invested more in prevention years ago." },
+          { "speaker": "Tom", "text": "What do you mean by prevention, exactly?" },
+          {
+            "speaker": "Nadia",
+            "text": "Things like screening, vaccination, helping people to stop smoking. Treating a heart attack in hospital is very expensive. Helping someone avoid one in the first place is usually cheaper, and of course it's much better for the patient. Preventive care isn't glamorous, but it works."
+          },
+          { "speaker": "Tom", "text": "Critics say that prevention takes years to show results, and politicians want quick wins." },
+          {
+            "speaker": "Nadia",
+            "text": "They're right, and that's the real problem. Public health is a long game. Clean water and vaccination programmes have probably done more for life expectancy than any hospital building. But a politician who spends money on prevention won't see the benefit until after the next election."
+          },
+          { "speaker": "Tom", "text": "What about technology? Online appointments, health apps and so on?" },
+          { "speaker": "Nadia", "text": "They're useful for simple things. A video call can save an outpatient a long journey for a quick check. But I don't think technology can replace the human side. A lot of what I do is simply listening." },
+          { "speaker": "Tom", "text": "Last question. If you were health minister for a day, what would you do?" },
+          {
+            "speaker": "Nadia",
+            "text": "Ha, well, I'd make it easier for people to see a GP quickly, because most problems can be solved there, and I'd put real money into screening and public health campaigns. It won't make headlines this year, but in twenty years we'd all be healthier."
+          },
+          { "speaker": "Tom", "text": "Dr Nadia Rahman, thank you very much." },
+          { "speaker": "Nadia", "text": "My pleasure." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["How to become a GP", "Why people dislike hospitals", "A new medicine for heart disease", "The pressures on healthcare and what could help"], "answer": 3 },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Nadia's attitude to prevention?",
+            "options": [
+              "She thinks it should have received more investment.",
+              "She thinks it is too slow to be useful.",
+              "She thinks it has been given too much money.",
+              "She thinks it is only useful for older people."
+            ],
+            "answer": 0,
+            "explanation": "'I think we should have invested more in prevention years ago.'"
+          }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Nadia works only in hospitals, not as a GP.", "answer": "false", "explanation": "Tom introduces her as a GP who also does research in public health." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why do some patients get worse on a waiting list?",
+            "options": [
+              "They stop taking their medicine.",
+              "They wait months to be sent to a specialist.",
+              "Their GP forgets about them.",
+              "They are given the wrong treatment."
+            ],
+            "answer": 1
+          },
+          { "type": "gap", "tag": "detail", "prompt": "Nadia says you can't train a doctor or a nurse in a few ___.", "answers": ["months"] },
+          { "type": "tfng", "tag": "detail", "prompt": "Nadia says that helping people avoid a heart attack is usually cheaper than treating one.", "answer": "true" },
+          { "type": "tfng", "tag": "detail", "prompt": "Nadia thinks politicians prefer prevention because it brings quick results.", "answer": "false", "explanation": "She says politicians want quick wins, which is a problem for prevention." },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why is prevention difficult for politicians?",
+            "options": [
+              "It is illegal in many countries.",
+              "Voters dislike healthy people.",
+              "The benefits appear only after a long time.",
+              "It needs fewer doctors."
+            ],
+            "answer": 2,
+            "explanation": "'A politician who spends money on prevention won't see the benefit until after the next election.'"
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Nadia thinks that doctors should be paid higher salaries.", "answer": "not_given", "explanation": "She never talks about salaries." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What does Nadia say about video appointments?",
+            "options": [
+              "They are useless.",
+              "They can replace GPs completely.",
+              "They are more expensive than visiting the surgery.",
+              "They are useful for simple things, but can't replace the human side."
+            ],
+            "answer": 3
+          }
+        ],
+        "expressions": [
+          { "phrase": "if you had to pick one", "meaning": "if you were forced to choose only one", "mn": "хэрэв нэгийг л сонгох хэрэгтэй бол" },
+          { "phrase": "quick wins", "meaning": "easy successes that bring fast, visible results", "mn": "богино хугацаанд харагдах амжилт" },
+          { "phrase": "a long game", "meaning": "something that takes a long time to succeed", "mn": "урт хугацааны ажил, удаан үр дүнгээ өгөх зүйл" },
+          { "phrase": "in the first place", "meaning": "at the beginning; before anything else happens", "mn": "анхнаасаа, эхлээд" }
+        ]
+      },
+      "pronunciation": "medical-word-stress",
+      "speaking": {
+        "id": "s-healthcare-challenges",
+        "type": "discussion",
+        "prompt": "What are the biggest challenges facing healthcare in your country, and what should be done about them? Explain the problems, compare the possible solutions (for example more funding, more prevention, more technology) and say which you think is most important.",
+        "promptMn": "Таны орны эрүүл мэндийн салбарын хамгийн том сорилтууд юу вэ, тэдгээрийг яах ёстой вэ? Асуудлуудыг тайлбарлаж, боломжит шийдлүүдийг (жишээ нь илүү санхүүжилт, илүү урьдчилан сэргийлэлт, илүү технологи) харьцуулж, аль нь хамгийн чухал гэж бодож байгаагаа хэл.",
+        "points": [
+          "The main problems you see",
+          "Causes: why the problems exist",
+          "Possible solutions and their advantages",
+          "What you think is most important",
+          "A realistic conclusion"
+        ],
+        "phrases": [
+          "One of the biggest problems is…",
+          "This is partly because…",
+          "One way to tackle this would be to…",
+          "The main advantage of … is that…",
+          "In the long run, …"
+        ],
+        "targetWords": ["waiting list", "referral", "preventive", "screening", "public health", "ageing population"],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "One of the biggest problems is that people in rural areas often have to travel a long way to see a specialist, and when they get there, they join a long waiting list. This is partly because there aren't enough doctors outside the capital, and partly because most of the money goes to hospitals rather than to preventive care. One way to tackle this would be to train more family doctors and send them to smaller towns, so that most problems can be solved locally without a referral. Another solution is screening. If we checked people's blood pressure and blood sugar regularly, we could find illnesses early, when treatment is simpler and cheaper. Video appointments could also help, although they work only where internet access is good. Personally, I think prevention matters most. It doesn't make exciting headlines, but in the long run it saves money and lives, and it takes pressure off the whole system, especially as our population gets older."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match to make common phrases.",
+          "pairs": [
+            ["be on a", "waiting list"],
+            ["a referral", "to a specialist"],
+            ["a rapidly", "ageing population"],
+            ["a public health", "campaign"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Regular ___ can find some illnesses early, even in people who feel perfectly healthy.", "answers": ["screening"], "options": ["life expectancy", "screening", "outpatient", "referral"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "An 'outpatient' is a patient who…", "options": ["stays in hospital for a week", "visits the hospital but goes home the same day", "works at the hospital", "cannot leave the house"], "answer": 1 },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Where is the main stress in 'diagnosis'?",
+          "options": ["DI-ag-no-sis", "di-AG-no-sis", "di-ag-NO-sis", "di-ag-no-SIS"],
+          "answer": 2,
+          "explanation": "Words ending in -osis take the main stress on the syllable before the ending: diagNOsis."
+        },
+        { "type": "tfng", "skill": "listening", "prompt": "Nadia says that clean water and vaccination programmes have probably done more for life expectancy than any hospital building.", "answer": "true" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Preventive care' is care that…", "options": ["is given only in an emergency", "is given at home", "is paid for by patients", "tries to stop illness before it happens"], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b2-06-l4",
+      "title": "It should never have happened",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words and phrases for patients' rights, medical mistakes and complaints (thorough, overlook, consent, second opinion)",
+        "Use should have / shouldn't have to criticise past actions and express regret",
+        "Use natural phrases to talk about illness and uncertainty in speech",
+        "Write a formal letter of complaint to a hospital (200-250 words)"
+      ],
+      "warmup": {
+        "intro": "Have you ever been unhappy with a service, such as a clinic, a shop or an airline? Did you complain? What did you write or say? Think about how a formal complaint is different from a complaint to a friend.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which opening is best for a formal letter of complaint?",
+            "options": [
+              "I am writing to complain about the treatment I received at your clinic.",
+              "Hi there, I'm really angry!",
+              "Listen, your hospital is terrible.",
+              "Dear mate, bad news."
+            ],
+            "answer": 0,
+            "skill": "writing",
+            "tag": "register"
+          },
+          {
+            "type": "mcq",
+            "prompt": "'The nurse shouldn't have shouted at the patient.' This means that…",
+            "options": [
+              "the nurse didn't shout, and that was good",
+              "the nurse shouted, and that was wrong",
+              "the nurse must have shouted",
+              "the nurse didn't need to shout, but it was fine"
+            ],
+            "answer": 1,
+            "skill": "grammar"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "thorough",
+          "pos": "adjective",
+          "ipa": "/ˈθʌrə/",
+          "definition": "complete and careful, with attention to every detail",
+          "mn": "нарийн нягт, бүрэн гүйцэд, анхааралтай",
+          "examples": ["The doctor gave me a thorough examination and explained each result.", "A thorough investigation of the complaint will take several weeks."],
+          "collocations": ["a thorough examination", "a thorough investigation", "thorough research", "thorough and careful"],
+          "synonyms": ["careful", "detailed"],
+          "antonyms": ["superficial", "careless"],
+          "mistake": "Don't confuse 'thorough' /ˈθʌrə/ with 'through' /θruː/. In British English the ending '-ough' in 'thorough' sounds like /ə/.",
+          "note": "The American pronunciation is /ˈθɜːroʊ/. The adverb is 'thoroughly'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "overlook",
+          "pos": "verb",
+          "ipa": "/ˌəʊvəˈlʊk/",
+          "definition": "to fail to notice or consider something important",
+          "mn": "анзааралгүй өнгөрөөх, орхигдуулах",
+          "examples": ["The doctors overlooked a small crack in the bone on the first X-ray.", "It's easy to overlook the early signs of the illness."],
+          "collocations": ["overlook a detail", "overlook a mistake", "overlook the signs", "easily overlooked"],
+          "synonyms": ["miss", "fail to notice"],
+          "antonyms": ["notice", "spot"],
+          "mistake": "Don't confuse it with 'look over' (to check something quickly). 'Overlook' can also mean 'to have a view of': 'a room that overlooks the sea'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "misdiagnose",
+          "pos": "verb",
+          "ipa": "/ˌmɪsˈdaɪəɡnəʊz/",
+          "definition": "to say wrongly that a patient has one illness when they really have another",
+          "mn": "буруу онош тавих",
+          "examples": ["Her condition was misdiagnosed as a stomach infection for several months.", "Doctors can misdiagnose rare illnesses because the symptoms look like those of common ones."],
+          "collocations": ["be misdiagnosed as", "misdiagnose a condition", "a misdiagnosed patient", "misdiagnosis (noun)"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is most often used in the passive: 'He was misdiagnosed as having asthma.' The noun is 'misdiagnosis' (plural 'misdiagnoses').",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "confidential",
+          "pos": "adjective",
+          "ipa": "/ˌkɒnfɪˈdenʃl/",
+          "definition": "meant to be kept secret and shared only with certain people",
+          "mn": "нууц, нууцлагдсан (хувийн мэдээлэл)",
+          "examples": ["Your medical records are confidential and cannot be shared without your permission.", "The nurse reminded us that everything said in the clinic is strictly confidential."],
+          "collocations": ["strictly confidential", "confidential information", "confidential records", "keep something confidential"],
+          "synonyms": ["private", "secret"],
+          "antonyms": ["public"],
+          "mistake": "Don't confuse 'confidential' (secret) with 'confident' (sure of yourself). The noun is 'confidentiality'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "consent",
+          "pos": "noun (uncountable)",
+          "ipa": "/kənˈsent/",
+          "definition": "permission that you give for something to happen, especially for a medical treatment",
+          "mn": "зөвшөөрөл (ялангуяа эмчилгээ хийлгэхийг зөвшөөрөх)",
+          "examples": ["Doctors must get the patient's consent before an operation.", "Parents have to give written consent for their children to take part in the trial."],
+          "collocations": ["informed consent", "give consent", "refuse consent", "without someone's consent"],
+          "synonyms": ["permission", "agreement"],
+          "antonyms": ["refusal"],
+          "mistake": "'Consent' is uncountable, so don't say 'a consent' or 'consents'. Don't confuse it with 'consensus' (general agreement among many people).",
+          "note": "'Informed consent' means that the patient has been told about the benefits and risks before agreeing.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "second opinion",
+          "pos": "noun",
+          "ipa": "/ˌsekənd əˈpɪnjən/",
+          "definition": "the view of a different doctor about your illness or treatment, asked for in order to check the first doctor's opinion",
+          "mn": "хоёр дахь эмчийн дүгнэлт, нэмэлт зөвлөгөө",
+          "examples": ["Because the operation was risky, she asked for a second opinion.", "There is nothing wrong with getting a second opinion; good doctors expect it."],
+          "collocations": ["ask for a second opinion", "get a second opinion", "seek a second opinion", "a second opinion from a specialist"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'get a second opinion' (with 'a'), not 'take second opinion'.",
+          "note": "Also used outside medicine, for example with lawyers or car mechanics.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "bedside manner",
+          "pos": "noun",
+          "ipa": "/ˈbedsaɪd ˌmænə/",
+          "definition": "the way in which a doctor or nurse talks to and behaves with patients",
+          "mn": "эмч, сувилагч өвчтөнтэй харьцах арга барил, ёс зүй",
+          "examples": ["She is an excellent surgeon, but her bedside manner could be warmer.", "A kind bedside manner can make patients feel less frightened."],
+          "collocations": ["a good bedside manner", "a poor bedside manner", "a gentle bedside manner", "have a good bedside manner"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is a fixed phrase: say 'bedside manner', not 'bed manner'. It is about attitude and kindness, not about beds.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "reassure",
+          "pos": "verb",
+          "ipa": "/ˌriːəˈʃɔː/",
+          "definition": "to say or do something that makes someone feel less worried",
+          "mn": "тайвшруулах, санаа амар болгох",
+          "examples": ["The nurse reassured him that the injection would not hurt much.", "I was reassured to hear that the test results were normal."],
+          "collocations": ["reassure someone that…", "reassure patients", "be reassured by", "a reassuring smile"],
+          "synonyms": ["comfort", "calm"],
+          "antonyms": ["alarm", "worry"],
+          "mistake": "Don't confuse 'reassure' (make someone less worried) with 'assure' (promise confidently). The adjective is 'reassuring'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "inadequate",
+          "pos": "adjective",
+          "ipa": "/ɪnˈædɪkwət/",
+          "definition": "not good enough, or not enough, for a particular purpose",
+          "mn": "хангалтгүй, дутмаг, шаардлага хангахгүй",
+          "examples": ["The information we were given about the side effects was completely inadequate.", "Staff complained that the equipment was old and inadequate."],
+          "collocations": ["wholly inadequate", "inadequate information", "inadequate care", "prove inadequate"],
+          "synonyms": ["insufficient", "poor"],
+          "antonyms": ["adequate", "sufficient"],
+          "mistake": "The prefix is 'in-': 'inadequate', not 'unadequate'.",
+          "note": "Formal and strong. It is common in complaints and official reports.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "I'm feeling a bit under the weather.",
+          "meaning": "I feel slightly ill, but not seriously.",
+          "mn": "Би бага зэрэг өвдөөд байна, биеэр муу байна.",
+          "register": "informal",
+          "whenToUse": "In conversation or an informal message, to say you have a mild illness such as a cold or tiredness. Don't use it for serious illness, and don't write it in formal reports.",
+          "example": "I won't come to the cinema tonight; I'm feeling a bit under the weather."
+        },
+        {
+          "phrase": "She's on the mend.",
+          "meaning": "She is getting better after an illness or injury.",
+          "mn": "Тэр эдгэрч байна, биеийн байдал сайжирч байна.",
+          "register": "informal",
+          "whenToUse": "In speech and informal writing, when you ask about or report someone's recovery. Typically British; it is friendly and positive.",
+          "example": "My grandfather had a bad chest infection last month, but he's on the mend now."
+        },
+        {
+          "phrase": "It's a bitter pill to swallow.",
+          "meaning": "It is a disappointing or painful fact that you have to accept.",
+          "mn": "Энэ бол хүлээн зөвшөөрөхөд хэцүү, гашуун үнэн.",
+          "register": "neutral",
+          "whenToUse": "In speech and writing, for bad news that you cannot change, such as losing a job or a failed trial. It is figurative, so don't use it for real pills.",
+          "example": "After years of research, learning that the drug didn't work was a bitter pill to swallow."
+        },
+        {
+          "phrase": "The jury is still out.",
+          "meaning": "No final decision or conclusion has been reached yet.",
+          "mn": "Эцсийн дүгнэлт хараахан гараагүй байна.",
+          "register": "neutral",
+          "whenToUse": "In speech, journalism and discussions of research, when the evidence is not yet clear. It is useful for talking about new studies or treatments.",
+          "example": "Does the new diet really help? The jury is still out; we need more research."
+        },
+        {
+          "phrase": "Better safe than sorry.",
+          "meaning": "It is wiser to be careful now than to regret a mistake later.",
+          "mn": "Дараа харамсахаас илүү урьдчилан болгоомжлох нь дээр.",
+          "register": "informal",
+          "whenToUse": "In conversation, to explain why you take a precaution, such as seeing a doctor about a small symptom. Don't use it in formal essays.",
+          "example": "It's probably just a cold, but I'll book an appointment. Better safe than sorry."
+        },
+        {
+          "phrase": "With hindsight, / In hindsight, …",
+          "meaning": "when you look back at the past and see what you should have done",
+          "mn": "Эргээд бодоход, хойно нь харахад ...",
+          "register": "neutral",
+          "whenToUse": "In speech and writing, to introduce a regret or a lesson, often with 'should have'. Natural in both informal talk and formal reports.",
+          "example": "In hindsight, I should have asked for a second opinion before the operation."
+        }
+      ],
+      "grammar": "should-have-regret",
+      "writing": {
+        "id": "w-letter-hospital-complaint",
+        "type": "letter_formal",
+        "prompt": "Last month you went to the outpatient clinic at Riverside Hospital with severe stomach pain. The doctor spent five minutes with you, did not examine you thoroughly and told you that you had a minor infection. He did not explain the side effects of the antibiotics. Your GP later arranged a second opinion at another hospital, where you were diagnosed with a gallstone problem. Your test results from Riverside also arrived three weeks late. Write a formal letter of complaint (200-250 words) to the hospital manager. Use should have / shouldn't have at least twice and at least four of the words from this lesson.",
+        "promptMn": "Өнгөрсөн сард та Riverside эмнэлгийн амбулаторийн тасагт гэдэс хүчтэй өвдөөд очсон. Эмч тантай таван минут л ярьж, сайтар үзээгүй, хөнгөн халдвартай гэж хэлсэн. Антибиотикийн гаж нөлөөг тайлбарлаагүй. Таны гэр бүлийн эмч дараа нь өөр эмнэлэгт хоёр дахь дүгнэлт гаргуулсан бөгөөд цөсний чулууны асуудалтай гэж оношилсон. Riverside-ийн шинжилгээний хариу гурван долоо хоногийн дараа ирсэн. Эмнэлгийн захиралд албан ёсны гомдлын захидал (200-250 үг) бичээрэй. Should have / shouldn't have-ийг дор хаяж хоёр удаа, энэ хичээлийн үгсээс дор хаяж дөрвийг хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 200,
+        "maxWords": 250,
+        "points": [
+          "Say why you are writing and when the visit took place",
+          "Describe what went wrong (examination, diagnosis, communication)",
+          "Say what should have happened (should have / shouldn't have)",
+          "Mention the delay in the test results",
+          "Say what you want the hospital to do"
+        ],
+        "phrases": [
+          "I am writing to complain about…",
+          "In my opinion, … should have…",
+          "Furthermore, …",
+          "I would be grateful if you would…",
+          "I look forward to your reply.",
+          "Yours faithfully,"
+        ],
+        "targetWords": ["thorough", "overlook", "misdiagnose", "second opinion", "reassure", "inadequate"],
+        "sample": "Dear Sir or Madam,\n\nI am writing to make a formal complaint about the treatment I received at the outpatient clinic of Riverside Hospital on 4 March.\n\nI attended the clinic because I had suffered from severe stomach pain for a week. The doctor spent less than five minutes with me and did not carry out a thorough examination. He told me that I had a minor infection and prescribed antibiotics. In my opinion, he should have ordered blood tests before reaching a diagnosis. He also shouldn't have sent me home without explaining the side effects or reassuring me about what to expect.\n\nThree weeks later, my GP arranged a second opinion at another hospital, where I was told that I had a gallstone problem. It is clear that my condition was misdiagnosed and that the real cause of my pain was overlooked at Riverside. Furthermore, my test results should have been sent to me within a week, but they arrived after twenty-two days. I consider this level of service inadequate.\n\nI would be grateful if you would investigate my case and explain how these mistakes were made. I would also like a written apology and an assurance that other patients will not be treated in the same way.\n\nI look forward to your reply.\n\nYours faithfully,\nMaria Hughes"
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Doctors must get the patient's ___ before they carry out an operation.", "answers": ["consent"], "options": ["remedy", "dose", "outcome", "consent"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Your medical records are ___: nobody can see them without your permission.", "options": ["confident", "inadequate", "pioneering", "confidential"], "answer": 3 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["overlook", "fail to notice something important"],
+            ["reassure", "make someone feel less worried"],
+            ["thorough", "complete and careful"],
+            ["inadequate", "not good enough"]
+          ]
+        },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The hospital should of sent the results sooner.", "answers": ["The hospital should have sent the results sooner.", "The hospital should've sent the results sooner."] },
+        { "type": "mcq", "skill": "grammar", "prompt": "I took the tablets on an empty stomach and felt terrible. I ___ them with food.", "options": ["should have taken", "can't have taken", "must have taken", "shouldn't have taken"], "answer": 0 },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which sentence is best for a formal letter of complaint?",
+          "options": [
+            "I'd like to know what on earth you were thinking.",
+            "I would be grateful if you would investigate this matter.",
+            "Your staff were rubbish.",
+            "Sort it out ASAP!"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-antibiotic-resistance",
+      "title": "A Problem of Our Own Making: Antibiotic Resistance",
+      "genre": "article",
+      "text": [
+        "Antibiotics are among the most important medical discoveries of the twentieth century. Infections that once killed healthy young people, from infected wounds to pneumonia, can now be cured with a short course of tablets. Yet doctors around the world are warning that this success may not last, because more and more bacteria are becoming resistant to the drugs that used to destroy them.",
+        "Resistance develops through a simple process of natural selection. When a patient takes an antibiotic, most of the bacteria in the body die. But in any large population, a few may be slightly different and survive. These survivors then multiply, and their offspring inherit the same ability to resist the drug. The more often antibiotics are used, the more chances resistant bacteria have to spread.",
+        "Unfortunately, antibiotics are often used when they are not needed. Many patients ask for them to treat colds and flu, which are caused by viruses and cannot be treated by antibiotics at all. Others feel better after two days and stop their course early, leaving the strongest bacteria alive. Antibiotics are also given to farm animals in many countries, which adds to the problem. The World Health Organization describes antimicrobial resistance as one of the biggest threats to global public health.",
+        "Imagine a hospital ward where several patients develop the same resistant infection. Investigators would ask how it spread. If patients in different rooms were affected, the bacteria must have been carried from person to person, perhaps on staff's hands or on shared equipment. If the first patient had been in hospital for weeks, the infection can't have been brought in from outside. Detective work like this explains why hospitals have become so strict about washing hands.",
+        "What can be done? Individuals can help by using antibiotics only when a doctor prescribes them and by taking the full course exactly as directed. Vaccines also play a part, because every infection that is prevented is one that does not need to be treated. Governments can fund the search for new drugs, but this is difficult: companies earn less from a medicine that patients take for a week than from one that they take for years, so few new antibiotics have been developed in recent decades.",
+        "The story of antibiotics is a warning about success. A wonderful tool can lose its power if we use it carelessly. Protecting it will need action from doctors, patients, farmers and governments alike."
+      ],
+      "glossary": [
+        { "term": "natural selection", "meaning": "the process by which living things that are best suited to their environment survive and pass on their features", "mn": "байгалийн шалгарал" },
+        { "term": "offspring", "meaning": "the young of a person, animal or plant; the next generation", "mn": "үр удам" },
+        { "term": "pneumonia", "meaning": "a serious illness of the lungs", "mn": "уушгины хатгалгаа" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "Antibiotics are dangerous and should never be used.",
+            "New antibiotics are being developed very quickly.",
+            "Resistant bacteria are a growing problem caused partly by how we use antibiotics.",
+            "Colds and flu can be cured by antibiotics."
+          ],
+          "answer": 2
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Antibiotics can cure illnesses caused by viruses, such as colds.", "answer": "false", "explanation": "Paragraph 3: colds and flu 'cannot be treated by antibiotics at all'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Farm animals are given antibiotics in many countries.", "answer": "true", "explanation": "Paragraph 3." },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer says that most hospitals now ban visitors because of resistant infections.", "answer": "not_given", "explanation": "The text says nothing about visitors." },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "According to the article, what should patients do with a course of antibiotics?",
+          "answers": [
+            "take the full course",
+            "take the full course exactly as directed",
+            "finish it",
+            "take it exactly as directed",
+            "take the full course as directed"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 5."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "When patients take antibiotics, most bacteria die, but a few {1} and multiply. Using antibiotics for illnesses such as colds is {2} because they are caused by viruses. Companies have developed few new antibiotics because they earn {3} from them than from drugs taken for years.",
+          "bank": ["survive", "pointless", "less", "more", "spread"],
+          "answers": ["survive", "pointless", "less"]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "In paragraph 4, why does the writer say the infection 'can't have been brought in from outside'?",
+          "options": [
+            "Because the infection was caused by a virus.",
+            "Because the hospital has no visitors.",
+            "Because bacteria cannot travel on hands.",
+            "Because the first patient had been in hospital for weeks."
+          ],
+          "answer": 3
+        },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, 'resist' means…", "options": ["to be unaffected by something", "to ask for something", "to repeat something", "to become weaker"], "answer": 0 },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why does the writer describe the hospital ward in paragraph 4?",
+          "options": [
+            "To criticise nurses and doctors",
+            "To explain how detective work can show how an infection spread",
+            "To advertise a new medicine",
+            "To show that hospitals are unsafe"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-snow-cholera",
+      "title": "The doctor who followed the water",
+      "kind": "interview",
+      "context": "On a radio history programme, the presenter Ben talks to the historian of medicine Dr Helen Marsh about how a London doctor worked out the cause of a cholera outbreak in 1854.",
+      "speakers": [
+        { "name": "Ben", "voice": "male", "accent": "en-AU" },
+        { "name": "Helen", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        {
+          "speaker": "Ben",
+          "text": "In the summer of 1854, a terrible outbreak of cholera hit a district of London called Soho. Today I'm joined by historian Dr Helen Marsh to talk about the doctor who solved the mystery. Helen, what did people believe about cholera back then?"
+        },
+        {
+          "speaker": "Helen",
+          "text": "Well, most doctors thought it was caused by bad air, what they called miasma. The idea was that bad smells from rubbish and rivers made people ill. It seems silly now, but it wasn't completely unreasonable, because the dirtiest areas really did have the most disease."
+        },
+        { "speaker": "Ben", "text": "And one doctor disagreed." },
+        {
+          "speaker": "Helen",
+          "text": "That's right, John Snow. He was already convinced that cholera was spread through water, and when the outbreak began, he went door to door, asking families where they got their drinking water. Then he marked every death on a map of the streets."
+        },
+        { "speaker": "Ben", "text": "And what did the map show?" },
+        {
+          "speaker": "Helen",
+          "text": "A cluster of deaths around a public pump in Broad Street. The closer people lived to that pump, the more likely they were to die. But what really convinced him were the exceptions. There was a brewery nearby where almost nobody got ill. The workers must have been drinking something other than the pump water, and in fact the brewery had its own well, and the workers were given beer."
+        },
+        { "speaker": "Ben", "text": "That's wonderful. So what else did he find?" },
+        { "speaker": "Helen", "text": "There was also a workhouse close to the pump where very few people died. It couldn't have been the air, because the building was right in the middle of the outbreak. It turned out that the workhouse had its own supply of water too." },
+        { "speaker": "Ben", "text": "So Snow went to the authorities?" },
+        {
+          "speaker": "Helen",
+          "text": "He did. He persuaded the local council to remove the handle of the Broad Street pump, so nobody could use it. That's the famous story. But historians point out that the outbreak was already getting weaker by then, probably because many people had fled the area. So the pump handle may not have saved as many lives as the legend says."
+        },
+        { "speaker": "Ben", "text": "So was it a failure?" },
+        {
+          "speaker": "Helen",
+          "text": "Not at all. Later investigators found that a cesspit near the pump had been leaking into the well. Snow's evidence was so strong that it changed how cities handled water and sewage. The actual bacterium wasn't widely accepted until some years later, but Snow showed that you can fight a disease without knowing exactly what causes it, if you follow the evidence carefully."
+        },
+        { "speaker": "Ben", "text": "A lesson for today's researchers, too." },
+        { "speaker": "Helen", "text": "Absolutely. He's often called one of the founders of modern epidemiology." },
+        { "speaker": "Ben", "text": "Dr Helen Marsh, thank you very much." },
+        { "speaker": "Helen", "text": "Thank you, Ben." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["Why London's streets were dirty", "How cholera is treated today", "How a doctor used evidence to find the cause of an outbreak", "The history of breweries"], "answer": 2 },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Helen's attitude to Snow's work?",
+          "options": [
+            "She thinks it was a complete failure.",
+            "She believes the miasma theory was correct.",
+            "She thinks it was lucky, not scientific.",
+            "She admires it, but corrects a popular legend."
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What did most doctors believe at the time about the cause of cholera?", "options": ["Bad air", "Contaminated water", "Viruses", "Bad food"], "answer": 0 },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What did Snow do with the information from the families he visited?",
+          "answers": [
+            "he marked every death on a map",
+            "marked the deaths on a map",
+            "put the deaths on a map",
+            "made a map",
+            "mapped the deaths"
+          ],
+          "match": "keywords",
+          "explanation": "'Then he marked every death on a map of the streets.'"
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Almost nobody at the nearby brewery became ill.", "answer": "true" },
+        { "type": "gap", "tag": "detail", "prompt": "The workhouse near the pump had its own supply of ___.", "answers": ["water"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Helen says the outbreak was already weakening when the pump handle was removed.", "answer": "true" },
+        { "type": "tfng", "tag": "detail", "prompt": "Snow identified the bacterium that causes cholera.", "answer": "false", "explanation": "The bacterium was not widely accepted until some years later." },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Helen mean by 'you can fight a disease without knowing exactly what causes it'?",
+          "options": [
+            "Doctors don't need to do research.",
+            "Careful evidence can lead to effective action before the cause is fully understood.",
+            "Diseases always disappear by themselves.",
+            "Water is never the cause of illness."
+          ],
+          "answer": 1
+        }
+      ],
+      "expressions": [
+        { "phrase": "door to door", "meaning": "visiting every house in turn", "mn": "хаалгатай хаалгаар, айл бүрээр" },
+        { "phrase": "what really convinced him", "meaning": "the thing that made him certain", "mn": "түүнийг үнэхээр итгүүлсэн зүйл" },
+        { "phrase": "it turned out that", "meaning": "it was later discovered that", "mn": "хожим нь ... нь тодорхой болсон" }
+      ]
+    },
+    "writing": {
+      "id": "t-essay-health-internet",
+      "type": "essay_opinion",
+      "prompt": "More and more people search the internet for health advice before they see a doctor. Some say that this makes people better informed. Others say that it is dangerous. Write an opinion essay (200-250 words) giving your view. Give reasons and examples, and use at least three words from this module.",
+      "promptMn": "Улам олон хүн эмчид очихын өмнө интернетээс эрүүл мэндийн зөвлөгөө хайдаг. Зарим нь үүнийг хүмүүсийг илүү мэдлэгтэй болгодог гэдэг. Бусад нь аюултай гэдэг. Өөрийн байр суурийг илэрхийлсэн санал бодлын эссэ (200-250 үг) бичээрэй. Шалтгаан, жишээ өгч, энэ модулийн үгсээс дор хаяж гурвыг хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 200,
+      "maxWords": 250,
+      "points": [
+        "Introduction: say what the issue is and give your opinion",
+        "Advantages of searching online",
+        "Dangers and how to reduce them",
+        "Your conclusion"
+      ],
+      "phrases": ["It is often said that…", "On the one hand, … On the other hand, …", "For example, …", "However, …", "In conclusion, …"],
+      "targetWords": ["diagnosis", "peer-reviewed", "symptoms", "chronic", "reassure"],
+      "sample": "It is often said that the internet has changed the way we look after our health. In my opinion, online information can be very useful, but only if it is used with care.\n\nOn the one hand, the internet makes medical knowledge available to everyone. A person with a chronic illness can learn about their condition, find other patients and prepare better questions for their doctor. For example, a woman who reads about the early symptoms of a disease may decide to visit her GP sooner, which can lead to an earlier diagnosis.\n\nOn the other hand, there are real dangers. Anyone can publish an article, and many websites sell products rather than give honest advice. A frightened person may also read about a rare disease and become convinced that they have it, when the real problem is a minor one. Worse, someone might delay seeing a doctor because a website seemed to reassure them.\n\nTo reduce these dangers, people should check where information comes from. Peer-reviewed research and official health organisations are far more trustworthy than a stranger's blog. Above all, the internet should be used to support a visit to the doctor, not to replace it.\n\nIn conclusion, the internet is a valuable tool for patients, but it should never take the place of professional medical advice."
+    },
+    "speaking": {
+      "id": "t-traditional-modern",
+      "type": "compare",
+      "prompt": "Compare traditional or home remedies (such as herbal teas or honey) with modern medicine. What are the advantages and disadvantages of each? When is it sensible to use one rather than the other?",
+      "promptMn": "Уламжлалт болон гэрийн эмчилгээг (ургамлын цай, зөгийн бал гэх мэт) орчин үеийн анагаах ухаантай харьцуул. Тус бүрийн давуу болон сул тал юу вэ? Аль нэгийг нь хэзээ хэрэглэх нь учиртай вэ?",
+      "points": [
+        "Advantages of traditional remedies",
+        "Their limits",
+        "Advantages of modern medicine",
+        "When to use which, and when to see a doctor"
+      ],
+      "phrases": ["Compared with…", "Whereas…", "On the other hand, …", "The main difference is that…", "It depends on…"],
+      "targetWords": ["remedy", "evidence", "dose", "side effect", "chronic"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "The main difference is that modern medicine has been tested in clinical trials, whereas many traditional remedies have not. For a mild problem, such as a sore throat, a home remedy like honey and warm tea can be comforting, it is cheap, and it usually has few side effects. On the other hand, a remedy may not work for a serious infection, and even natural products can cause problems if the dose is wrong. Modern medicine, compared with traditional methods, offers evidence that a treatment is safe and effective, and for chronic or serious illnesses it is clearly the better choice. That said, some traditional ideas, like drinking plenty of fluids, are supported by science. In my view, it depends on how serious the illness is. For a cold, a traditional remedy is fine, but if the symptoms last more than a few days, or if you are worried, you should see a doctor rather than rely on a remedy."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Some patients felt better even though the pill contained no medicine. This is called the ___ effect.", "options": ["outcome", "control", "placebo", "dose"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Her illness was ___ as asthma for years, but it was actually a heart problem.", "answers": ["misdiagnosed"] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "The government wants to shorten ___ for hip operations, which can be longer than a year.", "answers": ["waiting lists"], "options": ["waiting lists", "referrals", "vaccines", "participants"] },
+      { "type": "mcq", "skill": "grammar", "prompt": "The lights are off and the car isn't here. They ___ gone out.", "options": ["must have", "can't have", "should have", "needn't have"], "answer": 0 },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "He must has forgotten to take the tablets.", "answers": ["He must have forgotten to take the tablets."] },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given.", "sentence": "Perhaps the virus came from the market.", "keyword": "could", "answers": ["The virus could have come from the market."] },
+      { "type": "gap", "skill": "grammar", "prompt": "The doctor didn't tell him about the risks, and now he's angry. She ___ told him.", "answers": ["should have", "ought to have"] },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["I should", "have went", "to the doctor", "much earlier."], "wrongIndex": 1, "correction": "have gone", "explanation": "After have, use the past participle: gone." },
+      { "type": "gap", "skill": "vocabulary", "prompt": "A ___ programme can find an illness before any symptoms appear.", "answers": ["screening"], "options": ["pioneering", "chronic", "screening", "randomised"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Which word describes an illness that spreads easily from person to person?", "options": ["chronic", "preventive", "contagious", "inadequate"], "answer": 2 },
+      { "type": "mcq", "skill": "grammar", "prompt": "I'm sorry, I ___ so rude. I didn't mean to upset you.", "options": ["can't have been", "must have been", "shouldn't be", "shouldn't have been"], "answer": 3 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Before the operation, the surgeon asked the patient to sign a form to give her ___.", "options": ["consent", "outcome", "hypothesis", "referral"], "answer": 0 }
+    ]
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "id": "b1p-08",
+  "level": "B1+",
+  "order": 8,
+  "title": "Cities & Society",
+  "topic": "Society",
+  "description": "Discuss urban life and the problems that growing cities face, make deductions about what must, might or can't be true, and use articles (a / an, the, no article) accurately when you talk and write about your community and its public services.",
+  "descriptionMn": "Хотын амьдрал, өсөн тэлж буй хотуудад тулгардаг асуудлын талаар ярилцах; юу үнэн байх ёстой, байж магадгүй, байх боломжгүйг must, might, can't-аар таамаглан хэлэх; хороолол, нийтийн үйлчилгээний тухай ярьж, бичихдээ артиклийг (a / an, the, артикльгүй) зөв хэрэглэх.",
+  "objectives": [
+    { "text": "Use must, might, may, could and can't to make deductions about present situations, including modal + be + -ing", "skills": ["grammar", "speaking"] },
+    { "text": "Choose correctly between a / an, the and no article, especially with general and specific meaning", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for urban issues, community life and public services (shortage, congestion, outskirts, petition, council, funding)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about fast-growing cities and a natural conversation between neighbours who want to save their local library", "skills": ["reading", "listening"] },
+    { "text": "Speculate about a situation from clues and present an idea for a community project, pronouncing a, an and the as weak forms", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a formal email to the local council that describes a problem and politely asks for action", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Modals of deduction (present): must, might, may, could, can't", "Articles: a / an, the and no article"],
+    "vocabulary": ["urban issues and city growth", "street problems and speculating", "community action", "public services"],
+    "reading": "A magazine article about why cities keep growing and the problems this causes",
+    "listening": "Two neighbours discover that the council wants to close their local library",
+    "speaking": "Speculate about a mystery from clues, and present an idea for a community project",
+    "writing": "A formal email to the local council about a problem in your neighbourhood",
+    "pronunciation": "Weak forms: a /ə/, an /ən/, the /ðə/ or /ði/"
+  },
+  "grammar": [
+    {
+      "id": "modals-deduction-present",
+      "title": "Modals of deduction (present): must, might, could, can't",
+      "level": "B1+",
+      "summary": "We use must, might, may, could and can't + infinitive to say how sure we are that something is true now, when we are guessing from the facts we have. Must = I'm sure it's true; might / may / could = it's possible; can't = I'm sure it's not true.",
+      "summaryMn": "Одоогийн нөхцөл байдлын талаар баттай мэдэхгүй ч байгаа баримт, логик дээрээ тулгуурлан таамаглахдаа must, might, may, could, can't + үйл үгийн үндсэн хэлбэрийг хэрэглэнэ. Must = үнэн гэдэгт бараг бүрэн итгэлтэй ('гарцаагүй … байх, … байх ёстой'); might / may / could = байж магадгүй; can't = үнэн биш гэдэгт итгэлтэй ('… байх боломжгүй, арай ч … биш байх'). Монголоор энэ бүхнийг '… байх', '… байх аа', 'магадгүй', 'бололтой' гэх үгсээр илэрхийлдэг бол англиар модаль үйл үгээр ялгадаг. Анхаар: энд must нь 'заавал хийх ёстой' гэсэн үүргийн утгагүй.",
+      "structure": [
+        "subject + must / might / may / could / can't + infinitive (without 'to') → She must be at work. · They might live nearby. · He can't be the owner.",
+        "For something happening now: modal + be + verb-ing → They must be building a new car park. · She might be working from home today.",
+        "How sure are you? must (I'm sure it's true) → might / may / could (perhaps it's true) → might not / may not (perhaps it's not true) → can't (I'm sure it's not true)",
+        "The opposite of 'must' for deductions is 'can't', not 'mustn't' → It must be open. ↔ It can't be open.",
+        "'Perhaps not' = might not / may not (not 'could not') → He might not know about the meeting.",
+        "The modal never changes: no -s, no 'to', no 'do' → She must be tired. (not: She musts be / She must to be)",
+        "We don't normally ask questions with 'must' or 'might' for deductions. Use 'Do you think…?' or 'Could…?' → Do you think it's empty? · Could it be a mistake?"
+      ],
+      "usage": [
+        { "use": "must: you are sure something is true, because you have a good reason", "example": "The lights are on, so somebody must be at home.", "useMn": "must: үндэслэл байгаа тул үнэн гэдэгт итгэлтэй байх — 'гарцаагүй … байх, … байх ёстой'" },
+        { "use": "might / may / could: something is possible, but you are not sure", "example": "The road is closed. There might be an accident, or they could be repairing it.", "useMn": "might / may / could: боломжтой боловч итгэлгүй байх — '… байж магадгүй'" },
+        { "use": "can't: you are sure something is not true or not possible", "example": "That can't be Tom's car — he sold his last month.", "useMn": "can't: үнэн биш, боломжгүй гэдэгт итгэлтэй байх — '… байх боломжгүй, арай ч … биш байх'" },
+        { "use": "might not / may not: it is possible that something is not true", "example": "The library may not be open today — it's a public holiday.", "useMn": "might not / may not: үгүй байж магадгүй — '… биш (үгүй) байж магадгүй'" },
+        { "use": "modal + be + -ing: a deduction about an activity in progress now", "example": "I can hear a drill. The neighbours must be putting up shelves.", "useMn": "modal + be + -ing: яг одоо болж буй үйлдлийн тухай таамаг — '…-ж байгаа байх'" }
+      ],
+      "examples": [
+        { "en": "You've been travelling for twenty hours. You must be exhausted.", "note": "I haven't asked you, but it is the only logical conclusion." },
+        { "en": "She isn't answering her phone. She might be driving.", "note": "One possible explanation for something happening now: might + be + -ing." },
+        { "en": "It can't be six o'clock already — we've only just started!", "note": "can't = I'm sure this is not true (I find it hard to believe)." },
+        { "en": "There are no cars outside. The office may not be open yet.", "note": "may not = perhaps it isn't. It is less sure than 'can't'." },
+        { "en": "Do you think that building is empty? — It could be. I've never seen anyone go in.", "note": "Questions about deductions usually use 'Do you think…?'; 'could' is common in short answers." }
+      ],
+      "contrast": {
+        "with": "must / mustn't for rules, and degrees of certainty",
+        "pairs": [
+          { "a": "You must be tired after that journey.", "b": "You must be quiet in the library.", "why": "a = a deduction: I'm sure you are tired. b = an obligation: it is a rule. Only the situation tells you which meaning 'must' has.", "whyMn": "a = таамаглал: чи ядарсан байх нь гарцаагүй. b = үүрэг: дүрэм журам. 'Must'-ийн аль утга болохыг зөвхөн нөхцөл байдлаас ойлгоно." },
+          { "a": "He can't be at home — his car isn't there.", "b": "You mustn't park here — it's the entrance to the hospital.", "why": "a = a negative deduction: I'm sure he isn't at home. b = a prohibition: it is not allowed. 'Mustn't' is never used for deductions.", "whyMn": "a = үгүйсгэсэн таамаглал: тэр гэртээ байхгүй нь гарцаагүй. b = хориглолт: зөвшөөрөгдөөгүй. 'Mustn't'-ийг таамаглалд хэзээ ч хэрэглэдэггүй." },
+          { "a": "She might not be in the office.", "b": "She can't be in the office.", "why": "a = perhaps she isn't there (I'm not sure). b = I'm certain she isn't there.", "whyMn": "a = оффистоо байхгүй байж магадгүй (итгэлгүй). b = оффистоо байх боломжгүй (бүрэн итгэлтэй)." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "She must to be very busy.", "right": "She must be very busy.", "why": "After a modal verb, use the infinitive without 'to'.", "whyMn": "Модаль үйл үгийн дараа 'to' орохгүй, үйл үгийн үндсэн хэлбэр шууд орно." },
+        { "wrong": "It mustn't be true. I don't believe it.", "right": "It can't be true. I don't believe it.", "why": "For a negative deduction (I'm sure it isn't), use 'can't'. 'Mustn't' means 'it is not allowed'.", "whyMn": "'Үнэн биш гэдэгт итгэлтэй байна' гэсэн таамаглалд 'can't' хэрэглэнэ. 'Mustn't' нь 'хориотой, болохгүй' гэсэн утгатай." },
+        { "wrong": "Let's phone first. The shop can be closed now.", "right": "Let's phone first. The shop might be closed now.", "why": "For one particular possibility now, use might, may or could. 'Can' is only for things that are sometimes true in general (Winters here can be very cold).", "whyMn": "Яг одоогийн тодорхой нэг боломжийн тухай 'can' биш, might / may / could хэрэглэнэ. 'Can' нь ерөнхийдөө заримдаа тохиолддог зүйлд л тохирно (Winters here can be very cold). Монголоор хоёуланг нь 'байж болно' гэдэг тул андуурах нь элбэг." },
+        { "wrong": "Look at all those machines. They must build a new bridge.", "right": "Look at all those machines. They must be building a new bridge.", "why": "For an activity that is happening now, use modal + be + -ing. 'They must build' sounds like an obligation.", "whyMn": "Яг одоо болж буй үйлдлийг таамаглахдаа modal + be + -ing хэрэглэнэ. 'They must build' гэвэл 'барих үүрэгтэй' гэсэн утга гарна." },
+        { "wrong": "I'll tell him tomorrow. He could not know about the problem.", "right": "I'll tell him tomorrow. He might not know about the problem.", "why": "'Could not' means that something is impossible. For 'perhaps not', use 'might not' or 'may not'.", "whyMn": "'Could not' нь 'боломжгүй' гэсэн утгатай. 'Мэдэхгүй байж магадгүй' гэхдээ might not эсвэл may not хэрэглэнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "Their lights are on and I can hear music. They ___ at home.", "options": ["can't be", "must be", "might not be"], "answer": 1, "explanation": "There is clear evidence, so you are sure → must be." },
+        { "type": "mcq", "prompt": "I'm not sure where Anna is. She ___ in the library — she sometimes studies there.", "options": ["must be", "can't be", "might be"], "answer": 2, "explanation": "'I'm not sure' → it is only a possibility → might be." },
+        { "type": "mcq", "prompt": "He ___ a doctor — he's only sixteen!", "options": ["can't be", "must be", "may be"], "answer": 0, "explanation": "It is impossible for a sixteen-year-old to be a doctor → can't be." },
+        { "type": "mcq", "prompt": "Listen to that noise next door. They ___ the kitchen again.", "options": ["must to repair", "must repair", "must be repairing"], "answer": 2, "explanation": "A deduction about something happening now → must + be + -ing." },
+        { "type": "mcq", "prompt": "Which sentence means 'I'm sure this isn't the right address'?", "options": ["This can't be the right address.", "This mustn't be the right address.", "This might not be the right address."], "answer": 0, "explanation": "A negative deduction uses 'can't'. 'Might not' is only 'perhaps not', and 'mustn't' is for rules." },
+        { "type": "mcq", "prompt": "'The car park is completely empty.' 'Yes. The shopping centre ___ open today — but let's check the door.'", "options": ["must be", "may not be", "mustn't be"], "answer": 1, "explanation": "The speaker is not certain (they want to check), so 'perhaps it isn't open' → may not be." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "The streets are empty and all the shops are shut. It ___ be a public holiday — there's no other explanation.", "answers": ["must"], "explanation": "You are sure because of the evidence → must." },
+        { "type": "gap", "prompt": "That ___ be Mr Bold's flat. He lives on the second floor, and this is the fifth.", "answers": ["can't", "cannot", "couldn't"], "explanation": "You are sure it is not true → can't." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "There must to be a problem with the buses today.", "answers": ["There must be a problem with the buses today."], "explanation": "modal + infinitive without 'to': must be." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: The council…", "sentence": "I'm sure the council knows about the broken street lights.", "keyword": "must", "answers": ["The council must know about the broken street lights.", "The council must know about the broken streetlights."], "explanation": "I'm sure it's true = must + infinitive." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: They…", "sentence": "Perhaps they are closing the road for repairs.", "keyword": "might", "answers": ["They might be closing the road for repairs."], "explanation": "Perhaps + an activity in progress = might + be + -ing." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: That…", "sentence": "I'm sure that isn't the real price.", "keyword": "can't", "answers": ["That can't be the real price.", "That cannot be the real price."], "explanation": "I'm sure it's not true = can't + infinitive." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "articles-a-the-zero",
+      "title": "Articles: a / an, the and no article",
+      "level": "B1+",
+      "summary": "Use a / an when you mention one thing for the first time, or when it doesn't matter which one. Use the when the listener knows exactly which one you mean. Use no article when you talk about things in general with plural or uncountable nouns.",
+      "summaryMn": "Монгол хэлэнд артикль байдаггүй тул энэ бол монгол хүнд хамгийн их алдаа гардаг сэдэв. Гол гурван дүрмийг сайн тогтоогоорой. (1) Сонсогчид шинэ, чухам аль нь болох нь чухал биш НЭГ зүйлийг анх дурдахдаа a / an хэрэглэнэ ('нэг' гэдэгтэй ойролцоо). (2) Сонсогч яг АЛЬ зүйлийг хэлж байгааг мэдэж байвал the хэрэглэнэ ('нөгөө', 'тэр' гэдэгтэй ойролцоо): өмнө нь дурдсан, ганц л байдаг, эсвэл нөхцөл байдлаас ойлгомжтой зүйл. (3) Юмсын тухай ЕРӨНХИЙД нь ярихдаа олон тооны болон тоологдохгүй нэр үгийн өмнө артикль тавихгүй. Бас нэг чухал зүйл: тоологдох ганц тооны нэр үг өгүүлбэрт хэзээ ч 'нүцгэн' байдаггүй — заавал a / an, the, my, this зэрэг үгтэй хамт байна.",
+      "structure": [
+        "a / an + singular countable noun: first mention, one of many, jobs → There's a park near my flat. · I need a doctor. · She's an engineer.",
+        "an before a vowel SOUND, a before a consonant SOUND (the sound matters, not the letter) → an hour, an MP, an umbrella · a university, a European city, a one-way street",
+        "the + any noun, when we both know which one: second mention, only one, clear from the situation → The park is lovely in spring. · the mayor, the city centre, the sun · Can you close the window?",
+        "the + superlatives, ordinals, 'same', 'only' → the biggest city · the first time · the same street · the only bus",
+        "No article + plural / uncountable nouns with a general meaning → Cities are noisy. · Traffic is getting worse. · I like parks.",
+        "No article: most countries, cities, streets, languages and meals, and fixed phrases — at home, at work, at school, in bed, by bus, on foot → in Mongolia, in Erdenet, in Oxford Street, speak English, have lunch",
+        "the + names with 'of', 'Republic', 'Kingdom', 'States', plural names, rivers, seas, deserts and mountain ranges → the United Kingdom, the USA, the Netherlands, the Tuul River, the Pacific, the Gobi, the Alps",
+        "A singular countable noun always needs a / an, the or another determiner (my, this, each…) → I live in a small flat. (not: I live in small flat.)"
+      ],
+      "usage": [
+        { "use": "a / an: you mention something for the first time, or you mean 'any one, it doesn't matter which'", "example": "A new supermarket has opened in our district.", "useMn": "a / an: аливаа зүйлийг анх удаа дурдах, эсвэл 'аль нэг нь, аль нь ч хамаагүй' гэсэн утгаар" },
+        { "use": "the: you mention the same thing again", "example": "A new supermarket has opened in our district. The supermarket is open 24 hours a day.", "useMn": "the: өмнө нь дурдсан зүйлээ дахин хэлэх — 'нөгөө, тэр'" },
+        { "use": "the: there is only one, or the situation makes it clear which one you mean", "example": "I'm going to the bank, and then I'll meet you in the city centre.", "useMn": "the: ганц л байдаг, эсвэл нөхцөл байдлаас аль нь болох нь ойлгомжтой зүйл" },
+        { "use": "No article: plural and uncountable nouns when you talk about things in general", "example": "Rents are rising, and housing is hard to find.", "useMn": "Артикльгүй: олон тооны болон тоологдохгүй нэр үгээр юмсын тухай ерөнхийд нь ярих" },
+        { "use": "the + plural / uncountable noun when you mean particular ones", "example": "The rents in this building are very high.", "useMn": "the + олон тооны / тоологдохгүй нэр үг: ерөнхийд нь биш, тодорхой зүйлсийг хэлэх" },
+        { "use": "a / an: to say what somebody's job is or what kind of thing something is", "example": "My sister is a nurse, and her husband is an electrician.", "useMn": "a / an: хэн нэгний мэргэжил, аливаа зүйлийн төрлийг хэлэх (монголоор орчуулагддаггүй тул мартах нь элбэг)" }
+      ],
+      "examples": [
+        { "en": "There's a bus stop outside my building. The bus stop has no roof, so we get wet when it rains.", "note": "First mention: a. Second mention: the." },
+        { "en": "Public transport is cheaper than taxis.", "note": "General meaning: no article with an uncountable noun (transport) or a plural noun (taxis)." },
+        { "en": "The public transport in my city is slow.", "note": "A particular transport system (the one in my city): the." },
+        { "en": "Ulaanbaatar is the capital of Mongolia and the coldest capital city in the world.", "note": "Only one capital: the. Superlative: the coldest. No article with the names of most cities and countries." },
+        { "en": "It takes an hour to get to the university by bus.", "note": "an + vowel sound (hour); the university = we both know which one; by bus = fixed phrase without an article." },
+        { "en": "Could you tell me where the nearest chemist is? I need a painkiller.", "note": "the + superlative (nearest); a painkiller = any one, not a particular one." }
+      ],
+      "contrast": {
+        "with": "General and particular meaning",
+        "pairs": [
+          { "a": "I love parks.", "b": "I love the parks in this city.", "why": "a = parks in general, all parks. b = particular parks: the ones in this city.", "whyMn": "a = ерөнхийдөө цэцэрлэгт хүрээлэн гэдэг зүйлд дуртай. b = тодорхой цэцэрлэгт хүрээлэнгүүд — энэ хотынх." },
+          { "a": "Is there a chemist near here?", "b": "Is the chemist still open?", "why": "a = any chemist; I don't know if there is one. b = the chemist that we both know about.", "whyMn": "a = ямар нэг эмийн сан (байгаа эсэхийг нь ч мэдэхгүй). b = бид хоёулаа мэдэж байгаа нөгөө эмийн сан." },
+          { "a": "Life in a big city is expensive.", "b": "The life of a taxi driver is not easy.", "why": "a = life in general: no article. b = one particular kind of life, defined by 'of a taxi driver': the.", "whyMn": "a = амьдрал ерөнхийдөө: артикльгүй. b = 'of a taxi driver' гэж тодорхойлсон нэг төрлийн амьдрал: the." },
+          { "a": "I go to work by bus.", "b": "I was on the bus when you called.", "why": "a = by + transport is a fixed phrase without an article. b = one particular bus: the.", "whyMn": "a = by + тээврийн хэрэгсэл нь артикльгүй тогтсон хэллэг. b = миний сууж явсан тодорхой нэг автобус: the." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "I live in small flat near city centre.", "right": "I live in a small flat near the city centre.", "why": "A singular countable noun cannot stand alone. 'A small flat' = first mention, one of many; 'the city centre' = there is only one.", "whyMn": "Тоологдох ганц тооны нэр үг артикльгүй байж болохгүй. 'A small flat' — анх дурдаж буй, олны нэг; 'the city centre' — хотын төв ганц л байдаг. Монгол өгүүлбэрт ийм үг байхгүй тул орхих нь хамгийн түгээмэл алдаа." },
+        { "wrong": "The life is expensive in the big cities.", "right": "Life is expensive in big cities.", "why": "When you talk about something in general, don't use 'the' with uncountable or plural nouns.", "whyMn": "Ерөнхий утгаар ярихдаа тоологдохгүй болон олон тооны нэр үгийн өмнө 'the' тавихгүй. Артикль мартахаас айгаад хаа сайгүй 'the' тавих нь бас түгээмэл алдаа." },
+        { "wrong": "My father is engineer.", "right": "My father is an engineer.", "why": "Use a / an when you say what somebody's job is.", "whyMn": "Хүний мэргэжлийг хэлэхдээ заавал a / an хэрэглэнэ." },
+        { "wrong": "It is biggest city in Mongolia.", "right": "It is the biggest city in Mongolia.", "why": "Use 'the' before a superlative, because there is only one 'biggest'.", "whyMn": "Давуу зэргийн өмнө 'the' тавина — 'хамгийн том' нь ганц л байдаг." },
+        { "wrong": "I went to the Ulaanbaatar by the train.", "right": "I went to Ulaanbaatar by train.", "why": "No article with the names of cities, and no article in 'by + transport'.", "whyMn": "Хотын нэрийн өмнө артикль тавихгүй; 'by + тээврийн хэрэгсэл' хэллэгт ч артикль орохгүй." },
+        { "wrong": "I need an information about bus routes.", "right": "I need some information about bus routes.", "why": "Uncountable nouns (information, advice, traffic, housing, furniture) never take a / an. Use 'some' or no article.", "whyMn": "Тоологдохгүй нэр үг (information, advice, traffic, housing, furniture) хэзээ ч a / an авдаггүй. 'Some' хэрэглэх эсвэл артикльгүй хэлнэ." },
+        { "wrong": "We waited for a hour outside an university.", "right": "We waited for an hour outside a university.", "why": "Choose a / an by the first sound, not the first letter: 'hour' begins with a vowel sound, 'university' with /j/.", "whyMn": "A / an-ийг эхний үсгээр биш, эхний авиагаар сонгоно: 'hour' эгшгээр, 'university' /j/ гийгүүлэгчээр эхэлдэг." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "There's ___ new café in our street. ___ café sells amazing cakes.", "options": ["the / A", "a / A", "a / The"], "answer": 2, "explanation": "First mention → a; second mention → the." },
+        { "type": "mcq", "prompt": "___ traffic is a serious problem in most big cities.", "options": ["— (no article)", "The", "A"], "answer": 0, "explanation": "Traffic in general, and 'traffic' is uncountable → no article." },
+        { "type": "mcq", "prompt": "Ulaanbaatar is ___ largest city in Mongolia.", "options": ["a", "the", "— (no article)"], "answer": 1, "explanation": "the + superlative." },
+        { "type": "mcq", "prompt": "She spent ___ year at ___ university in Japan.", "options": ["a / an", "an / a", "a / a"], "answer": 2, "explanation": "Both 'year' /jɪə/ and 'university' /ˌjuːnɪˈvɜːsəti/ begin with the consonant sound /j/, so both take 'a'." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["I go to work by bus.", "I go to work by the bus.", "I go to the work by bus."], "answer": 0, "explanation": "'Go to work' and 'by bus' are fixed phrases without an article." },
+        { "type": "mcq", "prompt": "Can you turn off ___ light, please? I'm trying to sleep.", "options": ["a", "the", "— (no article)"], "answer": 1, "explanation": "It is clear from the situation which light the speaker means → the." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "My mother is ___ nurse. She works nights.", "answers": ["a"], "explanation": "a / an + job." },
+        { "type": "gap", "prompt": "We live on ___ fifth floor of an old building.", "answers": ["the"], "explanation": "the + ordinal number (first, second, fifth…)." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The life in a big city can be stressful.", "answers": ["Life in a big city can be stressful."], "explanation": "Life in general → no article." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I live in small flat near the park.", "answers": ["I live in a small flat near the park."], "explanation": "A singular countable noun needs an article: a small flat." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I usually go to the work by bus.", "answers": ["I usually go to work by bus."], "explanation": "'Go to work' is a fixed phrase without an article." },
+        { "type": "error", "prompt": "Tap the part with the mistake.", "segments": ["Erdenet is", "second largest city", "in Mongolia,", "after Ulaanbaatar."], "wrongIndex": 1, "correction": "the second largest city", "explanation": "the + ordinal + superlative: the second largest city." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She gave me an useful advice about renting.", "answers": ["She gave me some useful advice about renting.", "She gave me useful advice about renting."], "explanation": "'Advice' is uncountable, so it cannot take a / an. Use 'some' or no article." }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "weak-articles",
+      "title": "Weak forms: a /ə/, an /ən/, the /ðə/ or /ði/",
+      "category": "weak_forms",
+      "explanation": "Articles are almost never stressed, so they are very short and weak. 'A' is /ə/, not /eɪ/: a park /ə pɑːk/. 'An' is /ən/, and its n joins the next word: 'an hour' sounds like 'a-nour' /ə ˈnaʊə/. 'The' has two pronunciations: /ðə/ before a consonant sound (the bus /ðə bʌs/) and /ði/ before a vowel sound (the end /ði end/, the hour /ði ˈaʊə/). What matters is the first SOUND of the next word, not the first letter: the university /ðə ˌjuːnɪˈvɜːsəti/, an MP /ən ˌem ˈpiː/. Because articles are so weak, they are hard to hear in fast speech — but they are always there, so learn to listen for them. Notice also 'must be' in deductions: the t usually disappears, /ˈmʌs bi/.",
+      "explanationMn": "Артикль бараг хэзээ ч өргөлт авдаггүй тул маш богино, сул дуудагдана. 'A' нь /eɪ/ биш, /ə/: a park /ə pɑːk/. 'An' нь /ən/ бөгөөд n авиа нь дараагийн үгтэй залгана: 'an hour' нь 'э-науэ' /ə ˈnaʊə/ мэт сонсогдоно. 'The' хоёр янзаар дуудагдана: гийгүүлэгч авианы өмнө /ðə/ (the bus /ðə bʌs/), эгшиг авианы өмнө /ði/ (the end /ði end/, the hour /ði ˈaʊə/). Дараагийн үгийн эхний ҮСЭГ биш, эхний АВИА чухал: the university /ðə ˌjuːnɪˈvɜːsəti/, an MP /ən ˌem ˈpiː/. Артикль маш сул дуудагддаг тул хурдан ярианд бараг сонсогддоггүй — гэхдээ заавал байгаа, тиймээс анхааралтай сонсож сураарай. Мөн таамаглалын 'must be'-д t авиа ихэвчлэн гээгддэг: /ˈmʌs bi/.",
+      "items": [
+        { "display": "a /ə/ — a park, a new road", "say": "a park, a new road", "tip": "Say /ə/, like the first sound in 'about' — never /eɪ/." },
+        { "display": "an /ən/ + vowel sound — an hour, an old building", "say": "an hour, an old building", "tip": "Join the n to the next word: a-nour, a-nold." },
+        { "display": "the /ðə/ + consonant sound — the bus, the council", "say": "the bus, the council", "tip": "A very short /ə/. Put your tongue between your teeth for /ð/." },
+        { "display": "the /ði/ + vowel sound — the end, the elderly, the outskirts", "say": "the end, the elderly, the outskirts", "tip": "Say 'thee' and glide into the vowel: thee-yend." },
+        { "display": "sound, not spelling — the university /ðə/, the hour /ði/", "say": "the university, the hour", "tip": "'University' begins with /j/, so /ðə/; the h in 'hour' is silent, so /ði/." },
+        { "display": "must be /ˈmʌs bi/ — They must be at home.", "say": "They must be at home.", "tip": "The t of 'must' usually disappears before b." },
+        { "display": "can't be /ˈkɑːnt bi/ — That can't be right.", "say": "That can't be right.", "tip": "British English has a long /ɑː/ in 'can't', and the word is stressed — that is how you hear that it is negative." }
+      ],
+      "shadowing": [
+        { "text": "There's a new café at the end of the street.", "stress": "There's a NEW CAfé at the END of the STREET.", "tip": "'a' is /ə/; 'the end' is /ði end/; 'the street' is /ðə striːt/.", "difficult": ["the end"] },
+        { "text": "The old library is an important part of the community.", "stress": "The OLD LIbrary is an imPORtant PART of the comMUnity.", "tip": "'The old' is /ði əʊld/; join 'an' to 'important'.", "difficult": ["The old", "an important"] },
+        { "text": "They must be building a new car park.", "stress": "They MUST be BUILding a NEW CAR park.", "tip": "'must be' = /ˈmʌs bi/; 'a' is only a quick /ə/.", "difficult": ["must be"] },
+        { "text": "It can't be the only bus to the airport.", "stress": "It CAN'T be the ONly BUS to the AIRport.", "tip": "'the only' is /ði ˈəʊnli/ and 'the airport' is /ði ˈeəpɔːt/.", "difficult": ["the only", "the airport"] }
+      ],
+      "spokenForms": [
+        { "written": "the + vowel sound (the end, the old town)", "spoken": "/ði/ (thee)", "note": "This happens even in careful speech. Before a consonant sound it is always /ðə/." },
+        { "written": "an hour", "spoken": "/ə ˈnaʊə/ (a-nour)", "note": "The n moves to the next word, so 'an' is easy to miss when you listen. In writing, never forget it." },
+        { "written": "must be", "spoken": "/ˈmʌs bi/ (mus-be)", "note": "You don't need to drop the t yourself, but expect not to hear it in natural speech." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-08-l1",
+      "title": "The urban century",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases for city growth and urban problems",
+        "Understand the main idea, details and the writer's attitude in a longer article about fast-growing cities",
+        "Explain the main problems of a city you know well"
+      ],
+      "warmup": {
+        "intro": "Think about the town or city where you live. Is it bigger than it was ten years ago? What has got better — and what has got worse?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word describes the countryside, not the city?", "options": ["urban", "central", "rural"], "answer": 2, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'The Urban Century: Why Cities Keep Growing'. What do you think it will say?", "options": ["That more and more people live in cities, and that this brings both opportunities and problems", "That cities are getting smaller because people prefer village life", "That people should not be allowed to move to the capital"], "answer": 0, "skill": "reading", "tag": "prediction", "explanation": "'Keep growing' tells you that the article is about cities getting bigger, and why." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "urban", "pos": "adjective", "ipa": "/ˈɜːbən/",
+          "definition": "connected with a town or city",
+          "mn": "хотын, хот суурин газрын",
+          "examples": ["Air pollution is a serious problem in many urban areas.", "Urban life is exciting, but it can also be stressful."],
+          "collocations": ["urban areas", "urban life", "urban population", "urban planning"],
+          "synonyms": [], "antonyms": ["rural"],
+          "mistake": "'Urban' is an adjective and comes before a noun: 'I live in an urban area', not 'I live in an urban' or 'My area is very urban city'.",
+          "note": "Fairly formal: you will meet it in news, reports and essays. In conversation people usually say 'city life' or 'in the city'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "rural", "pos": "adjective", "ipa": "/ˈrʊərəl/",
+          "definition": "connected with the countryside, not the city",
+          "mn": "хөдөөгийн, хөдөө орон нутгийн",
+          "examples": ["Many young people are leaving rural areas to look for work in the capital.", "She grew up in a rural community of only two hundred people."],
+          "collocations": ["rural areas", "rural communities", "rural life", "rural population"],
+          "synonyms": [], "antonyms": ["urban"],
+          "mistake": "Like 'urban', it needs a noun after it: 'in a rural area' or 'in the countryside', not 'in rural'. The pronunciation is difficult — two syllables, /ˈrʊərəl/.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "population", "pos": "noun", "ipa": "/ˌpɒpjuˈleɪʃn/",
+          "definition": "all the people who live in a particular city, country or area; the number of these people",
+          "mn": "хүн ам",
+          "examples": ["The population of the city has doubled in twenty years.", "Almost half of the country's population lives in the capital."],
+          "collocations": ["the population of a country", "a growing population", "population growth", "a population of two million"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Ask 'What is the population of Mongolia?', not 'How many populations does Mongolia have?' or 'How much is the population?'. A population is 'large' or 'small', not 'many'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "resident", "pos": "noun", "ipa": "/ˈrezɪdənt/",
+          "definition": "a person who lives in a particular place",
+          "mn": "оршин суугч",
+          "examples": ["Local residents are angry about the plan to close the park.", "The building has about three hundred residents."],
+          "collocations": ["local residents", "city residents", "a resident of the district", "a residents' meeting"],
+          "synonyms": ["inhabitant"], "antonyms": [],
+          "mistake": "Don't confuse 'resident' (a person who lives in a place) with 'citizen' (a person who legally belongs to a country): 'the residents of this district', but 'a Mongolian citizen'.",
+          "note": "Adjective: residential — 'a residential area' has homes, not offices or factories.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "housing", "pos": "noun", "ipa": "/ˈhaʊzɪŋ/",
+          "definition": "houses and flats for people to live in, thought of as a group",
+          "mn": "орон сууц (нийтэд нь), орон сууцны хангамж",
+          "examples": ["The city needs more affordable housing for young families.", "Housing is the biggest monthly cost for most people."],
+          "collocations": ["affordable housing", "a housing shortage", "housing costs", "social housing"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Housing' is uncountable: 'more housing', not 'a housing' or 'housings'. For one building, say 'a house', 'a flat' or 'a home'. Pronounce it with /z/: /ˈhaʊzɪŋ/.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "shortage", "pos": "noun", "ipa": "/ˈʃɔːtɪdʒ/",
+          "definition": "a situation in which there is not enough of something that people need",
+          "mn": "хомсдол, дутагдал",
+          "examples": ["There is a serious shortage of nurses in rural hospitals.", "The housing shortage has pushed rents up across the city."],
+          "collocations": ["a shortage of something", "a housing shortage", "a water shortage", "a serious shortage"],
+          "synonyms": ["lack"], "antonyms": [],
+          "mistake": "The preposition is 'of': 'a shortage OF doctors', not 'a shortage in doctors' or 'a shortage for doctors'. The ending -age is pronounced /ɪdʒ/.",
+          "note": "'Lack of' can be used for anything that is missing (a lack of sleep). 'Shortage' is mainly for things that a whole community needs: water, housing, staff, food.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "outskirts", "pos": "noun (plural)", "ipa": "/ˈaʊtskɜːts/",
+          "definition": "the parts of a town or city that are furthest from the centre",
+          "mn": "хотын зах, захын хэсэг",
+          "examples": ["They live on the outskirts of Darkhan, about twenty minutes from the centre.", "New shopping centres are usually built on the outskirts, where land is cheaper."],
+          "collocations": ["on the outskirts of the city", "the outskirts of town", "the northern outskirts"],
+          "synonyms": ["edge of town"], "antonyms": ["city centre"],
+          "mistake": "It is always plural, always has 'the', and the preposition is 'on': 'ON THE outskirts', not 'in the outskirt' or 'at outskirts'.",
+          "note": "A 'suburb' is a residential area outside the centre; 'the outskirts' are simply the edges of the city, whatever is there.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "congestion", "pos": "noun", "ipa": "/kənˈdʒestʃən/",
+          "definition": "the state of being so full of traffic that it is difficult to move",
+          "mn": "замын түгжрэл, ачаалал",
+          "examples": ["The new bus lanes should reduce congestion in the city centre.", "Traffic congestion costs drivers hours every week."],
+          "collocations": ["traffic congestion", "reduce congestion", "ease congestion", "road congestion"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Congestion' is uncountable: 'a lot of congestion', not 'a congestion' or 'many congestions'. For one event, say 'a traffic jam'.",
+          "note": "More formal than 'traffic jam' — common in news and reports. Adjective: congested — 'congested roads'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overcrowded", "pos": "adjective", "ipa": "/ˌəʊvəˈkraʊdɪd/",
+          "definition": "with too many people or things in one place",
+          "mn": "хэт их хүнтэй, чихцэлдсэн, ачаалал нь хэтэрсэн",
+          "examples": ["The morning buses are so overcrowded that I often can't get on.", "Many students live in overcrowded flats because rents are so high."],
+          "collocations": ["overcrowded buses", "overcrowded classrooms", "overcrowded cities", "seriously overcrowded"],
+          "synonyms": ["packed"], "antonyms": ["empty"],
+          "mistake": "'Crowded' is neutral — a crowded market can be fun. 'Overcrowded' is always negative: there are TOO many people for the space.",
+          "note": "The prefix over- means 'too much': overcrowded, overpriced, overworked. Noun: overcrowding.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "infrastructure", "pos": "noun", "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+          "definition": "the basic systems that a city or country needs in order to work well, such as roads, water, power and transport",
+          "mn": "дэд бүтэц",
+          "examples": ["The government plans to spend more on infrastructure, especially roads and railways.", "Without good infrastructure, a city cannot grow safely."],
+          "collocations": ["transport infrastructure", "invest in infrastructure", "poor infrastructure", "improve the infrastructure"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is usually uncountable: 'The infrastructure is old', not 'The infrastructures are old'. Stress the first syllable: IN-fra-struc-ture.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "migrate", "pos": "verb", "ipa": "/maɪˈɡreɪt/",
+          "definition": "to move from one place to another, especially to find work or a better life",
+          "mn": "нүүдэллэх, (ажил, амьдрал хайж) нүүн суурьших, шилжин суурьших",
+          "examples": ["Thousands of young people migrate from the countryside to the capital every year.", "Many workers have migrated abroad because wages at home are low."],
+          "collocations": ["migrate to the city", "migrate from rural areas", "migrate abroad", "migrate in search of work"],
+          "synonyms": ["move"], "antonyms": [],
+          "mistake": "Use 'migrate FROM a place TO a place': 'They migrated from Khovd to Ulaanbaatar', not 'migrated in Ulaanbaatar'. The stress is on the first syllable in British English: MY-grate.",
+          "note": "Noun: migration. A person who migrates is a migrant. 'Move' is the everyday word; 'migrate' is used for large numbers of people, or for birds and animals.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "green space", "pos": "noun", "ipa": "/ˌɡriːn ˈspeɪs/",
+          "definition": "an area of grass, trees or other plants in a town or city, such as a park or a garden",
+          "mn": "ногоон байгууламж, ногоон бүс",
+          "examples": ["Children need green space to play in, not just car parks.", "The city has promised to create more green spaces along the river."],
+          "collocations": ["public green space", "create green space", "a lack of green space", "protect green spaces"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It can be uncountable ('more green space') or countable ('three new green spaces'), but don't say 'a green place' or 'green nature place'.",
+          "level": "B2", "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-urban-century",
+        "title": "The Urban Century: Why Cities Keep Growing",
+        "genre": "article",
+        "text": [
+          "In 1950, fewer than one in three people on Earth lived in a town or city. Today the figure is more than half, and the United Nations expects it to reach about two-thirds by 2050. Every day, families migrate from rural areas to urban ones, hoping for a better job, a good school for their children or a hospital nearby. We are living in what some writers call 'the urban century'.",
+          "It is easy to see why cities are attractive. They offer work, education and entertainment, and they bring together people with different skills and ideas. A young person from a small village may have only two or three career choices at home; in the city there are hundreds. For many families, moving to the city is the most important decision they ever make.",
+          "However, when a city grows faster than anyone planned, problems soon appear. The first is usually housing. When there is a shortage of homes, rents rise and the cost of living goes up with them, so new arrivals often end up in overcrowded flats or in simple homes on the outskirts, far from the jobs they came for. The second is infrastructure: the roads, water pipes, power lines and public transport were designed for a much smaller population. The result is daily congestion, and residents may spend two or three hours a day just getting to work and back.",
+          "Ulaanbaatar is a clear example. Almost half of Mongolia's people now live in the capital, a city that was planned for far fewer. Many families have settled in ger districts around the edge of the city, where most homes are heated by stoves instead of the central heating system. In winter, the smoke hangs over the whole city, and at rush hour the main roads hardly move.",
+          "The good news is that these problems can be solved. Some cities are building affordable housing next to new train lines, so that people do not need a car. Others are turning old car parks and empty land into green space, which makes the air cleaner and gives residents somewhere to relax. Several have made their buses cheap and frequent enough for drivers to leave the car at home. None of these ideas is cheap, and none of them works overnight. But the cities that plan carefully today will be the ones where people actually want to live tomorrow."
+        ],
+        "glossary": [
+          { "term": "the United Nations", "meaning": "the international organisation that most countries of the world belong to", "mn": "Нэгдсэн Үндэстний Байгууллага (НҮБ)" },
+          { "term": "power lines", "meaning": "the thick wires that carry electricity from one place to another", "mn": "цахилгаан дамжуулах шугам" },
+          { "term": "settle", "meaning": "to go and live in a place and make your home there", "mn": "суурьших" },
+          { "term": "stove", "meaning": "a piece of equipment that burns fuel to heat a room or to cook food", "mn": "зуух, пийшин" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why people should stay in the countryside", "Why cities are growing, the problems this causes and some possible solutions", "How Ulaanbaatar became the capital of Mongolia", "Why public transport should be free in every city"], "answer": 1, "explanation": "The article explains why people move to cities, what goes wrong when cities grow too fast, and what some cities are doing about it." },
+          { "type": "tfng", "tag": "detail", "prompt": "In 1950, most of the world's people lived in towns and cities.", "answer": "false", "explanation": "Paragraph 1: 'fewer than one in three people on Earth lived in a town or city'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The United Nations expects about two-thirds of the world's people to live in towns and cities by 2050.", "answer": "true", "explanation": "Paragraph 1: 'the United Nations expects it to reach about two-thirds by 2050'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Most people who move to a city find a better job within a year.", "answer": "not_given", "explanation": "The article says people move 'hoping for a better job', but it does not say how many find one, or how quickly." },
+          { "type": "mcq", "tag": "detail", "prompt": "According to paragraph 3, why do new arrivals often end up living far from the centre?", "options": ["They prefer the quiet of the countryside.", "Most jobs are on the outskirts.", "There are not enough homes, so rents rise.", "The government tells them where to live."], "answer": 2, "explanation": "'When there is a shortage of homes, rents rise… so new arrivals often end up… on the outskirts.'" },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'a shortage of homes' means that…", "options": ["there are not enough homes", "the homes are too small", "the homes are too old", "too many homes are empty"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "According to paragraph 4, how much of Mongolia's population lives in the capital? (2 words)", "answers": ["almost half", "nearly half", "about half", "half"], "explanation": "'Almost half of Mongolia's people now live in the capital.'" },
+          { "type": "match", "tag": "detail", "prompt": "Match each solution in the last paragraph with its result.", "pairs": [["affordable housing next to train lines", "people do not need a car"], ["green space instead of car parks", "cleaner air and somewhere to relax"], ["cheap, frequent buses", "drivers leave the car at home"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to the future of cities?", "options": ["Hopeless — cities will soon be impossible to live in", "Uninterested — the problems only affect a few countries", "Excited — the problems will disappear by themselves", "Carefully hopeful — the problems are serious, but good planning can solve them"], "answer": 3, "explanation": "'The good news is that these problems can be solved' — but 'none of these ideas is cheap, and none of them works overnight'." },
+          { "type": "order", "tag": "detail", "prompt": "Put the ideas in the order they appear in the article.", "items": ["How the number of people in cities has changed", "Why cities attract people", "Problems with housing and infrastructure", "The example of Ulaanbaatar", "Solutions that some cities are trying"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The buses are so ___ at eight in the morning that you can hardly breathe.", "answers": ["overcrowded"], "options": ["rural", "overcrowded", "urban", "affordable"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If there is a housing shortage, …", "options": ["homes are cheaper than before", "most homes are empty", "new homes are being built very quickly", "there are not enough homes for everyone"], "answer": 3 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["traffic", "congestion"], ["a housing", "shortage"], ["on the", "outskirts"], ["rural", "areas"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Roads, water pipes and power lines are all part of a city's ___.", "answers": ["infrastructure"], "options": ["infrastructure", "population", "housing", "green space"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence describes a rural area?", "options": ["There are three metro lines and a tram.", "Office towers surround the main square.", "The village has one shop, and the nearest hospital is eighty kilometres away.", "The shopping centre is open twenty-four hours a day."], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "More than two hundred local ___ — the people who live in our street — signed a letter asking for a new bus stop. (The word begins with r.)", "answers": ["residents"] }
+      ]
+    },
+    {
+      "id": "b1p-08-l2",
+      "title": "Who lives at number 12?",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use must, might, may, could and can't to make deductions about the present",
+        "Use modal + be + -ing to guess what is happening now",
+        "Use vocabulary for street problems and for speculating: vandalism, litter, clue, apparently",
+        "Speculate about a mystery in your building, using the clues you have"
+      ],
+      "warmup": {
+        "intro": "The curtains in your neighbour's flat have been closed for two weeks, and there are letters outside the door. You don't KNOW what has happened — but you can make a good guess. English uses modal verbs for this.",
+        "questions": [
+          { "type": "mcq", "prompt": "The lights are off and nobody is answering the door. They ___ be out.", "options": ["can't", "must", "mustn't"], "answer": 1, "skill": "grammar", "explanation": "You are sure because of the evidence → must. Here 'must' is a deduction, not an obligation." },
+          { "type": "mcq", "prompt": "A 'clue' is…", "options": ["a small piece of information that helps you to find an answer", "a person who breaks the law", "a group of neighbours who meet regularly"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "crime", "pos": "noun", "ipa": "/kraɪm/",
+          "definition": "activities that are against the law; an illegal act",
+          "mn": "гэмт хэрэг",
+          "examples": ["Crime has fallen in our district since the new street lights were put in.", "Stealing a bicycle is a crime, even if the bicycle is old."],
+          "collocations": ["commit a crime", "the crime rate", "fight crime", "a serious crime"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'commit' a crime — not 'do a crime' or 'make a crime'. It is uncountable for crime in general ('Crime is rising') and countable for one act ('a crime').",
+          "note": "A person who commits a crime is a criminal.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "vandalism", "pos": "noun", "ipa": "/ˈvændəlɪzəm/",
+          "definition": "the crime of damaging public or private property on purpose",
+          "mn": "эд хөрөнгийг санаатайгаар эвдэж сүйтгэх явдал",
+          "examples": ["The bus shelter had to be closed because of vandalism.", "Vandalism costs the city a huge amount of money every year."],
+          "collocations": ["an act of vandalism", "damaged by vandalism", "prevent vandalism", "vandalism and graffiti"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of vandalism' or 'an act of vandalism', not 'a vandalism' or 'vandalisms'.",
+          "note": "Person: a vandal. Verb: vandalise — 'Someone has vandalised the playground.'",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "litter", "pos": "noun", "ipa": "/ˈlɪtə(r)/",
+          "definition": "small pieces of rubbish, such as paper, cans and bottles, that people leave on the ground in public places",
+          "mn": "(гудамж, талбайд хаясан) хог",
+          "examples": ["The park was full of litter after the concert.", "You can get a fine for dropping litter in the street."],
+          "collocations": ["drop litter", "pick up litter", "a litter bin", "a litter problem"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Litter' is uncountable: 'a lot of litter' or 'a piece of litter', not 'litters'. And we 'drop' litter — 'throw litter' is less natural.",
+          "note": "'Rubbish' is the general word for things you throw away; 'litter' is rubbish that is lying in a public place.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "graffiti", "pos": "noun", "ipa": "/ɡrəˈfiːti/",
+          "definition": "words or pictures that people write or paint on walls in public places",
+          "mn": "граффити (хана, хашаан дээрх бичээс, зураг)",
+          "examples": ["The walls of the underpass are covered in graffiti.", "Some people see graffiti as art; others see it as vandalism."],
+          "collocations": ["covered in graffiti", "a graffiti artist", "remove graffiti", "spray graffiti"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "In everyday English it is uncountable: 'a lot of graffiti', 'The graffiti is ugly' — not 'graffitis'. Stress the second syllable: gra-FEE-ti.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "abandoned", "pos": "adjective", "ipa": "/əˈbændənd/",
+          "definition": "left empty and no longer used or looked after",
+          "mn": "орхигдсон, эзэнгүй хаягдсан",
+          "examples": ["The abandoned factory by the river has been empty for ten years.", "Residents want the council to remove the abandoned cars from the street."],
+          "collocations": ["an abandoned building", "an abandoned car", "abandoned land", "long abandoned"],
+          "synonyms": ["deserted"], "antonyms": [],
+          "mistake": "Don't confuse 'abandoned' (left for ever; nobody looks after it) with 'empty' (nothing inside at the moment). An empty shop may open again tomorrow; an abandoned shop will not.",
+          "note": "Verb: abandon — 'The owners abandoned the building years ago.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "clue", "pos": "noun", "ipa": "/kluː/",
+          "definition": "a fact or a piece of information that helps you to work out the answer to a question or a mystery",
+          "mn": "сэжүүр, учрыг олоход туслах мэдээлэл",
+          "examples": ["The muddy boots by the door were a clue that someone had been in the garden.", "I haven't got a clue who owns that car."],
+          "collocations": ["a clue to something", "look for clues", "a vital clue", "not have a clue"],
+          "synonyms": ["hint", "sign"], "antonyms": [],
+          "mistake": "'I haven't got a clue' is an informal way to say 'I have no idea' — it is not about the police. And say 'a clue TO the mystery', not 'a clue of the mystery'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "likely", "pos": "adjective", "ipa": "/ˈlaɪkli/",
+          "definition": "probably going to happen, or probably true",
+          "mn": "магадлал өндөртэй, … байх бололтой",
+          "examples": ["It's likely that the old cinema will become flats.", "The owners are likely to sell the building next year."],
+          "collocations": ["be likely to do something", "it is likely that…", "very likely", "the most likely explanation"],
+          "synonyms": ["probable"], "antonyms": ["unlikely"],
+          "mistake": "'Likely' is an adjective, so it needs 'be': 'He IS likely to come' or 'It IS likely that he will come' — not 'He likely to come' or 'He is likely come'.",
+          "note": "Opposite: unlikely — 'It's unlikely to rain today.'",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "apparently", "pos": "adverb", "ipa": "/əˈpærəntli/",
+          "definition": "according to what you have heard or read, although you are not sure that it is true",
+          "mn": "сонсоход, дуулдсанаар, … гэнэ",
+          "examples": ["Apparently, the shop on the corner is closing next month.", "The new neighbours are apparently from Canada."],
+          "collocations": ["Apparently, …", "apparently so", "apparently not"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Apparently' doesn't mean 'obviously' or 'clearly'. It means 'I heard this, but I haven't checked it': 'Apparently, he's moved' = someone told me that he has moved.",
+          "note": "Very common at the start of a sentence in conversation, especially when you pass on news.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "suspect", "pos": "verb / noun", "ipa": "/səˈspekt/ (verb), /ˈsʌspekt/ (noun)",
+          "definition": "to think that something is probably true, especially something bad; a person who the police think may have committed a crime",
+          "mn": "сэжиглэх, … байх гэж таамаглах; сэжигтэн",
+          "examples": ["I suspect the flat is empty, because nobody has collected the post for weeks.", "The police have arrested two suspects."],
+          "collocations": ["suspect that…", "suspect someone of something", "strongly suspect", "the main suspect"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The stress changes: verb susPECT, noun SUSpect. And say 'suspect someone OF a crime', not 'suspect someone for a crime'.",
+          "note": "'I suspect (that)…' is a common, careful way to give an opinion when you are fairly sure but have no proof.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "grammar": "modals-deduction-present",
+      "speaking": {
+        "id": "s-flat-twelve",
+        "type": "discussion",
+        "prompt": "Nobody has seen your neighbour from flat 12 for two weeks. Here are the clues: the curtains are closed all day; letters are piling up outside the door; his car is still in the car park; a light comes on at exactly seven o'clock every evening; yesterday you heard a phone ringing inside for a long time. Talk about what must, might or can't be true, and say what you would do.",
+        "promptMn": "12 тоотын хөршийг тань хоёр долоо хоногийн турш хэн ч хараагүй. Сэжүүрүүд: хөшиг нь өдөржин хаалттай; хаалганых нь гадаа захидал овоорсон; машин нь зогсоолд хэвээрээ; орой бүр яг долоон цагт гэрэл асдаг; өчигдөр дотор нь утас удаан дуугарсан. Юу үнэн байх ёстой, байж магадгүй, байх боломжгүй талаар must, might, can't ашиглан ярьж, өөрөө юу хийхээ хэлээрэй.",
+        "points": ["Say what you are sure about (must / can't) and give your reason", "Suggest at least three possible explanations (might / may / could)", "Use modal + be + -ing for what he might be doing now", "Say which explanation is the most likely", "Say what you would do next"],
+        "phrases": ["He can't be…, because…", "He must be…", "He might be …-ing.", "It could be that…", "Apparently, …", "I suspect that…", "The most likely explanation is that…"],
+        "targetWords": ["clue", "likely", "apparently", "suspect"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Well, let's look at the clues. The curtains have been closed for two weeks and the letters are piling up, so he can't be at home — nobody leaves their post outside the door for that long. But his car is still in the car park, so he can't be on a driving holiday. He might be travelling abroad, or he could be staying with relatives in the countryside. He may even be in hospital. The light comes on at exactly seven every evening, so it must be on a timer. People do that when they're worried about burglars, so he must be away on a trip that he planned. And the phone was ringing for a long time, so somebody must be trying to reach him, which means his family might not know where he is. That's the clue that worries me. Apparently, he lives alone. I suspect the most likely explanation is a long holiday, but I can't be sure, so first I'd knock on the door, and then I'd ask the other neighbours or call the building manager."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "That café is full every evening. The food ___ good.", "options": ["might not be", "can't be", "must be"], "answer": 2, "explanation": "The evidence makes you sure → must be." },
+        { "type": "mcq", "skill": "grammar", "prompt": "'Is that the new mayor over there?' 'It ___ be her. She's on a visit to Japan this week.'", "options": ["can't", "mustn't", "might"], "answer": 0, "explanation": "You are sure it is not her → can't. 'Mustn't' is not used for deductions." },
+        { "type": "gap", "skill": "grammar", "prompt": "I've no idea why the road is closed. They ___ be repairing it, or there could be an accident.", "answers": ["might", "may", "could"], "explanation": "'I've no idea' → only a possibility → might / may / could + be + -ing." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "He mustn't be the owner because he's only fifteen.", "answers": ["He can't be the owner because he's only fifteen.", "He couldn't be the owner because he's only fifteen."], "explanation": "A negative deduction (I'm sure he isn't) → can't, not mustn't." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a deduction about what is happening now.", "answer": "They must be building a new car park." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Apparently, the old cinema is going to be flats' means…", "options": ["I'm completely sure about the cinema.", "I heard this about the cinema, but I haven't checked it.", "Everybody can see what is happening to the cinema.", "The cinema became flats a long time ago."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1p-08-l3",
+      "title": "Getting involved",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural conversation between neighbours about a local problem and understand the details and their plans",
+        "Use vocabulary for community action: volunteer, petition, council, raise money",
+        "Pronounce a, an and the as weak forms, and choose /ðə/ or /ði/ correctly",
+        "Present an idea for a project that would improve your neighbourhood"
+      ],
+      "warmup": {
+        "intro": "Think about your own neighbourhood. Is there a place that brings people together — a library, a sports ground, a courtyard? What would you do if someone decided to close it?",
+        "questions": [
+          { "type": "mcq", "prompt": "A person who does a job without being paid, because they want to help, is a…", "options": ["resident", "suspect", "volunteer"], "answer": 2, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "You will hear two neighbours reading a notice on the door of their local library. One of them says, 'It can't be true!' How does she probably feel?", "options": ["bored", "shocked and upset", "pleased"], "answer": 1, "skill": "listening", "tag": "prediction", "explanation": "'It can't be true!' shows that the speaker finds the news hard to believe — usually because it is bad news." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "volunteer", "pos": "noun / verb", "ipa": "/ˌvɒlənˈtɪə(r)/",
+          "definition": "a person who does a job without being paid because they want to help; to offer to do something without being paid",
+          "mn": "сайн дурын ажилтан; сайн дураараа ажиллах, сайн дураар хийх",
+          "examples": ["The community garden is run completely by volunteers.", "She volunteers at an animal shelter every Saturday."],
+          "collocations": ["work as a volunteer", "volunteer to do something", "a team of volunteers", "volunteer at a shelter"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Stress the last syllable: volunTEER. And 'volunteer' already means 'unpaid', so don't say 'a free volunteer' or 'an unpaid volunteer'.",
+          "note": "Adjective: voluntary — 'voluntary work'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "charity", "pos": "noun", "ipa": "/ˈtʃærəti/",
+          "definition": "an organisation that collects money to help people or animals in need; the money or help that is given",
+          "mn": "буяны байгууллага; буяны үйлс, хандив тусламж",
+          "examples": ["The shop gives ten per cent of its profits to a local charity.", "All the money from the concert will go to charity."],
+          "collocations": ["give money to charity", "a local charity", "charity work", "a charity event"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "For the general idea, there is no article: 'give money to charity', not 'to the charity' (unless you mean one particular organisation).",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "donate", "pos": "verb", "ipa": "/dəʊˈneɪt/",
+          "definition": "to give money, food, clothes, etc. to a person or an organisation in order to help",
+          "mn": "хандивлах",
+          "examples": ["Local businesses donated books and computers to the school.", "You can donate online or put money in the box by the door."],
+          "collocations": ["donate money", "donate to charity", "donate blood", "donate something to someone"],
+          "synonyms": ["give"], "antonyms": [],
+          "mistake": "The pattern is 'donate something TO someone': 'He donated fifty books to the library', not 'He donated the library fifty books'.",
+          "note": "Noun: donation — 'make a donation'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "protest", "pos": "noun / verb", "ipa": "/ˈprəʊtest/ (noun), /prəˈtest/ (verb)",
+          "definition": "an event at which people show publicly that they strongly disagree with something; to show this",
+          "mn": "эсэргүүцлийн жагсаал, эсэргүүцэл; эсэргүүцэх",
+          "examples": ["Hundreds of residents joined the protest outside the town hall.", "Students are protesting against the rise in bus fares."],
+          "collocations": ["hold a protest", "a peaceful protest", "protest against something", "join a protest"],
+          "synonyms": ["demonstration"], "antonyms": [],
+          "mistake": "In British English say 'protest AGAINST something': 'They protested against the plan', not 'They protested for stopping the plan'. The stress changes: noun PROtest, verb proTEST.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "petition", "pos": "noun", "ipa": "/pəˈtɪʃn/",
+          "definition": "a document that many people sign in order to ask someone in authority to do or change something",
+          "mn": "олон хүний гарын үсэг цуглуулсан өргөдөл, шаардах бичиг",
+          "examples": ["More than two thousand people have signed the petition to save the park.", "We're going to hand the petition to the mayor on Friday."],
+          "collocations": ["sign a petition", "start a petition", "an online petition", "a petition against something"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'sign' a petition — not 'write our name in a petition' or 'vote a petition'. It is 'a petition AGAINST the closure' or 'a petition TO save the library'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "council", "pos": "noun", "ipa": "/ˈkaʊnsl/",
+          "definition": "the group of people who are elected to govern a town, city or district and to provide local services",
+          "mn": "хот, дүүргийн зөвлөл; орон нутгийн захиргаа",
+          "examples": ["The council has decided to close two libraries to save money.", "You should report the broken street light to the council."],
+          "collocations": ["the local council", "the city council", "a council meeting", "a council member"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'council' (a group that governs) with 'counsel' (advice; a lawyer) — they sound the same. A member of a council is a 'councillor'.",
+          "note": "In Britain 'the council' runs local services such as rubbish collection, libraries and road repairs, so people often say 'Call the council' when something in the street is broken.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "get involved", "pos": "phrase", "ipa": "/ˌɡet ɪnˈvɒlvd/",
+          "definition": "to start to take part in an activity or a situation",
+          "mn": "оролцох, идэвхтэй оролцож эхлэх",
+          "examples": ["There are lots of ways to get involved in your community.", "More young people are getting involved in local politics."],
+          "collocations": ["get involved in something", "get involved with a charity", "want to get involved", "get actively involved"],
+          "synonyms": ["take part", "join in"], "antonyms": [],
+          "mistake": "The preposition is 'in' for activities: 'get involved IN a project', not 'get involved to a project'. And don't forget 'get': 'I want to get involved', not 'I want to involve'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "raise money", "pos": "phrase", "ipa": "/ˌreɪz ˈmʌni/",
+          "definition": "to collect money for a particular purpose, especially for a charity or a project",
+          "mn": "мөнгө цуглуулах, хөрөнгө босгох",
+          "examples": ["The children raised money for the hospital by selling cakes.", "We're trying to raise money to repair the playground."],
+          "collocations": ["raise money for charity", "raise money to do something", "raise money by doing something", "help to raise money"],
+          "synonyms": ["fundraise"], "antonyms": [],
+          "mistake": "Use 'raise', not 'rise': 'raise money'. 'Rise' never has an object (Prices rise), but 'raise' always has one (raise money, raise prices).",
+          "note": "The activity is called fundraising: 'a fundraising event'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "elderly", "pos": "adjective", "ipa": "/ˈeldəli/",
+          "definition": "(of people) old — a polite word",
+          "mn": "өндөр настай, ахмад настай",
+          "examples": ["Volunteers deliver hot meals to elderly residents twice a week.", "The library is important for the elderly, who may not have the internet at home."],
+          "collocations": ["elderly people", "an elderly neighbour", "the elderly", "care for the elderly"],
+          "synonyms": ["old"], "antonyms": ["young"],
+          "mistake": "'Elderly' is an adjective, not an adverb, although it ends in -ly. 'The elderly' means old people as a group and takes a plural verb: 'The elderly need more support', not 'The elderlies' or 'an elderly'.",
+          "note": "More polite than 'old': 'an elderly man' sounds respectful, while 'an old man' can sound rude.",
+          "level": "B2", "difficulty": 2
+        }
+      ],
+      "listening": {
+        "id": "l-library-notice",
+        "title": "A notice on the library door",
+        "kind": "conversation",
+        "context": "Helen and Omar live in the same street. One morning they meet outside their local library, where a notice has just appeared on the door.",
+        "speakers": [
+          { "name": "Omar", "voice": "male", "accent": "en-GB" },
+          { "name": "Helen", "voice": "female", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Omar", "text": "Morning, Helen. What's everyone looking at?" },
+          { "speaker": "Helen", "text": "Have you seen this notice? The council wants to close the library at the end of June. It can't be true!" },
+          { "speaker": "Omar", "text": "Let me see. Hmm. Well, it's on official paper, so it must be true. I suppose they're trying to save money." },
+          { "speaker": "Helen", "text": "But this place is always busy! There's a homework club, a computer class for the elderly, story time for the little ones on Saturdays…" },
+          { "speaker": "Omar", "text": "I know. My dad comes here every morning to read the papers. He doesn't have the internet at home, so this is the only place he can go." },
+          { "speaker": "Helen", "text": "Exactly. Well, I'm not going to just stand here and complain. Apparently, someone's already started a petition. They need a thousand signatures before the council meeting." },
+          { "speaker": "Omar", "text": "A thousand? That might be difficult. There are only about four hundred people in our street." },
+          { "speaker": "Helen", "text": "Yes, but people from the whole district use this library. And we could put the petition online as well." },
+          { "speaker": "Omar", "text": "True. And what about a protest? You know, outside the town hall, on the day of the meeting." },
+          { "speaker": "Helen", "text": "Good idea, as long as it's peaceful. And I was thinking, if money's the problem, we could offer to help. Volunteers could open the library at weekends, so the council would only have to pay the staff for five days." },
+          { "speaker": "Omar", "text": "Hmm, I'm not sure they'd agree to that. But we could raise money. A book sale, maybe? I've got about two hundred books I could donate." },
+          { "speaker": "Helen", "text": "Two hundred? Your flat must be full of them!" },
+          { "speaker": "Omar", "text": "It is. My wife will be delighted. So, when's this council meeting?" },
+          { "speaker": "Helen", "text": "The twelfth of June, at six in the evening. That gives us about three weeks." },
+          { "speaker": "Omar", "text": "Right. I've never got involved in anything like this before, but I'm in. Where do I sign?" },
+          { "speaker": "Helen", "text": "The petition's at the front desk. Come on, let's go in. And bring your dad tomorrow. We're going to need him." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What are Helen and Omar mainly talking about?", "options": ["A new library that is opening in June", "How to stop the council from closing their local library", "Omar's father and his problems with the internet", "A book that Helen wants to borrow"], "answer": 1 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Omar feel about the campaign at the end of the conversation?", "options": ["He thinks it is a waste of time.", "He is angry with Helen.", "He wants to lead it himself.", "He is new to this kind of thing, but he is ready to help."], "answer": 3 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "Why is Omar sure that the notice is real?", "options": ["It is printed on official paper.", "A council worker told him.", "He read about it in the newspaper.", "His father heard about it."], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "Omar's father uses the library because he has no internet at home.", "answer": "true" },
+          { "type": "gap", "tag": "detail", "prompt": "The petition needs a ___ signatures before the council meeting.", "answers": ["thousand", "1000", "1,000"] },
+          { "type": "mcq", "tag": "detail", "prompt": "What is Helen's idea for saving the council money?", "options": ["Closing the library on Saturdays", "Charging people to borrow books", "Volunteers opening the library at weekends", "Moving the library to a smaller building"], "answer": 2 },
+          { "type": "tfng", "tag": "detail", "prompt": "Omar is sure that the council will accept Helen's idea about volunteers.", "answer": "false", "explanation": "He says, 'I'm not sure they'd agree to that.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "The council plans to build flats where the library is now.", "answer": "not_given", "explanation": "Omar guesses that the council wants to save money, but nobody says what will happen to the building." },
+          { "type": "mcq", "tag": "detail", "prompt": "When is the council meeting?", "options": ["On 6 June at twelve o'clock", "On 12 June at six in the evening", "On the last day of June", "In three days' time"], "answer": 1 }
+        ],
+        "expressions": [
+          { "phrase": "It can't be true!", "meaning": "used to show that you are shocked and find something hard to believe", "mn": "Арай ч үгүй байлгүй! Худлаа байлгүй дээ!" },
+          { "phrase": "I suppose…", "meaning": "I think this is probably true, although I'm not certain", "mn": "… байх даа, … гэж бодож байна" },
+          { "phrase": "as long as", "meaning": "only if; on condition that", "mn": "… л бол, … гэсэн нөхцөлтэйгөөр" },
+          { "phrase": "I'm in.", "meaning": "an informal way to say that you want to take part", "mn": "Би оролцъё. Намайг тоолоорой." },
+          { "phrase": "Where do I sign?", "meaning": "said, often with humour, to show that you are ready to join something", "mn": "Хаана гарын үсэг зурах вэ? (= Би бэлэн байна)" }
+        ]
+      },
+      "pronunciation": "weak-articles",
+      "speaking": {
+        "id": "s-community-project",
+        "type": "presentation",
+        "prompt": "The residents of your building or street are meeting to discuss how to improve the neighbourhood. Present one idea for a community project — for example a clean-up day, a community garden, a safer playground or help for elderly neighbours. Explain the problem, your idea, who could get involved and how you would pay for it.",
+        "promptMn": "Танай байр эсвэл гудамжны оршин суугчид хорооллоо хэрхэн сайжруулах талаар хэлэлцэхээр цугларчээ. Олон нийтийн нэг төслийн санаа танилцуулна уу — жишээ нь их цэвэрлэгээний өдөр, хамтын цэцэрлэг, аюулгүй тоглоомын талбай, өндөр настай хөршүүдэд туслах ажил. Асуудал нь юу болох, таны санаа, хэн оролцож болох, зардлыг хэрхэн шийдэхээ тайлбарлаарай.",
+        "points": ["Describe the problem in your neighbourhood", "Explain your idea clearly", "Say who could get involved and what the volunteers would do", "Say how you would raise money or get help from the council", "Finish by inviting people to join"],
+        "phrases": ["I'd like to talk about…", "As you all know, …", "My idea is to…", "We would need about … volunteers.", "To pay for it, we could…", "If we all get involved, …", "So, who's in?"],
+        "targetWords": ["volunteer", "raise money", "council", "get involved", "elderly"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Good evening, everyone. I'd like to talk about the courtyard behind our building. As you all know, it's in a terrible state. The benches are broken, there's litter everywhere, and at night it's so dark that elderly residents are afraid to walk through it. The children have nowhere safe to play. My idea is to turn the courtyard into a small community garden with a play area. First, we'd organise a clean-up day one Saturday in May. We would need about twenty volunteers to pick up the litter, paint the benches and plant some trees. To pay for the paint and the plants, we could raise money with a second-hand sale, and I think we should also ask the council for new lights — that's their job, after all. A local shop might donate some tools as well. It's not a big project, but if we all get involved, the courtyard could become a place where neighbours actually meet and talk. So, who's in?"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you sign a petition, you…", "options": ["pay money to a charity", "add your name to a document that asks for a change", "agree to work without being paid", "promise to move to another district"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The school is trying to ___ money for a new sports hall.", "answers": ["raise"], "options": ["rise", "lift", "raise", "grow"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["volunteer", "a person who helps without being paid"], ["charity", "an organisation that helps people in need"], ["council", "the people who govern a town or district"], ["elderly", "old (a polite word)"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In which phrase is 'the' pronounced /ði/?", "options": ["the bus stop", "the council", "the petition", "the elderly"], "answer": 3, "explanation": "'Elderly' begins with a vowel sound, so 'the' is /ði/. Before a consonant sound it is /ðə/." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Which word needs 'an', not 'a'?", "options": ["hour", "university", "European city", "one-way street"], "answer": 0, "explanation": "The h in 'hour' is silent, so the word begins with a vowel sound: an hour. 'University' and 'European' begin with /j/, and 'one' begins with /w/." },
+        { "type": "tfng", "skill": "listening", "prompt": "Omar offers to give some of his own books for a book sale.", "answer": "true", "explanation": "'I've got about two hundred books I could donate.'" }
+      ]
+    },
+    {
+      "id": "b1p-08-l4",
+      "title": "Dear Sir or Madam",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Choose correctly between a / an, the and no article",
+        "Use vocabulary for public services: provide, funding, maintain, access, complaint",
+        "Use polite, formal phrases to report a problem and ask for action",
+        "Write a formal email to the local council about a problem in your neighbourhood (130–170 words)"
+      ],
+      "warmup": {
+        "intro": "Mongolian has no articles: 'Би шинэ байранд амьдардаг' has no word for 'a'. In English, a singular countable noun can almost never stand alone — it needs a, the, my, this…",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["I live in new flat near the park.", "I live in a new flat near the park.", "I live in a new flat near park."], "answer": 1, "skill": "grammar", "explanation": "'Flat' and 'park' are singular countable nouns, so both need an article: a new flat (first mention), the park (we know which one)." },
+          { "type": "mcq", "prompt": "Which of these is a public service?", "options": ["a private gym", "a clothes shop", "rubbish collection", "a restaurant"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "public services", "pos": "noun (plural)", "ipa": "/ˌpʌblɪk ˈsɜːvɪsɪz/",
+          "definition": "services such as schools, hospitals, transport and rubbish collection that the government or the local council provides for everyone",
+          "mn": "нийтийн үйлчилгээ, төрийн үйлчилгээ",
+          "examples": ["Good public services make a city a better place to live.", "Taxes pay for public services such as schools and hospitals."],
+          "collocations": ["provide public services", "improve public services", "cuts to public services", "pay for public services"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "No article when you speak in general: 'Public services are important', not 'The public services are important'. And the adjective is 'public' — not 'publics services'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "healthcare", "pos": "noun", "ipa": "/ˈhelθkeə(r)/",
+          "definition": "the services that look after people's health, such as doctors, hospitals and clinics",
+          "mn": "эрүүл мэндийн тусламж үйлчилгээ",
+          "examples": ["Everyone should have access to good healthcare.", "Rural areas often have a shortage of healthcare workers."],
+          "collocations": ["access to healthcare", "free healthcare", "the healthcare system", "healthcare workers"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable and usually has no article: 'Healthcare is expensive', not 'A healthcare is expensive' or 'healthcares'.",
+          "note": "Also written as two words: health care.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "provide", "pos": "verb", "ipa": "/prəˈvaɪd/",
+          "definition": "to give someone something that they need, or to make it available",
+          "mn": "хангах, олгох, (үйлчилгээ) үзүүлэх",
+          "examples": ["The school provides free meals for the youngest children.", "This bus provides a link between the villages and the hospital."],
+          "collocations": ["provide a service", "provide someone with something", "provide something for someone", "provide information"],
+          "synonyms": ["supply", "offer"], "antonyms": [],
+          "mistake": "There are two patterns: 'provide someone WITH something' or 'provide something FOR someone'. Say 'The school provides students with books', not 'provides students books'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "funding", "pos": "noun", "ipa": "/ˈfʌndɪŋ/",
+          "definition": "money that a government or an organisation gives for a particular purpose",
+          "mn": "санхүүжилт",
+          "examples": ["The hospital needs more funding to buy new equipment.", "The project lost its funding when the government changed."],
+          "collocations": ["government funding", "funding for something", "cut funding", "receive funding"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable: 'more funding', not 'a funding' or 'fundings'. The preposition is 'for': 'funding FOR schools'.",
+          "note": "Verb: fund (= pay for) — 'The library is funded by the council.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "authorities", "pos": "noun (plural)", "ipa": "/ɔːˈθɒrətiz/",
+          "definition": "the people or organisations that have the official power to make decisions for a country or an area",
+          "mn": "эрх бүхий байгууллагууд, холбогдох албаныхан",
+          "examples": ["Residents have asked the authorities to repair the bridge.", "The local authorities are responsible for street lighting."],
+          "collocations": ["the local authorities", "the city authorities", "report something to the authorities", "the health authorities"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "In this meaning it is plural and has 'the': 'THE authorities have decided', not 'authority have decided'. The singular 'authority' usually means the power itself: 'She has the authority to sign.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "maintain", "pos": "verb", "ipa": "/meɪnˈteɪn/",
+          "definition": "to keep a building, a road, a machine, etc. in good condition by checking and repairing it regularly",
+          "mn": "арчлах, засвар үйлчилгээ хийж хэвийн байлгах",
+          "examples": ["The council is responsible for maintaining the roads.", "The playground is new, but nobody maintains it, so it already looks old."],
+          "collocations": ["maintain the roads", "maintain a building", "well maintained", "poorly maintained"],
+          "synonyms": ["look after"], "antonyms": ["neglect"],
+          "mistake": "The noun is 'maintenance' /ˈmeɪntənəns/, not 'maintainance' — both the spelling and the vowel sound change.",
+          "note": "It also means 'to keep something at the same level': 'maintain a high standard'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "access", "pos": "noun / verb", "ipa": "/ˈækses/",
+          "definition": "the chance or right to use something or to reach a place; to reach or use something",
+          "mn": "хүртээмж, ашиглах (нэвтрэх) боломж; хандах, нэвтрэх",
+          "examples": ["Many families on the outskirts have no access to public transport.", "The new ramp gives wheelchair users access to the library."],
+          "collocations": ["have access to something", "access to healthcare", "easy access", "provide access"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "As a noun it takes 'to': 'access TO the internet'. As a verb it has no preposition: 'You can access the service online', not 'access to the service'.",
+          "note": "Adjective: accessible — 'The station is not accessible for wheelchair users.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "issue", "pos": "noun", "ipa": "/ˈɪʃuː/",
+          "definition": "an important subject or problem that people are discussing or need to deal with",
+          "mn": "асуудал, тулгамдсан сэдэв",
+          "examples": ["Parking is a big issue in our district.", "I am writing to raise an issue that affects everyone in our building."],
+          "collocations": ["raise an issue", "deal with an issue", "a serious issue", "a key issue"],
+          "synonyms": ["problem", "matter"], "antonyms": [],
+          "mistake": "We 'raise' an issue (= mention it) and 'deal with' or 'address' an issue — not 'say an issue' or 'solve with an issue'.",
+          "note": "'Issue' sounds more neutral and polite than 'problem', which is why it is so common in formal emails and meetings.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "complaint", "pos": "noun", "ipa": "/kəmˈpleɪnt/",
+          "definition": "a statement in which you say that you are not satisfied with something",
+          "mn": "гомдол",
+          "examples": ["We have made several complaints about the noise, but nothing has changed.", "The council received over fifty complaints about the broken lift."],
+          "collocations": ["make a complaint", "a complaint about something", "a formal complaint", "deal with a complaint"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Complaint' is the noun and 'complain' is the verb: 'I want to make a complaint' or 'I want to complain', not 'I want to complaint' or 'do a complaint'. Both are followed by 'about'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "phrases": [
+        { "phrase": "I am writing to draw your attention to…", "meaning": "used at the beginning of a formal letter or email to introduce a problem", "mn": "… асуудалд таны анхаарлыг хандуулахаар бичиж байна.", "register": "formal", "whenToUse": "As the first sentence of a formal email or letter to an organisation. It is too formal for speech or for friends — there you would say 'I wanted to tell you about…'.", "example": "I am writing to draw your attention to the condition of the playground in Park Street." },
+        { "phrase": "I would be grateful if you could…", "meaning": "a very polite way to ask someone to do something", "mn": "Та … өгвөл би талархах болно.", "register": "formal", "whenToUse": "For requests in formal emails and letters, especially to people you don't know. In conversation it sounds too stiff: say 'Could you…?' or 'Would you mind …-ing?'.", "example": "I would be grateful if you could send someone to inspect the lift." },
+        { "phrase": "As far as I know, …", "meaning": "used to say what you believe is true, although you may not have all the facts", "mn": "Миний мэдэхээр, …", "register": "neutral", "whenToUse": "When you report something but want to show that you are not completely certain. Natural in both speech and writing, including formal emails.", "example": "As far as I know, the street lights have not worked since March." },
+        { "phrase": "To make matters worse, …", "meaning": "used to add a second problem that makes a bad situation even more difficult", "mn": "Дээрээс нь, бүр дордуулах нь …", "register": "neutral", "whenToUse": "When you describe a problem and want to add another one. Fine in conversation, stories and emails of complaint.", "example": "The lift is broken and, to make matters worse, there are no lights on the stairs." },
+        { "phrase": "It's about time (that)…", "meaning": "used to say that something should already have happened", "mn": "… хийх цаг нь аль хэдийн болсон.", "register": "spoken", "whenToUse": "In conversation, to show that you are impatient or annoyed. Use the past simple after it, although the meaning is present. Don't use it in a formal email — write 'This problem should be dealt with urgently' instead.", "example": "It's about time the council repaired that road. It's been like this for years!" }
+      ],
+      "grammar": "articles-a-the-zero",
+      "writing": {
+        "id": "w-council-email",
+        "type": "email_formal",
+        "prompt": "There is a problem in your neighbourhood that the local council should deal with — for example broken street lights, a dangerous road crossing, rubbish that is not collected or a playground in bad condition. Write a formal email to the council. Describe the problem and say exactly where it is, explain how it affects residents, and ask the council to take action.",
+        "promptMn": "Танай хороололд орон нутгийн захиргаа шийдвэрлэх ёстой нэг асуудал байна — жишээ нь гудамжны гэрэлтүүлэг асахгүй байгаа, аюултай явган хүний гарц, хог ачигдахгүй байгаа, эсвэл эвдэрсэн тоглоомын талбай. Захиргаанд албан имэйл бичээрэй. Асуудлыг тодорхойлж, яг хаана байгааг хэлээд, оршин суугчдад хэрхэн нөлөөлж байгааг тайлбарлан, арга хэмжээ авахыг хүснэ үү.",
+        "register": "formal",
+        "minWords": 130,
+        "maxWords": 170,
+        "points": ["Begin with a formal greeting and say why you are writing", "Describe the problem and exactly where it is — check every a / an / the", "Explain how it affects residents", "Ask politely for action", "Close formally"],
+        "phrases": ["Dear Sir or Madam,", "I am writing to draw your attention to…", "As far as I know, …", "To make matters worse, …", "I would be grateful if you could…", "I look forward to your reply.", "Yours faithfully,"],
+        "targetWords": ["issue", "complaint", "access", "maintain", "authorities"],
+        "sample": "Dear Sir or Madam,\n\nI am writing to draw your attention to a serious issue in Mill Lane. There is a pedestrian crossing outside the primary school, but the traffic lights at the crossing have not worked for over a month. As far as I know, two residents have already made a complaint, but nothing has been done.\n\nThe crossing is used by hundreds of children every morning. Drivers do not always stop, and last week a boy was nearly hit by a car. To make matters worse, the street lights near the school are also broken, so the crossing is very dark in the late afternoon. Elderly residents now avoid it, which means that they have no safe access to the bus stop.\n\nI understand that the council is responsible for maintaining the roads in our district. I would be grateful if you could send an engineer to repair the lights as soon as possible.\n\nI look forward to your reply.\n\nYours faithfully,\nB. Enkhjin"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "There's ___ problem with ___ lift in our building. It has been broken for a week.", "options": ["the / a", "a / the", "a / a"], "answer": 1, "explanation": "'A problem' = first mention; 'the lift in our building' = we know exactly which lift." },
+        { "type": "mcq", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["Public services are important for the society.", "The public services are important for the society.", "Public services are important for society."], "answer": 2, "explanation": "Both 'public services' and 'society' have a general meaning here, so neither takes 'the'." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["My sister works as", "nurse", "at the hospital", "in the city centre."], "wrongIndex": 1, "correction": "a nurse", "explanation": "a / an + job: works as a nurse." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "We made a ___ to the council about the rubbish, but nobody replied.", "answers": ["complaint"], "options": ["complaint", "complain", "funding", "access"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If the council maintains a road, it…", "options": ["builds it for the first time", "closes it to traffic", "sells it to a private company", "keeps it in good condition"], "answer": 3 },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is best in a formal email to the council?", "options": ["Hey, can you guys fix the lights?", "It's about time you fixed the lights!", "I would be grateful if you could repair the street lights.", "You must repair the lights or else."], "answer": 2 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-car-free-sundays",
+      "title": "The Street That Belongs to Everyone",
+      "genre": "article",
+      "text": [
+        "On the first Sunday of every month, something unusual happens in the town of Westbridge. At eight in the morning, the police close Station Road, the busiest street in the town, and for the next eight hours not a single car is allowed in. By ten o'clock the road is full again — but this time with cyclists, families, street musicians and children on scooters.",
+        "The idea came from a group of residents three years ago. 'The congestion was terrible, and the air was so bad that my son couldn't play outside,' says Maria Lopez, a nurse who has lived near Station Road for twenty years. 'We weren't trying to change the world. We just wanted one quiet day.' The group started a petition and collected four thousand signatures. At first the council said no. Shop owners were worried that they would lose customers, and the bus company complained that it would have to change its routes.",
+        "In the end, the council agreed to a trial of three Sundays, and the results surprised everyone. On the car-free days, the cafés and shops in Station Road took about a third more money than on a normal Sunday, because people on foot stop and look, while drivers go straight past. Noise fell, and so did air pollution. 'Some of the shop owners who signed a letter against us are now asking for car-free Saturdays as well,' Maria laughs.",
+        "Not everybody is happy. People who live in the neighbouring streets say that the traffic has simply moved to their roads, and some elderly residents find it harder to reach the town centre when the buses take a different route. The council has promised a free minibus for anyone over seventy, but it is still looking for funding.",
+        "The event is now run by volunteers: about sixty of them put up the barriers, pick up litter and help visitors. Other towns have noticed, too. Last month, officials from two nearby councils came to watch for the third time. 'They must think it works,' says Maria, 'or they wouldn't keep coming back with their notebooks.'"
+      ],
+      "glossary": [
+        { "term": "scooter", "meaning": "a child's vehicle with two small wheels and a handle, which you push along with one foot", "mn": "скүүтэр (хүүхдийн өшиглөж явдаг дугуй)" },
+        { "term": "trial", "meaning": "a short test to find out whether something works well", "mn": "туршилт" },
+        { "term": "barrier", "meaning": "a fence or a bar that stops people or vehicles from going somewhere", "mn": "хаалт, хашлага" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why Westbridge has the worst traffic in the country", "How to organise a street music festival", "Why shop owners in Westbridge are losing money", "How a residents' idea to close a busy street to cars once a month has worked out"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Station Road is closed to cars every Sunday.", "answer": "false", "explanation": "Paragraph 1: only 'on the first Sunday of every month'." },
+        { "type": "tfng", "tag": "detail", "prompt": "On car-free Sundays, the businesses in Station Road earn more than on a normal Sunday.", "answer": "true", "explanation": "Paragraph 3: they 'took about a third more money than on a normal Sunday'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Maria Lopez works at a hospital near Station Road.", "answer": "not_given", "explanation": "We know that she is a nurse and that she lives near Station Road, but the article does not say where she works." },
+        { "type": "short", "tag": "detail", "prompt": "How many signatures did the group collect on its petition? Write the number.", "answers": ["4000", "4,000", "four thousand", "4 000"], "explanation": "Paragraph 2: 'collected four thousand signatures'." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'a trial' is…", "options": ["a short test to see if something works", "a meeting in a court of law", "a special price for customers", "a complaint from residents"], "answer": 0 },
+        { "type": "match", "tag": "detail", "prompt": "Match the people with their worry or complaint.", "pairs": [["shop owners", "were afraid of losing customers"], ["the bus company", "did not want to change its routes"], ["people in neighbouring streets", "say the traffic has moved to their roads"], ["some elderly residents", "find it harder to reach the centre"]] },
+        { "type": "mcq", "tag": "inference", "prompt": "What does Maria mean when she says, 'They must think it works'?", "options": ["She knows that the visitors have already copied the idea.", "She is sure the visitors are impressed, because they keep returning.", "She thinks the visitors are obliged to like it.", "She doubts that the visitors understand the idea."], "answer": 1, "explanation": "'Must' is a deduction here: the visitors keep coming back, so Maria concludes that they believe the idea is a good one." },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["Residents collect signatures on a petition", "The council refuses the idea", "Three trial Sundays take place", "Officials from other councils come to watch"] }
+      ]
+    },
+    "listening": {
+      "id": "t-old-cinema",
+      "title": "Lights on in the old cinema",
+      "kind": "conversation",
+      "context": "Zoe and Ben are neighbours. They are walking past the old cinema in their street, which has been closed for years.",
+      "speakers": [
+        { "name": "Ben", "voice": "male", "accent": "en-US" },
+        { "name": "Zoe", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        { "speaker": "Ben", "text": "Hey, look at that. There are lights on inside the old cinema. Somebody must be working in there." },
+        { "speaker": "Zoe", "text": "Oh yeah. And there's a van outside. That place has been abandoned for, what, six years? I thought they were going to knock it down." },
+        { "speaker": "Ben", "text": "Me too. So what do you think it's going to be? It could be another supermarket." },
+        { "speaker": "Zoe", "text": "It can't be a supermarket. There's no car park, and anyway, we've already got three." },
+        { "speaker": "Ben", "text": "Good point. Flats, then? Everyone's building flats these days." },
+        { "speaker": "Zoe", "text": "It might be flats. But look at the van. It says 'Stage and Sound Limited'. Builders don't usually need a sound company." },
+        { "speaker": "Ben", "text": "Huh. So it might be a theatre. Or a music venue. Oh no. More noise at midnight." },
+        { "speaker": "Zoe", "text": "Oh, come on. This street's dead after six o'clock. A bit of life would be nice. Actually, wait. I remember now. Apparently, a local charity was trying to raise money to buy this place. My neighbour donated something last year." },
+        { "speaker": "Ben", "text": "A charity? What for?" },
+        { "speaker": "Zoe", "text": "A community arts centre, I think. Classes for kids, a small cinema, a café run by volunteers. That must be it." },
+        { "speaker": "Ben", "text": "OK, that's better than a nightclub. But they must need a fortune to repair that building. The roof's been leaking for years." },
+        { "speaker": "Zoe", "text": "Well, they got some funding from the council, as far as I know. And look, there's a notice on the door. Let's have a look." },
+        { "speaker": "Ben", "text": "It says, 'Opening in September. Volunteers needed for painting, every Saturday in August.'" },
+        { "speaker": "Zoe", "text": "There you go. So, what are you doing on Saturday?" },
+        { "speaker": "Ben", "text": "Painting, apparently." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What are Zoe and Ben doing in this conversation?", "options": ["Planning to buy the old cinema", "Complaining to the council about noise", "Trying to work out what the old cinema is going to become", "Looking for a new supermarket"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Why does Zoe say that it can't be a supermarket?", "options": ["The building is too small.", "There is no car park, and the area already has three supermarkets.", "The council has refused permission.", "The building is going to be knocked down."], "answer": 1 },
+        { "type": "mcq", "tag": "detail", "prompt": "Which clue makes Zoe think that it is not just flats?", "options": ["The lights inside the building", "The leaking roof", "The notice on the door", "The name of the company on the van"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Ben likes the idea of a music venue in his street.", "answer": "false", "explanation": "He says, 'Oh no. More noise at midnight.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Zoe's neighbour is going to work in the café at the arts centre.", "answer": "not_given", "explanation": "We only hear that Zoe's neighbour donated something last year." },
+        { "type": "gap", "tag": "detail", "prompt": "According to the notice, the arts centre is opening in ___.", "answers": ["September"] },
+        { "type": "mcq", "tag": "inference", "prompt": "What is Ben probably going to do on Saturday?", "options": ["Help to paint the building", "Watch a film at the cinema", "Go to a meeting at the council", "Look for a flat in another street"], "answer": 0, "explanation": "When Zoe asks about Saturday, he answers, 'Painting, apparently' — he accepts that he is going to volunteer." }
+      ],
+      "expressions": [
+        { "phrase": "Good point.", "meaning": "used to say that the other person has said something true that you hadn't thought of", "mn": "Зөв санаа. Тэр ч үнэн шүү." },
+        { "phrase": "these days", "meaning": "at the present time, compared with the past", "mn": "сүүлийн үед, өнөө үед" },
+        { "phrase": "Oh, come on.", "meaning": "used to show that you don't agree or think someone is being unreasonable", "mn": "Больж үз дээ. Тэгж бүү ярь." },
+        { "phrase": "That must be it.", "meaning": "I'm sure that is the explanation", "mn": "Яг тэр байх нь. Учир нь тэр байж." },
+        { "phrase": "There you go.", "meaning": "used when something shows that you were right", "mn": "Тэгээд л болоо. Харав уу?" }
+      ]
+    },
+    "writing": {
+      "id": "t-my-neighbourhood",
+      "type": "description",
+      "prompt": "Your city's website is collecting residents' views for a page called 'My Neighbourhood'. Write a description of your neighbourhood (120–160 words). Say where it is and what kind of place it is, describe one or two good things and one problem, say what you think must or might be the reason for the problem, and suggest what the authorities should do. Check every a / an / the.",
+      "promptMn": "Танай хотын вэбсайт 'Миний хороолол' нэртэй хуудсанд зориулж оршин суугчдын санал бодлыг цуглуулж байна. Хорооллоо дүрслэн бичээрэй (120–160 үг). Хаана байдаг, ямар газар болохыг хэлж, нэг хоёр сайн тал болон нэг асуудлыг дүрслээд, асуудлын шалтгаан юу байх ёстой, юу байж магадгүй талаар бичин, холбогдох байгууллагууд юу хийх ёстойг санал болгоно уу. A / an / the бүрийг шалгаарай.",
+      "register": "neutral",
+      "minWords": 120,
+      "maxWords": 160,
+      "points": ["Say where your neighbourhood is and what kind of place it is", "Describe one or two good things about it", "Describe one problem", "Say what must or might be the cause (modals of deduction)", "Suggest what the authorities should do"],
+      "phrases": ["I live in a… on the outskirts of…", "The best thing about the area is…", "However, there is one serious issue.", "It can't be…", "The council must know about it, because…", "I think the authorities should…"],
+      "targetWords": ["resident", "outskirts", "green space", "litter", "maintain"],
+      "sample": "I live in a quiet district on the northern outskirts of Erdenet, about fifteen minutes from the city centre by bus. Most of the buildings are old five-storey blocks of flats, and many of the residents have lived here all their lives, so people know their neighbours. The best thing about the area is the green space: there is a small park behind my building, and the air is cleaner than in the centre.\n\nHowever, there is one serious issue. The only playground in the district is in very bad condition. The swings are broken, and there is always litter on the ground. It can't be safe for small children. The council must know about it, because several parents have made complaints, so I suspect there is a shortage of funding. I think the authorities should repair the playground, provide more litter bins and maintain the area regularly."
+    },
+    "speaking": {
+      "id": "t-cars-in-centre",
+      "type": "opinion",
+      "prompt": "Some people think that private cars should not be allowed in city centres. Do you agree? Give your opinion with reasons, say what the results might be, and give an example from a town or city that you know.",
+      "promptMn": "Зарим хүн хотын төвд хувийн автомашин оруулахыг хориглох хэрэгтэй гэж үздэг. Та санал нийлэх үү? Үзэл бодлоо шалтгаантай нь хэлж, ямар үр дагавар гарч болохыг ярин, өөрийн мэдэх хот, суурингаас жишээ татна уу.",
+      "points": ["Say whether you agree, partly agree or disagree", "Give two reasons for your opinion", "Say what might or could happen as a result", "Give an example from a place you know"],
+      "phrases": ["Personally, I partly agree…", "It must cost people…", "That can't be good for…", "However, it will only work if…", "People might… and shops could…", "For example, …"],
+      "targetWords": ["congestion", "overcrowded", "infrastructure", "access", "provide"],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "Personally, I partly agree with this idea. In my city, congestion is one of the biggest issues. At rush hour the centre hardly moves, and it must cost people hundreds of hours every year. The air is another problem: all those cars can't be good for our health. So I think closing the centre to private cars could make a real difference. However, it will only work if the authorities provide good public transport first. At the moment the buses are overcrowded, and some people on the outskirts have no access to a bus at all. If you ban cars before you improve the infrastructure, residents might simply stop coming to the centre, and the shops could lose customers. For example, when one street near my office was closed to traffic, the cafés there got much busier — but a new car park had been built nearby first. So, in my opinion, it's a good idea, but it has to be done step by step."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "Dana has lived in Paris for ten years. She ___ speak French very well.", "options": ["can't", "must", "might not", "mustn't"], "answer": 1, "explanation": "A logical conclusion that you are sure about → must." },
+      { "type": "mcq", "skill": "grammar", "prompt": "'Whose bag is this?' 'I'm not sure. It ___ be Tom's — he was sitting here earlier.'", "options": ["must to", "can't", "might", "mustn't"], "answer": 2, "explanation": "'I'm not sure' → a possibility → might." },
+      { "type": "gap", "skill": "grammar", "prompt": "This ___ be the right bus stop. The sign says number 9, and we need number 23.", "answers": ["can't", "cannot", "couldn't"], "explanation": "You are sure it is not true → can't." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: They…", "sentence": "I'm sure they are having a party next door.", "keyword": "must", "answers": ["They must be having a party next door."], "explanation": "I'm sure + an activity in progress = must + be + -ing." },
+      { "type": "mcq", "skill": "grammar", "prompt": "I found ___ wallet in the street this morning, so I took ___ wallet to the police station.", "options": ["a / the", "the / a", "a / a", "the / the"], "answer": 0, "explanation": "First mention → a; second mention → the." },
+      { "type": "mcq", "skill": "grammar", "prompt": "___ litter is a growing problem in city parks.", "options": ["A", "The", "An", "— (no article)"], "answer": 3, "explanation": "Litter in general, and 'litter' is uncountable → no article." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "My uncle is engineer and he works in the Germany.", "answers": ["My uncle is an engineer and he works in Germany.", "My uncle is an engineer, and he works in Germany."], "explanation": "an + job; no article with the names of most countries." },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["She was", "best mayor", "the city", "has ever had."], "wrongIndex": 1, "correction": "the best mayor", "explanation": "the + superlative: the best mayor." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "There aren't enough homes in the city. In other words, there is a housing ___.", "options": ["congestion", "petition", "shortage", "complaint"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Thousands of people signed the ___ against the new motorway.", "answers": ["petition"], "options": ["petition", "charity", "funding", "clue"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["drop", "litter"], ["raise", "money"], ["commit", "a crime"], ["provide", "a service"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "They don't live in the centre. Their house is on the ___ of the city, near the last bus stop. (The word begins with o.)", "answers": ["outskirts"] }
+    ]
+  }
+}

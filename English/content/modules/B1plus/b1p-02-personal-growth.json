@@ -1,0 +1,932 @@
+{
+  "id": "b1p-02",
+  "level": "B1+",
+  "order": 2,
+  "title": "Personal Growth & Habits",
+  "topic": "Personal Development",
+  "description": "Talk about habits, goals and motivation: what you have been doing lately, how you have changed, and how you get used to new things.",
+  "descriptionMn": "Зуршил, зорилго, урам зоригийн тухай ярих: сүүлийн үед юу хийж байгаа, хэрхэн өөрчлөгдсөн, шинэ зүйлд хэрхэн дасдаг тухайгаа ярилцах.",
+  "objectives": [
+    { "text": "Use the present perfect continuous for recent and unfinished activities, and choose between it and the present perfect simple", "skills": ["grammar", "speaking"] },
+    { "text": "Use used to, be used to and get used to correctly to talk about past habits and things that are, or are becoming, familiar", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for habits, goals and motivation (stick to, willpower, put off, overcome, comfort zone)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about how habits are formed and a natural conversation about adjusting to life in a new city", "skills": ["reading", "listening"] },
+    { "text": "Describe a goal you have been working on and compare your life before and after a change, pronouncing 'used to' and 'I've been' naturally", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write an informal email that describes how you got used to a big change and encourages a friend", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Present perfect continuous (and present perfect simple)", "used to / be used to / get used to"],
+    "vocabulary": ["building and breaking habits", "goals and challenges", "motivation and encouragement", "adjusting to change"],
+    "reading": "A magazine article about what science says about forming and breaking habits",
+    "listening": "Two friends talk about getting used to life in a new city",
+    "speaking": "Describe a goal you have been working on, and compare your life before and after a big change",
+    "writing": "An informal email encouraging a friend who is facing a big change",
+    "pronunciation": "Connected speech: used to /ˈjuːstə/ and I've been /aɪv bɪn/"
+  },
+  "grammar": [
+    {
+      "id": "present-perfect-continuous",
+      "title": "Present perfect continuous",
+      "level": "B1+",
+      "summary": "We use the present perfect continuous (have/has been + -ing) for an activity that started in the past and is still going on, or has just stopped and has a result now. It focuses on the activity and how long it has lasted, not on the finished result.",
+      "summaryMn": "Present perfect continuous (have/has been + -ing) нь өнгөрсөнд эхэлж одоо ч үргэлжилж байгаа, эсвэл дөнгөж сая зогссон бөгөөд үр дүн нь одоо мэдэгдэж байгаа үйлдлийг илэрхийлнэ. Энэ цаг нь дууссан үр дүнг биш, үйлдлийг өөрийг нь болон хэр удаан үргэлжилснийг онцолдог. Монголоор ихэвчлэн '…-ж байгаа', '…-сээр байна' гэж орчуулагддаг тул present continuous-тай андуурах нь элбэг.",
+      "structure": [
+        "Positive: subject + have/has + been + verb-ing → I've been learning Spanish for six months. · She's been working hard lately.",
+        "Negative: subject + haven't/hasn't + been + verb-ing → I haven't been sleeping well recently.",
+        "Question: Have/Has + subject + been + verb-ing? → Have you been waiting long? · How long has he been living here?",
+        "Short answers: Yes, I have. / No, she hasn't.",
+        "Time expressions: for + a period (for two years) · since + a starting point (since January) · lately · recently · all day · all week · How long…?",
+        "State verbs (know, be, like, believe, understand, have = own) are not normally used in the continuous → I've known her for years. (not: I've been knowing her)"
+      ],
+      "usage": [
+        { "use": "An activity that started in the past and is still continuing (often with for, since, How long…?)", "example": "I've been going to the gym since March.", "useMn": "Өнгөрсөнд эхэлсэн, одоо ч үргэлжилж байгаа үйлдэл (ихэвчлэн for, since, How long…?-той)" },
+        { "use": "A recent activity that explains a present result — the activity may have just stopped", "example": "You look tired. — Yes, I've been studying all night.", "useMn": "Одоогийн байдлыг тайлбарлаж буй саяхны үйлдэл (үйлдэл дөнгөж зогссон байж болно)" },
+        { "use": "Repeated actions in a recent period (with lately, recently, this week)", "example": "I've been getting up at six lately.", "useMn": "Сүүлийн үед давтагдаж буй үйлдэл (lately, recently, this week-тэй)" },
+        { "use": "A temporary situation or a new habit up to now", "example": "He's been cycling to work this month to save money.", "useMn": "Одоог хүртэл үргэлжилж буй түр зуурын байдал эсвэл шинэ зуршил" }
+      ],
+      "examples": [
+        { "en": "I've been trying to drink more water this week.", "note": "A new habit that started recently and is still going on." },
+        { "en": "How long have you been learning English? — For about three years.", "note": "How long…? + present perfect continuous for an unfinished activity." },
+        { "en": "She's out of breath because she's been running.", "note": "The running has just stopped, but we can see the result now." },
+        { "en": "I've been reading that book about habits. I've read eighty pages so far.", "note": "Continuous = the activity (not finished). Simple = how much is done." },
+        { "en": "We've known each other since school.", "note": "'Know' is a state verb, so we use the present perfect simple." }
+      ],
+      "contrast": {
+        "with": "Present perfect simple",
+        "pairs": [
+          { "a": "I've been writing emails all morning.", "b": "I've written ten emails this morning.", "why": "Use the continuous to focus on the activity and how long it has lasted; use the simple to say how much or how many you have finished.", "whyMn": "Үйлдэл болон түүний үргэлжилсэн хугацааг онцлох бол continuous; хэдийг, хичнээнийг хийж дуусгаснаа хэлэх бол simple хэрэглэнэ." },
+          { "a": "She's been painting her room.", "b": "She's painted her room.", "why": "Continuous: the activity is probably not finished (perhaps she still has paint on her hands). Simple: the room is finished.", "whyMn": "Continuous: ажил дуусаагүй байж магадгүй (гарт нь будаг хэвээр байгаа ч юм уу). Simple: өрөөгөө будаж дууссан." },
+          { "a": "I've been living with my parents this year.", "b": "I've lived in this town all my life.", "why": "With 'live' and 'work' both forms are possible, but the continuous often sounds more temporary and the simple more permanent.", "whyMn": "'Live', 'work' үйл үгтэй хоёр хэлбэр хоёулаа болно; гэхдээ continuous нь түр зуурын, simple нь байнгын мэт сонсогддог." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "I am learning English for three years.", "right": "I've been learning English for three years.", "why": "With for/since and an activity that started in the past, use the present perfect continuous, not the present continuous.", "whyMn": "Өнгөрсөнд эхэлсэн үйлдлийг for/since-тэй хэлэхдээ present continuous биш, present perfect continuous хэрэглэнэ. Монголоор 'гурван жил сурч байна' гэдэг тул энэ алдаа маш түгээмэл." },
+        { "wrong": "I've been knowing him since 2019.", "right": "I've known him since 2019.", "why": "State verbs such as know, be, like and have (= own) are not used in the continuous.", "whyMn": "Know, be, like, have (= эзэмших) зэрэг төлөв байдлын үйл үгийг continuous хэлбэрт хэрэглэдэггүй." },
+        { "wrong": "She has been run every morning this month.", "right": "She has been running every morning this month.", "why": "After 'been', the main verb needs -ing.", "whyMn": "'Been'-ий дараах үндсэн үйл үг заавал -ing залгавартай байна." },
+        { "wrong": "I've been drinking three cups of coffee today.", "right": "I've drunk three cups of coffee today.", "why": "When you say how many or how much is completed, use the present perfect simple.", "whyMn": "Хэдийг, хичнээнийг дуусгаснаа хэлэх бол present perfect simple хэрэглэнэ." },
+        { "wrong": "I've been working here since two years.", "right": "I've been working here for two years.", "why": "Use 'for' + a period of time (for two years) and 'since' + the point when it started (since 2023).", "whyMn": "'For' + хугацааны урт (for two years = хоёр жилийн турш), 'since' + эхэлсэн цаг үе (since 2023 = 2023 оноос хойш). 'Since'-ийн ард хугацааны урт тавьдаггүй." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "You look exhausted! What ___?", "options": ["are you do", "have you been doing", "did you doing"], "answer": 1, "explanation": "A recent activity that explains a present result → have you been doing." },
+        { "type": "mcq", "prompt": "I ___ to go to bed earlier since the new year.", "options": ["am trying", "try", "have been trying"], "answer": 2, "explanation": "Started in the past (since the new year) and still continuing → have been trying." },
+        { "type": "mcq", "prompt": "How long ___ for the bus?", "options": ["has she been waiting", "is she waiting", "does she wait"], "answer": 0, "explanation": "How long…? + an unfinished activity → present perfect continuous." },
+        { "type": "mcq", "prompt": "We ___ each other for ten years.", "options": ["have been knowing", "are knowing", "have known"], "answer": 2, "explanation": "'Know' is a state verb, so use the present perfect simple." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["He's been reading four books this month.", "He's read four books this month.", "He's been read four books this month."], "answer": 1, "explanation": "A number of finished things (four books) → present perfect simple." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I ___ (learn) the guitar for six months, and I can already play five songs.", "answers": ["have been learning", "'ve been learning"], "explanation": "An activity that started six months ago and is still going on: have been learning." },
+        { "type": "gap", "prompt": "She's got flour on her hands because she ___ (bake) bread.", "answers": ["has been baking", "'s been baking"], "explanation": "A recent activity with a result you can see now: has been baking." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I am going to this gym since January.", "answers": ["I have been going to this gym since January.", "I've been going to this gym since January."], "explanation": "since + an activity that is still continuing → present perfect continuous, not present continuous." },
+        { "type": "transform", "prompt": "Rewrite as one sentence using the word given. Begin: She has…", "sentence": "She started studying Japanese two years ago, and she is still studying it.", "keyword": "for", "answers": ["She has been studying Japanese for two years.", "She's been studying Japanese for two years."], "explanation": "have/has been + -ing + for + a period of time." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I've been having this phone for three years.", "answers": ["I've had this phone for three years.", "I have had this phone for three years."], "explanation": "'Have' meaning 'own' is a state verb, so use the present perfect simple: I've had." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "used-to-be-get-used-to",
+      "title": "used to / be used to / get used to",
+      "level": "B1+",
+      "summary": "'Used to + verb' describes past habits and states that are finished. 'Be used to + noun / -ing' means that something is familiar and no longer strange. 'Get used to + noun / -ing' means that something is becoming familiar.",
+      "summaryMn": "'Used to + үйл үг' нь өмнө нь байнга хийдэг байсан, одоо больсон зуршил, байдлыг илэрхийлнэ ('…-даг байсан'). 'Be used to + нэр үг / -ing' нь ямар нэг зүйлд дассан, хачин санагдахаа больсон гэсэн утгатай ('дассан'). 'Get used to + нэр үг / -ing' нь дасаж байгаа үйл явцыг заана ('дасах'). Гурвуулаа 'used to' гэсэн үгтэй ч утга, бүтэц нь өөр тул сайн ялгаарай.",
+      "structure": [
+        "used to + infinitive (a past habit or state) → I used to bite my nails. · I didn't use to like coffee. · Did you use to play the piano?",
+        "be used to + noun / pronoun / verb-ing (it is normal for me now) → I'm used to the cold. · She's used to getting up early. · I'm not used to it.",
+        "get used to + noun / pronoun / verb-ing (become familiar with) → I'm getting used to my new job. · You'll get used to working from home. · I can't get used to it.",
+        "In 'be/get used to', 'to' is a preposition, so a verb after it takes -ing → used to driving (not: used to drive)",
+        "'Be/get used to' can be used in any tense → I was used to… · I've got used to… · I'll never get used to… · 'Used to + infinitive' exists only in the past."
+      ],
+      "usage": [
+        { "use": "used to: past habits and states that are not true now", "example": "I used to stay up until 2 a.m., but now I go to bed at eleven.", "useMn": "used to: одоо больсон өмнөх зуршил, байдал — '…-даг байсан'" },
+        { "use": "be used to: something is familiar, not strange or difficult any more", "example": "I've lived here for five years, so I'm used to the noise.", "useMn": "be used to: аль хэдийн дассан, хэвийн болсон — '…-д дассан'" },
+        { "use": "get used to: the process of becoming familiar with something", "example": "It took me a month to get used to waking up at six.", "useMn": "get used to: аажмаар дасах үйл явц — '…-д дасах, дасаж байна'" },
+        { "use": "not be used to / can't get used to: something still feels strange", "example": "I'm not used to eating so late.", "useMn": "not be used to / can't get used to: хараахан дасаагүй, хачин санагдсаар байгаа" }
+      ],
+      "examples": [
+        { "en": "I used to drink five cups of coffee a day. Now I only have one.", "note": "A past habit that is finished: used to + infinitive." },
+        { "en": "Nurses are used to working at night.", "note": "It's normal for them: be used to + -ing." },
+        { "en": "I'm slowly getting used to the new timetable.", "note": "The process is still happening." },
+        { "en": "At first the food was too spicy, but I've got used to it.", "note": "Present perfect of 'get used to': the process is complete." },
+        { "en": "Did you use to walk to school?", "note": "Questions and negatives: did/didn't + use to (without -d)." }
+      ],
+      "contrast": {
+        "with": "used to + infinitive",
+        "pairs": [
+          { "a": "I used to get up early.", "b": "I'm used to getting up early.", "why": "a = I got up early in the past, but I don't now. b = I get up early now, and it isn't difficult for me.", "whyMn": "a = өмнө нь эрт босдог байсан, одоо тэгдэггүй. b = одоо эрт босдог бөгөөд энэ нь надад хэцүү биш (дассан)." },
+          { "a": "I'm used to the cold.", "b": "I'm getting used to the cold.", "why": "'Be used to' = it is already familiar. 'Get used to' = it is still becoming familiar.", "whyMn": "'Be used to' = аль хэдийн дассан. 'Get used to' = дасаж байгаа, үйл явц үргэлжилж байна." },
+          { "a": "She used to live alone.", "b": "She isn't used to living alone.", "why": "a = a past situation that has changed. b = living alone is new and strange for her now.", "whyMn": "a = өмнө нь ганцаараа амьдардаг байсан (одоо үгүй). b = ганцаараа амьдрах нь түүнд одоо шинэ, дасаагүй зүйл." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "I'm used to get up early.", "right": "I'm used to getting up early.", "why": "After 'be/get used to', 'to' is a preposition: use a noun or verb-ing.", "whyMn": "'Be/get used to'-гийн 'to' нь угтвар үг тул ард нь нэр үг эсвэл -ing хэлбэр орно." },
+        { "wrong": "I use to go running every morning.", "right": "I usually go running every morning.", "why": "'Used to' has no present form. For present habits, use the present simple, often with 'usually'.", "whyMn": "'Used to' одоо цагт хэрэглэгддэггүй. Одоогийн зуршлыг present simple-ээр (ихэвчлэн 'usually'-тэй) илэрхийлнэ." },
+        { "wrong": "I used to living in the countryside.", "right": "I used to live in the countryside.", "why": "A past habit or state = used to + infinitive, with no 'be' and no -ing.", "whyMn": "Өмнөх зуршил, байдал = used to + үйл үгийн үндсэн хэлбэр; 'be' ч, -ing ч орохгүй." },
+        { "wrong": "I didn't used to like vegetables.", "right": "I didn't use to like vegetables.", "why": "After did/didn't, write 'use to' without -d.", "whyMn": "Did/didn't-ийн дараа -d-гүй 'use to' гэж бичнэ." },
+        { "wrong": "I used to the weather after a few weeks.", "right": "I got used to the weather after a few weeks.", "why": "When 'used to' means 'familiar with', it needs 'be' or 'get' before it.", "whyMn": "'Дассан, дасах' гэсэн утгаар хэрэглэхэд өмнө нь 'be' эсвэл 'get' заавал орно. Монголоор 'дассан' гэдэг ганц үг тул 'get'-ийг орхих нь элбэг." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "When I was a student, I ___ skip breakfast every day.", "options": ["used to", "am used to", "was used to"], "answer": 0, "explanation": "A past habit that is finished → used to + infinitive." },
+        { "type": "mcq", "prompt": "I've worked nights for years, so I ___ sleeping during the day.", "options": ["used to", "am used to", "get used"], "answer": 1, "explanation": "It is normal for me now → be used to + -ing." },
+        { "type": "mcq", "prompt": "Don't worry — you'll soon ___ the new system.", "options": ["used to", "be use to", "get used to"], "answer": 2, "explanation": "Become familiar with something → get used to." },
+        { "type": "mcq", "prompt": "She isn't used to ___ in front of so many people.", "options": ["speak", "speaking", "spoke"], "answer": 1, "explanation": "be used to + verb-ing." },
+        { "type": "mcq", "prompt": "Which sentence means 'Driving on the left was strange at first, but it is normal for me now'?", "options": ["I used to drive on the left.", "I'm getting used to driving on the left.", "I've got used to driving on the left."], "answer": 2, "explanation": "'I've got used to' = the process is complete, so it is normal now. 'I used to drive' is a past habit; 'I'm getting used to' means it is still a little strange." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I ___ to hate running, but now I love it.", "answers": ["used"], "explanation": "A past state that has changed: used to + infinitive." },
+        { "type": "gap", "prompt": "It's hard at first, but you'll get used to ___ (wake) up early.", "answers": ["waking"], "explanation": "get used to + verb-ing." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I'm not used to eat such spicy food.", "answers": ["I'm not used to eating such spicy food.", "I am not used to eating such spicy food."], "explanation": "be used to + verb-ing: eating." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Did you used to bite your nails?", "answers": ["Did you use to bite your nails?"], "explanation": "After 'did', write 'use to' without -d." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: I've…", "sentence": "Working from home was strange for me at first, but now it feels normal.", "keyword": "got", "answers": ["I've got used to working from home.", "I have got used to working from home.", "I've got used to working from home now.", "I have got used to working from home now."], "explanation": "have got used to + verb-ing = the process of becoming familiar is complete." }
+      ],
+      "prerequisites": ["present-perfect-continuous"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "used-to-linking",
+      "title": "Connected speech: used to /ˈjuːstə/ and I've been /aɪv bɪn/",
+      "category": "connected_speech",
+      "explanation": "In 'used to', the two words join together. The d of 'used' and the t of 'to' become one /t/, the s is /s/ (not /z/), and 'to' is weak: /ˈjuːstə/ — it sounds like 'yoosta'. Before a vowel sound, 'to' is /tu/: used to it /ˈjuːstu ɪt/. This is different from the verb 'used' (= utilised), which has /z/ and /d/: I used /juːzd/ a pen. In the present perfect continuous, 'have' is contracted and 'been' is short and weak: I've been /aɪv bɪn/, she's been /ʃiz bɪn/. The stress falls on the main verb, not on 'been'.",
+      "explanationMn": "'Used to' гэсэн хоёр үг нийлж дуудагдана. 'Used'-ийн d болон 'to'-гийн t нь нэг /t/ болж, s нь /z/ биш /s/ гэж дуудагдах ба 'to' сул дуудагдана: /ˈjuːstə/ — 'юүстэ' гэж сонсогдоно. Эгшгийн өмнө 'to' нь /tu/ болно: used to it /ˈjuːstu ɪt/. Харин 'ашигласан' гэсэн утгатай 'used' үйл үг /z/ болон /d/-тэй: I used /juːzd/ a pen. Present perfect continuous-д 'have' хураангуйлагдаж, 'been' богино, сул дуудагдана: I've been /aɪv bɪn/, she's been /ʃiz bɪn/. Өргөлт 'been' дээр биш, үндсэн үйл үг дээр унана.",
+      "items": [
+        { "display": "used to /ˈjuːstə/ — I used to smoke.", "say": "I used to smoke.", "tip": "One /t/ only, and /s/ not /z/: YOOS-tə." },
+        { "display": "didn't use to /ˈdɪdnt ˈjuːstə/ — I didn't use to like it.", "say": "I didn't use to like it.", "tip": "'Use to' and 'used to' sound exactly the same." },
+        { "display": "used to it /ˈjuːstu ɪt/ — I'm used to it.", "say": "I'm used to it.", "tip": "Before a vowel, 'to' is /tu/ and links to the next word." },
+        { "display": "get used to /ɡet ˈjuːstə/ — You'll get used to the cold.", "say": "You'll get used to the cold.", "tip": "Stress USED and COLD; 'to the' is quick and weak." },
+        { "display": "used /juːzd/ (= utilised) — I used an app to learn Spanish.", "say": "I used an app to learn Spanish.", "tip": "Here 'used' is a normal past verb with /z/ and /d/: yoozd." },
+        { "display": "I've been /aɪv bɪn/ — I've been running.", "say": "I've been running.", "tip": "'Been' is short, like 'bin'. Stress RUN." },
+        { "display": "she's been /ʃiz bɪn/ — She's been working late.", "say": "She's been working late.", "tip": "'She's been' is quick; stress WORK and LATE." }
+      ],
+      "shadowing": [
+        { "text": "I used to hate getting up early.", "stress": "I USED to HATE getting UP EARly.", "tip": "'Used to' = /ˈjuːstə/. Don't pronounce two separate t-sounds.", "difficult": ["used to"] },
+        { "text": "I'm still getting used to the weather.", "stress": "I'm STILL getting USED to the WEAther.", "tip": "Link 'getting used to' smoothly; 'to the' is weak.", "difficult": ["getting used to", "weather"] },
+        { "text": "I've been trying to eat less sugar.", "stress": "I've been TRYing to EAT LESS SUgar.", "tip": "'I've been' is quick and weak: /aɪv bɪn/.", "difficult": ["I've been"] },
+        { "text": "How long have you been learning English?", "stress": "How LONG have you been LEARNing ENGlish?", "tip": "'Have you been' is weak: /həv ju bɪn/.", "difficult": ["have you been"] }
+      ],
+      "spokenForms": [
+        { "written": "used to", "spoken": "/ˈjuːstə/ (yoosta)", "note": "It is pronounced this way even in careful speech. The spelling never changes: always write 'used to' in positive sentences." },
+        { "written": "I have been", "spoken": "/aɪv bɪn/ (I've bin)", "note": "In conversation the contraction is normal. The full form 'I have been' is for formal writing or for emphasis." },
+        { "written": "What have you been doing?", "spoken": "/ˈwɒtəv ju bɪn ˈduːɪŋ/", "note": "'Have' is reduced to /əv/ and links to 'what'. You need to understand it; you don't have to say it this fast." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-02-l1",
+      "title": "Small steps, big changes",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases for building and breaking habits",
+        "Understand the main idea, details and the writer's attitude in a longer article about how habits work",
+        "Talk about a habit you would like to build or break"
+      ],
+      "warmup": {
+        "intro": "Think of one thing you do every day without thinking — and one thing you keep promising yourself to start. Why is one so easy and the other so hard?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means the ability to control yourself and do something difficult, even when you don't feel like it?", "options": ["laziness", "luck", "talent", "willpower"], "answer": 3, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Small Steps, Big Changes: What Science Says About Habits'. What do you think it will say?", "options": ["That only people with very strong characters can change their habits", "That it is impossible to change a habit after the age of thirty", "That small, regular actions work better than big, sudden changes"], "answer": 2, "skill": "reading", "tag": "prediction", "explanation": "The title 'Small Steps, Big Changes' suggests that little actions lead to big results." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "willpower", "pos": "noun", "ipa": "/ˈwɪlpaʊə(r)/",
+          "definition": "the ability to control your own thoughts and actions in order to do something difficult",
+          "mn": "хүсэл зориг, сэтгэлийн хат",
+          "examples": ["It takes a lot of willpower to say no to chocolate.", "I don't have enough willpower to get up at five every morning."],
+          "collocations": ["have the willpower to do something", "strong willpower", "take a lot of willpower", "rely on willpower"],
+          "synonyms": ["self-control"], "antonyms": [],
+          "mistake": "'Willpower' is uncountable and written as one word: 'a lot of willpower', not 'a strong will power' or 'willpowers'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "stick to", "pos": "phrasal verb", "ipa": "/ˈstɪk tə/",
+          "definition": "to continue doing something that you have decided or promised to do, even when it is difficult",
+          "mn": "(төлөвлөгөө, шийдвэрээ) тууштай баримтлах, орхихгүй үргэлжлүүлэх",
+          "examples": ["It's easy to make a plan, but much harder to stick to it.", "She stuck to her diet for three months."],
+          "collocations": ["stick to a plan", "stick to a routine", "stick to your decision", "stick to a diet"],
+          "synonyms": ["keep to"], "antonyms": ["give up"],
+          "mistake": "The preposition is 'to': 'stick to a plan', not 'stick on a plan' or 'stick at a plan'. The past form is 'stuck': I stuck to it.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "consistent", "pos": "adjective", "ipa": "/kənˈsɪstənt/",
+          "definition": "always behaving or happening in the same way, especially a good way",
+          "mn": "тогтвортой, тууштай (байнга нэг хэвээр)",
+          "examples": ["You don't need to train hard, but you do need to be consistent.", "Consistent practice is the secret of learning a language."],
+          "collocations": ["be consistent", "consistent practice", "consistent effort", "stay consistent"],
+          "synonyms": ["regular", "steady"], "antonyms": ["inconsistent"],
+          "mistake": "'Consistent' doesn't mean 'continuous'. Consistent = regular and reliable (three times a week, every week); continuous = without stopping.",
+          "note": "Noun: consistency. Adverb: consistently — 'She consistently gets good marks.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "temptation", "pos": "noun", "ipa": "/tempˈteɪʃn/",
+          "definition": "a strong wish to have or do something that you know you should not; the thing that makes you feel this",
+          "mn": "уруу таталт, татагдах хүсэл",
+          "examples": ["I couldn't resist the temptation to check my phone.", "Keeping biscuits on your desk is a constant temptation."],
+          "collocations": ["resist the temptation", "give in to temptation", "the temptation to do something", "avoid temptation"],
+          "synonyms": ["urge"], "antonyms": [],
+          "mistake": "Say 'the temptation TO do something', not 'the temptation for doing': 'the temptation to stay in bed'.",
+          "note": "Adjective: tempting — 'That cake looks very tempting.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "resist", "pos": "verb", "ipa": "/rɪˈzɪst/",
+          "definition": "to stop yourself from having or doing something that you want",
+          "mn": "(хүслээ) тэвчих, биеэ барих, эсэргүүцэх",
+          "examples": ["I can never resist a second piece of cake.", "She couldn't resist buying the shoes when she saw the price."],
+          "collocations": ["resist the temptation", "can't resist doing something", "hard to resist", "resist the urge"],
+          "synonyms": [], "antonyms": ["give in"],
+          "mistake": "After 'resist', use a noun or verb-ing, not 'to + verb': 'I couldn't resist laughing', not 'I couldn't resist to laugh'.",
+          "note": "Adjective: irresistible (= impossible to resist).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "trigger", "pos": "noun / verb", "ipa": "/ˈtrɪɡə(r)/",
+          "definition": "something that makes a particular action or feeling start; to make something start",
+          "mn": "өдөөгч хүчин зүйл, түлхэц; өдөөх, эхлүүлэх",
+          "examples": ["For many people, stress is a trigger for unhealthy eating.", "The smell of coffee triggers my wish for something sweet."],
+          "collocations": ["a trigger for something", "trigger a habit", "trigger a memory", "identify your triggers"],
+          "synonyms": ["cause", "cue"], "antonyms": [],
+          "note": "In writing about habits, a 'trigger' (or 'cue') is the signal that starts the habit, such as a time, a place or a feeling.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "reward", "pos": "noun / verb", "ipa": "/rɪˈwɔːd/",
+          "definition": "something good that you get because you have done something well; to give someone a reward",
+          "mn": "шагнал, урамшуулал; шагнах, урамшуулах",
+          "examples": ["After a week of early mornings, I gave myself a small reward.", "She rewards herself with an episode of her favourite series after studying."],
+          "collocations": ["a reward for something", "reward yourself with something", "a small reward", "as a reward"],
+          "synonyms": ["prize", "treat"], "antonyms": ["punishment"],
+          "mistake": "Don't confuse 'reward' (for effort or good behaviour) with 'award' (an official prize, like an Oscar) or 'prize' (for winning a competition).",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "gradually", "pos": "adverb", "ipa": "/ˈɡrædʒuəli/",
+          "definition": "slowly, over a period of time; little by little",
+          "mn": "аажмаар, бага багаар",
+          "examples": ["Gradually, running became a normal part of my morning.", "Start with five minutes and gradually increase the time."],
+          "collocations": ["gradually increase", "gradually improve", "gradually become", "gradually reduce"],
+          "synonyms": ["little by little", "step by step", "slowly"], "antonyms": ["suddenly"],
+          "mistake": "Spelling: gradual + ly = gradually (double l), not 'gradualy'.",
+          "note": "Adjective: gradual — 'a gradual change'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "realistic", "pos": "adjective", "ipa": "/ˌriːəˈlɪstɪk/",
+          "definition": "sensible and possible to achieve; accepting things as they really are",
+          "mn": "бодитой, биелэх боломжтой",
+          "examples": ["Running a marathon next month isn't a realistic goal for a beginner.", "Be realistic — you can't change everything in one week."],
+          "collocations": ["a realistic goal", "be realistic about something", "a realistic plan", "realistic expectations"],
+          "synonyms": ["achievable", "sensible"], "antonyms": ["unrealistic"],
+          "mistake": "'Realistic' is not the same as 'real'. A real goal exists; a realistic goal is one that you can actually reach.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "break a habit", "pos": "phrase", "ipa": "/ˌbreɪk ə ˈhæbɪt/",
+          "definition": "to stop doing something that you do regularly, especially something bad",
+          "mn": "(муу) зуршлаасаа салах, зуршлаа хаях",
+          "examples": ["Experts say you can't break a habit just by wanting to.", "Breaking a habit is easier when you put a better one in its place."],
+          "collocations": ["break a bad habit", "break the habit of doing something", "a hard habit to break", "break the habit of a lifetime"],
+          "synonyms": ["kick a habit"], "antonyms": ["get into a habit", "form a habit"],
+          "mistake": "We 'break' a habit — not 'stop a habit', 'cut a habit' or 'leave a habit'.",
+          "note": "The opposite is 'get into the habit of (doing something)' or 'form a habit'. 'Kick a habit' is an informal alternative.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overnight", "pos": "adverb", "ipa": "/ˌəʊvəˈnaɪt/",
+          "definition": "suddenly or very quickly",
+          "mn": "нэг шөнийн дотор, гэнэт, маш хурдан",
+          "examples": ["Real change doesn't happen overnight.", "Nobody becomes fluent in English overnight."],
+          "collocations": ["happen overnight", "change overnight", "become famous overnight", "an overnight success"],
+          "synonyms": ["suddenly"], "antonyms": ["gradually"],
+          "mistake": "Write it as one word with no preposition: 'It changed overnight', not 'in overnight' or 'over night'.",
+          "note": "It also has a literal meaning: 'We stayed overnight in a hotel' (= for one night).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "effort", "pos": "noun", "ipa": "/ˈefət/",
+          "definition": "the physical or mental energy that you need to do something; an attempt to do something",
+          "mn": "хичээл зүтгэл, хүч чармайлт",
+          "examples": ["Learning a language takes time and effort.", "He made a real effort to arrive on time this week."],
+          "collocations": ["make an effort", "put effort into something", "take a lot of effort", "worth the effort"],
+          "synonyms": ["hard work", "attempt"], "antonyms": [],
+          "mistake": "Say 'MAKE an effort', not 'do an effort'. And we 'put effort INTO something', not 'on something'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-small-steps",
+        "title": "Small Steps, Big Changes: What Science Says About Habits",
+        "genre": "article",
+        "text": [
+          "Every January, millions of people decide to change their lives. They promise to exercise every day, give up sugar and read a book a week. By February, most of them are back on the sofa with a bar of chocolate. Does that mean they are lazy? Not at all, say researchers who study behaviour. The real problem is that most of us do not understand how habits work.",
+          "A habit is something we do almost automatically, and scientists often describe it as a loop with three parts. First, there is a trigger: a time, a place or a feeling that tells the brain to start. Then comes the action itself. Finally, there is a reward, which makes the brain want to repeat the loop. If you always eat biscuits while watching TV in the evening, the sofa is the trigger, eating is the action and the sweet taste is the reward. After enough repetitions, you reach for the packet without even deciding to.",
+          "Many people believe that a new habit takes 21 days to form, but this popular idea has little scientific support. In a well-known study at University College London, 96 volunteers each chose one new daily habit, such as drinking a bottle of water with lunch or running for fifteen minutes before dinner. On average, it took 66 days before the action felt automatic — and for some people it took more than eight months. The good news was that missing a single day made no real difference. What mattered was being consistent over time, not being perfect.",
+          "So why do so many good intentions fail? One reason is that we rely too much on willpower. It is hard to resist temptation at the end of a long, tiring day, so it is smarter to remove the temptation completely. If there are no biscuits in the house, you cannot eat them. Another reason is that our goals are not realistic. Someone who has not run for ten years will not suddenly enjoy running ten kilometres. It takes far less effort to begin with five minutes and gradually do more.",
+          "Experts also suggest connecting a new habit to an old one: do two minutes of stretching straight after you brush your teeth, for example. And if you want to break a habit, don't just try to stop. Keep the same trigger and a similar reward, but put a better action in the middle. None of this happens overnight. But if you choose one small change and stick to it, in a few months you may find that you are doing it without thinking at all."
+        ],
+        "glossary": [
+          { "term": "loop", "meaning": "a series of steps that is repeated again and again", "mn": "давтагдах тойрог, цикл" },
+          { "term": "volunteer", "meaning": "a person who offers to take part in something without being paid", "mn": "сайн дурын оролцогч" },
+          { "term": "good intentions", "meaning": "plans to do something good, which you may not actually carry out", "mn": "сайн санаа, сайхан зорилго (хэрэгжилгүй үлдэж болох)" },
+          { "term": "stretching", "meaning": "exercises in which you make your arms, legs and body longer to keep your muscles healthy", "mn": "суниах дасгал" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why people who fail to change their habits are lazy", "How to lose weight by giving up sugar", "How habits work and how to change them successfully", "Why January is the best month to start a new habit"], "answer": 2, "explanation": "The article explains the habit loop, how long habits take to form, and how to build or break them." },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the article, most people keep their New Year promises for at least six months.", "answer": "false", "explanation": "Paragraph 1: 'By February, most of them are back on the sofa'." },
+          { "type": "tfng", "tag": "detail", "prompt": "In the London study, it took 66 days on average before a new habit felt automatic.", "answer": "true", "explanation": "Paragraph 3: 'On average, it took 66 days before the action felt automatic'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The volunteers in the London study received money for taking part.", "answer": "not_given", "explanation": "The article describes what the volunteers did, but it says nothing about payment." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, a 'trigger' is…", "options": ["the signal that starts a habit", "the pleasure you feel afterwards", "a habit that is bad for you", "a promise you make in January"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "According to paragraph 3, how many days do many people believe a new habit takes to form? Write the number.", "answers": ["21", "21 days", "twenty-one", "twenty-one days", "twenty one", "twenty one days"], "explanation": "'Many people believe that a new habit takes 21 days to form.'" },
+          { "type": "match", "tag": "detail", "prompt": "Match each part of the biscuit example with its role in the habit loop.", "pairs": [["the sofa in the evening", "the trigger"], ["eating biscuits", "the action"], ["the sweet taste", "the reward"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude towards people who give up their new habits?", "options": ["Critical — they should simply try harder", "Amused — their promises are silly", "Hopeless — they will never be able to change", "Understanding — the method is the problem, not the person"], "answer": 3, "explanation": "The writer says they are 'not at all' lazy; the real problem is not understanding how habits work." },
+          { "type": "order", "tag": "detail", "prompt": "Put the writer's advice in the order it appears in the article.", "items": ["Remove the thing that tempts you", "Begin with a very small amount and slowly do more", "Attach the new habit to something you already do", "Swap a bad action for a better one"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "It's easy to make a study plan, but it's hard to ___ to it.", "answers": ["stick"], "options": ["stay", "hold", "stick", "put"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If a goal is realistic, it…", "options": ["is very exciting", "is possible to achieve", "has already been achieved", "is somebody else's idea"], "answer": 1 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["make", "an effort"], ["resist", "temptation"], ["break", "a bad habit"], ["reward", "yourself"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "You won't see results ___ — it takes months of regular practice.", "answers": ["overnight"], "options": ["overnight", "gradually", "lately", "consistently"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence describes a consistent person?", "options": ["Dana trained for six hours last Sunday and hasn't trained since.", "Dana wants to train but never has time.", "Dana trains only when she feels like it.", "Dana trains three times a week, every week."], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I can't walk past that bakery without buying something — the smell of fresh bread is too hard to ___. (The word begins with r.)", "answers": ["resist"] }
+      ]
+    },
+    {
+      "id": "b1p-02-l2",
+      "title": "What have you been working on?",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use the present perfect continuous for recent and unfinished activities",
+        "Choose between the present perfect simple and the present perfect continuous",
+        "Use vocabulary for goals and challenges: aim, put off, overcome, pay off",
+        "Describe a goal you have been working on"
+      ],
+      "warmup": {
+        "intro": "Quick check: how do you say that something started in the past and is still going on? Trust your first feeling.",
+        "questions": [
+          { "type": "mcq", "prompt": "I ___ English for three years, and I'm still learning.", "options": ["am learning", "have been learning", "was learning"], "answer": 1, "skill": "grammar", "explanation": "Started in the past + still continuing + 'for three years' → present perfect continuous." },
+          { "type": "mcq", "prompt": "If you 'put off' a task, you…", "options": ["finish it early", "ask someone else to do it", "decide to do it later"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "long-term", "pos": "adjective", "ipa": "/ˌlɒŋ ˈtɜːm/",
+          "definition": "continuing or lasting for a long time into the future",
+          "mn": "урт хугацааны",
+          "examples": ["My long-term goal is to study abroad.", "Small daily habits have long-term benefits for your health."],
+          "collocations": ["a long-term goal", "long-term plans", "long-term benefits", "a long-term solution"],
+          "synonyms": [], "antonyms": ["short-term"],
+          "note": "Write it with a hyphen before a noun: a long-term plan. In the noun phrase there is no hyphen: 'in the long term'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "challenge", "pos": "noun / verb", "ipa": "/ˈtʃælɪndʒ/",
+          "definition": "something new and difficult that tests your ability; to test someone's ability",
+          "mn": "сорилт, бэрхшээл; сорих",
+          "examples": ["Getting up at 5 a.m. was a real challenge at first.", "I like tasks that challenge me."],
+          "collocations": ["face a challenge", "a real challenge", "rise to the challenge", "a 30-day challenge"],
+          "synonyms": ["test", "difficulty"], "antonyms": [],
+          "mistake": "Don't use 'challenge' as a verb meaning 'try'. Say 'I'm going to try a marathon', not 'I'm going to challenge a marathon'.",
+          "note": "Adjective: challenging — 'a challenging job' is difficult in an interesting way. 'Challenge' sounds more positive than 'problem'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "put off", "pos": "phrasal verb", "ipa": "/ˌpʊt ˈɒf/",
+          "definition": "to delay doing something, especially because you don't want to do it",
+          "mn": "хойшлуулах, хойш тавих",
+          "examples": ["I've been putting off going to the dentist for months.", "Don't put off until tomorrow what you can do today."],
+          "collocations": ["put off doing something", "put something off until later", "keep putting it off"],
+          "synonyms": ["postpone", "delay"], "antonyms": [],
+          "mistake": "After 'put off', use verb-ing: 'I put off writing the report', not 'I put off to write the report'.",
+          "note": "Less formal than 'postpone'. The habit of always putting things off is called 'procrastination' (formal).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "lately", "pos": "adverb", "ipa": "/ˈleɪtli/",
+          "definition": "in the recent past; recently",
+          "mn": "сүүлийн үед",
+          "examples": ["I've been feeling much more positive lately.", "Have you been sleeping well lately?"],
+          "collocations": ["have been doing something lately", "a lot lately", "just lately"],
+          "synonyms": ["recently"], "antonyms": [],
+          "mistake": "'Lately' doesn't mean 'late'. 'I arrived late' (= not on time), but 'I've been busy lately' (= recently). Use it with the present perfect, not the past simple: not 'I was tired lately'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "determined", "pos": "adjective", "ipa": "/dɪˈtɜːmɪnd/",
+          "definition": "having decided firmly to do something, and not letting anything stop you",
+          "mn": "шийдэмгий, зорьсондоо заавал хүрэхээр шийдсэн",
+          "examples": ["She's determined to finish the course, even though it's hard.", "He was so determined that he practised every single day."],
+          "collocations": ["be determined to do something", "absolutely determined", "a determined effort"],
+          "synonyms": ["strong-minded"], "antonyms": [],
+          "mistake": "Say 'determined TO do something', not 'determined for doing' or 'determined doing'.",
+          "note": "Noun: determination — 'She showed great determination.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overcome", "pos": "verb", "ipa": "/ˌəʊvəˈkʌm/",
+          "definition": "to succeed in dealing with a problem or a feeling that was stopping you",
+          "mn": "(бэрхшээл, айдсыг) даван туулах, ялан дийлэх",
+          "examples": ["She overcame her fear of speaking in public.", "It took him years to overcome his shyness."],
+          "collocations": ["overcome a fear", "overcome a problem", "overcome an obstacle", "overcome difficulties"],
+          "synonyms": ["get over", "beat"], "antonyms": [],
+          "mistake": "There is no preposition after it: 'overcome a problem', not 'overcome from a problem' or 'overcome with a problem'.",
+          "note": "Irregular: overcome – overcame – overcome. A little more formal than 'get over'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "obstacle", "pos": "noun", "ipa": "/ˈɒbstəkl/",
+          "definition": "something that makes it difficult for you to do or achieve something",
+          "mn": "саад, саад бэрхшээл",
+          "examples": ["Lack of time is the biggest obstacle to learning a language.", "They had to deal with many obstacles before they opened their café."],
+          "collocations": ["an obstacle to something", "overcome an obstacle", "face an obstacle", "the main obstacle"],
+          "synonyms": ["barrier", "difficulty"], "antonyms": [],
+          "mistake": "The preposition is 'to': 'an obstacle TO success', not 'an obstacle for success' or 'an obstacle of success'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "aim", "pos": "verb / noun", "ipa": "/eɪm/",
+          "definition": "to plan or hope to achieve something; the thing that you hope to achieve",
+          "mn": "зорих, зорилго тавих; зорилго",
+          "examples": ["I aim to read twenty books this year.", "The aim of the course is to improve your speaking."],
+          "collocations": ["aim to do something", "aim for something", "the main aim", "achieve your aim"],
+          "synonyms": ["plan", "goal", "target"], "antonyms": [],
+          "mistake": "Say 'aim TO do something' or 'aim FOR something': 'I'm aiming for a B2 certificate', not 'I'm aiming a B2 certificate'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "pay off", "pos": "phrasal verb", "ipa": "/ˌpeɪ ˈɒf/",
+          "definition": "(of hard work or a plan) to bring good results in the end",
+          "mn": "үр дүнгээ өгөх, үр шимээ үзүүлэх",
+          "examples": ["All those early mornings finally paid off — I passed the exam.", "Be patient: your hard work will pay off."],
+          "collocations": ["hard work pays off", "finally pay off", "the effort paid off"],
+          "synonyms": ["be worth it"], "antonyms": [],
+          "mistake": "In this meaning there is no object and no passive: 'My hard work paid off', not 'My hard work was paid off'.",
+          "note": "With an object it means to finish paying money that you owe: 'pay off a loan'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "grammar": "present-perfect-continuous",
+      "speaking": {
+        "id": "s-goal-progress",
+        "type": "describe",
+        "prompt": "Describe a goal you have been working on recently — for example learning a skill, getting fitter, saving money or changing a habit. Say what you have been doing, how long you have been doing it and what you have achieved so far.",
+        "promptMn": "Сүүлийн үед биелүүлэхээр хичээж байгаа нэг зорилгынхоо тухай ярина уу — жишээ нь шинэ ур чадвар эзэмших, биеийн тамираа сайжруулах, мөнгө хуримтлуулах, зуршлаа өөрчлөх. Юу хийж байгаа, хэр удаан хийж байгаа, одоогоор юунд хүрснээ хэлээрэй.",
+        "points": ["What the goal is and why you chose it", "What you have been doing, and for how long (present perfect continuous)", "What you have achieved so far (present perfect simple)", "An obstacle and how you are dealing with it", "What you aim to do next"],
+        "phrases": ["For the last few months, I've been…", "I've been trying to…", "So far, I've…", "The biggest challenge has been…", "I'm determined to…", "Next, I'm aiming to…"],
+        "targetWords": ["long-term", "challenge", "put off", "obstacle", "pay off"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "For the last four months, I've been trying to improve my English, because my long-term goal is to do a master's degree abroad. I've been studying for about forty minutes every morning before work. I've been using an app for vocabulary, and lately I've also been listening to podcasts on the bus. So far, I've learned about six hundred new words and I've finished two short novels. The biggest challenge has been speaking. I'm quite shy, so I kept putting it off, but last month I finally joined an online conversation club. Lack of time is still an obstacle, especially when work is busy, but I'm determined to stick to my routine. I think the effort is starting to pay off: last week I watched a whole film without subtitles. Next, I'm aiming to take the IELTS exam in the spring."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "She ___ for her driving test since February, and the test is next week.", "options": ["practises", "is practising", "has been practising"], "answer": 2, "explanation": "since February + still continuing → present perfect continuous." },
+        { "type": "mcq", "skill": "grammar", "prompt": "I ___ three chapters of the book so far.", "options": ["have read", "have been reading", "am reading"], "answer": 0, "explanation": "A number of completed things (three chapters) → present perfect simple." },
+        { "type": "gap", "skill": "grammar", "prompt": "Your hands are covered in paint! What ___ you been doing?", "answers": ["have"], "explanation": "Question form: have + subject + been + -ing." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "He is working on this project since last summer.", "answers": ["He has been working on this project since last summer.", "He's been working on this project since last summer.", "He has worked on this project since last summer.", "He's worked on this project since last summer."], "explanation": "since + a situation that is still continuing → present perfect (continuous), not present continuous." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a question.", "answer": "How long have you been learning to drive?" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'All her hard work paid off' means that her work…", "options": ["was a waste of time", "brought good results in the end", "cost her a lot of money", "was finished late"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1p-02-l3",
+      "title": "Getting used to a new life",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural conversation about adjusting to life in a new city and understand the details",
+        "Use vocabulary for dealing with change: adjust, cope, comfort zone, eventually",
+        "Pronounce 'used to' /ˈjuːstə/ and 'I've been' naturally in connected speech",
+        "Compare your life before and after a big change"
+      ],
+      "warmup": {
+        "intro": "Think about a big change in your life — a new school, a new job or a new city. What felt strange at first? How long did it take to feel normal?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which phrase describes a situation in which you feel safe and relaxed because nothing is new or difficult?", "options": ["your time zone", "your comfort zone", "your living room"], "answer": 1, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "'I'm used to the noise' means…", "options": ["The noise is normal for me now.", "I made a lot of noise in the past.", "I use the noise for something."], "answer": 0, "skill": "grammar", "explanation": "be used to + noun = something is familiar and no longer strange." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "adjust", "pos": "verb", "ipa": "/əˈdʒʌst/",
+          "definition": "to get used to a new situation by slowly changing the way you behave or think",
+          "mn": "(шинэ нөхцөлд) дасан зохицох, зохицох",
+          "examples": ["It took me a few months to adjust to the new job.", "Children usually adjust quickly when they move to another country."],
+          "collocations": ["adjust to a new situation", "adjust quickly", "adjust to change", "take time to adjust"],
+          "synonyms": ["adapt", "get used to"], "antonyms": [],
+          "mistake": "Say 'adjust TO something', not 'adjust with' or 'adjust in': 'I'm still adjusting to the time difference.'",
+          "note": "With an object it means to change something slightly so that it works better: 'adjust the seat', 'adjust the volume'. Noun: adjustment.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "comfort zone", "pos": "noun", "ipa": "/ˈkʌmfət zəʊn/",
+          "definition": "a situation in which you feel safe and relaxed because nothing is new or difficult",
+          "mn": "тав тухын бүс (дассан, аюулгүй санагддаг орчин)",
+          "examples": ["Moving abroad took me completely out of my comfort zone.", "You only grow when you step outside your comfort zone."],
+          "collocations": ["step out of your comfort zone", "outside your comfort zone", "stay in your comfort zone", "leave your comfort zone"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The usual prepositions are 'out of' or 'outside': 'out of my comfort zone', not 'out from my comfort zone'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "encourage", "pos": "verb", "ipa": "/ɪnˈkʌrɪdʒ/",
+          "definition": "to give someone hope, confidence or support so that they will do something",
+          "mn": "урам зориг өгөх, зоригжуулах, дэмжих",
+          "examples": ["My flatmate encouraged me to join the running club.", "Good teachers encourage their students to ask questions."],
+          "collocations": ["encourage someone to do something", "encourage healthy habits", "feel encouraged"],
+          "synonyms": ["support", "motivate"], "antonyms": ["discourage"],
+          "mistake": "Use encourage + person + TO + verb: 'She encouraged me to try', not 'She encouraged me try' or 'She encouraged me for trying'.",
+          "note": "Noun: encouragement. Adjective: encouraging — 'encouraging news'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "inspire", "pos": "verb", "ipa": "/ɪnˈspaɪə(r)/",
+          "definition": "to make someone want to do something good or new, by giving them ideas or a good example",
+          "mn": "урам сэргээх, сэдэл төрүүлэх",
+          "examples": ["Her story inspired me to start learning the piano again.", "A good coach inspires the whole team."],
+          "collocations": ["inspire someone to do something", "be inspired by someone", "inspire confidence"],
+          "synonyms": ["motivate"], "antonyms": [],
+          "mistake": "Don't mix up 'inspiring' (the thing or person: an inspiring talk) and 'inspired' (how you feel: I felt inspired).",
+          "note": "Same pattern as 'encourage': inspire + person + to + verb. Noun: inspiration.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "unfamiliar", "pos": "adjective", "ipa": "/ˌʌnfəˈmɪliə(r)/",
+          "definition": "that you do not know or recognise; new and strange to you",
+          "mn": "танил бус, үзэж хараагүй, дасаагүй",
+          "examples": ["Everything felt unfamiliar during my first week in the city.", "I get nervous when I have to drive on unfamiliar roads."],
+          "collocations": ["unfamiliar with something", "an unfamiliar place", "unfamiliar surroundings", "feel unfamiliar"],
+          "synonyms": ["strange", "new"], "antonyms": ["familiar"],
+          "mistake": "A thing is unfamiliar TO a person ('The streets were unfamiliar to me'), but a person is unfamiliar WITH a thing ('I'm unfamiliar with this software').",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "at first", "pos": "phrase", "ipa": "/ət ˈfɜːst/",
+          "definition": "at the beginning of a situation, before things changed",
+          "mn": "эхэндээ, анхандаа",
+          "examples": ["At first I hated the cold showers, but now I quite enjoy them.", "The job seemed impossible at first."],
+          "collocations": ["at first… but then…", "seem difficult at first", "at first sight"],
+          "synonyms": ["initially", "in the beginning"], "antonyms": ["in the end"],
+          "mistake": "Don't confuse 'at first' with 'first' or 'firstly'. 'At first' means that the situation changed later ('At first I was shy, but…'). Use 'first' or 'firstly' for the first step or the first point in a list ('First, boil the water').",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "eventually", "pos": "adverb", "ipa": "/ɪˈventʃuəli/",
+          "definition": "in the end, especially after a long time or a lot of effort",
+          "mn": "эцэст нь, сүүлдээ, яваандаа",
+          "examples": ["It was hard, but eventually I got used to the early mornings.", "Keep practising and you'll eventually see a difference."],
+          "collocations": ["eventually get used to something", "eventually succeed", "eventually realise"],
+          "synonyms": ["in the end", "finally"], "antonyms": [],
+          "mistake": "'Eventually' doesn't mean 'possibly' or 'maybe'. It means that something really happened (or will happen) after a long time: 'We eventually found the hotel.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "cope", "pos": "verb", "ipa": "/kəʊp/",
+          "definition": "to deal successfully with a difficult situation",
+          "mn": "(хүнд байдлыг) давж гарах, зохицуулж чадах",
+          "examples": ["I don't know how she copes with three children and a full-time job.", "It was a stressful month, but we coped."],
+          "collocations": ["cope with stress", "cope with change", "cope well", "find it hard to cope"],
+          "synonyms": ["manage", "deal with"], "antonyms": [],
+          "mistake": "The preposition is 'with': 'cope WITH a problem', not 'cope a problem' or 'cope up with a problem'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "tough", "pos": "adjective", "ipa": "/tʌf/",
+          "definition": "difficult to do or to deal with",
+          "mn": "хэцүү, хүнд (үе, нөхцөл байдал)",
+          "examples": ["The first month in a new country is always tough.", "It was a tough decision to leave my old job."],
+          "collocations": ["a tough decision", "a tough time", "tough at first", "a tough week"],
+          "synonyms": ["hard", "difficult"], "antonyms": ["easy"],
+          "mistake": "Pronunciation: -ough here is /ʌf/, as in 'enough'. Say /tʌf/, not /təʊ/ or /tɔːɡ/.",
+          "note": "Very common in conversation. It can also describe a strong person ('She's tough').",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "listening": {
+        "id": "l-new-city",
+        "title": "Three months in Manchester",
+        "kind": "conversation",
+        "context": "Nomin moved from Ulaanbaatar to Manchester three months ago to do a master's degree. Her friend Jake phones to ask how she is getting on.",
+        "speakers": [
+          { "name": "Jake", "voice": "male", "accent": "en-GB" },
+          { "name": "Nomin", "voice": "female", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Jake", "text": "Nomin! It's so good to hear your voice. So, three months in Manchester — how's it going?" },
+          { "speaker": "Nomin", "text": "Hi Jake! Honestly? Much better than at the start. At first it was really tough. Everything was unfamiliar — the buses, the food, even the way people talk." },
+          { "speaker": "Jake", "text": "Ha, the accent. Yeah, I can imagine. Can you understand people now?" },
+          { "speaker": "Nomin", "text": "Mostly, yeah. I couldn't understand a word my landlady said in the first week, but I'm getting used to it. I've been watching local TV programmes every evening, and that's helped a lot." },
+          { "speaker": "Jake", "text": "Good idea. And what about the weather? You used to complain about the cold back home." },
+          { "speaker": "Nomin", "text": "Well, the cold isn't the problem. I'm used to minus thirty, remember? It's the rain. I'm still not used to carrying an umbrella everywhere." },
+          { "speaker": "Jake", "text": "Welcome to England. So how have you been coping with the course?" },
+          { "speaker": "Nomin", "text": "It's a lot of work. I've been spending most of my weekends in the library. But one of my classmates encouraged me to join the university hiking club, and that's really taken me out of my comfort zone." },
+          { "speaker": "Jake", "text": "Hiking? You? You used to hate walking anywhere!" },
+          { "speaker": "Nomin", "text": "I know! But we've been going out to the hills every other Sunday, and I love it now. The people there have really inspired me. One woman is seventy, and she walks faster than I do." },
+          { "speaker": "Jake", "text": "That's brilliant. Do you still feel homesick?" },
+          { "speaker": "Nomin", "text": "Sometimes, especially in the evenings. I used to have dinner with my family every night, and I'm not used to eating on my own yet. But I call my mum most days, so I'm coping." },
+          { "speaker": "Jake", "text": "It sounds like you've adjusted really well, to be honest." },
+          { "speaker": "Nomin", "text": "I think I'm getting there. Everyone told me I'd get used to it eventually, and they were right. Give me another three months and I'll be complaining about the rain like a local." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What are Jake and Nomin mainly talking about?", "options": ["How Nomin is getting used to life in a new city", "Nomin's plans to return to Mongolia", "A hiking trip they are planning together", "Problems between Nomin and her landlady"], "answer": 0 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Nomin feel about her new life now?", "options": ["She wishes she had never moved.", "Everything is as difficult as it was at the start.", "She doesn't want to talk about it.", "It is still hard sometimes, but she is positive."], "answer": 3 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "What has helped Nomin to understand the local accent?", "options": ["Talking to her landlady every day", "Taking extra English lessons", "Watching local TV programmes every evening", "Listening to podcasts on the bus"], "answer": 2 },
+          { "type": "tfng", "tag": "detail", "prompt": "Nomin finds the cold weather in Manchester very difficult.", "answer": "false", "explanation": "She says the cold isn't the problem — she is used to minus thirty. The rain is the problem." },
+          { "type": "mcq", "tag": "detail", "prompt": "What is Nomin still not used to?", "options": ["Carrying an umbrella everywhere", "Travelling by bus", "Studying in the library", "Speaking English in class"], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "Nomin joined the hiking club after a classmate encouraged her.", "answer": "true" },
+          { "type": "gap", "tag": "detail", "prompt": "The hiking club goes out to the hills every other ___.", "answers": ["Sunday"] },
+          { "type": "mcq", "tag": "detail", "prompt": "When does Nomin feel most homesick?", "options": ["On Sunday mornings", "When it rains", "During her lectures", "In the evenings"], "answer": 3 }
+        ],
+        "expressions": [
+          { "phrase": "How's it going?", "meaning": "an informal way to ask about someone's life or progress", "mn": "Хэр байна? Ямар шүү явж байна?" },
+          { "phrase": "I can imagine.", "meaning": "I understand how that must feel", "mn": "Төсөөлж байна." },
+          { "phrase": "every other Sunday", "meaning": "one Sunday in two; once every two weeks", "mn": "нэг ням гараг өнжөөд (хоёр долоо хоногт нэг удаа)" },
+          { "phrase": "I'm getting there.", "meaning": "I'm making progress, although I haven't completely succeeded yet", "mn": "Бага багаар болж л байна." },
+          { "phrase": "like a local", "meaning": "in the same way as people who live in that place", "mn": "нутгийн хүн шиг" }
+        ]
+      },
+      "pronunciation": "used-to-linking",
+      "speaking": {
+        "id": "s-before-after",
+        "type": "compare",
+        "prompt": "Think about a big change in your life, such as moving to a new place, starting a new job or school, or changing your daily routine. Compare your life before and after the change. What did you use to do? What was difficult at first? What are you used to now?",
+        "promptMn": "Амьдралдаа гарсан нэг том өөрчлөлтийн тухай бодоорой — шинэ газар нүүх, шинэ ажил, сургуульд орох, өдөр тутмын дэглэмээ өөрчлөх гэх мэт. Өөрчлөлтийн өмнөх болон дараах амьдралаа харьцуулан ярина уу. Өмнө нь юу хийдэг байсан бэ? Эхэндээ юу хэцүү байсан бэ? Одоо юунд дассан бэ?",
+        "points": ["What the change was and when it happened", "What your life used to be like before", "What felt unfamiliar or tough at first", "What you have got used to, and what you are still not used to", "How the change has helped you to grow"],
+        "phrases": ["Before that, I used to…", "At first, it was really tough because…", "It took me a while to get used to…", "Now I'm used to…", "I'm still not used to…", "Looking back, …"],
+        "targetWords": ["adjust", "at first", "eventually", "cope", "comfort zone"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "The biggest change in my life was moving from a small town in Arkhangai to Ulaanbaatar when I started university. Before that, I used to live with my parents, and my mother used to cook every meal for me. I used to walk everywhere, and I knew almost everyone in my street. At first, the city was really tough. The traffic and the crowds were completely unfamiliar, and I didn't know how to cope with so much noise. It took me about six months to adjust. I had to learn to cook, to plan my money and to find the right bus. Eventually, I got used to it, and now I'm used to the busy streets — I even enjoy them. I'm still not used to the smoke in winter, though. Looking back, the move took me out of my comfort zone, but it made me much more independent."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'I eventually got used to the food' means…", "options": ["I got used to it immediately.", "I got used to it in the end, after some time.", "Perhaps I will get used to it.", "I never got used to it."], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "My colleagues ___ me to apply for the manager's job, so I did.", "answers": ["encouraged"], "options": ["adjusted", "coped", "resisted", "encouraged"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["adjust", "slowly get used to a new situation"], ["cope", "deal successfully with something difficult"], ["tough", "hard to do or deal with"], ["unfamiliar", "new and strange to you"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In which sentence is 'used' pronounced with /z/?", "options": ["I used to live in Darkhan.", "I'm used to the cold.", "I used my phone to pay.", "You'll get used to it."], "answer": 2, "explanation": "'Used' (= utilised) is /juːzd/. In 'used to' the s is /s/: /ˈjuːstə/." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "How is 'used to' normally pronounced in 'I used to play chess'?", "options": ["/ˈjuːstə/ — with one /t/ and a weak 'to'", "/ˈjuːzɪd tuː/ — as three clear syllables", "/juːzd duː/ — with a /d/ sound", "/juːs/ — without 'to'"], "answer": 0 },
+        { "type": "tfng", "skill": "listening", "prompt": "At the end of the conversation, Nomin says she has decided to go back home.", "answer": "false", "explanation": "She says she is 'getting there' and jokes that in three more months she will complain about the rain like a local." }
+      ]
+    },
+    {
+      "id": "b1p-02-l4",
+      "title": "It was hard at first, but…",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Choose correctly between used to, be used to and get used to",
+        "Use vocabulary for change and personal progress: turning point, mindset, commitment, on track",
+        "Use natural phrases to encourage someone (Give it a go, One step at a time)",
+        "Write an informal email encouraging a friend who is facing a big change (120–160 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian, 'дассан' is one simple word. In English you need 'be' or 'get' before 'used to' — and a verb after it takes -ing.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence means 'Getting up early is normal for me now'?", "options": ["I used to get up early.", "I'm used to getting up early.", "I use to get up early."], "answer": 1, "skill": "grammar", "explanation": "be used to + -ing = something is familiar now. 'I used to get up early' is a past habit that has finished." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "turning point", "pos": "noun", "ipa": "/ˈtɜːnɪŋ pɔɪnt/",
+          "definition": "a time when an important change happens, usually a change for the better",
+          "mn": "эргэлтийн цэг, эргэлтийн үе",
+          "examples": ["Losing that job was a turning point in my life.", "The turning point came when I started writing down my goals."],
+          "collocations": ["a turning point in your life", "reach a turning point", "a real turning point", "the turning point came when…"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a turning point IN my life', not 'a turning point of my life'. And it is 'turning point', not 'turn point'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "make a difference", "pos": "phrase", "ipa": "/ˌmeɪk ə ˈdɪfrəns/",
+          "definition": "to have a good effect on a person or a situation",
+          "mn": "мэдэгдэхүйц өөрчлөлт авчрах, сайнаар нөлөөлөх",
+          "examples": ["Going to bed an hour earlier has made a difference to my mood.", "Even ten minutes of exercise a day can make a difference."],
+          "collocations": ["make a big difference", "make a difference to something", "make no difference", "make all the difference"],
+          "synonyms": ["have an effect"], "antonyms": [],
+          "mistake": "We 'make' a difference — not 'do a difference' or 'give a difference'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "regret", "pos": "verb / noun", "ipa": "/rɪˈɡret/",
+          "definition": "to feel sorry about something you did or did not do; a feeling of sadness about this",
+          "mn": "харамсах, гэмших; харамсал",
+          "examples": ["I regret giving up the piano when I was a child.", "It was a difficult change, but I have no regrets."],
+          "collocations": ["regret doing something", "have no regrets", "regret a decision", "deeply regret"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "For something you did in the past, use regret + verb-ing: 'I regret leaving', not 'I regret to leave'. ('I regret to tell you…' is a formal way to give bad news.)",
+          "note": "Past form: regretted (double t).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "mindset", "pos": "noun", "ipa": "/ˈmaɪndset/",
+          "definition": "a person's usual way of thinking about things, which affects how they behave",
+          "mn": "сэтгэлгээ, сэтгэлгээний хандлага",
+          "examples": ["With a positive mindset, mistakes become lessons.", "Changing your habits often starts with changing your mindset."],
+          "collocations": ["a positive mindset", "change your mindset", "a growth mindset", "the right mindset"],
+          "synonyms": ["way of thinking", "attitude"], "antonyms": [],
+          "note": "A 'growth mindset' is the belief that you can improve your abilities through effort — a popular idea in education and business.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "attitude", "pos": "noun", "ipa": "/ˈætɪtjuːd/",
+          "definition": "the way you think and feel about something, and the way you behave because of it",
+          "mn": "хандлага, үзэл бодол",
+          "examples": ["She has a really positive attitude to learning.", "His attitude towards exercise changed after he joined the club."],
+          "collocations": ["a positive attitude", "attitude to something", "attitude towards something", "change your attitude"],
+          "synonyms": ["outlook"], "antonyms": [],
+          "mistake": "The usual preposition is 'to' or 'towards': 'my attitude to work', not 'my attitude for work'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "resolution", "pos": "noun", "ipa": "/ˌrezəˈluːʃn/",
+          "definition": "a firm decision to do or not to do something",
+          "mn": "(өөртөө өгсөн) амлалт, хатуу шийдвэр",
+          "examples": ["My New Year's resolution is to spend less time on my phone.", "Most people break their resolutions before the end of January."],
+          "collocations": ["a New Year's resolution", "make a resolution", "keep a resolution", "break a resolution"],
+          "synonyms": ["decision", "promise"], "antonyms": [],
+          "mistake": "We 'make' and 'keep' a resolution — not 'do a resolution' or 'hold a resolution'.",
+          "note": "It also means the quality of a screen or a photo: 'a high-resolution image'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "commitment", "pos": "noun", "ipa": "/kəˈmɪtmənt/",
+          "definition": "a promise to do something; the hard work and loyalty that you give to something",
+          "mn": "амлалт, үүрэг хариуцлага; тууштай зүтгэл",
+          "examples": ["Learning an instrument is a big commitment.", "She made a commitment to practise for twenty minutes every day."],
+          "collocations": ["make a commitment", "a commitment to something", "a long-term commitment", "show commitment"],
+          "synonyms": ["promise", "dedication"], "antonyms": [],
+          "mistake": "Spelling: one t in the middle — commitment. (But 'committed' has two.)",
+          "note": "Verb: commit to (doing) something — 'I've committed to running three times a week.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "on track", "pos": "phrase", "ipa": "/ɒn ˈtræk/",
+          "definition": "making progress and likely to achieve what you want",
+          "mn": "зөв замаараа, төлөвлөсний дагуу (явж байгаа)",
+          "examples": ["A weekly plan helps me stay on track.", "I missed a few days, but now I'm back on track."],
+          "collocations": ["stay on track", "get back on track", "keep someone on track", "be on track to do something"],
+          "synonyms": [], "antonyms": ["off track"],
+          "mistake": "In this meaning say 'on track', without an article: not 'on the track' or 'in track'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "accomplish", "pos": "verb", "ipa": "/əˈkʌmplɪʃ/",
+          "definition": "to succeed in doing or finishing something, especially after a lot of effort",
+          "mn": "биелүүлэх, гүйцэтгэх, амжуулах",
+          "examples": ["I've accomplished more this year than in the last five.", "Write down three things you want to accomplish this week."],
+          "collocations": ["accomplish a goal", "accomplish a task", "accomplish a lot", "accomplish something"],
+          "synonyms": ["achieve", "complete"], "antonyms": [],
+          "note": "A little more formal than 'achieve' or 'get something done'. Noun: accomplishment.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "Give it a go.", "meaning": "try it, even if you are not sure you will succeed", "mn": "Оролдоод үз.", "register": "informal", "whenToUse": "When you encourage a friend to try something new. Common in British English; Americans usually say 'Give it a try' or 'Give it a shot'. In formal writing use 'I would recommend trying it'.", "example": "I wasn't sure about yoga, but my sister told me to give it a go — and I loved it." },
+        { "phrase": "One step at a time.", "meaning": "do things slowly and carefully, without trying to do everything at once", "mn": "Алхам алхмаар, яаралгүй.", "register": "neutral", "whenToUse": "To calm someone who feels that a task is too big, or to describe your own approach. Fine in conversation and friendly emails.", "example": "Don't try to change your whole life this week. One step at a time." },
+        { "phrase": "It's easier said than done.", "meaning": "it sounds simple, but it is difficult to actually do", "mn": "Хэлэхэд амархан, хийхэд хэцүү.", "register": "neutral", "whenToUse": "When someone gives advice that is hard to follow, or to admit that your own advice is difficult. Natural in speech and informal writing.", "example": "I know I should go to bed earlier, but it's easier said than done." },
+        { "phrase": "I'm getting there.", "meaning": "I'm making progress, although I haven't finished or succeeded yet", "mn": "Бага багаар болж л байна.", "register": "spoken", "whenToUse": "As a modest, positive answer when someone asks about your progress. Mostly in speech or in messages to friends.", "example": "How's the driving going? — Slowly, but I'm getting there." },
+        { "phrase": "Old habits die hard.", "meaning": "it is very difficult to stop doing something that you have done for a long time", "mn": "Хуучин зуршил амархан арилдаггүй.", "register": "neutral", "whenToUse": "A saying, often used with humour when you (or someone else) go back to an old habit. It is a fixed expression, so don't change the words.", "example": "I still reach for my phone as soon as I wake up. Old habits die hard!" }
+      ],
+      "grammar": "used-to-be-get-used-to",
+      "writing": {
+        "id": "w-encourage-email",
+        "type": "email_informal",
+        "prompt": "Your friend Alex is moving to another city next month to start a new job, and is nervous about living alone for the first time. Write an email to Alex. Describe a big change that you went through: say what your life used to be like, what was hard to get used to and what you are used to now. Then encourage Alex.",
+        "promptMn": "Найз Алекс тань ирэх сард шинэ ажилд орохоор өөр хот руу нүүх гэж байгаа бөгөөд анх удаа ганцаараа амьдрах болсондоо сандарч байна. Алекст имэйл бичээрэй. Өөрийн туулсан нэг том өөрчлөлтийн тухай: өмнө нь амьдрал тань ямар байсан, юунд дасахад хэцүү байсан, одоо юунд дассанаа бичээд, түүнд урам зориг өгөөрэй.",
+        "register": "informal",
+        "minWords": 120,
+        "maxWords": 160,
+        "points": ["Open in a friendly way and react to Alex's news", "Say what your life used to be like before your own big change (used to)", "Say what was hard to get used to (get used to + -ing)", "Say what you are used to now (be used to)", "Encourage Alex and close warmly"],
+        "phrases": ["Great news about…!", "I know exactly how you feel.", "I used to…", "It took me a while to get used to…", "Now I'm used to…", "One step at a time.", "Give it a go!", "You'll be fine."],
+        "targetWords": ["turning point", "make a difference", "regret", "mindset", "on track"],
+        "sample": "Hi Alex,\n\nGreat news about the job! I know exactly how you feel, though — I was terrified when I moved to Erdenet three years ago.\n\nBefore that, I used to live with my parents, and I didn't even use to wash my own clothes! At first, the flat felt horribly quiet, and it took me months to get used to cooking for one person. I'm not going to lie: the first few weeks were tough.\n\nBut it was a real turning point for me. Now I'm used to living alone, and I actually love it. A simple weekly routine made a big difference, because it kept me on track when I felt homesick.\n\nSo don't worry. Keep a positive mindset and take it one step at a time. I'm sure you won't regret it.\n\nGive it a go, and call me whenever you like!\n\nLove,\nSaraa"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "I ___ be very shy, but now I enjoy meeting new people.", "options": ["am used to", "got used to", "used to"], "answer": 2, "explanation": "A past state that has changed → used to + infinitive." },
+        { "type": "gap", "skill": "grammar", "prompt": "She has worked in a hospital for years, so she's used to ___ long hours.", "answers": ["working"], "options": ["working", "work", "worked"], "explanation": "be used to + verb-ing." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["It took me", "a few months", "to get used to drive", "on the left."], "wrongIndex": 2, "correction": "to get used to driving", "explanation": "get used to + verb-ing." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'It was a turning point in her life' means that…", "options": ["she made a serious mistake", "an important change began at that moment", "she returned to her old habits", "nothing was different afterwards"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I missed a week of training, but I'm back on ___ now.", "answers": ["track"], "options": ["road", "line", "way", "track"] },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is best for encouraging a friend in an informal email?", "options": ["Go on, give it a go — you'll be fine!", "I would strongly advise you to reconsider.", "Please do not hesitate to contact me.", "I regret to inform you of my decision."], "answer": 0 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-sofa-start-line",
+      "title": "From the Sofa to the Start Line",
+      "genre": "article",
+      "text": [
+        "Two years ago, Daniel Okafor could not run for a bus. The 46-year-old accountant from Leeds used to spend ten hours a day at his desk and most evenings in front of the television. 'I used to tell myself that I was too old and too busy to exercise,' he says. 'Then my doctor told me that my blood pressure was dangerously high. That conversation was the turning point.'",
+        "Daniel did not join an expensive gym or buy special equipment. Instead, he downloaded a free running plan for complete beginners. In the first week, the plan asked him to run for only sixty seconds at a time, with short walks in between. 'It sounds like nothing, but it was tough,' he remembers. 'After the first session, I sat on a park bench and wondered if I had made a mistake.'",
+        "What kept him going was a simple rule: never miss twice. If he was too tired to run on Tuesday, he made sure that he went out on Wednesday. He also asked his teenage daughter, Maya, to run with him at weekends. 'At first she was embarrassed to be seen with me,' he laughs. 'Now she's the one who knocks on my door at seven on Saturday morning.'",
+        "Gradually, the runs got longer. After nine weeks, Daniel ran five kilometres without stopping for the first time. Since then, he has been running three times a week, and he has completed four ten-kilometre races. His blood pressure has returned to normal, and he has lost eleven kilos. But he says the biggest change is in his head. 'I've been sleeping better, and I'm much calmer at work. Problems that used to keep me awake don't seem so big any more.'",
+        "He is now getting used to a new role: giving advice. Several colleagues have asked him how to begin, and his answer is always the same. 'Don't wait until you feel motivated, because that day may never come. Choose a goal so small that it's almost silly, and do it. I'm not a sporty person, and I never will be. I've just got used to being someone who runs.'"
+      ],
+      "glossary": [
+        { "term": "blood pressure", "meaning": "the force with which blood moves around your body", "mn": "цусны даралт" },
+        { "term": "session", "meaning": "a period of time that you spend doing one activity", "mn": "(дасгал, хичээлийн) нэг удаагийн цаг" },
+        { "term": "embarrassed", "meaning": "feeling shy or uncomfortable in front of other people", "mn": "ичсэн, эвгүйцсэн" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why expensive gyms are a waste of money", "How to train for a marathon in nine weeks", "How a busy man slowly became a regular runner, and how it changed him", "Why teenagers don't like exercising with their parents"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "Daniel started running after a warning from his doctor.", "answer": "true", "explanation": "His doctor told him his blood pressure was dangerously high: 'That conversation was the turning point.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "The running plan that Daniel used cost a lot of money.", "answer": "false", "explanation": "Paragraph 2: he downloaded a free running plan." },
+        { "type": "tfng", "tag": "detail", "prompt": "Maya has run a ten-kilometre race with her father.", "answer": "not_given", "explanation": "We know that Maya runs with him at weekends, but the article doesn't say whether she has taken part in a race." },
+        { "type": "mcq", "tag": "detail", "prompt": "What does the rule 'never miss twice' mean for Daniel?", "options": ["He must run twice every day.", "If he misses one run, he makes sure he does the next one.", "He never runs on two days in a row.", "He repeats every week of the plan twice."], "answer": 1 },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'Gradually' means…", "options": ["with great difficulty", "all of a sudden", "at the weekend", "little by little"], "answer": 3 },
+        { "type": "short", "tag": "detail", "prompt": "In the first week, how long did Daniel run at a time? (2 words)", "answers": ["sixty seconds", "60 seconds", "one minute", "1 minute", "a minute"], "explanation": "Paragraph 2: 'only sixty seconds at a time'." },
+        { "type": "mcq", "tag": "inference", "prompt": "What does Daniel mean when he says 'I've just got used to being someone who runs'?", "options": ["Running has become a normal part of his life, although he doesn't see himself as an athlete.", "He has always loved sport.", "Running still feels strange to him.", "He is planning to stop running soon."], "answer": 0 },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["Daniel's doctor warns him about his blood pressure", "He downloads a running plan for beginners", "He runs five kilometres without stopping", "Colleagues start asking him for advice"] }
+      ]
+    },
+    "listening": {
+      "id": "t-night-shifts",
+      "title": "Breakfast at four in the afternoon",
+      "kind": "conversation",
+      "context": "Ellie is a nurse who has recently started working at night. Her old friend Marcus meets her in a café one afternoon.",
+      "speakers": [
+        { "name": "Marcus", "voice": "male", "accent": "en-US" },
+        { "name": "Ellie", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        { "speaker": "Marcus", "text": "Ellie! Over here. Wow, you look… well, a bit tired, to be honest." },
+        { "speaker": "Ellie", "text": "Thanks a lot! I've been working nights for six weeks now, so this is basically my breakfast." },
+        { "speaker": "Marcus", "text": "Coffee and a sandwich at four in the afternoon. Nice. So how are you finding it?" },
+        { "speaker": "Ellie", "text": "It's getting easier. The first two weeks were awful. I used to be in bed by half past ten every night, so staying awake until seven in the morning was a real shock." },
+        { "speaker": "Marcus", "text": "I bet. Can you actually sleep during the day?" },
+        { "speaker": "Ellie", "text": "I couldn't at first. The light, the traffic, my neighbour's dog. But I bought some thick curtains and earplugs, and I've been sleeping about seven hours a day since then." },
+        { "speaker": "Marcus", "text": "That's not bad at all. And what about food? Do you eat dinner at three in the morning?" },
+        { "speaker": "Ellie", "text": "Sort of. I'm still not used to eating a proper meal in the middle of the night, so I usually take soup and some fruit. I've stopped buying crisps from the machine, though. That was becoming a bad habit." },
+        { "speaker": "Marcus", "text": "Good for you. Is there anything you actually like about it?" },
+        { "speaker": "Ellie", "text": "Yeah, loads. The hospital's much calmer at night, and I've got to know my patients better. And I get four days off in a row, which I never used to have." },
+        { "speaker": "Marcus", "text": "Four days! OK, now I'm jealous. So are you going to stick with it?" },
+        { "speaker": "Ellie", "text": "For now, yes. I've agreed to do it until the end of March, and then I'll decide. Ask me again in the spring." },
+        { "speaker": "Marcus", "text": "Deal. Right, do you want another coffee, or is it nearly your bedtime?" },
+        { "speaker": "Ellie", "text": "Very funny. Go on, then. One more." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the conversation mainly about?", "options": ["Ellie's plans to leave her job at the hospital", "A new café that Marcus has found", "Marcus's problems with sleeping", "How Ellie is getting used to working at night"], "answer": 3 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "How long has Ellie been working nights?", "options": ["For two weeks", "Since March", "For four days", "For six weeks"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Ellie still can't sleep during the day.", "answer": "false", "explanation": "She couldn't at first, but she has been sleeping about seven hours a day since she bought curtains and earplugs." },
+        { "type": "mcq", "tag": "detail", "prompt": "What helped Ellie to sleep during the day?", "options": ["Thick curtains and earplugs", "A new, quieter flat", "Medicine from the hospital", "Drinking less coffee"], "answer": 0 },
+        { "type": "gap", "tag": "detail", "prompt": "Ellie has agreed to work nights until the end of ___.", "answers": ["March"] },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Ellie like about working nights?", "options": ["She earns much more money.", "She can eat whenever she likes.", "The hospital is calmer, and she gets several days off together.", "She works with her best friend."], "answer": 2 }
+      ],
+      "expressions": [
+        { "phrase": "I bet.", "meaning": "I'm not surprised; I can easily believe that", "mn": "Тэгэлгүй яах вэ." },
+        { "phrase": "Sort of.", "meaning": "partly; in a way (an informal, not very exact 'yes')", "mn": "Нэг тийм л юм." },
+        { "phrase": "Good for you.", "meaning": "used to praise someone for something they have done", "mn": "Сайн байна, сайн хэрэг." },
+        { "phrase": "Go on, then.", "meaning": "an informal way to accept an offer", "mn": "За яахав, тэгье." }
+      ]
+    },
+    "writing": {
+      "id": "t-habit-post",
+      "type": "paragraph",
+      "prompt": "A website for adult learners asks its readers: 'What habit have you been trying to build or break recently?' Write a post (110–150 words). Say what you used to do, what you have been doing lately, what has been difficult to get used to, and what advice you would give to others.",
+      "promptMn": "Насанд хүрсэн суралцагчдад зориулсан вэбсайт уншигчдаасаа 'Та сүүлийн үед ямар зуршилтай болох, эсвэл ямар зуршлаасаа салах гэж хичээж байна вэ?' гэж асуужээ. Пост бичээрэй (110–150 үг). Өмнө нь юу хийдэг байсан, сүүлийн үед юу хийж байгаа, юунд дасахад хэцүү байсан, бусдад ямар зөвлөгөө өгөхөө бичнэ үү.",
+      "register": "neutral",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": ["Say which habit you are building or breaking, and why", "Describe what you used to do", "Say what you have been doing lately (present perfect continuous)", "Mention something that has been hard to get used to", "Finish with one piece of advice"],
+      "phrases": ["For the last few weeks, I've been…", "I used to…", "The hardest thing to get used to has been…", "I'm gradually getting used to…", "My advice would be to…"],
+      "targetWords": ["stick to", "gradually", "temptation", "effort", "pay off"],
+      "sample": "For the last two months, I've been trying to break the habit of looking at my phone in bed. I used to scroll through social media until one o'clock in the morning, and then I felt exhausted all day. Since March, I've been leaving my phone in the kitchen at night and reading a book instead. The hardest thing to get used to has been the silence. At first, the temptation to check my messages 'just once' was very strong, and I didn't always resist it. However, I'm gradually getting used to it, and I've been sleeping much better lately. The effort is already starting to pay off: I've read four novels this spring. My advice would be to choose one small change, tell a friend about it and stick to it for a month."
+    },
+    "speaking": {
+      "id": "t-old-dog",
+      "type": "opinion",
+      "prompt": "'You can't teach an old dog new tricks.' Some people believe that adults can't really change their habits after the age of thirty. Do you agree? Give your opinion with reasons and at least one example from your own life or from someone you know.",
+      "promptMn": "'Хөгшин нохойд шинэ мэх зааж болдоггүй' гэсэн англи зүйр үг бий. Зарим хүн гуч гарсан хүн зуршлаа жинхэнээсээ өөрчилж чаддаггүй гэж үздэг. Та санал нийлэх үү? Шалтгаанаа тайлбарлаж, өөрийн эсвэл таних хүнийхээ амьдралаас дор хаяж нэг жишээ татан ярина уу.",
+      "points": ["Say whether you agree, partly agree or disagree", "Explain why changing a habit can be hard for adults", "Give an example of someone who has changed (used to… / has been …-ing)", "Say what helps people to change"],
+      "phrases": ["Personally, I think…", "It's true that… but…", "Take my… for example.", "He used to…, but for the last year he's been…", "What really helps is…"],
+      "targetWords": ["willpower", "determined", "overcome", "realistic", "mindset"],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "Personally, I don't agree with this saying. It's true that changing a habit is harder for adults, because we've been doing the same things for twenty or thirty years, and we're used to our routines. But harder doesn't mean impossible. Take my father, for example. He used to smoke a packet of cigarettes a day, and everybody thought he would never stop. Two years ago, after a problem with his heart, he decided to quit. It wasn't just willpower — he changed his whole routine. He's been walking for an hour every morning since then, and he says he's finally got used to drinking his coffee without a cigarette. I think what really helps is a clear reason and a realistic plan. If you're determined and you have the right mindset, you can overcome almost any bad habit at any age."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "Sorry I'm late. ___ long?", "options": ["Do you wait", "Have you been waiting", "Are you waiting", "Did you waiting"], "answer": 1 },
+      { "type": "mcq", "skill": "grammar", "prompt": "She ___ her driving test three times, and she's going to try again next month.", "options": ["has been taking", "is taking", "has taken"], "answer": 2, "explanation": "A number of completed actions (three times) → present perfect simple." },
+      { "type": "gap", "skill": "grammar", "prompt": "We ___ (save) money since last year because we want to buy a flat.", "answers": ["have been saving", "'ve been saving"], "explanation": "An activity that started last year and is still continuing → present perfect continuous." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "I've been having this laptop for five years.", "answers": ["I've had this laptop for five years.", "I have had this laptop for five years."], "explanation": "'Have' meaning 'own' is a state verb → present perfect simple." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite as one sentence using the word given. Begin: He has…", "sentence": "He started learning Korean in January, and he is still learning it.", "keyword": "since", "answers": ["He has been learning Korean since January.", "He's been learning Korean since January."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "My grandmother ___ make her own bread, but now she buys it.", "options": ["used to", "is used to", "was used to", "use to"], "answer": 0 },
+      { "type": "gap", "skill": "grammar", "prompt": "I've lived in Ulaanbaatar all my life, so I ___ the cold winters.", "answers": ["am used to", "'m used to"], "options": ["used to", "get used", "am used to"], "explanation": "It is normal for me now → be used to + noun." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "It took me a long time to get used to wear glasses.", "answers": ["It took me a long time to get used to wearing glasses."], "explanation": "get used to + verb-ing." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "It takes a lot of ___ to say no to dessert every day.", "options": ["trigger", "obstacle", "reward", "willpower"], "answer": 3 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I keep ___ off my homework until the last minute.", "answers": ["putting"], "options": ["putting", "paying", "taking", "sticking"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["overcome", "an obstacle"], ["make", "a resolution"], ["step out of", "your comfort zone"], ["get back", "on track"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "At ___, I couldn't understand anything my teacher said, but after a month it got easier.", "answers": ["first"] }
+    ]
+  }
+}

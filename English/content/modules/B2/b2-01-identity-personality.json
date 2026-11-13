@@ -1,0 +1,931 @@
+{
+  "id": "b2-01",
+  "level": "B2",
+  "order": 1,
+  "title": "Identity & Personality",
+  "topic": "Psychology",
+  "description": "Describe personality and identity with precision: use compound adjectives and personality phrasal verbs to talk about character, behaviour, upbringing and how people see themselves.",
+  "descriptionMn": "Зан чанар, өөрийн онцлогийг нарийвчлан тодорхойлох: нийлмэл тэмдэг нэр болон зан чанарыг илэрхийлдэг phrasal verb-үүдээр хүний зан араншин, хүмүүжил, өөрийгөө хэрхэн харж буй тухай ярих.",
+  "objectives": [
+    { "text": "Describe personality and behaviour precisely with compound adjectives (level-headed, short-tempered, strong-willed)", "skills": ["grammar", "vocabulary", "speaking"] },
+    { "text": "Form compound adjectives correctly, including number compounds and hyphens (a ten-minute walk, a well-known author)", "skills": ["grammar", "writing"] },
+    { "text": "Use personality phrasal verbs accurately and place objects correctly (let someone down, put up with, come across as)", "skills": ["grammar", "speaking"] },
+    { "text": "Use B2 vocabulary for personality, identity and behaviour (trait, resilient, upbringing, peer pressure, conform)", "skills": ["vocabulary"] },
+    { "text": "Follow a long article about whether personality is inherited and an interview about growing up between two cultures, and use correct word stress in personality words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Discuss how upbringing shapes identity and write a well-organised opinion essay about whether personality can change", "skills": ["speaking", "writing"] }
+  ],
+  "targets": {
+    "grammar": ["Compound adjectives (noun + adjective, adjective + noun-ed, adverb + participle, number + noun)", "Personality phrasal verbs: separable, inseparable and three-part verbs"],
+    "vocabulary": ["personality types and traits", "describing behaviour", "identity, upbringing and belonging", "phrasal verbs for character and relationships"],
+    "reading": "A long magazine article about how much of our personality is inherited and how much we can change",
+    "listening": "A radio interview with a writer about growing up between two cultures",
+    "speaking": "Describe a person whose personality you admire; discuss how far upbringing shapes identity",
+    "writing": "An opinion essay: can people change their personality?",
+    "pronunciation": "Word stress in personality words: -ity endings, -ive adjectives and compound adjectives"
+  },
+  "grammar": [
+    {
+      "id": "compound-adjectives",
+      "title": "Compound adjectives",
+      "level": "B2",
+      "summary": "A compound adjective is made of two or more words joined together (usually with hyphens) that work as one adjective before a noun: a well-known actor, a short-tempered boss, a ten-minute walk. They let you describe people and things precisely and briefly, and they are very common in news, reviews and descriptions of character.",
+      "summaryMn": "Нийлмэл тэмдэг нэр (compound adjective) гэдэг нь холбоосоор (hyphen) холбогдсон хоёр ба түүнээс дээш үгээс бүтсэн, нэр үгийн өмнө нэг тэмдэг нэр шиг ажилладаг үг юм: a well-known actor, a short-tempered boss, a ten-minute walk. Хүн, юмыг товч бөгөөд нарийн тодорхойлоход тустай бөгөөд мэдээ, тойм, зан чанарын тодорхойлолтод маш элбэг тохиолддог.",
+      "structure": [
+        "noun + adjective: world-famous, ice-cold, snow-white, bone-dry → a world-famous scientist",
+        "adjective + noun + -ed: short-tempered, kind-hearted, narrow-minded, big-headed, strong-willed, open-minded → a kind-hearted woman (the -ed is essential: not 'kind-heart')",
+        "adverb + past participle: well-known, well-paid, well-behaved → a well-paid job · (with -ly adverbs there is no hyphen: a badly designed website)",
+        "noun / adjective / adverb + -ing form: life-changing, good-looking, hard-working, time-consuming → a life-changing decision",
+        "noun + past participle: hand-made, home-grown, self-taught, man-made → a self-taught musician",
+        "number + SINGULAR noun: a ten-minute walk, a five-year-old boy, a three-course meal, a two-hour delay → never 'a ten-minutes walk'",
+        "Hyphens: use them before a noun so that the reader sees one adjective (a well-known author). After the verb, adverb + participle compounds are usually written without a hyphen: The author is well known. Compounds like short-tempered and open-minded keep the hyphen. With -ly adverbs, don't use a hyphen: a highly paid job."
+      ],
+      "usage": [
+        { "use": "Describing personality briefly and precisely", "example": "Our manager is level-headed, so she never panics when things go wrong.", "useMn": "Зан чанарыг товч, нарийн тодорхойлох" },
+        { "use": "Giving age, length, size or price before a noun (the noun stays singular)", "example": "We stayed in a five-star hotel after a seven-hour journey.", "useMn": "Нас, урт, хэмжээ, үнийг нэр үгийн өмнө (нэр үг нэгж тоонд үлдэнэ)" },
+        { "use": "Describing things concisely (replaces a longer relative clause)", "example": "She wrote a life-changing book. (= a book that changed lives)", "useMn": "Өгүүлбэрийг товчлох (харьцах өгүүлбэрийн оронд)" },
+        { "use": "Neutral and formal writing: news, reviews, reports", "example": "The city has a well-developed public transport system.", "useMn": "Мэдээ, тойм, тайлан зэрэг бичгийн хэлэнд" }
+      ],
+      "examples": [
+        { "en": "My grandfather is a down-to-earth, kind-hearted man.", "note": "Two compound adjectives before a noun: a describing list." },
+        { "en": "She gave a ten-minute speech about her upbringing.", "note": "number + singular noun: ten-minute, not ten-minutes." },
+        { "en": "He's a self-taught pianist, but his playing is world-class.", "note": "noun + past participle (self-taught) and noun + noun (world-class)." },
+        { "en": "It was a time-consuming but rewarding project.", "note": "noun + -ing compounds: time-consuming." },
+        { "en": "The singer is very well known in Asia.", "note": "After the verb, well known is written without a hyphen." }
+      ],
+      "contrast": {
+        "with": "Compound adjective before a noun vs the same idea after a verb",
+        "pairs": [
+          { "a": "a five-year-old girl", "b": "The girl is five years old.", "why": "Before a noun the compound is hyphenated and the unit is singular. After the verb you use a normal phrase: five years old (plural, no hyphens).", "whyMn": "Нэр үгийн өмнө hyphen-тэй, нэгж нь нэгж тоонд (year). Үйл үгийн дараа энгийн хэлц: five years old (олон тоо, hyphen-гүй)." },
+          { "a": "a well-known actor", "b": "The actor is well known.", "why": "Adverb + participle needs a hyphen before the noun but usually not after the verb.", "whyMn": "Adverb + participle нь нэр үгийн өмнө hyphen авна, харин үйл үгийн дараа ихэвчлэн авдаггүй." },
+          { "a": "She is a hard-working student.", "b": "She works hard.", "why": "Hard-working is an adjective (it describes the student). Hard is an adverb (it describes the verb works).", "whyMn": "Hard-working нь тэмдэг нэр (оюутныг дүрсэлнэ). Hard нь adverb (works үйл үгийг дүрсэлнэ)." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "a ten-years-old boy", "right": "a ten-year-old boy", "why": "Inside a compound adjective the noun is always singular, even when the number is bigger than one.", "whyMn": "Нийлмэл тэмдэг нэрийн доторх нэр үг үргэлж нэгж тоонд байна, тоо нь нэгээс их байсан ч. Монголоор 'арван настай' гэдэг тул энэ алдаа элбэг." },
+        { "wrong": "She is a kind heart person.", "right": "She is a kind-hearted person.", "why": "Adjective + noun compounds need -ed: kind-hearted, short-tempered, narrow-minded.", "whyMn": "'Adjective + noun' төрлийн нийлмэл үгэнд -ed залгавар заавал орно: kind-hearted, short-tempered, narrow-minded. Монголоор 'сайхан сэтгэлтэй' гэдэг тул -ed-ийг орхидог." },
+        { "wrong": "He's a good-look man.", "right": "He's a good-looking man.", "why": "Compounds with an -ing meaning need the -ing form: good-looking, hard-working, time-consuming.", "whyMn": "-ing утгатай нийлмэл үг -ing хэлбэртэй байна: good-looking, hard-working, time-consuming." },
+        { "wrong": "I'm looking for a well paid job.", "right": "I'm looking for a well-paid job.", "why": "Put the hyphen between the two words before a noun, so that the reader reads them as one adjective.", "whyMn": "Нэр үгийн өмнө хоёр үгийг hyphen-ээр холбож нэг тэмдэг нэр болгоно." },
+        { "wrong": "It was a two-hours delay.", "right": "It was a two-hour delay.", "why": "The number + singular noun pattern: two-hour, three-day, ten-minute.", "whyMn": "Тоо + нэгж тооны нэр үг хэлбэр: two-hour, three-day, ten-minute." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "She's a very ___ woman: she never shouts, even when she is under pressure.", "options": ["short-tempered", "level-headed", "big-headed", "narrow-minded"], "answer": 1, "explanation": "Level-headed = calm and sensible." },
+        { "type": "mcq", "prompt": "We had a ___ delay at the airport.", "options": ["two hours", "two-hours", "two-hour", "two-hours'"], "answer": 2, "explanation": "number + singular noun: two-hour." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["He's a ten-year-old boy.", "He's a ten-years-old boy.", "He's a ten years-old boy.", "He's a ten-year old's boy."], "answer": 0, "explanation": "The noun inside the compound is singular: ten-year-old." },
+        { "type": "mcq", "prompt": "Her brother is so ___: he thinks he is better than everyone else.", "options": ["thick-skinned", "absent-minded", "down-to-earth", "big-headed"], "answer": 3, "explanation": "Big-headed = too proud of yourself." },
+        { "type": "mcq", "prompt": "Which adjective describes something made by hand, not by a machine?", "options": ["man-made", "hand-made", "home-grown", "self-taught"], "answer": 1, "explanation": "Hand-made = noun (hand) + past participle (made)." },
+        { "type": "gap", "prompt": "She's so ___ that she has lost her keys three times this week.", "answers": ["absent-minded"], "options": ["strong-willed", "self-centred", "absent-minded"], "explanation": "Absent-minded = often forgetting things because your mind is somewhere else." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "He gets angry very quickly. He is very short-___.", "answers": ["tempered"], "explanation": "short-tempered: adjective + noun + -ed." },
+        { "type": "gap", "prompt": "The drive to the coast takes four hours. It's a four-___ drive.", "answers": ["hour"], "explanation": "number + singular noun." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She is a kind heart person.", "answers": ["She is a kind-hearted person.", "She's a kind-hearted person."], "explanation": "kind-hearted needs -ed and a hyphen." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "She is a girl who is six years old.", "keyword": "year", "answers": ["She is a six-year-old girl.", "She's a six-year-old girl."], "explanation": "six-year-old girl: number + singular noun + adjective." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "My boss gets angry very easily.", "keyword": "short-tempered", "answers": ["My boss is short-tempered.", "My boss is very short-tempered."], "explanation": "get angry easily = be short-tempered." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "personality-phrasal-verbs",
+      "title": "Personality phrasal verbs: separable, inseparable and three-part verbs",
+      "level": "B2",
+      "summary": "Many phrasal verbs describe character, behaviour and relationships (open up, show off, let someone down, put up with). Some have no object, some take an object that can go in the middle, and some are fixed and keep their object after the particle. A pronoun always goes in the middle of a separable verb, but after an inseparable one.",
+      "summaryMn": "Олон phrasal verb зан чанар, зан араншин, харилцааг илэрхийлдэг (open up, show off, let someone down, put up with). Зарим нь тусагдахуун авдаггүй, зарим нь тусагдахууныг дунд нь оруулж болдог (separable), зарим нь тогтмол бөгөөд тусагдахуун нь үргэлж particle-ийн ард ордог (inseparable). Төлөөний үг separable verb-ийн ДУНД, inseparable verb-ийн ДАРАА орно.",
+      "structure": [
+        "No object (intransitive): open up, show off, calm down, cheer up → She finally opened up. · Stop showing off!",
+        "Separable (the object can go in the middle or after): let someone down / let down someone, bottle something up / bottle up something, cheer someone up · Don't bottle your feelings up. · Don't bottle up your feelings.",
+        "With a pronoun the object MUST go in the middle: let me down, bottle it up, cheer her up (not: let down me, bottle up it)",
+        "Inseparable (the object always follows): stand up for, grow out of, come across as, pick on, look after → She stood up for him. (never: stood him up for)",
+        "Three-part verbs are always inseparable: put up with, live up to, look forward to → I can't put up with it. · He never lived up to their expectations.",
+        "After the preposition in a three-part verb you use a noun, a pronoun or the -ing form: put up with the noise / with it / with waiting"
+      ],
+      "usage": [
+        { "use": "talking about feelings and communication: open up, bottle up, calm down", "example": "He kept his anger bottled up for years and then exploded.", "useMn": "Мэдрэмж, харилцаа: open up, bottle up, calm down" },
+        { "use": "describing the impression someone makes: come across as, show off", "example": "She comes across as arrogant, but she's actually just nervous.", "useMn": "Хүний төрүүлдэг сэтгэгдэл: come across as, show off" },
+        { "use": "loyalty and disappointment: stand up for, let down, live up to", "example": "I felt I had let down the whole team.", "useMn": "Үнэнч байдал, урам хугарал: stand up for, let down, live up to" },
+        { "use": "tolerating or leaving behaviour behind: put up with, grow out of", "example": "Most children grow out of their fear of the dark.", "useMn": "Тэвчих, нас ахихад орхих: put up with, grow out of" }
+      ],
+      "examples": [
+        { "en": "It took him months to open up to his teacher about his problems.", "note": "Intransitive: open up (to someone) (about something)." },
+        { "en": "She let her parents down, and she let them down again last year.", "note": "Separable: let + noun/pronoun + down." },
+        { "en": "I won't put up with that behaviour any longer.", "note": "Three-part verb: put up with + noun. Inseparable." },
+        { "en": "He comes across as confident in interviews.", "note": "come across as + adjective: the impression he gives." },
+        { "en": "I used to be very shy, but I grew out of it.", "note": "Inseparable: grew out of it, never grew it out of." }
+      ],
+      "contrast": {
+        "with": "separable vs inseparable · come across as vs come across",
+        "pairs": [
+          { "a": "She let her friend down.  /  She let him down.", "b": "She stood up for her friend.  /  She stood up for him.", "why": "Let down is separable, so a pronoun goes in the middle (let him down). Stand up for is inseparable, so the pronoun comes after (stand up for him).", "whyMn": "Let down — separable тул төлөөний үг дунд нь (let him down). Stand up for — inseparable тул төлөөний үг ард нь (stand up for him)." },
+          { "a": "He comes across as rude.", "b": "I came across an old photo of us.", "why": "Come across as + adjective = give an impression. Come across + noun (no 'as') = find something by chance.", "whyMn": "Come across as + adjective = сэтгэгдэл төрүүлэх. Come across + нэр үг (as-гүй) = санамсаргүй олох." },
+          { "a": "I can't put up with the noise.", "b": "I can't stand the noise.", "why": "Both mean 'I can't tolerate it'. Put up with is a bit more informal and is usually used with 'can't' or 'won't'; stand is a single verb that needs no particle.", "whyMn": "Хоёулаа 'тэвчихгүй' гэсэн утгатай. Put up with арай ярианы хэлний шинжтэй; stand нь нэг үг бөгөөд particle шаарддаггүй." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "She let down me.", "right": "She let me down.", "why": "With a pronoun, a separable phrasal verb takes the pronoun in the middle.", "whyMn": "Separable phrasal verb-д төлөөний үг дунд нь орно." },
+        { "wrong": "I can't put up it any more.", "right": "I can't put up with it any more.", "why": "Don't drop 'with': put up with is a three-part verb and all three parts stay together. Mongolian uses one word (тэвчих), so learners often forget the second particle.", "whyMn": "'with'-ийг орхиж болохгүй: put up with нь гурван хэсэгтэй, бүгд хамт байна. Монголоор 'тэвчих' гэсэн ганц үг тул хоёр дахь particle-ийг орхидог." },
+        { "wrong": "He comes across like rude.", "right": "He comes across as rude.", "why": "Use come across as + adjective or noun. 'Like' needs a noun, and the meaning here is the impression he gives.", "whyMn": "Come across as + тэмдэг нэр/нэр үг гэж хэрэглэнэ. 'Like' нь зөвхөн нэр үгтэй хэрэглэгдэнэ." },
+        { "wrong": "They grew out it.", "right": "They grew out of it.", "why": "Grow out of is a three-part verb: don't leave out 'of'.", "whyMn": "Grow out of нь гурван хэсэгтэй: 'of'-ийг орхиж болохгүй." },
+        { "wrong": "I always stand for my friends.", "right": "I always stand up for my friends.", "why": "The phrasal verb is stand up for = defend. 'Stand for' has a different meaning (to be a short form of something: UN stands for United Nations).", "whyMn": "Phrasal verb нь stand up for = өмөөрөх. 'Stand for' нь өөр утгатай (товчлол илэрхийлэх: UN stands for United Nations)." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "He says he doesn't care, but I think he is just bottling his feelings ___.", "options": ["on", "out", "up", "off"], "answer": 2, "explanation": "Bottle up = keep feelings inside." },
+        { "type": "mcq", "prompt": "I won't ___ his rude comments any longer.", "options": ["put on with", "put up", "put with", "put up with"], "answer": 3, "explanation": "Put up with = tolerate (three-part verb)." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["She let down me.", "She let me down.", "She let down to me.", "She let me to down."], "answer": 1, "explanation": "A pronoun goes in the middle of a separable verb." },
+        { "type": "mcq", "prompt": "He is always ___ in front of his friends, talking about his expensive watch.", "options": ["showing off", "showing up", "showing in", "showing out"], "answer": 0, "explanation": "Show off = try to impress people." },
+        { "type": "mcq", "prompt": "Which phrasal verb is inseparable (the object cannot go in the middle)?", "options": ["let down", "bottle up", "cheer up", "stand up for"], "answer": 3, "explanation": "Stand up for him: the object always comes after the whole verb." },
+        { "type": "gap", "prompt": "She sometimes comes ___ as arrogant, but she is just nervous.", "answers": ["across"], "explanation": "Come across as = give an impression." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I'm afraid I won't live up ___ their expectations.", "answers": ["to"], "explanation": "Live up to + expectations." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I can't put up it any longer.", "answers": ["I can't put up with it any longer.", "I cannot put up with it any longer."], "explanation": "Put up with: three parts." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "He comes across like arrogant.", "answers": ["He comes across as arrogant."], "explanation": "Come across as + adjective." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "I couldn't tolerate his bad behaviour any longer.", "keyword": "put", "answers": ["I couldn't put up with his bad behaviour any longer.", "I could not put up with his bad behaviour any longer."], "explanation": "Tolerate = put up with." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "She disappointed her parents.", "keyword": "down", "answers": ["She let her parents down.", "She let down her parents."], "explanation": "Disappoint = let down." }
+      ],
+      "prerequisites": ["compound-adjectives"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "personality-word-stress",
+      "title": "Word stress in personality words",
+      "category": "word_stress",
+      "explanation": "Long words in English have one strongest syllable, and endings often decide where it falls. (1) Words ending in -ity are stressed on the syllable just before the ending: persoNALity, inTEGrity, iDENtity, individuALity. (2) Many adjectives ending in -ive and -ient are stressed on the syllable before the ending: asSERtive, imPULsive, reSILient. (3) In compound adjectives such as short-tempered, kind-hearted and open-minded, the second part usually carries the main stress: short-TEMpered, kind-HEARTed, open-MINDed. When the stress is on the wrong syllable, the word can be hard to recognise even if every sound is correct.",
+      "explanationMn": "Англи хэлний урт үгэнд хамгийн хүчтэй нэг үет байдаг бөгөөд өргөлт ихэвчлэн төгсгөлөөс хамаарна. (1) -ity төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: persoNALity, inTEGrity, iDENtity. (2) -ive, -ient төгсгөлтэй олон тэмдэг нэрэнд өргөлт төгсгөлийн өмнөх үетэд: asSERtive, imPULsive, reSILient. (3) short-tempered, kind-hearted, open-minded зэрэг нийлмэл тэмдэг нэрэнд өргөлт ихэвчлэн хоёр дахь хэсэгт: short-TEMpered. Өргөлтийг буруу тавибал бүх авиа зөв байсан ч үгийг таних хэцүү болдог.",
+      "items": [
+        { "display": "persoNALity /ˌpɜːsəˈnæləti/", "say": "personality", "tip": "Main stress on NAL. The first syllable has a lighter secondary stress." },
+        { "display": "individuALity /ˌɪndɪˌvɪdʒuˈæləti/", "say": "individuality", "tip": "Five or six syllables, but the strongest one is AL, just before -ity." },
+        { "display": "inTEGrity /ɪnˈteɡrəti/", "say": "integrity", "tip": "Stress TEG. The ending -ity is weak: /rəti/." },
+        { "display": "iDENtity /aɪˈdentəti/", "say": "identity", "tip": "Stress DEN. The first syllable is a clear /aɪ/." },
+        { "display": "asSERtive /əˈsɜːtɪv/", "say": "assertive", "tip": "Weak /ə/ at the start, then a long, strong SER." },
+        { "display": "imPULsive /ɪmˈpʌlsɪv/", "say": "impulsive", "tip": "Stress PUL. Don't stress the first syllable." },
+        { "display": "reSILient /rɪˈzɪliənt/", "say": "resilient", "tip": "Stress SIL. The first syllable re- is weak." },
+        { "display": "short-TEMpered /ˌʃɔːt ˈtempəd/ · open-MINDed /ˌəʊpən ˈmaɪndɪd/", "say": "short-tempered open-minded", "tip": "In compound adjectives the second part is usually stronger. Keep the first part clear, but louder on TEM and MIND." }
+      ],
+      "shadowing": [
+        { "text": "Her personality is a mixture of confidence, humour and integrity.", "stress": "Her persoNALity is a MIXture of CONfidence, HUmour and inTEGrity.", "tip": "Three content words in the list get strong stress. Say 'of' and 'and' quickly.", "difficult": ["personality", "integrity", "confidence"] },
+        { "text": "He's open-minded, level-headed and very down-to-earth.", "stress": "He's open-MINded, level-HEAded and very down-to-EARTH.", "tip": "In each compound the second part carries the stress.", "difficult": ["open-minded", "level-headed", "down-to-earth"] },
+        { "text": "An assertive person isn't impulsive; they stay resilient under pressure.", "stress": "An asSERtive PERson isn't imPULsive; they STAY reSILient under PRESsure.", "tip": "Stress SER, PUL and SIL. The syllables before them are weak.", "difficult": ["assertive", "impulsive", "resilient"] }
+      ],
+      "spokenForms": [
+        { "written": "kind of", "spoken": "/ˈkaɪndə/ ('kinda')", "note": "In informal speech: He's kind of shy. Don't write 'kinda' in essays or formal emails." },
+        { "written": "a bit of a", "spoken": "/ə ˈbɪt əvə/", "note": "Softens a criticism: She's a bit of a perfectionist." },
+        { "written": "sort of", "spoken": "/ˈsɔːtə/ ('sorta')", "note": "Informal. Use 'rather' or 'somewhat' in formal writing." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-01-l1",
+      "title": "Born this way?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for personality types and traits",
+        "Follow the argument of a long magazine article and identify the writer's attitude",
+        "Describe your own personality with precision"
+      ],
+      "warmup": {
+        "intro": "Think of two people you know well, one who is very sociable and one who is quiet. Are they like that because of how they were born, or because of how they were brought up?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence best describes an extrovert?", "options": ["He loves meeting new people and feels full of energy after a party.", "He prefers to spend the evening alone and finds parties tiring.", "He never shows what he is feeling.", "He always acts without thinking."], "answer": 0, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Born This Way? What Shapes Who We Are'. What question is the writer probably asking?", "options": ["Whether people enjoy music", "Whether children like school", "Whether our personality is something we are born with", "Whether people are born in cities or villages"], "answer": 2, "skill": "reading", "tag": "prediction", "explanation": "'Born this way?' asks whether our character is inborn." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "trait", "pos": "noun", "ipa": "/treɪt/",
+          "definition": "a particular quality in a person's character",
+          "mn": "зан чанарын шинж, онцлог чанар",
+          "examples": ["Patience is a trait that runs in her family.", "Honesty is the trait I value most in a friend."],
+          "collocations": ["a personality trait", "a character trait", "a desirable trait", "an inherited trait"],
+          "synonyms": ["characteristic", "quality"], "antonyms": [],
+          "mistake": "Use 'trait' for character, not for looks or products. For appearance or for a product, say 'feature'.",
+          "note": "The final t is pronounced in British English: /treɪt/.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "temperament", "pos": "noun", "ipa": "/ˈtemprəmənt/",
+          "definition": "a person's natural character, especially how calm or emotional they usually are",
+          "mn": "төрөлхийн зан араншин, ааш зан",
+          "examples": ["She has a calm temperament, so very little upsets her.", "Even as a baby, he had a fiery temperament."],
+          "collocations": ["a calm / gentle / fiery temperament", "by temperament", "an artistic temperament"],
+          "synonyms": ["nature", "disposition"], "antonyms": [],
+          "mistake": "Don't mix up 'temperament' (your natural character) with 'temperature' (how hot something is) or 'temper' (a tendency to get angry: a short temper).",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "introvert", "pos": "noun", "ipa": "/ˈɪntrəvɜːt/",
+          "definition": "a person who feels more comfortable alone or with a few people, and who gets tired from a lot of social contact",
+          "mn": "дотогшоо төвлөрсөн, ганцаараа байх дуртай хүн (интроверт)",
+          "examples": ["I'm an introvert, so after a party I need a quiet evening alone.", "Many introverts are excellent listeners."],
+          "collocations": ["a typical introvert", "a self-confessed introvert", "introverts and extroverts"],
+          "synonyms": [], "antonyms": ["extrovert"],
+          "note": "Not the same as 'shy'. Shy people feel nervous around others; introverts simply prefer less social contact. The adjective is 'introverted'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "extrovert", "pos": "noun", "ipa": "/ˈekstrəvɜːt/",
+          "definition": "a lively, sociable person who enjoys being with other people and feels full of energy after meeting them",
+          "mn": "нийтэч, бусадтай байх дуртай, нээлттэй хүн (экстраверт)",
+          "examples": ["Anna is a real extrovert: she talks to everyone at the bus stop.", "Extroverts often enjoy jobs where they meet lots of people."],
+          "collocations": ["a natural extrovert", "a confident extrovert", "extroverts and introverts"],
+          "synonyms": ["sociable person"], "antonyms": ["introvert"],
+          "note": "The spelling 'extravert' is also used in psychology. The adjective is 'extroverted' or 'outgoing' (which is more everyday).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "reserved", "pos": "adjective", "ipa": "/rɪˈzɜːvd/",
+          "definition": "not showing your feelings or opinions easily to other people",
+          "mn": "сэтгэлээ нуудаг, дэндүү нээлттэй биш, нам гүм зантай",
+          "examples": ["He's quite reserved at first, but he's very funny once you get to know him.", "British people are often described as reserved."],
+          "collocations": ["a reserved person", "rather reserved", "a reserved manner"],
+          "synonyms": ["distant", "private"], "antonyms": ["open", "outgoing"],
+          "note": "'Reserved' also means 'booked' (a reserved table). With people, it describes personality.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "impulsive", "pos": "adjective", "ipa": "/ɪmˈpʌlsɪv/",
+          "definition": "doing things suddenly, without thinking about the results",
+          "mn": "бодож үзэлгүй, хөөрөлд автаж үйлддэг, тэр дор нь шийддэг",
+          "examples": ["I'm too impulsive: I booked the flight before I checked the dates.", "Impulsive spending is a common problem among young adults."],
+          "collocations": ["an impulsive decision", "impulsive behaviour", "an impulsive person", "act on impulse"],
+          "synonyms": ["rash", "hasty"], "antonyms": ["cautious", "level-headed"],
+          "note": "Usually a criticism. A more positive word for someone who acts without planning is 'spontaneous'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "assertive", "pos": "adjective", "ipa": "/əˈsɜːtɪv/",
+          "definition": "able to say clearly what you want or believe, in a confident but polite way",
+          "mn": "байр сууриа тодорхой, итгэлтэй илэрхийлдэг (эелдгээр)",
+          "examples": ["You need to be more assertive if you want people to respect your time.", "She's assertive without being aggressive."],
+          "collocations": ["be assertive", "an assertive manner", "assertive behaviour", "become more assertive"],
+          "synonyms": ["self-confident"], "antonyms": ["passive", "timid"],
+          "mistake": "Assertive is not the same as aggressive. An assertive person respects other people; an aggressive person ignores their feelings.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "resilient", "pos": "adjective", "ipa": "/rɪˈzɪliənt/",
+          "definition": "able to recover quickly after difficult or unpleasant experiences",
+          "mn": "тэсвэр хатуутай, хүнд хэцүүгээс хурдан сэргэдэг",
+          "examples": ["Children are often more resilient than adults expect.", "She's a resilient person: after losing her job, she started her own business within a year."],
+          "collocations": ["remarkably resilient", "a resilient economy", "resilient to stress", "emotionally resilient"],
+          "synonyms": ["tough", "strong"], "antonyms": ["fragile", "vulnerable"],
+          "note": "The noun is 'resilience': 'She showed great resilience.'",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "empathy", "pos": "noun (uncountable)", "ipa": "/ˈempəθi/",
+          "definition": "the ability to understand how another person feels",
+          "mn": "бусдын сэтгэл мэдрэмжийг ойлгох чадвар, өрөвч сэтгэл (эмпати)",
+          "examples": ["Good nurses have a lot of empathy for their patients.", "He showed no empathy when his friend lost the match."],
+          "collocations": ["show empathy", "feel empathy for someone", "a lack of empathy", "empathy with someone"],
+          "synonyms": ["understanding"], "antonyms": [],
+          "mistake": "Empathy is not the same as sympathy. Empathy = you understand how someone feels; sympathy = you feel sorry for someone.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "integrity", "pos": "noun (uncountable)", "ipa": "/ɪnˈteɡrəti/",
+          "definition": "the quality of being honest and having strong moral principles",
+          "mn": "шударга, зарчимч байдал, ёс суртахууны тууштай байдал",
+          "examples": ["The judge is known for her honesty and integrity.", "A person with integrity does the right thing even when nobody is watching."],
+          "collocations": ["a person of integrity", "personal integrity", "lose your integrity", "act with integrity"],
+          "synonyms": ["honesty", "honour"], "antonyms": [],
+          "note": "Slightly formal; a strong compliment in references and speeches.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "quirk", "pos": "noun", "ipa": "/kwɜːk/",
+          "definition": "a strange or unusual habit or feature of a person's character",
+          "mn": "хачирхалтай, өвөрмөц зуршил, сонин зан",
+          "examples": ["One of his quirks is that he never uses a pen, only pencils.", "Every family has its own funny quirks."],
+          "collocations": ["a funny quirk", "a personality quirk", "quirks of character", "a quirk of fate"],
+          "synonyms": ["oddity", "idiosyncrasy"], "antonyms": [],
+          "note": "Usually affectionate, not a real criticism. The adjective is 'quirky'.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "self-esteem", "pos": "noun (uncountable)", "ipa": "/ˌself ɪˈstiːm/",
+          "definition": "the feeling that you are a valuable person who deserves respect",
+          "mn": "өөрийгөө үнэлэх үнэлэмж, өөртөө итгэх итгэл",
+          "examples": ["Compliments from his teacher gradually improved his self-esteem.", "Low self-esteem can affect your performance at work."],
+          "collocations": ["low / high self-esteem", "boost your self-esteem", "build self-esteem", "damage self-esteem"],
+          "synonyms": ["self-respect"], "antonyms": [],
+          "mistake": "Don't mix up self-esteem with confidence. Confidence is about believing you can do something; self-esteem is about how much you value yourself as a person.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-born-this-way",
+        "title": "Born This Way? What Shapes Who We Are",
+        "genre": "article",
+        "text": [
+          "Ask a group of parents whether their children were born with their personalities, and most will say yes. Anyone who has seen two brothers raised in the same house, one cheerful and talkative and the other quiet and thoughtful, knows what they mean. Psychologists call this basic, inborn style a person's temperament, and it can often be seen in babies only a few weeks old: some are calm and easily comforted, while others cry loudly at every new sound.",
+          "Studies of twins support the idea. Researchers have compared identical twins, who share all their genes, with non-identical twins, who share about half. Again and again they find that identical twins are more alike in personality, even when they grow up in different families. Estimates vary, but many scientists believe that genes explain roughly half of the differences between people's personality traits.",
+          "Yet that leaves the other half. Upbringing, friendships, culture and experiences all play a part, and so do the choices we make. A naturally shy child who is encouraged gently may become a confident adult; an impulsive teenager may learn, through painful experience, to think before acting. Studies that follow people over many decades also suggest that, on average, we become more responsible and emotionally stable as we get older. Personality is more like a river than a rock: it has a direction, but it keeps moving.",
+          "This matters because many people use personality labels as excuses. 'I'm an introvert, so I can't speak in meetings,' or 'I'm just impulsive; that's how I am.' Labels such as introvert and extrovert are useful descriptions of where people get their energy, since introverts tend to feel tired after a lot of social contact and extroverts tend to feel energised by it. But they are not prisons. Plenty of introverts become excellent presenters, and plenty of extroverts learn to listen. Skills such as empathy, or being assertive without being aggressive, can be practised like any other skill.",
+          "Personality tests are another popular way of thinking about identity. The best known, the Myers-Briggs test, is used by many companies, although numerous psychologists criticise it because people often get a different result when they take it a second time. Researchers generally prefer the 'Big Five' model, which measures five broad traits: openness, conscientiousness, extraversion, agreeableness and neuroticism, which describes how easily a person feels anxious or upset.",
+          "So, are we born this way? Partly. But a more useful question may be: what will you do with the personality you have? Being resilient does not mean never feeling sad or afraid; it means learning to recover. Having integrity does not mean being perfect; it means trying to act according to your values even when that is difficult. And our quirks, the odd habits and unusual sense of humour that make us different, are often what other people remember most. Whatever the genes say, healthy self-esteem begins with accepting both halves of the story."
+        ],
+        "glossary": [
+          { "term": "genes", "meaning": "the parts of a cell that you inherit from your parents and that influence how you look and develop", "mn": "ген, удамшлын нэгж" },
+          { "term": "identical twins", "meaning": "two children born together who developed from the same egg and share all their genes", "mn": "ижил ихэр" },
+          { "term": "conscientiousness", "meaning": "the quality of working carefully and doing a job well", "mn": "хариуцлагатай, нямбай байдал" },
+          { "term": "anxious", "meaning": "worried and nervous", "mn": "түгшүүртэй, санаа зовсон" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the writer's main point?", "options": ["Personality is completely fixed at birth.", "Personality is shaped by both inheritance and experience, so people can develop it.", "Personality tests are the best way to understand yourself.", "Introverts should try to become extroverts."], "answer": 1, "explanation": "The article says genes explain about half; experience, culture and choices shape the rest." },
+          { "type": "tfng", "tag": "detail", "prompt": "Identical twins who grow up in different families are often more alike in personality than non-identical twins.", "answer": "true", "explanation": "Paragraph 2." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer says that many psychologists trust the Myers-Briggs test because its results never change.", "answer": "false", "explanation": "Paragraph 5: psychologists criticise it because people often get a different result the second time." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer has taken the Myers-Briggs test himself.", "answer": "not_given", "explanation": "The writer never says whether he or she has taken the test." },
+          { "type": "short", "tag": "detail", "prompt": "According to the article, how do introverts tend to feel after a lot of social contact?", "answers": ["tired", "tired out", "they feel tired"], "explanation": "Paragraph 4: introverts 'tend to feel tired after a lot of social contact'." },
+          { "type": "summary", "tag": "summary", "prompt": "Complete the summary with words from the bank.", "text": "Researchers believe that {1} explain about half of the differences between people's personalities. The rest comes from upbringing, culture and {2}. On average, people become more {3} as they get older.", "bank": ["genes", "experiences", "responsible", "impulsive", "temperament"], "answers": ["genes", "experiences", "responsible"] },
+          { "type": "mcq", "tag": "inference", "prompt": "What does the writer mean by saying that personality is 'more like a river than a rock'?", "options": ["It is impossible to measure.", "It is hard to describe in words.", "It becomes stronger as people get older.", "It keeps moving and changing, but it has a direction."], "answer": 3, "explanation": "'It has a direction, but it keeps moving.'" },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to labels such as 'introvert' and 'extrovert'?", "options": ["They are useless and should never be used.", "They explain exactly why people behave as they do.", "They are helpful descriptions, but people shouldn't use them as excuses.", "They are only useful for companies."], "answer": 2, "explanation": "Paragraph 4: 'useful descriptions … But they are not prisons.'" },
+          { "type": "mcq", "tag": "reference", "prompt": "In the last paragraph, 'both halves of the story' refers to…", "options": ["inherited traits and the influence of experience", "introverts and extroverts", "success and failure", "sadness and fear"], "answer": 0, "explanation": "Genes explain roughly half; experience and choices explain the other half." }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "My sister is a real ___: she would much rather read at home than go to a party.", "answers": ["introvert"], "options": ["extrovert", "introvert", "quirk", "trait"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Empathy' is the ability to…", "options": ["understand how another person feels", "control your temper", "say what you want clearly", "recover quickly from problems"], "answer": 0 },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the adjectives with their meanings.", "pairs": [["assertive", "clear and confident, but polite"], ["impulsive", "acting without thinking"], ["resilient", "able to recover from difficulties"], ["reserved", "not showing feelings easily"]] },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "After losing his job, he started a new company within a year. He is remarkably ___.", "options": ["reserved", "impulsive", "resilient", "assertive"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "He's a person of great ___: he always does the right thing, even when nobody is watching.", "answers": ["integrity"] },
+        { "type": "mcq", "skill": "reading", "prompt": "According to the article, what do twin studies suggest?", "options": ["Parents decide their children's personality.", "Twins always have the same personality.", "Personality changes completely at the age of thirty.", "Genes explain roughly half of the differences in personality."], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b2-01-l2",
+      "title": "A level-headed, kind-hearted person",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Form and use compound adjectives to describe people and things precisely",
+        "Write number compounds and hyphens correctly (a ten-minute walk, a well-known author)",
+        "Use 9 compound adjectives for character and behaviour",
+        "Describe a person whose personality you admire"
+      ],
+      "warmup": {
+        "intro": "Describe your best friend in one sentence. Did you use any adjectives made of two words? Try the questions below.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which phrase is correct?", "options": ["a five-years-old child", "a five-year-old child", "a five year olds child", "a five-year-olds child"], "answer": 1, "skill": "grammar" },
+          { "type": "mcq", "prompt": "Someone who is 'down-to-earth' is…", "options": ["practical and friendly", "always travelling", "very rich", "easily frightened"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "short-tempered", "pos": "adjective", "ipa": "/ˌʃɔːt ˈtempəd/",
+          "definition": "becoming angry very quickly and easily",
+          "mn": "хурдан уурладаг, ууртай",
+          "examples": ["He's very short-tempered in the mornings, so don't talk to him before his coffee.", "A short-tempered driver shouted at me for no reason."],
+          "collocations": ["a short-tempered person", "become short-tempered", "short-tempered with someone", "a short-tempered reply"],
+          "synonyms": ["bad-tempered", "irritable"], "antonyms": ["easy-going", "even-tempered"],
+          "mistake": "The adjective needs -ed: 'short-tempered', not 'short-temper'. The noun phrase is 'a short temper': He has a short temper.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "level-headed", "pos": "adjective", "ipa": "/ˌlevl ˈhedɪd/",
+          "definition": "calm and sensible, especially in a difficult situation",
+          "mn": "тайван, ухаалаг, сэтгэлээ барьж чаддаг",
+          "examples": ["She stayed level-headed during the emergency and called an ambulance.", "We need a level-headed person to lead the project."],
+          "collocations": ["remain level-headed", "a level-headed approach", "calm and level-headed", "a level-headed decision"],
+          "synonyms": ["sensible", "calm"], "antonyms": ["hot-headed", "impulsive"],
+          "note": "A positive word. Its opposite, 'hot-headed', describes someone who gets angry or acts without thinking.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "big-headed", "pos": "adjective", "ipa": "/ˌbɪɡ ˈhedɪd/",
+          "definition": "too proud of yourself and your achievements",
+          "mn": "бардам, өөрийгөө хэтрүүлэн өндөрт үнэлдэг, омогтой",
+          "examples": ["He became big-headed after winning the competition.", "Don't be big-headed about your exam results."],
+          "collocations": ["get big-headed", "a big-headed attitude", "don't be big-headed"],
+          "synonyms": ["arrogant", "conceited"], "antonyms": ["modest", "humble"],
+          "note": "Informal and rather critical. In a formal text, use 'arrogant'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "narrow-minded", "pos": "adjective", "ipa": "/ˌnærəʊ ˈmaɪndɪd/",
+          "definition": "not willing to accept ideas or ways of life that are different from your own",
+          "mn": "явцуу үзэлтэй, өөр санааг хүлээн зөвшөөрдөггүй",
+          "examples": ["It's narrow-minded to judge people by their clothes.", "My grandfather's views are a little narrow-minded, but he's kind."],
+          "collocations": ["a narrow-minded attitude", "narrow-minded views", "narrow-minded people"],
+          "synonyms": ["intolerant", "closed-minded"], "antonyms": ["open-minded", "broad-minded"],
+          "mistake": "Don't forget -ed: 'narrow-minded', not 'narrow-mind'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "self-centred", "pos": "adjective", "ipa": "/ˌself ˈsentəd/",
+          "definition": "thinking only about yourself and not about other people's needs",
+          "mn": "зөвхөн өөрийгөө боддог, хувиа хичээсэн",
+          "examples": ["A self-centred person never asks how you are.", "Teenagers are sometimes accused of being self-centred."],
+          "collocations": ["a self-centred attitude", "completely self-centred", "self-centred behaviour"],
+          "synonyms": ["selfish", "egocentric"], "antonyms": ["considerate", "generous"],
+          "note": "American spelling: self-centered. Slightly stronger than 'selfish' because it describes a general attitude, not just one action.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "strong-willed", "pos": "adjective", "ipa": "/ˌstrɒŋ ˈwɪld/",
+          "definition": "very determined to do what you want, even if other people disagree",
+          "mn": "хатуу шийдэмгий, зөрүүд (эерэг утгаар), хүсэл зоригтой",
+          "examples": ["She's a strong-willed child who rarely changes her mind.", "It takes a strong-willed person to give up smoking."],
+          "collocations": ["a strong-willed child", "a strong-willed personality", "strong-willed and independent"],
+          "synonyms": ["determined", "stubborn"], "antonyms": ["weak-willed"],
+          "note": "More positive than 'stubborn'. It can describe a good quality, but it can also suggest that a person is hard to persuade.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "absent-minded", "pos": "adjective", "ipa": "/ˌæbsənt ˈmaɪndɪd/",
+          "definition": "often forgetting things because you are thinking about something else",
+          "mn": "мартамхай, сатаарсан, юм бодсон",
+          "examples": ["I'm so absent-minded that I once put the milk in the cupboard.", "He's the typical absent-minded professor: he never remembers where he parked."],
+          "collocations": ["an absent-minded professor", "absent-minded and forgetful", "an absent-minded mistake"],
+          "synonyms": ["forgetful", "distracted"], "antonyms": ["alert", "attentive"],
+          "mistake": "Don't use 'absent' for forgetfulness. 'Absent' means 'not present' (He was absent from school).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "down-to-earth", "pos": "adjective", "ipa": "/ˌdaʊn tu ˈɜːθ/",
+          "definition": "practical, sensible and friendly; not pretending to be better than you are",
+          "mn": "энгийн даруу, бодит, бардам биш",
+          "examples": ["Despite his fame, he's very down-to-earth.", "I like her because she's so down-to-earth."],
+          "collocations": ["very down-to-earth", "a down-to-earth person", "a down-to-earth approach"],
+          "synonyms": ["practical", "unpretentious"], "antonyms": ["stuck-up", "pretentious"],
+          "note": "Very common in spoken English, and always positive. It has three parts joined by hyphens.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "thick-skinned", "pos": "adjective", "ipa": "/ˌθɪk ˈskɪnd/",
+          "definition": "not easily upset by criticism or unkind remarks",
+          "mn": "шүүмжлэлд амархан гомдохгүй, тэсвэр сайтай",
+          "examples": ["You have to be thick-skinned to work as a journalist.", "She's thick-skinned, so the criticism didn't bother her."],
+          "collocations": ["a thick-skinned person", "get thick-skinned", "need to be thick-skinned"],
+          "synonyms": ["tough"], "antonyms": ["thin-skinned", "sensitive"],
+          "mistake": "Pronounce the first sound as /θ/ with your tongue between your teeth: 'thick', not 'sick'.",
+          "note": "It describes feelings, not the real skin. Having thick skin is a useful quality in jobs where people often criticise you.",
+          "level": "B2+", "difficulty": 4
+        }
+      ],
+      "grammar": "compound-adjectives",
+      "speaking": {
+        "id": "s-admire-person",
+        "type": "describe",
+        "prompt": "Describe a person whose personality you admire (a relative, a teacher, a friend or a public figure). Use at least four compound adjectives, and give an example that shows what this person is like.",
+        "promptMn": "Зан чанарыг нь биширдэг хүнээ (хамаатан, багш, найз эсвэл олонд танигдсан хүн) дүрсэл. Дор хаяж дөрвөн нийлмэл тэмдэг нэр хэрэглэж, тэр хүний шинж чанарыг харуулсан нэг жишээ хэл.",
+        "points": ["Who the person is and how you know them", "Their main personality traits (use compound adjectives)", "A short example that shows these traits", "One thing about them that is not perfect", "What you have learned from them"],
+        "phrases": ["The person I admire most is…", "What I admire about … is that …", "She's the most … person I know.", "Of course, she isn't perfect: she can be a bit …", "She has taught me that…"],
+        "targetWords": ["level-headed", "down-to-earth", "strong-willed", "short-tempered", "absent-minded"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "The person I admire most is my aunt Sarnai, who is a nurse. She's the most level-headed person I know. When there's an emergency, she never panics; she just does what needs to be done. She's also very down-to-earth. She earns a good salary now, but she still wears simple clothes and cooks for the whole family on Sundays. She's strong-willed, too. When she was young, her parents wanted her to become a teacher, but she insisted on studying nursing, and she was right. Of course, she isn't perfect. She can be a bit short-tempered when she's tired, and she's so absent-minded that she has lost her phone twice this year. But I've never met a more kind-hearted woman. She has taught me that you can be both strong and gentle."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A 'narrow-minded' person…", "options": ["is easily angry", "often forgets things", "isn't willing to accept different ideas", "thinks only about himself"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "In a crisis, it's good to have a ___ person on the team: someone who stays calm and thinks clearly.", "answers": ["level-headed"] },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "We booked a three-days course in Rome.", "answers": ["We booked a three-day course in Rome."] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which compound adjective is closest in meaning to 'selfish'?", "options": ["self-centred", "strong-willed", "thick-skinned", "down-to-earth"], "answer": 0 },
+        { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given.", "sentence": "The journey takes five hours.", "keyword": "five-hour", "answers": ["It's a five-hour journey.", "It is a five-hour journey.", "It's a five-hour journey", "That's a five-hour journey."] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "She's so ___ that she often walks into a room and forgets why she went there.", "options": ["thick-skinned", "big-headed", "strong-willed", "absent-minded"], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b2-01-l3",
+      "title": "Between two cultures",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed radio interview about identity and belonging",
+        "Use 9 words for identity, upbringing and social influence (upbringing, peer pressure, conform, roots)",
+        "Put the stress on the right syllable in -ity words, -ive adjectives and compound adjectives",
+        "Discuss how far upbringing shapes who we become, and give reasons"
+      ],
+      "warmup": {
+        "intro": "Have you ever lived in, or visited, a place where you felt like an outsider? Or do you know someone who has moved to a new country? How did they feel?",
+        "questions": [
+          { "type": "mcq", "prompt": "If you are accepted as part of a group, you feel a sense of…", "options": ["upbringing", "conformity", "belonging", "individuality"], "answer": 2, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "You are going to hear an interview with a writer who grew up in one country and moved to another when he was fourteen. What is the interview probably about?", "options": ["Cultural identity and belonging", "Cooking tips", "Tourist prices", "Learning to drive"], "answer": 0, "skill": "listening", "tag": "prediction" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "identity", "pos": "noun", "ipa": "/aɪˈdentəti/",
+          "definition": "who a person is: the qualities and beliefs that make them different from other people",
+          "mn": "хувь хүний онцлог, мөн чанар, өөрийн гэсэн дүр",
+          "examples": ["Moving abroad made me think about my cultural identity.", "Our language is an important part of our identity."],
+          "collocations": ["cultural identity", "national identity", "a sense of identity", "an identity crisis"],
+          "synonyms": ["individuality"], "antonyms": [],
+          "mistake": "For an official document, say 'ID' or 'identity card'. 'Identity' alone is about who you are, not a card.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "upbringing", "pos": "noun", "ipa": "/ˈʌpbrɪŋɪŋ/",
+          "definition": "the way you are looked after and taught as a child",
+          "mn": "хүмүүжил, өсөж торнисон орчин",
+          "examples": ["She had a strict upbringing, with very clear rules.", "His upbringing in a small village shaped his values."],
+          "collocations": ["a strict upbringing", "a happy upbringing", "a religious upbringing", "a middle-class upbringing"],
+          "synonyms": ["childhood"], "antonyms": [],
+          "mistake": "Don't use 'education' for family training. 'Education' means schooling; 'upbringing' means what your family taught you (хүмүүжил).",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "values", "pos": "noun (plural)", "ipa": "/ˈvæljuːz/",
+          "definition": "your beliefs about what is right and wrong and what is important in life",
+          "mn": "үнэт зүйл, үнэт чанар, ёс суртахууны үнэлэмж",
+          "examples": ["Honesty and hard work are the values I learnt from my parents.", "Friends often share the same values."],
+          "collocations": ["family values", "moral values", "share someone's values", "traditional values"],
+          "synonyms": ["principles", "beliefs"], "antonyms": [],
+          "mistake": "'Values' (your beliefs) is different from the singular 'value' (the price or importance of something): 'The value of the house has doubled.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "belonging", "pos": "noun (uncountable)", "ipa": "/bɪˈlɒŋɪŋ/",
+          "definition": "the feeling that you are accepted as part of a group",
+          "mn": "хамт олонд харьяалагдах мэдрэмж, нэгэн бүлгийн хэсэг болсон мэдрэмж",
+          "examples": ["Joining the choir gave me a sense of belonging.", "Many immigrants find it hard to feel a sense of belonging."],
+          "collocations": ["a sense of belonging", "a need for belonging", "feel a sense of belonging", "a feeling of belonging"],
+          "synonyms": ["acceptance"], "antonyms": ["isolation"],
+          "note": "Almost always used in the phrase 'a sense of belonging'. The verb is 'belong': Where do you feel you belong?",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "peer pressure", "pos": "noun", "ipa": "/ˈpɪə ˌpreʃə(r)/",
+          "definition": "the strong influence of people of your own age or group that makes you do things so that they accept you",
+          "mn": "үе тэнгийнхний дарамт, нөлөө",
+          "examples": ["Many teenagers start smoking because of peer pressure.", "It takes courage to resist peer pressure."],
+          "collocations": ["give in to peer pressure", "resist peer pressure", "under peer pressure", "peer pressure to do something"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Spell it 'peer' /pɪə/, not 'pair'. A peer is a person of the same age or status as you.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "conform", "pos": "verb", "ipa": "/kənˈfɔːm/",
+          "definition": "to behave and think in the same way as other people in a group, because it is expected",
+          "mn": "нийтийн жишиг, дүрэмд нийцэх, бусадтай адилхан байх",
+          "examples": ["Teenagers often feel that they have to conform to be accepted.", "In some jobs, you are expected to conform to a strict dress code."],
+          "collocations": ["conform to expectations", "conform to the rules", "conform to a stereotype", "refuse to conform"],
+          "synonyms": ["fit in", "comply"], "antonyms": ["rebel", "stand out"],
+          "mistake": "Say 'conform to the rules' (also 'conform with'), not 'conform at the rules'. The noun is 'conformity'.",
+          "note": "Often has a slightly negative feeling, suggesting that people lose their individuality.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "individuality", "pos": "noun (uncountable)", "ipa": "/ˌɪndɪˌvɪdʒuˈæləti/",
+          "definition": "the qualities that make a person different from everyone else",
+          "mn": "хувь хүний өвөрмөц онцлог, ялгарах шинж",
+          "examples": ["School uniforms can limit students' individuality.", "She expresses her individuality through her clothes."],
+          "collocations": ["express your individuality", "show individuality", "lose your individuality", "a sense of individuality"],
+          "synonyms": ["uniqueness"], "antonyms": ["conformity"],
+          "mistake": "Stress the fifth syllable: indiviDUality, with the main stress on AL: individuALity.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "roots", "pos": "noun (plural)", "ipa": "/ruːts/",
+          "definition": "the place or culture that you or your family originally come from",
+          "mn": "угсаа гарал, үндэс, өвөг дээдсийн нутаг",
+          "examples": ["She moved to London at ten, but she has never forgotten her roots.", "Many people travel to their grandparents' village to explore their roots."],
+          "collocations": ["family roots", "cultural roots", "trace your roots", "return to your roots"],
+          "synonyms": ["origins", "heritage"], "antonyms": [],
+          "note": "In this meaning it is nearly always plural. A person 'has roots in' a country: 'I have roots in Mongolia.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "self-image", "pos": "noun", "ipa": "/ˌself ˈɪmɪdʒ/",
+          "definition": "the opinion that you have about your own appearance, abilities and character",
+          "mn": "өөрийн тухай үзэл, өөрийгөө хэрхэн харж үнэлэх байдал",
+          "examples": ["Constant comparison with others on social media can damage a teenager's self-image.", "A positive self-image helps you to deal with failure."],
+          "collocations": ["a positive self-image", "a negative self-image", "damage your self-image", "improve your self-image"],
+          "synonyms": ["self-perception"], "antonyms": [],
+          "note": "Self-image is what you think you are like; self-esteem is how much you value yourself. They often go together.",
+          "level": "B2+", "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-between-cultures",
+        "title": "Where are you from?",
+        "kind": "interview",
+        "context": "On a radio programme, the presenter Hannah talks to Daniel, a writer who moved from Manila to Toronto when he was fourteen.",
+        "speakers": [
+          { "name": "Hannah", "voice": "female", "accent": "en-GB" },
+          { "name": "Daniel", "voice": "male", "accent": "en-CA" }
+        ],
+        "lines": [
+          { "speaker": "Hannah", "text": "Welcome back to the programme. My next guest is Daniel Reyes, who grew up in Manila, moved to Canada at fourteen, and now writes about what it means to live between two cultures. Daniel, welcome." },
+          { "speaker": "Daniel", "text": "Thanks, Hannah. It's good to be here." },
+          { "speaker": "Hannah", "text": "I'd like to start with the obvious question. When people ask you where you're from, what do you say?" },
+          { "speaker": "Daniel", "text": "Ha, I never know. Honestly, it depends on who's asking. In Toronto I say I'm from the Philippines, but when I visit my cousins in Manila, they tell me I've got a Canadian accent, so I end up feeling like a tourist in my own family." },
+          { "speaker": "Hannah", "text": "That sounds uncomfortable." },
+          { "speaker": "Daniel", "text": "It was, at first. And I think that's what people don't realise about moving when you're young. You're still working out who you are, and suddenly you have to do it in a new language and a new culture. My sense of identity was a bit all over the place." },
+          { "speaker": "Hannah", "text": "Was there a lot of pressure to fit in?" },
+          { "speaker": "Daniel", "text": "Oh, enormous. At school I was desperate to be like everyone else. I stopped bringing my lunch because it smelt different, and I even changed the way I spoke. Looking back, I wish I'd been braver. Peer pressure at that age is incredibly powerful, and I gave in to it far too easily." },
+          { "speaker": "Hannah", "text": "And did that change?" },
+          { "speaker": "Daniel", "text": "Slowly, yes. In my twenties I started asking my grandmother about our family history, and I realised how much I'd been ignoring my roots. Once I started cooking her recipes, I felt a real sense of belonging for the first time." },
+          { "speaker": "Hannah", "text": "So would you say your identity is a mixture of the two?" },
+          { "speaker": "Daniel", "text": "Yes, but not fifty-fifty, like a sandwich. It's more like a sentence that has words from two languages in it. It's all mine, and it only makes sense when you put it together." },
+          { "speaker": "Hannah", "text": "That's a lovely way of putting it. What would you say to teenagers who are going through the same thing today?" },
+          { "speaker": "Daniel", "text": "Well, don't confuse conforming with belonging. If you have to hide who you are in order to be accepted, you haven't found a place where you belong. You've just found a place where you can hide. Look for people who like your individuality, not people who want you to be a copy of them." },
+          { "speaker": "Hannah", "text": "Wise words. Daniel, thank you so much for joining us." },
+          { "speaker": "Daniel", "text": "My pleasure. Thank you for having me." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is Daniel mainly talking about?", "options": ["How difficult it is to learn a new language", "How he found his identity between two cultures", "The best way to cook Filipino food", "Why Canada is a good place for teenagers"], "answer": 1 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Daniel feel about his behaviour at school?", "options": ["He is proud that he never changed.", "He blames his parents for it.", "He thinks it was necessary.", "He wishes he had been braver."], "answer": 3, "explanation": "'Looking back, I wish I'd been braver.'" }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Daniel moved to Canada when he was fourteen.", "answer": "true", "explanation": "Hannah's introduction: 'moved to Canada at fourteen'." },
+          { "type": "mcq", "tag": "detail", "prompt": "Why does Daniel say he sometimes feels like a tourist in his own family?", "options": ["His cousins say that he has a Canadian accent.", "He doesn't speak the family's language.", "His cousins never invite him to visit.", "He is only visiting Manila for one week."], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "What did Daniel stop bringing to school because it smelt different?", "answers": ["his lunch", "lunch"], "explanation": "'I stopped bringing my lunch because it smelt different.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Daniel began to feel a real sense of belonging after he started cooking his grandmother's recipes.", "answer": "true" },
+          { "type": "mcq", "tag": "inference", "prompt": "What does Daniel mean by 'a sentence that has words from two languages in it'?", "options": ["He writes books in two languages.", "He is half Filipino and half Canadian, in equal parts.", "His identity is one whole made from two cultures.", "He often mixes up the two languages."], "answer": 2 },
+          { "type": "gap", "tag": "detail", "prompt": "Daniel says teenagers shouldn't confuse conforming with ___.", "answers": ["belonging"] },
+          { "type": "mcq", "tag": "detail", "prompt": "What advice does Daniel give to teenagers?", "options": ["Copy the people around you.", "Look for people who accept your individuality.", "Avoid making friends at school.", "Return to your home country as soon as possible."], "answer": 1 }
+        ],
+        "expressions": [
+          { "phrase": "all over the place", "meaning": "in a confused or disorganised state", "mn": "эмх замбараагүй, будилсан" },
+          { "phrase": "I end up feeling…", "meaning": "the result in the end is that I feel…", "mn": "эцэст нь … мэт санагддаг" },
+          { "phrase": "give in to", "meaning": "to stop resisting and do what someone wants", "mn": "бууж өгөх, зөвшөөрөх, нөлөөнд автах" },
+          { "phrase": "Looking back, I wish I'd…", "meaning": "when I think about the past, I regret that I didn't…", "mn": "Эргээд бодоход, би …сан бол гэж хүснэ" }
+        ]
+      },
+      "pronunciation": "personality-word-stress",
+      "speaking": {
+        "id": "s-upbringing-identity",
+        "type": "discussion",
+        "prompt": "How far does the way we are brought up decide who we become? Give your opinion, consider the other side, and explain what you think the most important influences on a person's identity are.",
+        "promptMn": "Бидний хүмүүжил хэр зэрэг хэн болохыг тодорхойлдог вэ? Санал бодлоо хэлж, эсрэг талын үзлийг авч үзээд, хүний онцлогт хамгийн чухал нөлөө юу вэ гэдгээ тайлбарла.",
+        "points": ["Your main opinion", "How family and upbringing shape values and habits", "Other influences: friends, culture, experiences, personal choices", "A personal example, or an example from someone you know", "A balanced conclusion"],
+        "phrases": ["To a certain extent, …", "It could be argued that…", "On the other hand, …", "That said, …", "What matters most, in my view, is…"],
+        "targetWords": ["upbringing", "values", "peer pressure", "conform", "individuality", "roots"],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "To a certain extent, our upbringing decides who we become, but I don't think it is the only factor. Our parents give us our first values: how we treat other people, what we think is fair, even how we handle anger. Those lessons stay with us for life. On the other hand, friends become very important in our teenage years, and peer pressure can push us in directions our family never imagined. Some people conform to their group, while others use that moment to discover their own individuality. I'd also say that our experiences and our choices matter. My cousin had a very strict upbringing, but she left her village at eighteen, studied abroad and became one of the most open-minded people I know. That said, she still talks about her roots with pride. So, in my view, upbringing is the starting point, but what matters most is what we decide to do with it."
+      },
+      "quiz": [
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match to make common phrases.", "pairs": [["a sense of", "belonging"], ["give in to", "peer pressure"], ["conform to", "expectations"], ["express your", "individuality"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Her strict ___ taught her to respect other people and to work hard.", "answers": ["upbringing"], "options": ["upbringing", "identity", "roots", "self-image"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Self-image' is…", "options": ["how much you value yourself", "the opinion you have about your own appearance, abilities and character", "a photo you take of yourself", "a feeling of being accepted by a group"], "answer": 1 },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Where is the main stress in 'individuality'?", "options": ["IN-di-vid-u-al-i-ty", "in-DI-vid-u-al-i-ty", "in-di-VID-u-al-i-ty", "in-di-vid-u-AL-i-ty"], "answer": 3, "explanation": "Words ending in -ity take the main stress on the syllable before the ending: individuALity." },
+        { "type": "tfng", "skill": "listening", "prompt": "Daniel stopped bringing his lunch to school because it smelt different.", "answer": "true" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Teenagers often conform to their group because they…", "options": ["are afraid of exams", "want to be famous", "want to be accepted", "dislike their parents"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-01-l4",
+      "title": "Can people really change?",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 phrasal verbs for character and relationships and put their objects in the correct place",
+        "Use natural idioms to describe people in speech and informal writing",
+        "Structure an opinion essay with a clear position, counter-argument and conclusion",
+        "Write an opinion essay about whether personality can change (220–260 words)"
+      ],
+      "warmup": {
+        "intro": "Think about yourself five or ten years ago. In what ways are you the same person, and in what ways are you different?",
+        "questions": [
+          { "type": "mcq", "prompt": "In an opinion essay, which word or phrase introduces an opposing point of view?", "options": ["In conclusion,", "However,", "For example,", "Furthermore,"], "answer": 1, "skill": "writing", "tag": "register" },
+          { "type": "mcq", "prompt": "'He kept all his worries bottled up.' This means that he…", "options": ["talked about them openly", "forgot about them quickly", "did not share them with anyone", "solved them one by one"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "open up", "pos": "phrasal verb", "ipa": "/ˌəʊpən ˈʌp/",
+          "definition": "to start talking honestly about your feelings or problems",
+          "mn": "сэтгэлээ нээх, илэн далангүй ярих",
+          "examples": ["It took him months to open up to his teacher.", "She never opens up to anyone about her problems."],
+          "collocations": ["open up to someone", "open up about something", "finally open up", "reluctant to open up"],
+          "synonyms": ["confide in someone"], "antonyms": ["bottle up", "clam up"],
+          "mistake": "Use 'to' for the person and 'about' for the topic: 'open up to a friend about my fears'.",
+          "note": "Also used for businesses and places: 'A new café has opened up on our street.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "come across", "pos": "phrasal verb", "ipa": "/ˌkʌm əˈkrɒs/",
+          "definition": "(come across as) to give people a particular impression; (come across) to find something by chance",
+          "mn": "(come across as) …гэсэн сэтгэгдэл төрүүлэх; (come across) санамсаргүй олох, таарах",
+          "examples": ["She comes across as shy, but she's actually very funny.", "In interviews, he comes across as confident and relaxed."],
+          "collocations": ["come across as arrogant / friendly / honest", "come across well", "come across a photo by chance"],
+          "synonyms": ["seem", "appear"], "antonyms": [],
+          "mistake": "Say 'come across as + adjective/noun', not 'come across like adjective'. Without 'as', it means you find something by chance: 'I came across an old letter.'",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "stand up for", "pos": "phrasal verb", "ipa": "/ˌstænd ˈʌp fə(r)/",
+          "definition": "to defend someone or something, or to say what you believe is right",
+          "mn": "өмөөрөх, хамгаалах, эрх ашгийг хамгаалах",
+          "examples": ["She always stands up for her younger brother at school.", "You should stand up for yourself and say what you think."],
+          "collocations": ["stand up for yourself", "stand up for your rights", "stand up for what you believe in", "stand up for a friend"],
+          "synonyms": ["defend", "support"], "antonyms": ["let down"],
+          "mistake": "It is inseparable: 'stand up for him', not 'stand him up for'. Don't confuse it with 'stand someone up' (to not meet them).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "put up with", "pos": "phrasal verb", "ipa": "/ˌpʊt ˈʌp wɪð/",
+          "definition": "to accept something or someone unpleasant without complaining",
+          "mn": "тэвчих, дийлэх, гомдоллохгүй хүлээн зөвшөөрөх",
+          "examples": ["I can't put up with his constant complaining any more.", "How do you put up with the noise from the street?"],
+          "collocations": ["put up with the noise", "put up with bad behaviour", "can't put up with", "have to put up with"],
+          "synonyms": ["tolerate", "stand"], "antonyms": [],
+          "mistake": "Keep all three parts: 'I can't put up with it', not 'I can't put up it'.",
+          "note": "More informal than 'tolerate'. It is common with 'can't' and 'won't': I won't put up with it.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "live up to", "pos": "phrasal verb", "ipa": "/ˌlɪv ˈʌp tə/",
+          "definition": "to be as good as other people hoped or expected",
+          "mn": "хүлээлтийг хангах, итгэл найдварыг даах, нэр хүндэд нийцэх",
+          "examples": ["It's hard to live up to your parents' expectations.", "The film didn't live up to the hype."],
+          "collocations": ["live up to expectations", "live up to a reputation", "live up to a promise", "live up to someone's standards"],
+          "synonyms": ["meet", "fulfil"], "antonyms": ["fall short of"],
+          "mistake": "Don't drop 'to': 'live up to expectations'. It is always followed by a noun phrase or pronoun.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "let down", "pos": "phrasal verb", "ipa": "/ˌlet ˈdaʊn/",
+          "definition": "to disappoint someone by not doing what you promised or what they hoped for",
+          "mn": "найдварыг нь тастах, урмыг нь хугалах, итгэлийг нь алдах",
+          "examples": ["I felt terrible because I had let down my whole team.", "She promised to come, but she let me down again."],
+          "collocations": ["let someone down badly", "feel let down", "don't let me down", "let yourself down"],
+          "synonyms": ["disappoint"], "antonyms": ["support", "stand up for"],
+          "mistake": "With a pronoun, put it in the middle: 'let me down', not 'let down me'. The noun is 'a let-down' (a disappointment).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "show off", "pos": "phrasal verb", "ipa": "/ˌʃəʊ ˈɒf/",
+          "definition": "to try to impress people by showing your skills, knowledge or possessions",
+          "mn": "гайхуулах, сайрхах, хөөрөх",
+          "examples": ["He keeps showing off his new car to everyone.", "Stop showing off: nobody is impressed!"],
+          "collocations": ["love to show off", "show off your skills", "show off in front of someone", "a show-off"],
+          "synonyms": ["boast", "brag"], "antonyms": [],
+          "note": "Always a criticism. A person who does this is 'a show-off'. The verb is also neutral for objects: 'The photos show off the hotel's pool.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "bottle up", "pos": "phrasal verb", "ipa": "/ˌbɒtl ˈʌp/",
+          "definition": "to keep your feelings, especially anger or sadness, inside and not tell anyone",
+          "mn": "сэтгэлдээ дарах, гаргахгүй дотроо хадгалах",
+          "examples": ["Don't bottle up your feelings: talk to someone.", "He bottled up his anger for years and then suddenly shouted at his boss."],
+          "collocations": ["bottle up anger", "bottle up emotions", "bottle up your feelings", "bottled up inside"],
+          "synonyms": ["suppress", "hold back"], "antonyms": ["open up", "let out"],
+          "mistake": "It's separable: 'bottle your feelings up' or 'bottle up your feelings', but with a pronoun, always 'bottle it up'.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "grow out of", "pos": "phrasal verb", "ipa": "/ˌɡrəʊ ˈaʊt əv/",
+          "definition": "to stop doing something as you get older, because it no longer suits you",
+          "mn": "насны явцад орхих, томроход (хүүхэд насны зуршлаас) салах",
+          "examples": ["I used to be very shy, but I grew out of it.", "Most children grow out of their fear of the dark."],
+          "collocations": ["grow out of a habit", "grow out of a phase", "grow out of your clothes", "soon grow out of it"],
+          "synonyms": ["outgrow"], "antonyms": [],
+          "mistake": "Keep all three parts: 'grow out of it', not 'grow out it' or 'grow it out'.",
+          "note": "Also used for clothes: 'He has grown out of his shoes' = they are too small now.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "She's the life and soul of the party.", "meaning": "She is the most lively and entertaining person at a social event.", "mn": "Тэр бол үдэшлэгийн гол од, бүх хүнийг хөгжөөдөг хүн.", "register": "informal", "whenToUse": "In speech and informal writing to describe a very sociable extrovert, usually with admiration. Typically British English; Americans may say 'the life of the party'.", "example": "Mia is the life and soul of the party; she knows everybody and keeps the music going all night." },
+        { "phrase": "He's got a heart of gold.", "meaning": "He is very kind and generous, even if he does not always show it.", "mn": "Тэр алтан сэтгэлтэй.", "register": "informal", "whenToUse": "To praise someone, often after you have admitted a fault: 'He can be rude, but he's got a heart of gold.' It is warm and common in conversation, rare in formal writing.", "example": "My grandfather looks serious, but he's got a heart of gold." },
+        { "phrase": "We're on the same wavelength.", "meaning": "We think in the same way and understand each other easily.", "mn": "Бид нэг давлагаанд байна, ижил бодолтой.", "register": "informal", "whenToUse": "In conversation, to say you and another person understand each other very well, for example with a close friend or a colleague.", "example": "I never have to explain things to Jin; we're on the same wavelength." },
+        { "phrase": "I'm not really a people person.", "meaning": "I don't enjoy spending a lot of time with other people.", "mn": "Би хүмүүстэй олон байх дургүй хүн.", "register": "neutral", "whenToUse": "In conversation, to describe yourself politely. Avoid it in job interviews for jobs with customers; it can sound negative.", "example": "I love my job in the lab, but I'm not really a people person." },
+        { "phrase": "It takes all sorts (to make a world).", "meaning": "People are very different, and we should accept this.", "mn": "Хүн бүр өөр өөр, тэр нь хэвийн зүйл.", "register": "informal", "whenToUse": "As a comment in conversation when someone's behaviour surprises you but you accept it. It can sound slightly judgemental, so be careful with your tone. Mainly British.", "example": "He collects old keys? Well, it takes all sorts." },
+        { "phrase": "It could be argued that…", "meaning": "a careful way to introduce an opinion or argument", "mn": "…гэж маргаж болно, …гэж үзэж болно", "register": "formal", "whenToUse": "In essays, reports and formal discussion, when you want to present an idea without saying 'I think'. Don't use it in casual speech.", "example": "It could be argued that personality is more flexible than most people think." }
+      ],
+      "grammar": "personality-phrasal-verbs",
+      "writing": {
+        "id": "w-essay-personality-change",
+        "type": "essay_opinion",
+        "prompt": "Some people believe that personality is fixed by the time we are adults. Others think that people can change a great deal throughout their lives. Write an opinion essay (220–260 words) saying how far you agree with each view. Give reasons and examples, and use at least four of the phrasal verbs from this lesson.",
+        "promptMn": "Зарим хүн зан чанар насанд хүрэхэд тогтчихдог гэж үздэг. Бусад нь хүн амьдралынхаа туршид их өөрчлөгдөж чадна гэж боддог. Аль үзэлтэй хэр зэрэг санал нийлэхээ илэрхийлсэн санал бодлын эссэ (220–260 үг) бичээрэй. Шалтгаан, жишээ өгч, энэ хичээлийн phrasal verb-үүдээс дор хаяж дөрвийг хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 220,
+        "maxWords": 260,
+        "points": ["Introduction: state the question and your position", "Paragraph 2: arguments that personality is stable", "Paragraph 3: arguments that people can change (with an example)", "A realistic comment: change is not easy", "Conclusion: restate your opinion"],
+        "phrases": ["It could be argued that…", "It is true that…; however, …", "Furthermore, …", "For example, …", "To a certain extent, …", "In conclusion, …"],
+        "targetWords": ["grow out of", "open up", "bottle up", "let down", "stand up for", "live up to"],
+        "sample": "Is personality fixed? Some people believe that we cannot change who we are after childhood, but I would argue that this view is too simple.\n\nIt is true that some parts of our character are stable. A calm baby often becomes a calm adult, and a short-tempered teenager may still lose his temper at forty. Furthermore, many of our habits are formed so early that they feel like part of us.\n\nHowever, I believe that people can change a great deal if they want to. A shy child may open up gradually as she makes friends, and most teenagers grow out of their worst behaviour as they mature. Moreover, a person who is aware of a weakness can work on it. For example, someone who tends to bottle up his feelings can learn to talk about them, and an impulsive person can learn to stop and think before acting.\n\nOf course, change is rarely quick or easy. It takes effort, and we are likely to let ourselves down several times before a new habit feels natural. We also need people around us who encourage us and who do not judge us for our failures.\n\nIn conclusion, while our temperament gives us a starting point, I am convinced that personality is more flexible than people think. We may not be able to become someone completely different, but we can certainly become a better version of ourselves."
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "My team trusted me, and I really don't want to let them ___.", "answers": ["down"], "options": ["off", "down", "out", "up"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If someone 'shows off', they…", "options": ["try to impress other people", "feel very shy", "tell the truth", "get angry quickly"], "answer": 0 },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the phrasal verbs with their meanings.", "pairs": [["open up", "talk honestly about your feelings"], ["put up with", "accept without complaining"], ["grow out of", "stop doing something as you get older"], ["stand up for", "defend someone"]] },
+        { "type": "mcq", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["She grew out it.", "She grew it out of.", "She grew out of it.", "She out grew of it."], "answer": 2, "explanation": "Grow out of is a three-part verb: grow out of it." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "He comes across like a very friendly person.", "answers": ["He comes across as a very friendly person."], "explanation": "Come across as + noun phrase." },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which phrase is best for introducing an idea in a formal opinion essay?", "options": ["You know what I think?", "No way, that's wrong!", "I reckon, mate,", "It could be argued that…"], "answer": 3 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-curated-self",
+      "title": "The Curated Self: Are We Different Online?",
+      "genre": "opinion",
+      "text": [
+        "Open any social media app and you will meet a version of your friends that you rarely see in real life: relaxed, successful and always on holiday. Nobody posts a photo of the bad day, the burnt dinner or the argument on the way to the party. In other words, we do not simply share our lives online; we edit them.",
+        "Some commentators call this the 'curated self', a version of our identity that we choose carefully, like objects in a museum exhibition. There is nothing new about wanting to make a good impression. People have always dressed up for job interviews and saved their best stories for dinner parties. What is new is the scale: a single photograph can now be seen by hundreds of strangers, and it can stay online for years.",
+        "Defenders of social media argue that it can actually strengthen identity. Teenagers who feel different at school can find communities of people who share their interests, from rock climbing to rare languages, and this can give them a sense of belonging that they cannot find locally. Shy people may also find it easier to open up in writing than in person. For some, the online self is not a mask but a more honest version of who they are.",
+        "Critics, however, worry about the effect on self-esteem. When we compare our ordinary lives with other people's highlights, we may decide that we are failing. The pressure to collect likes can also encourage people to conform: to wear the same clothes, repeat the same opinions and hide the quirks that made them interesting in the first place. Young people, who are still working out who they are, may be especially vulnerable.",
+        "So what should we do? Banning social media is neither realistic nor necessary. A more sensible approach is to treat it with a healthy dose of scepticism. Remember that every photo is a choice, and that people who seem to have perfect lives are probably bottling up some worries of their own. It also helps to keep real friendships that do not depend on a screen: friends who know your faults and stand up for you anyway.",
+        "In the end, our identity is not the sum of our posts. It is made of our values, our relationships and the way we behave when nobody is watching. If we remember that, we can enjoy the online world without letting it decide who we are."
+      ],
+      "glossary": [
+        { "term": "curated", "meaning": "chosen and arranged carefully, as in a museum", "mn": "сайтар сонгож зохион байгуулсан" },
+        { "term": "scepticism", "meaning": "an attitude of doubting whether something is true or good", "mn": "эргэлзэх, шүүмжлэлтэй хандах хандлага" },
+        { "term": "vulnerable", "meaning": "easy to hurt or influence", "mn": "эмзэг, амархан нөлөөлөлд автдаг" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the main point of the article?", "options": ["Social media is destroying real friendships.", "Social media shows an edited version of our identity, which has both benefits and risks.", "Teenagers should be banned from social media.", "Everyone online is dishonest."], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer says that people have always tried to make a good impression on others.", "answer": "true", "explanation": "Paragraph 2: 'There is nothing new about wanting to make a good impression.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer thinks that young people should be banned from using social media.", "answer": "false", "explanation": "Paragraph 5: 'Banning social media is neither realistic nor necessary.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Most teenagers find it easier to make friends online than at school.", "answer": "not_given", "explanation": "The article says some teenagers can find communities online, but it does not say 'most'." },
+        { "type": "short", "tag": "detail", "prompt": "What do some shy people find easier to do in writing than in person?", "answers": ["open up", "to open up"], "explanation": "Paragraph 3: 'Shy people may also find it easier to open up in writing than in person.'" },
+        { "type": "summary", "tag": "summary", "prompt": "Complete the summary with words from the bank.", "text": "The writer argues that people do not simply share their lives online; they {1} them. Supporters say that social media can give young people a sense of {2}, while critics worry that people may feel pressure to {3}.", "bank": ["edit", "belonging", "conform", "rebel", "ignore"], "answers": ["edit", "belonging", "conform"] },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, the word 'curated' suggests that the images are…", "options": ["chosen carefully", "very old", "paid for by companies", "kept private"], "answer": 0 },
+        { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude towards social media?", "options": ["Completely positive", "Strongly negative", "Not interested", "Balanced, with some caution"], "answer": 3 },
+        { "type": "mcq", "tag": "inference", "prompt": "What does the writer suggest in the final paragraph?", "options": ["Identity depends on how many followers you have.", "People should delete all their accounts.", "Our identity is shown by our values and behaviour, not by our posts.", "Online friends are better than real ones."], "answer": 2 }
+      ]
+    },
+    "listening": {
+      "id": "t-working-personalities",
+      "title": "Working with different personalities",
+      "kind": "interview",
+      "context": "On a business radio programme, the presenter Marcus talks to the career coach Priya Nair about working with colleagues whose personalities are very different from your own.",
+      "speakers": [
+        { "name": "Marcus", "voice": "male", "accent": "en-GB" },
+        { "name": "Priya", "voice": "female", "accent": "en-IN" }
+      ],
+      "lines": [
+        { "speaker": "Marcus", "text": "Today we're talking about something most of us deal with every day: working with people whose personalities are very different from ours. With me is career coach Priya Nair. Priya, where do we start?" },
+        { "speaker": "Priya", "text": "Thanks, Marcus. I'd start by saying there's no such thing as a bad personality at work. There are just different strengths. The problem is that we often judge colleagues by how they come across, rather than by what they actually do." },
+        { "speaker": "Marcus", "text": "Can you give us an example?" },
+        { "speaker": "Priya", "text": "Sure. Take a quiet colleague in a meeting. People often assume she isn't interested, or that she hasn't got any ideas. But she may simply be an introvert who needs time to think before she speaks. If you send her the agenda the day before, you'll often get the best ideas in the room." },
+        { "speaker": "Marcus", "text": "And what about the opposite, the colleague who dominates every meeting?" },
+        { "speaker": "Priya", "text": "Well, a talkative extrovert can be a real asset. They bring energy, and they're usually good at building relationships. But a team needs to make sure everyone gets a turn. A good manager is assertive in a friendly way. Something like, 'Thanks, Sam, that's helpful. Let's hear what Aisha thinks.'" },
+        { "speaker": "Marcus", "text": "What if someone is short-tempered?" },
+        { "speaker": "Priya", "text": "That's one of the hardest situations. I'd say don't put up with it, but don't react immediately, either. Wait until things have calmed down, and then talk to the person in private. Explain how their behaviour affects you, rather than attacking their character." },
+        { "speaker": "Marcus", "text": "So it's about staying level-headed." },
+        { "speaker": "Priya", "text": "Exactly. And that goes for managers too. If a manager bottles up their frustration, it usually comes out later in a much worse way." },
+        { "speaker": "Marcus", "text": "Any final advice?" },
+        { "speaker": "Priya", "text": "Be curious. When someone annoys you, ask yourself what they might be struggling with. You don't have to like everyone, but you can almost always find something to respect." },
+        { "speaker": "Marcus", "text": "Wise words. Priya Nair, thank you very much." },
+        { "speaker": "Priya", "text": "Thank you, Marcus." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the main topic of the interview?", "options": ["How to find a new job", "How to become a manager", "How to work well with colleagues who have different personalities", "How to avoid meetings"], "answer": 2 },
+        { "type": "mcq", "tag": "purpose", "prompt": "What is Priya's overall message?", "options": ["Quiet colleagues are not interested in meetings.", "Managers should avoid giving feedback.", "Talkative people are always a problem.", "Every type of personality has strengths."], "answer": 3 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What does Priya suggest doing for a quiet colleague?", "options": ["Send her the agenda the day before", "Ask her to speak first in every meeting", "Move her to another team", "Give her less work"], "answer": 0 },
+        { "type": "tfng", "tag": "detail", "prompt": "Priya thinks that talkative extroverts are always a problem for a team.", "answer": "false", "explanation": "She says a talkative extrovert 'can be a real asset'." },
+        { "type": "gap", "tag": "detail", "prompt": "Priya says that a good manager is ___ in a friendly way.", "answers": ["assertive"] },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Priya recommend when a colleague is short-tempered?", "options": ["Ignore them for ever", "Shout back immediately", "Report them at once", "Talk to them in private after things have calmed down"], "answer": 3 },
+        { "type": "short", "tag": "detail", "prompt": "According to Priya, what usually happens if a manager bottles up their frustration?", "answers": ["it comes out later in a much worse way", "it comes out later in a worse way", "it comes out later", "it comes out in a worse way"], "explanation": "'It usually comes out later in a much worse way.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Priya says that you must like everyone you work with.", "answer": "false", "explanation": "'You don't have to like everyone.'" }
+      ],
+      "expressions": [
+        { "phrase": "how they come across", "meaning": "the impression they give to other people", "mn": "тэдний төрүүлдэг сэтгэгдэл" },
+        { "phrase": "make sure everyone gets a turn", "meaning": "make sure that each person has a chance to speak or act", "mn": "хүн бүр ээлжээ авч байгаа эсэхийг шалгах" },
+        { "phrase": "a real asset", "meaning": "a very useful or valuable person or thing", "mn": "үнэтэй хөрөнгө, маш хэрэгтэй хүн" }
+      ]
+    },
+    "writing": {
+      "id": "t-character-reference",
+      "type": "letter_formal",
+      "prompt": "Your friend Alex Morgan is applying to be a youth camp leader and has asked you to write a character reference. Write a formal letter (150–180 words) that describes Alex's personality, gives one example that shows it, and recommends Alex for the job. Use at least two compound adjectives and two phrasal verbs.",
+      "promptMn": "Таны найз Алекс Морган залуучуудын зуслангийн ахлагчаар ажилд орохоор өргөдөл гаргаж, танаас зан чанарын тодорхойлолт бичиж өгөхийг хүссэн. Албан ёсны захидал (150–180 үг) бичиж, Алексын зан чанарыг тодорхойлж, түүнийг харуулах нэг жишээ өгч, ажилд санал болго. Дор хаяж хоёр нийлмэл тэмдэг нэр болон хоёр phrasal verb хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 180,
+      "points": ["Say who you are recommending and how long you have known them", "Describe their personality with compound adjectives", "Give one example that shows these qualities", "End with a clear recommendation"],
+      "phrases": ["I am writing to recommend…", "I have known … for …", "One example of this is…", "I am confident that…", "I would be happy to answer any further questions.", "Yours faithfully,"],
+      "targetWords": ["level-headed", "kind-hearted", "stand up for", "resilient", "integrity"],
+      "sample": "Dear Sir or Madam,\n\nI am writing to recommend Alex Morgan, who is applying for the position of youth camp leader. I have known Alex for six years, first as a classmate and then as a close friend.\n\nAlex is one of the most level-headed and kind-hearted people I know. When our group got lost on a hiking trip last summer, several people began to panic, but Alex stayed calm, checked the map and led us safely back to the road. Alex is also a person of great integrity, who always stands up for others if they are treated unfairly.\n\nAlex is not the loudest member of any group, and he comes across as quiet at first. However, children quickly open up to him because he listens carefully and never makes anyone feel foolish. He is also resilient: when plans change, he does not give up.\n\nI am confident that Alex would be an excellent leader, and I would be happy to answer any further questions.\n\nYours faithfully,\nJamie Collins"
+    },
+    "speaking": {
+      "id": "t-schools-personality",
+      "type": "debate",
+      "prompt": "Some people say that schools should teach personal qualities such as empathy and assertiveness, not only academic subjects. Others say that this is the job of parents. Choose a side and argue your case, then answer the strongest point against your view.",
+      "promptMn": "Зарим хүн сургууль эрдмийн хичээлээс гадна өрөвч сэтгэл, өөрийн байр сууриа илэрхийлэх чадвар зэрэг хувь хүний чанарыг заах ёстой гэдэг. Бусад нь энэ нь эцэг эхийн үүрэг гэдэг. Нэг талыг сонгож, өөрийн байр сууриа нотол, дараа нь эсрэг талын хамгийн хүчтэй аргументад хариул.",
+      "points": ["State your position clearly", "Give two or three reasons", "Give an example", "Respond to the opposing argument", "Conclude"],
+      "phrases": ["I'd argue that…", "The main reason is that…", "Critics might say that…, but…", "That said, …", "On balance, …"],
+      "targetWords": ["empathy", "upbringing", "assertive", "self-esteem", "values"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "I'd argue that schools should teach personal qualities as well as academic subjects. The main reason is that not every child gets this kind of education at home. A child with a difficult upbringing may never learn how to show empathy or how to be assertive without being aggressive, and these skills matter just as much as maths in adult life. For example, students who practise listening to each other in class may be less likely to bully, and those who learn to speak up politely may gain more self-esteem. Critics might say that values should be taught by parents, and I agree that families play the biggest role. That said, schools can support families rather than replace them. Teachers see children every day, and they can notice problems early. So, on balance, I think a few lessons a week on personal skills would help everybody."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "vocabulary", "prompt": "She's very ___: criticism never seems to upset her.", "options": ["big-headed", "thick-skinned", "absent-minded", "self-centred"], "answer": 1 },
+      { "type": "gap", "skill": "grammar", "prompt": "The holiday lasts five days. It's a five-___ holiday.", "answers": ["day"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "He's a very hard-work student.", "answers": ["He's a very hard-working student.", "He is a very hard-working student."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "Don't ___ your anger. It is healthier to talk about it.", "options": ["grow out of", "show off", "put up with", "bottle up"], "answer": 3 },
+      { "type": "gap", "skill": "grammar", "prompt": "He used to be very aggressive, but he ___ it as he got older.", "answers": ["grew out of"], "options": ["opened up", "stood up for", "grew out of", "came across"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "I couldn't live up his expectations.", "answers": ["I couldn't live up to his expectations.", "I could not live up to his expectations."] },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["It was a", "three-hours", "journey,", "but it was worth it."], "wrongIndex": 1, "correction": "three-hour", "explanation": "Inside a compound adjective the noun stays singular: a three-hour journey." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A person with ___ always tries to do the right thing, even when nobody is watching.", "options": ["integrity", "individuality", "empathy", "self-image"], "answer": 0 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Many teenagers find it hard to resist ___ and end up doing things they don't really want to do.", "answers": ["peer pressure"], "options": ["roots", "upbringing", "belonging", "peer pressure"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Which word describes someone who does things suddenly, without thinking about the results?", "options": ["resilient", "reserved", "impulsive", "assertive"], "answer": 2 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "'Empathy' is closest in meaning to…", "options": ["the ability to remember things", "the feeling of being better than others", "an unusual habit", "the ability to understand how others feel"], "answer": 3 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "One of her ___ is that she always eats dessert first.", "options": ["values", "quirks", "roots", "temperaments"], "answer": 1 }
+    ]
+  }
+}

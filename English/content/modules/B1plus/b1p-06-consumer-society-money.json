@@ -1,0 +1,965 @@
+{
+  "id": "b1p-06",
+  "level": "B1+",
+  "order": 6,
+  "title": "Consumer Society & Money",
+  "topic": "Finance",
+  "description": "Talk about advertising, spending and saving: how products are sold to us, how banks deal with our money, and how to manage a budget and have things done for you.",
+  "descriptionMn": "Зар сурталчилгаа, мөнгө зарцуулах, хуримтлуулах тухай ярих: бараа бүтээгдэхүүнийг бидэнд хэрхэн борлуулдаг, банк бидний мөнгийг хэрхэн зохицуулдаг, төсвөө хэрхэн төлөвлөх, ажил үйлчилгээг бусдаар хэрхэн хийлгэх тухай ярилцах.",
+  "objectives": [
+    { "text": "Use the passive in different tenses and after modal verbs to focus on what happens rather than on who does it", "skills": ["grammar", "reading"] },
+    { "text": "Use have something done (and get something done) for services that other people do for you", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for advertising, banking and personal finance (campaign, misleading, withdraw, debt, budget, set aside)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about the tricks of advertising and a natural conversation about monthly spending", "skills": ["reading", "listening"] },
+    { "text": "Explain a problem to your bank and discuss saving and spending, stressing words like REfund (noun) and reFUND (verb) correctly", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write an online review of a service you had done, and a formal email of complaint", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["The passive (all tenses)", "have something done"],
+    "vocabulary": ["advertising and brands", "banking", "personal finance and budgeting", "services, guarantees and consumer rights"],
+    "reading": "A magazine article about the hidden tricks that shops and advertisers use",
+    "listening": "Two flatmates look at where one of them spends his money each month",
+    "speaking": "Phone your bank about a problem with your account, and discuss whether you are a saver or a spender",
+    "writing": "An online review of a service that you had done",
+    "pronunciation": "Word stress in noun–verb pairs: a REfund / to reFUND, a TRANSfer / to transFER"
+  },
+  "grammar": [
+    {
+      "id": "passive-all-tenses",
+      "title": "The passive (all tenses)",
+      "level": "B1+",
+      "summary": "We use the passive (be + past participle) when the action, or the person or thing affected by it, is more important than who does it — or when we don't know or don't need to say who does it. The tense is shown only by the verb 'be'; the past participle never changes.",
+      "summaryMn": "Идэвхгүй хэв (be + past participle)-ийг үйлдлийг хэн хийсэн нь чухал биш, тодорхойгүй, эсвэл хэлэх шаардлагагүй үед, үйлдэлд өртөж буй хүн, юмыг онцлохын тулд хэрэглэнэ. Цагийг зөвхөн 'be' үйл үг заах бөгөөд past participle хэзээ ч өөрчлөгдөхгүй. Монгол хэлний '-гд-' дагавартай (хийгдэх, баригдах) хэлбэртэй төстэй боловч англи хэлэнд хавьгүй өргөн хэрэглэгддэг. Монголоор ихэвчлэн 'миний картыг хаасан' гэж идэвхтэй хэвээр хэлдэг тул англиар ярихдаа 'be'-г орхих алдаа элбэг гардаг.",
+      "structure": [
+        "Present simple: am/is/are + past participle → Thousands of adverts are shown every day.",
+        "Present continuous: am/is/are + being + past participle → Your payment is being processed.",
+        "Past simple: was/were + past participle → The slogan was created in 1988.",
+        "Past continuous: was/were + being + past participle → The cash machine was being repaired when I arrived.",
+        "Present perfect: have/has + been + past participle → Your card has been blocked.",
+        "Past perfect: had + been + past participle → The money had already been transferred.",
+        "Future: will + be + past participle · be going to + be + past participle → You will be charged a fee. · The branch is going to be closed.",
+        "Modal verbs: can/must/should/may + be + past participle → The fee must be paid by Friday. · The loan can be repaid early.",
+        "Negatives and questions: The fee wasn't refunded. · Has the money been sent? · When will I be paid?",
+        "by + the doer, only when this is important or new information → The account was opened by my father."
+      ],
+      "usage": [
+        { "use": "We don't know who does the action, or it is obvious or not important", "example": "My wallet was stolen on the bus.", "useMn": "Үйлдлийг хэн хийсэн нь тодорхойгүй, ойлгомжтой эсвэл чухал биш үед" },
+        { "use": "To put the thing or person affected first, especially in news, reports and formal letters", "example": "A new branch has been opened in the city centre.", "useMn": "Үйлдэлд өртсөн юм, хүнийг өгүүлбэрийн эхэнд гаргаж онцлох (ялангуяа мэдээ, тайлан, албан захидалд)" },
+        { "use": "To describe a process: how something is made or done", "example": "First your card is checked, and then the money is taken from your account.", "useMn": "Үйл явцыг дүрслэх: ямар нэг зүйлийг хэрхэн хийдэг, үйлдвэрлэдэг тухай" },
+        { "use": "For a formal, impersonal style in notices and messages from banks and companies", "example": "Customers will be informed by email.", "useMn": "Банк, компанийн мэдэгдэл, зарлалд албан ёсны, хувь хүнийг дурдаагүй өнгө аяс гаргах" }
+      ],
+      "examples": [
+        { "en": "Sweets are often placed next to the checkout.", "note": "Present simple passive: a general fact. We don't need to say who places them." },
+        { "en": "Your order is being prepared and will be delivered tomorrow.", "note": "Present continuous passive (happening now) + future passive." },
+        { "en": "I was charged twice for the same coffee.", "note": "Past simple passive: the person affected (I) is the subject." },
+        { "en": "Over a million of these phones have been sold since January.", "note": "Present perfect passive with 'since': from the past until now." },
+        { "en": "When I checked my account, the money had already been taken.", "note": "Past perfect passive: this happened before I checked." },
+        { "en": "This card can be used in any country.", "note": "Modal + be + past participle." }
+      ],
+      "contrast": {
+        "with": "The active",
+        "pairs": [
+          { "a": "The bank charged me £25.", "b": "I was charged £25.", "why": "The active sentence is about the bank (the doer). The passive sentence is about me, the person affected; it is obvious who did it, so we don't say.", "whyMn": "Идэвхтэй өгүүлбэр банкны (үйлдэгчийн) тухай. Идэвхгүй өгүүлбэр үйлдэлд өртсөн хүний (миний) тухай; хэн төлбөр авсан нь ойлгомжтой тул хэлэх шаардлагагүй." },
+          { "a": "Someone has stolen my card.", "b": "My card has been stolen.", "why": "When we don't know who did it, the passive is more natural. Don't add 'by someone'.", "whyMn": "Хэн хийснийг мэдэхгүй үед идэвхгүй хэв илүү зохимжтой. 'By someone' гэж нэмэх хэрэггүй." },
+          { "a": "They're building a new shopping centre.", "b": "A new shopping centre is being built.", "why": "Both mean the same. 'They' + active is common in conversation; the passive is more common in news and formal writing.", "whyMn": "Хоёулаа ижил утгатай. Ярианд 'they' + идэвхтэй хэв түгээмэл; мэдээ, албан бичигт идэвхгүй хэв илүү тохирно." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "My card blocked yesterday.", "right": "My card was blocked yesterday.", "why": "A passive verb always needs a form of 'be' before the past participle.", "whyMn": "Идэвхгүй хэвд past participle-ийн өмнө 'be' үйл үг заавал орно. Монголоор 'карт хаагдсан' гэж ганц үгээр хэлдэг тул 'was'-ийг орхих нь элбэг." },
+        { "wrong": "The money has been transfer to your account.", "right": "The money has been transferred to your account.", "why": "After 'be' or 'been', use the past participle (transferred, paid, sent), not the base form.", "whyMn": "'Be', 'been'-ий дараа үйл үгийн үндсэн хэлбэр биш, past participle (transferred, paid, sent) орно." },
+        { "wrong": "The shop is been closed since May.", "right": "The shop has been closed since May.", "why": "The present perfect passive is have/has + been + past participle, not 'is been'.", "whyMn": "Present perfect-ийн идэвхгүй хэв нь have/has + been + past participle; 'is been' гэж хэзээ ч хэлэхгүй." },
+        { "wrong": "The fee must paid by Friday.", "right": "The fee must be paid by Friday.", "why": "After a modal verb (must, can, should, will), the passive needs 'be': modal + be + past participle.", "whyMn": "Модаль үйл үгийн (must, can, should, will) дараах идэвхгүй хэвд 'be' заавал орно: модаль + be + past participle." },
+        { "wrong": "My wallet was stolen by someone.", "right": "My wallet was stolen.", "why": "Don't use 'by someone', 'by people' or 'by them'. Add 'by…' only when the doer is important information.", "whyMn": "'By someone', 'by people', 'by them' гэж хэлэхгүй. Үйлдэгч нь чухал мэдээлэл болох үед л 'by…'-г нэмнэ." },
+        { "wrong": "What was happened to my money?", "right": "What happened to my money?", "why": "Verbs with no object (happen, arrive, rise, disappear) cannot be passive.", "whyMn": "Тусагдахуун авдаггүй үйл үг (happen, arrive, rise, disappear) идэвхгүй хэвд ордоггүй. 'Was happened' бол маш түгээмэл алдаа." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "This slogan ___ in 1988, and people still remember it.", "options": ["created", "was created", "has created"], "answer": 1, "explanation": "A finished past action; the slogan didn't create anything — somebody created it → was created." },
+        { "type": "mcq", "prompt": "Please wait. Your payment ___.", "options": ["is being processed", "is been processed", "is being process"], "answer": 0, "explanation": "Happening now → present continuous passive: is being + past participle." },
+        { "type": "mcq", "prompt": "My card ___ three times this year, so I'm changing banks.", "options": ["has blocked", "was been blocked", "has been blocked"], "answer": 2, "explanation": "'This year' is not finished → present perfect passive: has been blocked." },
+        { "type": "mcq", "prompt": "A fee of two pounds ___ every time you use this cash machine.", "options": ["will be charged", "will charge", "will been charged"], "answer": 0, "explanation": "Future passive: will + be + past participle. The fee doesn't charge anything; it is charged." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["The loan must be repay within two years.", "The loan must repaid within two years.", "The loan must be repaid within two years."], "answer": 2, "explanation": "Modal + be + past participle: must be repaid." },
+        { "type": "mcq", "prompt": "When I arrived at the bank, the windows ___, so the main entrance was closed.", "options": ["were cleaning", "were being cleaned", "have been cleaned"], "answer": 1, "explanation": "An action in progress at a past moment → past continuous passive: were being cleaned." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "Over two million of these phones ___ (sell) since they were launched last year.", "answers": ["have been sold", "'ve been sold"], "explanation": "since + a period up to now → present perfect passive: have been sold." },
+        { "type": "gap", "prompt": "I couldn't get any cash yesterday because the machine ___ (repair) when I got there.", "answers": ["was being repaired"], "explanation": "In progress at that past moment → past continuous passive: was being repaired." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "My salary was paid into the wrong account, and the mistake hasn't corrected yet.", "answers": ["My salary was paid into the wrong account, and the mistake hasn't been corrected yet.", "My salary was paid into the wrong account, and the mistake has not been corrected yet.", "My salary was paid into the wrong account and the mistake hasn't been corrected yet."], "explanation": "Present perfect passive: has/hasn't + been + past participle." },
+        { "type": "transform", "prompt": "Rewrite the sentence in the passive. Do not say who did the action. Begin: My credit card…", "sentence": "Somebody has stolen my credit card.", "answers": ["My credit card has been stolen.", "My credit card's been stolen."], "explanation": "Present perfect passive: has been stolen. We leave out 'by somebody'." },
+        { "type": "transform", "prompt": "Rewrite the sentence in the passive. Begin: A new card…", "sentence": "They will send you a new card within five days.", "answers": ["A new card will be sent to you within five days.", "A new card will be sent within five days.", "A new card will be sent you within five days."], "explanation": "Future passive: will be + past participle → will be sent." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "What was happened to the money in my account?", "answers": ["What happened to the money in my account?", "What has happened to the money in my account?", "What's happened to the money in my account?"], "explanation": "'Happen' has no object, so it cannot be passive." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "have-something-done",
+      "title": "have something done",
+      "level": "B1+",
+      "summary": "We use have + object + past participle when we arrange for somebody else (usually a professional) to do something for us. 'Get something done' means the same and is more informal.",
+      "summaryMn": "'Have + тусагдахуун + past participle' бүтцийг ямар нэг ажлыг өөрөө хийлгүй, өөр хүнээр (ихэвчлэн мэргэжлийн хүнээр) хийлгэх үед хэрэглэнэ. Монгол хэлэнд энэ утгыг '-уул, -лга' дагавраар (засуулах, тайруулах, будуулах, хийлгэх) илэрхийлдэг. 'Get something done' ижил утгатай бөгөөд ярианд илүү түгээмэл. 'I cut my hair' гэвэл үсээ өөрөө тайрсан гэсэн утгатай болохыг анхаараарай.",
+      "structure": [
+        "have + object + past participle → I have my car serviced every year.",
+        "'Have' shows the tense: I'm having my flat painted. (now) · I had my phone repaired. (past) · I've had my hair cut. (present perfect) · I'll have it delivered. (future) · You should have it checked. (modal)",
+        "Negatives and questions need do/does/did → I didn't have it repaired. · Where do you have your hair cut? · Did you have the windows cleaned?",
+        "get + object + past participle (more informal) → I need to get my passport renewed.",
+        "by + the person, only if it is important → She had her wedding dress made by a local tailor.",
+        "Also for something unpleasant that another person does to you → He had his wallet stolen on the metro."
+      ],
+      "usage": [
+        { "use": "A service that you arrange (and usually pay for) instead of doing it yourself", "example": "We had the kitchen painted last month.", "useMn": "Өөрөө хийхийн оронд бусдаар (ихэвчлэн төлбөртэй) хийлгэсэн ажил, үйлчилгээ" },
+        { "use": "get something done: the same meaning in informal conversation", "example": "I must get my eyes tested.", "useMn": "get something done: ярианы хэлэнд хэрэглэгдэх ижил утгатай хэлбэр" },
+        { "use": "Something that needs doing: need to / should / must + have (or get) it done", "example": "The car is making a strange noise. You should have it checked.", "useMn": "Хийлгэх шаардлагатай зүйл: need to / should / must + have (get) it done" },
+        { "use": "Something unpleasant that happens to you — you did not arrange it", "example": "She had her bag stolen at the market.", "useMn": "Таны хүслээс гадуур тохиолдсон таагүй явдал (жишээ нь хулгайд алдах)" }
+      ],
+      "examples": [
+        { "en": "I'm having a new washing machine delivered on Friday.", "note": "Present continuous for an arrangement: the shop will deliver it." },
+        { "en": "How often do you have your car serviced?", "note": "Questions use do/does/did, because 'have' is a main verb here." },
+        { "en": "We've just had the heating fixed, so the flat is warm again.", "note": "Present perfect: have + had + object + past participle." },
+        { "en": "I got my phone screen replaced for half the normal price.", "note": "'Get' is a more informal alternative to 'have'." },
+        { "en": "They had their car broken into last night.", "note": "An unpleasant event — nobody arranged it." }
+      ],
+      "contrast": {
+        "with": "Doing it yourself (active)",
+        "pairs": [
+          { "a": "I cut my hair.", "b": "I had my hair cut.", "why": "a = I did it myself, with my own scissors. b = a hairdresser did it for me.", "whyMn": "a = үсээ өөрөө тайрсан. b = үсчнээр тайруулсан (засуулсан)." },
+          { "a": "She's painting her flat.", "b": "She's having her flat painted.", "why": "a = she is doing the work herself. b = she is paying a decorator to do it.", "whyMn": "a = байраа өөрөө будаж байна. b = засалчнаар мөнгө төлж будуулж байна." },
+          { "a": "My phone was repaired.", "b": "I had my phone repaired.", "why": "a = a simple passive: it only says what happened to the phone. b = it tells us that I arranged the repair.", "whyMn": "a = энгийн идэвхгүй хэв: утсанд юу тохиолдсоныг л хэлнэ. b = засварыг би зохион байгуулсан (засуулсан) гэдгийг илэрхийлнэ." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "I cut my hair at the new salon yesterday.", "right": "I had my hair cut at the new salon yesterday.", "why": "If a hairdresser did it, use 'have something done'. 'I cut my hair' means that you did it yourself.", "whyMn": "Үсчин тайрсан бол 'have something done' хэрэглэнэ. Монголоор 'тайрсан' / 'тайруулсан' гэж дагавраар ялгадаг бол англиар 'I cut my hair' нь өөрөө тайрсан гэсэн үг." },
+        { "wrong": "I had cut my hair.", "right": "I had my hair cut.", "why": "The object goes before the past participle. 'I had cut my hair' is the past perfect: I did it myself, earlier.", "whyMn": "Тусагдахуун нь past participle-ийн өмнө орно. 'I had cut my hair' бол past perfect: өөрөө, түрүүн тайрсан гэсэн утгатай." },
+        { "wrong": "I had my car repair last week.", "right": "I had my car repaired last week.", "why": "Use the past participle after the object: repaired, cut, painted, done.", "whyMn": "Тусагдахууны дараа past participle (repaired, cut, painted, done) орно." },
+        { "wrong": "I hadn't my eyes tested last year.", "right": "I didn't have my eyes tested last year.", "why": "Here 'have' is a main verb, so negatives and questions need do/does/did.", "whyMn": "Энд 'have' нь үндсэн үйл үг тул үгүйсгэх, асуух хэлбэрт do/does/did хэрэглэнэ." },
+        { "wrong": "I made my phone repaired.", "right": "I had my phone repaired.", "why": "Don't use 'make' for services. 'Make someone do something' means to force them.", "whyMn": "Үйлчилгээ хийлгэх утгаар 'make' хэрэглэхгүй. 'Make someone do something' нь 'хүчээр хийлгэх, албадах' гэсэн утгатай. Монгол '-уул' дагаврыг 'make' гэж шууд орчуулах нь түгээмэл алдаа." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I can't drive you to the airport today — I ___ at the garage.", "options": ["am having my car serviced", "am having serviced my car", "am servicing my car by them"], "answer": 0, "explanation": "have + object + past participle: am having my car serviced." },
+        { "type": "mcq", "prompt": "Your hair looks great! Where ___?", "options": ["had you it cut", "did you have it cut", "did you cut it have"], "answer": 1, "explanation": "Questions use did: Where did you have it cut?" },
+        { "type": "mcq", "prompt": "We don't know how to fix the heating ourselves, so we ___ tomorrow.", "options": ["are repairing it", "are having repaired it", "are having it repaired"], "answer": 2, "explanation": "Somebody else will do it → have + object (it) + past participle (repaired)." },
+        { "type": "mcq", "prompt": "Which sentence means 'A thief took Tom's phone'?", "options": ["Tom had stolen his phone.", "Tom had his phone stolen.", "Tom stole his phone."], "answer": 1, "explanation": "have + object + past participle can describe something unpleasant that happens to you." },
+        { "type": "mcq", "prompt": "My passport expires next month. I need to get it ___.", "options": ["renew", "renewing", "renewed"], "answer": 2, "explanation": "get + object + past participle: get it renewed." },
+        { "type": "mcq", "prompt": "Dana painted her bedroom herself, but she ___ by a professional.", "options": ["had the kitchen painted", "had painted the kitchen", "has the kitchen paint"], "answer": 0, "explanation": "A professional did it → had + object + past participle. 'Had painted the kitchen' would mean she did it herself." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I didn't paint the flat myself. I had it ___ (paint) by a decorator.", "answers": ["painted"], "explanation": "have + object + past participle: had it painted." },
+        { "type": "words", "prompt": "Put the words in order to make a sentence.", "answer": "I had my laptop repaired last week.", "alternatives": ["Last week I had my laptop repaired."], "explanation": "have + object (my laptop) + past participle (repaired)." },
+        { "type": "correct", "prompt": "Correct the sentence. (She doesn't do it herself.)", "sentence": "She cuts her hair at an expensive salon every month.", "answers": ["She has her hair cut at an expensive salon every month.", "She gets her hair cut at an expensive salon every month."], "explanation": "A hairdresser does it → She has (or gets) her hair cut." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: We…", "sentence": "A plumber is going to fix our shower tomorrow.", "keyword": "having", "answers": ["We are having our shower fixed tomorrow.", "We're having our shower fixed tomorrow.", "We are having our shower fixed by a plumber tomorrow.", "We're having our shower fixed by a plumber tomorrow.", "We are having the shower fixed tomorrow.", "We're having the shower fixed tomorrow.", "We are having the shower fixed by a plumber tomorrow.", "We're having the shower fixed by a plumber tomorrow."], "explanation": "be having + object + past participle for an arrangement." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I hadn't my car serviced last year.", "answers": ["I didn't have my car serviced last year.", "I did not have my car serviced last year.", "I didn't get my car serviced last year.", "I did not get my car serviced last year."], "explanation": "Negatives need did: I didn't have my car serviced." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: Anna…", "sentence": "Somebody stole Anna's bike last week.", "keyword": "had", "answers": ["Anna had her bike stolen last week."], "explanation": "have + object + past participle for an unpleasant event." }
+      ],
+      "prerequisites": ["passive-all-tenses"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "noun-verb-stress",
+      "title": "Word stress: a REfund or to reFUND?",
+      "category": "word_stress",
+      "explanation": "Some two-syllable words can be a noun or a verb, and the stress moves. The noun is stressed on the first syllable and the verb on the second: a REfund /ˈriːfʌnd/, but to reFUND /rɪˈfʌnd/. The unstressed syllable becomes short and weak. Many money words work like this: refund, transfer, discount, increase, decrease, import, export, record. But be careful: other words keep the same stress for both the noun and the verb — PROfit, BUDget, BALance, PURchase and OFfer are always stressed on the first syllable, and rePAIR, reWARD and deLAY always on the second.",
+      "explanationMn": "Хоёр үетэй зарим үг нэр үг ч, үйл үг ч болдог бөгөөд өргөлт нь шилждэг. Нэр үгийн өргөлт эхний үе дээр, үйл үгийнх хоёр дахь үе дээр унана: a REfund /ˈriːfʌnd/ (буцаан олголт), харин to reFUND /rɪˈfʌnd/ (буцаан олгох). Өргөлтгүй үе нь богино, сул дуудагдана. Мөнгөтэй холбоотой олон үг ийм: refund, transfer, discount, increase, decrease, import, export, record. Гэхдээ болгоомжтой байгаарай: зарим үгийн өргөлт нэр үг, үйл үгийн аль алинд нь хэвээрээ байдаг — PROfit, BUDget, BALance, PURchase, OFfer үргэлж эхний үе дээрээ, харин rePAIR, reWARD, deLAY үргэлж хоёр дахь үе дээрээ өргөлттэй.",
+      "items": [
+        { "display": "a REfund /ˈriːfʌnd/ (noun) — I'd like a refund.", "say": "I'd like a refund.", "tip": "Noun: stress the first syllable, with a long /iː/: REE-fund." },
+        { "display": "to reFUND /rɪˈfʌnd/ (verb) — The money will be refunded.", "say": "The money will be refunded.", "tip": "Verb: stress the second syllable; the first is short: ri-FUND." },
+        { "display": "a TRANSfer /ˈtrænsfɜː/ (noun) — a bank transfer", "say": "I paid by bank transfer.", "tip": "Noun: TRANS-fer." },
+        { "display": "to transFER /trænsˈfɜː/ (verb) — I'll transfer the money.", "say": "I'll transfer the money tonight.", "tip": "Verb: trans-FER, with a long /ɜː/ at the end." },
+        { "display": "an INcrease /ˈɪŋkriːs/ (noun) — a price increase", "say": "There's been another price increase.", "tip": "Noun: IN-crease." },
+        { "display": "to inCREASE /ɪnˈkriːs/ (verb) — Prices have increased.", "say": "Prices have increased again.", "tip": "Verb: in-CREASE. The same pattern: a DEcrease, to deCREASE." },
+        { "display": "a DIScount /ˈdɪskaʊnt/ (noun) — a ten per cent discount", "say": "Students get a ten per cent discount.", "tip": "The noun, which is much more common than the verb, is stressed on DIS." },
+        { "display": "a BUDget, to BUDget /ˈbʌdʒɪt/ — no change", "say": "We're on a tight budget, so we have to budget carefully.", "tip": "Noun and verb sound exactly the same: BUD-get." }
+      ],
+      "shadowing": [
+        { "text": "I'd like a refund, please.", "stress": "I'd LIKE a REfund, PLEASE.", "tip": "'Refund' is a noun here, so the stress is on RE.", "difficult": ["refund"] },
+        { "text": "The shop refused to refund my money.", "stress": "The SHOP reFUSED to reFUND my MOney.", "tip": "'Refund' is a verb here: ri-FUND. It has the same rhythm as 'refused'.", "difficult": ["refused", "refund"] },
+        { "text": "Prices have increased by ten per cent.", "stress": "PRIces have inCREASED by TEN per CENT.", "tip": "Verb: in-CREASED. 'Have' and 'by' are weak.", "difficult": ["increased", "per cent"] },
+        { "text": "There's been a big increase in online shopping.", "stress": "There's been a BIG INcrease in ONline SHOPping.", "tip": "Noun: IN-crease. Link 'increase in'.", "difficult": ["increase in"] },
+        { "text": "Can the money be transferred today?", "stress": "Can the MOney be transFERRED toDAY?", "tip": "'Can', 'the' and 'be' are weak; the stress falls on FERRED.", "difficult": ["transferred"] }
+      ],
+      "spokenForms": [
+        { "written": "£9.99", "spoken": "nine ninety-nine (or: nine pounds ninety-nine)", "note": "In prices we don't say 'point'. People usually leave out 'pounds' and 'pence' when the meaning is clear." },
+        { "written": "£250", "spoken": "two hundred and fifty pounds (informal: two fifty, or two hundred and fifty quid)", "note": "'Quid' is informal British English for 'pound' or 'pounds'. It never takes -s: fifty quid. Don't use it in formal writing." },
+        { "written": "3.5%", "spoken": "three point five per cent", "note": "For decimal numbers we do say 'point'. In 'per cent', the stress falls on CENT." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-06-l1",
+      "title": "Why did I buy that?",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases to talk about advertising and brands",
+        "Understand the main idea, details and the writer's attitude in a longer article about advertising tricks",
+        "Notice how the passive is used to describe what shops and advertisers do"
+      ],
+      "warmup": {
+        "intro": "Think of the last thing you bought that you didn't really need. Why did you buy it? Was it the price, the packaging, an advert — or just the moment?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means a short phrase that is easy to remember and is used to advertise a product?", "options": ["a receipt", "a headline", "a slogan", "a label"], "answer": 2, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Why Did I Buy That? The Hidden Tricks of Advertising'. What do you think it will explain?", "options": ["How shops and advertisers influence us without our noticing", "How to open your own shop", "Why prices are lower in supermarkets than in small shops"], "answer": 0, "skill": "reading", "tag": "prediction", "explanation": "'Hidden tricks' suggests methods that we don't normally notice." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "consumer", "pos": "noun", "ipa": "/kənˈsjuːmə(r)/",
+          "definition": "a person who buys things or uses services",
+          "mn": "хэрэглэгч",
+          "examples": ["Consumers today compare prices online before they buy.", "The new law protects consumers from dishonest companies."],
+          "collocations": ["consumer rights", "protect consumers", "consumer society", "consumer goods"],
+          "synonyms": ["buyer", "shopper"], "antonyms": [],
+          "mistake": "Don't confuse 'consumer' and 'customer'. A customer buys from one particular shop or company ('a customer of this bank'); consumers are people in general who buy and use things.",
+          "note": "Verb: consume. A 'consumer society' is one in which buying and owning things is very important.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "advert", "pos": "noun", "ipa": "/ˈædvɜːt/",
+          "definition": "a notice, picture or short film that tells people about a product or service",
+          "mn": "зар, сурталчилгаа (нэг ширхэг)",
+          "examples": ["I saw an advert for cheap flights on the bus.", "The advert shows a happy family eating breakfast together."],
+          "collocations": ["a TV advert", "an advert for something", "an online advert", "put an advert in a newspaper"],
+          "synonyms": ["ad", "advertisement"], "antonyms": [],
+          "mistake": "'Advertising' is the activity or the business, and it is uncountable: 'She works in advertising', not 'I saw an advertising'. One example is 'an advert'. Say 'an advert FOR a product', not 'an advert of a product'.",
+          "note": "British English; a short form of 'advertisement' /ədˈvɜːtɪsmənt/. 'Ad' is used everywhere. On American TV it is called a 'commercial'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "brand", "pos": "noun", "ipa": "/brænd/",
+          "definition": "a type of product that is made by a particular company and has its own name",
+          "mn": "брэнд, барааны тэмдэг (нэр)",
+          "examples": ["Which brand of coffee do you usually buy?", "People are often happy to pay more for a famous brand."],
+          "collocations": ["a well-known brand", "a brand name", "a luxury brand", "the shop's own brand"],
+          "synonyms": ["make"], "antonyms": [],
+          "mistake": "Don't say 'mark' or 'firm' for this meaning (Mongolian: марк, фирм). Say 'What brand is your phone?', not 'What mark is your phone?'",
+          "note": "For cars and machines we also say 'make': 'What make is your car?' 'Brand new' means completely new.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "slogan", "pos": "noun", "ipa": "/ˈsləʊɡən/",
+          "definition": "a short phrase that is easy to remember, used in advertising or politics",
+          "mn": "уриа үг, сурталчилгааны уриа",
+          "examples": ["Everybody knows the slogan, but few people know who wrote it.", "A good slogan is short, clear and easy to remember."],
+          "collocations": ["an advertising slogan", "a catchy slogan", "a famous slogan", "come up with a slogan"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "A slogan is not a 'motto'. A motto expresses the beliefs of a person, a school or a country; a slogan is written to sell something or to win support.",
+          "note": "'Catchy' describes a slogan or a song that is pleasant and easy to remember.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "campaign", "pos": "noun", "ipa": "/kæmˈpeɪn/",
+          "definition": "a planned series of adverts or activities that is intended to achieve a particular result",
+          "mn": "кампанит ажил, (сурталчилгааны) аян",
+          "examples": ["The company spent millions on its new advertising campaign.", "The campaign was so successful that sales doubled in a year."],
+          "collocations": ["an advertising campaign", "a marketing campaign", "launch a campaign", "run a campaign"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The g is silent: /kæmˈpeɪn/. Be careful with the spelling too — campaign, not 'compaign' or 'campain'.",
+          "note": "Also used outside business: 'an election campaign', 'a campaign against smoking'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "persuade", "pos": "verb", "ipa": "/pəˈsweɪd/",
+          "definition": "to make someone decide to do or believe something, by giving them reasons",
+          "mn": "ятгах, үнэмшүүлэх",
+          "examples": ["The salesman persuaded me to buy the more expensive model.", "Adverts try to persuade us that we need new things."],
+          "collocations": ["persuade someone to do something", "persuade someone that…", "try to persuade", "easily persuaded"],
+          "synonyms": ["convince"], "antonyms": [],
+          "mistake": "Use persuade + person + TO + verb: 'She persuaded me to come', not 'She persuaded me come' or 'She persuaded to me'. 'Persuaded' means that it worked; if it didn't, say 'tried to persuade'.",
+          "note": "Adjective: persuasive — 'a persuasive advert'. Noun: persuasion.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "target", "pos": "verb / noun", "ipa": "/ˈtɑːɡɪt/",
+          "definition": "to try to reach or influence a particular group of people; the group or the result that you are trying to reach",
+          "mn": "(тодорхой бүлэг рүү) чиглүүлэх, онилох; зорилтот бүлэг, зорилт",
+          "examples": ["Many adverts for sweets target young children.", "Teenagers are the main target of this campaign."],
+          "collocations": ["target audience", "target young people", "be targeted at someone", "a sales target"],
+          "synonyms": ["aim at"], "antonyms": [],
+          "mistake": "The g is hard: /ˈtɑːɡɪt/, not /ˈtɑːdʒɪt/. The past form has only one t in the middle: targeted, not 'targetted'.",
+          "note": "'Target audience' = the group of people that an advert or a product is made for.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "promote", "pos": "verb", "ipa": "/prəˈməʊt/",
+          "definition": "to help to sell a product or make it more popular, especially by advertising it",
+          "mn": "сурталчлах, борлуулалтыг дэмжих",
+          "examples": ["The singer is promoting her new album on social media.", "Famous athletes are often paid to promote sports drinks."],
+          "collocations": ["promote a product", "promote a brand", "heavily promoted", "promote something online"],
+          "synonyms": ["advertise"], "antonyms": [],
+          "mistake": "Don't confuse the two meanings. At work, 'promote' means to give someone a higher position, usually in the passive: 'She was promoted to manager.' With products it means 'advertise'.",
+          "note": "Noun: promotion. 'A special promotion' is a period when a product is sold at a lower price.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "launch", "pos": "verb / noun", "ipa": "/lɔːntʃ/",
+          "definition": "to start selling a new product, or to start an important activity; the event at which this happens",
+          "mn": "(шинэ бүтээгдэхүүн) зах зээлд гаргах, эхлүүлэх; нээлт",
+          "examples": ["The company will launch its new phone in September.", "Hundreds of journalists came to the launch of the electric car."],
+          "collocations": ["launch a product", "launch a campaign", "a product launch", "officially launch"],
+          "synonyms": ["introduce", "release"], "antonyms": [],
+          "mistake": "Pronunciation: /lɔːntʃ/, with the long vowel of 'law'. It does not sound like 'lunch' /lʌntʃ/.",
+          "note": "Often passive: 'The app was launched in 2020.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "misleading", "pos": "adjective", "ipa": "/ˌmɪsˈliːdɪŋ/",
+          "definition": "giving a wrong idea, or making you believe something that is not true",
+          "mn": "төөрөгдүүлсэн, буруу ойлголт төрүүлэхүйц",
+          "examples": ["The advert was misleading because the real price was much higher.", "Companies can be punished for making misleading claims about their products."],
+          "collocations": ["a misleading advert", "misleading information", "misleading claims", "highly misleading"],
+          "synonyms": ["deceptive"], "antonyms": ["accurate", "honest"],
+          "mistake": "'Misleading' describes information, not your feelings. Don't say 'I was misleading by the advert' — say 'I was misled /mɪsˈled/ by the advert'.",
+          "note": "Verb: mislead – misled – misled.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "appeal to", "pos": "verb", "ipa": "/əˈpiːl tə/",
+          "definition": "to be attractive or interesting to someone",
+          "mn": "(хэн нэгний) сонирхлыг татах, сэтгэлд нийцэх",
+          "examples": ["The bright colours appeal to young children.", "This kind of humour doesn't appeal to me at all."],
+          "collocations": ["appeal to customers", "appeal to young people", "appeal to someone's emotions", "really appeal to someone"],
+          "synonyms": ["attract"], "antonyms": [],
+          "mistake": "The thing is the subject, and the person comes after 'to': 'The idea appeals to me', not 'I appeal the idea' or 'I am appealed by the idea'.",
+          "note": "Adjective: appealing — 'an appealing offer'. Noun: 'the appeal of online shopping'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "impulse buy", "pos": "noun", "ipa": "/ˈɪmpʌls baɪ/",
+          "definition": "something that you buy suddenly, without planning to and without thinking carefully",
+          "mn": "гэнэтийн хүслээр хийсэн (төлөвлөөгүй) худалдан авалт",
+          "examples": ["The chocolate at the checkout was an impulse buy.", "Most of my impulse buys are still at the back of the wardrobe."],
+          "collocations": ["an impulse buy", "impulse buying", "buy something on impulse", "a classic impulse buy"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The phrase with a verb is 'buy something ON impulse', not 'by impulse' or 'with impulse'.",
+          "note": "An 'impulse' is a sudden strong wish to do something.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-hidden-tricks",
+        "title": "Why Did I Buy That? The Hidden Tricks of Advertising",
+        "genre": "article",
+        "text": [
+          "You go into a supermarket for milk and bread. Twenty minutes later, you leave with a bag of crisps, a magazine and a bar of chocolate as well. Was that really your decision? Only partly. Every year, companies spend enormous amounts of money trying to persuade consumers to buy more, and many of their methods are designed so that we hardly notice them.",
+          "Start with the shop itself. Basic products such as milk and bread are often placed at the back, so that customers have to walk past hundreds of other things to reach them. Sweets and snacks are put next to the checkout, where bored people are standing in a queue. A chocolate bar is the classic impulse buy: nobody plans to get one, but it is small, cheap and right in front of you. Prices are chosen just as carefully. Something that costs £9.99 feels cheaper than something that costs £10, because the first number stays in our mind — although the difference is only one penny.",
+          "Then there is the power of the brand. A strong brand does not just sell a product; it sells a feeling. Nike's slogan 'Just Do It' was first used in 1988, and it says nothing at all about shoes. Instead, it appeals to our wish to be strong and active. In the same way, an advert for a car rarely explains how the engine works. We are shown a smiling family on an empty mountain road, and the message is clear: buy this car, and your life will look like this.",
+          "Today, a lot of advertising has moved online, and it has become more personal. Our searches and clicks are recorded, and this information is used to target us. If you have looked at trainers on a website, adverts for trainers will follow you around the internet for days. Products are also promoted by people who seem to be giving friendly advice, but who are in fact being paid by the company. Some online shops add messages like 'Only 2 left!' to make us hurry. These messages can be misleading: the 'last' two items may be on sale again tomorrow.",
+          "None of this means that advertising is evil. When a company launches a useful new product, a good campaign simply tells us that it exists. But it helps to know the tricks. One simple rule is to wait 24 hours before you buy anything that you had not planned to buy. If you still want it the next day, perhaps it is worth the money. If you have forgotten all about it, you have just saved yourself some."
+        ],
+        "glossary": [
+          { "term": "checkout", "meaning": "the place in a supermarket where you pay", "mn": "касс, төлбөр тооцооны хэсэг" },
+          { "term": "penny", "meaning": "the smallest British coin; there are 100 pence in a pound", "mn": "пенни (фунтийн зууны нэг)" },
+          { "term": "trainers", "meaning": "(British English) comfortable shoes for sport or everyday use", "mn": "пүүз" },
+          { "term": "evil", "meaning": "very bad and harmful", "mn": "хорон муу" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the main purpose of the article?", "options": ["To persuade readers to stop shopping in supermarkets", "To explain some of the methods that shops and advertisers use to make us buy more", "To describe the history of a famous sports brand", "To show that shopping online is cheaper than shopping in shops"], "answer": 1, "explanation": "Each paragraph describes a different method: the organisation of shops, prices, brands and online advertising." },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the article, shoppers often have to walk past many other products before they reach basic food such as milk.", "answer": "true", "explanation": "Paragraph 2: 'Basic products such as milk and bread are often placed at the back'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The slogan 'Just Do It' describes the quality of Nike's shoes.", "answer": "false", "explanation": "Paragraph 3: 'it says nothing at all about shoes'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Supermarkets make more money from sweets at the checkout than from any other product.", "answer": "not_given", "explanation": "The article explains why sweets are put there, but it does not compare the money they make with other products." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, an 'impulse buy' is something that you buy…", "options": ["because it is cheaper than usual", "after comparing several brands", "for another person", "suddenly, without planning to"], "answer": 3 },
+          { "type": "mcq", "tag": "detail", "prompt": "According to paragraph 4, why might adverts for trainers follow you for several days?", "options": ["Because what you look at online is recorded and used", "Because a new brand of trainers is being launched", "Because trainers are the most popular product on the internet", "Because your friends have recommended them"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "According to the last paragraph, how long should you wait before you buy something that you had not planned to buy?", "answers": ["24 hours", "twenty-four hours", "twenty four hours", "24", "a day", "one day", "for 24 hours", "for a day", "for one day"], "explanation": "'One simple rule is to wait 24 hours'." },
+          { "type": "match", "tag": "detail", "prompt": "Match each trick with the reason why it works, according to the article.", "pairs": [["Sweets next to the checkout", "People are bored while they wait"], ["A price of £9.99", "The first number stays in our mind"], ["A smiling family in a car advert", "We want our life to look like theirs"], ["'Only 2 left!'", "We feel that we have to hurry"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to advertising?", "options": ["It is always dishonest and should be banned.", "It has no real effect on what people buy.", "It can be useful, but we should understand how it influences us.", "It is only a problem on the internet."], "answer": 2, "explanation": "The last paragraph: advertising is not 'evil', 'but it helps to know the tricks'." },
+          { "type": "order", "tag": "detail", "prompt": "Put the topics in the order they appear in the article.", "items": ["How shops are organised and prices are chosen", "What brands and slogans really sell", "How we are followed and hurried online", "A simple rule for shoppers"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The company is going to ___ its new electric scooter at a big event in Berlin next month.", "answers": ["launch"], "options": ["persuade", "launch", "target", "appeal"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If an advert is misleading, it…", "options": ["is very expensive to make", "is shown too often", "makes people laugh", "gives people a wrong idea about the product"], "answer": 3 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["an impulse", "buy"], ["a catchy", "slogan"], ["target", "audience"], ["consumer", "rights"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "My sister finally ___ me to try the new banking app, and now I use it every day.", "answers": ["persuaded"], "options": ["promoted", "targeted", "persuaded", "launched"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence is correct?", "options": ["Minimalist design really appeals to me.", "I really appeal minimalist design.", "I am really appealed by minimalist design.", "Minimalist design really appeals me."], "answer": 0, "explanation": "The thing is the subject, and the person comes after 'to': something appeals to someone." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I only went in for a newspaper. The sunglasses were an impulse ___. (one word)", "answers": ["buy", "purchase"] }
+      ]
+    },
+    {
+      "id": "b1p-06-l2",
+      "title": "Your card has been blocked",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use the passive in the present, past, perfect and future, and after modal verbs",
+        "Decide when the passive sounds more natural than the active",
+        "Use banking vocabulary: withdraw, transfer, balance, fee, loan, interest, debt",
+        "Explain a problem with your account to your bank"
+      ],
+      "warmup": {
+        "intro": "Banks love the passive: 'Your card has been blocked.' 'You will be charged a fee.' Who blocked it? Who will charge you? The bank doesn't say — and that is exactly why the passive is used.",
+        "questions": [
+          { "type": "mcq", "prompt": "I'm sorry, but your card ___ . Please contact your bank.", "options": ["has blocked", "has been blocked", "is blocking"], "answer": 1, "skill": "grammar", "explanation": "The card doesn't block anything — somebody has blocked it → present perfect passive: has been blocked." },
+          { "type": "mcq", "prompt": "If you 'withdraw' money, you…", "options": ["put it into your account", "lend it to a friend", "take it out of your account"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "withdraw", "pos": "verb", "ipa": "/wɪðˈdrɔː/",
+          "definition": "to take money out of a bank account",
+          "mn": "(данснаас) мөнгө авах, бэлэн мөнгө гаргах",
+          "examples": ["You can withdraw up to £300 a day from a cash machine.", "She withdrew some cash to pay the taxi driver."],
+          "collocations": ["withdraw money", "withdraw cash", "withdraw money from an account", "make a withdrawal"],
+          "synonyms": ["take out"], "antonyms": ["deposit", "pay in"],
+          "mistake": "Say 'withdraw money FROM an account', not 'withdraw money of an account'. It is irregular: withdraw – withdrew – withdrawn.",
+          "note": "Noun: withdrawal. In everyday conversation people often say 'take out' or 'get some cash out'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "transfer", "pos": "verb / noun", "ipa": "/trænsˈfɜː(r)/ (verb), /ˈtrænsfɜː(r)/ (noun)",
+          "definition": "to move money from one account to another; the act of moving money in this way",
+          "mn": "(мөнгө) шилжүүлэх; шилжүүлэг, гуйвуулга",
+          "examples": ["I'll transfer the money to your account this evening.", "A bank transfer usually takes one working day."],
+          "collocations": ["transfer money", "a bank transfer", "transfer money into an account", "make a transfer"],
+          "synonyms": ["send", "move"], "antonyms": [],
+          "mistake": "Double the r in 'transferred' and 'transferring'. Say 'transfer money TO a person' or 'INTO an account', not 'transfer money at my account'.",
+          "note": "The stress moves: the verb is transFER, the noun is TRANSfer.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "balance", "pos": "noun", "ipa": "/ˈbæləns/",
+          "definition": "the amount of money that you have in your bank account",
+          "mn": "дансны үлдэгдэл",
+          "examples": ["I check my balance on the app every morning.", "Your balance is too low to make this payment."],
+          "collocations": ["check your balance", "account balance", "a low balance", "a balance of £500"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't say 'the rest of my account' or 'my account remainder' (Mongolian: дансны үлдэгдэл). The money in your account is your 'balance'.",
+          "note": "It can also mean the part of a bill that you still have to pay: 'Pay £50 now and the balance next month.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "charge", "pos": "verb / noun", "ipa": "/tʃɑːdʒ/",
+          "definition": "to ask someone to pay an amount of money for something; the amount of money that you have to pay",
+          "mn": "төлбөр авах, төлбөр ногдуулах; төлбөр, хураамж",
+          "examples": ["The bank charges two pounds every time you take out money abroad.", "There is no charge for opening an account."],
+          "collocations": ["charge someone £10 for something", "free of charge", "an extra charge", "a delivery charge"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The pattern is charge + person + amount + FOR something: 'They charged me £5 for delivery', not 'They charged £5 to me'. And say 'free OF charge', not 'free from charge'.",
+          "note": "Very common in the passive: 'I was charged twice.' It also means to put electricity into a battery: 'charge your phone'.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "fee", "pos": "noun", "ipa": "/fiː/",
+          "definition": "money that you pay for a professional service or for permission to do something",
+          "mn": "хураамж, шимтгэл, үйлчилгээний хөлс",
+          "examples": ["There is a small fee for using this cash machine.", "The monthly fee for the account is three pounds."],
+          "collocations": ["pay a fee", "a monthly fee", "an annual fee", "a fee for something"],
+          "synonyms": ["charge"], "antonyms": [],
+          "mistake": "Don't mix up 'fee', 'fare' and 'price'. A fee is for a service (a bank, a lawyer, a school); a fare is for a journey (a bus, a taxi); a price is for something that you buy.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "loan", "pos": "noun", "ipa": "/ləʊn/",
+          "definition": "an amount of money that a bank or a person lends you and that you must pay back",
+          "mn": "зээл",
+          "examples": ["They took out a loan to buy their first car.", "It will take me five years to pay back the loan."],
+          "collocations": ["take out a loan", "pay back a loan", "a bank loan", "a student loan"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'take out' or 'get' a loan — not 'make a loan' or 'do a loan'. And don't confuse 'borrow' and 'lend': you borrow money FROM the bank; the bank lends money TO you.",
+          "note": "'Repay a loan' is a more formal way to say 'pay back a loan'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "interest", "pos": "noun", "ipa": "/ˈɪntrəst/",
+          "definition": "the extra money that you pay when you borrow money, or that you receive when you keep money in a bank",
+          "mn": "(зээлийн, хадгаламжийн) хүү",
+          "examples": ["The bank charges eighteen per cent interest on this loan.", "My account pays very little interest."],
+          "collocations": ["interest rate", "pay interest on a loan", "earn interest", "high interest"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "In this meaning 'interest' is uncountable: 'pay interest', not 'pay an interest' or 'pay interests'. We pay interest ON a loan.",
+          "note": "The 'interest rate' is the percentage, for example 1.5% a month. Don't confuse this with 'interest' = wanting to know more about something.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "debt", "pos": "noun", "ipa": "/det/",
+          "definition": "money that you owe to someone; the situation of owing money",
+          "mn": "өр",
+          "examples": ["He is working extra hours to pay off his debts.", "Many students are in debt when they leave university."],
+          "collocations": ["be in debt", "get into debt", "pay off a debt", "credit card debt"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The b is silent: /det/, not /debt/. And say 'in debt' with no article: 'I'm in debt', not 'I'm in a debt'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "owe", "pos": "verb", "ipa": "/əʊ/",
+          "definition": "to have to pay someone money, because you borrowed it or because they did something for you",
+          "mn": "өртэй байх, (мөнгө) төлөх ёстой байх",
+          "examples": ["I owe my brother fifty pounds for the concert tickets.", "How much do we owe you for the repairs?"],
+          "collocations": ["owe someone money", "owe money to the bank", "How much do I owe you?", "owe a lot"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Owe' is a state verb, so don't use the continuous: 'I owe him £20', not 'I am owing him £20'. The pattern is owe + person + amount.",
+          "note": "'I owe you one' (informal) = thank you; I will do something for you in return.",
+          "level": "B1+", "difficulty": 3
+        }
+      ],
+      "grammar": "passive-all-tenses",
+      "speaking": {
+        "id": "s-call-the-bank",
+        "type": "roleplay",
+        "prompt": "Role-play: This morning your card was refused in a supermarket. When you opened your banking app, you saw that £180 had been taken from your account by an online shop that you have never used. Phone your bank's helpline. Explain what has happened, ask what will be done about it, and find out when your money will be returned and whether you will be charged for a new card.",
+        "promptMn": "Дүрд тоглох: Өнөө өглөө супермаркетад таны карт уншигдсангүй. Банкны аппликэйшнээ нээхэд таны огт үйлчлүүлж байгаагүй нэг онлайн дэлгүүр данснаас тань 180 фунт татсан байв. Банкныхаа лавлах утас руу залгаарай. Юу болсныг тайлбарлаж, ямар арга хэмжээ авахыг асууж, мөнгийг тань хэзээ буцаан олгох, шинэ картад төлбөр авах эсэхийг тодруулна уу.",
+        "points": ["Say who you are and why you are calling", "Explain what happened: the card was refused, money has been taken", "Ask for the card to be blocked", "Ask when the money will be refunded and whether a new card will be sent", "Ask about fees, and thank the person"],
+        "phrases": ["I'm calling about a problem with my account.", "My card was refused this morning.", "… has been taken from my account.", "Could my card be blocked, please?", "When will the money be refunded?", "Will I be charged for…?", "How long will it take for … to be sent?"],
+        "targetWords": ["balance", "withdraw", "transfer", "charge", "fee"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Hello, I'm calling about a problem with my account. My name's Bilguun Dorj, and I've been a customer for about six years. This morning my card was refused in a supermarket, which was quite embarrassing. When I checked my balance on the app, I saw that a hundred and eighty pounds had been taken from my account last night. The payment was made to an online shop that I've never heard of, and I certainly didn't make it. I think my card details have been stolen. Could the card be blocked immediately, please? I'd also like to know when the money will be refunded. I owe my landlord this month's rent, and I can't pay him until it's been returned. Can I still withdraw cash or transfer money while the card is blocked? And one more thing: will a new card be sent to my home address, and will I be charged a fee for it? Thank you. I'd be grateful if this could be sorted out as soon as possible."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "The money ___ to your account yesterday afternoon.", "options": ["has transferred", "transferred by us", "was been transferred", "was transferred"], "answer": 3, "explanation": "A finished time (yesterday afternoon) → past simple passive: was transferred." },
+        { "type": "mcq", "skill": "grammar", "prompt": "Don't worry. Your new card ___ within three working days.", "options": ["will be delivered", "will deliver", "will been delivered", "is delivering"], "answer": 0, "explanation": "Future passive: will + be + past participle." },
+        { "type": "gap", "skill": "grammar", "prompt": "This cash machine can't be used at the moment. It is ___ repaired. (one word)", "answers": ["being"], "explanation": "Present continuous passive: is being + past participle." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "I have charged twice for the same ticket, and I want my money back.", "answers": ["I have been charged twice for the same ticket, and I want my money back.", "I've been charged twice for the same ticket, and I want my money back.", "I was charged twice for the same ticket, and I want my money back.", "I have been charged twice for the same ticket and I want my money back.", "I've been charged twice for the same ticket and I want my money back.", "I was charged twice for the same ticket and I want my money back."], "explanation": "Somebody charged me, so the verb must be passive: I have been charged (or: I was charged)." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a question.", "answer": "When will the money be refunded?" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'She is in debt' means that she…", "options": ["has a lot of money in the bank", "owes money to someone", "has just received her salary", "works for a bank"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1p-06-l3",
+      "title": "Where does all my money go?",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural conversation about monthly spending and understand the numbers and details",
+        "Use vocabulary for personal finance: budget, income, expense, savings, set aside",
+        "Stress noun–verb pairs correctly: a REfund but to reFUND",
+        "Discuss whether you are a saver or a spender"
+      ],
+      "warmup": {
+        "intro": "It's five days before payday. How much money is usually left in your account — and do you know exactly where the rest went?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means a plan of how much money you have and how you are going to spend it?", "options": ["a budget", "a bill", "a balance"], "answer": 0, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "Which pair of sentences shows the correct word stress?", "options": ["I'd like a reFUND. They'll REfund the money.", "I'd like a REfund. They'll REfund the money.", "I'd like a REfund. They'll reFUND the money."], "answer": 2, "skill": "pronunciation", "explanation": "The noun is stressed on the first syllable (a REfund) and the verb on the second (to reFUND)." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "budget", "pos": "noun / verb", "ipa": "/ˈbʌdʒɪt/",
+          "definition": "a plan of how much money you have and how you will spend it; to plan carefully how you will spend your money",
+          "mn": "төсөв; төсөвлөх, мөнгөө төлөвлөж зарцуулах",
+          "examples": ["We made a monthly budget and wrote down everything we spent.", "If you budget carefully, you can still have a short holiday."],
+          "collocations": ["a monthly budget", "stick to a budget", "on a tight budget", "go over budget"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'ON a budget' ('students on a tight budget'), not 'in a budget' or 'with a budget'.",
+          "note": "As an adjective before a noun it means 'cheap': 'a budget airline', 'a budget hotel'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "income", "pos": "noun", "ipa": "/ˈɪnkʌm/",
+          "definition": "the money that you receive regularly, for example from your job",
+          "mn": "орлого",
+          "examples": ["Half of my income goes on rent and bills.", "Families on a low income can get help from the government."],
+          "collocations": ["a monthly income", "a low income", "a source of income", "an extra income"],
+          "synonyms": ["earnings"], "antonyms": ["expenses"],
+          "mistake": "'Income' is not the same as 'salary'. A salary is the fixed money from your job; your income is all the money you receive (salary, rent from a flat, a small business…). The stress is on the first syllable: INcome.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "expense", "pos": "noun", "ipa": "/ɪkˈspens/",
+          "definition": "money that you spend on something, especially something that you pay for regularly",
+          "mn": "зардал, зарлага",
+          "examples": ["Rent is my biggest monthly expense.", "We wrote down all our expenses for a month."],
+          "collocations": ["monthly expenses", "living expenses", "an unexpected expense", "cover your expenses"],
+          "synonyms": ["cost"], "antonyms": ["income"],
+          "mistake": "Don't confuse 'expense' (a noun: money that you spend) with 'expensive' (an adjective). Say 'My expenses are high', not 'My expensive is high'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "savings", "pos": "noun (plural)", "ipa": "/ˈseɪvɪŋz/",
+          "definition": "money that you have saved, especially in a bank",
+          "mn": "хуримтлал, хадгаламж",
+          "examples": ["She used her savings to pay for the course.", "I put ten per cent of my salary into my savings every month."],
+          "collocations": ["a savings account", "life savings", "use your savings", "put money into savings"],
+          "synonyms": [], "antonyms": ["debts"],
+          "mistake": "In this meaning the word is always plural: 'My savings ARE in the bank', not 'My saving is in the bank'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "save up", "pos": "phrasal verb", "ipa": "/ˌseɪv ˈʌp/",
+          "definition": "to keep money, little by little, so that you can buy something later",
+          "mn": "(ямар нэг зүйл авахаар) мөнгө цуглуулах, хуримтлуулах",
+          "examples": ["I'm saving up for a new laptop.", "It took them three years to save up enough for a deposit."],
+          "collocations": ["save up for something", "save up to do something", "save up enough money"],
+          "synonyms": ["put money aside"], "antonyms": ["spend"],
+          "mistake": "Say 'save up FOR a car', not 'save up to a car'. And don't say 'collect money' for your own savings (Mongolian: мөнгө цуглуулах) — 'collect money' usually means asking other people to give money, for example for charity.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "set aside", "pos": "phrasal verb", "ipa": "/ˌset əˈsaɪd/",
+          "definition": "to keep money or time for a special purpose, and not use it for anything else",
+          "mn": "(тусгай зориулалтаар) тусад нь хойш тавих, нөөцлөх",
+          "examples": ["I set aside fifty pounds a month for emergencies.", "Try to set aside some money before you start spending."],
+          "collocations": ["set aside money", "set aside time", "set aside £50 a month", "set aside something for emergencies"],
+          "synonyms": ["put aside"], "antonyms": [],
+          "mistake": "With a pronoun, the pronoun goes in the middle: 'set it aside', not 'set aside it'.",
+          "note": "The past form does not change: set – set – set. 'Put aside' means the same.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "waste", "pos": "verb / noun", "ipa": "/weɪst/",
+          "definition": "to use more of something than you need, or to use it badly; a bad use of money, time or energy",
+          "mn": "үрэх, дэмий зарцуулах; дэмий үрсэн хэрэг",
+          "examples": ["I waste so much money on coffee and taxis.", "That gym membership was a complete waste of money — I only went twice."],
+          "collocations": ["waste money on something", "a waste of money", "a waste of time", "waste energy"],
+          "synonyms": ["throw away"], "antonyms": ["save"],
+          "mistake": "Say 'waste money ON something', not 'waste money for something' or 'waste money to something'.",
+          "note": "'Spend' is neutral; 'waste' means that you spend badly.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "cost of living", "pos": "noun", "ipa": "/ˌkɒst əv ˈlɪvɪŋ/",
+          "definition": "the amount of money that people need for food, housing and other basic things",
+          "mn": "амьжиргааны өртөг",
+          "examples": ["The cost of living in the capital is much higher than in the countryside.", "Salaries haven't gone up, but the cost of living has."],
+          "collocations": ["the rising cost of living", "a high cost of living", "the cost of living crisis", "keep up with the cost of living"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'the cost of LIVING', not 'the cost of life' or 'the price of living'. It is normally used with 'the'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "luxury", "pos": "noun", "ipa": "/ˈlʌkʃəri/",
+          "definition": "something expensive and pleasant that you do not really need",
+          "mn": "тансаг хэрэглээ, (заавал хэрэгцээгүй) тансаг зүйл",
+          "examples": ["Eating out is a luxury for us at the moment.", "We can pay for food and rent, but there is nothing left for luxuries."],
+          "collocations": ["a little luxury", "afford luxuries", "a luxury hotel", "live in luxury"],
+          "synonyms": ["treat"], "antonyms": ["necessity"],
+          "mistake": "Before a noun, use 'luxury' itself: 'a luxury hotel', 'a luxury car' — not 'a lux hotel' or 'a lux room' (Mongolian: люкс). The stress is on the first syllable: /ˈlʌkʃəri/.",
+          "note": "Adjective: luxurious /lʌɡˈʒʊəriəs/ — 'a luxurious flat'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-eleven-pounds",
+        "title": "Eleven pounds until payday",
+        "kind": "conversation",
+        "context": "It's the twentieth of the month, and Oliver has almost no money left. His flatmate Anu, who is good with money, helps him to look at his spending.",
+        "speakers": [
+          { "name": "Oliver", "voice": "male", "accent": "en-GB" },
+          { "name": "Anu", "voice": "female", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Oliver", "text": "Anu, can I ask you something a bit embarrassing? It's only the twentieth, and I've got, um, eleven pounds left until payday." },
+          { "speaker": "Anu", "text": "Again? Oliver, that's the third month in a row. Where does it all go?" },
+          { "speaker": "Oliver", "text": "Honestly, I've no idea. My income's not that bad. The rent gets paid, the bills get paid, and then the rest just disappears." },
+          { "speaker": "Anu", "text": "OK. Do you have a budget?" },
+          { "speaker": "Oliver", "text": "Not really. I mean, I know what my big expenses are. Rent's six hundred, and the bills are about a hundred and twenty." },
+          { "speaker": "Anu", "text": "Right, so let's look at the small stuff. Open your banking app. What was taken out of your account last week?" },
+          { "speaker": "Oliver", "text": "Um, coffee, coffee, a taxi, lunch, another coffee. Oh, and thirty pounds for that gym I haven't been to since March." },
+          { "speaker": "Anu", "text": "There you go. You're wasting, what, forty pounds a week on coffee and taxis? That's a hundred and sixty a month." },
+          { "speaker": "Oliver", "text": "Wow. When you put it like that… But I can't give up everything. The cost of living's gone crazy as it is." },
+          { "speaker": "Anu", "text": "I know, and I'm not saying you can't have any luxuries. I still go out for dinner once a month. But I set aside two hundred pounds on the day I get paid, before I spend anything. It goes straight into my savings." },
+          { "speaker": "Oliver", "text": "Two hundred! How long have you been doing that?" },
+          { "speaker": "Anu", "text": "About two years. I'm saving up for a deposit on a flat. The trick is that the money's moved automatically, so I never even see it." },
+          { "speaker": "Oliver", "text": "OK. Maybe I could start with fifty a month. And I'll cancel the gym." },
+          { "speaker": "Anu", "text": "Fifty's a great start. And make your coffee at home, yeah? I'll even lend you my flask." },
+          { "speaker": "Oliver", "text": "Deal. Although, could you lend me twenty pounds as well? Just until Friday." },
+          { "speaker": "Anu", "text": "Oliver!" }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the conversation mainly about?", "options": ["Anu's plan to buy a flat with Oliver", "Why Oliver wants to change his job", "Why Oliver runs out of money, and how he could manage it better", "A mistake that Oliver's bank has made"], "answer": 2 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Anu react to Oliver's problem?", "options": ["She refuses to talk about it.", "She is a little surprised, but she gives him practical advice.", "She laughs at him and changes the subject.", "She tells him to borrow money from his bank."], "answer": 1 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "How much money does Oliver have left?", "options": ["Twenty pounds", "Thirty pounds", "Fifty pounds", "Eleven pounds"], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Oliver follows a careful monthly budget.", "answer": "false", "explanation": "When Anu asks 'Do you have a budget?', he answers 'Not really'." },
+          { "type": "mcq", "tag": "detail", "prompt": "Which payment is Oliver making for something that he doesn't use?", "options": ["A gym", "A taxi service", "A music app", "A coffee machine"], "answer": 0 },
+          { "type": "gap", "tag": "detail", "prompt": "Anu sets aside ___ pounds on the day she gets paid. (Write the number.)", "answers": ["200", "two hundred", "2 hundred"] },
+          { "type": "mcq", "tag": "detail", "prompt": "What is Anu saving up for?", "options": ["A holiday abroad", "A deposit on a flat", "A new car", "A gym membership"], "answer": 1 },
+          { "type": "tfng", "tag": "detail", "prompt": "Anu never spends money on things that she doesn't really need.", "answer": "false", "explanation": "She says she still goes out for dinner once a month." },
+          { "type": "tfng", "tag": "detail", "prompt": "Oliver earns more money than Anu.", "answer": "not_given", "explanation": "Oliver says his income is 'not that bad', but the speakers never compare what they earn." },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Oliver decide to do?", "options": ["Stop drinking coffee completely", "Move to a cheaper flat", "Save fifty pounds a month and cancel the gym", "Set aside two hundred pounds a month"], "answer": 2 }
+        ],
+        "expressions": [
+          { "phrase": "in a row", "meaning": "one after another, without a break", "mn": "дараалан, тасралтгүй" },
+          { "phrase": "There you go.", "meaning": "used when something shows that you were right", "mn": "Харав уу, тэр байна." },
+          { "phrase": "When you put it like that…", "meaning": "now that you explain it in that way, I understand (or agree)", "mn": "Тэгж хэлэхээр нээрээ л…" },
+          { "phrase": "payday", "meaning": "the day when you receive your salary", "mn": "цалин буух өдөр" },
+          { "phrase": "Deal.", "meaning": "an informal way to say that you agree to a suggestion", "mn": "Тохирлоо. За тэгье." }
+        ]
+      },
+      "pronunciation": "noun-verb-stress",
+      "speaking": {
+        "id": "s-saver-or-spender",
+        "type": "discussion",
+        "prompt": "Discuss these questions about money. Are you a saver or a spender? What do you spend most of your money on, and what do you think is a waste of money? Is it getting harder for young people in your country to save? Give reasons and examples from your own life.",
+        "promptMn": "Мөнгөний тухай дараах асуултуудаар ярилцана уу. Та мөнгөө хуримтлуулдаг хүн үү, эсвэл зарцуулах дуртай хүн үү? Мөнгөнийхөө ихэнхийг юунд зарцуулдаг вэ, юуг мөнгө дэмий үрсэн хэрэг гэж боддог вэ? Танай оронд залуучууд мөнгө хуримтлуулахад улам хэцүү болж байна уу? Шалтгаанаа тайлбарлаж, өөрийн амьдралаас жишээ татаарай.",
+        "points": ["Say whether you are a saver or a spender, and give an example", "Describe your main expenses", "Say what you think is a waste of money", "Say whether saving is getting harder, and why", "Describe one thing you do (or could do) to manage your money better"],
+        "phrases": ["I'd say I'm more of a… than a…", "Most of my income goes on…", "For me, … is a complete waste of money.", "It's definitely getting harder, because…", "One thing that works for me is…", "I'm saving up for…"],
+        "targetWords": ["budget", "income", "expense", "set aside", "cost of living"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I'd say I'm more of a saver than a spender, although that hasn't always been true. When I got my first job, my whole salary was gone by the twentieth of the month. Now I keep a simple budget on my phone. Most of my income goes on rent and food, and my other big expense is transport. For me, expensive coffee is a complete waste of money, so I make mine at home. But I don't think you should give up every luxury. I still go to the cinema twice a month. In Mongolia it's definitely getting harder for young people to save, because the cost of living in Ulaanbaatar has gone up much faster than salaries. Rent has to be paid in advance, and food prices seem to go up every few months. One thing that works for me is to set aside ten per cent on payday, before I spend anything. At the moment I'm saving up for a language course abroad."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which of these is an 'expense'?", "options": ["Your monthly salary", "A present from your grandmother", "The money in your savings account", "Your electricity bill"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "We're ___ up for a holiday in Japan, so we aren't eating out this year.", "answers": ["saving"], "options": ["setting", "saving", "paying", "keeping"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["income", "the money that you receive regularly"], ["savings", "money that you have kept in the bank"], ["luxury", "something pleasant that you don't really need"], ["budget", "a plan for spending your money"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In which sentence is 'increase' stressed on the first syllable (INcrease)?", "options": ["The bank will increase its fees.", "There was a big increase in prices last year.", "Prices increase every winter.", "They increased my rent again."], "answer": 1, "explanation": "'Increase' is a noun only in 'a big increase', so the stress is on IN. In the other sentences it is a verb: inCREASE." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Which word has the same stress when it is a noun and when it is a verb?", "options": ["budget", "refund", "transfer", "increase"], "answer": 0, "explanation": "'Budget' is always BUDget. The others move: a REfund / to reFUND, a TRANSfer / to transFER, an INcrease / to inCREASE." },
+        { "type": "tfng", "skill": "listening", "prompt": "At the end of the conversation, Oliver asks Anu to lend him some money.", "answer": "true", "explanation": "He asks: 'Could you lend me twenty pounds as well? Just until Friday.'" }
+      ]
+    },
+    {
+      "id": "b1p-06-l4",
+      "title": "Money well spent?",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use have something done and get something done for services that other people do for you",
+        "Use vocabulary for services and consumer rights: guarantee, faulty, replace, quote, instalment",
+        "Use natural money expressions (shop around, value for money, a rip-off)",
+        "Write an online review of a service that you had done (130–170 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian you add a short ending: засах → засуулах, тайрах → тайруулах. English has no ending like that — it uses a whole structure: have + thing + past participle.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence means that a hairdresser cut my hair?", "options": ["I cut my hair yesterday.", "I had cut my hair yesterday.", "I had my hair cut yesterday."], "answer": 2, "skill": "grammar", "explanation": "have + object + past participle = somebody else did it for you. 'I cut my hair' means that you did it yourself." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "guarantee", "pos": "noun / verb", "ipa": "/ˌɡærənˈtiː/",
+          "definition": "a written promise by a company to repair or change a product if it goes wrong within a certain time; to promise that something will happen",
+          "mn": "баталгаа, баталгаат хугацаа; баталгаа өгөх",
+          "examples": ["The washing machine comes with a two-year guarantee.", "We guarantee that your order will arrive within three days."],
+          "collocations": ["a two-year guarantee", "under guarantee", "come with a guarantee", "a money-back guarantee"],
+          "synonyms": ["warranty"], "antonyms": [],
+          "mistake": "Spelling: g-u-a-r — guarantee, not 'garantee' or 'guarantie'. Say 'The phone is still UNDER guarantee', not 'in guarantee'.",
+          "note": "'Warranty' is similar and is more common in American English and for cars and electronics.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "faulty", "pos": "adjective", "ipa": "/ˈfɔːlti/",
+          "definition": "not working properly, or not made correctly",
+          "mn": "гэмтэлтэй, доголдолтой",
+          "examples": ["I took the faulty kettle back to the shop.", "If the product is faulty, you can ask for your money back."],
+          "collocations": ["a faulty product", "faulty goods", "a faulty battery", "return a faulty item"],
+          "synonyms": ["defective", "broken"], "antonyms": [],
+          "mistake": "Use 'faulty' for products and machines, not for people. A person who is responsible for a problem is 'at fault': 'The driver was at fault.'",
+          "note": "Noun: a fault — 'There's a fault in the screen.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "replace", "pos": "verb", "ipa": "/rɪˈpleɪs/",
+          "definition": "to put a new thing in the place of something that is old, broken or lost",
+          "mn": "солих, шинээр сольж өгөх",
+          "examples": ["The shop agreed to replace the broken headphones.", "I need to have the battery replaced."],
+          "collocations": ["replace something with something", "replace a battery", "replace a faulty product", "need replacing"],
+          "synonyms": ["change"], "antonyms": [],
+          "mistake": "Say 'replace the old one WITH a new one', not 'replace the old one to a new one'.",
+          "note": "Noun: replacement — 'They sent me a replacement the next day.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "subscription", "pos": "noun", "ipa": "/səbˈskrɪpʃn/",
+          "definition": "an amount of money that you pay regularly in order to receive a service",
+          "mn": "(сар, жилээр төлдөг) захиалга, эрхийн төлбөр",
+          "examples": ["I cancelled my subscription to the music app.", "A monthly subscription costs less than paying for each film separately."],
+          "collocations": ["a monthly subscription", "a subscription to something", "cancel a subscription", "take out a subscription"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a subscription TO a service', not 'a subscription of a service'. The verb is 'subscribe to'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "quote", "pos": "noun / verb", "ipa": "/kwəʊt/",
+          "definition": "a statement of how much a piece of work will cost, given before the work starts; to tell a customer what the price of a job will be",
+          "mn": "үнийн санал; үнийн санал өгөх, үнэ хэлэх",
+          "examples": ["We got a quote from three different builders.", "The garage quoted me two hundred pounds for the repair."],
+          "collocations": ["get a quote", "a free quote", "ask for a quote", "quote a price"],
+          "synonyms": ["estimate"], "antonyms": [],
+          "mistake": "Before the work you get 'a quote'; after the work you get 'a bill'. Don't say 'a price offer' (Mongolian: үнийн санал) — say 'a quote' or 'an estimate'.",
+          "note": "'Quote' also means to repeat somebody's exact words.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "deal", "pos": "noun", "ipa": "/diːl/",
+          "definition": "an agreement or an offer, especially one that gives you a good price",
+          "mn": "ашигтай санал, наймаа, хэлцэл",
+          "examples": ["I got a really good deal on my new phone.", "The shop has a special deal on winter coats this week."],
+          "collocations": ["a good deal", "get a deal on something", "a special deal", "the best deal"],
+          "synonyms": ["offer", "bargain"], "antonyms": [],
+          "mistake": "We 'get' or 'find' a good deal — not 'do a good deal'. ('Make a deal' is different: it means to reach an agreement with someone.)",
+          "note": "'A great deal of' is a different expression. It means 'a lot of': 'a great deal of money'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "instalment", "pos": "noun", "ipa": "/ɪnˈstɔːlmənt/",
+          "definition": "one of several regular payments that you make until you have paid for something completely",
+          "mn": "хэсэгчилсэн төлбөр, ээлжит төлөлт",
+          "examples": ["You can pay for the laptop in twelve monthly instalments.", "I've just paid the last instalment on my car."],
+          "collocations": ["pay in instalments", "monthly instalments", "the first instalment", "the final instalment"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'pay IN instalments', not 'pay with instalments' or 'pay by parts'. And don't translate 'лизингээр авах' as 'buy by leasing' — in English, to 'lease' something means to rent it for a long time. Say 'I'm paying for it in instalments'.",
+          "note": "American spelling: installment.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "expire", "pos": "verb", "ipa": "/ɪkˈspaɪə(r)/",
+          "definition": "(of a document, a card or an agreement) to come to the end of the period when it can be used",
+          "mn": "(хүчинтэй) хугацаа дуусах",
+          "examples": ["My bank card expires at the end of next month.", "The guarantee expired two weeks before the screen broke."],
+          "collocations": ["a card expires", "a guarantee expires", "a contract expires", "expire at the end of the month"],
+          "synonyms": ["run out"], "antonyms": [],
+          "mistake": "The document is the subject, and the verb is active: 'My passport expired last month', not 'My passport was expired last month' or 'My passport's time finished'.",
+          "note": "Noun: expiry — 'the expiry date' of a card (American English: expiration date). Food has a 'use-by date'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "purchase", "pos": "noun / verb", "ipa": "/ˈpɜːtʃəs/",
+          "definition": "something that you buy, or the act of buying it; to buy something (formal)",
+          "mn": "худалдан авалт; худалдан авах (албан хэллэг)",
+          "examples": ["Keep your receipt as proof of purchase.", "Tickets can be purchased online or at the station."],
+          "collocations": ["make a purchase", "proof of purchase", "date of purchase", "an online purchase"],
+          "synonyms": ["buy"], "antonyms": ["sale", "sell"],
+          "mistake": "Pronunciation: /ˈpɜːtʃəs/. The second syllable is weak and does not sound like 'chase' /tʃeɪs/. The stress is on the first syllable for both the noun and the verb.",
+          "note": "Formal. In conversation say 'buy': 'I bought a phone', not 'I purchased a phone'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "shop around", "meaning": "to compare the prices and quality in different places before you decide to buy", "mn": "олон газрын үнэ, чанарыг харьцуулж үзэх", "register": "neutral", "whenToUse": "When you give or ask for advice about buying something expensive or paying for a service. Fine in conversation, reviews and friendly emails.", "example": "Shop around before you have your car serviced — prices are very different from garage to garage." },
+        { "phrase": "It cost a fortune.", "meaning": "it was extremely expensive", "mn": "Асар их үнэтэй байсан.", "register": "informal", "whenToUse": "In conversation, when you want to stress how expensive something was. In formal writing say 'It was extremely expensive'.", "example": "We had the roof repaired last winter, and it cost a fortune." },
+        { "phrase": "a rip-off", "meaning": "something that costs much more than it should", "mn": "хэт өндөр, хүн шулсан үнэ", "register": "informal", "whenToUse": "With friends, when you are annoyed about a price. It is too strong and too informal for a complaint to a company; there, write 'overpriced' or 'poor value for money'.", "example": "Eight pounds for a sandwich? What a rip-off!" },
+        { "phrase": "value for money", "meaning": "good quality or a good amount for the price that you pay", "mn": "үнэдээ тохирсон чанар, төлсөн мөнгөндөө хүрэхүйц", "register": "neutral", "whenToUse": "Very common in reviews and recommendations, usually with good, excellent or poor: 'good value for money'. Suitable for both speech and writing.", "example": "The repair wasn't cheap, but it was good value for money." },
+        { "phrase": "make ends meet", "meaning": "to have just enough money to pay for the things that you need", "mn": "орлого зарлагаа арай ядан тэнцүүлэх, амьжиргаагаа арай чамай залгуулах", "register": "neutral", "whenToUse": "When you talk about people who have very little money left after paying for basic things. Common in conversation and in news reports.", "example": "With prices rising so fast, many families are finding it hard to make ends meet." }
+      ],
+      "grammar": "have-something-done",
+      "writing": {
+        "id": "w-service-review",
+        "type": "review",
+        "prompt": "You recently had something done by a company or a professional — for example, you had your phone repaired, your flat painted, your car serviced or your hair cut. Write an online review (130–170 words). Say what you had done and why, what the price and the service were like, whether there were any problems, and whether you would recommend the place.",
+        "promptMn": "Та саяхан ямар нэг ажлыг компани эсвэл мэргэжлийн хүнээр хийлгэжээ — жишээ нь утсаа засуулсан, байраа будуулсан, машиндаа үйлчилгээ хийлгэсэн, үсээ засуулсан. Онлайн сэтгэгдэл бичээрэй (130–170 үг). Юуг, яагаад хийлгэсэн, үнэ болон үйлчилгээ ямар байсан, ямар нэг асуудал гарсан эсэх, тэр газрыг бусдад санал болгох эсэхээ бичнэ үү.",
+        "register": "neutral",
+        "minWords": 130,
+        "maxWords": 170,
+        "points": ["Give your review a short title", "Say what you had done, and why (have something done)", "Describe the price: was there a quote, a deal or a guarantee?", "Describe the service, and any problem and how it was solved (passive)", "Say whether you would recommend the place"],
+        "phrases": ["I recently had my … repaired at…", "I shopped around and got a quote from…", "They quoted me…", "The work was done in…", "The only problem was that…", "Overall, it was good value for money.", "I would definitely recommend…"],
+        "targetWords": ["quote", "guarantee", "faulty", "replace", "deal"],
+        "sample": "Fast, friendly and fair\n\nLast month the screen of my phone cracked, so I decided to have it replaced at FixPoint in the city centre. I shopped around first and got a quote from three shops. FixPoint quoted me 120,000 tugriks. It was not the cheapest, but the price included a six-month guarantee, so it seemed like a good deal.\n\nThe service was excellent. My phone was checked while I waited, and the new screen was fitted in under an hour. Everything was explained clearly, and I was not charged for the test.\n\nThe only problem came a week later, when the new screen stopped working properly. However, when I took the phone back, the staff agreed that the part was faulty and replaced it free of charge on the same day.\n\nOverall, it was good value for money. If you need to have a phone repaired, I would definitely recommend FixPoint. Just remember to keep your receipt as proof of purchase."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "We ___ last weekend, so now we can park the car inside again.", "options": ["had repaired the garage door", "had the garage door repaired", "had the garage door repair"], "answer": 1, "explanation": "Somebody did it for us → had + object + past participle." },
+        { "type": "gap", "skill": "grammar", "prompt": "My laptop is very slow. I'm going to have it ___ at the weekend.", "answers": ["checked"], "options": ["check", "checking", "checked"], "explanation": "have + object + past participle: have it checked." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["How often", "have you", "your car serviced", "at this garage?"], "wrongIndex": 1, "correction": "do you have", "explanation": "'Have' is a main verb in this structure, so the question needs 'do': How often do you have your car serviced?" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'The kettle is still under guarantee' means that…", "options": ["the company will repair or change it free if it goes wrong", "the kettle is being repaired at the moment", "the kettle was bought in a sale", "the price of the kettle cannot change"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I couldn't pay for the sofa all at once, so I'm paying in six monthly ___.", "answers": ["instalments"], "options": ["subscriptions", "quotes", "purchases", "instalments"] },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is most suitable for a polite online review?", "options": ["Total rip-off, don't go there!!!", "It cost a fortune and the guy was useless.", "The repair was rather expensive, but overall it was good value for money.", "I hereby inform you of my dissatisfaction."], "answer": 2, "explanation": "A review should be clear and fair. 'Rip-off' and 'useless' are too informal and aggressive; 'I hereby inform you' is far too formal." }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-subscription-trap",
+      "title": "The Subscription Trap",
+      "genre": "article",
+      "text": [
+        "Laura Bennett, a 29-year-old nurse from Bristol, has always thought of herself as careful with money. She cooks at home, cycles to work and rarely buys new clothes. So she was confused when, month after month, there was almost nothing left in her account. One Sunday evening she sat down with her banking app and a notebook, and wrote down every payment that had been taken in the previous thirty days.",
+        "The result shocked her. She was being charged for nine different subscriptions: two music services, three film and TV services, a fitness app, a language app, extra storage for her photos and a magazine that she had not read for a year. Together they cost £87 a month — more than £1,000 a year. 'Each one was only a few pounds, so I never noticed them,' she says. 'It's like a tap that is dripping. You don't hear it, but the water is being wasted all day.'",
+        "How does this happen to a sensible person? Often it starts with a free trial. You are offered a month of films or music for nothing, but you are asked for your card details 'just in case'. When the month ends, you are not sent a reminder. The first payment is simply taken, and then the next one. Companies know that cancelling takes effort, and that many people keep putting it off. The fitness app that Laura had opened only twice had been paid for eleven times.",
+        "Laura's solution was simple. That evening she cancelled five subscriptions, which saved her £46 a month. It was not always easy: one company made her phone a helpline and wait for twenty minutes before the subscription could be stopped. She kept the four services that she really used. Then she asked her bank to move £46 into a savings account on the day she is paid.",
+        "Ten months later, there is £460 in that account, and it will be spent on a holiday in Portugal. Laura now has two rules. First, whenever she starts a free trial, she puts the end date in her phone's calendar straight away. Second, she checks her account on the first Sunday of every month. 'It takes ten minutes,' she says, 'and it is the best-paid ten minutes of my month.'"
+      ],
+      "glossary": [
+        { "term": "free trial", "meaning": "a short period when you can use a service without paying, to see if you like it", "mn": "үнэгүй туршилтын хугацаа" },
+        { "term": "tap", "meaning": "the thing that you turn to let water come out of a pipe", "mn": "усны цорго" },
+        { "term": "drip", "meaning": "to fall in small drops", "mn": "дусал дуслаар гоожих" },
+        { "term": "reminder", "meaning": "a message that helps you to remember something", "mn": "сануулга" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why film and music services are too expensive", "How a nurse saved money by cooking at home", "How to choose the best savings account", "How small regular payments can add up, and what one woman did about it"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Before she checked her account, Laura believed that she was good at managing her money.", "answer": "true", "explanation": "Paragraph 1: she 'has always thought of herself as careful with money'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Laura had used the fitness app regularly for almost a year.", "answer": "false", "explanation": "Paragraph 3: she had opened it only twice, although it had been paid for eleven times." },
+        { "type": "tfng", "tag": "detail", "prompt": "Laura's bank charges her a fee for moving money into her savings account.", "answer": "not_given", "explanation": "The article says that the bank moves £46 on the day she is paid, but it says nothing about a fee." },
+        { "type": "mcq", "tag": "detail", "prompt": "According to paragraph 3, why do many people go on paying after a free trial ends?", "options": ["They are not reminded, and cancelling takes effort.", "The price falls after the first month.", "They are not allowed to cancel in the first year.", "Their bank advises them to continue."], "answer": 0 },
+        { "type": "mcq", "tag": "inference", "prompt": "Why does Laura compare her subscriptions to a dripping tap?", "options": ["Because both are expensive to repair", "Because the loss is small each time, so it is easy not to notice it", "Because she had a problem with the water in her flat", "Because both of them stop after a month"], "answer": 1 },
+        { "type": "short", "tag": "detail", "prompt": "How many subscriptions did Laura keep? Write the number.", "answers": ["4", "four", "four subscriptions", "4 subscriptions", "four services", "4 services"], "explanation": "She had nine and cancelled five: 'She kept the four services that she really used.'" },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'putting it off' means…", "options": ["paying for it", "complaining about it", "delaying it", "forgetting the password"], "answer": 2 },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["Laura notices that she has very little money left each month", "She writes down a month of payments", "She cancels five subscriptions", "She has enough money in her savings account for a holiday"] }
+      ]
+    },
+    "listening": {
+      "id": "t-garage-call",
+      "title": "A call from the garage",
+      "kind": "conversation",
+      "context": "Rachel left her car at a garage yesterday. This morning she phones the mechanic, Mike, to ask if it is ready.",
+      "speakers": [
+        { "name": "Mike", "voice": "male", "accent": "en-GB" },
+        { "name": "Rachel", "voice": "female", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Mike", "text": "Good morning, Hill Street Garage. Mike speaking." },
+        { "speaker": "Rachel", "text": "Hi Mike, it's Rachel Kim. I left my car with you yesterday to have it serviced. I was told it'd be ready this morning." },
+        { "speaker": "Mike", "text": "Ah yes, the blue Toyota. Well, the service has been done and the oil's been changed. But, um, I'm afraid we found a couple of problems." },
+        { "speaker": "Rachel", "text": "Oh no. Is it serious?" },
+        { "speaker": "Mike", "text": "Not serious, but you shouldn't ignore it. The front brakes are nearly finished, so they'll need to be replaced pretty soon. And one of your back lights isn't working." },
+        { "speaker": "Rachel", "text": "Right. And how much is all that going to cost?" },
+        { "speaker": "Mike", "text": "So, the service was a hundred and forty, as we agreed. The brakes would be another hundred and ninety, and the light's only twelve pounds." },
+        { "speaker": "Rachel", "text": "Hmm. That's more than I'd budgeted for, to be honest. Could I have the light fixed today and leave the brakes until next month?" },
+        { "speaker": "Mike", "text": "You could, but I wouldn't wait any longer than that. I mean, they're safe for now, but only just." },
+        { "speaker": "Rachel", "text": "OK. And if I have the brakes done with you, is the work guaranteed?" },
+        { "speaker": "Mike", "text": "Yeah, all our parts come with a twelve-month guarantee. And if it helps, the bill can be paid in two instalments. There's no extra charge for that." },
+        { "speaker": "Rachel", "text": "Oh, that would help a lot, actually. All right then, let's get everything done today. When can I pick it up?" },
+        { "speaker": "Mike", "text": "It'll be ready by four. You'll be sent a text as soon as it's finished." },
+        { "speaker": "Rachel", "text": "Perfect. Thanks, Mike. See you at four." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the conversation mainly about?", "options": ["Rachel wants to sell her car to the garage.", "The garage has found extra problems, and Rachel decides what to have done.", "Rachel is complaining about a repair that went wrong.", "Mike is explaining why the car will not be ready this week."], "answer": 1 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Why did Rachel take her car to the garage?", "options": ["To have the brakes replaced", "To have a light fixed", "To have it serviced", "To get a quote for selling it"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "The front brakes have already been replaced.", "answer": "false", "explanation": "Mike says they 'will need to be replaced pretty soon' — the work has not been done yet." },
+        { "type": "gap", "tag": "detail", "prompt": "Fixing the back light will cost ___ pounds. (Write the number.)", "answers": ["12", "twelve"] },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Rachel suggest at first?", "options": ["Having the light fixed today and the brakes next month", "Having nothing more done", "Taking the car to a cheaper garage", "Paying for everything next month"], "answer": 0 },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Mike say about paying?", "options": ["She must pay everything before the work starts.", "She will get a discount if she pays in cash.", "There is a small extra charge for paying later.", "She can pay in two instalments at no extra cost."], "answer": 3 },
+        { "type": "mcq", "tag": "detail", "prompt": "How will Rachel know that the car is ready?", "options": ["Mike will phone her at four.", "She will be sent a text message.", "She will get an email with the bill.", "She has to call the garage again."], "answer": 1 }
+      ],
+      "expressions": [
+        { "phrase": "I'm afraid…", "meaning": "a polite way to introduce bad news", "mn": "Харамсалтай нь…, уучлаарай, гэхдээ…" },
+        { "phrase": "pretty soon", "meaning": "quite soon (informal)", "mn": "нэлээд удахгүй, тун удалгүй" },
+        { "phrase": "only just", "meaning": "almost not; by a very small amount", "mn": "арай л гэж, дөнгөж" },
+        { "phrase": "if it helps", "meaning": "used to offer something that may make a situation easier", "mn": "хэрэв тус болох бол" }
+      ]
+    },
+    "writing": {
+      "id": "t-complaint-email",
+      "type": "email_formal",
+      "prompt": "Three weeks ago you bought a washing machine from an online shop called HomeStore. It was delivered a week late, you were charged twice for delivery, and now the machine has stopped working. Write a formal email of complaint to the customer service department (110–150 words). Explain what happened, and say clearly what you would like the company to do.",
+      "promptMn": "Та гурван долоо хоногийн өмнө HomeStore нэртэй онлайн дэлгүүрээс угаалгын машин худалдан авсан. Бараа долоо хоногоор хоцорч хүргэгдсэн, хүргэлтийн төлбөрийг хоёр удаа авсан, одоо машин ажиллахаа больжээ. Харилцагчийн үйлчилгээний хэлтэст албан ёсны гомдлын имэйл бичээрэй (110–150 үг). Юу болсныг тайлбарлаж, компаниас юу хүсэж байгаагаа тодорхой бичнэ үү.",
+      "register": "formal",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": ["Begin and end the email formally", "Say what you bought and when", "Describe the problems clearly (use the passive: was delivered, was charged)", "Say what you want: a refund of the extra charge, and the machine repaired or replaced", "Say when you expect a reply"],
+      "phrases": ["Dear Sir or Madam,", "I am writing to complain about…", "The machine was delivered…", "I was charged twice for…", "I would like the second payment to be refunded.", "I would be grateful if you could have the machine repaired or replaced.", "I look forward to hearing from you.", "Yours faithfully,"],
+      "targetWords": ["purchase", "charge", "faulty", "replace", "guarantee"],
+      "sample": "Dear Sir or Madam,\n\nI am writing to complain about a washing machine that I purchased from your website on 3 May (order number HS-20418).\n\nFirst, the machine was delivered a week later than promised, and I was not informed about the delay. Second, when I checked my bank account, I found that I had been charged twice for delivery. Finally, after only ten days, the machine stopped working. It is clearly faulty.\n\nAs the machine is still under guarantee, I would be grateful if you could have it repaired or replaced as soon as possible. I would also like the second delivery charge of £25 to be refunded.\n\nI have attached a copy of my receipt as proof of purchase. I look forward to hearing from you within seven days.\n\nYours faithfully,\nSarnai Bold"
+    },
+    "speaking": {
+      "id": "t-shops-or-online",
+      "type": "compare",
+      "prompt": "Compare buying things in shops or markets with buying things online. Talk about prices, service and risks, such as faulty products, misleading photos and delivery problems. Which way of shopping do you prefer, and why?",
+      "promptMn": "Дэлгүүр, захаас худалдан авалт хийхийг онлайнаар худалдан авахтай харьцуулан ярина уу. Үнэ, үйлчилгээ, мөн гэмтэлтэй бараа, төөрөгдүүлсэн зураг, хүргэлтийн асуудал зэрэг эрсдэлийн тухай яриарай. Та аль хэлбэрийг илүүд үздэг вэ, яагаад?",
+      "points": ["Say how you usually shop", "Compare prices and deals", "Compare the service: what is done for you in each case (passive)", "Describe a risk or a problem that you have had", "Say which you prefer, and why"],
+      "phrases": ["The main advantage of… is that…", "On the other hand, …", "Online, everything is delivered to…", "In a shop, you can… before you buy.", "I once had a problem when…", "On the whole, I prefer…"],
+      "targetWords": ["deal", "misleading", "faulty", "purchase", "refund"],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "These days I do about half of my shopping online and half in shops, and I think both have advantages. The main advantage of online shopping is the price. It's easy to shop around, so you can usually find a better deal, and everything is delivered to your door. On the other hand, you can't touch the product before you pay. The photos are sometimes misleading, and the colour or the size can be very different from what you expected. I once ordered a jacket that looked great on the website, but when it arrived, the zip was faulty. It had to be sent back, and my money wasn't refunded for three weeks. In a shop, you can try things on, ask questions and take your purchase home immediately. If something goes wrong, it can be replaced the same day. On the whole, I prefer real shops for clothes and shoes, but for books and electronics I'd rather buy online, because it's cheaper."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The new shopping centre ___ by the mayor next spring.", "options": ["will open", "will been opened", "is opening", "will be opened"], "answer": 3, "explanation": "Future passive: will + be + past participle. 'By the mayor' tells us who will do it." },
+      { "type": "mcq", "skill": "grammar", "prompt": "Sorry, you can't use the lift at the moment. It ___.", "options": ["is being repaired", "is repairing", "has repaired", "is been repaired"], "answer": 0, "explanation": "Happening now → present continuous passive: is being repaired." },
+      { "type": "gap", "skill": "grammar", "prompt": "My first bank account ___ (open) by my parents when I was sixteen.", "answers": ["was opened"], "explanation": "A finished past action → past simple passive: was opened." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "This advert has shown on television more than five hundred times.", "answers": ["This advert has been shown on television more than five hundred times."], "explanation": "The advert doesn't show anything; somebody shows it → has been shown." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence in the passive. Begin: The fee…", "sentence": "You must pay the fee before the end of the month.", "answers": ["The fee must be paid before the end of the month."], "explanation": "Modal + be + past participle: must be paid." },
+      { "type": "mcq", "skill": "grammar", "prompt": "We ___ last week, and the living room looks much bigger now.", "options": ["had painted the walls by a decorator", "were painted the walls", "had the walls painted", "have the walls paint"], "answer": 2, "explanation": "have + object + past participle: had the walls painted." },
+      { "type": "gap", "skill": "grammar", "prompt": "I can't read the board clearly any more. I need to have my eyes ___.", "answers": ["tested"], "options": ["tested", "test", "testing"], "explanation": "have + object + past participle: have my eyes tested." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: I…", "sentence": "A mechanic checks my car every year.", "keyword": "have", "answers": ["I have my car checked every year.", "I have my car checked by a mechanic every year.", "I have my car checked every year by a mechanic."], "explanation": "have + object + past participle: I have my car checked." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The advert said that the watch was waterproof, but it isn't. The advert was ___.", "options": ["faulty", "misleading", "persuaded", "luxury"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I've been ___ aside a little money every month, so I can pay for the course myself.", "answers": ["setting"], "options": ["saving", "paying", "taking", "setting"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["charge", "a fee"], ["check", "your balance"], ["launch", "a new product"], ["pay in", "instalments"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I can't lend you anything, I'm afraid. I'm in ___ myself — I owe the bank two thousand pounds. (one word)", "answers": ["debt"] }
+    ]
+  }
+}

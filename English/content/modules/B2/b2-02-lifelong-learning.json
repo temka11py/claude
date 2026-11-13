@@ -1,0 +1,1753 @@
+{
+  "id": "b2-02",
+  "level": "B2",
+  "order": 2,
+  "title": "Lifelong Learning",
+  "topic": "Education",
+  "description": "Discuss education systems and learning throughout life, and talk about what will be happening, and what will have happened, at points in the future.",
+  "descriptionMn": "Боловсролын тогтолцоо болон насан туршийн суралцахуйн тухай ярих, ирээдүйн тодорхой цагт юу болж байх, юу болж дууссан байхыг илэрхийлэх.",
+  "objectives": [
+    { "text": "Use the future continuous and the future perfect (and the future perfect continuous) to talk about actions that will be in progress at, or finished before, a point in the future", "skills": ["grammar", "speaking"] },
+    { "text": "Use by, until, by the time, in … time and present tenses in future time clauses correctly", "skills": ["grammar", "writing"] },
+    { "text": "Use B2 vocabulary for education systems, skills and learning (curriculum, vocational, acquire, proficient) and learning phrasal verbs (pick up, take in, go over, read up on)", "skills": ["vocabulary"] },
+    { "text": "Understand an opinion article about how education systems are changing and a natural interview about how adults learn new skills", "skills": ["reading", "listening"] },
+    { "text": "Compare two education systems and describe where you will be in five years, pronouncing the weak forms in 'will be' and 'will have' naturally", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a formal letter that applies for a course and explains your plans for the future", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Future continuous and future perfect (will be doing / will have done / will have been doing)",
+      "Future time expressions and clauses: by, until, by the time, in … time, this time next …"
+    ],
+    "vocabulary": ["education systems", "skills and expertise", "learning phrasal verbs", "study, careers and training"],
+    "reading": "An opinion article about how education systems should change, and why learning no longer stops at graduation",
+    "listening": "A radio interview with a learning coach about how adults learn new skills",
+    "speaking": "Describe where you will be in five years; compare the education systems of two countries",
+    "writing": "A formal letter applying for a part-time course and explaining your future plans",
+    "pronunciation": "Weak forms: I'll be /aɪl bi/ and I'll have /aɪl əv/"
+  },
+  "grammar": [
+    {
+      "id": "future-continuous-future-perfect",
+      "title": "Future continuous and future perfect",
+      "level": "B2",
+      "summary": "We use the future continuous (will be + -ing) for an action that will be in progress at a particular time in the future. We use the future perfect (will have + past participle) for an action that will be finished before a particular time in the future.",
+      "summaryMn": "Future continuous (will be + -ing) нь ирээдүйн тодорхой агшинд үргэлжилж байх үйлдлийг ('тэр үед ... хийж байх болно'), future perfect (will have + V3) нь ирээдүйн тодорхой цагаас өмнө дуусчихсан байх үйлдлийг ('тэр цаг гэхэд ... хийчихсэн байх болно') илэрхийлнэ. Энэ хоёрыг ялгах түлхүүр нь: тухайн цагт үйлдэл ЯВАГДАЖ байна уу, эсвэл аль хэдийн ДУУССАН байна уу гэдэг.",
+      "structure": [
+        "Future continuous: subject + will be + verb-ing → This time next week I'll be sitting my final exam. · Will you be using the library this afternoon?",
+        "Negative: won't be + verb-ing → I won't be working on Friday, so we can meet.",
+        "Future perfect: subject + will have + past participle → By June she'll have finished her degree. · Will you have finished by six?",
+        "Negative: won't have + past participle → They won't have decided by then.",
+        "Future perfect continuous (how long an activity will have lasted): will have been + verb-ing → By July I'll have been learning Spanish for two years.",
+        "Continuous time markers: at 9 o'clock tomorrow · this time next week / month / year · all day tomorrow · in 2030 (at that time)",
+        "Perfect time markers: by + a point in time · by the time + present simple · by then · by the end of the year · before",
+        "State verbs (know, be, like, have = own, understand) are not normally used in the continuous → I'll know the results on Friday. (not: I'll be knowing)"
+      ],
+      "usage": [
+        {
+          "use": "Future continuous: an action that will be in progress at a specific time in the future",
+          "example": "This time next year, I'll be studying at a university in Leeds.",
+          "useMn": "Future continuous: ирээдүйн тодорхой цагт үргэлжилж байх үйлдэл — 'тэр үед ... байх болно'"
+        },
+        {
+          "use": "Future continuous: something that is already planned or will happen as a matter of course (not a new decision)",
+          "example": "I'll be seeing my tutor on Monday anyway, so I can ask her then.",
+          "useMn": "Future continuous: аль хэдийн төлөвлөгдсөн эсвэл өөрөө ч болох байсан үйл явдал (шинэ шийдвэр биш)"
+        },
+        {
+          "use": "Future continuous: polite questions about someone's plans",
+          "example": "Will you be using the printer this afternoon? I need to print my essay.",
+          "useMn": "Future continuous: бусдын төлөвлөгөөг эелдэгээр асуух — шууд 'Ашиглах уу?' гэхээс зөөлөн сонсогдоно"
+        },
+        {
+          "use": "Future perfect: an action that will be finished before a point in the future",
+          "example": "By the end of the year, I'll have taken three online courses.",
+          "useMn": "Future perfect: ирээдүйн тодорхой цагаас өмнө дуусчихсан байх үйлдэл — 'тэр цаг гэхэд ... хийчихсэн байх'"
+        },
+        {
+          "use": "Future perfect continuous: how long an activity will have been going on by a point in the future",
+          "example": "By July, I'll have been learning Spanish for two years.",
+          "useMn": "Future perfect continuous: ирээдүйн тодорхой цаг хүртэл үйлдэл хэр удаан үргэлжилсэн байхыг хэлэх"
+        }
+      ],
+      "examples": [
+        { "en": "Don't call me at eight tomorrow. I'll be taking my driving test.", "note": "Future continuous: the test will be in progress at that time." },
+        { "en": "By the time you get home, I'll have cooked dinner.", "note": "Future perfect: the cooking will be finished before you arrive." },
+        { "en": "Will you be going to the library later? Could you return this book for me?", "note": "A polite question about someone's plans, not a request in itself." },
+        { "en": "In ten years' time, many of today's jobs won't have survived.", "note": "Negative future perfect: they will have disappeared before that time." },
+        { "en": "By the time she graduates, she'll have been studying for six years.", "note": "Future perfect continuous: the length of the activity up to a future point." }
+      ],
+      "contrast": {
+        "with": "Future simple (will + verb)",
+        "pairs": [
+          {
+            "a": "I'll write the report tonight.",
+            "b": "I'll be writing the report tonight.",
+            "why": "a = a decision or promise made now. b = the writing will be in progress tonight; it is already planned or expected, so it sounds neutral and less like a promise.",
+            "whyMn": "a = яг одоо гаргасан шийдвэр, амлалт. b = орой тэр үед тайлан бичиж байх болно — аль хэдийн төлөвлөсөн, хэвийн зүйл мэт сонсогдоно."
+          },
+          {
+            "a": "At nine tomorrow I'll be taking the exam.",
+            "b": "By nine tomorrow I'll have taken the exam.",
+            "why": "'At nine' + continuous: the exam will be happening at that moment. 'By nine' + perfect: the exam will already be over.",
+            "whyMn": "'At nine' + continuous: яг есөн цагт шалгалт өгч байна. 'By nine' + perfect: есөн цаг гэхэд шалгалт аль хэдийн дууссан."
+          },
+          {
+            "a": "In June I'll have written my thesis.",
+            "b": "In June I'll have been writing my thesis for a year.",
+            "why": "The perfect simple focuses on the finished result. The perfect continuous focuses on how long the activity has lasted.",
+            "whyMn": "Perfect simple нь дууссан үр дүнг, perfect continuous нь үйлдэл хэр удаан үргэлжилснийг онцолно."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I will studying at university next autumn.",
+          "right": "I will be studying at university next autumn.",
+          "why": "The future continuous needs 'be' between will and the -ing form: will + be + studying.",
+          "whyMn": "Future continuous-д will болон -ing хоёрын дунд заавал 'be' орно: will + be + studying. Монголоор 'сурч байх' гэж нэг бүхэл үгээр хэлдэг тул 'be'-г орхих нь элбэг."
+        },
+        {
+          "wrong": "By the time we get there, the lecture will already finish.",
+          "right": "By the time we get there, the lecture will already have finished.",
+          "why": "The lecture will be over before we arrive, so we need the future perfect: will have + past participle.",
+          "whyMn": "Бид очихоос өмнө лекц дуусчихсан байх тул future perfect (will have + V3) хэрэглэнэ. 'Will finish' гэвэл 'дуусах болно' гэсэн утга өгнө."
+        },
+        {
+          "wrong": "I will have finish the essay by Friday.",
+          "right": "I will have finished the essay by Friday.",
+          "why": "After 'will have' we always use the past participle (finished, written, done), never the base form.",
+          "whyMn": "'Will have'-ийн ард үргэлж үйл үгийн 3-р хэлбэр (past participle) орно: finished, written, done."
+        },
+        { "wrong": "I'll be knowing the results next week.", "right": "I'll know the results next week.", "why": "'Know' is a state verb, so it is not normally used in the continuous form.", "whyMn": "'Know' нь төлөв байдлын үйл үг тул continuous хэлбэрт хэрэглэдэггүй." },
+        { "wrong": "Will you be use the printer for long?", "right": "Will you be using the printer for long?", "why": "In a question, the order is Will + subject + be + verb-ing.", "whyMn": "Асуух өгүүлбэрт дараалал нь: Will + эзэн + be + үйл үг-ing." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "This time next month, I ___ on a beach in Spain.", "options": ["will lie", "will be lying", "will have lain", "am lying"], "answer": 1, "explanation": "An action in progress at a specific future time (this time next month) → future continuous." },
+        { "type": "mcq", "prompt": "By the end of this course, we ___ more than two thousand new words.", "options": ["will learn", "will be learning", "will have learned", "are learning"], "answer": 2, "explanation": "By + a future point + a completed result → future perfect." },
+        {
+          "type": "mcq",
+          "prompt": "Which question is the most polite way to ask about someone's plans?",
+          "options": [
+            "Do you use the laptop?",
+            "Are you going to use the laptop?",
+            "Will you have used the laptop this evening?",
+            "Will you be using the laptop this evening?"
+          ],
+          "answer": 3,
+          "explanation": "Will you be using…? is a polite, indirect way to find out about someone's plans."
+        },
+        {
+          "type": "mcq",
+          "prompt": "By next September, Ana ___ English for five years.",
+          "options": ["will have been studying", "will be studying", "will study", "has studied"],
+          "answer": 0,
+          "explanation": "How long an activity will have lasted by a future point → future perfect continuous."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "I'll be knowing the exam results on Friday.",
+            "I'll know the exam results on Friday.",
+            "I'll have known the exam results on Friday.",
+            "I'll be known the exam results on Friday."
+          ],
+          "answer": 1,
+          "explanation": "'Know' is a state verb, so we use the future simple: I'll know."
+        }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "Don't phone at seven. I ___ (have) dinner with my parents.", "answers": ["will be having", "'ll be having"], "explanation": "The dinner will be in progress at that time → will be having." },
+        { "type": "gap", "prompt": "By the time the film starts, we ___ (finish) our homework.", "answers": ["will have finished", "'ll have finished"], "explanation": "Finished before a future time → will have finished." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "At ten tomorrow morning I will sit in the exam hall.",
+          "answers": [
+            "At ten tomorrow morning I will be sitting in the exam hall.",
+            "At ten tomorrow morning I'll be sitting in the exam hall."
+          ],
+          "explanation": "In progress at a specific future time → will be sitting."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given. Begin: By…",
+          "sentence": "She will complete her degree before the end of 2028.",
+          "keyword": "have",
+          "answers": [
+            "By the end of 2028 she will have completed her degree.",
+            "By the end of 2028 she'll have completed her degree.",
+            "By the end of 2028, she will have completed her degree.",
+            "By the end of 2028, she'll have completed her degree."
+          ],
+          "explanation": "By + future point + will have + past participle."
+        },
+        { "type": "words", "prompt": "Put the words in order to make a sentence.", "answer": "This time next year I will be studying in London.", "alternatives": ["This time next year I'll be studying in London."], "distractors": ["have", "studied"] }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "future-time-clauses-expressions",
+      "title": "Future time clauses and expressions: by, until, by the time, in … time",
+      "level": "B2",
+      "summary": "After time words such as when, before, after, as soon as, until and by the time, we use a present tense, not 'will', to talk about the future. 'By' means 'not later than'; 'until' means 'up to that time'. 'In two years' time' means two years from now.",
+      "summaryMn": "When, before, after, as soon as, until, by the time гэх мэт цагийн холбоо үгийн дараа ирээдүйг илэрхийлэхдээ 'will' биш, одоо цаг (present simple/perfect) хэрэглэнэ. 'By' = 'тэр цагаас хоцролгүй, тэр цаг гэхэд', 'until' = 'тэр цаг хүртэл (үргэлжлэн)'. 'In two years' time' = 'одооноос хойш хоёр жилийн дараа'. Монголоор 'хэзээ ... ирэхээр' гэсэн хэлбэр ирээдүй, одоог ялгадаггүй тул 'when I will…' гэсэн алдаа элбэг гардаг.",
+      "structure": [
+        "when / before / after / as soon as / once / until / by the time + present simple or present perfect (not will) → I'll call you when I get home. · I'll look for a job as soon as I've finished my exams.",
+        "By the time + present simple, main clause with will have / will be → By the time you read this, I'll have left.",
+        "by + point in time = not later than (a deadline) → The essay must be in by Friday. · I'll have finished by six.",
+        "until / till + point in time = continuing up to then → I'll be working until six. · The library stays open until midnight.",
+        "in + a period + 's time = a period from now → In two years' time I'll have graduated. (Write the apostrophe: years' time, a year's time.)",
+        "within + a period = at any time before the end of that period → I plan to finish the course within a year.",
+        "this time next week / tomorrow / year (+ future continuous) · by then / by that time (+ future perfect)"
+      ],
+      "usage": [
+        {
+          "use": "Time clauses: a present tense after when, before, after, as soon as, until, once and by the time, even though the meaning is future",
+          "example": "I'll send you the link as soon as I find it.",
+          "useMn": "Цагийн нөхцөл өгүүлбэр: утга нь ирээдүй ч гэсэн when, before, as soon as гэх мэтийн дараа present цаг хэрэглэнэ"
+        },
+        { "use": "by: a deadline or the latest time something will be finished", "example": "Please submit the form by 5 p.m. on Friday.", "useMn": "by: эцсийн хугацаа — 'тэр цагаас хоцролгүй, тэр цаг гэхэд'" },
+        { "use": "until: an action or state continues up to a time", "example": "The study room will be open until midnight during exams.", "useMn": "until: үйлдэл, байдал тэр цаг хүртэл үргэлжилнэ" },
+        { "use": "by the time: one future event will already be complete when another happens", "example": "By the time the course ends, I'll have written three essays.", "useMn": "by the time: нэг үйл явдал болохоос өмнө нөгөө нь аль хэдийн дууссан байх" },
+        { "use": "in … time / within: how far in the future something will happen", "example": "In three years' time, I'll be a qualified teacher.", "useMn": "in … time / within: одооноос хойш хэдий хугацааны дараа, эсвэл хэдийн дотор" }
+      ],
+      "examples": [
+        { "en": "I'll start the next course after I've finished this one.", "note": "After 'after': present perfect, not 'I will have finished'." },
+        { "en": "You can use my notes until the exam, but please give them back by Monday.", "note": "until = continuing up to the exam; by = the latest time to return them." },
+        { "en": "In a year's time, we'll all be working in a very different way.", "note": "in a year's time = one year from now; note the apostrophe." },
+        { "en": "By the time I'm forty, I'll have changed career at least twice.", "note": "By the time + present simple, main clause in the future perfect." },
+        { "en": "I'll get in touch with you the moment I hear anything.", "note": "'The moment' also works like a time word: present simple, not will." }
+      ],
+      "contrast": {
+        "with": "by and until",
+        "pairs": [
+          {
+            "a": "I'll be studying until midnight.",
+            "b": "I'll have finished studying by midnight.",
+            "why": "a = the studying continues up to midnight. b = the studying ends at some time before or at midnight.",
+            "whyMn": "a = шөнө дунд хүртэл суралцсаар байна. b = шөнө дундаас өмнө эсвэл тэр үед суралцаж дуусчихсан."
+          },
+          {
+            "a": "I'll finish the course in two weeks.",
+            "b": "I'll finish the course within two weeks.",
+            "why": "'In two weeks' = at the end of two weeks. 'Within two weeks' = at any time before two weeks have passed.",
+            "whyMn": "'In two weeks' = хоёр долоо хоногийн дараа. 'Within two weeks' = хоёр долоо хоногийн дотор хэзээ ч байж болно."
+          },
+          {
+            "a": "I'll call you when I get home.",
+            "b": "I'll call you when I've got home.",
+            "why": "Both are correct. The present perfect makes it clear that the first action will be completely finished before the second one starts.",
+            "whyMn": "Хоёулаа зөв. Present perfect нь эхний үйлдэл бүрэн дууссаны дараа хоёр дахь нь эхэлнэ гэдгийг тодруулна."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "When I will finish my degree, I'll look for a job.",
+          "right": "When I finish my degree, I'll look for a job.",
+          "why": "After when, before, after, as soon as, until and by the time we use a present tense for the future, not 'will'.",
+          "whyMn": "When, before, after, as soon as, until, by the time-ийн дараа ирээдүйг present цагаар илэрхийлнэ, 'will' хэрэглэхгүй. Монголоор 'дуусгахад' гэсэн нэг хэлбэр ирээдүй, одоо хоёрт адил хэрэглэгддэг тул энэ алдаа түгээмэл."
+        },
+        {
+          "wrong": "The library stays open by midnight.",
+          "right": "The library stays open until midnight.",
+          "why": "The library stays open continuously up to midnight, so use until. 'By' is for a deadline.",
+          "whyMn": "Номын сан шөнө дунд хүртэл тасралтгүй нээлттэй байна — иймд until. 'By' нь эцсийн хугацаанд хэрэглэгдэнэ."
+        },
+        { "wrong": "You must hand in the essay until Friday.", "right": "You must hand in the essay by Friday.", "why": "Friday is the deadline (the latest time), so use by, not until.", "whyMn": "Баасан гараг бол эцсийн хугацаа тул by хэрэглэнэ, until биш." },
+        {
+          "wrong": "In two years time I'll have graduated.",
+          "right": "In two years' time I'll have graduated.",
+          "why": "Time expressions like 'two years' time' and 'a year's time' need an apostrophe: two years' time, a year's time.",
+          "whyMn": "'Two years' time', 'a year's time' гэх мэт хэллэгт заавал өмчлөх нь (апостроф) бичигдэнэ."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I'll tell you the answer as soon as I ___ the results.", "options": ["will get", "will have got", "get", "am getting"], "answer": 2, "explanation": "After 'as soon as' we use the present simple for the future." },
+        { "type": "mcq", "prompt": "Please send me your application ___ the end of the month.", "options": ["at", "until", "within", "by"], "answer": 3, "explanation": "A deadline → by." },
+        { "type": "mcq", "prompt": "The exhibition will be on ___ the 30th of June, so you still have time to visit.", "options": ["until", "within", "by", "in"], "answer": 0, "explanation": "The exhibition continues up to the 30th of June → until." },
+        { "type": "mcq", "prompt": "By the time we ___ the cinema, the film will have started.", "options": ["will reach", "reach", "will be reaching", "will have reached"], "answer": 1, "explanation": "After 'by the time' we use the present simple, not 'will'." },
+        { "type": "mcq", "prompt": "Which phrase is correct?", "options": ["In a years time", "In a year time", "In a year's time", "In a years' time"], "answer": 2, "explanation": "One year = a year's time (singular possessive, apostrophe before the s)." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I'll start my own business once I ___ (save) enough money.", "answers": ["have saved", "'ve saved", "save"], "explanation": "After 'once' we use the present perfect (or present simple), not will." },
+        { "type": "gap", "prompt": "You can borrow my laptop ___ Friday, but I need it back on Saturday morning.", "answers": ["until", "till"], "explanation": "Continuing up to Friday → until (or till)." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "By the time I will arrive, the lecture will have started.", "answers": ["By the time I arrive, the lecture will have started."], "explanation": "No 'will' after 'by the time': use the present simple." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The final report has to be ready until the 15th.", "answers": ["The final report has to be ready by the 15th."], "explanation": "A deadline → by." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given. Begin: In…",
+          "sentence": "She will finish her degree two years from now.",
+          "keyword": "time",
+          "answers": [
+            "In two years' time she will finish her degree.",
+            "In two years' time, she will finish her degree.",
+            "In two years' time she'll finish her degree.",
+            "In two years' time, she'll finish her degree."
+          ],
+          "explanation": "in + a period + 's time = a period from now."
+        }
+      ],
+      "prerequisites": ["future-continuous-future-perfect"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "future-weak-forms",
+      "title": "Weak forms: I'll be /aɪl bi/ and I'll have /aɪl əv/",
+      "category": "weak_forms",
+      "explanation": "In natural speech, the small words in future forms are weak. 'Will' is contracted to 'll (/l/): I'll, she'll, we'll. After it, 'be' is weak /bi/ and 'have' is weak /əv/ — it sounds like 'of', so 'she'll have finished' sounds like 'she'll of finished' /ʃiːl əv ˈfɪnɪʃt/. Never write 'will of': the correct spelling is always 'will have'. In 'won't have', 'have' is also /əv/. The stress falls on the main verb (or the time word), not on 'be' or 'have': I'll be STUDying · I'll have FINished. Use the strong forms /biː/ and /hæv/ only for emphasis, or in short answers: Yes, I will have.",
+      "explanationMn": "Жинхэнэ яриан дээр ирээдүй цагийн жижиг үгс сул дуудагдана. 'Will' нь 'll (/l/) болж хураагдана: I'll, she'll, we'll. Түүний дараа 'be' нь сул /bi/, 'have' нь сул /əv/ дуудагдах ба 'of' шиг сонсогддог тул 'she'll have finished' нь 'she'll of finished' /ʃiːl əv ˈfɪnɪʃt/ шиг сонсогдоно. Гэхдээ бичихдээ 'will of' гэж хэзээ ч бичихгүй — үргэлж 'will have'. Өргөлт 'be', 'have' дээр биш, үндсэн үйл үг дээр (STUDying, FINished) унана. Хүчтэй хэлбэр /biː/, /hæv/-ийг зөвхөн онцлох үед хэрэглэнэ.",
+      "items": [
+        { "display": "I'll be studying /aɪl bi ˈstʌdiɪŋ/", "say": "I'll be studying.", "tip": "'Be' is weak and very short: /bi/. Stress STUD-." },
+        { "display": "she'll have finished /ʃiːl əv ˈfɪnɪʃt/", "say": "She'll have finished.", "tip": "'Have' sounds like 'of': /əv/. Stress FIN-." },
+        { "display": "we won't have finished /wi wəʊnt əv ˈfɪnɪʃt/", "say": "We won't have finished.", "tip": "The /t/ in 'won't' is often almost silent before 'have'." },
+        { "display": "they'll have been waiting /ðeɪl əv bɪn ˈweɪtɪŋ/", "say": "They'll have been waiting.", "tip": "'Have been' becomes /əv bɪn/. Only WAIT- is strong." },
+        { "display": "will you be using it? /wɪl ju bi ˈjuːzɪŋ ɪt/", "say": "Will you be using it?", "tip": "'Will you be' is quick and weak. Stress USING." },
+        { "display": "by the time /baɪ ðə ˈtaɪm/ — By the time I get home…", "say": "By the time I get home, they'll have left.", "tip": "'By the' is weak; stress TIME and HOME." }
+      ],
+      "shadowing": [
+        { "text": "This time next year, I'll be studying in Manchester.", "stress": "This TIME next YEAR, I'll be STUDying in MANchester.", "tip": "'I'll be' links into one quick syllable group: /aɪl bi/.", "difficult": ["I'll be studying"] },
+        { "text": "By the end of June, I'll have finished my exams.", "stress": "By the END of JUNE, I'll have FINished my exAMS.", "tip": "'I'll have' sounds like 'I'll of': /aɪl əv/.", "difficult": ["I'll have finished"] },
+        { "text": "By the time you arrive, we'll have been working for hours.", "stress": "By the TIME you arRIVE, we'll have been WORKing for HOURS.", "tip": "'We'll have been' is a very weak string: /wiːl əv bɪn/.", "difficult": ["we'll have been working"] },
+        { "text": "Will you be using the computer room this afternoon?", "stress": "Will you be USing the comPUTer ROOM this afterNOON?", "tip": "Keep 'will you be' light, and let your voice rise a little at the end for a polite question.", "difficult": ["Will you be using"] }
+      ],
+      "spokenForms": [
+        { "written": "I will have finished", "spoken": "/aɪl əv ˈfɪnɪʃt/ (I'll of finished)", "note": "This is how it sounds, but you must write 'I will have finished' or 'I'll have finished'. 'Will of' is a spelling mistake." },
+        { "written": "will you be", "spoken": "/wɪl ju bi/ (wilyoo-bee, very quick)", "note": "In fast speech, 'will you' can sound like /wɪljə/. You need to recognise it; you don't need to copy the speed." },
+        { "written": "we won't have", "spoken": "/wi wəʊnt əv/ (we wonto-v)", "note": "'Won't' keeps its strong vowel /əʊ/; only 'have' becomes weak." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-02-l1",
+      "title": "Learning for life",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 words and collocations to talk about education systems and lifelong learning",
+        "Understand the main idea, details and the writer's attitude in an opinion article about changing education",
+        "Discuss what a good education system should teach"
+      ],
+      "warmup": {
+        "intro": "Think about your own school years. What did you learn that you still use today, and what did you learn only for the exam and then forget? Is that the fault of the student or the system?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'Learning for Life: Is It Time to Rethink School?' What do you think the writer will argue?",
+            "options": [
+              "That education systems are perfect as they are",
+              "That children should leave school at fifteen",
+              "That universities are no longer needed",
+              "That schools should prepare people for a lifetime of learning, not only a first job"
+            ],
+            "answer": 3,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "'Learning for Life' and 'rethink school' suggest that the writer wants education to change and to continue through life."
+          },
+          { "type": "mcq", "prompt": "Which adjective means 'continuing for the whole of a person's life'?", "options": ["lifelong", "compulsory", "temporary", "optional"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "curriculum",
+          "pos": "noun",
+          "ipa": "/kəˈrɪkjələm/",
+          "definition": "all the subjects and topics that students study in a school or on a course",
+          "mn": "сургалтын хөтөлбөр (заах хичээл, сэдвийн бүхэл бүтэн жагсаалт)",
+          "examples": ["The national curriculum includes maths, science and a foreign language.", "Many teachers want more time for practical skills in the curriculum."],
+          "collocations": ["the national curriculum", "a broad curriculum", "the school curriculum", "on the curriculum"],
+          "synonyms": ["syllabus"],
+          "antonyms": [],
+          "mistake": "Don't confuse 'curriculum' (everything that is taught) with 'syllabus' (the list of topics for one course) or 'timetable' (when the lessons happen). The plural is 'curricula' (formal) or 'curriculums'.",
+          "note": "Not the same as 'curriculum vitae' (CV), which is a document about your career.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "vocational",
+          "pos": "adjective",
+          "ipa": "/vəʊˈkeɪʃənl/",
+          "definition": "teaching or training you for a particular job or trade",
+          "mn": "мэргэжлийн, ажил хөдөлмөрт бэлтгэх (сургалт, боловсрол)",
+          "examples": ["She chose a vocational course in hairdressing instead of going to university.", "Vocational training is often more useful than a general degree for some careers."],
+          "collocations": ["vocational training", "a vocational course", "vocational education", "a vocational qualification"],
+          "synonyms": ["job-related"],
+          "antonyms": ["academic"],
+          "mistake": "Don't confuse 'vocational' /vəʊˈkeɪʃənl/ with 'vacation' /vəˈkeɪʃn/ (an American word for holiday).",
+          "note": "Vocational courses teach practical skills for a specific job (electrician, chef, nurse); academic courses teach theory and ideas.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "apprenticeship",
+          "pos": "noun",
+          "ipa": "/əˈprentɪsʃɪp/",
+          "definition": "a system in which a young person learns a skilled job by working for an employer while also studying",
+          "mn": "шавь сургалт, ажил хийж мэргэжил эзэмшүүлэх дадлагын тогтолцоо",
+          "examples": ["After school, Tom started a four-year apprenticeship as an electrician.", "An apprenticeship lets you earn money while you learn a trade."],
+          "collocations": ["do an apprenticeship", "complete an apprenticeship", "an apprenticeship scheme", "an apprenticeship in plumbing"],
+          "synonyms": ["trainee scheme"],
+          "antonyms": [],
+          "mistake": "We 'do', 'start' or 'complete' an apprenticeship, not 'make' one. The person is an 'apprentice': 'He is an apprentice chef.'",
+          "note": "Apprenticeships are common in Britain and Germany. The ending is -ship, pronounced /ʃɪp/.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "literacy",
+          "pos": "noun",
+          "ipa": "/ˈlɪtərəsi/",
+          "definition": "the ability to read and write",
+          "mn": "бичиг үсэгт тайлагдсан байдал, унших бичих чадвар",
+          "examples": ["Adult literacy classes help people who never learned to read properly.", "Digital literacy is now as important as basic literacy."],
+          "collocations": ["basic literacy", "the literacy rate", "adult literacy", "digital literacy"],
+          "synonyms": [],
+          "antonyms": ["illiteracy"],
+          "mistake": "Don't confuse 'literacy' (reading and writing skills) with 'literature' (novels, poems and other books).",
+          "note": "'Literacy' can be added to other words to mean 'knowing how to use something': financial literacy, digital literacy.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "rote learning",
+          "pos": "noun phrase",
+          "ipa": "/ˌrəʊt ˈlɜːnɪŋ/",
+          "definition": "learning something by repeating it many times until you remember it, without thinking much about its meaning",
+          "mn": "цээжлэн суралцах, цээжээр заалгах арга",
+          "examples": ["Many students complain that history lessons are just rote learning of dates.", "She learned the multiplication tables by rote when she was seven."],
+          "collocations": ["learn something by rote", "rely on rote learning", "memorise by rote", "rote learning of facts"],
+          "synonyms": ["memorising"],
+          "antonyms": ["learning by understanding"],
+          "mistake": "The idiom is 'learn BY rote'. Don't use 'rote' alone as a noun: not 'a rote', 'the rote' or 'learn with rote'.",
+          "note": "Usually critical. 'Learn something by heart' is similar, but it can sound positive (learning a poem by heart).",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "reform",
+          "pos": "noun / verb",
+          "ipa": "/rɪˈfɔːm/",
+          "definition": "a change to a system, law or organisation in order to improve it; to change something in this way",
+          "mn": "шинэчлэл; шинэчлэх (тогтолцоо, хууль)",
+          "examples": ["The government has promised a major reform of the exam system.", "The new minister wants to reform the way teachers are trained."],
+          "collocations": ["education reform", "introduce reforms", "carry out a reform", "reform the system"],
+          "synonyms": ["overhaul"],
+          "antonyms": [],
+          "mistake": "We 'introduce' or 'carry out' a reform, not 'make' one. The stress is on the second syllable: reFORM. Don't use 'reform' for repairing buildings — that is 'renovate'.",
+          "note": "Often used about education, health, tax and legal systems. It is a formal, news-style word.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "inequality",
+          "pos": "noun",
+          "ipa": "/ˌɪnɪˈkwɒləti/",
+          "definition": "an unfair situation in which some people have more opportunities, money or power than others",
+          "mn": "тэгш бус байдал",
+          "examples": ["Inequality in education begins when poorer children have fewer books at home.", "The report shows a growing inequality between rich and poor areas."],
+          "collocations": ["social inequality", "tackle inequality", "inequality between X and Y", "inequality in education"],
+          "synonyms": ["unfairness"],
+          "antonyms": ["equality"],
+          "mistake": "The opposite of 'equality' is 'inequality', not 'unequality'. We say 'inequality BETWEEN groups' or 'inequality IN education'.",
+          "note": "Mostly uncountable: 'Inequality is increasing.' You can also say 'inequalities' (plural) for different kinds: 'inequalities in health and pay'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "institution",
+          "pos": "noun",
+          "ipa": "/ˌɪnstɪˈtjuːʃn/",
+          "definition": "a large, important organisation such as a university, a bank, a hospital or a government body",
+          "mn": "байгууллага, том хэмжээний албан ёсны байгууллага (их сургууль, банк, эмнэлэг гэх мэт)",
+          "examples": ["The University of Edinburgh is one of Scotland's oldest educational institutions.", "Banks and other financial institutions must follow strict rules."],
+          "collocations": ["an educational institution", "a financial institution", "a public institution", "a respected institution"],
+          "synonyms": ["organisation"],
+          "antonyms": [],
+          "mistake": "In Mongolian, 'институт' is a type of college. In English, 'institution' means any large organisation, and 'institute' is part of a name or a specialist college (a research institute).",
+          "note": "'Educational institution' is a neutral way to refer to schools, colleges and universities together.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "retrain",
+          "pos": "verb",
+          "ipa": "/ˌriːˈtreɪn/",
+          "definition": "to learn new skills so that you can do a different job",
+          "mn": "дахин сурч өөр мэргэжил эзэмших, мэргэжлээ солих",
+          "examples": ["After the factory closed, many workers retrained as electricians.", "She decided to retrain as a teacher in her forties."],
+          "collocations": ["retrain as a nurse", "retrain for a new career", "be forced to retrain", "retrain staff"],
+          "synonyms": ["reskill"],
+          "antonyms": [],
+          "mistake": "We 'retrain AS a nurse' or 'retrain FOR a new job', not 'retrain to be nurse' or 'retrain nurse'. A company can also retrain its staff: 'They retrained their staff.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "distance learning",
+          "pos": "noun phrase",
+          "ipa": "/ˈdɪstəns ˌlɜːnɪŋ/",
+          "definition": "a way of studying in which you learn at home or online instead of going to classes",
+          "mn": "зайн сургалт, зайнаас суралцах",
+          "examples": ["Distance learning allowed her to finish a degree while working full time.", "He enrolled on a distance-learning course in accountancy."],
+          "collocations": ["study by distance learning", "a distance-learning course", "distance learning programme", "a distance-learning degree"],
+          "synonyms": ["online learning", "remote learning"],
+          "antonyms": [],
+          "mistake": "Before a noun, write a hyphen: 'a distance-learning course'. As a noun phrase it is uncountable: 'Distance learning is popular', not 'a distance learning'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "lifelong",
+          "pos": "adjective",
+          "ipa": "/ˈlaɪflɒŋ/",
+          "definition": "continuing for the whole of a person's life",
+          "mn": "насан туршийн, амьдралын турш үргэлжлэх",
+          "examples": ["He has a lifelong passion for history.", "Lifelong learning means that you keep studying after you leave school."],
+          "collocations": ["lifelong learning", "a lifelong friend", "a lifelong ambition", "a lifelong habit"],
+          "synonyms": ["permanent"],
+          "antonyms": [],
+          "mistake": "'Lifelong' is only an adjective and is written as one word. Not 'life long' or 'I will study lifelong'. Use 'all my life' or 'throughout my life' instead.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "academic",
+          "pos": "adjective / noun",
+          "ipa": "/ˌækəˈdemɪk/",
+          "definition": "connected with education, especially at college or university, and with ideas and theory rather than practical skills",
+          "mn": "эрдэм шинжилгээний, онолын (практик биш); их сургуулийн багш, судлаач",
+          "examples": ["Maths and history are academic subjects, while carpentry is a practical one.", "She is an academic at the University of Leeds, and she also writes books."],
+          "collocations": ["academic subjects", "the academic year", "academic achievement", "an academic career"],
+          "synonyms": ["scholarly"],
+          "antonyms": ["vocational", "practical"],
+          "mistake": "The stress is on the third syllable: acaDEMic. As a noun, 'an academic' is a university teacher or researcher, not a member of an 'academy'.",
+          "note": "In British English, 'the academic year' is the school or university year (September to June).",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-learning-for-life",
+        "title": "Learning for Life: Is It Time to Rethink School?",
+        "genre": "opinion",
+        "text": [
+          "When my grandfather left school at fifteen, he knew exactly what his future would look like: one job, one employer and a pension at sixty-five. Today, a teenager can expect to change career several times, and some of the jobs that today's children will do may not even exist yet. Yet in most countries the education system looks surprisingly similar to the one my grandfather knew. Is it time for a rethink?",
+          "The first problem is the curriculum. In many schools, pupils spend years memorising facts and dates through rote learning, then forget most of it soon after the exam. Critics say that this rewards a good memory rather than real understanding, and that students should learn how to think, solve problems and work in teams. Defenders reply that a strong foundation of basic knowledge and literacy, the ability to read and write well, must come first, because creativity cannot grow from nothing. Both sides have a point, and the best schools try to combine the two.",
+          "A second debate concerns academic and vocational routes. In some countries a university degree is seen as the only respectable path, and practical training is treated as second best. Germany offers a different model. Many young people there combine classroom study with paid work in a company, an arrangement known as an apprenticeship. They earn a recognised qualification and useful experience, and employers get workers who are trained for their real needs. Not every country can copy this system, but it shows that vocational education does not have to be inferior.",
+          "The third problem, and perhaps the most serious, is inequality. Children from wealthier families usually go to better-equipped schools and can pay for private tutors, while others begin to fall behind before they are ten. Governments have introduced many reforms, from smaller classes to free school meals, but progress is slow and the results are mixed. Education is supposed to give everyone a fair start; too often it simply confirms the advantages that children already have.",
+          "The most radical change, however, may be about time. If careers are longer and jobs change faster, learning cannot stop at eighteen or twenty-two. Colleges and other institutions are beginning to offer evening classes, online degrees and distance learning for people who are already in work. Carlos, a 48-year-old factory supervisor, has just started to retrain as a nurse, studying at weekends while he keeps his job. A generation ago, a story like his would have been unusual. Lifelong learning used to be a luxury; it is quickly becoming a necessity.",
+          "None of this means that schools should be abandoned. It means that they should prepare people not only for a first job, but for a lifetime of learning. In the end, the real aim of education is not to finish learning, but to learn how to keep going."
+        ],
+        "glossary": [
+          { "term": "pension", "meaning": "money that you receive regularly after you stop working because of your age", "mn": "тэтгэвэр" },
+          { "term": "respectable", "meaning": "considered socially acceptable and good", "mn": "нэр хүндтэй, хүндэтгэлтэй" },
+          { "term": "inferior", "meaning": "not as good as something else", "mn": "доогуур, муу чанартай, хоёрдахь зэргийн" },
+          { "term": "private tutor", "meaning": "a teacher who gives lessons to one student or a small group, usually for payment", "mn": "хувийн багш" },
+          { "term": "radical", "meaning": "very big and important; completely different from the usual way", "mn": "эрс, үндсээрээ өөрчлөх" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main point of the article?",
+            "options": [
+              "Apprenticeships are better than university degrees",
+              "Education systems should change so that they prepare people for learning throughout life",
+              "Rote learning is the best way to prepare for exams",
+              "Governments have already solved the problem of inequality in schools"
+            ],
+            "answer": 1,
+            "explanation": "The writer discusses several problems and concludes that education should prepare people for 'a lifetime of learning'."
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the writer mention his grandfather in paragraph 1?",
+            "options": [
+              "To say that his grandfather regretted leaving school",
+              "To prove that older people were better educated",
+              "To show how much working life has changed while schools have stayed similar",
+              "To explain why pensions are important"
+            ],
+            "answer": 2,
+            "explanation": "His grandfather had one job for life, whereas today people change career; but 'the education system looks surprisingly similar'."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Critics of rote learning say that it rewards a good memory more than real understanding.", "answer": "true", "explanation": "Paragraph 2: 'this rewards a good memory rather than real understanding'." },
+          { "type": "tfng", "tag": "detail", "prompt": "In the German system described in the article, young people study only in classrooms.", "answer": "false", "explanation": "Paragraph 3: they 'combine classroom study with paid work in a company'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Carlos has already passed his first nursing exams.", "answer": "not_given", "explanation": "The article says only that Carlos has just started to retrain; it says nothing about exams." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'inferior' means…", "options": ["popular with employers", "more expensive than something else", "very old", "less good than something else"], "answer": 3 },
+          { "type": "short", "tag": "detail", "prompt": "What job is Carlos training to do? (one or two words)", "answers": ["nurse", "a nurse", "nursing"], "explanation": "Paragraph 5: Carlos 'has just started to retrain as a nurse'." },
+          {
+            "type": "match",
+            "tag": "summary",
+            "prompt": "Match each paragraph with the best heading.",
+            "pairs": [
+              ["Paragraph 2", "Learning facts or learning to think?"],
+              ["Paragraph 3", "Practical training as an equal path"],
+              ["Paragraph 4", "An unfair start for some children"],
+              ["Paragraph 5", "Education that never stops"]
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the existing education system?",
+            "options": [
+              "Concerned, but not against schools: he believes that they should change",
+              "Angry: he wants all schools to close",
+              "Satisfied: he thinks that the system works well",
+              "Uninterested: he is only describing it"
+            ],
+            "answer": 0,
+            "explanation": "He lists problems but says 'None of this means that schools should be abandoned'."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the box.",
+            "text": "Critics say that {1} learning rewards memory, not understanding. In Germany, many young people take part in an {2}, combining study with paid work. Children from richer families can pay for private tutors, so {3} between pupils grows. Because jobs change quickly, more adults now {4} to start new careers.",
+            "bank": ["rote", "apprenticeship", "inequality", "retrain", "curriculum", "literacy"],
+            "answers": ["rote", "apprenticeship", "inequality", "retrain"]
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A vocational course prepares you for…", "options": ["a research degree at university", "a particular job or trade", "a year of travel abroad", "a school entrance exam"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Many teachers dislike ___ learning, because students forget the facts soon after the exam.", "answers": ["rote"], "options": ["distance", "vocational", "lifelong", "rote"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match the words to make collocations.",
+          "pairs": [
+            ["the national", "curriculum"],
+            ["complete an", "apprenticeship"],
+            ["tackle", "inequality"],
+            ["retrain", "as a nurse"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Universities, schools and hospitals are all important public ___. (The word begins with i and is plural.)", "answers": ["institutions"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "After the shipyard closed, Mia ___ as a software developer.", "options": ["adapted", "reformed", "resisted", "retrained"], "answer": 3, "explanation": "retrain as = learn new skills for a different job." },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If there is inequality in education, it means that…",
+          "options": [
+            "not all children have the same opportunities",
+            "all students use the same books",
+            "teachers are paid too little",
+            "the exams are too difficult"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2-02-l2",
+      "title": "Where will you be in five years?",
+      "focus": "grammar",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Use the future continuous, the future perfect and the future perfect continuous to talk about the future",
+        "Choose between will do, will be doing and will have done",
+        "Use 9 words and phrases for skills and expertise: acquire, proficient, hands-on, master",
+        "Describe where you will be, and what you will have achieved, in five years' time"
+      ],
+      "warmup": {
+        "intro": "Quick check: which future form says that something will be happening at a particular time, and which says that it will already be finished? Trust your first feeling.",
+        "questions": [
+          { "type": "mcq", "prompt": "Don't call me at eight. I ___ my sister's wedding photos.", "options": ["will edit", "will be editing", "will have edited", "edit"], "answer": 1, "skill": "grammar", "explanation": "The editing will be in progress at eight → future continuous." },
+          { "type": "mcq", "prompt": "If you are 'proficient' in a language, you…", "options": ["are teaching it", "are learning it for the first time", "can use it well", "have forgotten it"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "acquire",
+          "pos": "verb",
+          "ipa": "/əˈkwaɪə(r)/",
+          "definition": "to gain a skill, a piece of knowledge or an ability by learning or experience",
+          "mn": "(чадвар, мэдлэг) эзэмших, олж авах",
+          "examples": ["Children acquire language remarkably quickly.", "She acquired most of her programming skills by working on small projects."],
+          "collocations": ["acquire a skill", "acquire knowledge", "acquire experience", "acquire a taste for something"],
+          "synonyms": ["gain", "pick up"],
+          "antonyms": ["lose"],
+          "mistake": "Don't confuse 'acquire' (to gain) with 'require' (to need). 'You need to acquire new skills' is not the same as 'You are required to acquire new skills'.",
+          "note": "A little formal. In conversation we usually say 'learn' or 'get' ('I got some experience').",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "proficient",
+          "pos": "adjective",
+          "ipa": "/prəˈfɪʃnt/",
+          "definition": "able to do something well because of training and practice",
+          "mn": "чадамгай, сайн эзэмшсэн, дадлагатай",
+          "examples": ["She is proficient in three languages.", "You need to be proficient at using spreadsheets for this job."],
+          "collocations": ["proficient in a language", "proficient at doing something", "highly proficient", "become proficient"],
+          "synonyms": ["skilled", "competent"],
+          "antonyms": ["incompetent"],
+          "mistake": "The prepositions are 'proficient IN a subject or language' and 'proficient AT doing something', not 'proficient of' or 'proficient with English'.",
+          "note": "More formal than 'good at'. Noun: proficiency, as in 'a proficiency test'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "expertise",
+          "pos": "noun",
+          "ipa": "/ˌekspɜːˈtiːz/",
+          "definition": "a high level of skill or knowledge in a particular subject, gained from training or experience",
+          "mn": "мэргэшсэн мэдлэг, ур чадвар, чадамж",
+          "examples": ["The company is looking for someone with expertise in data analysis.", "We don't have the expertise to repair this machine ourselves."],
+          "collocations": ["expertise in something", "technical expertise", "a high level of expertise", "share your expertise"],
+          "synonyms": ["know-how", "specialist knowledge"],
+          "antonyms": [],
+          "mistake": "'Expertise' is uncountable: not 'an expertise' or 'expertises'. The person is an 'expert'. It ends in /z/, not /s/: /ˌekspɜːˈtiːz/.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "soft skills",
+          "pos": "noun phrase",
+          "ipa": "/ˌsɒft ˈskɪlz/",
+          "definition": "personal qualities that help you work well with other people, such as communication, teamwork and time management",
+          "mn": "зөөлөн ур чадвар (харилцаа, багаар ажиллах, цаг төлөвлөх гэх мэт хүнтэй ажиллахад хэрэгтэй чанарууд)",
+          "examples": ["Employers say that they struggle to find graduates with good soft skills.", "Communication and teamwork are soft skills that you can practise every day."],
+          "collocations": ["develop soft skills", "good soft skills", "soft skills and technical skills", "strong soft skills"],
+          "synonyms": ["people skills"],
+          "antonyms": ["hard skills", "technical skills"],
+          "mistake": "Don't mix it up with 'software skills' (computer programs). Soft skills are about people and behaviour, not about technology.",
+          "note": "Hard skills are measurable, technical abilities (coding, accounting, driving). Employers often ask for both.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "hands-on",
+          "pos": "adjective",
+          "ipa": "/ˌhændz ˈɒn/",
+          "definition": "involving real, practical experience rather than only reading or listening",
+          "mn": "практик, биечлэн хийж сурдаг (онолын биш)",
+          "examples": ["The course includes hands-on training with real machines.", "The best way to learn cooking is hands-on: you have to actually cook."],
+          "collocations": ["hands-on experience", "hands-on training", "a hands-on approach", "hands-on learning"],
+          "synonyms": ["practical"],
+          "antonyms": ["theoretical"],
+          "mistake": "Always write 'hands' with an s, with a hyphen before a noun: 'hands-on experience', not 'hand-on' or 'hands on experience'.",
+          "note": "It can also describe a manager who gets personally involved in the work: 'a hands-on boss'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "self-taught",
+          "pos": "adjective",
+          "ipa": "/ˌself ˈtɔːt/",
+          "definition": "having learned a skill by yourself, without a teacher or formal lessons",
+          "mn": "өөрөө сурсан, багшгүйгээр өөрийн хүчээр эзэмшсэн",
+          "examples": ["He is a self-taught pianist who never had a single lesson.", "Many successful programmers are completely self-taught."],
+          "collocations": ["a self-taught musician", "a self-taught artist", "be self-taught", "self-taught skills"],
+          "synonyms": [],
+          "antonyms": ["formally trained"],
+          "mistake": "The past participle of 'teach' is irregular: taught. Not 'self-teached' or 'self-learned'. The verb form is 'He taught himself to play the guitar.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "versatile",
+          "pos": "adjective",
+          "ipa": "/ˈvɜːsətaɪl/",
+          "definition": "able to do many different things, or having many different uses",
+          "mn": "олон талын, олон чиглэлээр чадвартай; олон хэрэглээтэй",
+          "examples": ["A degree in languages makes you a versatile candidate for many different jobs.", "She is a versatile musician who plays five instruments."],
+          "collocations": ["a versatile player", "a versatile employee", "highly versatile", "versatile skills"],
+          "synonyms": ["flexible", "adaptable"],
+          "antonyms": ["limited"],
+          "mistake": "'Versatile' is always positive: it doesn't mean 'changeable' or 'unreliable'. In British English, the ending is /-taɪl/ (rhymes with 'while').",
+          "note": "Noun: versatility. Often used in job adverts and CVs.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "master",
+          "pos": "verb",
+          "ipa": "/ˈmɑːstə(r)/",
+          "definition": "to learn something so well that you can do it very well and understand it completely",
+          "mn": "бүрэн эзэмших, төгс сурах",
+          "examples": ["It takes years to master a musical instrument.", "She has finally mastered the use of the present perfect."],
+          "collocations": ["master a skill", "master a language", "master the basics", "hard to master"],
+          "synonyms": ["become an expert in"],
+          "antonyms": [],
+          "mistake": "'Master' is a strong word, stronger than 'learn'. Don't say 'I mastered some English words'; say 'I learned some English words'. It takes a direct object: 'master a skill', not 'master in a skill'.",
+          "note": "Don't confuse it with 'a master's degree' (a postgraduate qualification), which is a noun.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "critical thinking",
+          "pos": "noun phrase",
+          "ipa": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
+          "definition": "the ability to think about information carefully and to form your own reasoned opinion",
+          "mn": "шүүмжлэлт сэтгэлгээ (мэдээллийг сайтар задлан шинжилж, өөрийн үндэслэлтэй дүгнэлт гаргах чадвар)",
+          "examples": ["Good schools teach critical thinking, not just facts.", "Critical thinking helps you to notice when an article is misleading."],
+          "collocations": ["develop critical thinking", "critical-thinking skills", "teach critical thinking", "use critical thinking"],
+          "synonyms": ["analytical thinking"],
+          "antonyms": [],
+          "mistake": "Here 'critical' doesn't mean negative. Critical thinking is careful analysis of an argument, not criticising people. Don't say 'critic thinking'.",
+          "note": "It is uncountable. You can say 'critical-thinking skills' (hyphenated before a noun).",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "future-continuous-future-perfect",
+      "speaking": {
+        "id": "s-five-years",
+        "type": "describe",
+        "prompt": "Describe where you will be in five years' time. What will you be doing at that time (your work or studies, your home, your daily routine)? What will you have achieved by then? How long will you have been doing something important?",
+        "promptMn": "Таван жилийн дараа та хаана байхаа ярина уу. Тэр үед та юу хийж байх вэ (ажил, суралцах, амьдрах газар, өдөр тутмын дэглэм)? Тэр үед юунд хүрсэн байх вэ? Ямар нэг чухал зүйлийг хэдэн жил хийсэн байх вэ?",
+        "points": [
+          "Where you will be living and what you will be doing in five years (future continuous)",
+          "What you will have achieved by then (future perfect)",
+          "How long you will have been doing something important (future perfect continuous)",
+          "One skill that you will have acquired or mastered",
+          "How you plan to get there"
+        ],
+        "phrases": [
+          "This time in five years, I'll be…",
+          "By then, I'll have…",
+          "By 2031, I'll have been … for … years.",
+          "If everything goes to plan, …",
+          "I hope I'll have managed to…",
+          "I probably won't have… yet."
+        ],
+        "targetWords": ["acquire", "proficient", "expertise", "hands-on", "master"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "This time in five years, I hope I'll be living in Berlin and working as a software engineer. I'll probably be sitting in a modern office on Monday mornings, talking to my team about our latest project. By then, I'll have finished my master's degree. I'm starting it next autumn, so I'll have been studying part-time for three years by the time I graduate. I'll also have acquired a lot of hands-on experience, because I plan to do an internship every summer. Another goal is languages. By 2031, I hope I'll have become proficient in German, although I probably won't have mastered it yet, because it takes years. I'll have saved enough money to buy a small flat, and I'll still be going to the same climbing club, I hope! If everything goes to plan, it will be a busy but exciting time."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "This time tomorrow, we ___ in the departure lounge, waiting for our flight.",
+          "options": ["will have sat", "sit", "will sit", "will be sitting"],
+          "answer": 3,
+          "explanation": "In progress at a specific future time (this time tomorrow) → future continuous."
+        },
+        { "type": "mcq", "skill": "grammar", "prompt": "By the end of the term, she ___ all of the set books.", "options": ["will have read", "will be reading", "reads", "will read"], "answer": 0, "explanation": "By + a future point + a completed action → future perfect." },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "By next June, I ___ (work) at this school for ten years.",
+          "answers": ["will have been working", "'ll have been working"],
+          "explanation": "How long an activity will have lasted by a future point → future perfect continuous."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "I will having a lesson at six, so I can't meet you.",
+          "answers": ["I will be having a lesson at six, so I can't meet you.", "I'll be having a lesson at six, so I can't meet you."],
+          "explanation": "will + be + verb-ing."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part with the mistake.",
+          "segments": ["By the time you read this email,", "I will already", "have leave", "the country."],
+          "wrongIndex": 2,
+          "correction": "have left",
+          "explanation": "After 'will have' we use the past participle: will already have left."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence describes a hands-on course?",
+          "options": [
+            "Students read about engines in a textbook and take a written exam.",
+            "Students repair real engines in a workshop.",
+            "Students listen to lectures about the history of engines.",
+            "Students write essays about the future of engines."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-02-l3",
+      "title": "How adults really learn",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural radio interview about how adults learn new skills and understand the details",
+        "Use 9 learning phrasal verbs: pick up, take in, go over, read up on, figure out and more",
+        "Pronounce the weak forms of 'will be' and 'will have' in connected speech",
+        "Compare two education systems and say which one prepares people better for lifelong learning"
+      ],
+      "warmup": {
+        "intro": "Think about the last new skill you learned: a language, a piece of software, a sport. Did you learn it in a class, from videos, or by trying things yourself? What was the hardest moment?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "The interview in this lesson is called 'You're never too old'. What do you think the guest will say about adults learning new skills?",
+            "options": [
+              "Adults learn faster than children in every way",
+              "Adults should only learn skills that are easy",
+              "Adults can learn new skills well if they use the right methods",
+              "Adults should leave learning to the young"
+            ],
+            "answer": 2,
+            "skill": "listening",
+            "tag": "prediction",
+            "explanation": "'You're never too old' suggests a positive message about adult learning."
+          },
+          { "type": "mcq", "prompt": "If you 'pick up' a language, you…", "options": ["forget it quickly", "study it for an exam", "teach it to other people", "learn it informally, without formal lessons"], "answer": 3, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "pick up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌpɪk ˈʌp/",
+          "definition": "to learn a skill or a language informally, by doing it or being around it, not by formal lessons",
+          "mn": "(албан ёсны хичээлгүйгээр) аяндаа сурч авах",
+          "examples": ["She picked up Spanish while she was working in Madrid.", "I picked up a few useful phrases from my colleagues."],
+          "collocations": ["pick up a language", "pick up a skill", "pick up a few words", "pick something up quickly"],
+          "synonyms": ["learn informally"],
+          "antonyms": [],
+          "mistake": "With a pronoun, the pronoun goes in the middle: 'I picked it up', not 'I picked up it'.",
+          "note": "'Pick up' has several meanings (lift, collect, learn). In this meaning it suggests an easy, informal kind of learning.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "take in",
+          "pos": "phrasal verb",
+          "ipa": "/ˌteɪk ˈɪn/",
+          "definition": "to understand and remember new information",
+          "mn": "(мэдээллийг) ойлгон шингээх, хүлээн авах",
+          "examples": ["I was so tired that I couldn't take in anything the lecturer said.", "It takes time to take in so much new information."],
+          "collocations": ["take in information", "take it all in", "hard to take in", "take in what someone says"],
+          "synonyms": ["absorb"],
+          "antonyms": [],
+          "mistake": "It is separable: 'I couldn't take it in', not 'I couldn't take in it'. It is often used in the negative or with 'hard to'.",
+          "note": "'Take in' also means 'to deceive' (He was taken in by the advert) and 'to give someone a place to stay', so check the context.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "go over",
+          "pos": "phrasal verb",
+          "ipa": "/ˌɡəʊ ˈəʊvə(r)/",
+          "definition": "to look at or think about something again, carefully, in order to learn it or to check it",
+          "mn": "дахин давтаж үзэх, нягтлан хянах",
+          "examples": ["Let's go over the main points again before the test.", "I went over my notes on the train this morning."],
+          "collocations": ["go over your notes", "go over the details", "go over a text", "go over it again"],
+          "synonyms": ["review", "revise"],
+          "antonyms": [],
+          "mistake": "Say 'go OVER the notes', not 'go over to the notes'. With a pronoun, it goes after the particle: 'go over them'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "read up on",
+          "pos": "phrasal verb",
+          "ipa": "/ˌriːd ˈʌp ɒn/",
+          "definition": "to read a lot about a subject in order to learn about it",
+          "mn": "(тодорхой сэдвийн талаар) ихээр уншиж судлах, нарийвчлан уншиж танилцах",
+          "examples": ["Before the interview, I read up on the company's history.", "You should read up on the rules before you sign anything."],
+          "collocations": ["read up on a subject", "read up on the topic", "need to read up on", "read up on the latest research"],
+          "synonyms": ["research", "study"],
+          "antonyms": [],
+          "mistake": "The subject comes after 'on': 'read up on climate change', not 'read up climate change'.",
+          "note": "Informal and friendly. It suggests reading extra material by yourself, not a formal course.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "figure out",
+          "pos": "phrasal verb",
+          "ipa": "/ˌfɪɡər ˈaʊt/",
+          "definition": "to find the answer to a problem or to understand something by thinking about it",
+          "mn": "бодож олох, ухаарах, тайлах",
+          "examples": ["It took me an hour to figure out how the new software works.", "I can't figure out why my code isn't working."],
+          "collocations": ["figure out a problem", "figure out how to do something", "figure out what to do", "figure it out"],
+          "synonyms": ["work out", "solve"],
+          "antonyms": [],
+          "mistake": "With a pronoun: 'figure it out', not 'figure out it'. After 'figure out', use a question word: 'figure out how / why / what'.",
+          "note": "Informal; very common in speech. It is more American than 'work out', but you will hear both in Britain.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "sink in",
+          "pos": "phrasal verb",
+          "ipa": "/ˌsɪŋk ˈɪn/",
+          "definition": "(of information or news) to be fully understood or accepted after some time",
+          "mn": "(мэдээлэл, мэдээ) бүрэн ойлгогдох, сэтгэлд шингэх",
+          "examples": ["The news took a few minutes to sink in.", "Give the new vocabulary time to sink in before you test yourself."],
+          "collocations": ["let something sink in", "take time to sink in", "begin to sink in", "it hasn't sunk in yet"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It has no object and is never passive: 'It hasn't sunk in', not 'It hasn't been sunk in'. The forms are sink – sank – sunk.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "get the hang of",
+          "pos": "phrase",
+          "ipa": "/ˌɡet ðə ˈhæŋ əv/",
+          "definition": "to learn how to do something, especially something that is a little difficult at first",
+          "mn": "аргыг нь олох, сурч дадах",
+          "examples": ["I couldn't use the new software at first, but I've got the hang of it now.", "It took her a few weeks to get the hang of driving on the left."],
+          "collocations": ["get the hang of it", "get the hang of doing something", "soon get the hang of", "start to get the hang of"],
+          "synonyms": ["get used to", "master"],
+          "antonyms": [],
+          "mistake": "It is 'hang', not 'hung': 'get the hang OF something'. After 'of', use a noun or verb-ing: 'get the hang of cooking'.",
+          "note": "Informal and spoken. In writing, use 'learn how to' or 'become familiar with'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "pass on",
+          "pos": "phrasal verb",
+          "ipa": "/ˌpɑːs ˈɒn/",
+          "definition": "to give information, knowledge or an object to another person",
+          "mn": "(мэдлэг, мэдээллийг) бусдад дамжуулах, өвлүүлэх",
+          "examples": ["Good teachers pass on their enthusiasm as well as their knowledge.", "Could you pass on the message to Dr Reed?"],
+          "collocations": ["pass on knowledge", "pass on a message", "pass on a skill", "pass on your experience"],
+          "synonyms": ["hand down", "share"],
+          "antonyms": [],
+          "mistake": "Don't confuse 'pass on' (to give to someone else) with 'pass' an exam (to succeed). With a pronoun: 'pass it on'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "look into",
+          "pos": "phrasal verb",
+          "ipa": "/ˈlʊk ˌɪntu/",
+          "definition": "to find out more about something, especially in order to make a decision",
+          "mn": "(талаар) судалж үзэх, лавлан тодруулах, сайтар шалгах",
+          "examples": ["I am looking into evening courses in graphic design.", "The college is looking into ways to offer more classes online."],
+          "collocations": ["look into the possibility", "look into your options", "look into a course", "look into a problem"],
+          "synonyms": ["investigate", "research"],
+          "antonyms": [],
+          "mistake": "The preposition is 'into', and the object comes after it: 'look into the problem', not 'look the problem into'. Don't confuse it with 'look at' (to direct your eyes at something).",
+          "note": "Neutral. It is a little more serious than 'check': you are collecting information before you decide.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-never-too-old",
+        "title": "You're never too old",
+        "kind": "interview",
+        "context": "On a radio programme called Learning Matters, presenter Laura talks to Dr Sam Whitfield, who coaches adults who want to learn new skills later in life.",
+        "speakers": [
+          { "name": "Laura", "voice": "female", "accent": "en-GB" },
+          { "name": "Sam", "voice": "male", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Laura", "text": "Welcome back to Learning Matters. My guest today is Dr Sam Whitfield, who coaches adults who want to learn new skills later in life. Sam, thanks for joining us." },
+          { "speaker": "Sam", "text": "Thanks for having me, Laura. It's a pleasure." },
+          { "speaker": "Laura", "text": "Let's start with a common worry. A lot of adults say, 'I'm too old to pick up something new.' What do you say to that?" },
+          {
+            "speaker": "Sam",
+            "text": "Well, I hear that all the time, and honestly, I don't think it's true. Adults actually have some real advantages. We know why we want to learn, and we can connect new ideas to things we already know. What changes is that we've got less free time, and we're less patient with ourselves."
+          },
+          { "speaker": "Laura", "text": "Less patient? In what way?" },
+          { "speaker": "Sam", "text": "People expect to get the hang of a new skill in about a week. If they can't, they decide they're no good at it. But nearly everything has a steep learning curve at the start. It's completely normal to feel lost for a while." },
+          { "speaker": "Laura", "text": "So what should people actually do in those first few weeks?" },
+          {
+            "speaker": "Sam",
+            "text": "Two things, really. First, take in information in small chunks. Twenty minutes a day is much better than three hours on a Sunday, because your brain needs time to let things sink in. And second, go over what you've learned regularly. The next day, then a few days later, then a week later. That's what makes it stick."
+          },
+          { "speaker": "Laura", "text": "What about people who learn online? There's so much material out there." },
+          {
+            "speaker": "Sam",
+            "text": "That's a really good point. Sometimes you come across so many videos and courses that you spend more time choosing than learning! My advice is to pick one good course and finish it. Then you can read up on the details that interest you."
+          },
+          { "speaker": "Laura", "text": "And what if you get stuck on something?" },
+          { "speaker": "Sam", "text": "Try to figure it out yourself first, even if it takes a bit longer. When you work out the answer on your own, you remember it far better than if somebody just tells you. After that, don't be shy about asking for help." },
+          { "speaker": "Laura", "text": "One last question. What's your favourite tip?" },
+          { "speaker": "Sam", "text": "Teach someone else. Pass on what you've learned to a friend or a colleague. If you can explain it simply, you really understand it. And I promise you, by this time next year you'll have learned far more than you expected." }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How adults can learn new skills successfully",
+              "Why children learn faster than adults",
+              "The best online courses to choose",
+              "How to find a new job later in life"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Sam's attitude to the idea that adults are 'too old' to learn?",
+            "options": [
+              "He thinks it is true for most people.",
+              "He disagrees with it.",
+              "He thinks it is true only for difficult skills.",
+              "He has no opinion about it."
+            ],
+            "answer": 1
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to Sam, what changes as we become adults?",
+            "options": [
+              "We forget things more quickly.",
+              "We lose interest in learning.",
+              "We have less free time and less patience with ourselves.",
+              "We learn better in large groups."
+            ],
+            "answer": 2
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Sam recommend twenty minutes a day instead of three hours on Sunday?",
+            "options": [
+              "Long sessions are more expensive.",
+              "Short sessions are easier to find in a timetable.",
+              "Sunday is a bad day for studying.",
+              "The brain needs time to let new things sink in."
+            ],
+            "answer": 3,
+            "explanation": "'Your brain needs time to let things sink in.'"
+          },
+          { "type": "gap", "tag": "detail", "prompt": "Sam says you should go over what you've learned the next day, then a few days later, then a ___ later.", "answers": ["week"], "explanation": "'The next day, then a few days later, then a week later.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Sam recommends one particular online course.", "answer": "not_given", "explanation": "He says to 'pick one good course and finish it', but he doesn't name any course." },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Sam suggest when you get stuck?", "options": ["Try to figure it out yourself first, then ask for help.", "Ask for help immediately.", "Give up and try a different skill.", "Wait a week and start again."], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "Sam says that explaining something simply to another person shows that you understand it.", "answer": "true", "explanation": "'If you can explain it simply, you really understand it.'" }
+        ],
+        "expressions": [
+          { "phrase": "I hear that all the time.", "meaning": "This is something people often say to me", "mn": "Үүнийг би байнга сонсдог." },
+          { "phrase": "a steep learning curve", "meaning": "a situation in which you have to learn a lot very quickly at the start", "mn": "эхэндээ маш их зүйл хурдан сурах шаардлагатай байдал" },
+          { "phrase": "That's what makes it stick.", "meaning": "That is what helps you to remember it for a long time", "mn": "Тэгснээр л тархинд тогтдог." },
+          { "phrase": "don't be shy about asking", "meaning": "don't feel embarrassed to ask", "mn": "асуухаас бүү ичээрэй" },
+          { "phrase": "I promise you", "meaning": "used to emphasise that what you say is true", "mn": "Амлаж байна, итгээрэй." }
+        ]
+      },
+      "pronunciation": "future-weak-forms",
+      "speaking": {
+        "id": "s-compare-systems",
+        "type": "compare",
+        "prompt": "Compare the education system in your country with the system in another country that you know something about, for example from your own studies, from travel, or from friends and family. Say what is similar and what is different, and explain which system you think prepares people better for lifelong learning.",
+        "promptMn": "Өөрийн орны боловсролын тогтолцоог өөр нэг улсын тогтолцоотой харьцуулна уу (өөрийн суралцсан туршлага, аялал, найз нөхөд, хамаатан садангаас мэдсэн зүйл дээр тулгуурлаж болно). Юугаараа ижил, юугаараа өөр болохыг хэлж, аль тогтолцоо хүмүүсийг насан туршийн суралцахуйд илүү сайн бэлддэг гэж бодож байгаагаа тайлбарлана уу.",
+        "points": [
+          "Describe the main features of each system (exams, curriculum, vocational routes)",
+          "Say what is similar",
+          "Say what is different",
+          "Which system prepares people better for lifelong learning, and why",
+          "How you think the system in your country will have changed in twenty years"
+        ],
+        "phrases": [
+          "One similarity is that…",
+          "Whereas in my country…, in … they…",
+          "In contrast, …",
+          "On the one hand…, but on the other hand…",
+          "I'd say the … system is better at …",
+          "In twenty years' time, I think it will have…"
+        ],
+        "targetWords": ["curriculum", "vocational", "rote learning", "pick up", "take in"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I'd like to compare the system in my country with the one in Germany, which I read up on last year. One similarity is that children in both countries study a broad curriculum when they are young. The main difference is what happens next. In my country, most students prepare for one big exam at the end of school, and that exam decides which university they can enter. There is a lot of rote learning, and students often can't take in everything they have memorised. In Germany, in contrast, many teenagers choose a vocational route and start an apprenticeship, so they pick up practical skills early. I'd say the German system is better at teaching hands-on skills, but ours is simpler to understand. For lifelong learning, I think flexibility matters most. In twenty years' time, I hope our system will have changed, and more adults will be retraining in the evenings."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "He didn't take any lessons. He just ___ the language while living abroad.", "options": ["went over", "picked up", "passed on", "read up on"], "answer": 1, "explanation": "pick up = learn informally, without lessons." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The bad news hasn't really sunk ___ yet; I still can't believe it.", "answers": ["in"], "options": ["across", "on", "over", "in"] },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses 'look into' correctly?",
+          "options": [
+            "We looked into the lesson at nine o'clock.",
+            "I looked into the board and saw my name.",
+            "She is looking into the teacher with a smile.",
+            "I'm looking into evening courses before I decide where to study."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "In natural speech, 'she'll have finished' sounds most like…",
+          "options": ["she'll of FIN-ished", "she'll HAVE FIN-ished", "she hell have finished", "she'll haf-ing finished"],
+          "answer": 0,
+          "explanation": "'Have' is weak, /əv/, so it sounds like 'of' (but never write 'will of')."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Sam says that by this time next year you ___ far more than you expected.",
+          "options": ["will learn", "will have learned", "will be learning", "are learning"],
+          "answer": 1,
+          "explanation": "By + a future point → future perfect: will have learned."
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "prompt": "Correct the sentence.",
+          "sentence": "I can't figure out it, so I'll ask the teacher.",
+          "answers": ["I can't figure it out, so I'll ask the teacher."],
+          "explanation": "A pronoun goes between 'figure' and 'out': figure it out."
+        }
+      ]
+    },
+    {
+      "id": "b2-02-l4",
+      "title": "A letter about my future",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for study, careers and training in formal writing",
+        "Use by, until, by the time and in … time correctly when you write about the future",
+        "Use five natural expressions about learning",
+        "Write a formal letter applying for a course and explaining your future plans"
+      ],
+      "warmup": {
+        "intro": "Imagine that you want to join an evening course, but you have never written to the college before. How would you begin the letter? How would you end it? What would you want to find out?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "A letter begins 'Dear Sir or Madam,'. How should it end?",
+            "options": ["Best wishes,", "Yours sincerely,", "Yours faithfully,", "Cheers,"],
+            "answer": 2,
+            "skill": "writing",
+            "explanation": "In British English, 'Dear Sir or Madam' (name unknown) → 'Yours faithfully'. 'Dear Ms Patel' → 'Yours sincerely'."
+          },
+          {
+            "type": "mcq",
+            "prompt": "If a degree improves your 'career prospects', it…",
+            "options": [
+              "teaches you how to write letters",
+              "makes your studies shorter",
+              "reduces your tuition fees",
+              "gives you better chances of future success at work"
+            ],
+            "answer": 3,
+            "skill": "vocabulary"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "prospects",
+          "pos": "noun (plural)",
+          "ipa": "/ˈprɒspekts/",
+          "definition": "the chances of future success, especially in your career",
+          "mn": "ирээдүйн боломж, ажил мэргэжлийн ирээдүй, цаашдын хөгжлийн хэтийн төлөв",
+          "examples": ["A degree in engineering will improve your career prospects.", "The job prospects for graduates in this field are excellent."],
+          "collocations": ["career prospects", "job prospects", "good / poor prospects", "prospects for graduates"],
+          "synonyms": ["chances"],
+          "antonyms": [],
+          "mistake": "In this meaning it is usually plural: 'good prospects', not 'a good prospect'. We say 'prospects FOR graduates' or 'the prospect OF a better job'.",
+          "note": "The singular 'prospect' means something that may happen in the future: 'the prospect of moving abroad'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "pursue",
+          "pos": "verb",
+          "ipa": "/pəˈsjuː/",
+          "definition": "to try to achieve something over a long period, such as a goal, a career or a course of study",
+          "mn": "(зорилго, мэргэжил, суралцахыг) тууштай хөөцөлдөх, үргэлжлүүлэх",
+          "examples": ["She left her job to pursue a degree in psychology.", "He decided to pursue a career in teaching."],
+          "collocations": ["pursue a career", "pursue a degree", "pursue a goal", "pursue your dreams"],
+          "synonyms": ["follow", "go after"],
+          "antonyms": ["abandon"],
+          "mistake": "'Pursue' takes a direct object: 'pursue a career', not 'pursue for a career' or 'pursue to a career'. The ending is pronounced /sjuː/ (like 'sue'), not /sɔː/.",
+          "note": "More formal than 'go for' or 'try to get'. It is common in letters, CVs and personal statements.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "employability",
+          "pos": "noun",
+          "ipa": "/ɪmˌplɔɪəˈbɪləti/",
+          "definition": "how likely you are to get a job, based on your skills, qualifications and experience",
+          "mn": "ажилд орох чадамж, ажил олох боломж",
+          "examples": ["The course aims to improve students' employability.", "Work experience greatly increases your employability."],
+          "collocations": ["improve employability", "boost employability", "graduate employability", "employability skills"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Employability' is uncountable. Don't confuse it with 'employment' (having a job) or 'unemployment' (not having one).",
+          "note": "Very common in education and careers writing. The person who is 'employable' is someone whom employers want to hire.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "enhance",
+          "pos": "verb",
+          "ipa": "/ɪnˈhɑːns/",
+          "definition": "to improve something or make it better, stronger or more valuable",
+          "mn": "сайжруулах, дээшлүүлэх, чанарыг нэмэгдүүлэх",
+          "examples": ["Learning a second language can enhance your career prospects.", "The new software will enhance the learning experience for students."],
+          "collocations": ["enhance your skills", "enhance performance", "enhance the quality of something", "greatly enhance"],
+          "synonyms": ["improve", "boost"],
+          "antonyms": ["reduce"],
+          "mistake": "'Enhance' is used only for good things. You can't 'enhance a problem'; for bad things use 'increase', 'worsen' or 'make worse'.",
+          "note": "Formal. In conversation, 'improve' or 'boost' is more natural.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "equip",
+          "pos": "verb",
+          "ipa": "/ɪˈkwɪp/",
+          "definition": "to give someone the skills, knowledge or tools that they need",
+          "mn": "(чадвар, мэдлэг, хэрэгслээр) хангах, бэлтгэх",
+          "examples": ["A good education should equip young people with the skills they need for life.", "The workshop equipped us to deal with difficult customers."],
+          "collocations": ["equip someone with something", "equip someone to do something", "well equipped", "equipped for the future"],
+          "synonyms": ["prepare", "provide"],
+          "antonyms": [],
+          "mistake": "We 'equip SOMEONE WITH skills', not 'equip skills'. Past tense and participle: equipped, with two p's.",
+          "note": "The noun is 'equipment' (uncountable), as in 'laboratory equipment'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "on-the-job training",
+          "pos": "noun phrase",
+          "ipa": "/ˌɒn ðə ˌdʒɒb ˈtreɪnɪŋ/",
+          "definition": "training that you receive while you are doing your work",
+          "mn": "ажлын байран дээрх сургалт, ажил хийж байхдаа авах сургалт",
+          "examples": ["New staff receive two weeks of on-the-job training.", "On-the-job training is often the best way to learn a trade."],
+          "collocations": ["receive on-the-job training", "provide on-the-job training", "learn on the job", "off-the-job training"],
+          "synonyms": [],
+          "antonyms": ["classroom training"],
+          "mistake": "We 'learn ON the job', not 'in the job'. Use hyphens when the phrase works as one word before a noun.",
+          "note": "Usually uncountable: 'on-the-job training', not 'an on-the-job training'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "keep pace with",
+          "pos": "phrase",
+          "ipa": "/ˌkiːp ˈpeɪs wɪð/",
+          "definition": "to change or develop as fast as something else, so that you do not fall behind",
+          "mn": "хурдыг нь гүйцэх, өөрчлөлтөөс хоцрохгүй явах",
+          "examples": ["It is hard for schools to keep pace with changes in technology.", "Salaries have not kept pace with the cost of living."],
+          "collocations": ["keep pace with technology", "keep pace with change", "keep pace with demand", "struggle to keep pace with"],
+          "synonyms": ["keep up with"],
+          "antonyms": ["fall behind"],
+          "mistake": "The preposition is 'with': 'keep pace WITH change', not 'keep pace to change'. The verb is 'keep', not 'hold' or 'follow'.",
+          "note": "More formal than 'keep up with'; typical of reports and essays.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "dedicate",
+          "pos": "verb",
+          "ipa": "/ˈdedɪkeɪt/",
+          "definition": "to give a lot of your time and effort to something because it is important to you",
+          "mn": "(цаг хугацаа, хүчин чармайлтаа) зориулах, чин сэтгэлээсээ зүтгэх",
+          "examples": ["She dedicates two hours every evening to her studies.", "He dedicated his life to teaching."],
+          "collocations": ["dedicate time to something", "dedicate yourself to something", "dedicate your life to", "a dedicated student"],
+          "synonyms": ["devote"],
+          "antonyms": [],
+          "mistake": "The preposition is 'to', not 'for': 'dedicate time TO studying'. After 'to' use a noun or verb-ing, not a base verb: 'dedicate yourself to learning'.",
+          "note": "The adjective 'dedicated' means very committed: 'a dedicated teacher'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "prospectus",
+          "pos": "noun",
+          "ipa": "/prəˈspektəs/",
+          "definition": "a booklet or online document in which a school or university describes its courses, fees and facilities",
+          "mn": "сургуулийн танилцуулга гарын авлага (хөтөлбөр, төлбөр, нөхцөл мэдээлсэн)",
+          "examples": ["I requested a prospectus from three universities.", "The prospectus lists all the courses and the entry requirements."],
+          "collocations": ["request a prospectus", "the college prospectus", "a university prospectus", "in the prospectus"],
+          "synonyms": ["course brochure"],
+          "antonyms": [],
+          "mistake": "Don't mix it up with 'prospects' (chances of success). The plural of 'prospectus' is 'prospectuses', and the ending is -us, not -um.",
+          "level": "B2",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "learn the ropes",
+          "meaning": "to learn how to do a job or activity, especially at the beginning",
+          "mn": "(шинэ ажил, үйл ажиллагааны) ажлын ээдрээ, дүрэм журмыг сурах, дасч, аргыг нь эзэмших",
+          "register": "informal",
+          "whenToUse": "When you talk about starting a new job or activity ('it takes a few weeks to learn the ropes'). Natural in conversation and informal writing, not in a formal letter.",
+          "example": "It took me a month to learn the ropes at my new company."
+        },
+        {
+          "phrase": "learn something the hard way",
+          "meaning": "to learn from a difficult or unpleasant experience instead of from advice",
+          "mn": "зовж туулж байж сурах, алдаа гаргаж байж сурах",
+          "register": "neutral",
+          "whenToUse": "When you made a mistake that taught you a lesson. The structure is 'learn (something) the hard way'. Fine in speech and informal writing.",
+          "example": "I never saved my files, so when my laptop crashed I learned the hard way."
+        },
+        {
+          "phrase": "You live and learn.",
+          "meaning": "we gain wisdom from experience, especially from mistakes",
+          "mn": "Амьдарч байж л сурдаг юм даа.",
+          "register": "spoken",
+          "whenToUse": "A fixed saying that you use, often with a smile, after a small mistake or a surprise. Don't change the words.",
+          "example": "I didn't know that the library closes at five. Oh well, you live and learn."
+        },
+        {
+          "phrase": "It's never too late to learn.",
+          "meaning": "a person of any age can start learning something new",
+          "mn": "Сурахад хэзээ ч оройтдоггүй.",
+          "register": "neutral",
+          "whenToUse": "To encourage an older learner, or to explain your own decision to study later in life. The pattern is 'It's never too late to + verb'.",
+          "example": "I started painting at sixty. It's never too late to learn."
+        },
+        {
+          "phrase": "stay ahead of the curve",
+          "meaning": "to continue to be better prepared or more advanced than other people",
+          "mn": "бусдаас түрүүлж, өөрчлөлтөөс нэг алхам түрүүлж явах",
+          "register": "professional",
+          "whenToUse": "In business and career contexts, in speech and in less formal writing, to say that you keep your skills up to date. Avoid it in very formal academic writing.",
+          "example": "She takes an evening course every year to stay ahead of the curve."
+        }
+      ],
+      "grammar": "future-time-clauses-expressions",
+      "writing": {
+        "id": "w-course-letter",
+        "type": "letter_formal",
+        "prompt": "You are interested in a part-time evening course (for example Digital Marketing or Web Design) at Eastfield Community College. Write a formal letter to the Admissions Officer. Say why you want to take the course, what you do at the moment, how you will fit studying into your life (you will be working full time) and what you hope you will have achieved by the end of the course. Ask two questions.",
+        "promptMn": "Та Eastfield Community College-ийн хагас цагийн оройн курсэд (жишээ нь Дижитал маркетинг, Вэб дизайн) сонирхож байна. Элсэлтийн ажилтанд албан захидал бичээрэй. Яагаад энэ курсийг судлах хүсэлтэйгээ, одоо юу хийдгээ, ажил хийсээр байхдаа хичээллэхээ хэрхэн зохицуулахаа, курсийн төгсгөлд юунд хүрсэн байхаар хүлээж буйгаа бичээд, хоёр асуулт асуугаарай.",
+        "register": "formal",
+        "minWords": 160,
+        "maxWords": 220,
+        "points": [
+          "Say why you are writing and which course interests you",
+          "Describe your present situation and your goal (pursue, employability)",
+          "Explain how you will manage: what you will be doing while you study (future continuous)",
+          "Say what you will have achieved by the end of the course (future perfect, by the time)",
+          "Ask two questions, thank the reader and close formally"
+        ],
+        "phrases": [
+          "Dear Sir or Madam,",
+          "I am writing to enquire about…",
+          "I would like to pursue…",
+          "Throughout the course, I will be working full time, so…",
+          "By the time the course finishes, I will have…",
+          "I would be grateful if you could tell me…",
+          "I look forward to hearing from you.",
+          "Yours faithfully,"
+        ],
+        "targetWords": ["prospects", "pursue", "employability", "enhance", "equip", "dedicate"],
+        "sample": "Dear Sir or Madam,\n\nI am writing to enquire about the part-time evening course in Digital Marketing that is described in your latest prospectus.\n\nI currently work as an administrator in a small travel company, and I would like to pursue a career in marketing. I believe that this course would enhance my employability and equip me with the practical skills that my present job does not offer. I am prepared to dedicate three evenings a week to my studies, and I have already read up on the basics of social media advertising.\n\nThroughout the course I will be working full time, so I will be studying in the evenings and at weekends. By the time the course finishes next summer, I hope that I will have completed a portfolio of real projects, and I will have been using my new skills in my current job for several months. In the long run, I would like to improve my career prospects and work in a larger company.\n\nI would be grateful if you could tell me when the next course begins and how much the fees will be. I would also like to know whether students can apply for financial support.\n\nI look forward to hearing from you.\n\nYours faithfully,\nBayar Dorj"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "I'll text you as soon as the lecture ___.", "options": ["finishes", "will finish", "will have finished", "is going to finish"], "answer": 0, "explanation": "After 'as soon as' we use the present simple for the future." },
+        { "type": "gap", "skill": "grammar", "prompt": "Applications must reach us ___ 31 March at the latest.", "answers": ["by"], "options": ["within", "until", "by", "in"], "explanation": "A deadline → by." },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part with the mistake.",
+          "segments": ["In two years time,", "I will have been studying", "here for", "six years."],
+          "wrongIndex": 0,
+          "correction": "In two years' time",
+          "explanation": "Time expressions need an apostrophe: two years' time."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "This course will ___ you with the skills that you need to start a business.", "options": ["enhance", "pursue", "equip", "dedicate"], "answer": 2, "explanation": "equip someone WITH skills." },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which sentence is the most suitable for a formal letter?",
+          "options": [
+            "Tell me when the course starts, please.",
+            "What time does the course start, then?",
+            "Just let me know when the course kicks off.",
+            "I would be grateful if you could tell me when the course begins."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If you 'learn something the hard way', you…",
+          "options": [
+            "learn it from a difficult or unpleasant experience",
+            "learn it by reading a difficult book",
+            "learn it with a very strict teacher",
+            "learn it in a very short time"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-hollowfield",
+      "title": "A School for Beginners",
+      "genre": "article",
+      "text": [
+        "Five years ago, the Hollowfield Open Learning Centre was a single room above a bakery, with eight chairs and one borrowed laptop. Today it teaches more than two thousand adults a year, and some of its courses have a waiting list of several months. Nobody planned it to grow so fast: it simply happened, one evening class at a time.",
+        "The idea was simple, says founder Helen Marsh, a former secondary-school teacher. 'People kept telling me that they wanted to learn something new, but they didn't know where to start, or they were afraid of looking foolish in a classroom full of teenagers. So we created a place where everyone is a beginner.' Classes run in the evenings and at weekends, and none of them depends on rote learning. Students spend most of each session on practical tasks: building a website, repairing a bicycle or practising a conversation in Italian.",
+        "Ruth Okonkwo, 62, joined last year after she retired from a bank. 'I was terrified of computers,' she admits. 'I thought I would never get the hang of it. But my tutor went over everything slowly, and by the third week I had built my first web page.' Ruth now helps new students herself. Many of the centre's tutors are volunteers, including retired engineers, nurses and teachers, who enjoy the chance to pass on their expertise.",
+        "Not everything is easy. The centre receives no regular government funding and depends on small course fees, donations and local businesses. Some of those businesses now offer on-the-job training to students who finish a course, which has improved the students' job prospects. But Marsh worries about the future. 'Our building is too small, and we have to turn people away every term. If we don't find a bigger place soon, we'll lose the energy that we have built up.'",
+        "The centre has ambitious plans. Next spring it will be moving into a former primary school, which will give it eight classrooms instead of two. By 2030, Marsh hopes that the centre will have helped ten thousand adults to learn a new skill. 'We passed four thousand last month,' she says, 'so I think we'll get there.' She smiles. 'And I never imagined that I would run a school again.'"
+      ],
+      "glossary": [
+        { "term": "waiting list", "meaning": "a list of people who are waiting for something that is not yet available", "mn": "хүлээлгийн жагсаалт" },
+        { "term": "tutor", "meaning": "a teacher who works with one student or a small group", "mn": "хичээл заагч, багш (жижиг бүлэгт)" },
+        { "term": "donation", "meaning": "money or goods that you give to help an organisation", "mn": "хандив" },
+        { "term": "ambitious", "meaning": "needing a lot of effort and skill to achieve", "mn": "өндөр зорилготой, хүч чармайлт шаардсан" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "A secondary school that is closing because it has too few students",
+            "A community centre that has quickly grown into a place where adults learn new skills",
+            "A bank that trains its retired staff to use computers",
+            "A government plan to build new schools"
+          ],
+          "answer": 1
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Most of each session at the centre is spent on practical tasks.", "answer": "true", "explanation": "Paragraph 2: 'Students spend most of each session on practical tasks'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The centre receives regular money from the government.", "answer": "false", "explanation": "Paragraph 4: 'The centre receives no regular government funding'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Ruth Okonkwo now has a job as a web designer.", "answer": "not_given", "explanation": "The article says that she built a web page and helps new students, but it says nothing about a job." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'turn people away' means…", "options": ["ask them to come back next year", "send them to a different course", "refuse to accept them", "teach them in a different room"], "answer": 2 },
+        { "type": "short", "tag": "detail", "prompt": "How many classrooms will the centre have after it moves? (a number or a word)", "answers": ["eight", "8", "eight classrooms", "8 classrooms"], "explanation": "Paragraph 5: 'eight classrooms instead of two'." },
+        {
+          "type": "match",
+          "tag": "detail",
+          "prompt": "Match each person or group with what the article says about them.",
+          "pairs": [
+            ["Helen Marsh", "started the centre"],
+            ["Ruth Okonkwo", "joined after retiring from a bank"],
+            ["Local businesses", "offer on-the-job training"],
+            ["Retired professionals", "work as volunteer tutors"]
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Marsh's last sentence ('I never imagined that I would run a school again') suggest?",
+          "options": [
+            "She is angry about the lack of funding.",
+            "She regrets starting the centre.",
+            "She wants to return to secondary teaching.",
+            "She is pleasantly surprised by what has happened."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Marsh's attitude to the centre's future?",
+          "options": [
+            "Hopeful, but worried about space",
+            "Completely certain that nothing can go wrong",
+            "Disappointed that it has not grown more",
+            "Uninterested in making it bigger"
+          ],
+          "answer": 0,
+          "explanation": "She has big plans ('I think we'll get there') but says the building is too small."
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-careers-adviser",
+      "title": "What comes after the diploma?",
+      "kind": "conversation",
+      "context": "Tomás is finishing a business diploma. He meets Ms Okoye, a careers adviser at his college, to talk about his plans.",
+      "speakers": [
+        { "name": "Ms Okoye", "voice": "female", "accent": "en-GB" },
+        { "name": "Tomás", "voice": "male", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Ms Okoye", "text": "Come in, Tomás, have a seat. So, you're finishing your diploma in June. Have you thought about what comes next?" },
+        { "speaker": "Tomás", "text": "Yeah, a bit. By the end of June I'll have handed in my final project, and I'd like to start working straight away. But I'm not sure I'm ready for a full-time job." },
+        { "speaker": "Ms Okoye", "text": "What's worrying you?" },
+        { "speaker": "Tomás", "text": "Mainly my lack of experience. I've picked up some useful skills on the course, but it's mostly theory. I've never actually worked in an office." },
+        { "speaker": "Ms Okoye", "text": "That's very common. Have you considered an apprenticeship? You'd earn a salary, and you'd get on-the-job training, so you'd learn as you work." },
+        { "speaker": "Tomás", "text": "Hm, I hadn't thought of that. Wouldn't I be studying at the same time?" },
+        { "speaker": "Ms Okoye", "text": "Yes, usually one day a week. So this time next year, you'd be working four days and studying one, and by the time you finish, you'd have a recognised qualification and two years of experience." },
+        { "speaker": "Tomás", "text": "That sounds great. And what about money? I'll be living on my own by September, so I need an income." },
+        { "speaker": "Ms Okoye", "text": "A good apprenticeship pays a proper wage. Look, I'll send you a list of local employers, but you'll need to move quickly. Most of them want applications in by the fifteenth of March." },
+        { "speaker": "Tomás", "text": "The fifteenth! That's only three weeks away. And I'll be revising for mock exams until the end of the month." },
+        { "speaker": "Ms Okoye", "text": "Then do the applications now. You could send the first one this week. I'll be here until six o'clock on Thursdays, so come and show me your CV and I'll go over it with you." },
+        { "speaker": "Tomás", "text": "Brilliant, thank you. I'll bring it on Thursday, as soon as I've finished the draft." },
+        { "speaker": "Ms Okoye", "text": "Perfect. And remember, you're not choosing for ever. Plenty of people retrain after a few years." },
+        { "speaker": "Tomás", "text": "Good to know. Thanks very much." }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the conversation mainly about?",
+          "options": [
+            "How to prepare for the final exams",
+            "Tomás's options for work and study after his diploma",
+            "A job that Tomás has already been offered",
+            "Tomás's plans to travel after June"
+          ],
+          "answer": 1
+        },
+        { "type": "mcq", "tag": "tone", "prompt": "How would you describe Ms Okoye's manner?", "options": ["Bored and distant", "Strict and critical", "Practical and encouraging", "Nervous and uncertain"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What worries Tomás most about starting work?", "options": ["His exam results", "The low salary", "Moving to a new city", "His lack of experience"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Tomás has worked in an office before.", "answer": "false", "explanation": "'I've never actually worked in an office.'" },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "How would an apprentice's week usually be divided?",
+          "options": [
+            "Four days working and one day studying",
+            "Three days working and two days studying",
+            "Five days working and studying in the evening",
+            "Two days working and three days studying"
+          ],
+          "answer": 0
+        },
+        { "type": "gap", "tag": "detail", "prompt": "Most employers want applications by the ___ of March.", "answers": ["fifteenth", "15th", "15", "the fifteenth"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Ms Okoye will be in her office until five o'clock on Thursdays.", "answer": "false", "explanation": "She says she will be there 'until six o'clock'." },
+        { "type": "mcq", "tag": "detail", "prompt": "What will Tomás do on Thursday?", "options": ["Send his first application", "Show his CV to Ms Okoye", "Hand in his final project", "Visit a local employer"], "answer": 1 }
+      ],
+      "expressions": [
+        { "phrase": "Come in, have a seat.", "meaning": "a friendly way to invite someone to enter and sit down", "mn": "Орж ирээрэй, сууна уу." },
+        { "phrase": "Look, …", "meaning": "used to introduce something important or practical that you want to say", "mn": "Сонсооч, …" },
+        { "phrase": "I hadn't thought of that.", "meaning": "That is a new idea for me", "mn": "Би үүнийг бодоогүй байсан." },
+        { "phrase": "Good to know.", "meaning": "a short, friendly way to say that information is useful", "mn": "Мэдэж авлаа, сайн байна." }
+      ]
+    },
+    "writing": {
+      "id": "t-study-essay",
+      "type": "essay_opinion",
+      "prompt": "Some people think that education ends when you start work. Others believe that people should keep learning throughout their lives. Discuss both views and give your own opinion. Write an essay of 200–250 words.",
+      "promptMn": "Зарим хүн ажилд орсноор боловсрол дуусдаг гэж үздэг. Бусад нь хүн амьдралынхаа турш суралцсаар байх ёстой гэж үздэг. Хоёр үзлийг хэлэлцэж, өөрийн байр суурийг илэрхийлсэн эссэ бичээрэй (200–250 үг).",
+      "register": "formal",
+      "minWords": 200,
+      "maxWords": 250,
+      "points": [
+        "Introduce the topic and say that there are two views",
+        "Explain why some people think that education ends when you start work",
+        "Explain why others believe that learning should continue throughout life",
+        "Give your opinion with at least one example (use a future form: will be doing / will have done)",
+        "Conclude clearly"
+      ],
+      "phrases": [
+        "It is often argued that…",
+        "On the one hand, … On the other hand, …",
+        "Those who disagree point out that…",
+        "In my opinion, …",
+        "In ten years' time, …",
+        "To sum up, …"
+      ],
+      "targetWords": ["lifelong", "keep pace with", "retrain", "acquire", "employability", "enhance"],
+      "sample": "Some people believe that education ends when a person begins to work, while others argue that we should keep learning throughout our lives. This essay will consider both views before giving my own opinion.\n\nOn the one hand, it is often argued that school and university are the right time for study. By the time most people start work, they have spent years acquiring the knowledge that they need. Moreover, adults have limited free time, and a demanding job can leave little energy for evening classes.\n\nOn the other hand, those who disagree point out that the world of work is changing very quickly. Technology has transformed many jobs, and some workers have to retrain when their industry changes. People who keep learning can keep pace with these changes, and their employability is higher as a result.\n\nIn my opinion, lifelong learning is essential, although it does not have to be formal. Think of an accountant who is thirty today. In ten years' time, she will be working with software that does not exist yet, and by then she will have taken several short courses to prepare for it. Learning in small steps is enough to enhance anyone's career.\n\nTo sum up, education does not stop when work begins. It simply changes form, and those who accept this will be better prepared for the future."
+    },
+    "speaking": {
+      "id": "t-speak-training",
+      "type": "opinion",
+      "prompt": "Some companies now require their employees to take training courses every year. Do you think that this is a good idea? Give your opinion with reasons, and include one example from your own experience or from someone you know.",
+      "promptMn": "Зарим компани ажилчдаасаа жил бүр сургалтанд хамрагдахыг шаарддаг болжээ. Энэ сайн санаа гэж та бодож байна уу? Үндэслэл бүхий саналаа хэлж, өөрийн эсвэл таньдаг хүнийхээ туршлагаас нэг жишээ татна уу.",
+      "points": [
+        "Say whether you think it is a good idea",
+        "Give at least two reasons",
+        "Mention a possible problem (time, cost, motivation)",
+        "Give an example",
+        "Say what you think the situation will be in ten years' time (future continuous or future perfect)"
+      ],
+      "phrases": [
+        "In my opinion, …",
+        "The main advantage is that…",
+        "The problem is that…",
+        "For example, my cousin…",
+        "In ten years' time, most companies will have…",
+        "That's why I think…"
+      ],
+      "targetWords": ["on-the-job training", "soft skills", "keep pace with", "equip", "expertise"],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "In my opinion, it's a good idea, as long as the courses are useful. The main advantage is that technology changes so fast that no one can keep pace with it without some regular training. A company that equips its staff with new skills usually gets better results, too. The problem is that people are busy, and a boring course in the afternoon can feel like a waste of time. For example, my cousin works in a bank, and last year she did a short course on data security. At first she thought it was pointless, but she says that she now understands the risks much better. I also think that training in soft skills, like communication, can be as valuable as technical expertise. In ten years' time, I think most companies will have made yearly training normal, and employees will be studying a little all the time."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "I can't meet you at three on Friday, because I ___ my driving test then.",
+        "options": ["take", "will have taken", "will be taking", "will have been taking"],
+        "answer": 2,
+        "explanation": "In progress at a specific future time → future continuous."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "By next September, Mei ___ (live) in Canada for exactly ten years.",
+        "answers": ["will have been living", "'ll have been living", "will have lived", "'ll have lived"],
+        "explanation": "How long something will have lasted by a future point → future perfect (continuous)."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "By the time you will come, I'll have prepared dinner.",
+        "answers": ["By the time you come, I'll have prepared dinner.", "By the time you come, I will have prepared dinner."],
+        "explanation": "No 'will' after 'by the time': use the present simple."
+      },
+      { "type": "gap", "skill": "grammar", "prompt": "Please return the library books ___ Friday; after that, you will have to pay a fine.", "answers": ["by"], "options": ["by", "until", "within", "during"], "explanation": "A deadline → by." },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": ["When I will", "get my results,", "I'll tell", "you immediately."],
+        "wrongIndex": 0,
+        "correction": "When I",
+        "explanation": "After 'when' we use the present simple for the future: When I get my results…"
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence means the same as 'I'll have finished by six'?",
+        "options": [
+          "I'll finish at some time before or at six o'clock.",
+          "I'll be working at exactly six o'clock.",
+          "I'll start work at six o'clock.",
+          "I'll continue working until six o'clock."
+        ],
+        "answer": 0,
+        "explanation": "Future perfect + by = the action is complete not later than that time."
+      },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Mina has never had a piano teacher. She learned to play alone, from videos. She is ___.", "options": ["vocational", "self-taught", "proficient", "lifelong"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "The government has announced a major ___ of the school system.", "answers": ["reform"], "options": ["inequality", "literacy", "apprenticeship", "reform"] },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "tag": "collocation",
+        "prompt": "Match the two halves of each collocation.",
+        "pairs": [
+          ["develop", "critical thinking"],
+          ["improve your", "career prospects"],
+          ["gain", "hands-on experience"],
+          ["keep pace", "with change"]
+        ]
+      },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Before the interview, I read ___ on the company's history.", "answers": ["up"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "When a piece of information 'sinks in', it…", "options": ["is found by chance", "is quickly forgotten", "is passed on to someone else", "is fully understood after a little time"], "answer": 3 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Applicants for this post must be ___ in at least one foreign language.", "options": ["proficient", "versatile", "self-taught", "vocational"], "answer": 0, "explanation": "proficient IN a language." }
+    ]
+  }
+}

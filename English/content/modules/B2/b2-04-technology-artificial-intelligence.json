@@ -1,0 +1,1751 @@
+{
+  "id": "b2-04",
+  "level": "B2",
+  "order": 4,
+  "title": "Technology & Artificial Intelligence",
+  "topic": "Artificial Intelligence",
+  "description": "Discuss AI, automation and digital life, report what is said and believed about technology, and make predictions with the right degree of certainty.",
+  "descriptionMn": "Хиймэл оюун ухаан, автоматжуулалт, дижитал амьдралын тухай ярилцах; технологийн талаар хүмүүс юу гэж хэлж, үздэгийг passive бүтцээр дамжуулах; ирээдүйн талаар таамаглахдаа итгэлийн түвшингээ зөв илэрхийлэх.",
+  "objectives": [
+    { "text": "Report what people say, believe and expect without naming the source (It is said that…; AI is believed to be…)", "skills": ["grammar", "speaking"] },
+    { "text": "Choose the correct infinitive after a passive reporting verb: to + verb, to be + -ing, to have + past participle", "skills": ["grammar", "writing"] },
+    { "text": "Make predictions with the right degree of certainty (is bound to, is likely to, is unlikely to, may well)", "skills": ["grammar", "speaking", "writing"] },
+    { "text": "Use B2 vocabulary for AI, automation and digital life (algorithm, workforce, redundant, digital footprint, phishing)", "skills": ["vocabulary"] },
+    { "text": "Follow a long article about trusting algorithms and an interview about digital habits, and put the stress on the right syllable in technology words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Discuss the effect of automation on jobs and write a well-organised opinion essay predicting how AI will change life", "skills": ["speaking", "writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Passive reporting structures (It is said that…; He is believed to have…; The company is thought to be…)",
+      "Future probability: be likely to, be unlikely to, be bound to, be sure to, may well, there is a chance that"
+    ],
+    "vocabulary": [
+      "artificial intelligence and machine learning",
+      "automation and the future of work",
+      "digital life, privacy and wellbeing",
+      "talking about technology and making predictions"
+    ],
+    "reading": "A long magazine article about whether we can trust the algorithms that make decisions about us",
+    "listening": "A radio interview with a researcher about digital habits and attention",
+    "speaking": "Give and defend an opinion about automation and jobs; discuss how technology changes the way we live",
+    "writing": "An opinion essay: how will artificial intelligence change our lives in the next twenty years?",
+    "pronunciation": "Word stress in technology words: -tion, -ic, -ogy and -ial endings"
+  },
+  "grammar": [
+    {
+      "id": "passive-reporting-structures",
+      "title": "Passive reporting structures (It is said that… / He is said to…)",
+      "level": "B2",
+      "summary": "We use passive reporting structures to say what people in general say, believe or report, without naming who says it. There are two patterns: It + passive verb + that-clause (It is said that AI will change every job) and subject + passive verb + to-infinitive (AI is said to be changing every job). They are very common in news, reports and academic writing.",
+      "summaryMn": "Нийтээр юу гэж хэлдэг, үздэг, мэдээлдэг вэ гэдгийг хэн хэлснийг нэрлэхгүйгээр илэрхийлэхэд passive reporting бүтцийг хэрэглэнэ. Хоёр хэлбэртэй: It + passive үйл үг + that-өгүүлбэр (It is said that AI will change every job) болон өгүүлбэрийн эзэн + passive үйл үг + to-infinitive (AI is said to be changing every job). Мэдээ, тайлан, эрдэм шинжилгээний бичигт маш элбэг тохиолддог.",
+      "structure": [
+        "It + is/was + said / believed / thought / reported / expected / claimed / known / estimated + that + clause → It is believed that the program contains errors.",
+        "Subject + is/was + said / believed / … + to + base verb (same time as the reporting, or future) → The program is believed to contain errors.",
+        "Subject + is/was + … + to be + -ing (an action in progress) → The company is said to be developing a new chatbot.",
+        "Subject + is/was + … + to have + past participle (an earlier action) → The system is thought to have been hacked last year.",
+        "Negative: put 'not' before the reporting verb or before the infinitive → The device is not expected to go on sale until spring. · The firm is said not to have told its customers.",
+        "Common verbs: say, believe, think, consider, report, know, understand, expect, claim, estimate, allege. After a past reporting verb, the that-clause usually moves back in time: It was reported that the company had lost the data.",
+        "Choose the infinitive by time: to + verb (now or future) · to be + -ing (in progress) · to have + past participle (earlier)."
+      ],
+      "usage": [
+        { "use": "Reporting a general opinion or a rumour without naming the source", "example": "It is said that the company is working on a new chatbot.", "useMn": "Нийтийн санаа, цуу яриаг эх сурвалж нэрлэхгүйгээр дамжуулах" },
+        { "use": "News reports and formal writing, where the source is unknown or unimportant", "example": "The software is reported to have been used by millions of people.", "useMn": "Эх сурвалж тодорхойгүй эсвэл чухал биш мэдээ, албан бичигт" },
+        { "use": "Giving an expert estimate or a general belief in an essay or presentation", "example": "The number of smart devices in homes is estimated to be growing every year.", "useMn": "Эссэ, илтгэлд мэргэжилтнүүдийн тооцоо, нийтлэг итгэл үзэлийг дамжуулах" },
+        { "use": "Keeping a distance from a claim you cannot confirm", "example": "The app is claimed to protect your privacy, but nobody has checked.", "useMn": "Баталж чадахгүй мэдээллээс өөрийгөө холдуулж хэлэх" }
+      ],
+      "examples": [
+        { "en": "It is widely believed that artificial intelligence will change every industry.", "note": "It + passive + that-clause. 'Widely' is a common adverb here." },
+        { "en": "Artificial intelligence is widely believed to be changing every industry.", "note": "Same idea, subject + passive + to be + -ing: the change is in progress." },
+        { "en": "The program is thought to have been written by a teenager.", "note": "to have + past participle: the writing happened before now." },
+        { "en": "The new phone is expected to be much faster than the old one.", "note": "expected to + base verb: a prediction about the future." },
+        { "en": "It was reported that the company had lost millions of customer records.", "note": "Past reporting verb: the earlier event is in the past perfect (had lost)." }
+      ],
+      "contrast": {
+        "with": "that-clause vs infinitive · to be vs to have been · said to vs supposed to",
+        "pairs": [
+          {
+            "a": "It is believed that the system is safe.",
+            "b": "The system is believed to be safe.",
+            "why": "Same meaning. The infinitive pattern is shorter and sounds more natural in news and reports. Never mix the two (not: The system is believed that it is safe).",
+            "whyMn": "Утга нь ижил. Infinitive хэлбэр нь товч бөгөөд мэдээ, тайланд илүү байгалийн сонсогдоно. Хоёр хэлбэрийг хольж болохгүй."
+          },
+          {
+            "a": "He is said to be a genius.",
+            "b": "He is said to have been a genius.",
+            "why": "To be = he is a genius now (or in general). To have been = people say he was a genius in the past.",
+            "whyMn": "To be = одоо суутан. To have been = өмнө нь суутан байсан гэж хэлдэг."
+          },
+          {
+            "a": "The new phone is said to have a much better battery.",
+            "b": "You are supposed to charge the phone for two hours first.",
+            "why": "Said to = other people say it. Be supposed to usually means 'should' (a rule or a plan). It can also report an opinion (The film is supposed to be good), but it often shows that you doubt it.",
+            "whyMn": "Said to = бусад хүн ингэж хэлдэг. Be supposed to ихэвчлэн 'ёстой' гэсэн дүрэм, төлөвлөгөөг илэрхийлнэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "He is said that he is very rich.",
+          "right": "It is said that he is very rich. / He is said to be very rich.",
+          "why": "Use the two patterns separately. A that-clause needs 'It' as the subject; with a person as the subject you need the to-infinitive.",
+          "whyMn": "Хоёр хэлбэрийг хольж болохгүй. That-өгүүлбэр дээр заавал 'It' эзэн болно; хүн эзэн бол to-infinitive хэрэглэнэ. Монголоор 'гэж хэлдэг' нэг хэлбэртэй тул хольдог."
+        },
+        {
+          "wrong": "The hackers are thought to be stolen the data.",
+          "right": "The hackers are thought to have stolen the data.",
+          "why": "For an action that happened earlier, use to have + past participle. The hackers did the stealing, so the verb is active.",
+          "whyMn": "Өмнө болсон үйлдэлд to have + V3 хэрэглэнэ. Хакерууд өөрсдөө хулгайлсан тул үйл үг идэвхтэй."
+        },
+        {
+          "wrong": "AI is said to changing the way we work.",
+          "right": "AI is said to be changing the way we work.",
+          "why": "For an action in progress, use to be + -ing. Don't put -ing straight after 'to'.",
+          "whyMn": "Үргэлжилж буй үйлдэлд to be + -ing хэрэглэнэ. 'to'-ийн дараа шууд -ing тавьж болохгүй."
+        },
+        {
+          "wrong": "It is believed that the system to be safe.",
+          "right": "It is believed that the system is safe.",
+          "why": "After 'It is believed that' you need a full clause with a finite verb, not an infinitive.",
+          "whyMn": "'It is believed that'-ийн дараа бүрэн өгүүлбэр (хувирсан үйл үгтэй) орно, infinitive биш."
+        },
+        {
+          "wrong": "The data is believed to have stolen last year.",
+          "right": "The data is believed to have been stolen last year.",
+          "why": "When the subject received the action (the data was stolen by someone), you need the passive infinitive: to have been + past participle.",
+          "whyMn": "Өгүүлбэрийн эзэн үйлдлийг хүлээн авагч бол (өгөгдлийг хэн нэгэн хулгайлсан) passive хэлбэр хэрэглэнэ: to have been + V3."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "It ___ that the new chip is twice as fast as the old one.", "options": ["says", "is said", "is saying", "said to"], "answer": 1, "explanation": "It + is said + that-clause." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "It is believed the company to develop a new chatbot.",
+            "The company is believed that it is developing a new chatbot.",
+            "The company is believed to be developing a new chatbot.",
+            "The company believed to be developing a new chatbot."
+          ],
+          "answer": 2,
+          "explanation": "Subject + is believed + to be + -ing, for an action in progress."
+        },
+        { "type": "mcq", "prompt": "The hackers are thought ___ the data last month.", "options": ["to steal", "to be stealing", "to be stolen", "to have stolen"], "answer": 3, "explanation": "Last month = earlier action, so to have + past participle." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means the same as 'People believe that the app collects too much data'?",
+          "options": [
+            "The app is believed to collect too much data.",
+            "The app is believed collecting too much data.",
+            "The app is believed to be collected too much data.",
+            "It is believed the app to collect too much data."
+          ],
+          "answer": 0
+        },
+        { "type": "gap", "prompt": "The robot is reported ___ working in a hospital at the moment.", "answers": ["to be"], "options": ["being", "to have", "to be", "to been"], "explanation": "In progress now: to be + -ing." },
+        { "type": "gap", "prompt": "The system is known ___ mistakes with some accents. (make)", "answers": ["to make"], "explanation": "known + to + base verb (a general fact)." }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Experts believe that the update fixes the problem.",
+          "keyword": "believed",
+          "answers": ["The update is believed to fix the problem.", "It is believed that the update fixes the problem."],
+          "explanation": "Passive reporting: is believed to + verb."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "People think that the thieves hacked the system last night.",
+          "keyword": "thought",
+          "answers": [
+            "The thieves are thought to have hacked the system last night.",
+            "It is thought that the thieves hacked the system last night."
+          ],
+          "explanation": "Earlier action: to have + past participle."
+        },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "AI is said to changing the way we work.", "answers": ["AI is said to be changing the way we work.", "AI is said to change the way we work."], "explanation": "to be + -ing for an action in progress." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "He is said that he invented the first app.", "answers": ["He is said to have invented the first app.", "It is said that he invented the first app."], "explanation": "Don't mix the patterns." },
+        { "type": "gap", "prompt": "It ___ (report) that the company will cut some jobs next year.", "answers": ["is reported", "was reported"], "explanation": "It + passive reporting verb + that-clause." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "future-probability",
+      "title": "Future probability: likely to, bound to and other ways to predict",
+      "level": "B2",
+      "summary": "We predict the future with different degrees of certainty. Be sure to and be bound to say you are almost certain; be likely to and will probably say it is probable; may well, might and could say it is possible; be unlikely to says it is improbable. The right form shows exactly how confident you are.",
+      "summaryMn": "Ирээдүйг таамаглахдаа итгэлийн түвшин өөр өөр байдаг. Be sure to, be bound to — бараг тодорхой; be likely to, will probably — магадлал өндөр; may well, might, could — боломжтой; be unlikely to — магадлал бага. Зөв хэлбэрийг сонговол хэр итгэлтэй байгаагаа яг илэрхийлнэ.",
+      "structure": [
+        "Almost certain: will / is going to / is sure to / is certain to / is bound to + base verb → Technology is bound to get cheaper.",
+        "Probable: is likely to / is very likely to / will probably / the chances are (that) → Most offices are likely to use AI assistants.",
+        "It is likely / probable / possible + that + clause → It is likely that prices will fall. (Not: Prices are probable to fall.)",
+        "Possible: may well / might / could / there is a chance (that) / there is a possibility (that) → Driverless taxis could become common.",
+        "Improbable: is unlikely to / probably won't / there is little chance (that) → Robots are unlikely to replace teachers completely.",
+        "Word order with adverbs: will probably + verb, but probably won't + verb (not: won't probably) → She will probably agree. · She probably won't agree.",
+        "'Bound to' shows the speaker's belief, not an obligation. 'Is due to' = scheduled (The update is due to arrive on Friday); 'is set to' = expected soon in news (The company is set to launch a new assistant)."
+      ],
+      "usage": [
+        { "use": "Predicting with strong confidence", "example": "Smartphones are bound to get even more powerful.", "useMn": "Өндөр итгэлтэйгээр таамаглах" },
+        { "use": "Saying what is probable or improbable", "example": "Most cars are likely to be electric in twenty years, but petrol cars are unlikely to disappear completely.", "useMn": "Юу магадлалтай, юу магадлал багатайг хэлэх" },
+        { "use": "Showing real uncertainty", "example": "Robots could one day do all our housework, but nobody knows when.", "useMn": "Үнэхээр тодорхойгүй байгааг илэрхийлэх" },
+        { "use": "Formal predictions in news, reports and essays", "example": "The company is set to launch a new assistant next year.", "useMn": "Мэдээ, тайлан, эссэд албан ёсны таамаглал хэлэх" }
+      ],
+      "examples": [
+        { "en": "Online shopping is bound to grow as delivery gets faster.", "note": "bound to = the speaker is almost sure." },
+        { "en": "Employers are likely to ask for digital skills in almost every job.", "note": "likely to + base verb." },
+        { "en": "It is unlikely that machines will ever understand humour completely.", "note": "It is unlikely that + clause." },
+        { "en": "Many offices will probably use AI assistants, but some probably won't.", "note": "will probably / probably won't: the adverb moves in the negative." },
+        { "en": "There is a real possibility that voice assistants will replace many apps.", "note": "possibility that + clause (or possibility of + -ing)." }
+      ],
+      "contrast": {
+        "with": "likely to vs probably · bound to vs have to · likely vs probable",
+        "pairs": [
+          {
+            "a": "Self-driving cars are likely to become common.",
+            "b": "Self-driving cars will probably become common.",
+            "why": "Same meaning. Likely is an adjective (be likely to + verb); probably is an adverb that comes after will but before won't.",
+            "whyMn": "Утга нь ижил. Likely — тэмдэг нэр (be likely to + үйл үг); probably — adverb, will-ийн дараа боловч won't-ийн өмнө орно."
+          },
+          { "a": "She is bound to pass the test.", "b": "She has to pass the test.", "why": "Bound to = I am sure that it will happen. Have to = it is necessary or required.", "whyMn": "Bound to = би тэгнэ гэдэгт итгэлтэй байна. Have to = заавал хийх ёстой." },
+          {
+            "a": "It is probable that prices will fall.",
+            "b": "Prices are likely to fall.",
+            "why": "Probable only works in 'It is probable that…'. For 'subject + to + verb', use likely.",
+            "whyMn": "Probable зөвхөн 'It is probable that…' бүтцэд орно. 'Subject + to + үйл үг' бүтцэд likely хэрэглэнэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "She is probable to win the prize.",
+          "right": "She is likely to win the prize. / It is probable that she will win the prize.",
+          "why": "Probable cannot be followed by a to-infinitive. Use likely, or use 'It is probable that…'.",
+          "whyMn": "Probable-ийн дараа to-infinitive орохгүй. Likely хэрэглэ, эсвэл 'It is probable that…' гэж хэл."
+        },
+        {
+          "wrong": "Robots won't probably replace doctors.",
+          "right": "Robots probably won't replace doctors.",
+          "why": "In a negative sentence the adverb goes before the auxiliary: probably won't, definitely won't.",
+          "whyMn": "Үгүйсгэлд adverb туслах үйл үгийн өмнө орно: probably won't, definitely won't."
+        },
+        {
+          "wrong": "There is a big possibility to lose our jobs.",
+          "right": "There is a big possibility that we will lose our jobs.",
+          "why": "After possibility use 'that + clause' or 'of + -ing' (a possibility of losing). Not a to-infinitive.",
+          "whyMn": "Possibility-ийн дараа 'that + өгүүлбэр' эсвэл 'of + -ing' орно, to-infinitive биш. Монголоор 'алдах боломж' гэдэг тул to-г хэрэглэдэг."
+        },
+        { "wrong": "AI is likely changing the world soon.", "right": "AI is likely to change the world soon.", "why": "Be likely is always followed by to + base verb (or by a that-clause with 'It').", "whyMn": "Be likely-ийн дараа үргэлж to + үйл үг орно." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "Which phrase shows the strongest certainty?", "options": ["might", "is likely to", "is bound to", "could"], "answer": 2, "explanation": "Be bound to = almost certain." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["She is probable to get the job.", "She is likely to getting the job.", "She is likely get the job.", "She is likely to get the job."], "answer": 3, "explanation": "likely + to + base verb." },
+        {
+          "type": "mcq",
+          "prompt": "Robots ___ replace teachers completely: most experts think the human side of teaching is too important.",
+          "options": ["are unlikely to", "are bound to", "are certain to", "are sure to"],
+          "answer": 0,
+          "explanation": "The sentence says it is improbable."
+        },
+        { "type": "mcq", "prompt": "Which sentence has the correct word order?", "options": ["Prices won't probably fall.", "Prices probably won't fall.", "Prices will not probably fall.", "Prices won't fall probably."], "answer": 1, "explanation": "probably goes before won't." },
+        { "type": "gap", "prompt": "Tickets for the launch event are ___ to sell out within hours.", "answers": ["bound"], "options": ["possible", "probable", "maybe", "bound"], "explanation": "bound to + verb." },
+        { "type": "gap", "prompt": "Many offices are very likely ___ use AI tools in the next five years.", "answers": ["to"], "explanation": "likely to + base verb." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "There is a real possibility ___ the app will be banned.", "answers": ["that"], "explanation": "possibility that + clause." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "She is probable to win the prize.",
+          "answers": ["She is likely to win the prize.", "She's likely to win the prize.", "It is probable that she will win the prize."],
+          "explanation": "Probable can't take to + verb."
+        },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Robots won't probably replace doctors.", "answers": ["Robots probably won't replace doctors.", "Robots will probably not replace doctors."], "explanation": "The adverb goes before won't." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "I'm sure that self-driving cars will become cheaper.",
+          "keyword": "bound",
+          "answers": ["Self-driving cars are bound to become cheaper."],
+          "explanation": "be bound to = be almost certain to."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It is not very probable that the company will survive.",
+          "keyword": "unlikely",
+          "answers": ["The company is unlikely to survive.", "It is unlikely that the company will survive."],
+          "explanation": "unlikely to + verb."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "technology-word-stress",
+      "title": "Word stress in technology words",
+      "category": "word_stress",
+      "explanation": "Technology vocabulary is full of long words, and their endings decide where the strongest syllable falls. (1) Words ending in -tion or -sion are stressed on the syllable just before the ending: autoMAtion, enCRYPtion, recogNItion. (2) Words ending in -ic or -ical are stressed on the syllable before the ending: autoMAtic, algoRITHmic. (3) Words ending in -ology are stressed on the syllable before -ology: techNOlogy. (4) Many words ending in -ial, -ience and -ency are stressed just before the ending: artiFIcial, inTELLigence, transPARency. In long words, the other syllables are weak and often contain /ə/.",
+      "explanationMn": "Технологийн үгсийн сан урт үгээр дүүрэн бөгөөд хамгийн хүчтэй үет төгсгөлөөс хамаарна. (1) -tion, -sion төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: autoMAtion, enCRYPtion, recogNItion. (2) -ic, -ical төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: autoMAtic, algoRITHmic. (3) -ology төгсгөлтэй үгэнд өргөлт -ology-ийн өмнөх үетэд: techNOlogy. (4) -ial, -ience, -ency төгсгөлтэй олон үгэнд өргөлт төгсгөлийн өмнөх үетэд: artiFIcial, inTELLigence, transPARency. Урт үгийн бусад үет сул бөгөөд ихэнхдээ /ə/ авиатай.",
+      "items": [
+        { "display": "autoMAtion /ˌɔːtəˈmeɪʃn/", "say": "automation", "tip": "Main stress on MA. The first syllable has a lighter secondary stress. The ending is /ʃn/, not 'shun' with a strong vowel." },
+        { "display": "enCRYPtion /ɪnˈkrɪpʃn/", "say": "encryption", "tip": "Stress CRYP. The first syllable is weak: /ɪn/." },
+        { "display": "recogNItion /ˌrekəɡˈnɪʃn/", "say": "recognition", "tip": "Stress NI, just before -tion. The middle syllable is weak: /ə/." },
+        { "display": "techNOlogy /tekˈnɒlədʒi/", "say": "technology", "tip": "Stress NOL. Words ending in -ology are stressed on the syllable before -ology." },
+        { "display": "artiFIcial /ˌɑːtɪˈfɪʃl/", "say": "artificial", "tip": "Stress FI. The ending -cial is a short /ʃl/." },
+        { "display": "inTELLigence /ɪnˈtelɪdʒəns/", "say": "intelligence", "tip": "Stress TELL. Say the ending -gence quickly: /dʒəns/." },
+        { "display": "algoRITHmic /ˌælɡəˈrɪðmɪk/", "say": "algorithmic", "tip": "Stress RITH, just before -ic. Compare: ALgorithm, algoRITHmic." },
+        { "display": "transPARency /trænsˈpærənsi/", "say": "transparency", "tip": "Stress PAR. The syllables after it are weak: /rənsi/." }
+      ],
+      "shadowing": [
+        {
+          "text": "Automation and artificial intelligence are changing technology.",
+          "stress": "autoMAtion and artiFIcial inTELLigence are CHANGing techNOlogy.",
+          "tip": "Four long words: stress MA, FI, TELL and NOL. Say 'and' and 'are' very quickly.",
+          "difficult": ["automation", "artificial", "intelligence", "technology"]
+        },
+        {
+          "text": "Facial recognition needs transparency and strong encryption.",
+          "stress": "FAcial recogNItion NEEDS transPARency and STRONG enCRYPtion.",
+          "tip": "Keep the rhythm steady: each stressed syllable comes at about the same time.",
+          "difficult": ["recognition", "transparency", "encryption"]
+        },
+        {
+          "text": "An algorithmic decision should be explained in simple language.",
+          "stress": "An algoRITHmic deCIsion should be exPLAINed in SIMple LANguage.",
+          "tip": "Stress RITH, CI, PLAIN, SIM and LAN. The words 'an', 'should', 'be' and 'in' are weak.",
+          "difficult": ["algorithmic", "decision", "explained"]
+        }
+      ],
+      "spokenForms": [
+        { "written": "is going to", "spoken": "/ɪz ˈɡəʊɪŋ tə/ → 'gonna' /ˈɡɒnə/", "note": "Informal speech: It's gonna change everything. Write 'going to' in essays, reports and formal emails." },
+        { "written": "likely to / bound to", "spoken": "/ˈlaɪkli tə/ · /ˈbaʊnd tə/", "note": "'To' is weak (/tə/) in these phrases, so they sound like one unit: 'likelyta', 'boundta'. Stress LIKE and BOUND." },
+        { "written": "want to", "spoken": "/ˈwɒnə/ ('wanna')", "note": "Informal speech only. Don't write 'wanna' in essays or formal emails." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-04-l1",
+      "title": "Can we trust the algorithm?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for artificial intelligence and its risks",
+        "Follow the argument of a long magazine article and identify the writer's attitude",
+        "Explain in your own words why an automated decision can be unfair"
+      ],
+      "warmup": {
+        "intro": "Think about your phone today. Which decisions did a computer program make for you: the video you watched, the route you took, the advert you saw? Do you know how those decisions were made?",
+        "questions": [
+          { "type": "mcq", "prompt": "What is an algorithm?", "options": ["A cable that connects two devices", "A very fast type of computer", "A person who writes websites", "A set of step-by-step rules that a computer follows"], "answer": 3, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'Can We Trust the Algorithm?'. What is the writer probably going to discuss?",
+            "options": [
+              "Whether we can rely on decisions made by software",
+              "How to build a computer at home",
+              "Which phone is best to buy",
+              "How to learn a language online"
+            ],
+            "answer": 0,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "'Trust the algorithm' asks whether decisions made by software are reliable."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "algorithm",
+          "pos": "noun",
+          "ipa": "/ˈælɡərɪðəm/",
+          "definition": "a set of step-by-step rules that a computer follows to solve a problem or make a decision",
+          "mn": "алгоритм (компьютер асуудал шийдэх, шийдвэр гаргахдаа дагадаг алхам алхмын дүрэм)",
+          "examples": ["A social media algorithm decides which posts you see first.", "The bank's algorithm rejected her loan application in a few seconds."],
+          "collocations": ["a search algorithm", "a recommendation algorithm", "run an algorithm", "the algorithm decides"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't confuse 'algorithm' with 'logarithm' (a maths word). The stress is on the first syllable: ALgorithm, and the adjective is 'algorithmic'.",
+          "note": "In everyday news English people often say 'the algorithm' about the system that chooses what you see on a platform.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "machine learning",
+          "pos": "noun (uncountable)",
+          "ipa": "/məˈʃiːn ˌlɜːnɪŋ/",
+          "definition": "a type of artificial intelligence in which computers learn from large amounts of data instead of following fixed instructions",
+          "mn": "машин сургалт (компьютер өгөгдлөөс өөрөө суралцдаг хиймэл оюун ухааны нэг төрөл)",
+          "examples": ["Machine learning allows email programs to recognise spam without being given a list of rules.", "She is studying machine learning at university."],
+          "collocations": ["a machine learning model", "machine learning techniques", "use machine learning", "machine learning and AI"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: say 'machine learning is useful', not 'a machine learning'. Before a noun it is often hyphenated: a machine-learning model.",
+          "note": "Machine learning is one part of AI; it is not another word for AI.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "training data",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈtreɪnɪŋ ˌdeɪtə/",
+          "definition": "the information that is used to teach an AI system how to do a task",
+          "mn": "сургалтын өгөгдөл (AI системд ажлыг заахад ашигладаг мэдээлэл)",
+          "examples": ["The quality of the training data decides how good the system is.", "If the training data contains mistakes, the AI will repeat them."],
+          "collocations": ["biased training data", "high-quality training data", "feed training data into a model", "a lack of training data"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Treat 'data' as uncountable in everyday English: 'the training data is', not 'a training datum'.",
+          "note": "Very common in articles about AI. A related word is 'dataset' (one collection of data).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "chatbot",
+          "pos": "noun",
+          "ipa": "/ˈtʃætbɒt/",
+          "definition": "a computer program that talks with people in writing or speech, often to answer questions",
+          "mn": "чатбот (хүнтэй бичгээр эсвэл яриагаар харилцаж, асуултад хариулдаг компьютерийн програм)",
+          "examples": ["I asked the airline's chatbot about my luggage, but it couldn't help me.", "Many companies now use a chatbot to answer simple questions at night."],
+          "collocations": ["an AI chatbot", "a customer service chatbot", "talk to a chatbot", "chatbot responses"],
+          "synonyms": ["virtual assistant"],
+          "antonyms": [],
+          "mistake": "The second part is 'bot' /bɒt/ (short for 'robot'), not 'boat'.",
+          "note": "Written as one word. Newer chatbots based on large language models can write long texts, but older ones only followed simple scripts.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "generate",
+          "pos": "verb",
+          "ipa": "/ˈdʒenəreɪt/",
+          "definition": "to produce or create something, especially by using a computer or machine",
+          "mn": "үүсгэх, бий болгох (ялангуяа компьютер, машинаар)",
+          "examples": ["AI tools can generate images from a short written description.", "The software generates a full report from a few notes."],
+          "collocations": ["generate text / images / ideas", "generate income", "generate interest", "computer-generated"],
+          "synonyms": ["produce", "create"],
+          "antonyms": [],
+          "mistake": "Stress the first syllable of the verb: GEN-er-ate. The noun 'generation' has its stress on the third syllable: gen-er-A-tion.",
+          "note": "'Generative AI' means AI that creates new text, pictures or sound.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "sophisticated",
+          "pos": "adjective",
+          "ipa": "/səˈfɪstɪkeɪtɪd/",
+          "definition": "very advanced and complex, and developed with a lot of skill",
+          "mn": "нарийн боловсруулсан, дэвшилтэт, төвөгтэй (техник хувьд); боловсронгуй",
+          "examples": ["Modern chatbots use sophisticated language models.", "The hackers used a sophisticated method to avoid being detected."],
+          "collocations": ["sophisticated software", "a sophisticated system", "increasingly sophisticated", "a sophisticated attack"],
+          "synonyms": ["advanced", "complex"],
+          "antonyms": ["basic", "simple"],
+          "mistake": "Don't use 'sophisticated' just to mean 'difficult' or 'complicated'. It is a positive word about skill and advanced design, so you cannot say 'a sophisticated problem'.",
+          "note": "With people, 'sophisticated' means experienced and elegant, with good taste.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "autonomous",
+          "pos": "adjective",
+          "ipa": "/ɔːˈtɒnəməs/",
+          "definition": "able to act and make decisions without being controlled by a person",
+          "mn": "бие даасан, хүний удирдлагагүйгээр өөрөө шийдвэр гаргаж ажилладаг",
+          "examples": ["Autonomous vehicles use cameras and sensors to drive without a human driver.", "The drone is fully autonomous: it chooses its own route."],
+          "collocations": ["an autonomous vehicle", "autonomous weapons", "fully autonomous", "autonomous decision-making"],
+          "synonyms": ["self-governing"],
+          "antonyms": ["manual", "controlled"],
+          "mistake": "Stress the second syllable: auTOnomous. Don't confuse it with 'automatic': an automatic door follows one fixed rule, but an autonomous system also decides what to do.",
+          "note": "The noun is 'autonomy'. It is also used for people and regions: an autonomous region.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "surveillance",
+          "pos": "noun (uncountable)",
+          "ipa": "/səˈveɪləns/",
+          "definition": "the careful watching of a person or place, especially by the police or a government",
+          "mn": "хяналт, тандалт, ажиглалт (камер, мэдээллээр хүмүүсийг ажиглах)",
+          "examples": ["Cameras with facial recognition have increased surveillance in city centres.", "Many people worry about online surveillance by companies as well as by governments."],
+          "collocations": ["mass surveillance", "under surveillance", "surveillance cameras", "CCTV surveillance"],
+          "synonyms": ["monitoring"],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'increased surveillance', not 'a surveillance' or 'surveillances'. Don't confuse it with 'supervision' (watching someone in order to help or manage them).",
+          "note": "A formal word that is usually negative. For everyday use, 'monitoring' is more neutral.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "facial recognition",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌfeɪʃl ˌrekəɡˈnɪʃn/",
+          "definition": "technology that identifies a person by scanning the shape of their face",
+          "mn": "царай таних технологи",
+          "examples": ["My phone uses facial recognition instead of a password.", "Some cities have restricted the use of facial recognition by the police."],
+          "collocations": ["facial recognition software", "facial recognition technology", "use facial recognition", "a facial recognition system"],
+          "synonyms": ["face recognition"],
+          "antonyms": [],
+          "note": "Don't confuse 'recognition' (saying who someone is) with 'detection' (only finding a face in a picture). Stress: recogNItion.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "deepfake",
+          "pos": "noun",
+          "ipa": "/ˈdiːpfeɪk/",
+          "definition": "a fake video, picture or audio recording made with AI that looks or sounds real",
+          "mn": "дипфейк (хиймэл оюунаар хийсэн, жинхэнэ мэт харагдаж, сонсогддог хуурамч видео, зураг, дуу)",
+          "examples": ["The deepfake showed a politician saying something he had never said.", "It is becoming harder to spot a deepfake without special software."],
+          "collocations": ["a deepfake video", "spot a deepfake", "create a deepfake", "deepfake technology"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Write it as one word: 'deepfake', not 'deep fake'.",
+          "note": "A recent word, very common in news about misinformation and online safety.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "accountable",
+          "pos": "adjective",
+          "ipa": "/əˈkaʊntəbl/",
+          "definition": "responsible for your decisions and actions, and having to explain them if something goes wrong",
+          "mn": "хариуцлага хүлээх, хийсэн шийдвэр, үйлдлийнхээ төлөө хариу тайлагнах үүрэгтэй",
+          "examples": ["If an AI system makes a serious mistake, who should be held accountable: the company or the programmer?", "Politicians must be accountable to the voters."],
+          "collocations": ["hold someone accountable", "accountable to someone", "accountable for your actions", "legally accountable"],
+          "synonyms": ["responsible"],
+          "antonyms": [],
+          "mistake": "Use 'accountable to' a person or group and 'accountable for' a thing: accountable to the public for the decision. The noun is 'accountability'.",
+          "note": "Stronger than 'responsible': it suggests that you must explain what you did and accept the consequences.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "transparency",
+          "pos": "noun (uncountable)",
+          "ipa": "/trænsˈpærənsi/",
+          "definition": "the quality of being open and clear, so that people can see how decisions are made",
+          "mn": "ил тод байдал, нээлттэй байдал (шийдвэр хэрхэн гарсныг бусад харж болох байдал)",
+          "examples": ["Users are asking for more transparency about how the algorithm works.", "Transparency builds trust between a company and its customers."],
+          "collocations": ["greater transparency", "a lack of transparency", "transparency about / in", "full transparency"],
+          "synonyms": ["openness"],
+          "antonyms": ["secrecy"],
+          "mistake": "It is uncountable: 'more transparency', not 'more transparencies'. The adjective is 'transparent'.",
+          "note": "A formal word that is very common in news about technology, business and politics.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-trust-algorithm",
+        "title": "Can We Trust the Algorithm?",
+        "genre": "article",
+        "text": [
+          "Every day, algorithms make decisions that affect our lives. An algorithm decides which videos appear on your phone, which route your taxi takes and, increasingly, whether you are offered a loan or invited to a job interview. Most of these systems are built with machine learning: instead of following rules written by programmers, they find patterns in huge amounts of training data and use those patterns to make predictions. The results are often impressive. Yet a growing number of people are asking an uncomfortable question: can we trust a decision if nobody can explain how it was made?",
+          "The problem begins with the data. A system can only learn from the examples it is given, so if the training data reflects old prejudices, the algorithm is likely to repeat them. In one widely reported case, a large company is said to have stopped using a recruitment algorithm after discovering that it favoured male applicants. The programmers had not intended this; the system had simply learnt from ten years of past hiring decisions, which were themselves unfair. Nobody had told the machine to be biased, but nobody had checked what it was learning, either.",
+          "A second concern is transparency. The most sophisticated systems are sometimes described as 'black boxes': they give an answer, but even their creators cannot always say exactly why. This matters most when the stakes are high. If a hospital's software recommends one treatment rather than another, or a bank's software refuses a mortgage, the person affected has a right to ask for an explanation. 'The computer said no' is not good enough.",
+          "Closely connected is the question of who is accountable when something goes wrong. If an autonomous car causes an accident, is the owner responsible, or the manufacturer, or the engineer who wrote the code? Laws in many countries were written long before such questions existed, and lawyers are still arguing about the answers. Meanwhile, technology moves faster than regulation. Facial recognition, for example, is already used in airports and shops, although it is known to make more mistakes with some groups of people than with others.",
+          "None of this means that we should reject the technology. Algorithms are also reported to help doctors spot diseases earlier, and they can process information far faster than any human. The sensible approach, many experts argue, is to keep people in the loop. Important decisions should be checked by a human being; companies should be open about the data they use and the tests they have carried out; and users should have a simple way to challenge a result.",
+          "We are unlikely to stop using algorithms, and we probably shouldn't. But trust must be earned, not assumed. The best question to ask about any automated decision is a simple one: could somebody explain it to me in plain language, and who would answer for it if it were wrong?"
+        ],
+        "glossary": [
+          { "term": "prejudice", "meaning": "an unfair opinion about a group of people, formed without good reason", "mn": "өрөөсгөл үзэл, байр суурь" },
+          { "term": "mortgage", "meaning": "a loan from a bank that you use to buy a house", "mn": "орон сууц худалдаж авах банкны зээл (ипотек)" },
+          { "term": "black box", "meaning": "a system whose inner working you cannot see or understand", "mn": "дотоод үйл ажиллагааг нь харах, ойлгох боломжгүй систем" },
+          { "term": "keep someone in the loop", "meaning": "to make sure that someone is informed and involved", "mn": "хэн нэгнийг мэдээлэлтэй, оролцоотой байлгах" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main idea of the article?",
+            "options": [
+              "Algorithms are so dangerous that they should be banned.",
+              "Algorithms are useful, but we need to be able to question and check their decisions.",
+              "Machine learning is too complicated for ordinary people to understand.",
+              "Companies should stop collecting data about their customers."
+            ],
+            "answer": 1,
+            "explanation": "The writer accepts the technology but asks for explanations, human checks and accountability."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "The recruitment algorithm favoured men because its programmers told it to.", "answer": "false", "explanation": "Paragraph 2: the programmers had not intended this; the system learnt from past hiring decisions." },
+          { "type": "tfng", "tag": "detail", "prompt": "The article says that facial recognition is already used in some airports and shops.", "answer": "true", "explanation": "Paragraph 4." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer thinks that people should stop using algorithms.", "answer": "false", "explanation": "Paragraphs 5 and 6: 'None of this means that we should reject the technology'; 'we probably shouldn't'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Most large companies have replaced their human recruiters with algorithms.", "answer": "not_given", "explanation": "The article gives one example of a company but does not say how common this is." },
+          { "type": "short", "tag": "detail", "prompt": "According to the article, what are the most sophisticated systems sometimes called?", "answers": ["black boxes", "black box", "'black boxes'"], "explanation": "Paragraph 3." },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "An algorithm can only learn from the {1} it is given, so it may repeat old prejudices. Another problem is a lack of {2}, because even the creators of some systems cannot explain a decision. Many experts suggest that a {3} being should check important decisions.",
+            "bank": ["data", "transparency", "human", "price", "speed"],
+            "answers": ["data", "transparency", "human"]
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, 'when the stakes are high' means when…",
+            "options": [
+              "the technology is very expensive",
+              "the system is difficult to use",
+              "the decision could have serious consequences",
+              "the answer arrives very quickly"
+            ],
+            "answer": 2,
+            "explanation": "The examples are medical treatment and a mortgage: serious consequences for people."
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the writer include the phrase 'The computer said no'?",
+            "options": [
+              "To explain how a computer works",
+              "To suggest that computers never make mistakes",
+              "To praise the speed of banks",
+              "To show that an answer without an explanation is not acceptable"
+            ],
+            "answer": 3,
+            "explanation": "The writer says it 'is not good enough' because people have a right to an explanation."
+          },
+          {
+            "type": "mcq",
+            "tag": "reference",
+            "prompt": "In paragraph 4, 'such questions' refers to questions about…",
+            "options": [
+              "who is responsible when an automated system causes harm",
+              "how to write computer code",
+              "how fast cars can travel",
+              "which laws exist in other countries"
+            ],
+            "answer": 0,
+            "explanation": "The sentence before it asks who is responsible for the accident."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ___ showed the president saying something he had never said, but it was made by a computer.", "answers": ["deepfake"], "options": ["algorithm", "chatbot", "deepfake", "surveillance"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["accountable", "responsible and having to explain your actions"],
+            ["autonomous", "acting without human control"],
+            ["surveillance", "careful watching of people or places"],
+            ["transparency", "openness about how decisions are made"]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses 'sophisticated' correctly?",
+          "options": [
+            "The instructions were sophisticated, so I understood them easily.",
+            "I have a very sophisticated headache.",
+            "The museum has a sophisticated security system with sensors and hidden cameras.",
+            "He is a sophisticated person because he is very tall."
+          ],
+          "answer": 2
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "A computer follows an ___ when it makes a decision: a set of step-by-step rules.", "answers": ["algorithm"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which technology identifies a person by scanning the shape of their face?", "options": ["Machine learning", "A deepfake", "A chatbot", "Facial recognition"], "answer": 3 },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "According to the article, why did the recruitment algorithm favour men?",
+          "options": [
+            "It had learnt from past hiring decisions that were themselves unfair.",
+            "It could not read women's names.",
+            "The programmers wrote a rule that preferred men.",
+            "It was copied from another company."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2-04-l2",
+      "title": "Will robots take our jobs?",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Report what is said, believed and expected with passive reporting structures",
+        "Choose the right infinitive: to be, to be + -ing or to have + past participle",
+        "Use 9 words for automation and the future of work",
+        "Give and defend an opinion about automation and jobs"
+      ],
+      "warmup": {
+        "intro": "Which jobs could robots or software do instead of people in the next twenty years? Which jobs will always need human beings? Try the questions below.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is a passive reporting structure?", "options": ["People say that the company is growing.", "The company is said to be growing.", "The company says it is growing.", "They said the company grew."], "answer": 1, "skill": "grammar" },
+          { "type": "mcq", "prompt": "A job is 'repetitive' when you…", "options": ["earn a very high salary", "work from home", "do the same thing again and again", "work with new technology every day"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "automation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌɔːtəˈmeɪʃn/",
+          "definition": "the use of machines and computers to do work that people used to do",
+          "mn": "автоматжуулалт (хүний хийдэг ажлыг машин, компьютерээр гүйцэтгэх)",
+          "examples": ["Automation has changed car factories: robots now do most of the welding.", "Many workers fear that automation will take their jobs."],
+          "collocations": ["factory automation", "increased automation", "the rise of automation", "automation of routine tasks"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Automation' is a noun; the adjective is 'automatic' and the verb is 'automate'. Don't say 'automation machine' for a machine that works by itself: say 'automatic machine'.",
+          "note": "Stress: autoMAtion. It is uncountable: 'automation is spreading', not 'automations'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "workforce",
+          "pos": "noun",
+          "ipa": "/ˈwɜːkfɔːs/",
+          "definition": "all the people who work in a company, an industry or a country",
+          "mn": "ажиллах хүч, нийт ажилчид",
+          "examples": ["The company has a workforce of about two thousand people.", "A skilled workforce attracts foreign investment."],
+          "collocations": ["a skilled workforce", "the global workforce", "join the workforce", "reduce the workforce"],
+          "synonyms": ["staff", "employees"],
+          "antonyms": [],
+          "mistake": "'Workforce' means all the workers as a group. For one person, say 'worker' or 'employee', not 'a workforce'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "redundant",
+          "pos": "adjective",
+          "ipa": "/rɪˈdʌndənt/",
+          "definition": "no longer needed in your job, so that your employer tells you to leave",
+          "mn": "ажлын байр нь хасагдсан, илүүдсэн (ажилтны тухай)",
+          "examples": ["She was made redundant when the factory closed.", "Thousands of workers have been made redundant as machines took over their tasks."],
+          "collocations": ["be made redundant", "redundant workers", "redundancy pay", "a redundant job"],
+          "synonyms": ["laid off"],
+          "antonyms": [],
+          "mistake": "In British English, 'redundant' means you lose your job because the job no longer exists, not because you did something wrong. For that, use 'fired' or 'dismissed'.",
+          "note": "The noun is 'redundancy'. American English usually says 'laid off'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "productivity",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌprɒdʌkˈtɪvəti/",
+          "definition": "how much work a person, machine or company does in a certain time",
+          "mn": "бүтээмж (тодорхой хугацаанд хэр их ажил хийх)",
+          "examples": ["New software has raised productivity in our office.", "Working fewer hours can sometimes improve productivity."],
+          "collocations": ["boost productivity", "increase productivity", "a drop in productivity", "productivity gains"],
+          "synonyms": ["efficiency"],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'higher productivity', not 'a productivity' or 'productivities'. The adjective is 'productive'.",
+          "note": "Stress: productiVITy.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "outsource",
+          "pos": "verb",
+          "ipa": "/ˈaʊtsɔːs/",
+          "definition": "to pay another company to do work that your own company used to do",
+          "mn": "гадны байгууллагаар гүйцэтгүүлэх (аутсорсинг хийх)",
+          "examples": ["Many firms outsource their customer service to call centres abroad.", "The company decided to outsource its IT support."],
+          "collocations": ["outsource work", "outsource jobs", "outsource to another country", "outsource production"],
+          "synonyms": ["contract out"],
+          "antonyms": [],
+          "mistake": "Don't use it for giving a task to a colleague. For that, say 'delegate'. 'Outsource' always means a different company.",
+          "note": "The noun is 'outsourcing'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "streamline",
+          "pos": "verb",
+          "ipa": "/ˈstriːmlaɪn/",
+          "definition": "to make a system or process simpler and more efficient by removing unnecessary steps",
+          "mn": "оновчтой болгох, үйл явцыг хялбарчлах (шаардлагагүй алхмыг хасаж)",
+          "examples": ["The new app streamlines the booking process.", "The hospital used software to streamline its paperwork."],
+          "collocations": ["streamline a process", "streamline operations", "streamline procedures", "a streamlined service"],
+          "synonyms": ["simplify"],
+          "antonyms": [],
+          "mistake": "Use it for processes, systems and procedures, not for people. You streamline a process, but you don't 'streamline a worker'.",
+          "note": "Common in business English, often as the adjective 'streamlined'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "repetitive",
+          "pos": "adjective",
+          "ipa": "/rɪˈpetətɪv/",
+          "definition": "involving the same action again and again, so that it becomes boring",
+          "mn": "давтагддаг, нэг хэвийн (ажил, үйлдэл)",
+          "examples": ["Robots are ideal for repetitive jobs on production lines.", "Repetitive work can make people lose concentration."],
+          "collocations": ["repetitive tasks", "repetitive work", "boring and repetitive", "repetitive strain injury"],
+          "synonyms": ["monotonous"],
+          "antonyms": ["varied"],
+          "mistake": "Don't confuse 'repetitive' with 'repeated'. 'Repeated warnings' means warnings given more than once; 'repetitive work' is work that is boring because it never changes.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "job security",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈdʒɒb sɪˌkjʊərəti/",
+          "definition": "the fact that your job is safe and you are unlikely to lose it",
+          "mn": "ажлын байрны тогтвортой байдал, ажлаа алдахгүй гэсэн баталгаа",
+          "examples": ["Many workers value job security more than a high salary.", "Automation has made job security a worry even for skilled workers."],
+          "collocations": ["offer job security", "a lack of job security", "worry about job security", "job security and a good pension"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'job security', not 'a job security' or 'job securities'. Don't confuse it with 'social security', which is money paid by the state to people who cannot work.",
+          "note": "Very common when people talk about the future of work and about temporary or gig work.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "skills gap",
+          "pos": "noun",
+          "ipa": "/ˈskɪlz ɡæp/",
+          "definition": "the difference between the skills that employers need and the skills that workers have",
+          "mn": "ур чадварын зөрүү (ажил олгогчид хэрэгтэй ур чадвар ба ажилтнуудын чадварын зөрүү)",
+          "examples": ["There is a skills gap in the technology sector: too few people can write code.", "Training programmes aim to close the skills gap."],
+          "collocations": ["close the skills gap", "bridge the skills gap", "a growing skills gap", "a digital skills gap"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use the plural 'skills' in this phrase: 'skills gap', not 'skill gap'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "passive-reporting-structures",
+      "speaking": {
+        "id": "s-automation-jobs",
+        "type": "opinion",
+        "prompt": "Do you think that automation will destroy more jobs than it creates? Give your opinion with reasons and examples. Use at least three passive reporting structures, for example 'It is said that…', '… is expected to…', '… is believed to have…'.",
+        "promptMn": "Автоматжуулалт шинээр бий болгохоосоо илүү олон ажлын байр устгана гэж та бодож байна уу? Санал бодлоо шалтгаан, жишээгээр дэмжиж хэл. Дор хаяж гурван passive reporting бүтэц хэрэглээрэй, жишээ нь 'It is said that…', '… is expected to…', '… is believed to have…'.",
+        "points": [
+          "Your main opinion",
+          "Jobs that are already changing or disappearing",
+          "New jobs or benefits that technology may create",
+          "What workers and governments should do",
+          "A balanced conclusion"
+        ],
+        "phrases": [
+          "It is often said that…",
+          "… is widely believed to…",
+          "… is expected to…",
+          "In my view, …",
+          "On the other hand, …",
+          "On balance, …"
+        ],
+        "targetWords": ["automation", "workforce", "redundant", "productivity", "job security", "skills gap"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "It is often said that automation will destroy more jobs than it creates, but I'm not so sure. It is true that machines already do a lot of repetitive work in factories, and some workers have been made redundant. Self-driving vehicles are expected to affect drivers in the coming decades, and customer service is said to be changing quickly because of chatbots. However, history suggests that new technology also creates work. Automation is believed to have raised productivity in many industries, and higher productivity can help companies to grow and to hire people with different skills. The real danger, in my view, is a skills gap. If workers cannot learn new skills quickly, many of them will lose their job security. So governments and companies should pay for training, and the whole workforce should expect to keep learning. On balance, I think automation will change jobs more than it destroys them."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "When a company no longer needs a worker's job, the worker is made ___.", "options": ["productive", "repetitive", "streamlined", "redundant"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Many firms ___ their customer service to call centres in other countries to save money.", "answers": ["outsource"], "options": ["streamline", "outsource", "retrain", "generate"] },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Automation is believed to has created millions of new jobs.",
+            "Automation is believed to have created millions of new jobs.",
+            "It is believed automation to have created millions of new jobs.",
+            "Automation believed to have created millions of new jobs."
+          ],
+          "answer": 1,
+          "explanation": "Subject + is believed + to have + past participle."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The factory is said to employing five thousand people.",
+          "answers": ["The factory is said to employ five thousand people.", "The factory is said to be employing five thousand people."],
+          "explanation": "to + base verb, or to be + -ing for an action in progress."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "People expect that productivity will rise next year.",
+          "keyword": "expected",
+          "answers": ["Productivity is expected to rise next year.", "It is expected that productivity will rise next year."]
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A job that involves doing the same task again and again is…", "options": ["sophisticated", "autonomous", "repetitive", "transparent"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-04-l3",
+      "title": "Switched on: digital habits",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed radio interview about digital habits and attention",
+        "Use 9 words for digital life, privacy and wellbeing (digital footprint, phishing, echo chamber, attention span)",
+        "Put the stress on the right syllable in technology words ending in -tion, -ic, -ogy and -ial",
+        "Discuss the advantages and disadvantages of living a digital life"
+      ],
+      "warmup": {
+        "intro": "How many hours a day do you spend on your phone? Do you think that is too much, too little or about right? What do you do when you want to take a break from your devices?",
+        "questions": [
+          { "type": "mcq", "prompt": "A 'digital detox' is a period of time when you…", "options": ["post more on social media", "buy new technology", "learn to write computer code", "stop using your phone and other devices to relax"], "answer": 3, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear an interview with a researcher who studies how people use technology. What is the interview probably about?",
+            "options": [
+              "How digital habits affect our attention and wellbeing",
+              "How to repair a broken phone",
+              "The history of the telephone",
+              "Which social media app is the most popular"
+            ],
+            "answer": 0,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "digital footprint",
+          "pos": "noun",
+          "ipa": "/ˌdɪdʒɪtl ˈfʊtprɪnt/",
+          "definition": "the trail of information about you that is left online when you use the internet",
+          "mn": "дижитал мөр (интернетэд хэрэглэх үед таны тухай үлддэг мэдээллийн мөр)",
+          "examples": ["Every photo you post adds to your digital footprint.", "Employers often check a candidate's digital footprint before an interview."],
+          "collocations": ["leave a digital footprint", "reduce your digital footprint", "a large digital footprint", "manage your digital footprint"],
+          "synonyms": ["online trail"],
+          "antonyms": [],
+          "mistake": "Don't mix it up with 'carbon footprint' (the effect of your life on the climate). The pattern is the same, but the meaning is different.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "data breach",
+          "pos": "noun",
+          "ipa": "/ˈdeɪtə ˌbriːtʃ/",
+          "definition": "an event in which private information is seen or stolen by people who should not have it",
+          "mn": "өгөгдөл алдагдах, нууц мэдээлэл задрах хэрэг",
+          "examples": ["After the data breach, the company asked all its customers to change their passwords.", "A data breach exposed the details of thousands of users."],
+          "collocations": ["suffer a data breach", "a major data breach", "report a data breach", "a security breach"],
+          "synonyms": ["leak"],
+          "antonyms": [],
+          "mistake": "Say 'breach' /briːtʃ/, not 'breech' or 'beach'. It is a noun here; the verb 'to breach' means to break through security or a rule.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "phishing",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈfɪʃɪŋ/",
+          "definition": "the crime of sending fake emails or messages to trick people into giving passwords or bank details",
+          "mn": "фишинг (нууц үг, банкны мэдээллийг залилж авах хуурамч имэйл, мессеж илгээх гэмт хэрэг)",
+          "examples": ["I almost fell for a phishing email that looked exactly like a message from my bank.", "Never click on a link in a suspicious message: it could be phishing."],
+          "collocations": ["a phishing email", "a phishing scam", "fall for phishing", "a phishing attack"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is spelt with 'ph', not 'f', but it sounds exactly like 'fishing'.",
+          "note": "The idea is that criminals 'fish' for your personal details.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "encryption",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɪnˈkrɪpʃn/",
+          "definition": "the process of changing information into a secret code so that only the right people can read it",
+          "mn": "шифрлэлт (мэдээллийг зөвхөн эрх бүхий хүн уншихаар нууц код болгон хувиргах)",
+          "examples": ["Messaging apps use encryption so that nobody else can read your messages.", "Strong encryption protects your bank details."],
+          "collocations": ["end-to-end encryption", "strong encryption", "use encryption", "encryption software"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The verb is 'encrypt' and the adjective is 'encrypted': an encrypted message, not 'an encryption message'.",
+          "note": "Stress: enCRYPtion.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "cyberbullying",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈsaɪbəˌbʊliɪŋ/",
+          "definition": "the use of the internet or phones to frighten or upset someone, especially a young person",
+          "mn": "кибер дээрэлхэлт (интернэт, утсаар хүнийг айлгах, гомдоох)",
+          "examples": ["Schools have started to teach students how to respond to cyberbullying.", "Cyberbullying can be especially painful because the messages follow a child home."],
+          "collocations": ["a victim of cyberbullying", "report cyberbullying", "tackle cyberbullying", "online bullying"],
+          "synonyms": ["online bullying"],
+          "antonyms": [],
+          "mistake": "The person who does it is a 'cyberbully', and the act is 'cyberbullying'. Don't say 'cyber-bullied' as a noun.",
+          "note": "Written as one word. The first part rhymes with 'high': /saɪ/.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "echo chamber",
+          "pos": "noun",
+          "ipa": "/ˈekəʊ ˌtʃeɪmbə/",
+          "definition": "a situation, especially online, in which you only hear opinions like your own, so your beliefs are never challenged",
+          "mn": "цуурайн өрөө (зөвхөн өөртэй адил санааг сонсож, үзэл бодол нь давтан батлагддаг орчин)",
+          "examples": ["Social media can become an echo chamber if you only follow people who agree with you.", "Breaking out of an echo chamber means listening to opinions you disagree with."],
+          "collocations": ["live in an echo chamber", "an online echo chamber", "break out of an echo chamber", "a political echo chamber"],
+          "synonyms": ["filter bubble"],
+          "antonyms": [],
+          "mistake": "Use the preposition 'in': 'live in an echo chamber', not 'on'.",
+          "note": "A metaphor from a room where sounds echo. 'Filter bubble' is a similar idea: an algorithm shows you only what you already like.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "digital detox",
+          "pos": "noun",
+          "ipa": "/ˌdɪdʒɪtl ˈdiːtɒks/",
+          "definition": "a period of time when you stop using phones, computers and other devices, in order to relax",
+          "mn": "дижитал детокс (утас, компьютер зэрэг төхөөрөмжийг хэсэг хугацаанд ашиглахаа больж амрах)",
+          "examples": ["I'm planning a weekend digital detox in the mountains, where there is no phone signal.", "After a stressful month at work, she decided to do a digital detox."],
+          "collocations": ["go on a digital detox", "do a digital detox", "a weekend digital detox", "need a digital detox"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use 'do' or 'go on' a digital detox, not 'make a digital detox'.",
+          "note": "Informal and playful: 'detox' normally means cleaning poisons from the body.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "attention span",
+          "pos": "noun",
+          "ipa": "/əˈtenʃn spæn/",
+          "definition": "the length of time that you can concentrate on one thing",
+          "mn": "анхаарлаа төвлөрүүлж чадах хугацаа",
+          "examples": ["Short videos may be shortening our attention span.", "Young children have a short attention span."],
+          "collocations": ["a short attention span", "a long attention span", "shorten attention spans", "the average attention span"],
+          "synonyms": ["concentration"],
+          "antonyms": [],
+          "mistake": "Say 'a short attention span', not 'a small attention span'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "multitask",
+          "pos": "verb",
+          "ipa": "/ˌmʌltiˈtɑːsk/",
+          "definition": "to do more than one job or activity at the same time",
+          "mn": "нэг дор хэд хэдэн ажил хийх",
+          "examples": ["I can't multitask: if I answer emails while I am talking on the phone, I make mistakes.", "People who multitask often do each task less well."],
+          "collocations": ["be able to multitask", "try to multitask", "the ability to multitask", "multitask on your phone"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is a verb: 'I multitask', not 'I do multitask' or 'I make multitask'. The noun is 'multitasking'.",
+          "note": "Many job adverts ask for 'the ability to multitask', although research suggests that people are not as good at it as they think.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-digital-habits",
+        "title": "Are our phones changing the way we think?",
+        "kind": "interview",
+        "context": "On a radio programme called Tech Talk, the presenter Nina asks Dr Ravi Menon, a researcher who studies how people use technology, about digital habits.",
+        "speakers": [
+          { "name": "Nina", "voice": "female", "accent": "en-GB" },
+          { "name": "Ravi", "voice": "male", "accent": "en-IN" }
+        ],
+        "lines": [
+          { "speaker": "Nina", "text": "Hello and welcome to Tech Talk. Today we're asking whether our phones are changing the way we think. With me is Dr Ravi Menon, who has spent the last ten years studying how people use technology. Ravi, thanks for joining us." },
+          { "speaker": "Ravi", "text": "Thanks for having me, Nina." },
+          { "speaker": "Nina", "text": "Let's start with the big claim. It's often said that our attention span is getting shorter. Is that true?" },
+          {
+            "speaker": "Ravi",
+            "text": "Well, it's a bit more complicated than that. It's certainly believed by a lot of people, and teachers tell me they see it every day. But the research is mixed. What I can say is that we're constantly switching between things: a message, a video, an email. And that switching has a cost."
+          },
+          { "speaker": "Nina", "text": "So we're not very good at multitasking?" },
+          {
+            "speaker": "Ravi",
+            "text": "Honestly, most of us aren't. We feel productive when we're doing three things at once, but studies suggest that people usually do each task less well and take longer overall. I try to do one thing at a time, which sounds old-fashioned, I know."
+          },
+          { "speaker": "Nina", "text": "I have to admit I check my phone first thing in the morning. Is that a problem?" },
+          {
+            "speaker": "Ravi",
+            "text": "Not necessarily. It depends on how it makes you feel. If you check your messages and then feel anxious all morning, it might be worth changing the habit. And a digital detox doesn't have to be dramatic, by the way. Even one phone-free evening a week can make a difference."
+          },
+          { "speaker": "Nina", "text": "And what about the news and social media? People worry about the echo chamber." },
+          {
+            "speaker": "Ravi",
+            "text": "That's a real concern. The apps are designed to show you more of what you already like, so if you only see opinions that match your own, you can end up in an echo chamber without even realising it. The simple solution is to follow a few people or sources that you disagree with."
+          },
+          { "speaker": "Nina", "text": "Any advice on staying safe online?" },
+          {
+            "speaker": "Ravi",
+            "text": "Yes, two things. First, be careful with messages asking for personal details. Phishing emails are getting more convincing, so if a message makes you panic, stop and check before you click. Second, think about your digital footprint. Before you post something, ask yourself whether you'd be happy for a future employer to see it in five years' time."
+          },
+          { "speaker": "Nina", "text": "Sensible advice. Dr Ravi Menon, thank you very much." },
+          { "speaker": "Ravi", "text": "My pleasure." }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How to choose a new phone",
+              "How technology affects our habits and thinking, and how to use it more wisely",
+              "Why teachers should ban phones",
+              "How to build a social media app"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Dr Menon's attitude to the claim that our attention span is getting shorter?",
+            "options": [
+              "He is sure that it is true.",
+              "He thinks it is complete nonsense.",
+              "He thinks the research is mixed, but that constant switching has a cost.",
+              "He has never heard of it."
+            ],
+            "answer": 2,
+            "explanation": "'The research is mixed. … switching has a cost.'"
+          }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Dr Menon has studied how people use technology for ten years.", "answer": "true", "explanation": "Nina's introduction." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to Dr Menon, what do studies suggest about people who multitask?",
+            "options": [
+              "They never make mistakes.",
+              "They complete every task faster.",
+              "They are always more productive.",
+              "They usually do each task less well."
+            ],
+            "answer": 3
+          },
+          { "type": "gap", "tag": "detail", "prompt": "Dr Menon says that even one ___ evening a week can make a difference.", "answers": ["phone-free", "phone free"], "explanation": "'Even one phone-free evening a week can make a difference.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Dr Menon never uses social media himself.", "answer": "not_given", "explanation": "He does not talk about his own use of social media." },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Dr Menon recommend to avoid an echo chamber?", "options": ["Follow a few people or sources you disagree with", "Delete all social media apps", "Stop reading the news", "Only follow close friends"], "answer": 0 },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does Dr Menon say that people should 'stop and check before you click'?",
+            "options": [
+              "Links always cost money.",
+              "Phishing emails are becoming more convincing.",
+              "Most emails are too long.",
+              "Computers run slowly after a click."
+            ],
+            "answer": 1
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Dr Menon suggests asking whether you would be happy for a future employer to see something you post.", "answer": "true" }
+        ],
+        "expressions": [
+          { "phrase": "It's a bit more complicated than that.", "meaning": "the real situation is not as simple as that", "mn": "Энэ нь тийм энгийн зүйл биш." },
+          { "phrase": "first thing in the morning", "meaning": "as soon as you wake up or start the day", "mn": "өглөө босмогцоо, өдрийн эхэнд" },
+          { "phrase": "Not necessarily.", "meaning": "that is not always true", "mn": "Заавал тийм биш." },
+          { "phrase": "in five years' time", "meaning": "five years from now", "mn": "таван жилийн дараа" }
+        ]
+      },
+      "pronunciation": "technology-word-stress",
+      "speaking": {
+        "id": "s-digital-life",
+        "type": "discussion",
+        "prompt": "How has technology changed the way we live, work and communicate? Discuss the advantages and the disadvantages, and say whether you think our digital habits are healthy. Give examples from your own life.",
+        "promptMn": "Технологи бидний амьдрал, ажил, харилцааг хэрхэн өөрчилсөн бэ? Давуу тал, сул талыг хэлэлцэж, дижитал зуршил маань эрүүл мөн үү гэдгээ хэл. Өөрийн амьдралаас жишээ ав.",
+        "points": [
+          "Your main view",
+          "Advantages: communication, information, convenience",
+          "Disadvantages: attention, privacy, bullying, echo chambers",
+          "An example from your own life",
+          "What you would change about your habits"
+        ],
+        "phrases": [
+          "On the one hand, … on the other hand, …",
+          "It is often said that…",
+          "To a certain extent, …",
+          "What worries me is that…",
+          "In my own experience, …"
+        ],
+        "targetWords": ["digital footprint", "attention span", "multitask", "digital detox", "echo chamber", "cyberbullying"],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "On the one hand, technology has made life much easier. I can talk to my family abroad every day, and I can find almost any information in seconds. On the other hand, I'm not sure our digital habits are always healthy. It is often said that our attention span is getting shorter, and in my own experience it's true: I find it hard to read a book for an hour without checking my phone. I also try to multitask, but I usually make more mistakes. What worries me most is privacy. Everything we post adds to our digital footprint, and many people don't think about who might see it later. Cyberbullying is another serious problem, especially for teenagers. To a certain extent we can protect ourselves, for example by following people with different opinions so that we don't live in an echo chamber. Personally, I'd like to try a digital detox for one day every week."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match to make common phrases.",
+          "pairs": [
+            ["suffer a", "data breach"],
+            ["leave a digital", "footprint"],
+            ["a short attention", "span"],
+            ["end-to-end", "encryption"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I almost clicked on a ___ email that looked exactly like a message from my bank.", "answers": ["phishing"], "options": ["multitask", "encryption", "footprint", "phishing"] },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Where is the main stress in 'encryption'?",
+          "options": ["en-CRYP-tion", "EN-cryp-tion", "en-cryp-TION"],
+          "answer": 0,
+          "explanation": "Words ending in -tion take the main stress on the syllable before the ending: enCRYPtion."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A person who lives in an 'echo chamber' mostly hears…", "options": ["opinions that are similar to their own", "very loud music", "news from other countries", "advertisements"], "answer": 0 },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "prompt": "What does Dr Menon say about multitasking?",
+          "options": [
+            "It makes people more productive.",
+            "People usually do each task less well and take longer.",
+            "It is impossible to do.",
+            "It is only a problem for teenagers."
+          ],
+          "answer": 1
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "People who try to ___ often do each task less well.", "answers": ["multitask"] }
+      ]
+    },
+    {
+      "id": "b2-04-l4",
+      "title": "Life in twenty years",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for the effects and risks of new technology (unprecedented, implication, regulate, dependence)",
+        "Make predictions with the right degree of certainty: bound to, likely to, unlikely to, may well",
+        "Use natural phrases for predicting and for discussing uncertainty",
+        "Write an opinion essay predicting how AI will change life (240–280 words)"
+      ],
+      "warmup": {
+        "intro": "Imagine your life in twenty years' time. Which technologies do you think will be completely normal then? Which ones do you hope will never arrive?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "In an opinion essay, which sentence is the best way to state your position?",
+            "options": [
+              "Everybody knows that AI is cool.",
+              "I dunno, maybe AI is good?",
+              "In this essay I will argue that AI will mostly benefit society.",
+              "AI! Wow! Amazing!"
+            ],
+            "answer": 2,
+            "skill": "writing",
+            "tag": "register"
+          },
+          { "type": "mcq", "prompt": "If a technology is 'intrusive', it…", "options": ["is very cheap", "makes your work faster", "is very difficult to repair", "affects your privacy in an unwelcome way"], "answer": 3, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "revolutionise",
+          "pos": "verb",
+          "ipa": "/ˌrevəˈluːʃənaɪz/",
+          "definition": "to change something completely and fundamentally",
+          "mn": "эрс өөрчлөх, хувьсгал хийх",
+          "examples": ["The internet has revolutionised the way we shop.", "AI could revolutionise medicine in the coming decades."],
+          "collocations": ["revolutionise the way we…", "revolutionise an industry", "completely revolutionise", "revolutionise education"],
+          "synonyms": ["transform"],
+          "antonyms": [],
+          "mistake": "British spelling is -ise (revolutionise); American spelling is -ize. The noun is 'revolution' and the adjective is 'revolutionary'.",
+          "note": "Often exaggerated in advertising: 'a product that will revolutionise your life'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "disrupt",
+          "pos": "verb",
+          "ipa": "/dɪsˈrʌpt/",
+          "definition": "to interrupt the normal way that something works, or to change an industry in a major way",
+          "mn": "тасалдуулах, хэвийн явцыг алдагдуулах; салбарыг эрс өөрчлөх",
+          "examples": ["Strikes disrupted train services for a week.", "New apps have disrupted the taxi industry."],
+          "collocations": ["disrupt services", "seriously disrupt", "disrupt an industry", "disrupt traffic"],
+          "synonyms": ["interrupt"],
+          "antonyms": [],
+          "mistake": "Don't confuse 'disrupt' with 'destroy'. To disrupt something is to interrupt or change it; to destroy it is to ruin it completely.",
+          "note": "In business English, 'disruptive technology' is often a neutral or even positive phrase: technology that changes a whole market.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "unprecedented",
+          "pos": "adjective",
+          "ipa": "/ʌnˈpresɪdentɪd/",
+          "definition": "never having happened or existed before",
+          "mn": "урьд өмнө байгаагүй, нүүр үзээгүй",
+          "examples": ["The speed of technological change is unprecedented.", "The company has grown at an unprecedented rate."],
+          "collocations": ["on an unprecedented scale", "an unprecedented level", "unprecedented growth", "an unprecedented crisis"],
+          "synonyms": ["unparalleled"],
+          "antonyms": ["normal"],
+          "mistake": "Don't use 'unprecedented' for something that is simply very big. It means that there has never been anything like it before.",
+          "note": "A formal word for news and essays. The noun 'precedent' means an earlier example.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "implication",
+          "pos": "noun",
+          "ipa": "/ˌɪmplɪˈkeɪʃn/",
+          "definition": "a possible future effect or result of an action or decision",
+          "mn": "үр дагавар, цаашдын нөлөө, учир холбогдол",
+          "examples": ["The ethical implications of AI need to be discussed now.", "This decision could have serious implications for jobs."],
+          "collocations": ["have implications for", "serious implications", "legal / ethical implications", "the implications of"],
+          "synonyms": ["consequence"],
+          "antonyms": [],
+          "mistake": "Say 'implications for' something, not 'implications to' or 'implications on'.",
+          "note": "Usually plural in this meaning. The verb is 'imply': an effect that is suggested, not stated directly.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "regulate",
+          "pos": "verb",
+          "ipa": "/ˈreɡjuleɪt/",
+          "definition": "to control an activity or industry by rules or laws",
+          "mn": "зохицуулах, хууль дүрмээр хянах",
+          "examples": ["Governments are trying to regulate the use of facial recognition.", "Banks are regulated more strictly than many other businesses."],
+          "collocations": ["regulate an industry", "strictly regulated", "regulate the use of", "poorly regulated"],
+          "synonyms": ["control"],
+          "antonyms": [],
+          "mistake": "Don't mix up 'regulate' with 'regular' (happening often). Stress the first syllable: REGulate.",
+          "note": "The noun 'regulation' can mean the process or a single rule: new regulations.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "undermine",
+          "pos": "verb",
+          "ipa": "/ˌʌndəˈmaɪn/",
+          "definition": "to make something weaker or less effective, especially slowly and gradually",
+          "mn": "сулруулах, аажмаар доройтуулах (итгэл, нэр хүнд, эрх мэдлийг)",
+          "examples": ["Deepfakes can undermine trust in the news.", "Constant criticism undermined her confidence."],
+          "collocations": ["undermine trust", "undermine confidence", "seriously undermine", "undermine authority"],
+          "synonyms": ["weaken"],
+          "antonyms": ["strengthen", "support"],
+          "mistake": "Stress the last syllable: underMINE. It always needs an object: you undermine something (trust, confidence, a plan). It is not used for physical things, so say 'weaken a wall', not 'undermine a wall'.",
+          "note": "Usually used with abstract nouns: trust, confidence, authority, democracy.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dependence",
+          "pos": "noun (uncountable)",
+          "ipa": "/dɪˈpendəns/",
+          "definition": "the state of needing something or someone and not being able to manage without them",
+          "mn": "хараат байдал, тулгуурлах байдал",
+          "examples": ["Our dependence on smartphones is growing every year.", "Over-dependence on technology can make us forget basic skills."],
+          "collocations": ["dependence on", "growing dependence", "reduce dependence on", "over-dependence"],
+          "synonyms": ["reliance"],
+          "antonyms": ["independence"],
+          "mistake": "Spelling: the noun is 'dependence' (-ence) and the adjective is 'dependent' (-ent). 'Dependant' (-ant) is a noun in British English for a person who relies on you for money.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "intrusive",
+          "pos": "adjective",
+          "ipa": "/ɪnˈtruːsɪv/",
+          "definition": "affecting your privacy or personal life in an unwelcome way",
+          "mn": "хувийн амьдралд халдсан, дарамтлах, зүй бусаар оролцсон",
+          "examples": ["Many users find the app's constant notifications intrusive.", "Some people think that location tracking is too intrusive."],
+          "collocations": ["intrusive questions", "intrusive advertising", "too intrusive", "feel intrusive"],
+          "synonyms": ["invasive"],
+          "antonyms": [],
+          "mistake": "Stress the second syllable: inTRUsive. The verb is 'intrude' (to enter a place or a situation without being invited).",
+          "note": "Always negative.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "pitfall",
+          "pos": "noun",
+          "ipa": "/ˈpɪtfɔːl/",
+          "definition": "a hidden danger or problem that you may not notice until it is too late",
+          "mn": "далд аюул, урхи, учирч болзошгүй бэрхшээл",
+          "examples": ["One of the pitfalls of online shopping is spending more than you planned.", "Before you start using new software, learn about the common pitfalls."],
+          "collocations": ["avoid the pitfalls", "common pitfalls", "potential pitfalls", "the pitfalls of"],
+          "synonyms": ["danger", "trap"],
+          "antonyms": [],
+          "mistake": "A pitfall is a danger on the way, not a failure. Say 'the pitfalls of using AI', not 'the pitfalls of AI failing'.",
+          "note": "Most often plural and followed by 'of' + noun or -ing.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "It's only a matter of time before…",
+          "meaning": "something will certainly happen eventually",
+          "mn": "…болох нь цаг хугацааны асуудал",
+          "register": "neutral",
+          "whenToUse": "To make a confident prediction in speech or in a personal essay. It sounds very sure, so avoid it when you want to be careful and balanced.",
+          "example": "It's only a matter of time before most cars drive themselves."
+        },
+        {
+          "phrase": "The chances are (that)…",
+          "meaning": "it is probable that…",
+          "mn": "…байх магадлал өндөр",
+          "register": "spoken",
+          "whenToUse": "In conversation and informal writing, for something that is probably true or will probably happen. In formal essays prefer 'It is likely that…'.",
+          "example": "The chances are that your next phone will have an AI assistant built in."
+        },
+        {
+          "phrase": "It remains to be seen whether…",
+          "meaning": "we do not know yet whether…",
+          "mn": "…эсэх нь одоохондоо тодорхойгүй",
+          "register": "formal",
+          "whenToUse": "In essays, reports and news, when the result is still unknown. A careful way to avoid predicting.",
+          "example": "It remains to be seen whether these new laws will protect ordinary users."
+        },
+        {
+          "phrase": "sooner or later",
+          "meaning": "at some time in the future, even if you do not know when",
+          "mn": "эрт орой нэг цагт",
+          "register": "neutral",
+          "whenToUse": "In speech and writing, to say that something is certain to happen eventually, with no exact time.",
+          "example": "Sooner or later, every company will have to decide how to use AI."
+        },
+        {
+          "phrase": "in the foreseeable future",
+          "meaning": "in the period of time that we can reasonably predict",
+          "mn": "ойрын ирээдүйд",
+          "register": "formal",
+          "whenToUse": "In essays and speeches. It is most often used in negatives: 'is unlikely to happen in the foreseeable future'.",
+          "example": "Robots are unlikely to replace teachers in the foreseeable future."
+        },
+        {
+          "phrase": "for better or worse",
+          "meaning": "whether the result is good or bad",
+          "mn": "сайн ч бай, муу ч бай",
+          "register": "neutral",
+          "whenToUse": "To introduce a change that you cannot avoid and that has both good and bad sides. Common in essays and speeches.",
+          "example": "For better or worse, smartphones have become part of daily life."
+        }
+      ],
+      "grammar": "future-probability",
+      "writing": {
+        "id": "w-essay-ai-future",
+        "type": "essay_opinion",
+        "prompt": "'How will artificial intelligence change our lives over the next twenty years?' Write an opinion essay (240–280 words). Give your view, explain the likely benefits and the main risks, and say what should be done. Use at least three expressions for future probability (for example bound to, likely to, unlikely to, may well), one passive reporting structure and at least three words from this lesson.",
+        "promptMn": "«Хиймэл оюун ухаан ойрын хорин жилд бидний амьдралыг хэрхэн өөрчлөх вэ?» Санал бодлын эссэ (240–280 үг) бич. Өөрийн байр суурийг хэлж, гол ашиг тус, гол эрсдэлийг тайлбарлаад, юу хийх ёстойг дурд. Ирээдүйн магадлал илэрхийлэх дор хаяж гурван бүтэц (bound to, likely to, unlikely to, may well гэх мэт), нэг passive reporting бүтэц болон энэ хичээлийн дор хаяж гурван үг хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 240,
+        "maxWords": 280,
+        "points": [
+          "Introduction: say what AI is doing now and state your position",
+          "Paragraph 2: the likely benefits (health, education, time saved)",
+          "Paragraph 3: the risks and pitfalls (jobs, privacy, dependence)",
+          "What governments and individuals should do",
+          "Conclusion: restate your view with an appropriate degree of certainty"
+        ],
+        "phrases": [
+          "It is widely believed that…",
+          "… is bound to / is likely to…",
+          "… is unlikely to…",
+          "There is a real possibility that…",
+          "It remains to be seen whether…",
+          "In conclusion, …"
+        ],
+        "targetWords": ["revolutionise", "implication", "regulate", "dependence", "intrusive", "pitfall"],
+        "sample": "Artificial intelligence is already part of daily life, and it is bound to become more important over the next twenty years. In this essay I will argue that its effects will be mostly positive, although they will not be shared equally.\n\nFirst, AI is likely to improve healthcare and education. It is widely believed to be helping doctors to identify some diseases earlier, and in the future personal AI tutors may well give every student individual help. Moreover, automation is expected to remove many repetitive tasks, which could give people more time for creative and human work.\n\nHowever, there are serious pitfalls. Some jobs are bound to disappear, and workers who cannot retrain may be left behind. There are also implications for privacy: systems that collect personal data can be intrusive, and without clear rules people may lose control of their digital footprint. For this reason, governments will have to regulate the technology carefully, and it remains to be seen whether they will act quickly enough.\n\nAnother risk is our growing dependence on machines, and deepfakes could undermine trust in what we see and hear. If we let software make every decision for us, we are unlikely to keep important skills such as writing, navigating or doing mental arithmetic.\n\nIn conclusion, AI will probably revolutionise the way we work and learn, but the result will depend on the choices we make. If we invest in training, protect privacy and keep people in charge of important decisions, the next twenty years could bring real benefits to almost everyone."
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Strikes have ___ train services all week, so many people could not get to work.", "answers": ["disrupted"], "options": ["undermined", "disrupted", "regulated", "revolutionised"] },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "This law will have serious implications to small businesses.",
+            "This law will have serious implications for small businesses.",
+            "This law will have serious implications at small businesses.",
+            "This law will have serious implications with small businesses."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["regulate", "control with rules or laws"],
+            ["undermine", "weaken something gradually"],
+            ["intrusive", "affecting your privacy in an unwelcome way"],
+            ["unprecedented", "never having happened before"]
+          ]
+        },
+        { "type": "mcq", "skill": "grammar", "prompt": "Which sentence shows the strongest certainty?", "options": ["Prices could rise.", "Prices may well rise.", "Prices are bound to rise.", "Prices are unlikely to rise."], "answer": 2 },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It is very probable that sales will fall.",
+          "keyword": "likely",
+          "answers": [
+            "Sales are likely to fall.",
+            "Sales are very likely to fall.",
+            "It is likely that sales will fall.",
+            "It is very likely that sales will fall."
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Our growing ___ on smartphones means that many people feel lost without them.", "options": ["dependent", "depending", "dependant", "dependence"], "answer": 3 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-smart-home",
+      "title": "The Smart Home: Helpful Servant or Silent Spy?",
+      "genre": "opinion",
+      "text": [
+        "A few years ago, a home that could answer your questions, adjust the heating and switch off the lights on command would have sounded like science fiction. Today it is ordinary. Millions of households have a smart speaker on the kitchen table, a thermostat that learns when the family is out and a doorbell with a camera. The devices are cheap, easy to use and, for many people, genuinely useful.",
+        "The benefits are real. For older people, or people with limited mobility, a voice assistant that can call a relative or turn on the lights may make it possible to live independently for longer. Smart heating systems are said to reduce energy bills because they stop warming empty rooms. Parents like being able to check that the front door is locked without going back home. It is hard to argue that any of this is a bad thing.",
+        "But there is a price, and it is paid in data. To work well, a smart speaker has to listen for its 'wake word', and many devices also record what is said afterwards so that the company can improve its service. The company that makes the device is likely to know when you wake up, which music you play, when the house is empty and what you ask at midnight. Together, this information gives a very detailed picture of your private life. Some people find that intrusive, even if they cannot say exactly why.",
+        "Security is a second worry. Every connected device is a possible way into your home network, and cheap devices are often sold with weak passwords and little protection. A single data breach at a manufacturer could expose the details of thousands of customers. Experts therefore recommend changing the default password on every device, installing updates as soon as they appear and choosing products from companies with a good reputation for encryption.",
+        "There is also a quieter risk: dependence. When we let a device decide when to heat the house, what to order and which route to take, we may slowly stop thinking about these things ourselves. A tool that saves time is welcome, but a tool that makes us helpless is not.",
+        "None of this means that we must go back to switches and keys. Smart technology is here to stay, and its popularity is unlikely to fall. The sensible approach is to be selective. Before buying a new gadget, ask what problem it solves, what data it collects and what would happen if it stopped working. If you cannot answer all three questions, perhaps you do not need it yet."
+      ],
+      "glossary": [
+        { "term": "wake word", "meaning": "a word or phrase that makes a smart device start listening, such as its name", "mn": "төхөөрөмжийг сонсож эхлүүлэх түлхүүр үг" },
+        { "term": "limited mobility", "meaning": "difficulty in moving around easily", "mn": "хөдөлгөөний хязгаарлагдмал чадвар" },
+        { "term": "default password", "meaning": "the password that a device has when you first buy it", "mn": "анхдагч нууц үг (төхөөрөмжтэй хамт ирдэг)" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main message of the article?",
+          "options": [
+            "Smart home devices bring real benefits, but users should think carefully about privacy, security and dependence.",
+            "Smart home devices are a waste of money.",
+            "Older people should not use voice assistants.",
+            "Only expensive devices are safe to use."
+          ],
+          "answer": 0
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "According to the article, smart heating systems can help to reduce energy bills.", "answer": "true", "explanation": "Paragraph 2: they stop warming empty rooms." },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer thinks that nobody should buy smart home devices.", "answer": "false", "explanation": "Paragraph 6: 'None of this means that we must go back to switches and keys'; the writer recommends being selective." },
+        { "type": "tfng", "tag": "detail", "prompt": "Smart doorbells reduce crime in the neighbourhood.", "answer": "not_given", "explanation": "The article mentions a doorbell with a camera but says nothing about crime." },
+        { "type": "short", "tag": "detail", "prompt": "What does the writer advise people to change on every new device?", "answers": ["the default password", "default password", "the password", "password"], "explanation": "Paragraph 4." },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Smart home devices are useful, but they collect a lot of {1} about our private lives. A {2} at a manufacturer could expose customers' details. The writer also warns about our growing {3} on machines.",
+          "bank": ["data", "breach", "dependence", "price", "profit"],
+          "answers": ["data", "breach", "dependence"]
+        },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'Some people find that intrusive' means that they feel it…", "options": ["is too expensive", "affects their privacy in an unwelcome way", "is difficult to use", "works too slowly"], "answer": 1 },
+        { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to smart home technology?", "options": ["Enthusiastic and uncritical", "Completely hostile", "Positive about the benefits but cautious about the risks", "Not interested"], "answer": 2 },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why does the writer say that 'a tool that makes us helpless' is not welcome?",
+          "options": [
+            "To explain how smart speakers work",
+            "To say that devices are always broken",
+            "To encourage people to buy more devices",
+            "To warn that relying too much on devices can be harmful"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-hospital-ai",
+      "title": "An AI system at a hospital",
+      "kind": "interview",
+      "context": "On a local radio programme, the presenter Tom talks to Karen Walsh, who manages a project at a hospital that uses AI to organise patients' appointments.",
+      "speakers": [
+        { "name": "Tom", "voice": "male", "accent": "en-GB" },
+        { "name": "Karen", "voice": "female", "accent": "en-AU" }
+      ],
+      "lines": [
+        { "speaker": "Tom", "text": "Next, a story from the health service. St Anne's Hospital has started using an AI system to organise its appointments, and I'm joined by Karen Walsh, who manages the project. Karen, what does the system actually do?" },
+        {
+          "speaker": "Karen",
+          "text": "Thanks, Tom. Basically, it looks at a patient's history and predicts who is most likely to miss an appointment. Then it sends them a reminder, or offers the slot to someone on the waiting list. Before we had it, about one appointment in ten was simply wasted."
+        },
+        { "speaker": "Tom", "text": "And has it worked?" },
+        { "speaker": "Karen", "text": "It's early days, but it's said to be saving us several hours of staff time every week, and the waiting list is already getting shorter. I'd say we're bound to see further improvements once the system has more data." },
+        { "speaker": "Tom", "text": "Some people will worry about patients' privacy, though." },
+        { "speaker": "Karen", "text": "Of course, and that's a fair concern. The data is encrypted, and only staff who need it can see it. We also explained the project to patients in letters and at public meetings, because we think transparency matters." },
+        { "speaker": "Tom", "text": "What about jobs? Is the AI likely to replace the receptionists?" },
+        {
+          "speaker": "Karen",
+          "text": "No, I really don't think so. In fact, it's unlikely that we'll need fewer people. The receptionists have been retrained to deal with the more complicated calls, which is the part of the job they say they enjoy most. The boring, repetitive part is what the computer does now."
+        },
+        { "speaker": "Tom", "text": "Is there a downside?" },
+        { "speaker": "Karen", "text": "There are pitfalls. The system makes mistakes sometimes, so a human always has to check any difficult decision. If we forget that, we'll have problems. And it isn't cheap to set up, so smaller hospitals may find it hard to afford." },
+        { "speaker": "Tom", "text": "Karen Walsh, thank you very much." },
+        { "speaker": "Karen", "text": "Thank you, Tom." }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How a hospital uses AI to manage appointments, and what the results are so far",
+            "Why hospitals should stop using computers",
+            "How to become a hospital receptionist",
+            "Which AI companies are the most successful"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Karen's attitude to the project?",
+          "options": [
+            "She is disappointed by the results.",
+            "She is positive, but realistic about the risks.",
+            "She is worried that it will fail.",
+            "She is not interested in it."
+          ],
+          "answer": 1
+        }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What does the system predict?", "options": ["Which patients will need an operation", "Which doctors will be busy", "Which patients are most likely to miss an appointment", "Which medicines will run out"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "The system is said to be saving the staff several hours of time every week.", "answer": "true" },
+        { "type": "tfng", "tag": "detail", "prompt": "Karen says that patients' data is stored without any protection.", "answer": "false", "explanation": "She says the data is encrypted." },
+        { "type": "gap", "tag": "detail", "prompt": "Karen says that the hospital explained the project to patients because it thinks ___ matters.", "answers": ["transparency"] },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What has happened to the receptionists?",
+          "options": [
+            "They have lost their jobs.",
+            "They have been asked to work at night.",
+            "They have moved to another hospital.",
+            "They have been retrained to deal with more complicated calls."
+          ],
+          "answer": 3
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Karen says that a human no longer needs to check difficult decisions.", "answer": "false", "explanation": "'A human always has to check any difficult decision.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Other hospitals in the region are planning to buy the same system.", "answer": "not_given", "explanation": "Karen only says that smaller hospitals may find it hard to afford." }
+      ],
+      "expressions": [
+        { "phrase": "It's early days.", "meaning": "it is too soon to judge the result", "mn": "Одоохондоо эрт байна, үр дүнг дүгнэхэд эрт." },
+        { "phrase": "That's a fair concern.", "meaning": "that is a reasonable worry", "mn": "Энэ бол үндэслэлтэй санаа зовнил." },
+        { "phrase": "I really don't think so.", "meaning": "a polite but firm way to disagree", "mn": "Би тэгж бодохгүй байна." },
+        { "phrase": "a downside", "meaning": "a disadvantage or negative point", "mn": "сул тал, дутагдал" }
+      ]
+    },
+    "writing": {
+      "id": "t-faulty-device-email",
+      "type": "email_formal",
+      "prompt": "You bought a smart home device from an online shop, but it stopped working after two weeks. The company's chatbot could not help you. Write a formal email (150–180 words) to the customer service department. Explain the problem, say what you have already done, ask what data the device has recorded, and request a refund or a replacement. Use at least two words from this module.",
+      "promptMn": "Та онлайн дэлгүүрээс ухаалаг гэрийн төхөөрөмж худалдаж авсан боловч хоёр долоо хоногийн дараа ажиллахаа больсон. Компанийн чатбот танд туслаж чадсангүй. Хэрэглэгчийн үйлчилгээний хэлтэст албан ёсны имэйл (150–180 үг) бич. Асуудлыг тайлбарлаж, өөрөө юу хийснээ хэлж, төхөөрөмж ямар өгөгдөл бүртгэснийг асууж, мөнгөө буцаах эсвэл солиулж өгөхийг хүс. Энэ модулийн дор хаяж хоёр үг хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 180,
+      "points": [
+        "Say what you bought, where and when",
+        "Explain the problem and what you have already tried",
+        "Ask what data the device has recorded and how it is protected",
+        "Request a refund or a replacement and a reply within a set time"
+      ],
+      "phrases": [
+        "I am writing to complain about…",
+        "Despite following the instructions, …",
+        "I would be grateful if you could…",
+        "Please could you tell me…",
+        "I look forward to hearing from you.",
+        "Yours faithfully,"
+      ],
+      "targetWords": ["chatbot", "encryption", "data breach", "transparency", "intrusive"],
+      "sample": "Dear Sir or Madam,\n\nI am writing to complain about the SmartHome Hub that I bought from your website on 3 March (order number 48215).\n\nThe device stopped working after only two weeks. It no longer connects to my wi-fi, and it sometimes switches itself on in the middle of the night. I have restarted it several times and followed the instructions on your website, but the problem has not been solved. When I tried to contact your company, I could only speak to a chatbot, which was unable to help.\n\nI am also concerned about my privacy. Please could you tell me what information the device has recorded, where this data is stored and whether it is protected by encryption? I would also like to know how I can delete it.\n\nI would therefore be grateful if you could arrange a full refund or a replacement. I would also appreciate a reply from a member of staff within seven days.\n\nI look forward to hearing from you.\n\nYours faithfully,\nDaniel Kerr"
+    },
+    "speaking": {
+      "id": "t-office-vs-home",
+      "type": "compare",
+      "prompt": "Compare two ways of working: in a busy office with colleagues, and at home using digital tools such as video calls. Say what the advantages and disadvantages of each are, and say which one you think is likely to become more common in your country, and why.",
+      "promptMn": "Ажиллах хоёр хэлбэрийг харьцуул: хамт олонтойгоо завгүй оффист ажиллах ба гэрээсээ видео дуудлага зэрэг дижитал хэрэгслээр ажиллах. Тус бүрийн давуу ба сул талыг хэл, мөн танай оронд аль нь илүү түгээмэл болох магадлалтай гэж бодож байгаагаа, яагаад гэдгийг тайлбарла.",
+      "points": [
+        "Describe both ways of working",
+        "Compare the advantages",
+        "Compare the disadvantages",
+        "Predict which is likely to become more common",
+        "Give a reason for your prediction"
+      ],
+      "phrases": [
+        "Compared with…, …",
+        "Whereas working in an office…, working at home…",
+        "Similarly, …",
+        "On the other hand, …",
+        "… is likely to become…"
+      ],
+      "targetWords": ["productivity", "workforce", "multitask", "attention span", "dependence"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "Compared with working at home, working in an office is more social. You can talk to colleagues face to face, and it is easier to ask for help. Working at home, on the other hand, saves the time and money you spend on travelling, and many people say that their productivity goes up because there are fewer interruptions. However, at home it is easy to multitask, and I think that makes people less focused. There is also a danger that people feel lonely, and the line between work and private life can disappear. Offices have disadvantages too: they are noisy, and a long commute is tiring. In my country, I think a mixture is likely to become the most common choice. Companies are unlikely to give up offices completely because teams work better when they meet, but a lot of workers are bound to ask for at least two days at home, and video calls make that possible."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The new model ___ to go on sale next month.", "options": ["is expected", "is expecting", "has expected", "expects"], "answer": 0 },
+      { "type": "gap", "skill": "grammar", "prompt": "The thieves are thought ___ the system last night. (hack)", "answers": ["to have hacked"], "explanation": "Earlier action: to have + past participle." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The company is believed to losing a lot of money.", "answers": ["The company is believed to be losing a lot of money.", "The company is believed to lose a lot of money."] },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": ["Robots are", "probable to", "replace", "many repetitive jobs."],
+        "wrongIndex": 1,
+        "correction": "likely to",
+        "explanation": "Probable can't be followed by to + verb. Use 'likely to'."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "It is ___ that driverless taxis will be common in this city within ten years.",
+        "options": ["likely to", "probable", "bound to", "unlikely to"],
+        "answer": 1,
+        "explanation": "'It is probable that…' is correct; 'likely to' and 'bound to' need a person or thing as the subject."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "It is certain that the price of batteries will fall.",
+        "keyword": "bound",
+        "answers": ["The price of batteries is bound to fall."],
+        "explanation": "be bound to = be almost certain to."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Technology is bound changing the way we learn.",
+          "Technology is bound that changes the way we learn.",
+          "Technology is bound to change the way we learn.",
+          "Technology bound to change the way we learn."
+        ],
+        "answer": 2
+      },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A bank that hides how its algorithm makes decisions lacks ___.", "options": ["productivity", "dependence", "encryption", "transparency"], "answer": 3 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Customers were told to change their passwords after the ___ at the online shop.", "answers": ["data breach"], "options": ["digital detox", "data breach", "deepfake", "workforce"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The speed of change today is ___: nothing like it has ever happened before.", "options": ["repetitive", "unprecedented", "accountable", "redundant"], "answer": 1 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The government plans to ___ the use of facial recognition in public places.", "options": ["disrupt", "undermine", "regulate", "generate"], "answer": 2 },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "prompt": "Match the words with their meanings.",
+        "pairs": [
+          ["phishing", "fake messages that trick people into giving personal details"],
+          ["digital footprint", "the trail of information you leave online"],
+          ["echo chamber", "hearing only opinions like your own"],
+          ["streamline", "make a process simpler and more efficient"]
+        ]
+      }
+    ]
+  }
+}

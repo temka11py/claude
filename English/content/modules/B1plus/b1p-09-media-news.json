@@ -1,0 +1,965 @@
+{
+  "id": "b1p-09",
+  "level": "B1+",
+  "order": 9,
+  "title": "Media & News",
+  "topic": "News",
+  "description": "Understand news stories and headlines, talk about journalism and the media, and connect your ideas clearly with linkers of contrast and purpose (although, despite, however, in order to, so that) and check information with question tags.",
+  "descriptionMn": "Мэдээ, гарчгийг ойлгох; сэтгүүл зүй, хэвлэл мэдээллийн талаар ярилцах; although, despite, however, in order to, so that зэрэг эсрэгцүүлэл ба зорилгын холбоос үгээр санаагаа цэгцтэй холбох; question tag-аар мэдээллээ нягтлан шалгах.",
+  "objectives": [
+    { "text": "Use although, though, even though, despite, in spite of, however, whereas and while to contrast ideas, and avoid common mistakes with them", "skills": ["grammar", "writing"] },
+    { "text": "Express purpose with to, in order to, so as to, so that and for", "skills": ["grammar", "speaking"] },
+    { "text": "Form question tags correctly, including tags for I am, let's and imperatives, and use rising and falling intonation to check information or ask for agreement", "skills": ["grammar", "pronunciation"] },
+    { "text": "Use B1+ vocabulary for news and journalism (coverage, source, biased, verify, correspondent, broadcast, controversial)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about trusting what you read and a natural radio discussion about how a news story develops", "skills": ["reading", "listening"] },
+    { "text": "Compare two ways of getting the news and take part in a news interview, speaking clearly with natural question-tag intonation", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a formal letter to a newspaper editor that states an opinion and connects ideas with linkers", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Linkers of contrast and purpose: although, despite, however, whereas, in order to, so that", "Question tags (including I am / let's / imperatives) and their intonation"],
+    "vocabulary": ["news and journalism", "reliable and unreliable information", "breaking news and reporting", "broadcasting and audiences", "headlines", "opinion and the media"],
+    "reading": "A magazine article about how to decide whether a news story can be trusted",
+    "listening": "A radio presenter and a news correspondent talk about how a news story develops through the day",
+    "speaking": "Compare two ways of getting the news, and take part in a news interview",
+    "writing": "A formal letter to a newspaper editor giving your opinion",
+    "pronunciation": "Intonation of question tags: rising for real questions, falling for confirmation"
+  },
+  "grammar": [
+    {
+      "id": "contrast-purpose-linkers",
+      "title": "Linkers of contrast and purpose",
+      "level": "B1+",
+      "summary": "Linkers join ideas so that your speech and writing flow. To show contrast we use although, though, even though, despite, in spite of, however, whereas and while. To explain why somebody does something (purpose) we use to, in order to, so as to, so that and for.",
+      "summaryMn": "Холбоос үгс нь санаануудыг холбож, ярих, бичих чадварыг цэгцтэй болгодог. ЭСРЭГЦҮҮЛЭХДЭЭ although, though, even though (+ өгүүлбэр), despite, in spite of (+ нэр үг / -ing), however (шинэ өгүүлбэрийн эхэнд), whereas, while (хоёр зүйлийг харьцуулахад) гэж хэрэглэнэ. ЗОРИЛГЫГ илэрхийлэхдээ to, in order to, so as to (+ үйл үгийн үндсэн хэлбэр), so that (+ өгүүлбэр, ихэвчлэн can / will / would-тэй), for (+ нэр үг / -ing) хэрэглэнэ. Монголоор 'гэвч', 'хэдий … ч', 'гэхдээ', '… гэж' гэх мэт нэг л хэлбэрээр хэлдэг учраас англи хэлэнд although-ийн ард but тавих, 'despite of' гэх зэрэг алдаа түгээмэл гардаг.",
+      "structure": [
+        "although / though / even though + subject + verb → Although the story was shocking, it was true. · Even though it was late, the journalist kept working.",
+        "despite / in spite of + noun, -ing or 'the fact that' + clause → Despite the rain, thousands came. · In spite of being tired, she finished the report. · Despite the fact that he was ill, he went to work. (not: despite of · in spite the)",
+        "however / nevertheless start a new sentence and are followed by a comma → The paper is cheap. However, I rarely buy it. (Also: …; however, …)",
+        "whereas / while compare two different things → Newspapers take a day to print, whereas websites update every minute.",
+        "though can also go at the end of a sentence, in informal speech → It's a good film. It's too long, though.",
+        "Purpose: to + infinitive → I read the news to stay informed.   in order to / so as to + infinitive (more formal; negative: in order not to / so as not to) → She turned off her phone so as not to be distracted.",
+        "so that + subject + can / could / will / would → He wrote down the number so that he wouldn't forget it. · I'm saving this article so that I can read it later.",
+        "for + noun or verb-ing explains what something is used for → This website is for checking facts. (not: for to check)",
+        "'But' and 'although' are never used together in the same sentence → Although it was cheap, it was bad. / It was cheap, but it was bad. (not: Although it was cheap, but it was bad.)"
+      ],
+      "usage": [
+        { "use": "although / though / even though + clause: two ideas that seem to be opposites (even though is stronger)", "example": "Although the headline sounded dramatic, the story itself was quite dull.", "useMn": "although / though / even though + өгүүлбэр: эсрэг мэт хоёр санааг холбох (even though нь илүү хүчтэй)" },
+        { "use": "despite / in spite of + noun or -ing: the same contrast, but the next part is a noun or -ing, not a full clause", "example": "Despite the bad weather, the reporter went live from the scene.", "useMn": "despite / in spite of + нэр үг эсвэл -ing: ижил эсрэгцүүлэл боловч ард нь бүтэн өгүүлбэр биш, нэр үг эсвэл -ing орно" },
+        { "use": "however / nevertheless: a contrast with the previous sentence", "example": "Many people read the news online. However, a lot of them don't check the source.", "useMn": "however / nevertheless: өмнөх өгүүлбэртэй эсрэгцүүлэх — шинэ өгүүлбэрийн эхэнд, ард нь таслалтай" },
+        { "use": "whereas / while: you compare two things or people that are different", "example": "Tabloids focus on celebrities, whereas broadsheets cover politics in more detail.", "useMn": "whereas / while: хоёр өөр зүйл, хүнийг харьцуулах" },
+        { "use": "to / in order to / so as to + infinitive: the purpose of an action (same subject)", "example": "She phoned two sources in order to confirm the story.", "useMn": "to / in order to / so as to + үйл үгийн үндсэн хэлбэр: үйлдлийн зорилго (ижил үйлдэгч)" },
+        { "use": "so that + clause: the purpose, when the subject changes or when you use can / would", "example": "The editor changed the headline so that readers would understand the story.", "useMn": "so that + өгүүлбэр: үйлдэгч өөр байх үед эсвэл can / would-тэй зорилго илэрхийлэх" }
+      ],
+      "examples": [
+        { "en": "Although the newspaper was sold out, I managed to find a copy.", "note": "although + subject + verb. Don't add 'but' in the second part." },
+        { "en": "In spite of the criticism, the editor refused to change the story.", "note": "in spite of + noun." },
+        { "en": "Despite working all night, the team missed the deadline.", "note": "despite + verb-ing." },
+        { "en": "Radio gives you the headlines quickly, whereas a newspaper gives you more detail.", "note": "whereas compares two different things." },
+        { "en": "I follow three journalists on social media in order to get news from different points of view.", "note": "in order to + infinitive = purpose." },
+        { "en": "She checked the facts twice so that nobody could say the article was wrong.", "note": "so that + subject + could: a purpose with a different subject." }
+      ],
+      "contrast": {
+        "with": "although vs despite; to vs for; however vs but",
+        "pairs": [
+          { "a": "Although it rained, the match was played.", "b": "Despite the rain, the match was played.", "why": "Same meaning. 'Although' is followed by a subject + verb; 'despite' is followed by a noun (or -ing). You cannot say 'despite it rained'.", "whyMn": "Утга ижил. 'Although'-ийн ард өгүүлбэр (subject + verb), 'despite'-ийн ард нэр үг (эсвэл -ing) орно. 'Despite it rained' гэж хэлэхгүй." },
+          { "a": "I use this app to check the news.", "b": "I use this app for checking the news.", "why": "Both are correct. Use 'to + infinitive' for the purpose of an action; use 'for + -ing' (or a noun) to say what something is used for. Never 'for to check'.", "whyMn": "Хоёулаа зөв. Үйлдлийн зорилгыг 'to + үйл үг'-ээр, юу хийхэд хэрэглэдгийг 'for + -ing' (эсвэл нэр үг)-ээр хэлнэ. 'For to check' гэж хэлэхгүй." },
+          { "a": "The story is exciting, but it isn't true.", "b": "The story is exciting. However, it isn't true.", "why": "'But' joins two clauses in one sentence, with a comma before it. 'However' begins a new sentence and is followed by a comma. 'The story is exciting, however it isn't true' is a common mistake (a comma splice).", "whyMn": "'But' нэг өгүүлбэр доторх хоёр хэсгийг холбоно. 'However' шинэ өгүүлбэрийг эхлүүлж, ард нь таслал тавина. 'The story is exciting, however it isn't true' гэж таслалаар холбох нь түгээмэл алдаа." },
+          { "a": "I closed the app to save battery.", "b": "I closed the app so that my phone wouldn't run out of battery.", "why": "Use 'to + infinitive' when the same person does both things; use 'so that' + a new clause when the subject changes, or with a modal verb (can, would…).", "whyMn": "Хоёр үйлдлийг нэг хүн хийвэл 'to + үйл үг'; үйлдэгч солигдвол эсвэл can, would зэрэг модальтай бол 'so that' + өгүүлбэр хэрэглэнэ." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "Although the article was long, but it was interesting.", "right": "Although the article was long, it was interesting.", "why": "Never use 'although' and 'but' together. One linker is enough.", "whyMn": "'Although' болон 'but'-ыг нэг өгүүлбэрт хамт хэрэглэхгүй — нэг холбоос хангалттай. Монголоор 'хэдий урт ч гэсэн …' гэж нэг хэлбэртэй тул хоёр дахин хэлэх хандлага гардаг." },
+        { "wrong": "Despite of the bad reviews, the film was a success.", "right": "Despite the bad reviews, the film was a success.", "why": "'Despite' is never followed by 'of'. 'In spite of' has 'of', but 'despite' does not.", "whyMn": "'Despite'-ийн ард 'of' орохгүй. 'In spite of'-д л 'of' байна." },
+        { "wrong": "Despite it was raining, the reporter stayed outside.", "right": "Although it was raining, the reporter stayed outside. / Despite the rain, the reporter stayed outside.", "why": "After 'despite' use a noun or -ing. If you want a full clause, use 'although', or 'despite the fact that…'.", "whyMn": "'Despite'-ийн ард нэр үг эсвэл -ing орно. Бүтэн өгүүлбэр хэрэгтэй бол 'although' эсвэл 'despite the fact that' хэрэглэнэ." },
+        { "wrong": "The headline was exciting, however the story was boring.", "right": "The headline was exciting. However, the story was boring.", "why": "'However' cannot join two clauses with only a comma. Start a new sentence (or use a semicolon, or use 'but').", "whyMn": "'However'-ийг зөвхөн таслалаар хоёр өгүүлбэрийг холбоход хэрэглэхгүй. Шинэ өгүүлбэр эхлүүл (эсвэл цэгтэй таслал, эсвэл 'but' хэрэглэ)." },
+        { "wrong": "I read the news for to stay informed.", "right": "I read the news to stay informed.", "why": "To express purpose, use 'to + verb' (or 'in order to'), not 'for to'. Use 'for' only with a noun or -ing: 'for the news', 'for staying informed'.", "whyMn": "Зорилгыг 'to + үйл үг' (эсвэл 'in order to')-оор илэрхийлнэ; 'for to' гэж хэлэхгүй. 'For'-ийг зөвхөн нэр үг, -ing-тэй хэрэглэнэ." },
+        { "wrong": "She wrote it down so that to remember it.", "right": "She wrote it down so that she would remember it. / She wrote it down to remember it.", "why": "'So that' is followed by a clause (subject + verb), not by 'to + verb'.", "whyMn": "'So that'-ийн ард өгүүлбэр (subject + verb) орно, 'to + үйл үг' биш." },
+        { "wrong": "I turned the TV off to not wake the baby.", "right": "I turned the TV off so as not to wake the baby.", "why": "For a negative purpose, put 'not' after 'so as' or 'in order': so as not to, in order not to. (In informal speech 'to not wake' is heard, but 'so as not to' is safer.)", "whyMn": "Үгүйсгэсэн зорилгыг илэрхийлэхдээ 'not'-ыг 'so as' эсвэл 'in order'-ын дараа тавина: so as not to, in order not to." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "___ the story was published online, many people believed it.", "options": ["Despite", "However", "In spite", "Although"], "answer": 3, "explanation": "A full clause follows (the story was published), so we need 'although'." },
+        { "type": "mcq", "prompt": "She went to the press conference ___ get an exclusive interview.", "options": ["for", "so that", "in order to"], "answer": 2, "explanation": "A purpose followed by a verb (get): in order to + infinitive." },
+        { "type": "mcq", "prompt": "The film got terrible reviews. ___, it was a huge success.", "options": ["However", "Despite", "Although"], "answer": 0, "explanation": "'However' begins a new sentence and is followed by a comma. 'Although' and 'despite' would be used inside one sentence." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["Despite of the cold weather, they waited outside.", "Despite the weather was cold, they waited outside.", "Despite the cold weather, they waited outside."], "answer": 2, "explanation": "despite + noun phrase. 'Despite of' is wrong, and 'despite' cannot be followed by a full clause." },
+        { "type": "mcq", "prompt": "Local newspapers cover community news, ___ national newspapers focus on politics and the economy.", "options": ["despite", "whereas", "so that", "in order to"], "answer": 1, "explanation": "A comparison of two different things → whereas." },
+        { "type": "mcq", "prompt": "I always read the article twice ___ I don't miss any important details.", "options": ["so that", "to", "for", "despite"], "answer": 0, "explanation": "A new clause follows (I don't miss…) → so that + subject + verb." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "___ the newspaper was expensive, we bought it because of the interview. (Write one word.)", "answers": ["although", "though", "even though"], "explanation": "A clause follows (the newspaper was expensive) → although / though / even though." },
+        { "type": "gap", "prompt": "___ the heavy rain, the crowd waited for the president to speak. (Write one word.)", "answers": ["despite"], "explanation": "A noun phrase follows (the heavy rain) → despite." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Although she was very tired, but she finished the report.", "answers": ["Although she was very tired, she finished the report.", "She was very tired, but she finished the report."], "explanation": "Don't use although and but together." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I phoned the editor for to ask about the deadline.", "answers": ["I phoned the editor to ask about the deadline.", "I phoned the editor in order to ask about the deadline."], "explanation": "Purpose = to + infinitive, not 'for to'." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: Despite…", "sentence": "Although the journalist was nervous, she asked the difficult questions.", "keyword": "nervous", "answers": ["Despite being nervous, the journalist asked the difficult questions.", "Despite her being nervous, the journalist asked the difficult questions.", "Despite the journalist being nervous, she asked the difficult questions.", "Despite feeling nervous, the journalist asked the difficult questions."], "explanation": "Despite + -ing (or + noun phrase), instead of although + clause." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the words given. Begin: She…", "sentence": "She turned off her phone because she didn't want to be disturbed.", "keyword": "so as", "answers": ["She turned off her phone so as not to be disturbed.", "She turned her phone off so as not to be disturbed."], "explanation": "so as not to + infinitive expresses a negative purpose." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "question-tags",
+      "title": "Question tags",
+      "level": "B1+",
+      "summary": "A question tag is a short question at the end of a statement: 'It's a good paper, isn't it?'. After a positive statement we use a negative tag; after a negative statement we use a positive tag. We use tags to check information (rising voice) or to ask somebody to agree with us (falling voice).",
+      "summaryMn": "Question tag гэдэг нь өгүүлбэрийн төгсгөлд нэмэгддэг богино асуулт юм: 'It's a good paper, isn't it?' ('Сайн сонин биз, тийм ээ?'). Эерэг өгүүлбэрийн дараа сөрөг tag, сөрөг өгүүлбэрийн дараа эерэг tag орно. Tag нь мэдээллийг шалгах (дуу өргөх) эсвэл сонсогчийг санал нийлэхийг хүсэх (дуу буулгах) үед хэрэглэгдэнэ. Монголоор 'биз дээ', 'тийм ээ', 'тэгэж дээ' гэсэн ганц хэлбэр бүх нөхцөлд тохирдог бол англиар туслах үг, цаг, хүн нэг бүрээр өөр өөр tag гарна. Хариулах үед ч ялгаа бий: англиар 'yes / no' нь баримтаас хамаарна, өгүүлбэр сөрөг эсэхээс биш.",
+      "structure": [
+        "Positive statement + negative tag → You've read it, haven't you? · She works here, doesn't she? · They were late, weren't they?",
+        "Negative statement + positive tag → It isn't true, is it? · You didn't see it, did you? · He won't mind, will he?",
+        "The tag repeats the auxiliary or modal verb of the statement: is → isn't · has → hasn't · can → can't · will → won't → The story has been published, hasn't it?",
+        "If there is no auxiliary: present simple → do / does; past simple → did → You like the news, don't you? · He wrote it, didn't he?",
+        "The tag uses a pronoun, never a name or a noun → The editor is Maria, isn't she? · The headlines are shocking, aren't they? · There's a problem, isn't there? · Nobody called, did they?",
+        "Special cases: I am → aren't I? · Let's → shall we? · Imperative → will you? / won't you? / can you? → I'm right, aren't I? · Let's check the facts, shall we? · Open the window, will you?",
+        "Intonation: rising ↗ = a real question, you aren't sure → You've seen the news, haven't you? ↗   Falling ↘ = you are almost sure and you expect the other person to agree → It's a terrible story, isn't it? ↘",
+        "Short answers depend on the FACT, not on whether the statement is negative: You haven't seen it, have you? — No, I haven't. (= I haven't seen it.) / Yes, I have. (= I have seen it.)"
+      ],
+      "usage": [
+        { "use": "Check information that you think is true (rising intonation)", "example": "The news starts at nine, doesn't it?", "useMn": "Үнэн гэж бодсон мэдээллээ шалгах (дуу өргөх): 'Мэдээ есөн цагт эхэлдэг биз дээ?'" },
+        { "use": "Ask somebody to agree with you, or make conversation (falling intonation)", "example": "That was a terrible headline, wasn't it?", "useMn": "Сонсогчийг санал нийлэхийг хүсэх, яриа өрнүүлэх (дуу буулгах): 'Муухай гарчиг байсан, тийм биз?'" },
+        { "use": "Negative statement + positive tag: you expect the answer 'no'", "example": "You haven't seen the news today, have you?", "useMn": "Сөрөг өгүүлбэр + эерэг tag: 'үгүй' гэсэн хариулт хүлээж байна" },
+        { "use": "Polite requests and invitations with imperatives and 'let's'", "example": "Switch on the radio, will you? · Let's watch the news, shall we?", "useMn": "Тушаах хэлбэр ба 'let's'-тэй эелдэг хүсэлт, урилга" },
+        { "use": "Sound sarcastic or surprised with a positive statement + positive tag (less common)", "example": "So you think you can write a better headline, do you?", "useMn": "Эерэг өгүүлбэр + эерэг tag: ихэнхдээ шоолсон эсвэл гайхсан өнгө аястай (ховор хэрэглэгддэг)" }
+      ],
+      "examples": [
+        { "en": "You're a journalist, aren't you?", "note": "am / are / is → aren't you. The statement is positive, so the tag is negative." },
+        { "en": "She hasn't read the report, has she?", "note": "A negative statement takes a positive tag; 'hasn't' → 'has'." },
+        { "en": "The president made a speech last night, didn't he?", "note": "No auxiliary in a past simple statement → didn't." },
+        { "en": "I'm on the list, aren't I?", "note": "'Amn't I?' does not exist in standard English. Use aren't I?" },
+        { "en": "Let's turn on the news, shall we?", "note": "A tag for let's is always shall we." },
+        { "en": "Nobody believed the story, did they?", "note": "Nobody / nothing / no one have a negative meaning, so the tag is positive; we use 'they' for people." }
+      ],
+      "contrast": {
+        "with": "Rising and falling intonation",
+        "pairs": [
+          { "a": "You've seen the news, haven't you? ↗", "b": "It's a terrible story, isn't it? ↘", "why": "a = a real question: you want information and you don't know. b = you expect the other person to agree, so you are really making a comment.", "whyMn": "a = жинхэнэ асуулт: мэдээлэл авахыг хүсэж байна, мэдэхгүй. b = сонсогч санал нийлнэ гэж найдаж байна, үнэндээ санал дэвшүүлж буй хэрэг." },
+          { "a": "You don't read the paper, do you?", "b": "You do read the paper, don't you?", "why": "The tag shows what you expect: a = you expect 'no'; b = you expect 'yes'.", "whyMn": "Tag-аар хүлээж буй хариултаа илэрхийлнэ: a = 'үгүй' гэж хүлээж байна; b = 'тийм' гэж хүлээж байна." },
+          { "a": "You haven't seen it, have you? — No, I haven't.", "b": "You haven't seen it, have you? — Yes, I have.", "why": "The answer follows the fact. 'No, I haven't' = I haven't seen it. 'Yes, I have' = I have seen it.", "whyMn": "Хариулт баримтыг дагана. 'No, I haven't' = харж үзээгүй. 'Yes, I have' = харсан. Монголоор 'Тийм' нь асуултын сөрөг өгүүлбэртэй санал нийлэх утгатай байдаг тул энд андуурах нь элбэг." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "You like the news, isn't it?", "right": "You like the news, don't you?", "why": "The tag must match the verb in the statement (like → don't you), not always 'isn't it'.", "whyMn": "Tag нь өгүүлбэрийн үйл үгтэй таарах ёстой (like → don't you); бүгдэд нь 'isn't it' хэрэглэж болохгүй." },
+        { "wrong": "It's a good article, isn't?", "right": "It's a good article, isn't it?", "why": "A tag always has an auxiliary + a pronoun. The pronoun cannot be dropped.", "whyMn": "Tag нь заавал туслах үг + төлөөний үгтэй байна; төлөөний үгийг орхиж болохгүй." },
+        { "wrong": "I'm late, amn't I?", "right": "I'm late, aren't I?", "why": "The tag for 'I am' is 'aren't I?'.", "whyMn": "'I am'-ий tag нь 'aren't I?'." },
+        { "wrong": "They didn't call, didn't they?", "right": "They didn't call, did they?", "why": "After a negative statement, the tag must be positive.", "whyMn": "Сөрөг өгүүлбэрийн дараа tag заавал эерэг байна." },
+        { "wrong": "Let's check the facts, will we?", "right": "Let's check the facts, shall we?", "why": "After 'let's', the tag is always 'shall we?'.", "whyMn": "'Let's'-ийн дараах tag нь үргэлж 'shall we?'." },
+        { "wrong": "You haven't heard the news, have you? — Yes, I haven't.", "right": "You haven't heard the news, have you? — No, I haven't.", "why": "Don't agree with the question; answer with the fact. 'Yes, I haven't' is impossible in English.", "whyMn": "Асуулттай санал нийлж болохгүй, баримтаар хариул. 'Yes, I haven't' гэж англиар хэлэхгүй." },
+        { "wrong": "The headlines are shocking, isn't it?", "right": "The headlines are shocking, aren't they?", "why": "The tag agrees with the subject: singular → it / she / he; plural → they; 'there is' → isn't there.", "whyMn": "Tag нь өгүүлэгдэхүүнтэй тохирно: ганц тоо → it / she / he; олон тоо → they; 'there is' → isn't there." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The news starts at nine, ___?", "options": ["isn't it", "does it", "doesn't it"], "answer": 2, "explanation": "'Starts' is present simple with no auxiliary → doesn't it." },
+        { "type": "mcq", "prompt": "She hasn't written the article yet, ___?", "options": ["has she", "hasn't she", "did she"], "answer": 0, "explanation": "A negative statement → a positive tag with the same auxiliary: has she?" },
+        { "type": "mcq", "prompt": "I'm on the list, ___?", "options": ["aren't I", "amn't I", "am I not"], "answer": 0, "explanation": "The tag for 'I am' is aren't I?" },
+        { "type": "mcq", "prompt": "Let's listen to the radio, ___?", "options": ["will we", "shall we", "don't we"], "answer": 1, "explanation": "After 'let's' we always use shall we?" },
+        { "type": "mcq", "prompt": "'You haven't seen the headlines, have you?' You have seen them. What do you answer?", "options": ["Yes, I haven't.", "Yes, I have.", "No, I have."], "answer": 1, "explanation": "The answer follows the fact. You have seen them → Yes, I have." },
+        { "type": "mcq", "prompt": "Nobody phoned the newspaper, ___?", "options": ["did he", "did they", "didn't they"], "answer": 1, "explanation": "'Nobody' has a negative meaning, so the tag is positive; for people we use 'they'." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "They didn't publish the photo, ___ they?", "answers": ["did"], "explanation": "Negative statement → positive tag: did they?" },
+        { "type": "gap", "prompt": "The interview was excellent, ___ it?", "answers": ["wasn't"], "explanation": "Positive statement with 'was' → wasn't it?" },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "You work for a newspaper, isn't it?", "answers": ["You work for a newspaper, don't you?"], "explanation": "'Work' is present simple with no auxiliary → don't you?" },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "There was a lot of news today, wasn't it?", "answers": ["There was a lot of news today, wasn't there?"], "explanation": "A tag after 'there was' uses 'there'." },
+        { "type": "transform", "prompt": "Add a question tag. Begin: Open…", "sentence": "Open the window, please.", "keyword": "will", "answers": ["Open the window, will you?", "Open the window, won't you?"], "explanation": "An imperative takes a tag with will you? / won't you?" },
+        { "type": "correct", "prompt": "Correct the answer.", "sentence": "You haven't read this article, have you? — Yes, I haven't.", "answers": ["No, I haven't.", "You haven't read this article, have you? — No, I haven't."], "explanation": "Answer with the fact: you have not read it → No, I haven't." }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "tag-intonation",
+      "title": "Intonation of question tags: rising ↗ and falling ↘",
+      "category": "intonation",
+      "explanation": "The meaning of a question tag depends on your voice. When you really don't know the answer and want to check information, your voice goes UP on the tag: You've seen the news, haven't you? ↗. When you are almost sure and you expect the other person to agree, your voice goes DOWN on the tag: It's a terrible story, isn't it? ↘. The main statement is spoken normally, and the tag is quick and weak: isn't it /ˈɪznt ɪt/, don't you /ˈdəʊnt ju/, aren't I /ɑːnt aɪ/ in British English. The stress and the pitch change fall on the last word of the tag. If you use the wrong intonation, you may sound as if you are asking a question when you want to chat, or as if you already know the answer when you don't.",
+      "explanationMn": "Question tag-ийн утга таны дуу хоолойноос шалтгаална. Хариултыг үнэхээр мэдэхгүй, мэдээллийг шалгахыг хүсвэл tag дээр дуу ӨРГӨНӨ: You've seen the news, haven't you? ↗. Бараг итгэлтэй бөгөөд сонсогч санал нийлнэ гэж найдаж байвал tag дээр дуу БУУНА: It's a terrible story, isn't it? ↘. Үндсэн өгүүлбэрийг хэвийн дууддаг бол tag богино, сул дуудагдана: isn't it /ˈɪznt ɪt/, don't you /ˈdəʊnt ju/, aren't I /ɑːnt aɪ/ (британи дуудлага). Өргөлт ба аялгуу tag-ийн сүүлийн үг дээр өөрчлөгдөнө. Буруу аялгуу хэрэглэвэл ярилцах гэж байхдаа асуулт асууж байгаа юм шиг, эсвэл хариултыг мэдэхгүй байж аль хэдийн мэдэж байгаа юм шиг сонсогдоно.",
+      "items": [
+        { "display": "↗ rising: You've seen the news, haven't you?", "say": "You've seen the news, haven't you?", "tip": "A real question. Let your voice rise on 'you'. Wait for the answer." },
+        { "display": "↘ falling: It's a terrible story, isn't it?", "say": "It's a terrible story, isn't it?", "tip": "You expect agreement. Let your voice fall on 'it'. It sounds like a comment." },
+        { "display": "↗ negative statement: You don't read the paper, do you?", "say": "You don't read the paper, do you?", "tip": "You are checking, and you probably expect 'no'. Rising on 'you'." },
+        { "display": "aren't I /ɑːnt aɪ/: I'm on the list, aren't I?", "say": "I'm on the list, aren't I?", "tip": "In British English 'aren't' is /ɑːnt/, like 'aunt'. Stress 'I'." },
+        { "display": "isn't it /ˈɪznt ɪt/: Isn't it strange?", "say": "It's a strange headline, isn't it?", "tip": "The t of 'isn't' is very light, and it links to 'it': iz-nt-it." },
+        { "display": "shall we /ʃəl wi/: Let's check the facts, shall we?", "say": "Let's check the facts, shall we?", "tip": "'Shall' is weak. Rising voice makes it a polite suggestion." },
+        { "display": "didn't they /ˈdɪdnt ðeɪ/: They sold the story, didn't they?", "say": "They sold the story, didn't they?", "tip": "'Didn't they' is quick; the voice rises or falls on 'they'." }
+      ],
+      "shadowing": [
+        { "text": "It was a great interview, wasn't it?", "stress": "It was a GREAT INterview, WASn't it?", "tip": "Falling voice on the tag. You expect your friend to agree.", "difficult": ["interview", "wasn't it"] },
+        { "text": "You haven't seen the headlines, have you?", "stress": "You haven't SEEN the HEADlines, HAVE you?", "tip": "Rising voice on the tag: a real question about information.", "difficult": ["headlines", "have you"] },
+        { "text": "The news starts at nine, doesn't it?", "stress": "The NEWS starts at NINE, DOESn't it?", "tip": "Rising: you are checking the time.", "difficult": ["doesn't it"] },
+        { "text": "Let's turn off the TV, shall we?", "stress": "Let's TURN off the T-V, SHALL we?", "tip": "A friendly suggestion: voice rises a little at the end.", "difficult": ["shall we"] }
+      ],
+      "spokenForms": [
+        { "written": "isn't it?", "spoken": "/ˈɪznt ɪt/ (iznt-it)", "note": "Often reduced even more in fast speech. Careful: 'innit' is a very informal London form; don't use it for every tag." },
+        { "written": "aren't I?", "spoken": "/ɑːnt aɪ/ (aunt-eye)", "note": "British English. In American English some people say 'aren't I' with /ɑːr/. 'Amn't I' is not standard." },
+        { "written": "haven't you?", "spoken": "/ˈhævnt ju/ (havnt-you)", "note": "The v and n are linked; the t is almost silent. Listen for the rising or falling tune, not for each sound." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-09-l1",
+      "title": "Can you trust this story?",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases for news, journalism and checking information",
+        "Understand the main idea, details and the writer's attitude in a longer article about how to judge a news story",
+        "Explain how you decide whether a story is reliable"
+      ],
+      "warmup": {
+        "intro": "Think about how you get the news: from your phone, TV, radio, newspapers or friends? Have you ever shared a story and then found out that it was not true?",
+        "questions": [
+          { "type": "mcq", "prompt": "What do we call a person whose job is to find information and write or report news stories?", "options": ["a journalist", "a publisher", "a presenter's assistant"], "answer": 0, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Can You Trust This Story?'. What do you think it will say?", "options": ["That all news should be ignored", "That you can check a story with a few simple questions", "That only television news is true"], "answer": 1, "skill": "reading", "tag": "prediction", "explanation": "The question in the title suggests that the article will give advice on how to judge whether a story is trustworthy." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "journalist", "pos": "noun", "ipa": "/ˈdʒɜːnəlɪst/",
+          "definition": "a person whose job is to find out about events and write or speak about them for a newspaper, a website, radio or television",
+          "mn": "сэтгүүлч",
+          "examples": ["She works as a journalist for a national newspaper.", "A good journalist always checks the facts before writing a story."],
+          "collocations": ["a news journalist", "a freelance journalist", "an investigative journalist", "work as a journalist"],
+          "synonyms": ["reporter"], "antonyms": [],
+          "mistake": "We say 'a journalist' (the person) and 'journalism' (the profession). Don't say 'journalism' for a person: 'He is a journalism' is wrong. Stress the first syllable: JOUR-na-list.",
+          "note": "A 'reporter' mainly collects news on the spot; a journalist can also write opinion or analysis.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "headline", "pos": "noun", "ipa": "/ˈhedlaɪn/",
+          "definition": "the title of a newspaper or online article, printed in large letters; the main news stories read out at the start of a news programme",
+          "mn": "(мэдээний) гарчиг; гол мэдээ",
+          "examples": ["The headline said that the mayor had resigned, but the story said something different.", "I only had time to read the headlines this morning."],
+          "collocations": ["a front-page headline", "make the headlines", "read the headlines", "a shocking headline"],
+          "synonyms": ["title"], "antonyms": [],
+          "mistake": "Don't say 'the head of the article' or 'the title of the news'. Use 'headline' for news stories: 'the headline of the story', and 'title' for books, films and songs.",
+          "note": "'Make headlines' / 'hit the headlines' means to become big news: 'The scandal made headlines around the world.'",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "coverage", "pos": "noun", "ipa": "/ˈkʌvərɪdʒ/",
+          "definition": "the way in which newspapers, television and other media report an event or a subject",
+          "mn": "(мэдээллийн хэрэгслийн) сурвалжлага, мэдээлэл түгээлт",
+          "examples": ["The TV channel gave live coverage of the election results.", "Many readers complained about the newspaper's coverage of the protest."],
+          "collocations": ["media coverage", "live coverage", "news coverage", "extensive coverage"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Coverage' is uncountable: 'a lot of coverage', not 'a coverage' or 'coverages'. And we say 'coverage OF an event', not 'coverage about an event'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "source", "pos": "noun", "ipa": "/sɔːs/",
+          "definition": "a person, book or document that gives you information; the place where something comes from",
+          "mn": "эх сурвалж, мэдээллийн эх үүсвэр",
+          "examples": ["The reporter refused to name her source.", "A news story is only as good as its sources."],
+          "collocations": ["a reliable source", "an official source", "an anonymous source", "check your sources"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a source OF information' and 'according to a source', not 'by a source'. Take care with the spelling: 'source', not 'sorce' or 'sours'. It sounds exactly like 'sauce' (the food).",
+          "note": "'According to sources' is a common phrase in news: 'According to sources close to the minister, he plans to resign.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "editor", "pos": "noun", "ipa": "/ˈedɪtə(r)/",
+          "definition": "a person who is in charge of a newspaper, a magazine or a website, or of one part of it, and who decides what is printed",
+          "mn": "редактор, эрхлэгч",
+          "examples": ["The editor decided to put the flood story on the front page.", "She wrote a letter to the editor to complain about the article."],
+          "collocations": ["a newspaper editor", "the editor-in-chief", "a letter to the editor", "a news editor"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'editor' (the person who decides what a publication contains) with 'publisher' (the company that produces and sells it). Stress the first syllable: ED-i-tor.",
+          "note": "Verb: edit — 'Someone edited the video to make it shorter.' An 'editorial' is an article in which the newspaper gives its own opinion.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "biased", "pos": "adjective", "ipa": "/ˈbaɪəst/",
+          "definition": "showing unfair support for one person or side, because of your own opinions",
+          "mn": "нэг талыг барьсан, өрөөсгөл",
+          "examples": ["Many people think that the newspaper is biased against the government.", "A biased report only tells you one side of the story."],
+          "collocations": ["biased against / towards", "a biased report", "politically biased", "a biased opinion"],
+          "synonyms": ["one-sided", "unfair"], "antonyms": ["impartial", "balanced"],
+          "mistake": "The prepositions are 'against' (unfair to) or 'towards' / 'in favour of' (unfair support for): 'biased against women', not 'biased to women'. The sound is /ˈbaɪəst/ — two syllables.",
+          "note": "Noun: bias — 'a clear bias against smaller parties'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "accurate", "pos": "adjective", "ipa": "/ˈækjərət/",
+          "definition": "completely correct and true, without any mistakes",
+          "mn": "үнэн зөв, нарийвчлалтай",
+          "examples": ["The figures in the report are accurate, so you can use them.", "It is difficult to give an accurate description of what happened."],
+          "collocations": ["an accurate report", "accurate information", "an accurate picture", "highly accurate"],
+          "synonyms": ["correct", "exact"], "antonyms": ["inaccurate"],
+          "mistake": "Stress the first syllable: AC-cu-rate. Don't confuse 'accurate' (correct in the details) with 'exact' (precise, not approximate), although they are often similar.",
+          "note": "Noun: accuracy — 'The accuracy of the story was questioned.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "verify", "pos": "verb", "ipa": "/ˈverɪfaɪ/",
+          "definition": "to check that something is true or correct",
+          "mn": "үнэн эсэхийг шалгах, баталгаажуулах",
+          "examples": ["Journalists must verify every claim before they publish it.", "I couldn't verify the story, so I didn't share it."],
+          "collocations": ["verify a claim", "verify the facts", "verify information", "impossible to verify"],
+          "synonyms": ["check", "confirm"], "antonyms": [],
+          "mistake": "There is no preposition: 'verify the story', not 'verify about the story'. Stress the first syllable: VER-i-fy.",
+          "note": "More formal than 'check'. The noun is 'verification'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "sensational", "pos": "adjective", "ipa": "/senˈseɪʃənl/",
+          "definition": "(of news or a report) designed to shock or excite people, often by exaggerating",
+          "mn": "шуугиан дэгдээсэн, хэт дэндүү догдлом (айдас, шуугиан дэгдээх зорилготой)",
+          "examples": ["The tabloid ran a sensational story about a famous footballer.", "Sensational headlines sell more newspapers than boring ones."],
+          "collocations": ["a sensational headline", "a sensational story", "sensational news", "sensational claims"],
+          "synonyms": ["shocking", "dramatic"], "antonyms": [],
+          "mistake": "In news, 'sensational' is usually critical. It does not simply mean 'wonderful' (although it can in informal speech: 'a sensational goal').",
+          "note": "Noun: sensationalism — reporting that exaggerates to shock.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "clickbait", "pos": "noun", "ipa": "/ˈklɪkbeɪt/",
+          "definition": "an online headline or picture that is designed to make you click on it, often by exaggerating or hiding the truth",
+          "mn": "шалгалт татах хуурамч гарчиг (дарахад уриалсан догдлом гарчиг)",
+          "examples": ["'You won't believe what happened next' is a typical piece of clickbait.", "I ignore clickbait because the story is never as exciting as the headline."],
+          "collocations": ["a clickbait headline", "fall for clickbait", "avoid clickbait", "pure clickbait"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of clickbait' or 'a piece of clickbait', not 'a clickbait' or 'clickbaits'.",
+          "note": "Informal. You will meet it in conversation and in articles about the internet.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "misinformation", "pos": "noun", "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+          "definition": "wrong or false information that is spread, whether or not people mean to mislead others",
+          "mn": "буруу, хуурамч мэдээлэл",
+          "examples": ["Misinformation spreads quickly on social media.", "The health authority launched a campaign against misinformation about the vaccine."],
+          "collocations": ["spread misinformation", "fight misinformation", "online misinformation", "misinformation about something"],
+          "synonyms": ["false information"], "antonyms": ["accurate information"],
+          "mistake": "It is uncountable like 'information': 'a lot of misinformation', not 'a misinformation' or 'misinformations'.",
+          "note": "Different from 'disinformation', which is false information spread on purpose to deceive people.",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "the media", "pos": "noun phrase", "ipa": "/ðə ˈmiːdiə/",
+          "definition": "all the organisations that provide news and information, such as newspapers, television, radio and websites",
+          "mn": "хэвлэл мэдээллийн хэрэгсэл, мэдээллийн хэрэгсэл",
+          "examples": ["The media gave the story a lot of attention for weeks.", "Many people say that the media has too much influence on politics."],
+          "collocations": ["the mass media", "the national media", "the media reported that…", "media attention"],
+          "synonyms": ["the press"], "antonyms": [],
+          "mistake": "'Media' is the plural of 'medium', but in everyday English people often use it with a singular verb: 'The media is…' (common) or 'The media are…' (more formal). Don't say 'a media' for one newspaper — say 'a newspaper' or 'a news source'.",
+          "note": "Always with 'the' when you mean news organisations in general. 'Social media' has no 'the'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-trust-story",
+        "title": "Can You Trust This Story?",
+        "genre": "article",
+        "text": [
+          "Every day, we are surrounded by news. It arrives on our phones, in our inboxes and in our social media feeds, and much of it is written by people we have never heard of. Some of it comes from trained journalists who work for well-known newspapers; some of it is written by people who simply want you to click. How can we tell the difference?",
+          "Start with the headline. A good headline tells you what the story is about. A sensational headline, in contrast, uses shocking words to make you angry or afraid, and it often promises more than the story delivers. Clickbait headlines such as 'You won't believe what this doctor found!' are designed to earn money from your attention, not to inform you.",
+          "Next, look at the source. Where did the information come from: an official report, an expert, an eyewitness? A reliable story names its sources and explains how the writer knows what they claim. If a story says only that 'experts say' or 'people are saying', be careful. Then ask who published it. A newspaper with a long history has a reputation to protect, and it will usually correct its mistakes. An anonymous website has no such reason.",
+          "It is also worth asking whether the writer is biased. Every person has opinions, but good reporting presents the facts first and keeps opinions separate. Compare the coverage of the same event in two or three different places. If one report describes only one side of an argument, or uses very emotional language, it may be trying to persuade you rather than inform you. Accurate reporting includes details such as names, dates and numbers that you can check.",
+          "Finally, before you share anything, verify it. A quick search will often show whether other reliable parts of the media are reporting the same thing. Misinformation spreads fast because it is exciting, and many people share a story without reading beyond the headline. Taking two minutes to check is a small effort, but if everyone did it, false stories would travel much more slowly."
+        ],
+        "glossary": [
+          { "term": "eyewitness", "meaning": "a person who saw an event happen with their own eyes", "mn": "гэрч, нүдээр үзсэн гэрч" },
+          { "term": "anonymous", "meaning": "without a name, or with a name that is not known", "mn": "нэргүй, нэр нь үл мэдэгдэх" },
+          { "term": "reputation", "meaning": "the opinion that people have about how good or bad someone is", "mn": "нэр хүнд" },
+          { "term": "feed", "meaning": "a list of posts or news that you can scroll through on a website or an app", "mn": "(сошиалын) мэдээний урсгал" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["How to decide whether a news story can be trusted", "Why journalists write sensational headlines", "How to become a journalist", "Why people should stop using social media"], "answer": 0, "explanation": "The article gives a series of questions to ask about a story: its headline, source, writer and whether other media report it too." },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the writer, all the news that people see online is written by people without training.", "answer": "false", "explanation": "Paragraph 1: 'Some of it comes from trained journalists who work for well-known newspapers'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Clickbait headlines are designed to earn money from your attention.", "answer": "true", "explanation": "Paragraph 2: 'designed to earn money from your attention, not to inform you'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer has worked as a journalist.", "answer": "not_given", "explanation": "The article gives advice but says nothing about the writer's own career." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 2, a 'sensational' headline is one that…", "options": ["is very short", "is designed to shock or excite", "gives all the facts", "is written by an expert"], "answer": 1 },
+          { "type": "short", "tag": "detail", "prompt": "According to paragraph 5, how long does it take to check a story? (2 words)", "answers": ["two minutes", "2 minutes"], "explanation": "'Taking two minutes to check is a small effort'." },
+          { "type": "match", "tag": "detail", "prompt": "Match each piece of advice with the question it makes you ask.", "pairs": [["Look at the headline", "Is it sensational or clickbait?"], ["Look at the source", "Does the story say where its information comes from?"], ["Compare the coverage", "Do different reports show the event in the same way?"], ["Verify before sharing", "Do other reliable media report the same thing?"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to checking stories?", "options": ["It is too difficult for ordinary readers.", "It is the job of journalists, not readers.", "It takes little effort and is worth doing.", "It is only necessary for political news."], "answer": 2, "explanation": "'Taking two minutes to check is a small effort' — and it could slow down false stories." },
+          { "type": "order", "tag": "detail", "prompt": "Put the writer's advice in the order it appears in the article.", "items": ["Read the headline carefully", "Find out where the information came from", "Think about who published the story", "Compare coverage from different places", "Verify the story before sharing it"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ___ decided which story would go on the front page.", "answers": ["editor"], "options": ["source", "coverage", "editor", "clickbait"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A 'biased' newspaper report is one that…", "options": ["is very short", "contains many numbers", "shows unfair support for one side", "is printed in colour"], "answer": 2 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["make the", "headlines"], ["spread", "misinformation"], ["a reliable", "source"], ["media", "coverage"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "'You won't believe what this cat did!' is a typical piece of ___ — it wants you to click on the link.", "answers": ["clickbait"], "options": ["coverage", "clickbait", "accuracy", "verify"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence uses 'verify' correctly?", "options": ["Please verify about the details of the story.", "I verified that the date was correct before I sent the article.", "He verified the hotel for two nights.", "The newspaper verified a lot of readers."], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The figures in the report are completely ___ — I've checked every number. (The word begins with a.)", "answers": ["accurate"] }
+      ]
+    },
+    {
+      "id": "b1p-09-l2",
+      "title": "Although, despite and in order to",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use although, though, despite, in spite of, however and whereas to contrast ideas",
+        "Use to, in order to, so as to and so that to express purpose",
+        "Use vocabulary for reporting an event: breaking news, expose, spokesperson, deny, bulletin",
+        "Compare two ways of getting the news, using linkers of contrast and purpose"
+      ],
+      "warmup": {
+        "intro": "Look at these two sentences: 'It was raining. We went out.' How would you join them to show that the second idea is surprising? Your answer will probably use a linker — and today you will learn to choose the right one.",
+        "questions": [
+          { "type": "mcq", "prompt": "___ it was raining, we went for a walk.", "options": ["Although", "Despite", "However"], "answer": 0, "skill": "grammar", "explanation": "A full clause follows (it was raining) → although." },
+          { "type": "mcq", "prompt": "'Breaking news' is…", "options": ["news that is very old", "news that has just happened and is being reported now", "news that is not true"], "answer": 1, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "breaking news", "pos": "noun phrase", "ipa": "/ˌbreɪkɪŋ ˈnjuːz/",
+          "definition": "news about something important that has just happened, which is reported immediately",
+          "mn": "шуурхай мэдээ, дөнгөж сая болсон чухал мэдээ",
+          "examples": ["We interrupt this programme for some breaking news.", "I got a breaking news alert on my phone about the election."],
+          "collocations": ["a breaking news alert", "breaking news story", "watch the breaking news", "report breaking news"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'News' is uncountable and takes a singular verb: 'The breaking news is shocking', not 'The breaking news are…'. Say 'a piece of news' for one item, not 'a news'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "eyewitness", "pos": "noun", "ipa": "/ˈaɪwɪtnəs/",
+          "definition": "a person who saw an event, especially a crime or an accident, and can describe what happened",
+          "mn": "гэрч, нүдээр үзсэн гэрч",
+          "examples": ["An eyewitness told reporters that the car was travelling very fast.", "The police are asking for eyewitnesses to come forward."],
+          "collocations": ["an eyewitness account", "according to an eyewitness", "eyewitness reports", "interview an eyewitness"],
+          "synonyms": ["witness"], "antonyms": [],
+          "mistake": "It is written as one word: 'eyewitness', not 'eye witness' or 'eye-witness'. Stress the first syllable: EYE-wit-ness.",
+          "note": "A 'witness' can also be someone who is called to speak in a court.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "incident", "pos": "noun", "ipa": "/ˈɪnsɪdənt/",
+          "definition": "something that happens, especially something unpleasant or unusual",
+          "mn": "тохиолдол, үйл явдал (ихэвчлэн таагүй)",
+          "examples": ["The police are investigating an incident outside the station.", "There was a minor incident on the motorway this morning, but nobody was hurt."],
+          "collocations": ["a serious incident", "a minor incident", "report an incident", "an isolated incident"],
+          "synonyms": ["event", "occurrence"], "antonyms": [],
+          "mistake": "'Incident' is for something unusual or unpleasant, not for any ordinary event. Don't say 'an interesting incident of my life' — say 'event' or 'experience'. Don't confuse it with 'accident' (something bad that happens by chance).",
+          "note": "Formal and neutral; often used by police and officials because it sounds calmer than 'accident' or 'attack'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "expose", "pos": "verb", "ipa": "/ɪkˈspəʊz/",
+          "definition": "to tell the public the truth about something bad that was kept secret",
+          "mn": "илчлэх, ил болгох",
+          "examples": ["The newspaper exposed the company's secret payments to politicians.", "The reporter spent a year trying to expose the truth about the factory."],
+          "collocations": ["expose a scandal", "expose corruption", "expose the truth", "be exposed as a fraud"],
+          "synonyms": ["reveal", "uncover"], "antonyms": ["hide", "cover up"],
+          "mistake": "The stress is on the second syllable: ex-POSE. Don't confuse 'expose' (to reveal something secret) with 'explain' (to make something clear).",
+          "note": "A different meaning: to be 'exposed to' something = to be in contact with it ('exposed to the sun'). The noun is 'exposure'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "spokesperson", "pos": "noun", "ipa": "/ˈspəʊkspɜːsn/",
+          "definition": "a person whose job is to speak officially for a group, a company or the government",
+          "mn": "албан ёсны хэвлэлийн төлөөлөгч, хэвлэлийн төлөөлөгч",
+          "examples": ["A spokesperson for the airline said that the flight had been delayed by fog.", "The government spokesperson refused to comment on the story."],
+          "collocations": ["a company spokesperson", "a police spokesperson", "a spokesperson said", "an official spokesperson"],
+          "synonyms": ["spokesman", "spokeswoman"], "antonyms": [],
+          "mistake": "The preposition is 'for': 'a spokesperson FOR the company', not 'of the company'. 'Spokesperson' is gender-neutral; 'spokesman' and 'spokeswoman' are also used.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "statement", "pos": "noun", "ipa": "/ˈsteɪtmənt/",
+          "definition": "something that you say or write officially to give information or an opinion",
+          "mn": "албан ёсны мэдэгдэл",
+          "examples": ["The company will issue a statement later today.", "In a short statement, the mayor said that she was sorry for the delay."],
+          "collocations": ["make a statement", "issue a statement", "a written statement", "a public statement"],
+          "synonyms": ["announcement"], "antonyms": [],
+          "mistake": "We 'make' or 'issue' a statement — not 'do a statement' or 'say a statement'. Don't confuse it with 'sentence' (grammar) or 'bank statement'.",
+          "note": "Also a grammar word: a 'statement' is a sentence that gives information (opposite of a question).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "deny", "pos": "verb", "ipa": "/dɪˈnaɪ/",
+          "definition": "to say that something is not true, or that you did not do something",
+          "mn": "үгүйсгэх, няцаах, хүлээн зөвшөөрөхгүй",
+          "examples": ["The minister denied that he had lied to the public.", "She denies taking the money."],
+          "collocations": ["deny a claim", "deny doing something", "deny that…", "strongly deny"],
+          "synonyms": ["reject"], "antonyms": ["admit", "confirm"],
+          "mistake": "After 'deny' use -ing or 'that' + clause: 'He denied stealing it', not 'He denied to steal it'. And 'deny' is not the same as 'refuse': you deny a fact; you refuse a request.",
+          "note": "Noun: denial. 'Neither confirm nor deny' is a typical phrase in official statements.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "bulletin", "pos": "noun", "ipa": "/ˈbʊlətɪn/",
+          "definition": "a short news report on television or radio",
+          "mn": "мэдээний товч нэвтрүүлэг",
+          "examples": ["The news bulletin at nine o'clock opened with the election results.", "I listen to the traffic bulletin every morning before I leave home."],
+          "collocations": ["a news bulletin", "a weather bulletin", "the hourly bulletin", "a special bulletin"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The first vowel is /ʊ/ as in 'book': BUL-le-tin, not 'BUH-le-tin'. We say 'a news bulletin' or 'the nine o'clock bulletin'.",
+          "note": "A bulletin is short and regular. A 'breaking news' report can interrupt a normal programme or bulletin.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "according to", "pos": "preposition phrase", "ipa": "/əˈkɔːdɪŋ tuː/",
+          "definition": "used to say where information comes from, especially when you are not sure that it is true",
+          "mn": "… ийн мэдээлснээр, … ийн хэлснээр",
+          "examples": ["According to the police, the road will be closed until Monday.", "According to the report, crime has fallen in the city centre."],
+          "collocations": ["according to the report", "according to witnesses", "according to experts", "according to sources"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Use 'according to' for someone else's information, not for your own opinion: 'In my opinion, it is wrong' — not 'According to me, it is wrong'. Don't say 'according to the article says'.",
+          "note": "A very common way to report news without taking responsibility: 'According to witnesses, …'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "grammar": "contrast-purpose-linkers",
+      "speaking": {
+        "id": "s-news-sources",
+        "type": "compare",
+        "prompt": "Compare two ways of getting the news — for example television news and social media, or a printed newspaper and a news website. Explain how they are similar and different, which one you use more and why, and which one you trust more.",
+        "promptMn": "Мэдээ авах хоёр аргыг харьцуулна уу — жишээ нь телевизийн мэдээ ба сошиал медиа, эсвэл хэвлэмэл сонин ба мэдээний вэбсайт. Адил ба ялгаатай талуудыг тайлбарлаж, аль нэгийг нь илүү их хэрэглэдэг эсэх, яагаад, аль нь илүү найдвартай санагддагийг хэлээрэй.",
+        "points": ["Name the two ways of getting news and what each is good for", "Give two differences (whereas / while)", "Say something surprising or contrasting (although / despite / however)", "Say why you use each one (to / in order to / so that)", "Say which one you trust more, and why"],
+        "phrases": ["Both… and … are…", "…, whereas …", "Although…, …", "Despite…, …", "I use … to … / in order to …", "I check … so that …", "However, …", "On balance, I trust … more, because…"],
+        "targetWords": ["source", "coverage", "accurate", "verify", "according to"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I'm going to compare television news with social media. Both give us information about what is happening, but they work in very different ways. Television news is prepared by professional journalists, whereas on social media anybody can post anything. Television gives you the most important stories in half an hour, while social media can show you events as they happen. I use social media to get breaking news quickly, so that I know what's happening before my friends do. Although it is fast, it is often inaccurate. Last month, for example, a post said that our school would close, and it turned out to be false. However, I still check it every day. Despite its mistakes, social media gives me more points of view. I watch the television news in the evening in order to see the full story and the expert coverage. On balance, I trust television more, because the source is usually clear, but I always verify anything important in a second place."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "___ being very tired, she stayed up to watch the election results.", "options": ["Although", "Despite", "However", "Whereas"], "answer": 1, "explanation": "'Being very tired' is a verb-ing phrase → despite." },
+        { "type": "mcq", "skill": "grammar", "prompt": "I set an alarm ___ I wouldn't miss the morning news.", "options": ["so that", "despite", "for", "however"], "answer": 0, "explanation": "A clause with 'wouldn't' follows → so that + subject + would." },
+        { "type": "gap", "skill": "grammar", "prompt": "She spoke to three witnesses ___ order to check the facts.", "answers": ["in"], "explanation": "in order to + infinitive." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "In spite of he was ill, he went to work.", "answers": ["In spite of being ill, he went to work.", "In spite of his illness, he went to work.", "Although he was ill, he went to work.", "In spite of the fact that he was ill, he went to work.", "Despite being ill, he went to work."], "explanation": "In spite of + noun or -ing, not a full clause." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a sentence.", "answer": "Although the story was false, many people shared it.", "alternatives": ["Many people shared it although the story was false."] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'The spokesperson denied the claim' means that the spokesperson said…", "options": ["the claim was true", "the claim was not true", "she did not understand the claim", "she would investigate the claim"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1p-09-l3",
+      "title": "Behind the headlines",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural interview about how a news story developed during one day and understand the details",
+        "Use vocabulary for broadcasting and audiences: broadcast, correspondent, viewer, documentary, subscribe",
+        "Use rising and falling intonation on question tags naturally",
+        "Take part in a news interview, explaining a story and how you checked it"
+      ],
+      "warmup": {
+        "intro": "Think about a news story that you first saw on social media. Was it true? How long did it take before you knew the facts?",
+        "questions": [
+          { "type": "mcq", "prompt": "A 'documentary' is…", "options": ["a short advertisement", "a factual film or programme about a real subject", "a story that is not true"], "answer": 1, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "You will hear a TV presenter talk to a correspondent. A correspondent is…", "options": ["a person who reports news from a particular place or on a particular subject", "a person who reads the weather forecast", "a person who owns a newspaper"], "answer": 0, "skill": "vocabulary", "tag": "prediction" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "broadcast", "pos": "verb / noun", "ipa": "/ˈbrɔːdkɑːst/",
+          "definition": "to send out a programme on television or radio; a programme that is sent out in this way",
+          "mn": "нэвтрүүлэх, цацах; нэвтрүүлэг",
+          "examples": ["The match will be broadcast live on three channels.", "The president's broadcast was watched by millions of people."],
+          "collocations": ["broadcast live", "a live broadcast", "a news broadcast", "broadcast a programme"],
+          "synonyms": ["air", "transmit"], "antonyms": [],
+          "mistake": "The past form is irregular and does not change: broadcast – broadcast – broadcast (not 'broadcasted' in most cases). The first syllable is stressed: BROAD-cast.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "audience", "pos": "noun", "ipa": "/ˈɔːdiəns/",
+          "definition": "the people who watch or listen to a programme, a performance or a speech, or who read a book or website",
+          "mn": "үзэгч, сонсогч, үзэгчид",
+          "examples": ["The programme attracts an audience of three million.", "The speaker kept the audience interested for the whole hour."],
+          "collocations": ["a large audience", "a live audience", "reach a wider audience", "a target audience"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a large audience', not 'a big number of audience'. It is a group noun and can take a singular or plural verb: 'The audience was / were delighted.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "viewer", "pos": "noun", "ipa": "/ˈvjuːə(r)/",
+          "definition": "a person who watches television or a video",
+          "mn": "үзэгч (зурагт, видео үзэгч)",
+          "examples": ["The channel has lost thousands of viewers since the new series began.", "Viewers were shocked by the pictures in the news report."],
+          "collocations": ["television viewers", "loyal viewers", "attract viewers", "viewers at home"],
+          "synonyms": ["watcher"], "antonyms": [],
+          "mistake": "A 'viewer' watches (TV, videos); a 'reader' reads; a 'listener' listens; 'audience' is the group. Don't say 'the viewers of the newspaper'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "correspondent", "pos": "noun", "ipa": "/ˌkɒrəˈspɒndənt/",
+          "definition": "a journalist who reports news from a particular place or on a particular subject",
+          "mn": "тусгай сурвалжлагч, (гадаад дахь) сурвалжлагч",
+          "examples": ["Our political correspondent has just arrived outside parliament.", "She was a foreign correspondent in Tokyo for five years."],
+          "collocations": ["a foreign correspondent", "a war correspondent", "our political correspondent", "a BBC correspondent"],
+          "synonyms": ["reporter"], "antonyms": [],
+          "mistake": "Spelling: cor-re-spon-dent (double r, then -spondent). Don't confuse it with 'correspondence' (letters and emails). Stress the third syllable: corre-SPON-dent.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "current affairs", "pos": "noun (plural)", "ipa": "/ˌkʌrənt əˈfeəz/",
+          "definition": "political and social events in the news at the present time",
+          "mn": "өнөөгийн нийгэм, улс төрийн үйл явдал, мэдээ",
+          "examples": ["She watches a weekly current affairs programme to keep up with politics.", "My teacher asked us to read about current affairs and discuss them in class."],
+          "collocations": ["a current affairs programme", "follow current affairs", "keep up with current affairs", "current affairs and politics"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is plural in form but used with a singular verb or plural verb depending on context: 'Current affairs are my favourite subject.' Don't say 'actual affairs' — 'actual' means 'real'.",
+          "note": "Often in the phrase 'current affairs programme' or 'news and current affairs'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "documentary", "pos": "noun", "ipa": "/ˌdɒkjuˈmentri/",
+          "definition": "a film or television programme that gives facts and information about a real subject",
+          "mn": "баримтат кино, баримтат нэвтрүүлэг",
+          "examples": ["I watched a fascinating documentary about the Gobi Desert last night.", "The documentary showed how the newspaper's investigation changed the law."],
+          "collocations": ["watch a documentary", "a nature documentary", "a documentary about / on something", "make a documentary"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Stress the third syllable: doc-u-MEN-ta-ry. The preposition is 'about' or 'on': 'a documentary about wolves', not 'a documentary of wolves'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "subscribe", "pos": "verb", "ipa": "/səbˈskraɪb/",
+          "definition": "to pay or sign up to receive a newspaper, a magazine or an online service regularly",
+          "mn": "захиалгад бүртгүүлэх, захиалах",
+          "examples": ["I subscribe to a weekly news magazine.", "Please subscribe to our channel so that you never miss a video."],
+          "collocations": ["subscribe to a newsletter", "subscribe to a magazine", "subscribe to a channel", "an online subscription"],
+          "synonyms": ["sign up"], "antonyms": ["unsubscribe", "cancel"],
+          "mistake": "The preposition is 'to': 'subscribe TO a newspaper', not 'subscribe a newspaper' or 'subscribe in'. Noun: subscription; person: subscriber.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "scandal", "pos": "noun", "ipa": "/ˈskændl/",
+          "definition": "an event or situation in which people behave in a way that shocks the public, especially in politics, business or public life",
+          "mn": "шуугиан, дуулиан",
+          "examples": ["The minister had to resign after the scandal about her expenses.", "The newspaper's story caused a huge scandal in the city."],
+          "collocations": ["cause a scandal", "a political scandal", "be involved in a scandal", "a scandal broke"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "A scandal is about shocking behaviour that people think is wrong — it is not just any bad news. Don't say 'a scandal of the weather' or use it for an accident. The adjective is 'scandalous'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "tune in", "pos": "phrasal verb", "ipa": "/ˌtjuːn ˈɪn/",
+          "definition": "to watch or listen to a particular programme on television or radio",
+          "mn": "(нэвтрүүлэг) үзэх, сонсох; суваг тааруулах",
+          "examples": ["Millions of people tune in to watch the evening news.", "If you've just tuned in, we're talking about today's top story."],
+          "collocations": ["tune in to a programme", "tune in to the radio", "stay tuned", "tune in at nine"],
+          "synonyms": [], "antonyms": ["switch off"],
+          "mistake": "The preposition after 'in' is 'to': 'tune in TO the news', not 'tune in the news'. 'Stay tuned' means 'stay with this channel': 'Stay tuned for the weather.'",
+          "note": "Informal; typical of radio and TV presenters.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-water-story",
+        "title": "Twelve hours of a news story",
+        "kind": "interview",
+        "context": "Hannah Clarke presents a weekly current affairs programme on television. This week she talks to correspondent Dev Patel about how a news story changed during one day.",
+        "speakers": [
+          { "name": "Hannah", "voice": "female", "accent": "en-GB" },
+          { "name": "Dev", "voice": "male", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Hannah", "text": "Welcome back to Behind the Headlines, our weekly current affairs programme. I'm Hannah Clarke, and if you've just tuned in, tonight we're asking how a single story can change in twelve hours. With me is our senior correspondent, Dev Patel. Dev, you covered the Riverside water story last week, didn't you?" },
+          { "speaker": "Dev", "text": "That's right, Hannah. It's a good example, because at eight in the morning it looked like a scandal, and by six in the evening it was almost nothing." },
+          { "speaker": "Hannah", "text": "Take us through it." },
+          { "speaker": "Dev", "text": "Well, it started on social media. Around seven a.m., somebody posted that the tap water in Riverside was unsafe to drink, and within an hour thousands of people had shared it. Some posts even said that children were in hospital." },
+          { "speaker": "Hannah", "text": "And that wasn't true, was it?" },
+          { "speaker": "Dev", "text": "Not as far as we could tell. But at that stage nobody knew. So the first thing I did was ring the water company, to get an official response. Their spokesperson said that they'd received no reports of illness, although they promised to run extra tests." },
+          { "speaker": "Hannah", "text": "But you didn't just broadcast that." },
+          { "speaker": "Dev", "text": "No, we couldn't. A statement from the company isn't enough, is it? They have a reason to deny a problem. So I called the local hospital, and a doctor told me that, according to their records, nobody had been admitted with stomach problems. That was our second source." },
+          { "speaker": "Hannah", "text": "Meanwhile, the audience online was growing, wasn't it?" },
+          { "speaker": "Dev", "text": "Enormously. The first post had over fifty thousand views by lunchtime. Some of our viewers even sent us photos of brown water coming out of a tap. Which turned out to be from a different town, two years ago." },
+          { "speaker": "Hannah", "text": "So, misinformation again. When did the facts finally come out?" },
+          { "speaker": "Dev", "text": "About four o'clock. The test results came back, and the water was perfectly safe. But despite that, a few people kept sharing the original post all evening." },
+          { "speaker": "Hannah", "text": "That's frustrating. What's the lesson for our viewers, do you think?" },
+          { "speaker": "Dev", "text": "Be patient. Don't share anything until a reliable source has confirmed it, so that you don't become part of the problem. And if you'd like to understand how the media really works, there's a documentary on our website. Subscribe to our newsletter and you'll get the link." },
+          { "speaker": "Hannah", "text": "Thanks, Dev. Stay with us — after the break, we look at the week's other big story." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["How a false story spread and was checked during one day", "How the water company solved its problems", "A new documentary about drinking water", "Why social media should be banned"], "answer": 0 },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is Dev's advice to viewers?", "options": ["Stop watching the news", "Share stories as quickly as possible", "Wait for a reliable source before sharing", "Only believe what the company says"], "answer": 2 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "What did the social media post at seven a.m. say?", "options": ["The tap water in Riverside was unsafe to drink.", "A hospital in Riverside had closed.", "The water company had been sold.", "A reporter had disappeared."], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "The water company's spokesperson said that nobody had reported being ill.", "answer": "true" },
+          { "type": "mcq", "tag": "detail", "prompt": "Why couldn't Dev broadcast the company's statement on its own?", "options": ["The statement was too long.", "The company might have a reason to deny a problem.", "The spokesperson refused to speak on air.", "The hospital had already sent a statement."], "answer": 1 },
+          { "type": "gap", "tag": "detail", "prompt": "The hospital had admitted nobody with ___ problems.", "answers": ["stomach"] },
+          { "type": "tfng", "tag": "detail", "prompt": "The photos of brown water had been taken in Riverside the week before.", "answer": "false", "explanation": "They were from a different town, two years earlier." },
+          { "type": "mcq", "tag": "detail", "prompt": "When did the facts come out?", "options": ["At eight in the morning", "At lunchtime", "Around four o'clock", "After the programme"], "answer": 2 },
+          { "type": "tfng", "tag": "detail", "prompt": "The water company agreed to pay for the extra tests.", "answer": "not_given", "explanation": "The spokesperson said they would run extra tests, but nobody says who would pay." }
+        ],
+        "expressions": [
+          { "phrase": "Take us through it.", "meaning": "explain it to us step by step", "mn": "Алхам алхмаар тайлбарлаад өгөөч." },
+          { "phrase": "as far as we could tell", "meaning": "from the information we had, although we couldn't be completely sure", "mn": "бидний мэдэж байгаагаар, бидний харж байгаагаар" },
+          { "phrase": "turned out to be", "meaning": "was discovered later to be", "mn": "эцэстээ … болох нь тодорхой болсон" },
+          { "phrase": "come out", "meaning": "(of facts) to become known", "mn": "ил болох, тодорхой болох" },
+          { "phrase": "Stay with us.", "meaning": "a presenter's way of asking viewers not to switch channels", "mn": "Бидэнтэй хамт үлдээрэй." }
+        ]
+      },
+      "pronunciation": "tag-intonation",
+      "speaking": {
+        "id": "s-news-interview",
+        "type": "roleplay",
+        "prompt": "Imagine that you are a correspondent and you have been invited on a TV programme to talk about a news story that you covered (invent one: a storm, a strike, a rumour, a local election, a missing dog…). The presenter checks the facts with question tags — answer him or her aloud, and explain how you checked your sources.",
+        "promptMn": "Та сурвалжлагч бөгөөд өөрийн сурвалжилсан нэг мэдээний тухай ярихаар ТВ нэвтрүүлэгт урьж ирлээ гэж төсөөлөөрэй (мэдээгээ өөрөө зохиоорой: шуурга, ажил хаялт, цуу яриа, орон нутгийн сонгууль, алга болсон нохой гэх мэт). Хөтлөгч баримтыг question tag-аар шалгаж асууна — түүнд чангаар хариулж, эх сурвалжаа хэрхэн шалгасноо тайлбарлаарай.",
+        "points": ["Describe the story in two or three sentences", "Answer the presenter's checking questions: 'It happened on Monday, didn't it?'", "Explain who you spoke to and how you checked the facts", "Say what surprised you (although / despite)", "Give the audience a piece of advice"],
+        "phrases": ["That's right. / Not exactly.", "According to…", "As far as we could tell, …", "I spoke to… in order to…", "It turned out to be…", "Take my word for it."],
+        "targetWords": ["correspondent", "audience", "scandal", "broadcast", "tune in"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Thank you for having me. The story I covered last week was about a flood in a small town in the north. The presenter has asked me, 'It was the worst flood for thirty years, wasn't it?' Yes, according to the weather service, that's correct. When I arrived, the main street was under half a metre of water, although nobody was seriously hurt. Social media said that the bridge had collapsed, but that turned out to be false. I spoke to the mayor's spokesperson and two eyewitnesses in order to check the facts, and I called the police so that we could broadcast only confirmed information. You haven't seen the full pictures yet, have you? They're on our website. What surprised me was that, despite the damage, local people were helping each other everywhere. My advice to the audience is simple: before you share a story, find a second source. Thank you, and please tune in next week."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A foreign correspondent is…", "options": ["a person who translates documents", "a journalist who reports news from another country", "a person who writes letters to a newspaper", "a politician who lives abroad"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Please ___ to our newsletter so that you don't miss any news.", "answers": ["subscribe"], "options": ["tune", "subscribe", "deny", "verify"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["viewer", "a person who watches television"], ["audience", "the people who watch or listen to something"], ["scandal", "an event that shocks the public"], ["documentary", "a factual programme about a real subject"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Which intonation shows that the speaker is really asking a question?", "options": ["Falling voice on the tag", "Rising voice on the tag", "No stress on the tag", "Stress on the first word"], "answer": 1, "explanation": "Rising intonation on the tag shows that you want information. Falling intonation shows that you expect agreement." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "How do you say 'aren't I' in British English?", "options": ["/ærənt aɪ/", "/æmnt aɪ/", "/ɑːnt aɪ/", "/ɑːr nɒt aɪ/"], "answer": 2 },
+        { "type": "tfng", "skill": "listening", "prompt": "Dev says that the test results showed that the water was safe.", "answer": "true", "explanation": "'The test results came back, and the water was perfectly safe.'" }
+      ]
+    },
+    {
+      "id": "b1p-09-l4",
+      "title": "You saw the news, didn't you?",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Form question tags correctly and use them to check information and ask for agreement",
+        "Use vocabulary for opinions about the media: controversial, influence, criticise, reaction, point of view",
+        "Use natural phrases for adding a fair comment and showing agreement (To be fair, Having said that, I couldn't agree more)",
+        "Write an informal email about a news story that uses question tags and linkers of contrast and purpose (130–170 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian you can add 'тийм биз дээ?' to almost any sentence. In English the tag changes every time — it depends on the verb, the tense and the subject. Test yourself before the lesson.",
+        "questions": [
+          { "type": "mcq", "prompt": "They haven't published the story yet, ___?", "options": ["haven't they", "have they", "do they"], "answer": 1, "skill": "grammar", "explanation": "A negative statement takes a positive tag with the same auxiliary: have they?" },
+          { "type": "mcq", "prompt": "If a story is 'controversial', it…", "options": ["is very short", "makes people disagree strongly", "is only about politics"], "answer": 1, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "controversial", "pos": "adjective", "ipa": "/ˌkɒntrəˈvɜːʃl/",
+          "definition": "causing a lot of public discussion and disagreement",
+          "mn": "маргаантай, олон хүний санал зөрдөг",
+          "examples": ["The newspaper's controversial article made many readers angry.", "It's a controversial idea, but I think it deserves a fair discussion."],
+          "collocations": ["a controversial decision", "a controversial topic", "highly controversial", "deeply controversial"],
+          "synonyms": ["disputed"], "antonyms": ["uncontroversial"],
+          "mistake": "Stress the third syllable: contro-VER-sial. The noun is 'controversy' — don't say 'controversial' for the noun: 'It caused a lot of controversy', not 'a lot of controversial'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "public opinion", "pos": "noun phrase", "ipa": "/ˌpʌblɪk əˈpɪnjən/",
+          "definition": "what most people in a society think about a subject",
+          "mn": "олон нийтийн санал бодол, нийтийн санаа",
+          "examples": ["Public opinion has turned against the plan to close the library.", "The media can have a strong influence on public opinion."],
+          "collocations": ["change public opinion", "public opinion about / on something", "a poll of public opinion", "public opinion is divided"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Opinion' is the usual word, not 'opinions' in this phrase: 'Public opinion is divided', with a singular verb. Say 'in my opinion', not 'by my opinion'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "influence", "pos": "noun / verb", "ipa": "/ˈɪnfluəns/",
+          "definition": "the power to affect what people think or do; to have an effect on someone or something",
+          "mn": "нөлөө; нөлөөлөх",
+          "examples": ["Social media has a huge influence on what young people buy.", "Headlines can influence the way we think about a story."],
+          "collocations": ["have an influence on something", "a strong influence", "influence someone's decision", "under the influence of"],
+          "synonyms": ["effect"], "antonyms": [],
+          "mistake": "The preposition is 'on': 'an influence ON young people', not 'an influence of / to young people'. As a verb there is no preposition: 'influence people', not 'influence on people'.",
+          "note": "Person: an influencer (someone with a large following on social media).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "censorship", "pos": "noun", "ipa": "/ˈsensəʃɪp/",
+          "definition": "the control of what people can say, read, write or see, usually by a government",
+          "mn": "цензур, мэдээллийг хянах, хориглох",
+          "examples": ["Many journalists are against censorship of the press.", "The film was banned because of government censorship."],
+          "collocations": ["government censorship", "press censorship", "internet censorship", "against censorship"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable: 'There is a lot of censorship', not 'a censorship' or 'censorships'. The verb is 'censor': 'The government censored the news.'",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "freedom of speech", "pos": "noun phrase", "ipa": "/ˌfriːdəm əv ˈspiːtʃ/",
+          "definition": "the right to say what you think in public without being punished by the government",
+          "mn": "үг хэлэх эрх чөлөө",
+          "examples": ["Freedom of speech is protected by law in many countries.", "Some people say that banning hate speech limits freedom of speech."],
+          "collocations": ["defend freedom of speech", "freedom of speech and the press", "limit freedom of speech", "threaten freedom of speech"],
+          "synonyms": ["free speech"], "antonyms": ["censorship"],
+          "mistake": "Say 'freedom OF speech', not 'freedom to speech' or 'freedom for speech'. No article: 'Freedom of speech is important'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "criticise", "pos": "verb", "ipa": "/ˈkrɪtɪsaɪz/",
+          "definition": "to say what you think is wrong or bad about someone or something",
+          "mn": "шүүмжлэх",
+          "examples": ["Readers criticised the newspaper for printing the photo.", "She was criticised for her comments on the radio."],
+          "collocations": ["criticise someone for something", "heavily criticised", "criticise a decision", "unfairly criticised"],
+          "synonyms": ["condemn"], "antonyms": ["praise"],
+          "mistake": "The pattern is 'criticise someone FOR (doing) something': 'They criticised him for lying', not 'criticised him about lying'. Spelling: -ise in British English (criticize in American English).",
+          "note": "Noun: criticism. Constructive criticism is a helpful kind.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "impact", "pos": "noun", "ipa": "/ˈɪmpækt/",
+          "definition": "a strong effect that something has on a person, a situation or a thing",
+          "mn": "хүчтэй нөлөө, үр дагавар",
+          "examples": ["The newspaper's investigation had a huge impact on the council's decision.", "What impact does fake news have on elections?"],
+          "collocations": ["have an impact on something", "a big impact", "a positive / negative impact", "the impact of something"],
+          "synonyms": ["effect"], "antonyms": [],
+          "mistake": "Say 'an impact ON something', not 'an impact to something'. As a noun the stress is on the first syllable: IM-pact.",
+          "note": "Stronger and more formal than 'effect'; very common in news and essays.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "reaction", "pos": "noun", "ipa": "/riˈækʃn/",
+          "definition": "the way someone behaves or feels in response to something that has happened",
+          "mn": "хариу үйлдэл, хандлага",
+          "examples": ["The public reaction to the story was angry.", "My first reaction was to check whether the news was true."],
+          "collocations": ["a reaction to something", "a positive reaction", "react to something", "an immediate reaction"],
+          "synonyms": ["response"], "antonyms": [],
+          "mistake": "The noun is 'reaction to', not 'reaction for' or 'reaction on': 'a reaction to the news'. The verb is 'react to', not 'react on'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "point of view", "pos": "noun phrase", "ipa": "/ˌpɔɪnt əv ˈvjuː/",
+          "definition": "a way of thinking about something that is influenced by your own experience or position",
+          "mn": "үзэл бодол, үзэл өнцөг",
+          "examples": ["From my point of view, the headline was misleading.", "A good newspaper shows more than one point of view."],
+          "collocations": ["from my point of view", "a different point of view", "see someone's point of view", "from a legal point of view"],
+          "synonyms": ["perspective", "opinion"], "antonyms": [],
+          "mistake": "Say 'from my point of view', not 'in my point of view' or 'by my point of view'. The set phrase 'in my opinion' uses 'in'; 'point of view' uses 'from'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "phrases": [
+        { "phrase": "Believe it or not, …", "meaning": "used before something that is true but surprising", "mn": "Итгэх үү, үгүй юү, …", "register": "informal", "whenToUse": "In conversation and friendly emails when you tell a surprising fact. Don't use it in formal reports or letters.", "example": "Believe it or not, the story was completely invented." },
+        { "phrase": "To be fair, …", "meaning": "used to say something that makes the situation seem less bad or more balanced", "mn": "Шударга хэлэхэд, …", "register": "neutral", "whenToUse": "When you criticise something and then add a point in its favour. Natural in speech and informal writing.", "example": "The report had some mistakes. To be fair, the writer only had one day to finish it." },
+        { "phrase": "Having said that, …", "meaning": "used to add a contrasting idea to what you have just said; similar to 'however'", "mn": "Тэгэх ч гэсэн, …", "register": "neutral", "whenToUse": "To change direction in an argument. Fine in speech and in less formal writing; in very formal essays use 'however' or 'nevertheless'.", "example": "The headline was clickbait. Having said that, the article itself was well researched." },
+        { "phrase": "I couldn't agree more.", "meaning": "I completely agree", "mn": "Би бүрэн санал нийлж байна.", "register": "spoken", "whenToUse": "To show strong agreement in conversation. It sounds natural and warm; in writing, use it only in informal messages.", "example": "The media should check facts before publishing. — I couldn't agree more." },
+        { "phrase": "It's no wonder (that)…", "meaning": "it is not surprising that…", "mn": "… гэдэг нь гайхах зүйл биш.", "register": "neutral", "whenToUse": "To show that you are not surprised by a result, in speech and informal writing.", "example": "It's no wonder that people are confused — they've read ten different headlines." }
+      ],
+      "grammar": "question-tags",
+      "writing": {
+        "id": "w-news-email",
+        "type": "email_informal",
+        "prompt": "A news story has been all over the media this week (it can be a real story or an invented one: for example a famous person, a new law, a strange discovery or a controversial decision). Write an informal email to a friend. Say what the story is, what the headlines said, how you checked whether it was true, and what the public reaction has been. Use at least three question tags to involve your friend, and at least two linkers of contrast and two of purpose.",
+        "promptMn": "Энэ долоо хоногт нэг мэдээ хэвлэл мэдээллээр өргөн тархлаа (бодит эсвэл зохиомол байж болно: алдартай хүн, шинэ хууль, сонин нээлт, маргаантай шийдвэр гэх мэт). Найздаа албан бус имэйл бичээрэй. Мэдээ юу байсан, гарчгууд юу гэсэн, үнэн эсэхийг хэрхэн шалгасан, олон нийт хэрхэн хариу үйлдэл үзүүлснийг бичнэ үү. Найзаа яриандаа татан оролцуулахын тулд дор хаяж гурван question tag, мөн эсрэгцүүлэх хоёр, зорилго заах хоёр холбоос үг хэрэглээрэй.",
+        "register": "informal",
+        "minWords": 130,
+        "maxWords": 170,
+        "points": ["Open in a friendly way and ask a question with a tag", "Say what the story is and what the headlines said", "Say how you checked it (to / in order to / so that)", "Describe the reaction (although / despite / however / whereas)", "Ask for your friend's point of view and close warmly"],
+        "phrases": ["You saw the news about…, didn't you?", "Believe it or not, …", "To be fair, …", "Having said that, …", "I read the full article in order to…", "It's no wonder that…", "What's your point of view?"],
+        "targetWords": ["reaction", "controversial", "impact", "criticise", "point of view"],
+        "sample": "Hi Tara,\n\nYou saw the news about the town that banned phones in its schools, didn't you? It's been all over the media this week, hasn't it?\n\nBelieve it or not, one headline said that students had 'lost their minds'. That was pure clickbait, so I read the full article in order to find out what really happened. Although the school did ban phones during lessons, nobody has lost anything — the head teacher says that attention has improved.\n\nThe public reaction has been mixed. Some parents criticise the decision, whereas the teachers I follow online support it. Having said that, I haven't found any proper research yet, so I'm not going to share the story until I'm sure it's accurate.\n\nIt's quite a controversial idea, isn't it? You don't use your phone in class, do you? What's your point of view?\n\nWrite soon!\n\nHanna"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "You haven't read the article, ___?", "options": ["haven't you", "do you", "have you", "did you"], "answer": 2, "explanation": "Negative statement + positive tag with the same auxiliary: have you?" },
+        { "type": "gap", "skill": "grammar", "prompt": "The editor changed the headline, ___ she?", "answers": ["didn't"], "options": ["did", "didn't", "doesn't", "hasn't"], "explanation": "Positive past simple statement → didn't she?" },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["Let's check", "the source", "before we share it,", "will we?"], "wrongIndex": 3, "correction": "shall we?", "explanation": "The tag for 'let's' is 'shall we?'." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Public opinion has turned against the plan' means that…", "options": ["the government has changed its plan", "most people now disagree with the plan", "a newspaper has criticised the plan", "the plan has been secretly cancelled"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Readers ___ the newspaper for publishing the photo.", "answers": ["criticised", "criticized"], "options": ["influenced", "reacted", "criticised", "censored"] },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is best in an informal email to a friend?", "options": ["I should like to draw your attention to a matter of importance.", "Believe it or not, the story was completely made up!", "It is a widely known fact that the report was inaccurate.", "I look forward to receiving your reply at your earliest convenience."], "answer": 1 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-marlow-gazette",
+      "title": "Local News Comes Back to Brindley",
+      "genre": "news",
+      "text": [
+        "When the Brindley Gazette printed its last edition in March, many of the town's 14,000 residents thought that local news was gone for good. The newspaper had been published every Friday for 118 years, but it had lost most of its advertisers and could no longer pay its journalists.",
+        "Six months later, however, a new Brindley Gazette is on sale. It is run by volunteers, including a retired teacher, two students and a former bank manager, and it is paid for by about 900 readers who subscribe for £5 a month. 'We didn't want to make a profit,' says editor Priya Nair. 'We wanted to make sure that somebody was still sitting at the council meetings, asking questions.'",
+        "The volunteers have had to learn quickly. Although none of them had worked as a journalist before, a local professional has taught them how to interview people, verify facts and write clear headlines. 'My first article was far too long, and the headline was awful,' admits Tom Bright, 17. 'Now I always ask myself two questions: would I click on this, and is it true?'",
+        "The new paper has already made an impact. Last month its report on a dangerous crossing near the primary school led to the council promising new traffic lights. Not everyone is convinced, though. Some residents worry that unpaid reporters will be less accurate, and the council's spokesperson has said that it would prefer to deal with professionals. Nair accepts that the criticism is fair. 'That's why we print a correction on page two every week, even when it's embarrassing. Readers need to see that we take our mistakes seriously.'",
+        "Despite the challenges, the volunteers are optimistic. They hope that, within two years, they will be able to pay at least one full-time reporter, so that the Gazette can survive without depending on volunteers alone. 'Local news isn't a luxury,' says Nair. 'If nobody covers your town, who will tell you what is going on in it?'"
+      ],
+      "glossary": [
+        { "term": "edition", "meaning": "all the copies of a newspaper that are printed on one day", "mn": "(сониний) дугаар, хэвлэлт" },
+        { "term": "advertiser", "meaning": "a company that pays to put an advertisement in a newspaper or on a website", "mn": "сурталчилгаа байршуулагч" },
+        { "term": "correction", "meaning": "a statement in a newspaper that corrects a mistake in an earlier story", "mn": "залруулга" },
+        { "term": "optimistic", "meaning": "believing that good things will happen", "mn": "өөдрөг, найдвар тээсэн" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Journalists in Brindley have gone on strike", "A rich businessman has bought the Gazette", "A town's newspaper has been restarted by volunteers", "The council has closed a newspaper"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "The old Brindley Gazette closed because it had too few readers.", "answer": "not_given", "explanation": "The text says it lost most of its advertisers and could no longer pay its journalists, but it says nothing about the number of readers." },
+        { "type": "tfng", "tag": "detail", "prompt": "The new Gazette is paid for mainly by readers who subscribe.", "answer": "true", "explanation": "Paragraph 2: 'paid for by about 900 readers who subscribe for £5 a month'." },
+        { "type": "tfng", "tag": "detail", "prompt": "All the volunteers had worked as journalists before.", "answer": "false", "explanation": "Paragraph 3: 'none of them had worked as a journalist before'." },
+        { "type": "short", "tag": "detail", "prompt": "How much does a monthly subscription cost?", "answers": ["£5", "5 pounds", "five pounds", "£5 a month", "£5 per month", "5 pounds a month", "five pounds a month"], "explanation": "'about 900 readers who subscribe for £5 a month'." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'has already made an impact' means that the paper has…", "options": ["had a strong effect", "caused an accident", "made a profit", "received a lot of criticism"], "answer": 0 },
+        { "type": "match", "tag": "detail", "prompt": "Match the people with what they say or do.", "pairs": [["Priya Nair", "prints a correction every week"], ["Tom Bright", "asks himself whether a headline is true"], ["the council's spokesperson", "would prefer to deal with professionals"], ["a local professional", "taught the volunteers how to verify facts"]] },
+        { "type": "mcq", "tag": "inference", "prompt": "Why does Nair print a correction every week, even when it is embarrassing?", "options": ["The law says that she must.", "She wants readers to see that the paper takes mistakes seriously.", "The council has asked her to.", "She needs something to fill the space on page two."], "answer": 1 },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["The old Gazette prints its last edition", "Volunteers start a new Gazette", "The paper reports on a dangerous crossing", "The council promises new traffic lights"] }
+      ]
+    },
+    "listening": {
+      "id": "t-too-good",
+      "title": "Too good to be true",
+      "kind": "conversation",
+      "context": "Two flatmates, Leo and Mia, are sitting in their living room. Leo has found an exciting post on his phone.",
+      "speakers": [
+        { "name": "Leo", "voice": "male", "accent": "en-GB" },
+        { "name": "Mia", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        { "speaker": "Leo", "text": "Mia, look at this! A travel company is giving away a free holiday to everyone who shares this post. It's got twenty thousand shares already." },
+        { "speaker": "Mia", "text": "Hmm. That sounds too good to be true, doesn't it? Who's posted it?" },
+        { "speaker": "Leo", "text": "A page called Dream Trips. Look, it's got a blue tick, so it must be real." },
+        { "speaker": "Mia", "text": "A blue tick doesn't prove it's the real company, does it? Anyone can copy a name. Let's check, shall we? Open their website." },
+        { "speaker": "Leo", "text": "OK. Hmm, the website doesn't mention a competition at all." },
+        { "speaker": "Mia", "text": "See? And look at the page itself. It was created last Tuesday, so it can't be a company that's been around for years." },
+        { "speaker": "Leo", "text": "Although it looks very professional, I suppose you're right. But why would someone post a fake competition?" },
+        { "speaker": "Mia", "text": "In order to collect your name and email address, probably. They sell that information to other companies. Or they want lots of followers, so that they can sell the page later." },
+        { "speaker": "Leo", "text": "That's clever, isn't it? I was about to share it with all my friends." },
+        { "speaker": "Mia", "text": "You haven't shared it yet, have you?" },
+        { "speaker": "Leo", "text": "No, no. Despite being tempted, I held back." },
+        { "speaker": "Mia", "text": "Good. Next time, search for the company's official website to see whether the offer is there. And if it's a competition, always check the rules." },
+        { "speaker": "Leo", "text": "Right. And I'll report the page, so that other people don't fall for it." },
+        { "speaker": "Mia", "text": "Great idea. Now, let's make some coffee, shall we?" },
+        { "speaker": "Leo", "text": "Yes, please. Believe it or not, I'm tired of looking at my phone." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What are Leo and Mia mainly doing?", "options": ["Planning a holiday together", "Checking whether an online offer is real", "Writing a news story", "Complaining about a travel company"], "answer": 1 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Why does Leo think the page must be real?", "options": ["Its name is famous.", "It has many followers.", "It has a blue tick.", "A friend told him about it."], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "The company's website mentions the competition.", "answer": "false", "explanation": "Leo says: 'the website doesn't mention a competition at all'." },
+        { "type": "gap", "tag": "detail", "prompt": "The page was created last ___.", "answers": ["Tuesday"] },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Mia think the owners may do with people's email addresses?", "options": ["Send them free tickets", "Sell the information to other companies", "Use them to pay for the holiday", "Delete them after a week"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "Leo shared the post before he spoke to Mia.", "answer": "false", "explanation": "Mia asks 'You haven't shared it yet, have you?' and Leo says 'No, no'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Mia has been tricked by a fake competition before.", "answer": "not_given", "explanation": "Mia gives advice, but she never says that this has happened to her." },
+        { "type": "mcq", "tag": "inference", "prompt": "What is Leo going to do now?", "options": ["Delete his account", "Call the company", "Report the page", "Share the post with his friends"], "answer": 2 }
+      ],
+      "expressions": [
+        { "phrase": "too good to be true", "meaning": "so good that you doubt it is real", "mn": "хэтэрхий сайхан, үнэн байж чадахгүй юм шиг" },
+        { "phrase": "fall for something", "meaning": "to be tricked into believing something", "mn": "хууртах, итгэчихэх" },
+        { "phrase": "I was about to…", "meaning": "I was going to do it very soon", "mn": "Би … хийх гэж байсан." },
+        { "phrase": "hold back", "meaning": "to stop yourself from doing something", "mn": "биеэ барих, зогсоох" }
+      ]
+    },
+    "writing": {
+      "id": "t-letter-editor",
+      "type": "letter_formal",
+      "prompt": "Your local newspaper has published an article called 'Why Young People Should Stop Getting Their News from Social Media'. Write a letter to the editor (150–190 words). Say whether you agree, give two reasons, and suggest what young people should do to stay well informed. Use at least two linkers of contrast and two of purpose.",
+      "promptMn": "Танай орон нутгийн сонин 'Залуус яагаад мэдээгээ сошиал медиагаас авахаа болих ёстой вэ' нэртэй нийтлэл гаргажээ. Редакторт захидал бичээрэй (150–190 үг). Санал нийлэх эсэхээ хэлж, хоёр шалтгаан дурдаад, залуус сайн мэдээлэлтэй байхын тулд юу хийх ёстойг санал болгоно уу. Эсрэгцүүлэх хоёр, зорилго заах хоёр холбоос үг хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 190,
+      "points": ["Open formally and say which article you are replying to", "Say whether you agree or disagree", "Give two reasons (use although / despite / however / whereas)", "Suggest what young people should do (to / in order to / so that)", "Close formally"],
+      "phrases": ["Dear Editor,", "I am writing in response to your article…", "I partly agree with…", "Although…, …", "However, …", "In order to stay informed, young people should…", "Yours faithfully,"],
+      "targetWords": ["source", "misinformation", "accurate", "point of view", "verify"],
+      "sample": "Dear Editor,\n\nI am writing in response to your article 'Why Young People Should Stop Getting Their News from Social Media'. I partly agree with the writer, although I think the situation is more complicated than the article suggests.\n\nIt is true that misinformation spreads quickly online. Many posts have no clear source, and few people take the time to verify them. However, social media also has real advantages. Whereas a newspaper gives you one point of view, my feed shows me stories from many different countries, and news reaches me within minutes.\n\nIn my opinion, young people should not stop using social media. Instead, they should learn to check what they read. For example, they can read the full article in order to see whether the headline is accurate, and they can compare two or three different sources so that they get the whole picture. Despite its problems, social media can be a useful tool if we use it carefully.\n\nI hope that you will publish my letter.\n\nYours faithfully,\nB. Saruul"
+    },
+    "speaking": {
+      "id": "t-newspapers-debate",
+      "type": "debate",
+      "prompt": "'We no longer need newspapers, because news is free online.' Argue for and against this statement, and then say which side you find more convincing. Use linkers of contrast and purpose to connect your ideas.",
+      "promptMn": "'Мэдээ интернетээр үнэгүй байгаа учраас сонин бидэнд хэрэггүй болсон.' Энэ үзлийн талд болон эсрэг талаас нь хоёуланг нь ярьж, аль тал нь илүү үнэмшилтэй санагдсаныг хэлээрэй. Санаануудаа холбохын тулд эсрэгцүүлэх болон зорилго заах холбоос үг ашиглаарай.",
+      "points": ["Give one or two arguments in favour", "Give one or two arguments against", "Use at least two contrast linkers (although, despite, however, whereas)", "Use at least one purpose linker (to, in order to, so that)", "Finish by saying which side you find more convincing"],
+      "phrases": ["Those who agree say that…", "On the other hand, …", "Although it's true that…, …", "Despite…, …", "Newspapers exist in order to…", "On balance, I think…"],
+      "targetWords": ["journalist", "coverage", "biased", "accurate", "public opinion"],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "Those who agree with this statement say that news is available for free on every phone, and that it arrives much faster than a printed newspaper. Although a newspaper costs money, a website costs nothing, so why pay? On the other hand, I think there are strong reasons to keep newspapers. Professional journalists work every day in order to check the facts, whereas many websites copy stories without any checking. Local newspapers, in particular, give coverage of council meetings and community events that nobody else reports. Despite the fact that news is free online, somebody still has to pay the reporters, so that the news is accurate and not just popular. And a good newspaper is less likely to be biased than a random website. On balance, I think printed papers may become less common, but we will always need the journalism behind them, and I'm prepared to pay for it."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "___ the headline was exciting, the story itself was rather boring.", "options": ["Despite", "However", "In spite", "Although"], "answer": 3 },
+      { "type": "gap", "skill": "grammar", "prompt": "She read three different articles in order ___ understand the whole story. (Write one word.)", "answers": ["to"], "explanation": "in order to + infinitive." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Despite of the rain, the match went ahead.", "answers": ["Despite the rain, the match went ahead.", "In spite of the rain, the match went ahead."], "explanation": "'Despite' is never followed by 'of'; 'in spite of' has 'of'." },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: Despite…", "sentence": "Although the journalist was exhausted, she kept writing.", "keyword": "despite", "answers": ["Despite being exhausted, the journalist kept writing.", "Despite the journalist being exhausted, she kept writing.", "Despite her being exhausted, the journalist kept writing.", "Despite feeling exhausted, the journalist kept writing.", "Despite her exhaustion, the journalist kept writing."], "explanation": "Despite + -ing or noun phrase instead of although + clause." },
+      { "type": "mcq", "skill": "grammar", "prompt": "I always save the article ___ I can read it again later.", "options": ["so that", "for to", "despite", "however"], "answer": 0 },
+      { "type": "mcq", "skill": "grammar", "prompt": "You're a reporter, ___?", "options": ["are you", "isn't it", "aren't you", "don't you"], "answer": 2 },
+      { "type": "gap", "skill": "grammar", "prompt": "Nobody called the newspaper, ___ they?", "answers": ["did"], "explanation": "Nobody has a negative meaning, so the tag is positive: did they?" },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Let's turn on the news, will we?", "answers": ["Let's turn on the news, shall we?"], "explanation": "The tag for 'let's' is 'shall we?'." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A person who speaks officially for a company or the government is a…", "options": ["viewer", "spokesperson", "scandal", "source"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I always watch the news ___ at six o'clock, because it is short and clear.", "answers": ["bulletin"], "options": ["scandal", "audience", "impact", "bulletin"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["issue", "a statement"], ["make", "the headlines"], ["verify", "a claim"], ["tune in", "to a programme"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "If you ___ to a newsletter, you receive it regularly. (The word begins with s.)", "answers": ["subscribe"] }
+    ]
+  }
+}

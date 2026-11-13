@@ -1,0 +1,943 @@
+{
+  "id": "b1p-04",
+  "level": "B1+",
+  "order": 4,
+  "title": "Travel Stories & Culture",
+  "topic": "Culture",
+  "description": "Tell travel stories with narrative tenses, explain what went wrong on a trip, and compare customs in different cultures.",
+  "descriptionMn": "Аяллын түүхээ өнгөрсөн цагийн хэлбэрүүдийг зөв хослуулан ярих, аяллын үеэр юу буруу болсныг тайлбарлах, өөр өөр соёлын ёс заншлыг харьцуулах.",
+  "objectives": [
+    { "text": "Use the past perfect with the past simple and past continuous to show the order of events in a story", "skills": ["grammar", "writing"] },
+    { "text": "Link events with time linkers such as while, as soon as, by the time, until and eventually", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for customs, culture and travel problems (etiquette, offend, end up, stranded, refund)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about customs around the world and a natural conversation about living in another culture", "skills": ["reading", "listening"] },
+    { "text": "Tell a travel story and compare customs in two cultures, using the short 'd of the past perfect in natural speech", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a travel story with a clear beginning, middle and end", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Narrative tenses: past simple, past continuous and past perfect", "Time linkers: when, while, as soon as, by the time, until, eventually"],
+    "vocabulary": ["customs and polite behaviour", "travel problems", "culture and living abroad", "refunds, insurance and compensation"],
+    "reading": "A magazine article about small customs that cause big mistakes for travellers",
+    "listening": "A teacher tells a friend about his year of living in Mongolia",
+    "speaking": "Tell the story of a journey that went wrong, and compare customs in two cultures",
+    "writing": "A travel story for a website about a trip that went wrong",
+    "pronunciation": "The contracted and weak forms of had in the past perfect: I'd, she'd, the train had"
+  },
+  "grammar": [
+    {
+      "id": "narrative-tenses",
+      "title": "Narrative tenses: past perfect",
+      "level": "B1+",
+      "summary": "In a story, use the past simple for the main events, the past continuous for the background, and the past perfect (had + past participle) for something that happened before another moment in the past. The past perfect lets you go back in time without confusing your listener.",
+      "summaryMn": "Түүх ярихдаа гол үйл явдлуудыг past simple-ээр, тэр үед үргэлжилж байсан нөхцөл байдлыг past continuous-оор, харин өнгөрсөн тэр мөчөөс ӨМНӨ болсон зүйлийг past perfect (had + үйл үгийн 3-р хэлбэр)-ээр илэрхийлнэ. Монгол хэлэнд ийм тусгай цаг байхгүй, 'аль хэдийн …чихсэн байсан', '…сан байлаа' гэх мэтээр илэрхийлдэг тул past perfect-ийг орхигдуулах эсвэл шаардлагагүй газар хэрэглэх алдаа элбэг гардаг.",
+      "structure": [
+        "Past perfect: subject + had ('d) + past participle → The train had left. · I'd forgotten my passport.",
+        "Negative: hadn't + past participle → We hadn't booked a hotel.",
+        "Question: Had + subject + past participle? → Had you been there before? — Yes, I had. / No, I hadn't.",
+        "Past simple (main events, in order) → We landed, collected our bags and took a taxi.",
+        "Past continuous (background, action in progress) → It was raining and people were hurrying home.",
+        "Together → We were waiting on the platform (background) when a guard told us (main event) that the last train had already gone (earlier event).",
+        "Often with: already · just · never … before · by the time · after · because"
+      ],
+      "usage": [
+        { "use": "An action that happened before another action in the past", "example": "When I opened my bag, I realised that someone had stolen my wallet.", "useMn": "Өнгөрсөн нэг үйл явдлаас өмнө болсон үйлдлийг илэрхийлэх" },
+        { "use": "The reason for a past situation or feeling (often with because)", "example": "I was exhausted because I hadn't slept on the plane.", "useMn": "Өнгөрсөн үеийн нөхцөл байдал, мэдрэмжийн шалтгааныг тайлбарлах (ихэвчлэн because-тэй)" },
+        { "use": "Experience up to a moment in the past (never … before)", "example": "I had never seen the sea before I went to Korea.", "useMn": "Өнгөрсөн тэр мөч хүртэлх туршлага (never … before — өмнө нь огт … байгаагүй)" },
+        { "use": "Main events in the order they happened: past simple, not past perfect", "example": "We got off the bus, found the hostel and went straight to bed.", "useMn": "Дэс дараалан болсон гол үйл явдлууд — past perfect биш, past simple" },
+        { "use": "The background of a story: past continuous", "example": "The sun was setting when we finally reached the camp.", "useMn": "Түүхийн дэвсгэр, тухайн үед үргэлжилж байсан үйлдэл — past continuous" }
+      ],
+      "examples": [
+        { "en": "By the time we reached the gate, the plane had taken off.", "note": "The plane took off first; then we reached the gate." },
+        { "en": "She couldn't pay because she had left her purse at the hotel.", "note": "The past perfect explains the reason: leaving the purse came first." },
+        { "en": "We were having dinner when the waiter told us that the kitchen had closed.", "note": "Three tenses: background (were having), main event (told), earlier event (had closed)." },
+        { "en": "Had you ever tried horse milk before you came to Mongolia?", "note": "Question: Had + subject + past participle." },
+        { "en": "I recognised the guide at once — I'd met him the year before.", "note": "In speech and informal writing, had → 'd." }
+      ],
+      "contrast": {
+        "with": "Past simple",
+        "pairs": [
+          { "a": "When I arrived, the film started.", "b": "When I arrived, the film had started.", "why": "Past simple + past simple: I arrived, and then the film started. Past perfect: the film started before I arrived, so I missed the beginning.", "whyMn": "Past simple + past simple: би ирсэн, дараа нь кино эхэлсэн. Past perfect: кино намайг ирэхээс өмнө эхэлчихсэн байсан тул эхлэлийг нь үзэж чадаагүй." },
+          { "a": "We visited Kyoto in 2019.", "b": "We had visited Kyoto before, so we knew where to stay.", "why": "Don't use the past perfect just because something happened long ago. Use it only when you are looking back from another moment in the past.", "whyMn": "Зүгээр л 'эрт дээр үед болсон' гээд past perfect хэрэглэхгүй. Өнгөрсөн өөр нэг мөчөөс эргэн харж байгаа үед л хэрэглэнэ." },
+          { "a": "After we checked in, we went for a walk.", "b": "After we had checked in, we went for a walk.", "why": "With before and after, the order is already clear, so both tenses are possible. The past perfect just makes the order stronger.", "whyMn": "Before / after байвал дараалал аль хэдийн тодорхой тул хоёр цаг хоёулаа болно. Past perfect нь дарааллыг илүү тодотгодог." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "When we got to the airport, the plane already left.", "right": "When we got to the airport, the plane had already left.", "why": "The plane left before we arrived. The earlier action needs had + past participle.", "whyMn": "Онгоц биднийг ирэхээс өмнө ниссэн. Түрүүлж болсон үйлдлийг had + 3-р хэлбэрээр илэрхийлнэ — монголоор 'аль хэдийн нисчихсэн байсан' гэдэгтэй дүйнэ." },
+        { "wrong": "I had visited Japan in 2018.", "right": "I visited Japan in 2018.", "why": "With a finished time (in 2018) and no later past moment to compare with, use the past simple.", "whyMn": "Зөвхөн дууссан цаг (in 2018) заасан, түүнээс хойших өөр өнгөрсөн мөчтэй харьцуулаагүй бол past simple хэрэглэнэ." },
+        { "wrong": "She had went to the wrong platform.", "right": "She had gone to the wrong platform.", "why": "After had, use the past participle (gone), not the past simple form (went).", "whyMn": "Had-ийн дараа үйл үгийн 3-р хэлбэр (gone) орно, 2-р хэлбэр (went) биш." },
+        { "wrong": "After I had arrived, I had called my mother.", "right": "After I had arrived, I called my mother.", "why": "Only the earlier action takes the past perfect. The later action stays in the past simple.", "whyMn": "Зөвхөн түрүүлж болсон үйлдэл past perfect-ээр, дараагийнх нь past simple-ээр илэрхийлэгдэнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "When we arrived at the station, the train ___. We had to wait two hours for the next one.", "options": ["already left", "had already left", "was already leaving"], "answer": 1, "explanation": "The train left before we arrived → past perfect." },
+        { "type": "mcq", "prompt": "I didn't recognise the town. It ___ a lot since my last visit.", "options": ["changes", "was changing", "had changed"], "answer": 2, "explanation": "The change happened before the moment when I didn't recognise it." },
+        { "type": "mcq", "prompt": "We ___ along the beach when it suddenly started to rain.", "options": ["were walking", "had walked", "walk"], "answer": 0, "explanation": "Background action in progress → past continuous." },
+        { "type": "mcq", "prompt": "Which sentence means that Tom left BEFORE I arrived?", "options": ["When I arrived, Tom was leaving.", "When I arrived, Tom left.", "When I arrived, Tom had left."], "answer": 2, "explanation": "'Had left' = he was already gone. 'Left' = he went after I arrived. 'Was leaving' = he was on his way out." },
+        { "type": "mcq", "prompt": "She was nervous on the plane because she ___ before.", "options": ["has never flown", "had never flown", "was never flying"], "answer": 1, "explanation": "Experience up to a past moment → had never + past participle." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I couldn't get into my hotel room because I ___ (lose) my key.", "answers": ["had lost", "'d lost"], "explanation": "Losing the key came first → had lost." },
+        { "type": "gap", "prompt": "When we got to the hotel, we discovered that they ___ (give) our room to someone else.", "answers": ["had given", "'d given"], "explanation": "Earlier action → had + past participle: had given." },
+        { "type": "transform", "prompt": "Join the sentences using the past perfect. Begin: When we reached the gate, …", "sentence": "The plane took off. Then we reached the gate.", "answers": ["When we reached the gate, the plane had taken off.", "When we reached the gate, the plane had already taken off."], "explanation": "The earlier event (took off) becomes had taken off." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I was hungry because I didn't eat anything since breakfast.", "answers": ["I was hungry because I hadn't eaten anything since breakfast.", "I was hungry because I had eaten nothing since breakfast."], "explanation": "The period of not eating came before the moment of being hungry → hadn't eaten." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She had forgot her passport, so she missed the flight.", "answers": ["She had forgotten her passport, so she missed the flight."], "explanation": "had + past participle: forget – forgot – forgotten." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "time-linkers",
+      "title": "Time linkers: while, as soon as, by the time, until",
+      "level": "B1+",
+      "summary": "Time linkers join two events and show how they are connected in time: at the same time (while, as), one immediately after the other (as soon as), already finished at a certain moment (by the time), or continuing up to a point (until). Words like eventually, meanwhile and afterwards link sentences and move a story on.",
+      "summaryMn": "Цаг хугацааны холбоос үгс хоёр үйл явдлыг холбож, хоорондын цагийн харьцааг харуулна: зэрэг болсон (while, as), нэг нь дуусмагц нөгөө нь болсон (as soon as), тэр мөч гэхэд аль хэдийн болчихсон (by the time), тэр мөч хүртэл үргэлжилсэн (until). Монгол хэлэнд эдгээрийг үйл үгийн нөхцөлөөр (-мөгц, -тал, -ж байхад) илэрхийлдэг бол англи хэлэнд тусдаа үг хэрэглэж, ард нь бүтэн өгүүлбэр (эзэн + үйл үг) залгана. Eventually, meanwhile, afterwards зэрэг үгс өгүүлбэрүүдийг холбож, түүхийг урагшлуулна.",
+      "structure": [
+        "when + past simple (a short action) → When the bus stopped, everyone got off.",
+        "while / as + past continuous (a longer action) → While we were waiting, it started to snow.",
+        "as soon as + past simple / past perfect → As soon as we (had) landed, I called home.",
+        "by the time + past simple, + past perfect → By the time we arrived, the museum had closed.",
+        "until + clause or time → We waited until the rain stopped. · until midnight",
+        "before / after + clause or -ing → Before we left, we paid the bill. · After checking in, we went out.",
+        "during + noun (NOT a clause) → during the flight · during our stay",
+        "Sentence linkers: at first · then · meanwhile · afterwards · eventually · in the end"
+      ],
+      "usage": [
+        { "use": "Two things happening at the same time: while / as", "example": "While I was looking at the map, someone took my bag.", "useMn": "Нэгэн зэрэг болсон хоёр үйл явдал — while / as (…ж байхад)" },
+        { "use": "One thing immediately after another: as soon as", "example": "As soon as the doors opened, the crowd rushed in.", "useMn": "Нэг нь болмогц нөгөө нь шууд болсон — as soon as (-мөгц)" },
+        { "use": "Something was already finished at a certain moment: by the time", "example": "By the time I found the platform, the train had gone.", "useMn": "Тэр мөч гэхэд аль хэдийн болчихсон байсан — by the time (…х үед аль хэдийн)" },
+        { "use": "An action continued up to a certain point: until", "example": "We stayed on the beach until it got dark.", "useMn": "Тэр мөч хүртэл үргэлжилсэн — until (-тал)" },
+        { "use": "Moving the story on: at first, meanwhile, afterwards, eventually, in the end", "example": "We got lost twice, but eventually we found the hostel.", "useMn": "Түүхийг урагшлуулах: at first (эхэндээ), meanwhile (энэ хооронд), afterwards (дараа нь), eventually / in the end (эцэст нь)" }
+      ],
+      "examples": [
+        { "en": "While we were having dinner, the lights went out.", "note": "while + past continuous for the longer action; past simple for the short one." },
+        { "en": "I didn't relax until the plane had landed.", "note": "until = up to that moment." },
+        { "en": "As soon as I saw her face, I knew that something had gone wrong.", "note": "as soon as = immediately after." },
+        { "en": "During the flight I watched two films.", "note": "during + noun. With a clause, use while: While we were flying, I watched two films." },
+        { "en": "At first the driver didn't understand us. Eventually, we showed him the address on a phone.", "note": "eventually = after a long time or a lot of effort." }
+      ],
+      "contrast": {
+        "with": "Linkers that are easy to confuse",
+        "pairs": [
+          { "a": "During the journey, I slept.", "b": "While we were travelling, I slept.", "why": "during + noun; while + subject + verb.", "whyMn": "During-ийн дараа нэр үг, while-ийн дараа бүтэн өгүүлбэр (эзэн + үйл үг) орно." },
+          { "a": "In the end, we took a taxi.", "b": "At the end of the tour, we took a taxi.", "why": "'In the end' = finally, after problems or a long time. 'At the end (of something)' = at the last part of something.", "whyMn": "'In the end' = эцэст нь, эцсийн дүнд (бэрхшээл, удаан хүлээлтийн дараа). 'At the end (of …)' = ямар нэг зүйлийн төгсгөлд." },
+          { "a": "We waited until six o'clock.", "b": "By six o'clock, everyone had left.", "why": "until = an action continues up to that time; by = something happens at or before that time.", "whyMn": "Until = үйлдэл тэр цаг хүртэл үргэлжилнэ (-тал). By = тэр цаг гэхэд, түүнээс өмнө болсон байна." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "During we were waiting, we played cards.", "right": "While we were waiting, we played cards.", "why": "'During' is followed by a noun, not a clause. Use 'while' before subject + verb.", "whyMn": "During-ийн дараа өгүүлбэр орохгүй, зөвхөн нэр үг орно. Өгүүлбэртэй бол while хэрэглэнэ." },
+        { "wrong": "We waited for hours. At the end, the bus came.", "right": "We waited for hours. In the end, the bus came.", "why": "To mean 'finally', say 'in the end'. 'At the end' needs 'of…' and means the last part of something.", "whyMn": "'Эцэст нь' гэсэн утгаар 'in the end' гэнэ. 'At the end' нь ихэвчлэн 'of …'-той хэрэглэгдэж, ямар нэг зүйлийн төгсгөл хэсгийг заана." },
+        { "wrong": "After that we had lunch, we went to the museum.", "right": "After we had lunch, we went to the museum.", "why": "'After' joins two clauses. 'After that' starts a new sentence: We had lunch. After that, we went to the museum.", "whyMn": "'After' нь хоёр өгүүлбэрийг шууд холбоно. 'After that' нь шинэ өгүүлбэрийн эхэнд ордог ('Үүний дараа')." },
+        { "wrong": "We waited by the bus came.", "right": "We waited until the bus came.", "why": "For an action that continues up to a moment, use 'until'. 'By' means 'not later than'.", "whyMn": "'Автобус иртэл' гэх мэт '-тал' утгаар until хэрэглэнэ. 'By' нь 'тэр цагаас хэтрэлгүй' гэсэн утгатай." },
+        { "wrong": "By the time we arrived, the shop closed.", "right": "By the time we arrived, the shop had closed.", "why": "After 'by the time + past simple', the main verb is usually in the past perfect: it was already finished.", "whyMn": "'By the time + past simple'-ийн дараах гол өгүүлбэрт ихэвчлэн past perfect орно: тэр мөч гэхэд үйлдэл аль хэдийн болчихсон байсан." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "___ we were queuing for tickets, somebody stole my camera.", "options": ["During", "While", "Until"], "answer": 1, "explanation": "while + subject + verb. 'During' needs a noun." },
+        { "type": "mcq", "prompt": "We ran to the gate, but ___ we got there, the plane had left.", "options": ["by the time", "until", "while"], "answer": 0, "explanation": "by the time + past simple, + past perfect." },
+        { "type": "mcq", "prompt": "I fell asleep ___ the film.", "options": ["while", "as soon as", "during"], "answer": 2, "explanation": "during + noun (the film)." },
+        { "type": "mcq", "prompt": "Our luggage was lost for three days, but ___ the airline found it.", "options": ["at the end", "eventually", "meanwhile"], "answer": 1, "explanation": "eventually = finally, after a long time." },
+        { "type": "mcq", "prompt": "We sat in the café ___ the rain stopped. Then we walked back to the hotel.", "options": ["by", "during", "until"], "answer": 2, "explanation": "until = up to the moment when the rain stopped." },
+        { "type": "mcq", "prompt": "___ the plane landed, everyone stood up and reached for their bags.", "options": ["As soon as", "During", "Until"], "answer": 0, "explanation": "as soon as = immediately after." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I phoned my parents as ___ as I arrived at the hotel.", "answers": ["soon"], "explanation": "as soon as = immediately after." },
+        { "type": "gap", "prompt": "We waited at the airport ___ our bags finally appeared. It took three hours.", "answers": ["until", "till"], "explanation": "until = up to that moment. 'Till' is an informal form of 'until'." },
+        { "type": "transform", "prompt": "Join the sentences using the word given.", "sentence": "I was unpacking. At the same time, my husband went to find a pharmacy.", "keyword": "while", "answers": ["While I was unpacking, my husband went to find a pharmacy.", "My husband went to find a pharmacy while I was unpacking."], "explanation": "while + past continuous for the longer action." },
+        { "type": "transform", "prompt": "Join the sentences using the words given.", "sentence": "The concert started. Then we found our seats.", "keyword": "by the time", "answers": ["By the time we found our seats, the concert had started.", "By the time we found our seats, the concert had already started.", "The concert had started by the time we found our seats.", "The concert had already started by the time we found our seats."], "explanation": "by the time + past simple; the earlier event goes into the past perfect." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "During we were driving to the airport, the car broke down.", "answers": ["While we were driving to the airport, the car broke down.", "As we were driving to the airport, the car broke down.", "When we were driving to the airport, the car broke down."], "explanation": "'During' can't be followed by a clause. Use 'while' (or 'as' / 'when')." }
+      ],
+      "prerequisites": ["narrative-tenses"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "past-perfect-contractions",
+      "title": "I'd, she'd, they'd: the past perfect in natural speech",
+      "category": "contractions",
+      "explanation": "In natural speech, 'had' in the past perfect is almost never said in full. After pronouns it becomes 'd: I'd /aɪd/, you'd, he'd, she'd, we'd, they'd. After nouns it is weak, /əd/ or /həd/: 'The train had left' sounds like 'the train-əd left'. The 'd is very short and often disappears into the next consonant, so 'I'd booked' can sound almost like 'I booked'. The past participle (gone, seen, been) and the meaning of the story help you to hear the difference. The stress falls on the main verb, not on 'had'. But 'hadn't' and short answers ('Yes, I had') are strong and clear.",
+      "explanationMn": "Чөлөөтэй ярианд past perfect-ийн 'had'-ийг бараг хэзээ ч бүтнээр нь хэлдэггүй. Төлөөний үгийн дараа 'd болж хураагдана: I'd /aɪd/, you'd, he'd, she'd, we'd, they'd. Нэр үгийн дараа сул /əd/ эсвэл /həd/ гэж дуудагдана: 'The train had left' нь 'the train-əd left' шиг сонсогдоно. 'd маш богино бөгөөд дараагийн гийгүүлэгчтэй нийлээд бараг сонсогдохгүй болдог тул 'I'd booked' нь 'I booked' шиг сонсогдож болно. Ийм үед үйл үгийн 3-р хэлбэр (gone, seen, been) болон түүхийн утга ялгахад тусална. Өргөлт 'had' дээр биш, гол үйл үг дээр унана. Харин 'hadn't' болон богино хариулт ('Yes, I had') тод, бүтэн дуудагдана.",
+      "items": [
+        { "display": "I'd /aɪd/ — I'd forgotten my ticket.", "say": "I'd forgotten my ticket.", "tip": "One syllable: /aɪd/. The stress is on for-GOT-ten." },
+        { "display": "she'd /ʃiːd/ — She'd never been abroad.", "say": "She'd never been abroad.", "tip": "The d is short and soft before 'never'. Don't say 'she had' in full." },
+        { "display": "we'd /wiːd/ — We'd already eaten.", "say": "We'd already eaten.", "tip": "The d links to the next vowel: wee-dalready." },
+        { "display": "they'd /ðeɪd/ — They'd lost our booking.", "say": "They'd lost our booking.", "tip": "The d links smoothly into the l of 'lost'." },
+        { "display": "the train had /əd/ — The train had left.", "say": "The train had left.", "tip": "After a noun, 'had' is weak: /əd/. Stress TRAIN and LEFT." },
+        { "display": "hadn't /ˈhædnt/ — We hadn't booked.", "say": "We hadn't booked.", "tip": "The negative is strong and clear, with a full /æ/ sound." },
+        { "display": "I booked a room. / I'd booked a room.", "say": "I booked a room. I'd booked a room.", "tip": "Listen for the tiny /d/ after 'I'. In a story, the context usually tells you which one it is." }
+      ],
+      "shadowing": [
+        { "text": "When we arrived, the bus had already left.", "stress": "When we aRRIVED, the BUS had alREADy LEFT.", "tip": "'had' is weak: the BUS-əd already LEFT.", "difficult": ["had already"] },
+        { "text": "I'd never seen anything like it.", "stress": "I'd NEVer SEEN ANything LIKE it.", "tip": "I'd is one quick syllable; the stress is on NEVer and SEEN.", "difficult": ["I'd never"] },
+        { "text": "She was upset because she'd lost her passport.", "stress": "She was upSET because she'd LOST her PASSport.", "tip": "she'd lost: the d almost disappears before the l.", "difficult": ["she'd lost"] },
+        { "text": "We hadn't eaten all day, so we were starving.", "stress": "We HADn't EATen all DAY, so we were STARVing.", "tip": "'Hadn't' is stressed — negatives are always clear.", "difficult": ["hadn't eaten"] }
+      ],
+      "spokenForms": [
+        { "written": "I had / she had / they had + past participle", "spoken": "I'd / she'd / they'd", "note": "Normal in speech and informal writing. In formal writing, write 'had' in full." },
+        { "written": "It had already started.", "spoken": "/ˈɪtəd/ (it'd) already started", "note": "'It'd' is common in speech, but people rarely write it." },
+        { "written": "'d = had or would?", "spoken": "I'd seen it. (had) / I'd like to see it. (would)", "note": "'d + past participle = had (I'd gone). 'd + base verb = would (I'd go)." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-04-l1",
+      "title": "Small customs, big mistakes",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words for customs and polite behaviour in different cultures",
+        "Understand the main idea, details and the writer's attitude in a longer magazine article",
+        "Explain a custom from your own culture to a visitor"
+      ],
+      "warmup": {
+        "intro": "Imagine a foreign friend is visiting a Mongolian family for the first time. What should they know before they walk through the door?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means 'a traditional way of behaving that is common in a particular society'?", "options": ["customer", "costume", "custom", "customs officer"], "answer": 2, "skill": "vocabulary", "explanation": "A custom is a tradition. A customer buys things, a costume is special clothing, and a customs officer checks bags at the border." },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Small Customs, Big Mistakes'. What do you think it is about?", "options": ["Problems with luggage at airports", "Travellers who accidentally break local rules of polite behaviour", "People who design clothes for the theatre"], "answer": 1, "skill": "reading", "tag": "prediction", "explanation": "'Customs' here means traditions, and 'mistakes' suggests that visitors get them wrong." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "custom", "pos": "noun", "ipa": "/ˈkʌstəm/",
+          "definition": "something that people in a particular society usually do because it is traditional",
+          "mn": "ёс заншил, зан заншил",
+          "examples": ["It's a custom in Mongolia to offer guests milk tea.", "Before you travel, read a little about the local customs."],
+          "collocations": ["a local custom", "an old custom", "follow a custom", "it is the custom to…"],
+          "synonyms": ["tradition"], "antonyms": [],
+          "mistake": "Don't confuse 'a custom' (a tradition) with 'customs' (the place at an airport where bags are checked) or 'a customer' (a person who buys something).",
+          "note": "A custom belongs to a group of people; a habit belongs to one person: 'It's my habit to get up early.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "etiquette", "pos": "noun", "ipa": "/ˈetɪket/",
+          "definition": "the rules of polite behaviour in a particular group or situation",
+          "mn": "ёс зүй, биеэ авч явах ёс журам",
+          "examples": ["Table etiquette is very different from country to country.", "It's bad etiquette to check your phone during a business dinner."],
+          "collocations": ["table etiquette", "business etiquette", "good / bad etiquette", "the rules of etiquette"],
+          "synonyms": ["manners"], "antonyms": [],
+          "mistake": "'Etiquette' is uncountable: 'the rules of etiquette', not 'etiquettes'.",
+          "note": "The stress is on the first syllable: ET-i-ket.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "greet", "pos": "verb", "ipa": "/ɡriːt/",
+          "definition": "to say hello to someone or to welcome them",
+          "mn": "мэндлэх, угтан авах",
+          "examples": ["In Japan, people often greet each other with a bow.", "Our host greeted us at the door with a big smile."],
+          "collocations": ["greet someone with a smile", "greet a guest", "greet each other", "be warmly greeted"],
+          "synonyms": ["welcome"], "antonyms": [],
+          "mistake": "No preposition after 'greet': 'She greeted us', not 'She greeted to us' or 'She greeted with us'.",
+          "note": "The noun is 'greeting': 'Hello' and 'Good morning' are greetings.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "gesture", "pos": "noun", "ipa": "/ˈdʒestʃə(r)/",
+          "definition": "a movement of your hand, arm or head that shows what you mean or feel; also, something you do to show a feeling",
+          "mn": "дохио зангаа, гарын хөдөлгөөн; (сайхан сэтгэлийн) илэрхийлэл",
+          "examples": ["The thumbs-up gesture is rude in some countries.", "Bringing flowers for our host was a kind gesture."],
+          "collocations": ["make a gesture", "a rude gesture", "a hand gesture", "a kind gesture"],
+          "synonyms": ["sign", "signal"], "antonyms": [],
+          "mistake": "We 'make' a gesture, not 'do' a gesture.",
+          "note": "It begins with /dʒ/, the same sound as in 'jet'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "host", "pos": "noun / verb", "ipa": "/həʊst/",
+          "definition": "a person who invites guests to their home or event and looks after them; to do this",
+          "mn": "гэрийн эзэн, зочин урьсан хүн; (зочин) хүлээн авах",
+          "examples": ["Our host cooked a wonderful meal for us.", "A local family hosted us for three nights."],
+          "collocations": ["a generous host", "a host family", "host a dinner", "thank your host"],
+          "synonyms": [], "antonyms": ["guest"],
+          "mistake": "The host invites; the guest is invited. If you visit someone's home, you are their guest, not their host.",
+          "note": "A 'host family' is a family that a foreign student lives with.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "hospitality", "pos": "noun", "ipa": "/ˌhɒspɪˈtæləti/",
+          "definition": "friendly and generous behaviour towards guests and visitors",
+          "mn": "зочломтгой зан, зочлох ёс",
+          "examples": ["Mongolian herders are famous for their hospitality.", "Thank you so much for your hospitality — we felt completely at home."],
+          "collocations": ["warm hospitality", "show hospitality", "thank someone for their hospitality", "be famous for your hospitality"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'hospitality' with 'hospital'. It is uncountable: not 'hospitalities'.",
+          "note": "The adjective is 'hospitable'. 'The hospitality industry' means hotels and restaurants.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "offend", "pos": "verb", "ipa": "/əˈfend/",
+          "definition": "to make someone feel upset or angry because you said or did something rude",
+          "mn": "гомдоох, сэтгэлийг нь эмзэглүүлэх",
+          "examples": ["I didn't mean to offend anyone with my question.", "She was offended when I refused the food."],
+          "collocations": ["offend someone", "be offended by something", "easily offended", "I didn't mean to offend you"],
+          "synonyms": ["upset", "insult"], "antonyms": [],
+          "mistake": "'Offended' is how a person feels; 'offensive' describes the thing that upsets them: 'I was offended by his offensive joke.'",
+          "note": "'No offence, but…' (informal) = I don't want to upset you, but…",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "respectful", "pos": "adjective", "ipa": "/rɪˈspektfl/",
+          "definition": "showing that you think someone or something is important and should be treated politely",
+          "mn": "хүндэтгэлтэй, хүндэтгэл үзүүлсэн",
+          "examples": ["Tourists should be respectful when they visit temples.", "The children listened in respectful silence."],
+          "collocations": ["be respectful of local customs", "respectful towards older people", "a respectful silence", "keep a respectful distance"],
+          "synonyms": ["polite"], "antonyms": ["disrespectful", "rude"],
+          "mistake": "Don't confuse 'respectful' (showing respect) with 'respected' (admired by other people): 'a respectful student', but 'a respected professor'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "tip", "pos": "noun / verb", "ipa": "/tɪp/",
+          "definition": "a small amount of extra money that you give to a waiter, taxi driver, etc. to thank them; to give this money",
+          "mn": "цайны мөнгө (үйлчилгээнд талархаж өгөх нэмэлт мөнгө); цайны мөнгө өгөх",
+          "examples": ["We left a tip of ten per cent on the table.", "In Japan you don't need to tip the waiter."],
+          "collocations": ["leave a tip", "a generous tip", "tip the waiter", "tip ten per cent"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'leave' or 'give' a tip — we don't 'pay' a tip.",
+          "note": "'Tip' also means a useful piece of advice: travel tips.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "bow", "pos": "verb / noun", "ipa": "/baʊ/",
+          "definition": "to bend your head or body forward to show respect or to greet someone; this movement",
+          "mn": "мэхийх, бөхийж ёслох; мэхийн ёслол",
+          "examples": ["The students bowed to their teacher.", "He greeted us with a deep bow."],
+          "collocations": ["bow to someone", "bow your head", "a deep bow", "a slight bow"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Pronunciation: /baʊ/ rhymes with 'now'. The word /bəʊ/ (rhymes with 'no') is different — it means a knot with two loops, or the thing you shoot arrows with.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "awkward", "pos": "adjective", "ipa": "/ˈɔːkwəd/",
+          "definition": "making you feel uncomfortable or embarrassed",
+          "mn": "эвгүй, тавгүй, ичмээр",
+          "examples": ["There was an awkward silence after my joke.", "I felt awkward because I didn't know how to greet her parents."],
+          "collocations": ["an awkward silence", "an awkward moment", "feel awkward", "an awkward situation"],
+          "synonyms": ["uncomfortable", "embarrassing"], "antonyms": ["comfortable", "relaxed"],
+          "mistake": "Spelling: a-w-k-w-a-r-d, with two w's.",
+          "note": "Very common in speech: 'Well, this is awkward!'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "appropriate", "pos": "adjective", "ipa": "/əˈprəʊpriət/",
+          "definition": "suitable or right for a particular situation",
+          "mn": "тохиромжтой, зохистой",
+          "examples": ["Shorts are not appropriate for visiting a temple.", "Is it appropriate to bring a gift when you visit someone's home?"],
+          "collocations": ["appropriate for the occasion", "appropriate clothing", "an appropriate gift", "it is appropriate to…"],
+          "synonyms": ["suitable"], "antonyms": ["inappropriate"],
+          "mistake": "The opposite is 'inappropriate', not 'unappropriate'.",
+          "note": "The stress is on the second syllable, and the ending is weak: a-PRO-pri-ət.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-small-customs",
+        "title": "Small Customs, Big Mistakes",
+        "genre": "article",
+        "text": [
+          "On her first evening in Tokyo, Canadian student Emma Clarke wanted to thank the waiter who had looked after her so well. She left some coins on the table and walked out. A minute later, the waiter came running down the street after her — to give the money back. 'I thought I'd made a kind gesture,' she says. 'In fact, I'd broken a rule that I didn't know existed.' In Japan, good service is simply part of the job, and leaving a tip can cause confusion.",
+          "Stories like Emma's are common, because every culture has its own etiquette, and visitors rarely know all the rules. Take the simple act of saying hello. In France, friends greet each other with kisses on the cheek. In Thailand, people press their hands together and bow slightly. In many other countries, a firm handshake is normal. If you choose the wrong greeting, nobody gets hurt, but the moment can be very awkward.",
+          "Other mistakes are more serious. In Mongolia, when your host offers you a bowl of milk tea, it is polite to take it with your right hand or with both hands. Refusing it completely may offend the family, because offering tea is at the heart of their hospitality. Visitors should also avoid stepping on the wooden threshold of a ger. And if they accidentally touch someone's foot with their own, they should shake hands with that person immediately.",
+          "Gestures are another trap. The thumbs-up sign means 'great' in much of the world, but it is rude in parts of the Middle East. Pointing at people with one finger is not appropriate in many Asian countries, where an open hand is used instead. And in Bulgaria, nodding your head up and down traditionally means 'no', not 'yes'.",
+          "So should travellers learn hundreds of rules before every trip? Experts say that this is neither possible nor necessary. Most people are patient with foreigners who are clearly trying to be respectful. The best advice is to read about a few important customs before you go, watch what local people do, and copy them. And if you do make a mistake? Smile, apologise and ask. People are usually happy to explain — and you will have a good story to tell when you get home."
+        ],
+        "glossary": [
+          { "term": "threshold", "meaning": "the piece of wood or stone on the floor at the bottom of a doorway", "mn": "босго" },
+          { "term": "nod", "meaning": "to move your head up and down", "mn": "толгой дохих" },
+          { "term": "trap", "meaning": "a situation in which it is easy to make a mistake", "mn": "занга, урхи (амархан алдаж болох нөхцөл)" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why Japanese restaurants do not accept tips", "How small differences in customs can cause problems for travellers, and what to do about it", "Why tourists should avoid countries with strict rules", "How to greet people in France and Thailand"], "answer": 1, "explanation": "The article gives examples of customs that visitors get wrong and ends with advice." },
+          { "type": "tfng", "tag": "detail", "prompt": "The waiter in Tokyo was pleased to receive Emma's tip.", "answer": "false", "explanation": "He ran after her to give the money back." },
+          { "type": "tfng", "tag": "detail", "prompt": "Emma went back to the same restaurant the next day.", "answer": "not_given", "explanation": "The article doesn't say whether she returned." },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the writer, choosing the wrong greeting is embarrassing but not a serious problem.", "answer": "true", "explanation": "Paragraph 2: 'nobody gets hurt, but the moment can be very awkward'. Paragraph 3 begins: 'Other mistakes are more serious.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "What should you do in Mongolia if your foot accidentally touches another person's foot?", "options": ["Bow to them", "Leave the ger", "Offer them some tea", "Shake their hand"], "answer": 3, "explanation": "Paragraph 3: 'they should shake hands with that person immediately'." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, the writer calls gestures 'another trap'. This means that gestures…", "options": ["can easily lead visitors into a mistake", "are a kind of greeting", "are the same in every country", "are dangerous for your hands"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "In which country does nodding your head traditionally mean 'no'?", "answers": ["Bulgaria"], "explanation": "Paragraph 4: 'in Bulgaria, nodding your head up and down traditionally means no'." },
+          { "type": "match", "tag": "detail", "prompt": "Match each country with the custom described in the article.", "pairs": [["Japan", "leaving a tip can cause confusion"], ["France", "friends kiss each other on the cheek"], ["Thailand", "people press their hands together and bow"], ["Mongolia", "guests take tea with the right hand"]] },
+          { "type": "mcq", "tag": "attitude", "prompt": "What is the writer's attitude to travellers who make mistakes with local customs?", "options": ["They should stay at home", "They should feel very ashamed", "Mistakes are normal, and people usually forgive them", "Customs are not important at all"], "answer": 2, "explanation": "Last paragraph: most people are patient, and they are usually happy to explain." }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "It's a ___ in my country to take off your shoes before you enter someone's home.", "answers": ["custom"], "options": ["gesture", "custom", "tip", "host"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If a situation is 'awkward', it makes you feel…", "options": ["proud", "relaxed", "uncomfortable", "hungry"], "answer": 2 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["leave", "a tip"], ["make", "a rude gesture"], ["an awkward", "silence"], ["warm", "hospitality"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I hope I didn't ___ your grandmother when I said no to a second bowl of soup.", "answers": ["offend"], "options": ["greet", "bow", "tip", "offend"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Jeans aren't appropriate for the ceremony' means that jeans are…", "options": ["not suitable for it", "too expensive for it", "necessary for it", "very popular at it"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "In Japan, people often ___ to each other instead of shaking hands.", "answers": ["bow"], "explanation": "bow /baʊ/ = bend your head or body forward to show respect." }
+      ]
+    },
+    {
+      "id": "b1p-04-l2",
+      "title": "By the time we got there, the train had left",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use the past perfect to talk about something that happened before another past event",
+        "Combine the past simple, past continuous and past perfect in one story",
+        "Use vocabulary for travel problems: break down, run out of, go missing, end up",
+        "Tell the story of a journey that went wrong"
+      ],
+      "warmup": {
+        "intro": "Every traveller has a story about a journey that went wrong. To tell it well, you need to show clearly what happened first.",
+        "questions": [
+          { "type": "mcq", "prompt": "'When I got to the gate, the plane had left.' What happened first?", "options": ["I got to the gate.", "The plane left.", "Both things happened at exactly the same time."], "answer": 1, "skill": "grammar", "explanation": "had left = past perfect: the plane left before I got to the gate." },
+          { "type": "mcq", "prompt": "If your car suddenly stops working on the road, it has…", "options": ["broken down", "run out", "turned out", "ended up"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "stranded", "pos": "adjective", "ipa": "/ˈstrændɪd/",
+          "definition": "unable to leave a place because you have no transport, money or help",
+          "mn": "(унаа, мөнгөгүй болж) гацсан, явж чадахгүй үлдсэн",
+          "examples": ["We were stranded at the airport for twelve hours because of the snow.", "Thousands of passengers were left stranded when the airline cancelled its flights."],
+          "collocations": ["be stranded at the airport", "leave someone stranded", "stranded passengers", "get stranded"],
+          "synonyms": ["stuck"], "antonyms": [],
+          "mistake": "Use 'be' or 'get' before it: 'We got stranded in Beijing', not 'We stranded in Beijing'.",
+          "note": "'Stuck' is a more informal word with a similar meaning: 'We were stuck at the airport all night.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "break down", "pos": "phrasal verb", "ipa": "/ˌbreɪk ˈdaʊn/",
+          "definition": "(of a car, bus or machine) to stop working",
+          "mn": "(машин, техник) эвдрэх, эвдэрч зогсох",
+          "examples": ["Our bus broke down in the middle of the Gobi.", "The car had broken down twice before we reached the border."],
+          "collocations": ["the car broke down", "break down on the motorway", "break down in the middle of nowhere"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "For a vehicle that stops working on the way, say 'The bus broke down', not 'The bus was broken'. Small objects are 'broken': 'My phone screen is broken.'",
+          "note": "The noun is 'a breakdown': 'We had a breakdown on the way to the airport.'",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "run out of", "pos": "phrasal verb", "ipa": "/ˌrʌn ˈaʊt əv/",
+          "definition": "to use all of something so that there is none left",
+          "mn": "(ямар нэг зүйл) дуусах, барагдах",
+          "examples": ["We ran out of petrol twenty kilometres from the nearest town.", "By the third day, I had run out of clean clothes."],
+          "collocations": ["run out of money", "run out of petrol", "run out of time", "run out of battery"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The person is usually the subject: 'We ran out of water', not 'The water ran out of us'. Without 'of', the thing is the subject: 'The water ran out.'",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "go missing", "pos": "phrase", "ipa": "/ɡəʊ ˈmɪsɪŋ/",
+          "definition": "to be lost; to disappear so that nobody can find it",
+          "mn": "алга болох, сураггүй болох",
+          "examples": ["My suitcase went missing somewhere between Seoul and London.", "Two bags have gone missing from the hotel reception."],
+          "collocations": ["luggage goes missing", "go missing on a flight", "a bag went missing"],
+          "synonyms": ["disappear", "get lost"], "antonyms": ["turn up"],
+          "mistake": "Don't say 'My bag was missed.' Say 'My bag went missing' or 'My bag got lost.' ('I missed my bag' would mean you felt sad without it!)",
+          "note": "Mainly British English.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "pickpocket", "pos": "noun", "ipa": "/ˈpɪkpɒkɪt/",
+          "definition": "a person who steals things from people's pockets and bags in public places",
+          "mn": "халаасны хулгайч",
+          "examples": ["A pickpocket took my phone on the crowded metro.", "Watch out for pickpockets near the main square."],
+          "collocations": ["watch out for pickpockets", "beware of pickpockets", "a pickpocket stole…"],
+          "synonyms": ["thief"], "antonyms": [],
+          "mistake": "A thief 'steals' a thing but 'robs' a person: 'He stole my wallet' or 'He robbed me', not 'He stole me'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "end up", "pos": "phrasal verb", "ipa": "/ˌend ˈʌp/",
+          "definition": "to finally be in a place or situation that you did not plan or expect",
+          "mn": "эцэст нь (санаандгүй) … болох, … газар очих",
+          "examples": ["We missed the last bus and ended up walking five kilometres.", "I took the wrong train and ended up in a different city."],
+          "collocations": ["end up doing something", "end up in hospital", "end up with nothing", "end up staying"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "After 'end up', use the -ing form, not 'to': 'We ended up sleeping at the airport', not 'We ended up to sleep'.",
+          "note": "Very common in stories, for a result that nobody planned.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "turn out", "pos": "phrasal verb", "ipa": "/ˌtɜːn ˈaʊt/",
+          "definition": "to be discovered to be true in the end; to happen in a particular way",
+          "mn": "… болж таарах, эцэстээ … байсан нь мэдэгдэх",
+          "examples": ["It turned out that we had gone to the wrong terminal.", "The 'short walk' turned out to be a three-hour climb."],
+          "collocations": ["it turned out that…", "turn out to be", "turn out well", "as it turned out"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "No passive: 'It turned out that the hotel was full', not 'It was turned out that…'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "panic", "pos": "verb / noun", "ipa": "/ˈpænɪk/",
+          "definition": "to suddenly feel so frightened that you cannot think clearly; this feeling",
+          "mn": "сандрах, тэвдэх; сандрал",
+          "examples": ["Don't panic — we still have an hour before the flight.", "People started to panic when the lights went out."],
+          "collocations": ["start to panic", "don't panic", "panic about something", "in a panic"],
+          "synonyms": [], "antonyms": ["stay calm"],
+          "mistake": "Spelling: add a k before -ed and -ing: panicked, panicking — not 'paniced'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "relieved", "pos": "adjective", "ipa": "/rɪˈliːvd/",
+          "definition": "happy because something bad did not happen or a worry has ended",
+          "mn": "санаа амарсан, тайвширсан",
+          "examples": ["I was so relieved when my suitcase finally appeared.", "She looked relieved to hear that the flight hadn't left yet."],
+          "collocations": ["be relieved to hear something", "feel relieved", "relieved that…", "greatly relieved"],
+          "synonyms": [], "antonyms": ["worried"],
+          "mistake": "'Relieved' is the adjective; 'relief' is the noun: 'I was relieved' or 'It was a relief', not 'I was relief'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "grammar": "narrative-tenses",
+      "speaking": {
+        "id": "s-journey-went-wrong",
+        "type": "story",
+        "prompt": "Tell the story of a journey or trip where something went wrong — for you or for someone you know. Set the scene, explain what had happened before the problem, and say how it ended.",
+        "promptMn": "Та эсвэл таны таньдаг хүний аялал, замд ямар нэг зүйл буруугаар эргэсэн тухай түүх ярина уу. Нөхцөл байдлыг танилцуулж, асуудал гарахаас өмнө юу болсон байсныг тайлбарлаад, хэрхэн төгссөнийг ярь.",
+        "points": ["Where you were going and who you were with (background: past continuous)", "What went wrong (past simple)", "What had happened earlier that caused the problem (past perfect)", "How you felt and what you did", "How it ended (we ended up… / it turned out that…)"],
+        "phrases": ["It happened a few years ago, when…", "We were …ing when suddenly…", "I realised that I had…", "It turned out that…", "We ended up …ing…", "Luckily, …"],
+        "targetWords": ["break down", "run out of", "end up", "turn out", "relieved"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "It happened two summers ago, when my brother and I were driving from Ulaanbaatar to Lake Khövsgöl. We had left very early, and everything was going well. We were listening to music and enjoying the scenery when suddenly the car made a strange noise and broke down in the middle of nowhere. My brother looked at the engine, but it turned out that the engine was fine — we had simply run out of petrol! He had forgotten to fill the tank before we set off. There was no phone signal, so I started to panic. We waited for almost two hours until a truck driver stopped. He had seen our car from the top of the hill, and he kindly sold us ten litres of petrol. We ended up arriving at the lake after midnight, exhausted but very relieved. Since then, I've always checked the tank myself."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "When I looked for my wallet, I realised that someone ___ it.", "options": ["was stealing", "had stolen", "steals"], "answer": 1, "explanation": "The wallet was stolen before I looked for it → past perfect." },
+        { "type": "mcq", "skill": "grammar", "prompt": "It ___ heavily when we left the airport, so we took a taxi.", "options": ["was raining", "rains", "has rained"], "answer": 0, "explanation": "Background action in progress at that moment → past continuous." },
+        { "type": "gap", "skill": "grammar", "prompt": "She was nervous because she ___ (never / travel) alone before.", "answers": ["had never travelled", "had never traveled", "'d never travelled", "'d never traveled"], "explanation": "Experience up to a past moment: had never + past participle." },
+        { "type": "transform", "skill": "grammar", "prompt": "Join the sentences using the past perfect. Begin: When I arrived at the hotel, …", "sentence": "They gave my room to another guest. Then I arrived at the hotel.", "answers": ["When I arrived at the hotel, they had given my room to another guest.", "When I arrived at the hotel, they had already given my room to another guest."], "explanation": "The earlier action (gave) becomes had given." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a sentence.", "answer": "I realised that I had left my passport at home." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "We missed the last train and ___ sleeping at the station.", "options": ["turned out", "broke down", "ran out", "ended up"], "answer": 3, "explanation": "end up + -ing = finally be in a situation you didn't plan." }
+      ]
+    },
+    {
+      "id": "b1p-04-l3",
+      "title": "A year in another culture",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a natural conversation about living in another culture and understand the details",
+        "Use vocabulary for culture and living abroad: stereotype, adapt, fit in, open-minded",
+        "Hear and say the short 'd of the past perfect in natural speech",
+        "Compare customs in two different cultures"
+      ],
+      "warmup": {
+        "intro": "What do foreigners usually believe about Mongolia before they come? And what surprises them when they arrive?",
+        "questions": [
+          { "type": "mcq", "prompt": "A fixed idea about a group of people, which is often not true (for example, 'All English people drink tea'), is called a…", "options": ["custom", "heritage", "stereotype", "gesture"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "stereotype", "pos": "noun", "ipa": "/ˈsteriətaɪp/",
+          "definition": "a fixed idea that many people have about a group of people, which is often not true",
+          "mn": "хэвшмэл ойлголт, хэвшмэл төсөөлөл",
+          "examples": ["The stereotype that all British people drink tea all day isn't really true.", "Living abroad helped me to forget many of my stereotypes."],
+          "collocations": ["a common stereotype", "a negative stereotype", "fit the stereotype", "a stereotype about…"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a stereotype ABOUT' or 'OF' a group: 'stereotypes about Americans', not 'stereotypes for Americans'.",
+          "note": "Usually negative: it suggests that the idea is too simple.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "diverse", "pos": "adjective", "ipa": "/daɪˈvɜːs/",
+          "definition": "including many different types of people or things",
+          "mn": "олон янзын, олон талт",
+          "examples": ["London is one of the most diverse cities in the world.", "The students in my class come from very diverse backgrounds."],
+          "collocations": ["a diverse city", "culturally diverse", "diverse backgrounds", "a diverse range of"],
+          "synonyms": ["varied"], "antonyms": [],
+          "mistake": "'Diverse' describes a group or a place, not one person: 'a diverse team', not 'a diverse man'.",
+          "note": "The noun is 'diversity': cultural diversity.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "adapt", "pos": "verb", "ipa": "/əˈdæpt/",
+          "definition": "to change your behaviour so that you can live or work well in a new situation",
+          "mn": "дасан зохицох",
+          "examples": ["It took me a few months to adapt to life in Germany.", "Children usually adapt more quickly than adults."],
+          "collocations": ["adapt to a new culture", "adapt quickly", "adapt to change", "find it hard to adapt"],
+          "synonyms": ["adjust", "get used to"], "antonyms": [],
+          "mistake": "Say 'adapt TO something': 'adapt to the weather', not 'adapt with the weather'. Don't confuse it with 'adopt' (to take a child into your family, or to start using an idea).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "fit in", "pos": "phrasal verb", "ipa": "/ˌfɪt ˈɪn/",
+          "definition": "to feel that you belong to a group and are accepted by it",
+          "mn": "(хамт олон, орчинд) зохицох, уусах, өөрийн хүн болох",
+          "examples": ["At first I didn't fit in, because I couldn't speak the language.", "She tried hard to fit in with her new classmates."],
+          "collocations": ["fit in with a group", "fit in well", "struggle to fit in", "try to fit in"],
+          "synonyms": ["belong"], "antonyms": ["stand out"],
+          "mistake": "Use 'fit in WITH people': 'fit in with my colleagues', not 'fit in to my colleagues'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "open-minded", "pos": "adjective", "ipa": "/ˌəʊpən ˈmaɪndɪd/",
+          "definition": "willing to listen to and accept ideas and ways of life that are different from your own",
+          "mn": "нээлттэй сэтгэлгээтэй, шинэ содон зүйлийг хүлээж авдаг",
+          "examples": ["You need to be open-minded when you live in another country.", "My grandparents are surprisingly open-minded about foreign food."],
+          "collocations": ["be open-minded about something", "an open-minded person", "stay open-minded", "open-minded towards other cultures"],
+          "synonyms": ["tolerant"], "antonyms": ["narrow-minded"],
+          "mistake": "The adjective needs -ed: 'She's very open-minded', not 'She's very open-mind' or 'an open-mind person'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "cuisine", "pos": "noun", "ipa": "/kwɪˈziːn/",
+          "definition": "the style of cooking of a particular country or region",
+          "mn": "(тухайн орон, бүс нутгийн) хоол, хоолны соёл",
+          "examples": ["Korean cuisine is famous for its spicy dishes.", "The best way to discover the local cuisine is to eat where local people eat."],
+          "collocations": ["local cuisine", "Italian cuisine", "traditional cuisine", "try the local cuisine"],
+          "synonyms": ["cooking", "food"], "antonyms": [],
+          "mistake": "Pronunciation: /kwɪˈziːn/ (kwi-ZEEN). It means a style of cooking, not one meal: 'a delicious dish', not 'a delicious cuisine'.",
+          "note": "More formal than 'food'. In conversation, people often just say 'Korean food'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "superstition", "pos": "noun", "ipa": "/ˌsuːpəˈstɪʃn/",
+          "definition": "a belief that certain things or actions bring good or bad luck, which is not based on science",
+          "mn": "мухар сүсэг, цээрийн ёс",
+          "examples": ["There's a superstition that whistling inside the house brings bad luck.", "According to an old superstition, breaking a mirror means seven years of bad luck."],
+          "collocations": ["an old superstition", "a common superstition", "believe in superstitions", "according to superstition"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The adjective for people is 'superstitious': 'My aunt is very superstitious', not 'very superstition'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "heritage", "pos": "noun", "ipa": "/ˈherɪtɪdʒ/",
+          "definition": "the traditions, buildings, art and language that a country or group has had for a long time and wants to keep",
+          "mn": "өв, өв соёл",
+          "examples": ["Throat singing is an important part of Mongolia's cultural heritage.", "The old town is a World Heritage Site."],
+          "collocations": ["cultural heritage", "a World Heritage Site", "protect our heritage", "national heritage"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Heritage' is usually uncountable: 'our cultural heritage', not 'our cultural heritages'.",
+          "note": "The ending -age is pronounced /ɪdʒ/, as in 'village'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "broaden your horizons", "pos": "phrase", "ipa": "/ˌbrɔːdn jɔː həˈraɪznz/",
+          "definition": "to increase your knowledge and experience of the world",
+          "mn": "ертөнцийг үзэх үзлээ тэлэх, мэдлэг туршлагаа өргөжүүлэх",
+          "examples": ["They say that travel broadens your horizons.", "Studying abroad is a great way to broaden your horizons."],
+          "collocations": ["travel broadens your horizons", "a chance to broaden your horizons", "broaden your horizons by reading"],
+          "synonyms": [], "antonyms": [],
+          "note": "Change the possessive to match the person: It broadened my / her / their horizons.",
+          "level": "B2", "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-year-in-mongolia",
+        "title": "A year in Mongolia",
+        "kind": "conversation",
+        "context": "Lucas has just come home after a year of teaching English in Mongolia. His friend Sophie wants to hear all about it.",
+        "speakers": [
+          { "name": "Sophie", "voice": "female", "accent": "en-US" },
+          { "name": "Lucas", "voice": "male", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Sophie", "text": "Lucas! You're back! So, come on, tell me everything. How was your year in Mongolia?" },
+          { "speaker": "Lucas", "text": "Honestly? It was amazing. But the first month was tough. I'd never lived abroad before, and I really didn't fit in at first." },
+          { "speaker": "Sophie", "text": "Really? In what way?" },
+          { "speaker": "Lucas", "text": "Well, I kept making mistakes. On my second day, a colleague invited me to her parents' home, and I accidentally kicked her father's foot under the table. Everyone went quiet." },
+          { "speaker": "Sophie", "text": "Oh no. Is that bad?" },
+          { "speaker": "Lucas", "text": "It's fine if you shake hands straight away. But nobody had told me that! So I just sat there, smiling, while her father waited with his hand out." },
+          { "speaker": "Sophie", "text": "That's so awkward! So what happened?" },
+          { "speaker": "Lucas", "text": "In the end, my colleague whispered, shake his hand! So I did, and everybody laughed. After that, they taught me lots of customs." },
+          { "speaker": "Sophie", "text": "Like what?" },
+          { "speaker": "Lucas", "text": "Well, there's a superstition that you shouldn't whistle indoors, because it brings bad luck. And I'd whistled in the staff room every morning for weeks before somebody finally mentioned it." },
+          { "speaker": "Sophie", "text": "Ha! And what about the food? Before you left, you said you were worried about that." },
+          { "speaker": "Lucas", "text": "I was! I'd heard the stereotype, you know, that it's just meat, meat and more meat. And yes, there is a lot of meat. But the cuisine is more diverse than I'd expected, especially in the capital. By the time I left, I'd fallen in love with the dumplings." },
+          { "speaker": "Sophie", "text": "So was it hard to adapt?" },
+          { "speaker": "Lucas", "text": "Not really. I think you just have to be open-minded and ask lots of questions. People were so patient with me. And at the Lunar New Year, I visited five families in one day." },
+          { "speaker": "Sophie", "text": "Five? Wow. Would you go back?" },
+          { "speaker": "Lucas", "text": "Definitely. It really broadened my horizons. I mean, I understand my own culture better now, too." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is Lucas mainly talking about?", "options": ["Why he decided to leave his job in Mongolia", "A cooking course he took in the capital", "His experience of living in a different culture for a year", "The best places for tourists to visit in Mongolia"], "answer": 2 },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Lucas feel about his year abroad now?", "options": ["Very positive, although the beginning was difficult", "Disappointed, because people were unfriendly", "Bored, because nothing surprising happened", "Angry about the mistakes he made"], "answer": 0 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "What went wrong at the home of his colleague's parents?", "options": ["He refused the food", "He whistled at the table", "He arrived very late", "He didn't shake hands after he had touched the father's foot"], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Somebody had explained the custom about feet to Lucas before the visit.", "answer": "false", "explanation": "He says: 'Nobody had told me that!'" },
+          { "type": "mcq", "tag": "detail", "prompt": "According to the superstition, why shouldn't you whistle indoors?", "options": ["It is rude to older people", "It brings bad luck", "It wakes the children", "It shows that you are bored"], "answer": 1 },
+          { "type": "tfng", "tag": "detail", "prompt": "The food was more varied than Lucas had expected.", "answer": "true", "explanation": "He says the cuisine is more diverse than he'd expected." },
+          { "type": "gap", "tag": "detail", "prompt": "At the Lunar New Year, Lucas visited ___ families in one day.", "answers": ["five", "5"] },
+          { "type": "mcq", "tag": "inference", "prompt": "What does Lucas think is the best way to adapt to a new culture?", "options": ["Read a lot of books before you go", "Spend your time with other foreigners", "Stay open-minded and ask questions", "Avoid visiting people's homes"], "answer": 2 }
+        ],
+        "expressions": [
+          { "phrase": "In what way?", "meaning": "a way of asking for more details or an example", "mn": "Ямар байдлаар? Яаж тэр вэ?" },
+          { "phrase": "Everyone went quiet.", "meaning": "everybody suddenly stopped talking", "mn": "Бүгд чимээгүй болчихсон." },
+          { "phrase": "straight away", "meaning": "immediately", "mn": "тэр дороо, шууд" },
+          { "phrase": "Like what?", "meaning": "an informal way to ask for an example", "mn": "Жишээ нь юу?" }
+        ]
+      },
+      "pronunciation": "past-perfect-contractions",
+      "speaking": {
+        "id": "s-compare-customs",
+        "type": "compare",
+        "prompt": "Compare everyday customs in Mongolia with customs in another country that you know about (from travel, films, friends or your studies). Talk about greetings, visiting someone's home, and food. Which differences would surprise a visitor most?",
+        "promptMn": "Монголын өдөр тутмын ёс заншлыг өөрийн мэдэх өөр нэг орны (аялал, кино, найз нөхөд, сургуулиас мэдсэн) ёс заншилтай харьцуулан ярина уу. Мэндлэх ёс, айлд зочлох, хоол хүнсний талаар ярь. Аль ялгаа нь зочныг хамгийн их гайхшруулах вэ?",
+        "points": ["Say which two cultures you are comparing and why", "Compare how people greet each other", "Compare what happens when you visit someone's home", "Compare the food", "Say what would surprise a visitor most"],
+        "phrases": ["In Mongolia, it's the custom to…", "…, whereas in Japan…", "One big difference is that…", "Both cultures…", "It's considered rude to…", "A visitor might be surprised that…"],
+        "targetWords": ["custom", "hospitality", "greet", "superstition", "open-minded"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I'd like to compare Mongolia with Japan, because I spent two weeks there last year. Both cultures believe that respect for older people is very important, but they show it in different ways. In Japan, people greet each other with a bow, whereas in Mongolia we usually shake hands, and at the Lunar New Year younger people greet their elders by supporting their arms from below. One big difference is visiting someone's home. In Mongolia, hospitality is very relaxed: in the countryside you can often visit without calling first, and your host will immediately offer you milk tea. In Japan, it's considered rude to arrive without an invitation, and guests usually bring a small gift. As for food, Japanese cuisine has a lot of fish and rice, while ours is based on meat and dairy products. A visitor to Mongolia might also be surprised by some of our superstitions — for example, you shouldn't whistle indoors. In both countries, though, if you're open-minded and respectful, people will forgive your mistakes."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A 'stereotype' is…", "options": ["a traditional dish", "a fixed and often untrue idea about a group of people", "a kind of music system", "a rule of polite behaviour"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "It took her about six months to ___ to the cold winters in Ulaanbaatar.", "answers": ["adapt"], "options": ["fit", "broaden", "adapt", "greet"] },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each expression.", "pairs": [["broaden", "your horizons"], ["try the local", "cuisine"], ["a World Heritage", "Site"], ["fit in", "with a new group"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In natural speech, 'They had already left' usually sounds like…", "options": ["They have already left", "They HAD already left", "They would already leave", "They'd already left"], "answer": 3, "explanation": "After a pronoun, had → 'd, and it is not stressed." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In which sentence does 'd mean 'had'?", "options": ["I'd never eaten sushi before that trip.", "I'd love to visit Peru one day.", "I'd like a window seat, please.", "I'd go by train if I were you."], "answer": 0, "explanation": "'d + past participle (eaten) = had. 'd + base verb (love, like, go) = would." },
+        { "type": "tfng", "skill": "listening", "prompt": "Lucas says that living abroad also helped him to understand his own culture.", "answer": "true", "explanation": "His last line: 'I understand my own culture better now, too.'" }
+      ]
+    },
+    {
+      "id": "b1p-04-l4",
+      "title": "The trip that went wrong",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Link the events of a story with while, as soon as, by the time, until and eventually",
+        "Use vocabulary for flight and hotel problems: overbooked, refund, compensation, claim",
+        "Use natural storytelling phrases (To make matters worse, Looking back)",
+        "Write a travel story with a clear beginning, middle and end (130–170 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian, one verb ending such as -мөгц, -тал or -ж байхад can link two events. English uses separate linking words — and each one needs the right grammar after it.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word completes the sentence? '___ we were waiting for the bus, it started to snow.'", "options": ["During", "By", "While"], "answer": 2, "skill": "grammar", "explanation": "while + subject + verb. 'During' is followed by a noun: during the journey." },
+          { "type": "mcq", "prompt": "If a company gives you your money back, you get a…", "options": ["refund", "tip", "fare", "deposit"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "overbooked", "pos": "adjective", "ipa": "/ˌəʊvəˈbʊkt/",
+          "definition": "(of a flight or hotel) having sold more seats or rooms than are available",
+          "mn": "(нислэг, буудал) багтаамжаасаа илүү захиалга авсан, давхар зарагдсан",
+          "examples": ["Our flight was overbooked, so six passengers had to wait for the next one.", "The hotel was overbooked and had no room for us."],
+          "collocations": ["an overbooked flight", "the hotel is overbooked", "be badly overbooked"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Overbooked' (too many tickets sold — a problem) is different from 'fully booked' (no free places left — normal).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "refund", "pos": "noun / verb", "ipa": "/ˈriːfʌnd/ (noun), /rɪˈfʌnd/ (verb)",
+          "definition": "money that is given back to you because you did not get what you paid for; to give this money back",
+          "mn": "буцаан олголт, буцааж авсан мөнгө; мөнгийг буцаан олгох",
+          "examples": ["The tour was cancelled, so we asked for a full refund.", "The airline refunded the cost of our tickets."],
+          "collocations": ["a full refund", "ask for a refund", "get a refund", "refund the cost"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'I'd like a refund' or 'Can I get a refund?', not 'I want to take my money back'.",
+          "note": "The stress moves: the noun is RE-fund, the verb is re-FUND.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "compensation", "pos": "noun", "ipa": "/ˌkɒmpenˈseɪʃn/",
+          "definition": "money that a company pays you because it caused you a problem, a loss or an injury",
+          "mn": "нөхөн төлбөр, хохирлын төлбөр",
+          "examples": ["We received 300 euros in compensation for the delay.", "You can ask for compensation if the airline loses your luggage."],
+          "collocations": ["claim compensation", "pay compensation", "compensation for a delay", "receive compensation"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Uncountable: 'some compensation' or '300 euros in compensation', not 'a compensation'.",
+          "note": "A refund gives back what you paid; compensation is extra money for your trouble.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "insurance", "pos": "noun", "ipa": "/ɪnˈʃʊərəns/",
+          "definition": "an agreement in which you pay a company money, and it pays the costs if you are ill, have an accident or lose something",
+          "mn": "даатгал",
+          "examples": ["Never travel abroad without travel insurance.", "Luckily, my insurance paid for the stolen camera."],
+          "collocations": ["travel insurance", "take out insurance", "health insurance", "an insurance company"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'take out' or 'buy' insurance — we don't 'make' insurance. It is uncountable: 'travel insurance', not 'a travel insurance'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "claim", "pos": "verb / noun", "ipa": "/kleɪm/",
+          "definition": "to ask a company for money that you have a right to receive; a request for this money",
+          "mn": "(нөхөн төлбөр, мөнгө) нэхэмжлэх; нэхэмжлэл",
+          "examples": ["You can claim the cost of the hotel from the airline.", "I made a claim on my travel insurance for the broken phone."],
+          "collocations": ["claim compensation", "make a claim", "claim on your insurance", "claim something back"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'make a claim', not 'do a claim'. And don't confuse 'claim' with 'complain': complain = say that you are unhappy; claim = ask for money.",
+          "note": "At an airport, 'baggage reclaim' (British) or 'baggage claim' (American) is where you collect your bags.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "valuables", "pos": "noun (plural)", "ipa": "/ˈvæljuəblz/",
+          "definition": "small things you own that are worth a lot of money, such as jewellery, cameras and phones",
+          "mn": "үнэт эдлэл, үнэтэй эд зүйлс",
+          "examples": ["Keep your valuables in the hotel safe.", "Don't leave any valuables in the car."],
+          "collocations": ["keep your valuables safe", "leave valuables in the car", "lock up your valuables"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Always plural as a noun: 'My valuables are in the safe', not 'My valuable is…'. The adjective is 'valuable': a valuable ring.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "hassle", "pos": "noun", "ipa": "/ˈhæsl/",
+          "definition": "a situation that is annoying because it causes problems or takes a lot of effort",
+          "mn": "төвөг, яршиг, чирэгдэл",
+          "examples": ["Getting a visa was a real hassle.", "Take a taxi — it's much less hassle than the bus with all those bags."],
+          "collocations": ["a real hassle", "too much hassle", "save yourself the hassle", "the hassle of doing something"],
+          "synonyms": ["trouble", "bother"], "antonyms": [],
+          "mistake": "Say 'the hassle OF changing trains', not 'the hassle to change trains'.",
+          "note": "Informal. In a formal email or a complaint, write 'inconvenience' or 'difficulty' instead.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "upgrade", "pos": "verb / noun", "ipa": "/ˌʌpˈɡreɪd/ (verb), /ˈʌpɡreɪd/ (noun)",
+          "definition": "to give someone a better seat, room or service than the one they paid for; a move to a better seat or room",
+          "mn": "(суудал, өрөөг) илүү сайн зэрэглэлд шилжүүлэх; зэрэглэл ахиулалт",
+          "examples": ["The airline upgraded us to business class because of the delay.", "We got a free upgrade to a room with a sea view."],
+          "collocations": ["upgrade someone to business class", "a free upgrade", "get an upgrade", "upgrade a room"],
+          "synonyms": [], "antonyms": ["downgrade"],
+          "mistake": "Say 'upgrade TO business class', not 'upgrade in business class'. For the passenger, it is often passive: 'We were upgraded.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "last-minute", "pos": "adjective", "ipa": "/ˌlɑːst ˈmɪnɪt/",
+          "definition": "done or arranged at the latest possible time",
+          "mn": "эцсийн мөчид хийсэн, сүүлчийн минутын",
+          "examples": ["We found a cheap last-minute flight to Bangkok.", "There was a last-minute change of gate, and we nearly missed the plane."],
+          "collocations": ["a last-minute booking", "a last-minute change", "a last-minute deal", "last-minute shopping"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Use a hyphen before a noun (a last-minute decision). After a verb, say 'AT the last minute': 'We booked at the last minute', not 'in the last minute'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "phrases": [
+        { "phrase": "You'll never guess what happened.", "meaning": "used to begin a surprising story and make the listener curious", "mn": "Юу болсныг чи таахгүй ээ.", "register": "informal", "whenToUse": "At the start of a story that you tell friends, or in an informal message or email. Too informal for reports and formal emails.", "example": "You'll never guess what happened on the way to the airport." },
+        { "phrase": "To my surprise, …", "meaning": "I did not expect this to happen", "mn": "Гайхсан нь, … / Санаанд оромгүй нь, …", "register": "neutral", "whenToUse": "In spoken and written stories, just before an unexpected event. You can change the noun: To my horror, … / To my relief, …", "example": "To my surprise, the driver refused to take any money." },
+        { "phrase": "To make matters worse, …", "meaning": "used to add a second problem to a situation that is already bad", "mn": "Гай дээр гай болж, … / Байдлыг бүр дордуулсан нь, …", "register": "neutral", "whenToUse": "In stories and complaints, when one problem follows another. Fine in speech, in emails and in a formal letter of complaint.", "example": "We were lost, and to make matters worse, it started to snow." },
+        { "phrase": "As luck would have it, …", "meaning": "by chance — usually good luck, sometimes bad", "mn": "Аз болоход, … / Тохиолоор, …", "register": "neutral", "whenToUse": "In stories, to introduce something that happened by chance. It sounds a little literary, so it works especially well in written stories.", "example": "As luck would have it, a doctor was sitting in the next row." },
+        { "phrase": "Looking back, …", "meaning": "when I think about that past event now", "mn": "Одоо эргээд бодоход, …", "register": "neutral", "whenToUse": "At the end of a story, to say what you think or feel about it now. Natural in both speech and writing.", "example": "Looking back, it was the funniest day of the whole trip." },
+        { "phrase": "a blessing in disguise", "meaning": "something that seems bad at first but brings a good result later", "mn": "гай мэт харагдсан аз; муу юм шиг санагдсан ч сайнаар эргэсэн зүйл", "register": "neutral", "whenToUse": "An idiom for the ending of a story in which a problem led to something good. Natural in conversation and informal writing.", "example": "Missing that flight was a blessing in disguise — we met our best friends at the airport hotel." }
+      ],
+      "grammar": "time-linkers",
+      "writing": {
+        "id": "w-trip-went-wrong",
+        "type": "story",
+        "prompt": "A travel website has a section called 'The Trip That Went Wrong'. Write a story for it about a journey or holiday where something went wrong. Describe the background, the problem, what had caused it, and how it ended.",
+        "promptMn": "Аяллын нэгэн вэбсайт 'Бүтэлгүйтсэн аялал' гэсэн булантай. Ямар нэг зүйл буруугаар эргэсэн аялал, амралтын тухай түүх бичээрэй. Нөхцөл байдал, гарсан асуудал, түүний шалтгаан (өмнө нь юу болсон байсан), хэрхэн төгссөнийг дүрслэн бич.",
+        "register": "neutral",
+        "minWords": 130,
+        "maxWords": 170,
+        "points": ["Set the scene: where, when and who with (past continuous for the background)", "Describe what went wrong (past simple)", "Explain what had happened earlier (past perfect)", "Use at least three time linkers (while, as soon as, by the time, until, eventually)", "End with how the story finished and how you feel about it now"],
+        "phrases": ["It all started when…", "While we were …ing, …", "As soon as…", "By the time…", "To make matters worse, …", "Eventually, …", "Looking back, …"],
+        "targetWords": ["overbooked", "refund", "compensation", "hassle", "last-minute"],
+        "sample": "Last August, my sister and I were flying home from Istanbul after a wonderful week. We had booked last-minute tickets, and we were feeling very pleased with ourselves.\n\nAs soon as we reached the check-in desk, the problems started. The flight was overbooked, and the airline had given our seats to other passengers. While my sister was arguing with the staff, I discovered that my small bag had gone missing. To make matters worse, my phone and all my valuables were inside it.\n\nWe waited at the desk until a manager finally arrived. By the time she had found us seats on the next flight, we had been at the airport for nine hours. Eventually, a cleaner brought my bag back — I had left it in the café!\n\nIn the end, the airline paid us 400 euros in compensation and upgraded us to business class. Looking back, it was a real hassle, but it was also the most comfortable flight of my life."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "We stayed in the airport café ___ our flight was called.", "options": ["during", "until", "by"], "answer": 1, "explanation": "until = up to the moment when the flight was called." },
+        { "type": "gap", "skill": "grammar", "prompt": "___ the flight, the baby next to me cried non-stop.", "answers": ["During"], "options": ["While", "As soon as", "During"], "explanation": "during + noun (the flight)." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["At the end,", "after three hours of waiting,", "the airline found", "our suitcases."], "wrongIndex": 0, "correction": "In the end,", "explanation": "'In the end' = finally. 'At the end' needs 'of something': at the end of the flight." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The airline paid us 250 euros in ___ for the six-hour delay.", "answers": ["compensation"], "options": ["compensation", "insurance", "hassle", "valuables"] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I always take out travel ___ before I go abroad, in case I get ill or lose something.", "answers": ["insurance"] },
+        { "type": "mcq", "skill": "writing", "tag": "linking", "prompt": "Which phrase adds a second problem to a story?", "options": ["As luck would have it, …", "Looking back, …", "To make matters worse, …", "To my relief, …"], "answer": 2 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-wrong-train",
+      "title": "The Wrong Train: How a Mistake Became My Favourite Travel Memory",
+      "genre": "story",
+      "text": [
+        "It was nearly midnight when I realised that I had made a terrible mistake. I was sitting alone on a slow train in the north of Italy, and the names of the stations outside the window were not the ones on my map. I had been so tired at the station in Milan that I had jumped on the first train on platform six without checking the screen. My train to Verona, I learned later, had left from platform nine.",
+        "When the train reached the end of the line, I got off in a small town that I had never heard of. The station was dark, the ticket office had closed hours before, and the next train back did not leave until six in the morning. To make matters worse, my phone had run out of battery during the journey, so I could not look for a hotel or call the friend who was waiting for me.",
+        "I was standing outside the station, trying not to panic, when an elderly woman came out of the bakery across the road. She had seen me from the window and had guessed at once what had happened. She did not speak English, and I knew about ten words of Italian, but with gestures and smiles she invited me inside.",
+        "Her name was Rosa. Her family had owned the bakery for three generations, and she and her son were just starting work for the night. While the bread was baking, she gave me a bowl of soup, charged my phone and let me sleep on a sofa in the back room. I offered to pay, but she refused and looked almost offended, so I helped to carry trays of warm rolls into the shop instead.",
+        "As soon as the first train arrived, Rosa walked me to the platform and put a paper bag of pastries into my hands. By the time I reached Verona, my friend had already called the police, and it took a while to explain everything. I have visited many famous places since then, but that night remains my favourite travel memory. I had gone to Italy to see its art. What I remember best is its hospitality."
+      ],
+      "glossary": [
+        { "term": "the end of the line", "meaning": "the last station on a train route", "mn": "эцсийн буудал" },
+        { "term": "tray", "meaning": "a flat piece of metal or wood used for carrying food", "mn": "тавиур, тосгуур" },
+        { "term": "pastry", "meaning": "a small sweet cake made with flour, butter and sugar", "mn": "чихэрлэг боов, нарийн боов" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the story mainly about?", "options": ["How to buy train tickets in Italy", "A dangerous night in a big city", "A traveller's mistake that led to an act of kindness from a stranger", "Why the writer no longer travels by train"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer checked the departure screen before getting on the train in Milan.", "answer": "false", "explanation": "Paragraph 1: '…without checking the screen'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer's phone had no battery left when the train arrived in the small town.", "answer": "true", "explanation": "Paragraph 2: 'my phone had run out of battery during the journey'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Rosa's son spoke some English.", "answer": "not_given", "explanation": "We only learn that Rosa did not speak English. Nothing is said about her son's English." },
+        { "type": "mcq", "tag": "detail", "prompt": "Why couldn't the writer travel back the same night?", "options": ["The next train did not leave until the morning", "The writer had no money for a ticket", "The trains were on strike", "The police had closed the station"], "answer": 0 },
+        { "type": "mcq", "tag": "inference", "prompt": "Why did the writer help to carry the trays of rolls?", "options": ["Rosa's son was ill that night", "It was a way to thank Rosa, because she would not accept money", "The writer wanted to learn how to bake bread", "The writer needed to earn money for a ticket"], "answer": 1 },
+        { "type": "short", "tag": "detail", "prompt": "What did Rosa give the writer on the platform? (1–5 words)", "answers": ["pastries", "a bag of pastries", "a paper bag of pastries", "some pastries"], "explanation": "Paragraph 5: she 'put a paper bag of pastries into my hands'." },
+        { "type": "order", "tag": "detail", "prompt": "Put the events in the order in which they happened.", "items": ["The writer got on the wrong train in Milan", "The writer's phone ran out of battery", "Rosa invited the writer into the bakery", "Rosa gave the writer a bag of pastries", "The writer explained everything to the friend in Verona"] },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'she refused' means that Rosa…", "options": ["asked for more money", "took the money politely", "did not understand the question", "said no to the money"], "answer": 3 }
+      ]
+    },
+    "listening": {
+      "id": "t-lost-suitcase",
+      "title": "The suitcase that went to Bangkok",
+      "kind": "conversation",
+      "context": "Hannah is back at work after a holiday in Vietnam. Her colleague Omar asks how it went.",
+      "speakers": [
+        { "name": "Omar", "voice": "male", "accent": "en-GB" },
+        { "name": "Hannah", "voice": "female", "accent": "en-IE" }
+      ],
+      "lines": [
+        { "speaker": "Omar", "text": "Hannah, welcome back! How was Vietnam? You look, well, a bit tired, actually." },
+        { "speaker": "Hannah", "text": "Thanks, Omar. The holiday was lovely in the end, but the first three days were a nightmare." },
+        { "speaker": "Omar", "text": "Oh dear. What went wrong?" },
+        { "speaker": "Hannah", "text": "Well, when we landed in Hanoi, we waited by the belt for an hour, and my suitcase never came. It turned out the airline had sent it to Bangkok by mistake." },
+        { "speaker": "Omar", "text": "No! Had you packed everything in it?" },
+        { "speaker": "Hannah", "text": "Nearly everything. Luckily, I'd put my camera and my medicine in my hand luggage. But all my clothes were in that case. I'd even packed my walking boots for the mountains." },
+        { "speaker": "Omar", "text": "So what did you do?" },
+        { "speaker": "Hannah", "text": "I filled in a form at the airport, and the man said the bag would arrive the next day. It didn't. So I ended up buying T-shirts and a pair of sandals at a night market." },
+        { "speaker": "Omar", "text": "And did the airline pay for those?" },
+        { "speaker": "Hannah", "text": "They will, I hope. I kept all the receipts, and I've already made a claim. They told me it could take up to six weeks, though." },
+        { "speaker": "Omar", "text": "Six weeks! What a hassle. So when did the suitcase finally arrive?" },
+        { "speaker": "Hannah", "text": "On the fourth morning. By then we'd already left Hanoi, so a taxi driver had to bring it two hundred kilometres to our hotel in the mountains." },
+        { "speaker": "Omar", "text": "Wow. Well, at least you got your boots back in time." },
+        { "speaker": "Hannah", "text": "Just in time! We went walking the very next day. Honestly, next time I'm only taking hand luggage." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is Hannah mainly talking about?", "options": ["A holiday that started badly because her suitcase went missing", "Why she didn't enjoy the food in Vietnam", "A problem with her hotel booking", "How she lost her camera at a market"], "answer": 0 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Where had the airline sent Hannah's suitcase?", "options": ["To another airport in Vietnam", "To her hotel in the mountains", "To Bangkok", "Back to her home"], "answer": 2 },
+        { "type": "tfng", "tag": "detail", "prompt": "Hannah's camera was in the lost suitcase.", "answer": "false", "explanation": "She had put her camera and her medicine in her hand luggage." },
+        { "type": "mcq", "tag": "detail", "prompt": "What did Hannah buy at the night market?", "options": ["Walking boots and a coat", "T-shirts and sandals", "A new suitcase", "Medicine"], "answer": 1 },
+        { "type": "gap", "tag": "detail", "prompt": "The airline said that her claim could take up to ___ weeks.", "answers": ["six", "6"] },
+        { "type": "mcq", "tag": "detail", "prompt": "When did the suitcase finally arrive?", "options": ["The day after she landed", "On the second evening", "After six weeks", "On the fourth morning"], "answer": 3 },
+        { "type": "mcq", "tag": "inference", "prompt": "Why did a taxi driver have to bring the suitcase?", "options": ["The airport was closed", "Hannah had already travelled to another place", "The airline had no staff", "Hannah was ill in bed"], "answer": 1 }
+      ],
+      "expressions": [
+        { "phrase": "a nightmare", "meaning": "a very unpleasant or difficult experience", "mn": "хар дарсан зүүд шиг муу үйл явдал" },
+        { "phrase": "Oh dear.", "meaning": "said when you hear about a problem or bad news (mainly British)", "mn": "Өө, яана аа." },
+        { "phrase": "just in time", "meaning": "at the last possible moment, but not too late", "mn": "яг амжиж, арай гэж амжиж" }
+      ]
+    },
+    "writing": {
+      "id": "t-trip-email",
+      "type": "email_informal",
+      "prompt": "You have just come back from a trip. Write an email to an English-speaking friend. Tell the story of one thing that went wrong or surprised you during the trip — a travel problem, or a custom you didn't know. Use the past perfect at least twice and at least three time linkers.",
+      "promptMn": "Та аяллаас дөнгөж буцаж ирээд байна. Англиар ярьдаг найздаа имэйл бичээрэй. Аяллын үеэр буруугаар эргэсэн эсвэл таныг гайхшруулсан нэг зүйлийн (аяллын асуудал, эсвэл таны мэдээгүй байсан ёс заншил) тухай түүхийг ярьж бич. Past perfect-ийг дор хаяж хоёр удаа, цаг хугацааны холбоос үгийг дор хаяж гурван удаа хэрэглээрэй.",
+      "register": "informal",
+      "minWords": 120,
+      "maxWords": 160,
+      "points": ["Open in a friendly way and say where you have been", "Set the scene for your story", "Say what happened and what had happened before it (past perfect)", "Link the events with time linkers (as soon as, while, by the time, until, eventually)", "Say how you feel about it now, and close the email"],
+      "phrases": ["You'll never guess what happened…", "As soon as…", "It turned out that…", "Nobody had told me that…", "By the time…", "Looking back, …"],
+      "targetWords": ["custom", "awkward", "turn out", "end up", "relieved"],
+      "sample": "Hi Daniel,\n\nI'm finally back from Seoul, and I have to tell you what happened on my first night!\n\nMy Korean friend Min-ji had invited me to dinner with her parents. I had bought some flowers, and I was feeling quite confident. As soon as we sat down, her mother put the food on the table. I started eating straight away because I was starving — I hadn't eaten anything since breakfast. Everyone went quiet. It turned out that in Korea you should wait until the oldest person at the table starts eating. Nobody had told me about this custom!\n\nI felt really awkward, but her father just laughed. By the time we had finished dinner, we were all chatting like old friends. Eventually, he even taught me a few Korean words.\n\nLooking back, it was the best evening of the trip. How was your holiday?\n\nWrite soon,\nSaraa"
+    },
+    "speaking": {
+      "id": "t-ben-wedding",
+      "type": "story",
+      "prompt": "Use these notes to tell the story of Ben's journey to his best friend's wedding in Scotland. Add details, and use the past perfect and time linkers. Notes: Ben woke up late — forgot to set his alarm the night before. Station: his train — already gone. Hired a car. Driving through the countryside — the car broke down. A farmer heard the noise, drove Ben to the wedding on his tractor. Ben arrived: the ceremony — already finished, but in time for dinner.",
+      "promptMn": "Тэмдэглэлийг ашиглан Бен хамгийн дотны найзынхаа Шотландад болсон хуриманд хэрхэн очсон тухай түүхийг ярина уу. Нэмэлт дэлгэрэнгүй зүйл оруулж, past perfect болон цаг хугацааны холбоос үгсийг хэрэглээрэй.",
+      "points": ["Explain why Ben was late (past perfect)", "Say what he found at the station (by the time…)", "Describe the problem with the car (while…)", "Say how he got to the wedding in the end", "Say what had already happened when he arrived"],
+      "phrases": ["By the time he got there, …", "While he was driving, …", "Luckily, …", "Eventually, …", "When he finally arrived, …", "In the end, …"],
+      "targetWords": ["break down", "panic", "end up", "relieved"],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "Last summer, my friend Ben was travelling to Scotland for his best friend's wedding. Unfortunately, he woke up late because he had forgotten to set his alarm the night before. He rushed to the station, but by the time he got there, his train had already left. The next one was three hours later, so he decided to hire a car instead. At first, everything went well. But while he was driving through the countryside, the car suddenly broke down. Ben started to panic, because he hadn't seen another car for twenty minutes. Luckily, a farmer who had heard the noise came to help, and eventually he drove Ben to the wedding on his tractor! When Ben finally arrived, the ceremony had already finished, but he was just in time for dinner. As soon as he walked in, everyone started laughing. He was so relieved to be there — and in the end, his journey was the best story in his speech."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "When we got to the cinema, the film ___, so we missed the first ten minutes.", "options": ["already started", "has already started", "had already started"], "answer": 2 },
+      { "type": "mcq", "skill": "grammar", "prompt": "I couldn't board the plane because I ___ my passport at home.", "options": ["had left", "was leaving", "have left", "leave"], "answer": 0 },
+      { "type": "gap", "skill": "grammar", "prompt": "We were really hungry because we ___ (not / eat) since the morning.", "answers": ["hadn't eaten", "had not eaten"] },
+      { "type": "transform", "skill": "grammar", "prompt": "Join the sentences using the past perfect. Begin: By the time…", "sentence": "We finished cooking. Then the guests arrived.", "answers": ["By the time the guests arrived, we had finished cooking.", "By the time the guests arrived, we had already finished cooking."] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "When I arrived at the party, Anna already went home.", "answers": ["When I arrived at the party, Anna had already gone home.", "When I arrived at the party, Anna had gone home.", "When I arrived at the party, Anna had gone home already."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "___ the plane took off, I fell asleep, and I didn't wake up until we landed.", "options": ["During", "As soon as", "Until", "By"], "answer": 1 },
+      { "type": "gap", "skill": "grammar", "prompt": "I read a whole novel ___ the eight-hour flight.", "answers": ["during"], "options": ["while", "until", "by", "during"] },
+      { "type": "gap", "skill": "grammar", "prompt": "We got lost several times, but in the ___ we found the guesthouse.", "answers": ["end"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The bus ___ in the middle of the desert, and we waited three hours for a mechanic.", "options": ["ended up", "ran out", "broke down", "turned out"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Our flight was ___, so the airline offered six passengers seats on a later plane.", "answers": ["overbooked"], "options": ["overbooked", "upgraded", "stranded", "relieved"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the verbs and nouns.", "pairs": [["claim", "compensation"], ["take out", "travel insurance"], ["ask for", "a full refund"], ["follow", "a local custom"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "You can't wear shorts in the temple — they aren't ___ clothing for a holy place.", "answers": ["appropriate", "suitable"] }
+    ]
+  }
+}

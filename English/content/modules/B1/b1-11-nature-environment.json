@@ -1,0 +1,922 @@
+{
+  "id": "b1-11",
+  "level": "B1",
+  "order": 11,
+  "title": "Nature & the Environment",
+  "topic": "Environment",
+  "description": "Talk about nature, the weather and environmental problems, say what you would do in imaginary situations, and use who, which, that and where to give more information about people, things and places.",
+  "descriptionMn": "Байгаль, цаг агаар, байгаль орчны асуудлын тухай ярих, төсөөлж буй нөхцөлд юу хийхээ хэлэх, хүн, юм, газрын тухай нэмэлт мэдээлэл өгөхдөө who, which, that, where хэрэглэх.",
+  "objectives": [
+    { "text": "Talk about imaginary and unlikely situations with the second conditional (If I lived by the sea, I'd swim every day.)", "skills": ["grammar", "speaking"] },
+    { "text": "Give advice with If I were you, I'd… and ask What would you do if…?", "skills": ["grammar", "speaking"] },
+    { "text": "Use who, which, that and where to say which person, thing or place you mean and to join short sentences", "skills": ["grammar", "writing"] },
+    { "text": "Use natural words and collocations for nature, the weather and environmental problems (endangered species, a heatwave, reduce your carbon footprint)", "skills": ["vocabulary"] },
+    { "text": "Understand an article about a nature reserve ranger and a conversation about plastic and climate change, and put the stress on the right syllable in environment words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Write a formal email to the local council about an environmental problem in your neighbourhood", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Second conditional: if + past simple, would + base verb", "Relative clauses: who, which, that, where"],
+    "vocabulary": ["nature and wildlife", "weather and extreme weather", "environmental problems", "ways to protect the environment"],
+    "reading": "A magazine article about a ranger who looks after a nature reserve",
+    "listening": "Two friends talk about rubbish in a river, plastic and climate change",
+    "speaking": "Describe the place in nature where you would live; give a short talk on what ordinary people can do for the environment",
+    "writing": "A formal email to the local council about an environmental problem",
+    "pronunciation": "Word stress in environment words: environment, deforestation, renewable"
+  },
+  "grammar": [
+    {
+      "id": "second-conditional",
+      "title": "Second conditional: imaginary and unlikely situations",
+      "level": "B1",
+      "summary": "Use the second conditional to talk about situations that are imaginary, unlikely or impossible now. The pattern is if + past simple, would + base verb. The past tense here does not mean past time: it shows that the situation is not real.",
+      "summaryMn": "Second conditional-ийг одоо бодит бус, магадгүй биш эсвэл боломжгүй нөхцөлийг ярихад хэрэглэнэ. Бүтэц нь: if + past simple, would + үндсэн хэлбэрийн үйл үг. Энд өнгөрсөн цаг нь өнгөрсөн хугацааг биш, нөхцөл бодит бус гэдгийг заана. Монголоор 'Хэрэв надад ... байсан бол ... байх байсан' гэж хэлдэг.",
+      "structure": [
+        "if + past simple, would + base verb → If I lived near a forest, I would walk there every day.",
+        "would + base verb + if + past simple → I would walk there every day if I lived near a forest.",
+        "Negative: If it didn't rain so much, we wouldn't need an umbrella. · I wouldn't live in a city if I had a choice.",
+        "Questions: What would you do if you saw a wolf? · Would you move abroad if you got a good job?",
+        "With I/he/she/it use were in the if-clause (formal and best for exams): If I were you, I'd take a coat. · In informal speech, was is also common: If I was rich…",
+        "Instead of would you can use could (= would be able to) or might (= perhaps would): If I had a car, I could visit the reserve."
+      ],
+      "usage": [
+        { "use": "An imaginary situation that is not true now", "example": "If I lived by the sea, I would swim every day.", "useMn": "Одоо үнэн биш, төсөөлж буй нөхцөл" },
+        { "use": "An unlikely or impossible future situation", "example": "If I won a lot of money, I'd buy a piece of wilderness and protect it.", "useMn": "Бодитоор биелэх магадлал багатай эсвэл боломжгүй ирээдүйн нөхцөл" },
+        { "use": "Advice: If I were you, I'd…", "example": "If I were you, I'd check the forecast before you go hiking.", "useMn": "Зөвлөгөө: Хэрэв би чиний оронд байсан бол…" },
+        { "use": "Asking about an imaginary choice: What would you do if…?", "example": "What would you do if you could change the weather?", "useMn": "Төсөөлж буй нөхцөлд юу хийхийг асуух" }
+      ],
+      "examples": [
+        { "en": "If I had a garden, I would plant fruit trees.", "note": "I don't have a garden now: imaginary situation → past simple + would." },
+        { "en": "If the summers weren't so hot, more people would visit the valley.", "note": "Negative in the if-clause: weren't / didn't + verb." },
+        { "en": "What would you do if you saw an endangered animal?", "note": "A question with would in the main clause." },
+        { "en": "If I were you, I'd bring warm clothes. It gets cold at night.", "note": "Giving advice: If I were you, I'd…" },
+        { "en": "I could live in the wilderness for a week if I had enough food.", "note": "could = would be able to." }
+      ],
+      "contrast": {
+        "with": "First conditional · would vs might",
+        "pairs": [
+          { "a": "If it rains tomorrow, we'll stay at home.", "b": "If it rained every day, I'd move to a sunnier country.", "why": "The first is a real possibility: it may rain tomorrow (if + present, will). The second is imaginary: it doesn't rain every day (if + past, would).", "whyMn": "Эхнийх нь бодитоор болж болзошгүй (if + present, will). Хоёр дахь нь төсөөлж буй зүйл, өдөр бүр бороо ордоггүй (if + past, would)." },
+          { "a": "What will you do if you lose your phone?", "b": "What would you do if you won a holiday to the Amazon?", "why": "Use will for a situation that could easily happen. Use would for one that is unlikely or only imagined.", "whyMn": "Амархан тохиолдож болох зүйлд will, магадлал багатай эсвэл зөвхөн төсөөлж буй зүйлд would хэрэглэнэ." },
+          { "a": "If I had more time, I would volunteer at the reserve.", "b": "If I had more time, I might volunteer at the reserve.", "why": "Would = I am fairly sure about the result. Might = it is only one possibility.", "whyMn": "Would — үр дүнд нэлээд итгэлтэй. Might — зөвхөн нэг боломж, баттай биш." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "If I would have a car, I would visit the reserve every weekend.", "right": "If I had a car, I would visit the reserve every weekend.", "why": "Don't use would in the if-clause. The if-clause takes the past simple; would goes in the main clause only.", "whyMn": "if-ийн өгүүлбэрт would хэрэглэхгүй. if-ийн хэсэгт past simple, would зөвхөн үндсэн өгүүлбэрт орно. Монголоор хоёр хэсэгт 'байсан бол… байх байсан' гэж хэлдэг тул would-ийг хоёуланд нь тавих алдаа элбэг." },
+        { "wrong": "If I live by the sea, I would swim every day.", "right": "If I lived by the sea, I would swim every day.", "why": "For an imaginary situation, use the past simple in the if-clause, not the present simple.", "whyMn": "Төсөөлж буй нөхцөлд if-ийн хэсэгт present simple биш past simple хэрэглэнэ." },
+        { "wrong": "If I was you, I would ask the council.", "right": "If I were you, I would ask the council.", "why": "Were is the correct form for all persons in careful English, especially in the fixed phrase If I were you. 'If I was' is common in casual speech, but avoid it in tests and writing.", "whyMn": "Болгоомжтой хэлбэрт бүх биед were хэрэглэнэ, ялангуяа 'If I were you' гэсэн тогтмол хэллэгт. 'If I was' нь ярианд тохиолддог ч шалгалт, бичгийн ажилд were бичээрэй." },
+        { "wrong": "If it will rain tomorrow, we will stay at home.", "right": "If it rains tomorrow, we will stay at home.", "why": "Never use will straight after if. Use the present simple for a real future situation and the past simple for an imaginary one.", "whyMn": "if-ийн дараа шууд will хэрэглэхгүй. Бодит ирээдүйд present simple, төсөөлж буй зүйлд past simple хэрэглэнэ." },
+        { "wrong": "I would to travel more if I had the money.", "right": "I would travel more if I had the money.", "why": "After would, use the base verb without to.", "whyMn": "would-ийн дараа to-гүй үндсэн хэлбэрийн үйл үг орно." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "If I ___ more free time, I would volunteer at the nature reserve.", "options": ["have", "had", "would have", "will have"], "answer": 1, "explanation": "An imaginary situation → if + past simple." },
+        { "type": "mcq", "prompt": "What would you do if you ___ a million pounds?", "options": ["won", "win", "will win", "would win"], "answer": 0, "explanation": "if + past simple (won). No would in the if-clause." },
+        { "type": "mcq", "prompt": "If I ___ you, I'd take an umbrella. The forecast is bad.", "options": ["am", "would be", "were", "will be"], "answer": 2, "explanation": "Advice: If I were you, I'd…" },
+        { "type": "mcq", "prompt": "Which sentence is about an imaginary situation?", "options": ["If you heat ice, it melts.", "If it rains tomorrow, we'll stay in.", "If I see Tom, I'll tell him.", "If I lived near the sea, I'd swim every day."], "answer": 3, "explanation": "'If I lived … I'd swim' is imaginary: past simple + would." },
+        { "type": "gap", "prompt": "If we ___ in the mountains, we would see snow every winter.", "answers": ["lived"], "options": ["live", "lived", "would live"], "explanation": "if + past simple." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["If I would have a car, I'd drive to the lake.", "If I had a car, I'll drive to the lake.", "If I have a car, I'd drive to the lake.", "If I had a car, I'd drive to the lake."], "answer": 3, "explanation": "if + past simple, would + base verb." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "If I ___ (live) near a forest, I would go for a walk every morning.", "answers": ["lived"], "explanation": "if + past simple." },
+        { "type": "gap", "prompt": "She ___ (not / be) so tired if she slept more.", "answers": ["wouldn't be", "would not be"], "explanation": "would + not + base verb in the main clause." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "If I would live by the sea, I would learn to surf.", "answers": ["If I lived by the sea, I would learn to surf.", "If I lived by the sea, I'd learn to surf."], "explanation": "No would in the if-clause." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "I don't have a garden, so I don't grow vegetables.", "keyword": "had", "answers": ["If I had a garden, I would grow vegetables.", "If I had a garden, I'd grow vegetables."], "explanation": "A situation that is not true now → if + past simple, would + base verb." },
+        { "type": "transform", "prompt": "Rewrite the sentence with the word given.", "sentence": "My advice is to speak to the council.", "keyword": "were", "answers": ["If I were you, I would speak to the council.", "If I were you, I'd speak to the council.", "If I was you, I would speak to the council.", "If I was you, I'd speak to the council."], "explanation": "Advice → If I were you, I'd…" }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "relative-clauses",
+      "title": "Relative clauses: who, which, that, where",
+      "level": "B1",
+      "summary": "A relative clause gives more information about a noun and tells us which person, thing or place we mean. Use who for people, which for things, that for people or things, and where for places. The clause comes AFTER the noun.",
+      "summaryMn": "Харьцах өгүүлбэр (relative clause) нь нэр үгийн тухай нэмэлт мэдээлэл өгч, ямар хүн, юм, газрыг хэлж байгааг тодруулна. Хүнд who, юманд which, хүн болон юманд that, газарт where хэрэглэнэ. Монголд тодотгол нэр үгийн ӨМНӨ орддог ('манай хотод амьдардаг хүн') харин англиар өгүүлбэр нэр үгийн ДАРАА орно.",
+      "structure": [
+        "Person: noun + who / that + verb → She's the ranger who looks after the horses.",
+        "Thing: noun + which / that + verb → It's a programme which protects wild animals.",
+        "Place: noun + where + subject + verb → That's the valley where we camped. (where = in/at which)",
+        "Object relative pronoun can be left out: The book (that) I borrowed was about wildlife. · The man (who) we met was a ranger.",
+        "The subject relative pronoun cannot be left out: The woman who lives next door is a ranger. (not: The woman lives next door…)",
+        "Do not repeat the subject or object after the clause: the man who lives here (not: the man who he lives here)"
+      ],
+      "usage": [
+        { "use": "who: to say which person you mean", "example": "People who recycle save energy.", "useMn": "who: аль хүнийг хэлж буйгаа тодруулах" },
+        { "use": "which: to say which thing you mean", "example": "I bought a bottle which keeps water cold for 24 hours.", "useMn": "which: аль юмыг хэлж буйгаа тодруулах" },
+        { "use": "that: instead of who or which in everyday English", "example": "The animal that lives in this tree is endangered.", "useMn": "that: ярианы хэлэнд who, which-ийн оронд" },
+        { "use": "where: to say which place you mean", "example": "The village where my grandparents live is next to a lake.", "useMn": "where: аль газрыг хэлж буйгаа тодруулах" },
+        { "use": "Joining two short sentences into one", "example": "I know a café. We can have lunch there. → I know a café where we can have lunch.", "useMn": "Хоёр богино өгүүлбэрийг нэг болгох" }
+      ],
+      "examples": [
+        { "en": "The volunteers who cleaned the river were students.", "note": "who refers to people (the volunteers)." },
+        { "en": "The plastic which people throw away often ends up in the sea.", "note": "which refers to a thing (the plastic)." },
+        { "en": "This is the book that changed my opinion about climate change.", "note": "that can replace which (and who) in everyday English." },
+        { "en": "The park where I used to play is now a car park.", "note": "where refers to a place (the park)." },
+        { "en": "The photos (that) she took in the wilderness were beautiful.", "note": "that is the object here, so it can be left out." }
+      ],
+      "contrast": {
+        "with": "who / which / that · where / which",
+        "pairs": [
+          { "a": "The woman who works here is a ranger.", "b": "The woman that works here is a ranger.", "why": "Both are correct. For people, who sounds a little more natural and careful; that is common in speech. For things, that and which are both fine.", "whyMn": "Хоёулаа зөв. Хүнд who арай илүү байгалийн сонсогдоно; that ярианд түгээмэл. Юманд that, which хоёулаа болно." },
+          { "a": "That's the café where we met.", "b": "That's the café which sells good coffee.", "why": "Use where when the clause says what happens in the place (we met there). Use which when the café is the subject of the verb (the café sells coffee).", "whyMn": "Тухайн газарт юу болсныг хэлбэл where (тэнд уулзсан). Газар нь үйл үгийн эзэн бол which (кафе кофе зардаг)." },
+          { "a": "The book that I bought was boring.", "b": "The book I bought was boring.", "why": "When the relative pronoun is the object (I bought the book), you can leave it out. You cannot leave it out when it is the subject.", "whyMn": "Харьцах төлөөний үг нь тусагдахуун (I bought the book) үед орхиж болно. Эзэн үед (the book that costs…) орхиж болохгүй." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "The man who he lives next door works at the zoo.", "right": "The man who lives next door works at the zoo.", "why": "Who already replaces the subject. Don't add he, she, it or they.", "whyMn": "Who нь аль хэдийн эзэн биеийг орлож байгаа тул he, she, it, they нэмж болохгүй." },
+        { "wrong": "Everything what she said was true.", "right": "Everything that she said was true.", "why": "After everything, something, all and nothing, use that, not what.", "whyMn": "everything, something, all, nothing-ийн дараа what биш that хэрэглэнэ." },
+        { "wrong": "The town where I was born there is very small.", "right": "The town where I was born is very small.", "why": "Where already means 'in which', so don't add there at the end.", "whyMn": "Where нь 'in which' гэсэн утгатай тул төгсгөлд there нэмэхгүй." },
+        { "wrong": "The people which live here are friendly.", "right": "The people who live here are friendly.", "why": "Use who or that for people, not which.", "whyMn": "Хүнд who эсвэл that хэрэглэнэ, which биш." },
+        { "wrong": "I like the village where is near the lake.", "right": "I like the village which is near the lake.", "why": "Where is only for places where something happens. If the village is the subject of the verb, use which or that.", "whyMn": "Where нь зөвхөн тухайн газарт ямар нэг зүйл болох үед хэрэглэгдэнэ. Тосгон нь үйл үгийн эзэн бол which эсвэл that хэрэглэнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "She's the ranger ___ looks after the wild horses.", "options": ["who", "which", "where", "what"], "answer": 0, "explanation": "A person that is the subject → who (or that)." },
+        { "type": "mcq", "prompt": "This is the valley ___ we camped last summer.", "options": ["where", "who", "which", "that"], "answer": 0, "explanation": "A place where something happened → where." },
+        { "type": "mcq", "prompt": "A forecast is something ___ tells you what the weather will be like.", "options": ["who", "where", "what", "which"], "answer": 3, "explanation": "A thing that is the subject → which (or that)." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["The man who he lives next door is a farmer.", "The man lives next door is a farmer.", "The man who lives next door is a farmer.", "The man which lives next door is a farmer."], "answer": 2, "explanation": "Who replaces the subject. Don't repeat he, and use who for people." },
+        { "type": "mcq", "prompt": "In which sentence can you leave out the relative pronoun?", "options": ["The woman who lives next door is a ranger.", "The book that I borrowed was about wildlife.", "The park where we met is closed.", "The tool which cuts trees is very old."], "answer": 1, "explanation": "'that I borrowed' → that is the object (I borrowed the book), so it can be left out." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "That's the woman ___ organised the beach clean-up.", "answers": ["who", "that"], "explanation": "A person that is the subject → who or that." },
+        { "type": "gap", "prompt": "The town ___ I grew up has a beautiful lake.", "answers": ["where", "in which"], "explanation": "A place → where (= in which)." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The man who he lives next door works at the zoo.", "answers": ["The man who lives next door works at the zoo.", "The man that lives next door works at the zoo."], "explanation": "Don't repeat the subject." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Everything what she said was true.", "answers": ["Everything that she said was true."], "explanation": "After everything, use that." },
+        { "type": "transform", "prompt": "Join the two sentences using the word given.", "sentence": "I know a café. We can have lunch there.", "keyword": "where", "answers": ["I know a café where we can have lunch."], "explanation": "A place + something happens there → where." }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "environment-word-stress",
+      "title": "Word stress in environment words",
+      "category": "word_stress",
+      "explanation": "In English, one syllable in every long word is stronger: louder, longer and higher. If you stress the wrong syllable, people can find it hard to understand you. Three useful rules: (1) Words ending in -tion or -sion are stressed on the syllable just before the ending: deforeSTAtion, eMISsions. (2) Words that start with re-, de-, en- or e- usually have a weak first syllable; the stress is on the next syllable: reCYcle, enDANgered, reNEWable. (3) In compound nouns written as one word, the first part is stronger: WILDlife, GRASSland, ECOsystem.",
+      "explanationMn": "Англи хэлний урт үг бүрт нэг үет бусдаасаа хүчтэй — чанга, урт, өндөр өнгөтэй дуудагдана. Буруу үетэд өргөлт тавибал ойлгоход хэцүү болдог. Гурван хэрэгтэй дүрэм: (1) -tion, -sion төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: deforeSTAtion, eMISsions. (2) re-, de-, en-, e- угтвартай үгийн эхний үет сул, өргөлт дараагийн үетэд: reCYcle, enDANgered, reNEWable. (3) Нэг үг болон бичигддэг нийлмэл нэр үгэнд эхний хэсэг хүчтэй: WILDlife, GRASSland, ECOsystem.",
+      "items": [
+        { "display": "enVIronment /ɪnˈvaɪrənmənt/", "say": "environment", "tip": "Stress the second syllable: en-VI-ron-ment. The first syllable is weak /ɪn/." },
+        { "display": "enviRONmental /ɪnˌvaɪrənˈmentl/", "say": "environmental", "tip": "Adding -al moves the main stress to MEN: en-vi-ron-MEN-tal." },
+        { "display": "deforeSTAtion /diːˌfɒrɪˈsteɪʃn/", "say": "deforestation", "tip": "-tion words: stress the syllable before the ending, STA." },
+        { "display": "eMISsions /ɪˈmɪʃnz/", "say": "emissions", "tip": "-sion: stress the syllable before the ending, MIS. Start with a weak /ɪ/." },
+        { "display": "reNEWable /rɪˈnjuːəbl/", "say": "renewable", "tip": "Weak re- /rɪ/, strong NEW. Don't stress the first syllable." },
+        { "display": "enDANgered /ɪnˈdeɪndʒəd/", "say": "endangered", "tip": "Stress DAN. The ending -ed is /əd/ here." },
+        { "display": "reCYcle /ˌriːˈsaɪkl/", "say": "recycle", "tip": "The strongest syllable is CY. The first syllable is long but lighter." },
+        { "display": "WILDlife /ˈwaɪldlaɪf/ · ECOsystem /ˈiːkəʊsɪstəm/", "say": "wildlife ecosystem", "tip": "Compound words: the first part is stronger." }
+      ],
+      "shadowing": [
+        { "text": "Deforestation is destroying the habitat of many endangered species.", "stress": "DeforeSTAtion is deSTROYing the HABitat of MAny enDANgered SPEcies.", "tip": "Four stressed syllables in the second half of the sentence. Keep 'the' and 'of' very short.", "difficult": ["deforestation", "habitat", "endangered"] },
+        { "text": "We need renewable energy instead of fossil fuels.", "stress": "We NEED reNEWable ENergy inSTEAD of FOSsil FUELS.", "tip": "Slow down on reNEWable. The words 'we', 'of' are quick and weak.", "difficult": ["renewable", "instead", "fossil"] },
+        { "text": "If I were the mayor, I'd recycle more and reduce emissions.", "stress": "If I were the MAYor, I'd reCYcle MORE and reDUCE eMISsions.", "tip": "Say I'd as one short sound /aɪd/. Stress CY, DUCE and MIS.", "difficult": ["recycle", "reduce", "emissions"] }
+      ],
+      "spokenForms": [
+        { "written": "I would", "spoken": "/aɪd/ (I'd)", "note": "In speech, I'd is one short syllable. Write it as I'd in informal writing, but I would in formal writing." },
+        { "written": "What would you do?", "spoken": "/ˈwɒt wʊdʒə ˈduː/ ('what wouldja do')", "note": "Would + you join together into /wʊdʒə/ in fast speech." },
+        { "written": "wouldn't", "spoken": "/ˈwʊdnt/", "note": "Two syllables: WOULD-nt. The l is silent." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1-11-l1",
+      "title": "An office without walls",
+      "focus": "vocabulary",
+      "difficulty": 3,
+      "minutes": 25,
+      "objectives": [
+        "Use 12 words and collocations for nature, wildlife and landscapes",
+        "Understand the main idea and details of a magazine article about a nature reserve ranger",
+        "Describe a beautiful natural place using precise vocabulary"
+      ],
+      "warmup": {
+        "intro": "Think about the most beautiful natural place you have ever seen. What was special about it?",
+        "questions": [
+          { "type": "mcq", "prompt": "A ranger is a person who…", "options": ["sells tickets at a train station", "looks after a park or nature reserve", "teaches children to swim", "repairs mountain roads"], "answer": 1, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'An Office without Walls'. What kind of job do you think it describes?", "options": ["A job in a big city bank", "A job in a school canteen", "A job that is mostly outdoors", "A job in a factory"], "answer": 2, "explanation": "An office without walls suggests someone who works outside.", "skill": "reading", "tag": "prediction" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wildlife", "pos": "noun (uncountable)", "ipa": "/ˈwaɪldlaɪf/",
+          "definition": "animals and plants that live in nature, not kept by people",
+          "mn": "зэрлэг ан амьтан, байгалийн амьтан ургамал",
+          "examples": ["The nature reserve is famous for its wildlife, especially birds.", "Wildlife is easier to see early in the morning."],
+          "collocations": ["protect wildlife", "wildlife photography", "a wildlife park", "local wildlife"],
+          "synonyms": ["wild animals"], "antonyms": [],
+          "mistake": "'Wildlife' is uncountable: say 'The wildlife here is amazing', not 'a wildlife' or 'wildlifes'. For one animal, say 'a wild animal'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "habitat", "pos": "noun", "ipa": "/ˈhæbɪtæt/",
+          "definition": "the natural place where a plant or an animal lives",
+          "mn": "(амьтан, ургамлын) амьдрах орчин",
+          "examples": ["Cutting down forests destroys the habitat of many animals.", "Wetlands are an important habitat for birds."],
+          "collocations": ["a natural habitat", "destroy a habitat", "loss of habitat", "protect the habitat"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'habitat' with 'habit'. A habit (зуршил) is something you do; a habitat is where an animal lives.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "species", "pos": "noun", "ipa": "/ˈspiːʃiːz/",
+          "definition": "a group of animals or plants of the same kind",
+          "mn": "зүйл (амьтан, ургамлын)",
+          "examples": ["More than three hundred species of birds live in the park.", "Scientists discover new species every year."],
+          "collocations": ["an endangered species", "a rare species", "a species of fish", "protect a species"],
+          "synonyms": ["kind", "type"], "antonyms": [],
+          "mistake": "The singular and the plural are the same: 'one species, two species'. There is no word 'specie'.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "endangered", "pos": "adjective", "ipa": "/ɪnˈdeɪndʒəd/",
+          "definition": "in danger of disappearing for ever",
+          "mn": "устах аюулд ороод буй, устаж болзошгүй",
+          "examples": ["Several endangered species live in the reserve.", "It is illegal to hunt endangered animals in most countries."],
+          "collocations": ["an endangered species", "an endangered animal", "critically endangered", "highly endangered"],
+          "synonyms": ["at risk"], "antonyms": [],
+          "mistake": "Say 'an endangered species' or 'a species in danger'. Not 'a danger species' or 'a dangerous species' — dangerous means it can hurt you.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "extinct", "pos": "adjective", "ipa": "/ɪkˈstɪŋkt/",
+          "definition": "no longer existing anywhere in the world",
+          "mn": "мөхсөн, устаж үгүй болсон (зүйл)",
+          "examples": ["Dinosaurs became extinct millions of years ago.", "Many scientists fear that thousands of species will become extinct this century."],
+          "collocations": ["become extinct", "go extinct", "an extinct animal", "an extinct volcano"],
+          "synonyms": [], "antonyms": ["alive", "living"],
+          "mistake": "'Extinct' is for a whole species, not one animal. Say 'The tiger is endangered' or 'The dodo is extinct', but not 'My dog is extinct'.",
+          "note": "A volcano that will never erupt again is also 'extinct'.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "landscape", "pos": "noun", "ipa": "/ˈlændskeɪp/",
+          "definition": "everything you can see when you look across an area of land, such as hills, fields and rivers",
+          "mn": "байгалийн дүр төрх, нутгийн байдал, ландшафт",
+          "examples": ["The landscape changes from desert to green hills in less than an hour.", "Wind farms have changed the landscape of the valley."],
+          "collocations": ["a beautiful landscape", "a rural landscape", "a changing landscape", "the landscape of a region"],
+          "synonyms": ["scenery", "countryside"], "antonyms": [],
+          "note": "'Scenery' is uncountable and means the pretty views you enjoy; 'a landscape' is a countable noun and describes the land itself.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "valley", "pos": "noun", "ipa": "/ˈvæli/",
+          "definition": "a low area of land between hills or mountains, often with a river",
+          "mn": "хөндий, гуу",
+          "examples": ["We camped in a quiet valley beside a river.", "The village lies in a narrow valley between two mountains."],
+          "collocations": ["a deep valley", "a river valley", "a narrow valley", "up / down the valley"],
+          "synonyms": [], "antonyms": ["hill", "peak"],
+          "mistake": "Pronounce the first sound /v/ with your top teeth touching your lower lip: 'valley', not 'walley'.",
+          "level": "B1", "difficulty": 2
+        },
+        {
+          "word": "grassland", "pos": "noun", "ipa": "/ˈɡrɑːslænd/",
+          "definition": "a large open area of land covered with grass",
+          "mn": "тал нутаг, бэлчээр, өргөн уудам хээр",
+          "examples": ["Horses run free on the open grassland.", "Much of Mongolia is covered by grassland, with very few trees."],
+          "collocations": ["open grassland", "vast grassland", "grassland animals", "a grassland ecosystem"],
+          "synonyms": ["steppe", "prairie"], "antonyms": ["forest", "desert"],
+          "note": "'Steppe' is the usual word for the huge grasslands of Central Asia. 'Grassland' is a more general word.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "wilderness", "pos": "noun", "ipa": "/ˈwɪldənəs/",
+          "definition": "a large area of natural land where nobody lives and nobody grows crops",
+          "mn": "хүн оромгүй зэрлэг байгаль, эзгүй нутаг",
+          "examples": ["He spent a month alone in the wilderness.", "Some people love the peace and silence of the wilderness."],
+          "collocations": ["in the wilderness", "a remote wilderness", "a wilderness area", "the Arctic wilderness"],
+          "synonyms": ["wilds"], "antonyms": ["city"],
+          "mistake": "To say 'зэрлэг байгаль' use 'wilderness' or 'the wild', not 'wild nature'. Don't confuse it with 'desert', which is a very dry area.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "ecosystem", "pos": "noun", "ipa": "/ˈiːkəʊsɪstəm/",
+          "definition": "all the living things in an area and the way they depend on each other and on their surroundings",
+          "mn": "экосистем, байгалийн тогтолцоо",
+          "examples": ["If wolves disappear, the whole ecosystem can change.", "A pond is a small ecosystem with its own plants and animals."],
+          "collocations": ["a fragile ecosystem", "protect the ecosystem", "damage an ecosystem", "a marine ecosystem"],
+          "synonyms": [], "antonyms": [],
+          "note": "Stress the first syllable: ECO-system. The word is used in news and school science, and also in business ('the start-up ecosystem').",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "nature reserve", "pos": "noun", "ipa": "/ˈneɪtʃə rɪˌzɜːv/",
+          "definition": "an area of land where animals and plants are protected",
+          "mn": "байгалийн нөөц газар, дархан цаазат газар",
+          "examples": ["The nature reserve is open to visitors from May to September.", "Rangers look after the nature reserve and count the animals every year."],
+          "collocations": ["visit a nature reserve", "a national nature reserve", "a nature reserve ranger", "a bird reserve"],
+          "synonyms": ["protected area"], "antonyms": [],
+          "mistake": "Say 'nature reserve', not 'natural reserve'.",
+          "note": "A 'national park' is usually a larger area that is protected by the government and open to many visitors.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "breathtaking", "pos": "adjective", "ipa": "/ˈbreθteɪkɪŋ/",
+          "definition": "so beautiful or surprising that you stop breathing for a moment",
+          "mn": "амьсгал даран гайхмаар, сэтгэл догдлуулам үзэсгэлэнтэй",
+          "examples": ["The view from the top of the mountain was breathtaking.", "We watched a breathtaking sunrise over the lake."],
+          "collocations": ["breathtaking views", "a breathtaking landscape", "absolutely breathtaking", "simply breathtaking"],
+          "synonyms": ["stunning", "spectacular"], "antonyms": ["dull"],
+          "note": "It is a strong adjective, so say 'absolutely breathtaking' or 'really breathtaking', not 'very breathtaking'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-office-without-walls",
+        "title": "An Office without Walls",
+        "genre": "article",
+        "text": [
+          "Narantuya has one of the most unusual offices in the country. It has no walls, no roof and no computer. Her office is a nature reserve in the east of Mongolia, and her job is to look after everything that lives there.",
+          "Every morning, Narantuya drives up into the valley and looks for tracks in the dust or the snow. 'It's a breathtaking place, especially at sunrise, when the whole landscape turns gold,' she says. The reserve is mostly open grassland, and it is home to gazelles, eagles, wolves and a small herd of takhi, the wild horses that were once extinct in the wild and were brought back to Mongolia from zoos.",
+          "Her work is varied. She counts the animals, checks that nobody is hunting illegally and talks to the herders who live nearby. On Fridays she teaches local children how to recognise different species of birds. 'If children love nature, they will protect it when they grow up,' she says.",
+          "But the job is getting harder. In the last ten years, several dry summers have damaged the grassland, and some animals now find it difficult to get enough food. Narantuya's biggest worry is the loss of habitat. 'Everything in nature is connected,' she explains. 'If wolves disappear, there are too many gazelles. If there are too many gazelles, the grass disappears. A healthy ecosystem needs all of its species.'",
+          "Visitors are welcome to stay in the reserve for a few days. Narantuya says that people who spend a night in the wilderness often see the world differently when they go home. And what about her? 'If I worked in an office, I'd be very unhappy,' she laughs. 'I'd miss the horses, the wind and the silence.'"
+        ],
+        "glossary": [
+          { "term": "tracks", "meaning": "the marks that an animal's feet leave on the ground", "mn": "(амьтны) мөр" },
+          { "term": "herder", "meaning": "a person who looks after a group of animals such as sheep, horses or cattle", "mn": "малчин" },
+          { "term": "herd", "meaning": "a group of animals of the same kind that live and move together", "mn": "сүрэг, адуун сүрэг" },
+          { "term": "gazelle", "meaning": "a small, fast animal like a deer that lives on grassland", "mn": "цагаан зээр, зээр" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["How to travel safely in the wilderness", "A ranger's work protecting a nature reserve and its wildlife", "The history of wild horses in Mongolia", "A school that teaches children to hunt"], "answer": 1, "explanation": "The article describes Narantuya's daily work and her worries about the reserve." },
+          { "type": "tfng", "tag": "detail", "prompt": "Narantuya spends most of her working day at a computer.", "answer": "false", "explanation": "Paragraph 1: her office has 'no computer'; she works outdoors." },
+          { "type": "tfng", "tag": "detail", "prompt": "Takhi live in the nature reserve.", "answer": "true", "explanation": "Paragraph 2: the reserve is home to 'a small herd of takhi'." },
+          { "type": "tfng", "tag": "detail", "prompt": "More than a thousand people visit the reserve every year.", "answer": "not_given", "explanation": "The article says visitors are welcome, but it gives no number." },
+          { "type": "short", "tag": "detail", "prompt": "What does Narantuya look for in the dust or the snow every morning?", "answers": ["tracks", "animal tracks"], "explanation": "Paragraph 2: 'looks for tracks in the dust or the snow'." },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'ecosystem' means…", "options": ["all the living things in an area and how they depend on each other", "a place where animals are kept in cages", "a kind of weather", "a job in a nature reserve"], "answer": 0 },
+          { "type": "mcq", "tag": "inference", "prompt": "Why does Narantuya think it would be a problem if the wolves disappeared?", "options": ["Visitors would not come to the reserve.", "The grass would not be eaten by horses.", "The children would have nothing to study.", "There would be too many gazelles, and they would eat the grass."], "answer": 3, "explanation": "Paragraph 4: 'If wolves disappear, there are too many gazelles. If there are too many gazelles, the grass disappears.'" },
+          { "type": "mcq", "tag": "attitude", "prompt": "How does Narantuya feel about her job?", "options": ["She is tired of it and wants to leave.", "She loves it and could not imagine working in an office.", "She thinks it is too dangerous.", "She is angry with the visitors."], "answer": 1, "explanation": "'If I worked in an office, I'd be very unhappy.'" }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Cutting down forests destroys the ___ of many animals.", "answers": ["habitat", "habitats"], "options": ["landscape", "ecosystem", "habit", "habitat"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "An animal that is 'endangered'…", "options": ["is in danger of disappearing for ever", "is dangerous to people", "lives in a zoo", "has already disappeared for ever"], "answer": 0 },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["valley", "low land between mountains or hills"], ["grassland", "a large open area covered with grass"], ["wilderness", "natural land where nobody lives"], ["species", "a group of animals of the same kind"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The view from the top was absolutely ___. We stood there in silence.", "answers": ["breathtaking"] },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "Dinosaurs became ___ millions of years ago.", "options": ["extinct", "endangered", "wild", "protected"], "answer": 0, "explanation": "We say a species 'became extinct' when it disappeared completely." },
+        { "type": "mcq", "skill": "reading", "prompt": "According to the article, what has damaged the grassland?", "options": ["Too many visitors", "Several dry summers", "Illegal hunting", "Wild horses"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-11-l2",
+      "title": "If I could choose the weather",
+      "focus": "grammar",
+      "difficulty": 4,
+      "minutes": 25,
+      "objectives": [
+        "Describe the weather with 9 precise words, from a light drizzle to a thunderstorm",
+        "Use the second conditional to talk about imaginary and unlikely situations",
+        "Give advice with If I were you, I'd… and ask What would you do if…?",
+        "Describe the place in nature where you would live if you could choose"
+      ],
+      "warmup": {
+        "intro": "Quick check. What would you do if you could live anywhere in the world? Say it in your head first, then try the questions.",
+        "questions": [
+          { "type": "mcq", "prompt": "If I ___ a bird, I would fly over the mountains every day.", "options": ["am", "was being", "were", "would be"], "answer": 2, "skill": "grammar", "explanation": "An imaginary situation → if + past simple (were)." },
+          { "type": "mcq", "prompt": "What do you call very light rain with tiny drops?", "options": ["a drizzle", "a gale", "a flood", "a drought"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "forecast", "pos": "noun / verb", "ipa": "/ˈfɔːkɑːst/",
+          "definition": "a statement about what will happen, especially about the weather",
+          "mn": "цаг агаарын мэдээ, урьдчилсан таамаг",
+          "examples": ["The forecast says it will snow tomorrow.", "Check the weather forecast before you go hiking."],
+          "collocations": ["the weather forecast", "check the forecast", "the forecast for tomorrow", "a sales forecast"],
+          "synonyms": ["prediction"], "antonyms": [],
+          "mistake": "Say 'the forecast for tomorrow', not 'the forecast of tomorrow'. The verb is irregular: forecast – forecast – forecast.",
+          "level": "B1", "difficulty": 2
+        },
+        {
+          "word": "drizzle", "pos": "noun / verb", "ipa": "/ˈdrɪzl/",
+          "definition": "light rain with very small drops",
+          "mn": "сэмрэг бороо, шиврээ бороо",
+          "examples": ["It wasn't a storm, just a light drizzle.", "It was drizzling when we left home, so we took our coats."],
+          "collocations": ["light drizzle", "a fine drizzle", "it's drizzling", "drizzle and fog"],
+          "synonyms": ["light rain"], "antonyms": ["downpour"],
+          "note": "Very common in British weather talk. A heavy shower is a 'downpour'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overcast", "pos": "adjective", "ipa": "/ˌəʊvəˈkɑːst/",
+          "definition": "covered with grey clouds, so that you cannot see the sun",
+          "mn": "үүлэрхэг, үүлэнд бүрхэгдсэн",
+          "examples": ["It was overcast all morning, but the sun came out after lunch.", "Tomorrow will be overcast with a few showers."],
+          "collocations": ["an overcast sky", "an overcast day", "overcast and cool", "become overcast"],
+          "synonyms": ["cloudy", "grey"], "antonyms": ["clear", "sunny"],
+          "mistake": "'Cloudy' can mean a few clouds. 'Overcast' means the whole sky is covered, with no blue sky at all.",
+          "note": "More formal than 'cloudy'. You often hear it in weather forecasts.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "humid", "pos": "adjective", "ipa": "/ˈhjuːmɪd/",
+          "definition": "warm and wet, with a lot of water in the air",
+          "mn": "чийглэг, чийгтэй (агаар)",
+          "examples": ["The weather in the jungle is hot and humid all year.", "I can't sleep when it's so humid."],
+          "collocations": ["hot and humid", "humid weather", "a humid climate", "the humidity"],
+          "synonyms": ["muggy (informal)"], "antonyms": ["dry"],
+          "mistake": "'Humid' describes air and weather. For a towel or clothes that have water on them, say 'damp' or 'wet'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "mild", "pos": "adjective", "ipa": "/maɪld/",
+          "definition": "not too hot and not too cold; pleasant (for weather)",
+          "mn": "зөөлөн, дулаахан (цаг агаар)",
+          "examples": ["We had a mild winter, so it hardly snowed.", "The climate in the south of England is mild."],
+          "collocations": ["mild weather", "a mild winter", "a mild climate", "mild for the time of year"],
+          "synonyms": ["warm"], "antonyms": ["harsh", "severe"],
+          "mistake": "Don't say 'soft weather' (зөөлөн). The natural word is 'mild weather'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "heatwave", "pos": "noun", "ipa": "/ˈhiːtweɪv/",
+          "definition": "a period of very hot weather, usually lasting several days",
+          "mn": "ган халуун, халууны давалгаа",
+          "examples": ["During the heatwave, many people slept with the windows open.", "The country is suffering from a heatwave, with temperatures above forty degrees."],
+          "collocations": ["a heatwave hits", "during a heatwave", "a record-breaking heatwave", "survive a heatwave"],
+          "synonyms": ["hot spell"], "antonyms": ["cold snap"],
+          "note": "You will also see it written as two words, 'heat wave'. A short period of very cold weather is a 'cold snap'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "drought", "pos": "noun", "ipa": "/draʊt/",
+          "definition": "a long period with little or no rain, when there is not enough water",
+          "mn": "ган, ган гачиг",
+          "examples": ["The drought lasted three years and killed thousands of animals.", "Farmers are worried because there has been a severe drought."],
+          "collocations": ["a severe drought", "suffer from drought", "in a drought", "drought and floods"],
+          "synonyms": [], "antonyms": ["flood"],
+          "mistake": "Pronounce it /draʊt/, like 'out' with a /dr/ in front. The 'gh' is silent.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "flood", "pos": "noun / verb", "ipa": "/flʌd/",
+          "definition": "a large amount of water that covers land that is usually dry",
+          "mn": "үер, үерлэх",
+          "examples": ["Heavy rain caused floods in the south of the country.", "The river flooded after three days of rain."],
+          "collocations": ["a flood warning", "heavy flooding", "a flash flood", "the river floods"],
+          "synonyms": [], "antonyms": ["drought"],
+          "mistake": "Pronounce it /flʌd/, like 'blood', not /fluːd/.",
+          "note": "A 'flash flood' comes very suddenly after heavy rain.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "thunderstorm", "pos": "noun", "ipa": "/ˈθʌndəstɔːm/",
+          "definition": "a storm with thunder, lightning and usually heavy rain",
+          "mn": "аянга цахилгаантай аадар бороо",
+          "examples": ["We got caught in a thunderstorm on the way home.", "There will be thunderstorms in the afternoon, so stay indoors."],
+          "collocations": ["a violent thunderstorm", "thunder and lightning", "a summer thunderstorm", "caught in a thunderstorm"],
+          "synonyms": ["storm"], "antonyms": [],
+          "mistake": "The first sound is /θ/: put your tongue between your teeth. Don't say 'sunderstorm' or 'tunderstorm'.",
+          "level": "B1+", "difficulty": 3
+        }
+      ],
+      "grammar": "second-conditional",
+      "speaking": {
+        "id": "s-place-to-live",
+        "type": "describe",
+        "prompt": "Imagine you could live anywhere in the world, in the middle of nature. Describe the place and the weather there, and say what you would do every day.",
+        "promptMn": "Дэлхийн хаана ч, байгалийн дунд амьдарч болно гэж төсөөл. Тэр газар болон цаг агаарыг дүрсэлж, өдөр бүр юу хийхээ хэл.",
+        "points": ["Where the place is and what the landscape looks like", "What the weather and the seasons are like", "What you would do there every day", "One problem you might have, and one thing you would miss"],
+        "phrases": ["If I could live anywhere, I'd choose…", "It would be…", "I would wake up and…", "The only problem would be…", "If I lived there, I'd miss…"],
+        "targetWords": ["mild", "humid", "overcast", "drizzle", "forecast"],
+        "prepSeconds": 45,
+        "speakSeconds": 90,
+        "sample": "If I could live anywhere in the world, I'd choose a small house in a quiet valley beside a lake. The landscape would be green all year, with mountains in the distance. The weather would be mild: not too hot in summer and not too cold in winter. It might be overcast, with a little drizzle, on some days, but I wouldn't mind. I'd wake up early, make tea and walk by the lake with my dog. In the afternoon, I'd read or write, and in the evening I'd cook on a fire. The only problem would be the internet, because I probably wouldn't have a good connection. And if I lived there, I'd definitely miss my family, so I'd invite them to visit every summer."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "If it ___ so cold in winter, more tourists would visit the valley.", "options": ["doesn't get", "won't get", "wouldn't get", "didn't get"], "answer": 3, "explanation": "An imaginary situation → if + past simple (didn't get)." },
+        { "type": "gap", "skill": "grammar", "prompt": "What ___ you do if the forecast said there was a storm tomorrow?", "answers": ["would"], "options": ["will", "would", "do"], "explanation": "Imaginary or unlikely situation → would." },
+        { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given.", "sentence": "I don't have a car, so I can't visit the national park.", "keyword": "had", "answers": ["If I had a car, I could visit the national park.", "If I had a car, I'd visit the national park.", "If I had a car, I would visit the national park.", "If I had a car, I'd be able to visit the national park.", "If I had a car, I would be able to visit the national park."], "explanation": "Not true now → if + past simple, could / would + base verb." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A long period of very little rain, when there is not enough water, is a ___.", "options": ["flood", "drought", "drizzle", "thunderstorm"], "answer": 1 },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If the weather is 'mild', it is…", "options": ["not too hot and not too cold", "very hot and dry", "cold and snowy", "wet and windy"], "answer": 0 },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "It wasn't a storm, just a light ___.", "options": ["thunderstorm", "heatwave", "drizzle", "flood"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b1-11-l3",
+      "title": "Rubbish in the river",
+      "focus": "listening",
+      "difficulty": 4,
+      "minutes": 25,
+      "objectives": [
+        "Understand a conversation about rubbish, plastic and climate change",
+        "Use 9 words for environmental problems, such as emissions, deforestation and landfill",
+        "Put the stress on the right syllable in environment words",
+        "Give a short talk about what ordinary people can do to protect the environment"
+      ],
+      "warmup": {
+        "intro": "What is the biggest environmental problem where you live? Is it rubbish, air quality, water or something else?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which of these is a 'renewable' source of energy?", "options": ["coal", "oil", "wind", "gas"], "answer": 2, "skill": "vocabulary", "explanation": "Wind never runs out, so it is renewable. Coal, oil and gas are fossil fuels." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "climate change", "pos": "noun", "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+          "definition": "the long-term change in the world's weather, caused mainly by human activity",
+          "mn": "уур амьсгалын өөрчлөлт",
+          "examples": ["Climate change is making summers hotter and winters shorter in many places.", "Many young people are worried about climate change."],
+          "collocations": ["fight climate change", "tackle climate change", "the effects of climate change", "a climate change conference"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Climate' is not the same as 'weather'. Weather is what it is like today; climate is the usual weather in a place over many years.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "global warming", "pos": "noun", "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+          "definition": "the slow rise in the temperature of the Earth",
+          "mn": "дэлхийн дулаарал",
+          "examples": ["Melting ice is one sign of global warming.", "Scientists say global warming is caused by burning coal, oil and gas."],
+          "collocations": ["cause global warming", "slow down global warming", "fight global warming", "the effects of global warming"],
+          "synonyms": [], "antonyms": [],
+          "note": "In the news, 'climate change' is now used more often than 'global warming'. Global warming talks only about the rise in temperature.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "emissions", "pos": "noun (plural)", "ipa": "/ɪˈmɪʃnz/",
+          "definition": "gases, especially carbon dioxide, that go into the air from cars, factories and power stations",
+          "mn": "(хийн) ялгарал, агаарт хаягдах хий",
+          "examples": ["Factories must reduce their emissions to meet the new rules.", "Many cities want to cut traffic emissions."],
+          "collocations": ["carbon emissions", "cut emissions", "reduce emissions", "exhaust emissions"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We usually use the plural: 'carbon emissions'. 'Emissions' are gases, so don't use the word for rubbish or noise.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "fossil fuels", "pos": "noun (plural)", "ipa": "/ˈfɒsl ˌfjuːəlz/",
+          "definition": "coal, oil and gas, which formed from dead plants and animals over millions of years",
+          "mn": "чулуужсан түлш (нүүрс, газрын тос, байгалийн хий)",
+          "examples": ["Burning fossil fuels puts carbon dioxide into the air.", "Many countries want to stop using fossil fuels by the middle of the century."],
+          "collocations": ["burn fossil fuels", "depend on fossil fuels", "replace fossil fuels", "a fossil fuel power station"],
+          "synonyms": [], "antonyms": ["renewable energy"],
+          "mistake": "Don't say 'fossil' alone for these. The full term is 'fossil fuels', and it is normally plural.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "deforestation", "pos": "noun (uncountable)", "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+          "definition": "cutting down or burning large areas of forest",
+          "mn": "ойн хомсдол, ой модыг их хэмжээгээр устгах явдал",
+          "examples": ["Deforestation destroys the habitat of thousands of species.", "Farming is one of the main causes of deforestation in the Amazon."],
+          "collocations": ["stop deforestation", "cause deforestation", "rapid deforestation", "deforestation and climate change"],
+          "synonyms": [], "antonyms": ["reforestation"],
+          "mistake": "It is uncountable: 'Deforestation is a problem', not 'a deforestation' or 'deforestations'. Stress the syllable STA.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "renewable", "pos": "adjective", "ipa": "/rɪˈnjuːəbl/",
+          "definition": "(of energy) coming from a source that does not run out, such as the sun, wind or water",
+          "mn": "сэргээгдэх (эрчим хүч)",
+          "examples": ["Wind and solar power are renewable sources of energy.", "The company plans to use only renewable energy by 2030."],
+          "collocations": ["renewable energy", "renewable sources", "a renewable resource", "non-renewable"],
+          "synonyms": [], "antonyms": ["non-renewable"],
+          "mistake": "Say 'renewable energy'. Don't mix it up with 'recyclable' — a bottle is recyclable, but wind is renewable.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "recycle", "pos": "verb", "ipa": "/ˌriːˈsaɪkl/",
+          "definition": "to treat used things such as paper, glass or plastic so that they can be used again",
+          "mn": "дахин боловсруулах",
+          "examples": ["We recycle all our glass and paper.", "Plastic bottles can be recycled and made into new clothes."],
+          "collocations": ["recycle paper / plastic / glass", "a recycling bin", "recycled paper", "recycle as much as possible"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "'Recycle' is not the same as 'reuse'. When you reuse a jar, you use it again as it is; when you recycle it, a factory changes it into something new.",
+          "level": "B1", "difficulty": 2
+        },
+        {
+          "word": "landfill", "pos": "noun", "ipa": "/ˈlændfɪl/",
+          "definition": "a place where rubbish is buried in the ground",
+          "mn": "хогийн цэг, хог булах газар",
+          "examples": ["Most of our household rubbish ends up in landfill.", "The old landfill outside the city is almost full."],
+          "collocations": ["end up in landfill", "a landfill site", "send waste to landfill", "reduce landfill"],
+          "synonyms": ["rubbish dump"], "antonyms": [],
+          "note": "In general statements, it is uncountable ('in landfill'). With 'a' or 'the', it means one particular site: 'the landfill near the airport'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "single-use", "pos": "adjective", "ipa": "/ˌsɪŋɡl ˈjuːs/",
+          "definition": "made to be used only once and then thrown away",
+          "mn": "нэг удаагийн (хэрэглээний)",
+          "examples": ["Many shops have stopped selling single-use plastic bags.", "Single-use cups create a huge amount of waste."],
+          "collocations": ["single-use plastic", "single-use bags", "single-use items", "ban single-use plastic"],
+          "synonyms": ["disposable"], "antonyms": ["reusable"],
+          "note": "'Single-use' is the word you see in laws and news. 'Disposable' means almost the same and is common in everyday speech.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-rubbish-river",
+        "title": "What would you do if you were the mayor?",
+        "kind": "conversation",
+        "context": "Chloe meets her friend Bayar on Monday morning. He has just spent the weekend with volunteers who were cleaning a river.",
+        "speakers": [
+          { "name": "Chloe", "voice": "female", "accent": "en-GB" },
+          { "name": "Bayar", "voice": "male", "accent": "en-AU" }
+        ],
+        "lines": [
+          { "speaker": "Chloe", "text": "Hi Bayar! You look a bit tired. Did you have a busy weekend?" },
+          { "speaker": "Bayar", "text": "Yeah, I spent all of Saturday by the river with a group of volunteers. We were picking up rubbish." },
+          { "speaker": "Chloe", "text": "Oh, nice. Was there a lot?" },
+          { "speaker": "Bayar", "text": "Honestly, it was shocking. We filled about forty bags, and most of it was single-use plastic. Bottles, cups, bags, you know, things that people use for ten minutes and then throw away." },
+          { "speaker": "Chloe", "text": "That's depressing. Where does it all go in the end?" },
+          { "speaker": "Bayar", "text": "Well, if it doesn't end up in the river, it ends up in landfill. And plastic stays there for hundreds of years." },
+          { "speaker": "Chloe", "text": "I know. I try to recycle as much as I can, but I sometimes wonder if it really makes a difference." },
+          { "speaker": "Bayar", "text": "I think it does, but it's not enough. If I were the mayor, I'd ban single-use plastic in all the shops and cafés." },
+          { "speaker": "Chloe", "text": "Really? Wouldn't people complain?" },
+          { "speaker": "Bayar", "text": "Some would, I guess. But look at what happened with plastic bags. People got used to bringing their own bags quite quickly." },
+          { "speaker": "Chloe", "text": "That's true. What worries me more is climate change, though. The summers where I live are getting hotter every year, and last summer we had a terrible drought." },
+          { "speaker": "Bayar", "text": "Yeah, it's a global problem. If governments stopped burning fossil fuels, we'd see a big difference. But that means using more renewable energy, and that takes time and money." },
+          { "speaker": "Chloe", "text": "So what can ordinary people do?" },
+          { "speaker": "Bayar", "text": "Small things, I think. Use public transport, buy less stuff, eat less meat. And join groups like the one I was with. It's the people who actually turn up who make a difference." },
+          { "speaker": "Chloe", "text": "OK, you've convinced me. Next time, can I come with you?" },
+          { "speaker": "Bayar", "text": "Of course! We're meeting again in a month. Bring some gloves, and don't wear your best shoes!" }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the conversation mainly about?", "options": ["Bayar's weekend job in a café", "How to recycle old batteries", "Environmental problems and what people can do about them", "A holiday by the river"], "answer": 2 },
+          { "type": "mcq", "tag": "tone", "prompt": "How did Bayar feel about the amount of rubbish at the river?", "options": ["Shocked", "Bored", "Proud", "Not worried"], "answer": 0, "explanation": "He says: 'Honestly, it was shocking.'" }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "What was most of the rubbish?", "options": ["Glass bottles", "Single-use plastic", "Old clothes", "Metal cans"], "answer": 1 },
+          { "type": "tfng", "tag": "detail", "prompt": "Bayar thinks that recycling is a waste of time.", "answer": "false", "explanation": "Chloe wonders if it makes a difference. Bayar says: 'I think it does, but it's not enough.'" },
+          { "type": "gap", "tag": "detail", "prompt": "If Bayar were the mayor, he would ban single-use ___ in shops and cafés.", "answers": ["plastic"] },
+          { "type": "mcq", "tag": "detail", "prompt": "What worries Chloe more than rubbish?", "options": ["Traffic in her city", "Noise in her street", "The price of food", "Climate change"], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Chloe says that the summers where she lives are getting cooler.", "answer": "false", "explanation": "She says the summers 'are getting hotter every year'." },
+          { "type": "mcq", "tag": "detail", "prompt": "Who does Bayar say makes a difference?", "options": ["Politicians who make new laws", "Shop owners who sell less plastic", "People who actually turn up and help", "Scientists who study the river"], "answer": 2 },
+          { "type": "short", "tag": "detail", "prompt": "What does Bayar tell Chloe to bring next time?", "answers": ["gloves", "some gloves"], "explanation": "'Bring some gloves, and don't wear your best shoes!'" }
+        ],
+        "expressions": [
+          { "phrase": "end up in", "meaning": "to arrive somewhere in the end, often without planning it", "mn": "эцэст нь … (газар) хүрэх, … болж дуусах" },
+          { "phrase": "make a difference", "meaning": "to have a real effect, to change something for the better", "mn": "бодит өөрчлөлт авчрах, нөлөөтэй байх" },
+          { "phrase": "turn up", "meaning": "to arrive or appear, especially when you were not sure that someone would come", "mn": "ирэх, ирж оролцох" },
+          { "phrase": "You've convinced me.", "meaning": "You have changed my mind; I now agree with you.", "mn": "Чи намайг итгүүллээ." }
+        ]
+      },
+      "pronunciation": "environment-word-stress",
+      "speaking": {
+        "id": "s-what-we-can-do",
+        "type": "presentation",
+        "prompt": "Give a short talk: 'Three things ordinary people can do to protect the environment.' Explain each idea and say what would happen if many people did it.",
+        "promptMn": "Богино илтгэл тавь: 'Энгийн хүмүүс байгаль орчноо хамгаалахын тулд хийж чадах гурван зүйл.' Санаа тус бүрийг тайлбарлаж, олон хүн үүнийг хийвэл юу болохыг хэл.",
+        "points": ["Introduce your topic", "Give three clear ideas", "Say what would happen if many people did each thing (second conditional)", "Finish with a short message"],
+        "phrases": ["Today I'd like to talk about…", "First of all, …", "If everybody did this, …", "Another thing we can do is…", "To sum up, …"],
+        "targetWords": ["recycle", "single-use", "renewable", "emissions", "landfill"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Today I'd like to talk about three things that ordinary people can do to protect the environment. First of all, we can use less single-use plastic. If everybody carried their own bottle and bag, we would create much less rubbish, and less of it would end up in landfill. Another thing we can do is recycle paper, glass and metal. It takes a little time, but it saves energy and raw materials. Finally, we can use cars less. Cars produce a lot of emissions, so if more people walked, cycled or took the bus, the air in our cities would be cleaner. None of these things is difficult. And if millions of people did them, they would really make a difference. Thank you for listening."
+      },
+      "quiz": [
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match to make phrases about environmental problems.", "pairs": [["reduce", "emissions"], ["burn", "fossil fuels"], ["end up in", "landfill"], ["use", "renewable energy"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Burning coal, oil and gas, which are called ___, puts carbon dioxide into the air.", "answers": ["fossil fuels"], "options": ["renewable energy", "landfill", "fossil fuels", "single-use plastic"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which of these is a 'single-use' item?", "options": ["a plastic cup that you throw away after one drink", "a glass bottle that you wash and fill again", "a cloth shopping bag", "a metal spoon"], "answer": 0 },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Cutting down large areas of forest is called…", "options": ["recycling", "climate change", "global warming", "deforestation"], "answer": 3 },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Where is the main stress in 'renewable'?", "options": ["RE-new-a-ble", "re-NEW-a-ble", "re-new-A-ble", "re-new-a-BLE"], "answer": 1, "explanation": "Words with a weak re- prefix usually have the stress on the next syllable: re-NEW-a-ble." },
+        { "type": "tfng", "skill": "listening", "prompt": "Bayar and the volunteers filled about forty bags with rubbish.", "answer": "true" }
+      ]
+    },
+    {
+      "id": "b1-11-l4",
+      "title": "Write to the council",
+      "focus": "writing",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use who, which, that and where in relative clauses to give more information",
+        "Use 9 words and phrases for ways to protect the environment",
+        "Use natural phrases for giving advice, agreeing and writing formally",
+        "Write a formal email to the local council about an environmental problem (110–140 words)"
+      ],
+      "warmup": {
+        "intro": "Imagine that the park near your home is full of rubbish. Who could you write to? What would you say?",
+        "questions": [
+          { "type": "mcq", "prompt": "She's the woman ___ organised the beach clean-up.", "options": ["who", "where", "which", "what"], "answer": 0, "skill": "grammar", "explanation": "A person → who (or that)." },
+          { "type": "mcq", "prompt": "You are writing to the local council and you begin 'Dear Sir or Madam'. How should you end your email?", "options": ["See you!", "Yours faithfully,", "Cheers,", "Love,"], "answer": 1, "skill": "writing", "tag": "register", "explanation": "Dear Sir or Madam → Yours faithfully (formal)." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "reduce", "pos": "verb", "ipa": "/rɪˈdjuːs/",
+          "definition": "to make something smaller, lower or less",
+          "mn": "багасгах, бууруулах",
+          "examples": ["You can reduce your electricity bill by turning off the lights.", "The city wants to reduce traffic in the centre."],
+          "collocations": ["reduce waste", "reduce the risk", "reduce your carbon footprint", "reduce by half"],
+          "synonyms": ["cut", "decrease"], "antonyms": ["increase"],
+          "mistake": "Don't say 'reduce down'. Just say 'reduce'. Also, it needs an object: 'reduce waste'. If nothing is the object, use 'fall' or 'go down': 'Prices fell'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "carbon footprint", "pos": "noun", "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+          "definition": "the amount of carbon dioxide that a person, a product or an activity puts into the air",
+          "mn": "нүүрстөрөгчийн ул мөр",
+          "examples": ["Flying a lot gives you a big carbon footprint.", "Eating less meat is one way to cut your carbon footprint."],
+          "collocations": ["a large / small carbon footprint", "reduce your carbon footprint", "calculate your carbon footprint", "leave a carbon footprint"],
+          "synonyms": [], "antonyms": [],
+          "note": "'Carbon' is short for carbon dioxide here. The idea is that every activity leaves a 'footprint' on the planet.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "eco-friendly", "pos": "adjective", "ipa": "/ˌiːkəʊ ˈfrendli/",
+          "definition": "not harmful to the environment",
+          "mn": "байгальд ээлтэй",
+          "examples": ["We use eco-friendly cleaning products at home.", "This hotel is proud of its eco-friendly design."],
+          "collocations": ["eco-friendly products", "an eco-friendly choice", "eco-friendly packaging", "an eco-friendly car"],
+          "synonyms": ["environmentally friendly", "green"], "antonyms": [],
+          "mistake": "Don't say 'ecological products' for 'байгальд ээлтэй бүтээгдэхүүн'. 'Ecological' is about ecology (the study of nature); say 'eco-friendly products'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "sustainable", "pos": "adjective", "ipa": "/səˈsteɪnəbl/",
+          "definition": "able to continue for a long time without damaging the environment or using up resources",
+          "mn": "тогтвортой, байгальд хор нөлөөгүйгээр үргэлжлэх",
+          "examples": ["We need more sustainable ways to produce food.", "Sustainable tourism protects nature and helps local people."],
+          "collocations": ["sustainable energy", "sustainable development", "sustainable fashion", "a sustainable way of life"],
+          "synonyms": [], "antonyms": ["unsustainable"],
+          "mistake": "'Sustainable' is about the environment and the future. For a product that is strong and lasts a long time, use 'durable'.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "organic", "pos": "adjective", "ipa": "/ɔːˈɡænɪk/",
+          "definition": "(of food or farming) produced without artificial chemicals",
+          "mn": "органик, химийн бодисгүй (хүнс, газар тариалан)",
+          "examples": ["This shop sells organic fruit and vegetables.", "Organic farmers don't use artificial chemicals."],
+          "collocations": ["organic food", "organic farming", "organic vegetables", "organic cotton"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The stress is on the second syllable: or-GAN-ic, not OR-ga-nic.",
+          "note": "Organic food is often more expensive. In science, 'organic' also means 'from living things'.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "clean up", "pos": "phrasal verb", "ipa": "/ˌkliːn ˈʌp/",
+          "definition": "to remove rubbish or dirt from a place",
+          "mn": "цэвэрлэх, цэвэрлэгээ хийх",
+          "examples": ["Volunteers meet every month to clean up the riverbank.", "Who's going to clean up this mess?"],
+          "collocations": ["clean up a beach / park / river", "a clean-up", "clean up after yourself", "clean up the mess"],
+          "synonyms": ["tidy up"], "antonyms": ["pollute"],
+          "mistake": "With a pronoun, put it in the middle: 'clean it up', not 'clean up it'. The noun has a hyphen: 'a beach clean-up'.",
+          "level": "B1+", "difficulty": 3
+        },
+        {
+          "word": "throw away", "pos": "phrasal verb", "ipa": "/ˌθrəʊ əˈweɪ/",
+          "definition": "to put something in the bin because you don't want or need it",
+          "mn": "хаях, хогт хаях",
+          "examples": ["Don't throw away your old clothes: give them to charity.", "We throw away far too much food."],
+          "collocations": ["throw away food", "throw something away", "throw it away", "a throwaway society"],
+          "synonyms": ["get rid of", "dispose of"], "antonyms": ["keep", "reuse"],
+          "mistake": "With a pronoun, put it in the middle: 'throw it away', not 'throw away it'.",
+          "level": "B1", "difficulty": 2
+        },
+        {
+          "word": "plant", "pos": "verb", "ipa": "/plɑːnt/",
+          "definition": "to put a young tree, a flower or seeds in the ground so that they grow",
+          "mn": "(мод, цэцэг) тарих",
+          "examples": ["Our class planted fifty trees along the road.", "In spring, we plant tomatoes in the garden."],
+          "collocations": ["plant a tree", "plant seeds", "plant flowers", "a tree-planting day"],
+          "synonyms": [], "antonyms": ["cut down"],
+          "mistake": "Say 'plant a tree'. Don't say 'put a tree' or 'sow a tree'.",
+          "note": "'Plant' is also a noun: 'a house plant', 'a power plant'.",
+          "level": "B1", "difficulty": 2
+        },
+        {
+          "word": "reusable", "pos": "adjective", "ipa": "/ˌriːˈjuːzəbl/",
+          "definition": "that you can use many times",
+          "mn": "дахин ашиглаж болох",
+          "examples": ["I carry a reusable bottle instead of buying plastic ones.", "Reusable shopping bags are stronger than plastic ones."],
+          "collocations": ["a reusable bag", "a reusable cup", "a reusable bottle", "reusable packaging"],
+          "synonyms": [], "antonyms": ["single-use", "disposable"],
+          "mistake": "'Reusable' (you use it again as it is) is not the same as 'recyclable' (a factory can turn it into something new).",
+          "level": "B1+", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "If I were you, I'd…", "meaning": "a friendly way to give advice", "mn": "Хэрэв би чиний оронд байсан бол…", "register": "neutral", "whenToUse": "When you give friends, family or colleagues advice. It is softer than 'You should…'. In a formal letter, write 'I would suggest that…'.", "example": "If I were you, I'd bring a waterproof jacket. It's going to rain all weekend." },
+        { "phrase": "It's pouring (down).", "meaning": "It is raining very heavily.", "mn": "Аадар бороо орж байна.", "register": "spoken", "whenToUse": "In everyday speech and messages when you talk about heavy rain. In weather forecasts or reports, people say 'heavy rain'. The idiom 'It's raining cats and dogs' means the same but sounds old-fashioned.", "example": "I can't come to the park. It's pouring down!" },
+        { "phrase": "Every little helps.", "meaning": "Even small actions are useful.", "mn": "Жижиг ч гэсэн тус болдог.", "register": "informal", "whenToUse": "In conversation, to encourage someone or to defend small actions, such as using a reusable bag. Don't use it in formal writing.", "example": "I know one plastic bag won't save the planet, but every little helps." },
+        { "phrase": "I'm all for it.", "meaning": "I strongly support that idea.", "mn": "Би үүнийг бүрэн дэмжиж байна.", "register": "informal", "whenToUse": "In conversation, when you agree strongly with a plan or idea. You can also say 'I'm all for banning single-use plastic.'", "example": "A ban on plastic bags? I'm all for it." },
+        { "phrase": "I'm writing to complain about…", "meaning": "a formal way to begin a complaint", "mn": "…-ийн талаар гомдол гаргахаар бичиж байна.", "register": "formal", "whenToUse": "As the first sentence of a formal email or letter to a council, a company or a shop. Don't use it with friends. To be polite and less strong, write 'I am writing to draw your attention to…'.", "example": "I am writing to complain about the amount of rubbish in the park behind Green Street." },
+        { "phrase": "I would be grateful if you could…", "meaning": "a very polite way to ask someone to do something", "mn": "Таныг …-ж өгвөл би талархах болно.", "register": "formal", "whenToUse": "In formal emails and letters when you make a request. In speech with friends, say 'Could you…?'.", "example": "I would be grateful if you could send more bins to the area." }
+      ],
+      "grammar": "relative-clauses",
+      "writing": {
+        "id": "w-email-council",
+        "type": "email_formal",
+        "prompt": "There is an environmental problem in your neighbourhood (for example, a dirty river, a park full of rubbish, or too many cars). Write a formal email (110–140 words) to the local council. Describe the problem, say who it affects, and suggest two or three things that the council could do.",
+        "promptMn": "Таны хороололд байгаль орчны асуудал байна (жишээ нь: бохирдсон гол, хогоор дүүрсэн цэцэрлэгт хүрээлэн, хэт олон машин). Орон нутгийн захиргаанд албан ёсны имэйл бичээрэй (110–140 үг): асуудлыг дүрсэлж, хэнд нөлөөлж байгааг хэлж, захиргаа юу хийж болох хоёр, гурван зүйл санал болго.",
+        "register": "formal",
+        "minWords": 110,
+        "maxWords": 140,
+        "points": ["Say why you are writing (I am writing to complain about…)", "Describe the problem (a place where… / rubbish which…)", "Say who it affects (people who… / animals that…)", "Suggest two or three solutions (The council could… / If the council did…, …)", "End politely and formally"],
+        "phrases": ["I am writing to complain about…", "It is a place where…", "I would be grateful if you could…", "If the council put more bins here, …", "I look forward to hearing from you.", "Yours faithfully,"],
+        "targetWords": ["clean up", "throw away", "reduce", "plant", "reusable"],
+        "sample": "Dear Sir or Madam,\n\nI am writing to complain about the stream behind Green Street, which is full of rubbish.\n\nThe stream is a place where children play and where people who live nearby walk their dogs. Recently, however, it has become very dirty. There are plastic bottles and old bags everywhere, and I am worried about the birds that live along the water.\n\nI would like to suggest three things. First, the council could put more bins next to the stream. Second, it could help volunteers who want to clean up the area once a month. Finally, signs which explain that rubbish harms wildlife might make people more careful.\n\nIf the council did these things, the stream would be a much healthier and pleasanter place for everybody.\n\nI look forward to hearing from you.\n\nYours faithfully,\nOyun Batbayar"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "The ranger ___ we met at the reserve was very friendly.", "options": ["where", "which", "who", "what"], "answer": 2, "explanation": "A person → who (or that)." },
+        { "type": "gap", "skill": "grammar", "prompt": "This is the lake ___ we go swimming every summer.", "answers": ["where"], "options": ["who", "which", "where"], "explanation": "A place where something happens → where." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The people which live next door recycle everything.", "answers": ["The people who live next door recycle everything.", "The people that live next door recycle everything."], "explanation": "Use who or that for people, not which." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence is correct?", "options": ["Don't throw it away.", "Don't throw away it.", "Don't away throw it.", "Don't throw to away it."], "answer": 0, "explanation": "With a pronoun, the pronoun goes in the middle: throw it away." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Food that is grown without artificial chemicals is called ___ food.", "options": ["sustainable", "eco-friendly", "reusable", "organic"], "answer": 3 },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is the best opening for a formal complaint to the council?", "options": ["Hi, guess what? The park is awful!", "I am writing to complain about the rubbish in Green Park.", "Listen, you really must do something.", "Hello mate, I need to talk to you about the park."], "answer": 1 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-town-heat",
+      "title": "The Town That Learned to Beat the Heat",
+      "genre": "news",
+      "text": [
+        "Three summers ago, a heatwave hit a small town in the south of the country. For ten days the temperature stayed above thirty-eight degrees, and the hospital was full of people who felt ill because of the heat. 'It was the worst week of my life,' says Ines Duarte, the town's mayor. 'We had no shade, and the streets were like ovens.'",
+        "After that summer, the town decided to act. It started with trees. Volunteers planted more than two thousand of them along the main roads and in school playgrounds. The council also painted the roofs of public buildings white, which keeps them cooler, and opened a 'cool room' in the library, where older residents can sit when the weather is very hot.",
+        "The results have surprised even the mayor. On a hot afternoon, the streets with new trees are up to five degrees cooler than the streets without them. Local shops say that more people now walk into town instead of driving, and this has also reduced traffic.",
+        "Not everybody is happy, though. Some shop owners complained that the trees hide the signs above their shops. The cost of the project, about two million euros, was also criticised by some residents, who said that the money should have been spent on schools.",
+        "The mayor accepts that the project is not perfect, but she has no regrets. 'If we had done nothing, we would be facing the same danger every summer,' she says. 'Now, if another heatwave comes, we're ready.' Other towns have started to ask for her advice, and next month she will speak at a conference about how small communities can prepare for hotter summers."
+      ],
+      "glossary": [
+        { "term": "shade", "meaning": "a cool, darker place under a tree or a building, out of the sun", "mn": "сүүдэр" },
+        { "term": "resident", "meaning": "a person who lives in a particular place", "mn": "оршин суугч" },
+        { "term": "regret", "meaning": "a feeling of sadness about something you did", "mn": "харамсал" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why heatwaves are becoming more common", "How a town prepared for hot summers after a dangerous heatwave", "A mayor who wants to leave her job", "The best way to plant a tree"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "The heatwave lasted two weeks.", "answer": "false", "explanation": "Paragraph 1: the temperature stayed above thirty-eight degrees for ten days." },
+        { "type": "tfng", "tag": "detail", "prompt": "The council painted the roofs of public buildings white.", "answer": "true", "explanation": "Paragraph 2." },
+        { "type": "tfng", "tag": "detail", "prompt": "Mayor Duarte was born in the town.", "answer": "not_given", "explanation": "The article does not say where she was born." },
+        { "type": "tfng", "tag": "detail", "prompt": "Some residents criticised the cost of the project.", "answer": "true", "explanation": "Paragraph 4." },
+        { "type": "short", "tag": "detail", "prompt": "Where can older residents sit when the weather is very hot?", "answers": ["in the library", "the library", "in a cool room in the library", "a cool room in the library", "in the cool room", "the cool room"], "explanation": "Paragraph 2: a 'cool room' in the library." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 1, 'the streets were like ovens' means the streets were…", "options": ["empty at night", "wet and slippery", "full of people", "extremely hot"], "answer": 3 },
+        { "type": "mcq", "tag": "attitude", "prompt": "How does the mayor feel about the project?", "options": ["She regrets spending the money.", "She thinks it should have been bigger.", "She is pleased, although she knows it isn't perfect.", "She wants every town to copy it exactly."], "answer": 2 }
+      ]
+    },
+    "listening": {
+      "id": "t-hiking-plans",
+      "title": "Is it going to rain on Saturday?",
+      "kind": "conversation",
+      "context": "Maya and Tom are planning a walk in the hills for the weekend. Tom phones Maya on Thursday evening.",
+      "speakers": [
+        { "name": "Tom", "voice": "male", "accent": "en-GB" },
+        { "name": "Maya", "voice": "female", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Tom", "text": "Hi Maya. Have you seen the forecast for the weekend?" },
+        { "speaker": "Maya", "text": "Yeah, I checked it this morning. It's not great, is it? Saturday looks overcast in the morning, and then there's going to be a thunderstorm in the afternoon." },
+        { "speaker": "Tom", "text": "Oh, that's a pity. I was really looking forward to the walk up to the lake." },
+        { "speaker": "Maya", "text": "Me too. I think we should go on Sunday instead. It says it'll be dry and about eighteen degrees." },
+        { "speaker": "Tom", "text": "Eighteen's perfect. Not too hot, not too cold. But I have to be back by six on Sunday, because my sister's coming for dinner." },
+        { "speaker": "Maya", "text": "That's fine. If we leave early, we'll be at the lake by ten, and we can start walking back at one." },
+        { "speaker": "Tom", "text": "Sounds good. What about food? Shall I bring some sandwiches?" },
+        { "speaker": "Maya", "text": "Yes, please. I'll bring fruit and a flask of tea. Oh, and don't forget a raincoat, just in case." },
+        { "speaker": "Tom", "text": "I never do. Honestly, if I had a pound for every time the forecast was wrong, I'd be rich!" },
+        { "speaker": "Maya", "text": "Ha, same here. OK, so I'll pick you up outside your flat at seven on Sunday morning." },
+        { "speaker": "Tom", "text": "Perfect. See you then!" }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What are Tom and Maya doing?", "options": ["Cancelling their walk completely", "Asking a friend about the weather", "Changing their plans for a walk because of the weather", "Buying equipment for a camping trip"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What will the weather be like on Saturday afternoon?", "options": ["Hot and sunny", "A thunderstorm", "Snow", "Thick fog"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "They decide to go for their walk on Saturday.", "answer": "false", "explanation": "They decide to go on Sunday instead." },
+        { "type": "gap", "tag": "detail", "prompt": "On Sunday, the temperature will be about ___ degrees.", "answers": ["eighteen", "18"] },
+        { "type": "mcq", "tag": "detail", "prompt": "Why does Tom have to be back by six on Sunday?", "options": ["He is working that evening.", "He has a train to catch.", "He is meeting Maya's friends.", "His sister is coming for dinner."], "answer": 3 },
+        { "type": "mcq", "tag": "detail", "prompt": "What is Maya going to bring?", "options": ["Fruit and a flask of tea", "Sandwiches and a raincoat", "A tent and a map", "Nothing at all"], "answer": 0 },
+        { "type": "tfng", "tag": "inference", "prompt": "Tom thinks that weather forecasts are always right.", "answer": "false", "explanation": "He says: 'if I had a pound for every time the forecast was wrong, I'd be rich'." },
+        { "type": "short", "tag": "detail", "prompt": "What time will Maya pick Tom up on Sunday?", "answers": ["seven", "7", "at seven", "seven o'clock", "7 am", "seven in the morning"] }
+      ],
+      "expressions": [
+        { "phrase": "Oh, that's a pity.", "meaning": "an expression of mild disappointment", "mn": "Харамсалтай юм аа." },
+        { "phrase": "just in case", "meaning": "to be ready in case something happens", "mn": "хэрэв ийм юм болбол гэж, урьдчилан сэргийлж" },
+        { "phrase": "if I had a pound for every time…", "meaning": "a humorous way to say that something happens very often", "mn": "…болох болгонд нэг фунт авдаг байсан бол (нэн олон давтагддаг гэсэн хошин хэллэг)" }
+      ]
+    },
+    "writing": {
+      "id": "t-change-one-thing",
+      "type": "paragraph",
+      "prompt": "If you could change one thing about the environment in your town or city, what would it be? Write a paragraph (90–120 words). Explain what you would change and why, and say what would happen if it changed. Use at least two relative clauses (who, which, that or where).",
+      "promptMn": "Хэрэв та өөрийн хот, суурингийн байгаль орчны нэг зүйлийг өөрчилж чадах юм бол юуг өөрчлөх вэ? Нэг догол мөр (90–120 үг) бичээрэй: юуг, яагаад өөрчлөх, өөрчилбөл юу болохыг тайлбарла. Дор хаяж хоёр харьцах өгүүлбэр (who, which, that, where) хэрэглээрэй.",
+      "register": "neutral",
+      "minWords": 90,
+      "maxWords": 120,
+      "points": ["The one thing you would change", "Why it is a problem (and who it affects)", "What would happen if it changed (second conditional)", "Two relative clauses (who / which / that / where)"],
+      "phrases": ["If I could change one thing, I'd…", "It's a problem which…", "People who… would…", "If we did this, …"],
+      "targetWords": ["emissions", "habitat", "reduce", "sustainable"],
+      "sample": "If I could change one thing about my city, I would reduce the number of cars in the centre. At the moment, the streets are full of traffic, and the air is dirty, especially in winter. It's a problem which affects everybody, but it is worst for children and older people who live near the main roads. If there were fewer cars, there would be much less pollution, and people could walk or cycle in safety. We could also turn some roads into parks where children could play. I think the city would become quieter, healthier and more pleasant. Of course, it wouldn't be easy, but I believe that most people would soon get used to it."
+    },
+    "speaking": {
+      "id": "t-plastic-bags",
+      "type": "discussion",
+      "prompt": "Some countries have stopped shops from giving out free plastic bags. Do you think this is a good idea? What would happen if every country did the same?",
+      "promptMn": "Зарим улс дэлгүүрүүдэд үнэгүй хуванцар уут өгөхийг хориглосон. Энэ сайн санаа гэж та бодож байна уу? Хэрэв улс бүр ингэвэл юу болох вэ?",
+      "points": ["Your opinion", "Advantages for the environment", "Problems for shops or customers", "What would happen if every country did the same"],
+      "phrases": ["In my opinion, …", "On the one hand, … On the other hand, …", "If every country did this, …", "People who… might…", "I'm all for it, but…"],
+      "targetWords": ["single-use", "reusable", "landfill", "reduce"],
+      "prepSeconds": 45,
+      "speakSeconds": 90,
+      "sample": "In my opinion, it's a good idea, and I'm all for it. Plastic bags are single-use, so people use them for a few minutes and then throw them away. Many of them end up in landfill or in rivers, where they can hurt animals. On the other hand, some people forget to bring their own bags, and shops which sell cheap goods might lose customers at first. But people soon get used to carrying a reusable bag. If every country did the same, we would reduce a huge amount of rubbish, and the oceans would be cleaner. So I think a ban is a small change that would make a real difference."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "If I lived in a hot country, I ___ spend a lot of time at the beach.", "options": ["would", "will", "am going to", "had"], "answer": 0 },
+      { "type": "gap", "skill": "grammar", "prompt": "If there ___ (be) no rain for a year, the river would dry up.", "answers": ["were", "was"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "If people would use less plastic, the oceans would be cleaner.", "answers": ["If people used less plastic, the oceans would be cleaner."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "The scientist ___ studies glaciers is coming to our school next week.", "options": ["which", "where", "what", "who"], "answer": 3 },
+      { "type": "gap", "skill": "grammar", "prompt": "That's the forest ___ my grandfather planted in the 1970s.", "answers": ["that", "which"], "options": ["who", "where", "that", "what"] },
+      { "type": "transform", "skill": "grammar", "prompt": "Join the two sentences using the word given.", "sentence": "My brother lives in a city. The air is very polluted there.", "keyword": "where", "answers": ["My brother lives in a city where the air is very polluted."] },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["The village", "where I was born", "there", "has a small school."], "wrongIndex": 2, "correction": "Delete 'there'. Where already means 'in which'.", "explanation": "Where already means 'in which', so we don't add there." },
+      { "type": "words", "skill": "grammar", "prompt": "Put the words in order.", "answer": "What would you do if you saw a bear?" },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The view from the top of the mountain was ___. Nobody spoke for a minute.", "options": ["drizzle", "humid", "breathtaking", "extinct"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "We need ___ energy from the sun and the wind instead of coal.", "answers": ["renewable"], "options": ["fossil", "renewable", "single-use", "extinct"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Which word describes weather that is warm and wet, with a lot of water in the air?", "options": ["mild", "humid", "overcast", "freezing"], "answer": 1 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A place where rubbish is buried in the ground is called a…", "options": ["habitat", "valley", "grassland", "landfill"], "answer": 3 }
+    ]
+  }
+}

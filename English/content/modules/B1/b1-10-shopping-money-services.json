@@ -1,0 +1,1347 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "title": "Shopping, Money & Services",
+  "topic": "Money",
+  "description": "Shop smartly, talk about cash, cards and borrowing, say how things are made, sold and sent (is sold, was delivered), and make polite requests and complaints in shops, on the phone and by email.",
+  "descriptionMn": "Ухаалаг дэлгүүр хэссэн, бэлэн мөнгө, карт, зээлийн тухай ярих, зүйл хэрхэн хийгддэг, зардаг, илгээгддэг (is sold, was delivered) тухай хэлэх, дэлгүүрт, утсаар болон и-мэйлээр эелдэг хүсэлт, гомдол гаргах.",
+  "objectives": [
+    { "text": "Use the passive in the present and past simple to talk about what is done and what was done (Cards are accepted. My bag was stolen.)", "skills": ["grammar", "writing"] },
+    { "text": "Make polite requests and ask for permission (Could you…? Would you mind…? I was wondering if…)", "skills": ["grammar", "speaking"] },
+    { "text": "Use natural words and collocations for shopping, money and paying (a bargain, pay back, the exchange rate)", "skills": ["vocabulary"] },
+    { "text": "Deal with a problem in a shop or on the phone: return, exchange or complain politely", "skills": ["speaking", "listening"] },
+    { "text": "Understand a blog about smart shopping and a call to customer service, and use polite intonation in requests", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Write a polite, formal email of complaint", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Passive voice: present simple and past simple", "Polite requests: Could you…? Would you mind…? I was wondering if…"],
+    "vocabulary": ["shopping", "money", "customer service", "complaints"],
+    "reading": "A blog with tips for finding bargains",
+    "listening": "A phone call to customer service about a damaged parcel",
+    "speaking": "Describe a shop or market; role-play returning something to a shop",
+    "writing": "A formal email of complaint",
+    "pronunciation": "Polite intonation: rising and falling pitch in requests"
+  },
+  "grammar": [
+    {
+      "id": "passive-simple",
+      "title": "The passive: is sold, was delivered",
+      "level": "B1",
+      "summary": "Use the passive when the action is more important than the person who does it, or when we don't know who did it. Present simple passive: am / is / are + past participle. Past simple passive: was / were + past participle.",
+      "summaryMn": "Үйлдэл нь үйлдэгчээс илүү чухал үед эсвэл хэн хийснийг мэдэхгүй үед passive хэрэглэнэ. Одоо цагийн passive: am / is / are + үйл үгийн 3-р хэлбэр. Өнгөрсөн цагийн passive: was / were + үйл үгийн 3-р хэлбэр.",
+      "structure": [
+        "Present simple passive: am / is / are + past participle · Fresh bread is sold here. · These shoes are made in Italy.",
+        "Past simple passive: was / were + past participle · My bag was stolen. · The parcels were delivered yesterday.",
+        "Negative: isn't / aren't / wasn't / weren't + past participle · Cash isn't accepted. · The order wasn't sent.",
+        "Questions: Is / Are / Was / Were + subject + past participle? · Was your order delivered? · Where are these made?",
+        "by + doer, only when it is important or interesting: The shop was opened by two students in 2015.",
+        "Active → passive: They deliver parcels on Mondays. → Parcels are delivered on Mondays."
+      ],
+      "usage": [
+        { "use": "We don't know who did it, or it isn't important", "example": "My phone was stolen on the bus.", "useMn": "Хэн хийснийг мэдэхгүй эсвэл чухал биш" },
+        { "use": "Rules and notices", "example": "Pets are not allowed in the shop.", "useMn": "Дүрэм, мэдэгдэл" },
+        { "use": "How things are made, sold and paid for", "example": "Tickets are sold online and cards are accepted.", "useMn": "Зүйл хэрхэн хийгддэг, зарагддаг, төлөгддөг" },
+        { "use": "Customer service and news: what happened to something", "example": "Your order was sent on Monday, but the box was damaged.", "useMn": "Үйлчилгээ, мэдээ: ямар нэг зүйлд юу тохиолдсон" },
+        { "use": "Past events with a place or a date", "example": "The market was opened in 2005.", "useMn": "Газар, огноотой өнгөрсөн үйл явдал" }
+      ],
+      "examples": [
+        { "en": "Your order was sent on Monday.", "note": "Past simple passive: was + sent." },
+        { "en": "Cash isn't accepted at this shop.", "note": "Negative present passive: isn't + accepted." },
+        { "en": "Where are these shoes made?", "note": "Question: are before the subject, then the past participle." },
+        { "en": "The parcel was damaged during delivery, so it was returned to the shop.", "note": "Two past passives in one sentence." },
+        { "en": "The shop was opened by two students.", "note": "by + doer is used because who did it is interesting." }
+      ],
+      "contrast": {
+        "with": "Active vs passive",
+        "pairs": [
+          {
+            "a": "They sell fresh bread here.",
+            "b": "Fresh bread is sold here.",
+            "why": "Both are correct. The passive puts the bread first because it is the important thing. 'They' is not important.",
+            "whyMn": "Хоёулаа зөв. Passive-д талх чухал тул эхэнд орно. 'They' чухал биш."
+          },
+          { "a": "Someone stole my wallet.", "b": "My wallet was stolen.", "why": "We don't know who did it, and it doesn't matter. The passive is natural.", "whyMn": "Хэн хийснийг мэдэхгүй, бас чухал биш. Passive нь төрөлх хэллэг шиг сонсогдоно." },
+          {
+            "a": "The assistant helped me.",
+            "b": "I was helped by the assistant.",
+            "why": "Both are correct, but in normal speech the active sentence is more natural. Use the passive only when there is a reason.",
+            "whyMn": "Хоёулаа зөв, гэхдээ ярианд active илүү байгалийн. Passive-г шалтгаантай үед л хэрэглэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "My phone stolen last night.",
+          "right": "My phone was stolen last night.",
+          "why": "The passive always needs be (am, is, are, was, were) before the past participle.",
+          "whyMn": "Passive-д үйл үгийн 3-р хэлбэрийн өмнө үргэлж be (am, is, are, was, were) байх ёстой."
+        },
+        { "wrong": "The goods were send yesterday.", "right": "The goods were sent yesterday.", "why": "Use the past participle (sent), not the base verb.", "whyMn": "Үндсэн хэлбэр (send) биш 3-р хэлбэр (sent) хэрэглэнэ." },
+        {
+          "wrong": "My wallet was stolen by someone.",
+          "right": "My wallet was stolen.",
+          "why": "Don't add 'by someone / by people / by them'. If you don't know or don't care who did it, leave it out.",
+          "whyMn": "'by someone / by people / by them' нэмэх хэрэггүй. Хэн хийснийг мэдэхгүй бол орхино."
+        },
+        { "wrong": "The accident was happened yesterday.", "right": "The accident happened yesterday.", "why": "Verbs like happen, arrive, come and die have no passive.", "whyMn": "happen, arrive, come, die зэрэг үйл үг passive хэлбэргүй." },
+        { "wrong": "Where was made this jacket?", "right": "Where was this jacket made?", "why": "In questions, the subject comes after was / were.", "whyMn": "Асуултад эзэн нь was / were-ийн дараа орно." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "Shoes ___ in this shop.", "options": ["sell", "are sold", "is sold"], "answer": 1, "explanation": "Present passive with a plural noun: are sold." },
+        { "type": "mcq", "prompt": "My wallet ___ on the bus yesterday.", "options": ["was stolen", "stole", "were stolen"], "answer": 0, "explanation": "Past passive with a singular noun: was stolen." },
+        { "type": "mcq", "prompt": "The goods ___ to the wrong address.", "options": ["was sent", "sent", "were sent"], "answer": 2, "explanation": "goods is plural → were sent." },
+        { "type": "gap", "prompt": "Cash ___ accepted here. Please pay by card.", "answers": ["isn't", "is not"], "options": ["doesn't", "aren't", "isn't"], "explanation": "Negative present passive: isn't accepted." },
+        { "type": "mcq", "prompt": "Which question is correct?", "options": ["Where are these shoes made?", "Where do these shoes made?", "Where made these shoes?"], "answer": 0, "explanation": "Question word + are + subject + past participle." },
+        { "type": "mcq", "prompt": "Which sentence is passive?", "options": ["They closed the shop at six.", "The shop closes at six.", "The shop was closed at six."], "answer": 2, "explanation": "was + closed = past passive." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "These cakes ___ (make) in our own kitchen every morning.", "answers": ["are made"], "explanation": "Present passive, plural: are made." },
+        { "type": "gap", "prompt": "The parcel ___ (deliver) yesterday afternoon.", "answers": ["was delivered"], "explanation": "Past passive: was delivered." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "My phone was stole on the train.", "answers": ["My phone was stolen on the train."], "explanation": "Past participle of steal = stolen." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Someone broke the window last night.",
+          "keyword": "was",
+          "answers": ["The window was broken last night."],
+          "explanation": "Active → passive: the object becomes the subject; was + broken."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "They accept all major credit cards here.",
+          "keyword": "accepted",
+          "answers": ["All major credit cards are accepted here.", "Major credit cards are accepted here."],
+          "explanation": "Present passive: are accepted."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "polite-requests",
+      "title": "Polite requests: Could you…? Would you mind…? I was wondering if…",
+      "level": "B1",
+      "summary": "To ask someone to do something, use Could you…? or Would you mind + -ing? To ask for permission, use Can I…?, Could I…? or May I…? To be extra polite, use I was wondering if you could… Always add please and use a friendly voice.",
+      "summaryMn": "Хэн нэгнээс ямар нэг юм хийхийг хүсэхдээ Could you…? эсвэл Would you mind + -ing? хэрэглэнэ. Зөвшөөрөл асуухдаа Can I…?, Could I…? эсвэл May I…? хэрэглэнэ. Илүү эелдэг байхын тулд I was wondering if you could… гэнэ. Үргэлж please нэмж, найрсаг өнгөөр хэл.",
+      "structure": [
+        "Ask someone to do something: Can you / Could you + base verb (+ please)? · Could you give me a receipt, please?",
+        "Would you mind + -ing? · Would you mind waiting a moment? · Answer: No, not at all. / Of course not.",
+        "Ask for permission: Can I / Could I / May I + base verb? · Could I pay by card? · May I speak to the manager?",
+        "Offer help: Can I help you? · Would you like…? · Shall I carry that for you?",
+        "Very polite, indirect: I was wondering if you could + base verb · I was wondering if you could change this for me.",
+        "Formal writing: I would be grateful if you could… · Please could you…?"
+      ],
+      "usage": [
+        { "use": "Ask someone to do something", "example": "Could you check the price for me, please?", "useMn": "Хэн нэгнээс ямар нэг юм хийхийг хүсэх" },
+        { "use": "Ask someone to stop or wait (Would you mind + -ing)", "example": "Would you mind turning the music down a bit?", "useMn": "Хэн нэгнээс хүлээх, зогсоохыг хүсэх" },
+        { "use": "Ask for permission", "example": "Could I try this jacket on, please?", "useMn": "Зөвшөөрөл асуух" },
+        { "use": "Be very polite with a stranger or a problem", "example": "I was wondering if you could change this for a bigger size.", "useMn": "Танихгүй хүнд, асуудалтай үед маш эелдэг хэлэх" },
+        { "use": "Formal emails and letters", "example": "I would be grateful if you could send a replacement.", "useMn": "Албан ёсны и-мэйл, захидал" }
+      ],
+      "examples": [
+        { "en": "Could you tell me where the fitting rooms are, please?", "note": "Could you + base verb, with please." },
+        { "en": "Would you mind waiting a moment? — No, not at all.", "note": "mind + -ing. 'No' here means 'I don't mind', so the answer is yes, I'll wait." },
+        { "en": "May I speak to the manager, please?", "note": "May I is polite and slightly formal." },
+        { "en": "I was wondering if you could refund me.", "note": "Past form (could) makes the request softer." }
+      ],
+      "contrast": {
+        "with": "Direct vs polite · agreeing to Would you mind",
+        "pairs": [
+          { "a": "Give me a receipt.", "b": "Could you give me a receipt, please?", "why": "The first is a command and sounds rude to a shop assistant. Use could you and please.", "whyMn": "Эхнийх нь тушаал, худалдагчид бүдүүлэг сонсогдоно. could you болон please хэрэглэ." },
+          {
+            "a": "Would you mind opening the window? — Yes, of course.",
+            "b": "Would you mind opening the window? — No, not at all.",
+            "why": "Would you mind means 'Is it a problem for you?' To agree, say 'No, not at all.' 'Yes, of course' sounds like you refuse.",
+            "whyMn": "Would you mind гэдэг нь 'Танд төвөгтэй юу?' гэсэн асуулт. Зөвшөөрөхдөө 'No, not at all.' гэнэ. 'Yes, of course' нь татгалзсан мэт сонсогдоно."
+          },
+          {
+            "a": "Can I use your phone?",
+            "b": "I was wondering if I could use your phone.",
+            "why": "Both are polite. The second is softer and better when you ask a stranger for something bigger.",
+            "whyMn": "Хоёулаа эелдэг. Хоёр дахь нь илүү зөөлөн, танихгүй хүнээс том зүйл хүсэхэд тохиромжтой."
+          }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "Would you mind to wait a moment?", "right": "Would you mind waiting a moment?", "why": "After mind, use -ing, not to + infinitive.", "whyMn": "mind-ийн дараа -ing хэрэглэнэ, to + үйл үг биш." },
+        { "wrong": "Give me the bill, please.", "right": "Could you give me the bill, please?", "why": "Please alone does not make a command polite. Use Could you…?", "whyMn": "Зөвхөн please нэмэхэд тушаал эелдэг болдоггүй. Could you…? хэрэглэ." },
+        { "wrong": "Could you to help me?", "right": "Could you help me?", "why": "After could you, use the base verb without to.", "whyMn": "could you-ийн дараа to-гүй үндсэн хэлбэр орно." },
+        {
+          "wrong": "I was wondering if you will help me.",
+          "right": "I was wondering if you could help me.",
+          "why": "After I was wondering if, use could (a past form) to keep the request polite. 'Will' sounds too direct.",
+          "whyMn": "I was wondering if-ийн дараа хүсэлтийг эелдэг байлгахын тулд could (өнгөрсөн хэлбэр) хэрэглэнэ. 'Will' нь хэт шууд сонсогдоно."
+        },
+        { "wrong": "Do you mind if I will open the window?", "right": "Do you mind if I open the window?", "why": "After if, use the present simple, not will.", "whyMn": "if-ийн дараа одоо цаг хэрэглэнэ, will биш." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "___ you tell me where the fitting rooms are, please?", "options": ["Must", "Could", "Do"], "answer": 1, "explanation": "Could you + base verb is a polite request." },
+        { "type": "mcq", "prompt": "Would you mind ___ the music down a bit?", "options": ["turning", "turn", "to turn"], "answer": 0, "explanation": "Would you mind + -ing." },
+        { "type": "mcq", "prompt": "'Would you mind waiting a moment?' You are happy to wait. What do you say?", "options": ["Yes, of course.", "Yes, I mind.", "No, not at all."], "answer": 2, "explanation": "No, not at all = I don't mind." },
+        { "type": "mcq", "prompt": "Which sentence is the most polite?", "options": ["Give me a bag.", "I was wondering if I could have a bag.", "Can you give me a bag?"], "answer": 1, "explanation": "I was wondering if… is the most indirect and soft." },
+        { "type": "gap", "prompt": "I was wondering if you ___ help me find a size forty.", "answers": ["could"], "options": ["must", "could", "shall"], "explanation": "I was wondering if you could…" },
+        { "type": "mcq", "prompt": "You want to try on a jacket. You say: '___ I try this on, please?'", "options": ["Must", "Do", "May"], "answer": 2, "explanation": "May I…? asks for permission politely." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "Would you mind ___ (open) the window?", "answers": ["opening"], "explanation": "Would you mind + -ing." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Would you mind to wait a moment?", "answers": ["Would you mind waiting a moment?"], "explanation": "mind + -ing." },
+        {
+          "type": "transform",
+          "prompt": "Make the sentence polite. Use the word given.",
+          "sentence": "Give me a receipt, please.",
+          "keyword": "Could",
+          "answers": ["Could you give me a receipt, please?", "Could you please give me a receipt?", "Could you give me a receipt?"],
+          "explanation": "Could you + base verb."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Can you check the price for me?",
+          "keyword": "wondering",
+          "answers": ["I was wondering if you could check the price for me."],
+          "explanation": "I was wondering if you could + base verb."
+        },
+        { "type": "words", "prompt": "Put the words in order.", "answer": "Would you mind opening the door for me?", "distractors": ["open"] }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "polite-intonation",
+      "title": "Polite intonation in requests",
+      "category": "intonation",
+      "explanation": "Your voice makes a request sound polite or rude. In yes/no requests (Could you help me?), the voice usually goes UP at the end. In questions with where, when or how, the voice goes DOWN at the end. Start a little higher than usual, smile, and stress the important word: Could you CHECK it for me? A flat or very low voice can sound angry or bored, even when your words are polite. Also, could you is often said quickly as /kʊdʒə/ ('couldja').",
+      "explanationMn": "Хүсэлт эелдэг эсвэл бүдүүлэг сонсогдох нь хоолойны өнгөнөөс хамаарна. Yes/no хүсэлтэд (Could you help me?) төгсгөлд хоолой ДЭЭШЭЭ өгсөнө. where, when, how-той асуултад төгсгөлд ДООШОО буурна. Ердийнхөөс арай өндөр эхэлж, инээмсэглэж, гол үгэндээ өргөлт тавь: Could you CHECK it for me? Хоолой хавтгай эсвэл маш намхан байвал үг нь эелдэг ч ууртай, уйтгартай сонсогдож болно. Мөн could you-г ихэвчлэн хурдан /kʊdʒə/ ('couldja') гэж дууддаг.",
+      "items": [
+        { "display": "Could you HELP me, please? ↗ — rising at the end", "say": "Could you help me, please?", "tip": "Go up on 'please'. It sounds friendly." },
+        { "display": "Would you MIND waiting a moment? ↗", "say": "Would you mind waiting a moment?", "tip": "Stress 'mind' and rise at the end." },
+        { "display": "Can I pay by CARD? ↗", "say": "Can I pay by card?", "tip": "Yes/no question: rise on the last important word." },
+        { "display": "Where can I find the MANager? ↘ — falling at the end", "say": "Where can I find the manager?", "tip": "Wh-question: the voice falls." },
+        { "display": "SORry, could you say that aGAIN? ↗", "say": "Sorry, could you say that again?", "tip": "Start 'sorry' higher. It shows you are polite." },
+        { "display": "Could you → /kʊdʒə/ ('couldja')", "say": "Could you tell me the price?", "tip": "Say could you quickly as one word; don't stop between them." }
+      ],
+      "shadowing": [
+        { "text": "Excuse me, could you tell me where the fitting rooms are?", "stress": "exCUSE me, could you TELL me where the FITting rooms are?", "tip": "Start high on 'Excuse me'. Fall on 'are'.", "difficult": ["Excuse me", "fitting rooms"] },
+        { "text": "I was wondering if I could return this jacket.", "stress": "I was WONdering if I could reTURN this JACket.", "tip": "'I was wondering' is quick; stress WON and TURN.", "difficult": ["wondering", "return"] },
+        { "text": "Would you mind checking the price for me, please?", "stress": "Would you MIND CHECKing the PRICE for me, PLEASE?", "tip": "Rise at the end on 'please'.", "difficult": ["mind", "checking"] }
+      ],
+      "spokenForms": [
+        { "written": "Could you", "spoken": "/kʊdʒə/ ('couldja')", "note": "Fast, natural speech. Say it slowly if you are not sure." },
+        { "written": "Would you", "spoken": "/wʊdʒə/ ('wouldja')", "note": "Same pattern as could you." },
+        { "written": "Do you mind", "spoken": "/dʒə ˈmaɪnd/ ('joo mind')", "note": "Quick and common in speech." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1-10-l1",
+      "title": "How to find a bargain",
+      "focus": "vocabulary",
+      "difficulty": 3,
+      "minutes": 25,
+      "objectives": [
+        "Use 11 words and collocations for shopping in shops and online",
+        "Understand the main idea and details of a blog with tips for finding bargains",
+        "Talk about how and where you like to shop"
+      ],
+      "warmup": {
+        "intro": "Do you enjoy shopping, or do you try to finish it as quickly as possible? Do you buy more in shops or online?",
+        "questions": [
+          { "type": "mcq", "prompt": "What do you call a piece of paper that shows what you bought and how much you paid?", "options": ["a ticket", "a receipt", "a label", "a voucher"], "answer": 1, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "The blog in this lesson is called 'How to Find a Bargain'. What do you think it is about?",
+            "options": [
+              "How to open a shop",
+              "How to sell old clothes",
+              "How to buy good things for a low price",
+              "How to borrow money from a bank"
+            ],
+            "answer": 2,
+            "explanation": "A bargain is something good that you buy for a low price.",
+            "skill": "reading",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "receipt",
+          "pos": "noun",
+          "ipa": "/rɪˈsiːt/",
+          "definition": "a piece of paper that shows what you bought and how much you paid",
+          "mn": "төлбөрийн баримт, кассын баримт",
+          "examples": ["Keep the receipt in case you want to return it.", "Can I have a receipt, please?"],
+          "collocations": ["keep the receipt", "ask for a receipt", "a receipt for something", "without a receipt"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The 'p' is silent: /rɪˈsiːt/ ('re-SEET'). Don't say 're-cep-t'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "discount",
+          "pos": "noun",
+          "ipa": "/ˈdɪskaʊnt/",
+          "definition": "a lower price than usual",
+          "mn": "хөнгөлөлт",
+          "examples": ["Students get a ten per cent discount.", "Is there a discount if I buy two?"],
+          "collocations": ["get a discount", "a student discount", "a ten per cent discount", "give someone a discount"],
+          "synonyms": ["reduction"],
+          "antonyms": [],
+          "mistake": "We 'get' or 'give' a discount, not 'do' or 'make' a discount.",
+          "note": "Stress the first syllable: DIS-count.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "sale",
+          "pos": "noun",
+          "ipa": "/seɪl/",
+          "definition": "a time when a shop sells things at lower prices than usual",
+          "mn": "хямдрал, хямдралтай худалдаа",
+          "examples": ["The winter sale starts on Friday.", "I bought these shoes in the sale."],
+          "collocations": ["in the sale", "on sale", "the January sales", "a summer sale"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In British English we say 'in the sale' or 'on sale', not 'in sale'.",
+          "note": "'For sale' is different: it means someone wants to sell it (a house for sale).",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "bargain",
+          "pos": "noun",
+          "ipa": "/ˈbɑːɡɪn/",
+          "definition": "something that you buy for much less than its usual price, or a good thing for a low price",
+          "mn": "хямдхан сайхан зүйл, ашигтай худалдан авалт",
+          "examples": ["These boots were only fifteen pounds. What a bargain!", "I love looking for bargains in charity shops."],
+          "collocations": ["a real bargain", "find a bargain", "pick up a bargain", "a bargain price"],
+          "synonyms": ["a good deal"],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: BAR-gin, not bar-GAIN.",
+          "note": "As a verb, 'bargain' means to argue about the price. People do this in some markets, but not in British shops.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "checkout",
+          "pos": "noun",
+          "ipa": "/ˈtʃekaʊt/",
+          "definition": "the place in a shop where you pay",
+          "mn": "төлбөр тооцоо хийх газар, касс",
+          "examples": ["There was a long queue at the checkout.", "I put everything in my online basket and went to the checkout."],
+          "collocations": ["at the checkout", "go to the checkout", "a self-service checkout", "a checkout assistant"],
+          "synonyms": ["till (UK)"],
+          "antonyms": [],
+          "mistake": "The place is the 'checkout'. The person who works there is a 'cashier' or a 'checkout assistant'.",
+          "note": "The noun is one word (checkout). The verb is two words: 'check out of a hotel'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "queue",
+          "pos": "noun / verb",
+          "ipa": "/kjuː/",
+          "definition": "a line of people who are waiting, one behind another, to buy or do something",
+          "mn": "дараалал",
+          "examples": ["I waited in a long queue to pay.", "People queue outside the shop every morning."],
+          "collocations": ["wait in a queue", "join the queue", "a long queue", "queue for something"],
+          "synonyms": ["line (American)"],
+          "antonyms": [],
+          "mistake": "The spelling is difficult: q-u-e-u-e. Only the first sound is pronounced: /kjuː/, the same as the letter Q.",
+          "note": "Americans say 'wait in line'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "try on",
+          "pos": "phrasal verb",
+          "ipa": "/ˌtraɪ ˈɒn/",
+          "definition": "to put on clothes or shoes to see if they fit and look good",
+          "mn": "(хувцас, гутал) өмсөж үзэх",
+          "examples": ["Can I try this jacket on?", "I always try on shoes in the afternoon, when my feet are bigger."],
+          "collocations": ["try something on", "try on clothes", "try it on", "try on a different size"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "With a pronoun, the pronoun goes in the middle: 'try it on', not 'try on it'.",
+          "note": "You do this in a 'changing room' or 'fitting room'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "fit",
+          "pos": "verb",
+          "ipa": "/fɪt/",
+          "definition": "to be the right size and shape for you",
+          "mn": "(хэмжээ) таарах, тохирох",
+          "examples": ["These trousers don't fit me any more.", "The shoes fit perfectly."],
+          "collocations": ["fit perfectly", "doesn't fit", "fit someone well", "a good fit"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't mix up 'fit' (the size is right) and 'suit' (it looks good on you): 'Red suits you, but this size doesn't fit me.'",
+          "note": "Past tense: fitted (British) or fit (American).",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "out of stock",
+          "pos": "adjective phrase",
+          "ipa": "/ˌaʊt əv ˈstɒk/",
+          "definition": "not available in the shop at the moment",
+          "mn": "дууссан, дэлгүүрт байхгүй (бараа)",
+          "examples": ["I'm sorry, that size is out of stock.", "The new phone is already out of stock online."],
+          "collocations": ["be out of stock", "back in stock", "out of stock online", "sell out"],
+          "synonyms": ["sold out"],
+          "antonyms": ["in stock"],
+          "mistake": "Don't say 'It's finished' about a product in a shop. Say 'It's out of stock' or 'We've sold out'.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "voucher",
+          "pos": "noun",
+          "ipa": "/ˈvaʊtʃə(r)/",
+          "definition": "a piece of paper or a code that you can use to pay for something or to get a lower price",
+          "mn": "купон, бэлгийн карт, хөнгөлөлтийн купон",
+          "examples": ["I got a fifty-pound voucher for my birthday.", "You can use this voucher in any of our shops."],
+          "collocations": ["a gift voucher", "use a voucher", "a discount voucher", "a voucher code"],
+          "synonyms": ["coupon"],
+          "antonyms": [],
+          "mistake": "The 'ou' sounds like in 'now': VOW-cher.",
+          "note": "Americans say 'gift card' for a gift voucher.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "second-hand",
+          "pos": "adjective / adverb",
+          "ipa": "/ˌsekənd ˈhænd/",
+          "definition": "not new, because another person owned it before",
+          "mn": "хуучин, ашигласан (өмнө нь өөр хүн эзэмшиж байсан)",
+          "examples": ["I bought a second-hand bike for fifty pounds.", "Many students buy their books second-hand."],
+          "collocations": ["second-hand clothes", "a second-hand car", "buy something second-hand", "a second-hand shop"],
+          "synonyms": ["used"],
+          "antonyms": ["brand new"],
+          "mistake": "Before a noun, use a hyphen: 'a second-hand car'.",
+          "note": "It isn't rude. It only says that someone else owned the thing before you.",
+          "level": "B1",
+          "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-find-a-bargain",
+        "title": "How to Find a Bargain",
+        "genre": "blog",
+        "text": [
+          "I used to spend a lot of money on clothes that I didn't need. Last year I decided to change that, and now I'm much better at finding a bargain. Here are the four things I've learned.",
+          "First, wait for the sales. Where I live, most big shops have a sale in January and again in July, and prices can fall by half. Many shops also send you a discount voucher by email if you join their newsletter, so it's worth signing up.",
+          "Second, always try things on. Sizes can be different in different shops, and a jacket that doesn't fit is not a bargain, even if it costs half the price. If you shop online, check how you can send things back before you pay.",
+          "Third, think about second-hand things. Last winter I found a perfect coat in a charity shop for eight pounds. And before you go to the checkout, ask yourself: Do I really need this? If you're not sure, leave it in your online basket for a day. The next morning, you often don't want it any more. If you shop in a real shop, go on a weekday morning, and you will avoid a long queue.",
+          "Finally, keep your receipt until you are sure that you want the item. Without it, many shops won't give you your money back. And if something is out of stock, don't panic. Many shops can order it for you, or you can wait until it comes back in stock. Saving money isn't about having less fun. It's about being clever."
+        ],
+        "glossary": [
+          { "term": "newsletter", "meaning": "an email that a shop or club sends to people regularly", "mn": "мэдээллийн товхимол" },
+          { "term": "charity shop", "meaning": "a shop that sells second-hand things to raise money for a good cause", "mn": "буяны дэлгүүр" },
+          { "term": "online basket", "meaning": "the place on a website where your chosen things wait before you pay", "mn": "онлайн сагс" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the blog mainly about?",
+            "options": [
+              "Why shops have sales in January and July",
+              "How to shop only online",
+              "How to start a charity shop",
+              "Tips for spending less money when you shop"
+            ],
+            "answer": 3,
+            "explanation": "The writer gives four tips for finding bargains."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "In the writer's town, big shops have a sale twice a year.", "answer": "true", "explanation": "Paragraph 2: 'a sale in January and again in July'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer thinks a jacket is a bargain if it is half price but too small.", "answer": "false", "explanation": "Paragraph 3: a jacket that doesn't fit is not a bargain." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer bought the coat from a charity shop in London.", "answer": "not_given", "explanation": "We know it was a charity shop, but not the city." },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, 'a jacket that doesn't fit' means a jacket that…",
+            "options": ["is the wrong size for you", "is too expensive", "is out of date", "has a hole in it"],
+            "answer": 0,
+            "explanation": "'Fit' = to be the right size."
+          },
+          { "type": "short", "tag": "detail", "prompt": "When does the writer suggest going to a real shop to avoid a long queue?", "answers": ["on a weekday morning", "weekday morning", "a weekday morning"], "explanation": "Paragraph 4: 'go on a weekday morning'." },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each tip with its reason.",
+            "pairs": [
+              ["Wait for the sales", "Prices can fall by half."],
+              ["Try things on", "Sizes are different in different shops."],
+              ["Keep your receipt", "Without it, shops may not give your money back."],
+              ["Think about second-hand things", "You can find good things for very little money."]
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does the writer suggest leaving things in your online basket for a day?",
+            "options": [
+              "Because the price will fall",
+              "Because after a day you may not want to buy it",
+              "Because the shop will send a voucher",
+              "Because the website is slow"
+            ],
+            "answer": 1,
+            "explanation": "'The next morning, you often don't want it any more.'"
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Please keep your ___ in case you want to bring the shoes back.", "answers": ["receipt"], "options": ["sale", "voucher", "queue", "receipt"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "These boots were only twelve pounds. What a ___!", "options": ["checkout", "discount", "receipt", "bargain"], "answer": 3 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["checkout", "the place where you pay in a shop"],
+            ["queue", "a line of people waiting"],
+            ["voucher", "a paper or code you can use instead of money"],
+            ["second-hand", "not new; owned by someone before"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "I bought these trousers ___ sale, so they were half price.", "options": ["in the", "at", "for", "on a"], "answer": 0, "explanation": "We say 'in the sale' or 'on sale'." },
+        { "type": "gap", "skill": "vocabulary", "tag": "collocation", "prompt": "Can I ___ this dress on, please? The changing rooms are over there.", "answers": ["try"], "options": ["wear", "fit", "try", "take"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The shop assistant says: 'Sorry, that colour is out of stock.' This means…", "options": ["it is too expensive", "it is on sale", "the shop has none at the moment", "it is second-hand"], "answer": 2 },
+        { "type": "mcq", "skill": "reading", "prompt": "What does the writer say about the coat from the charity shop?", "options": ["It was brand new.", "It was a gift.", "It was too big.", "It cost eight pounds."], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b1-10-l2",
+      "title": "Where does the money go?",
+      "focus": "grammar",
+      "difficulty": 3,
+      "minutes": 25,
+      "objectives": [
+        "Use the present simple and past simple passive (Cards are accepted. My wallet was stolen.)",
+        "Use 10 words for cash, cards, borrowing and lending",
+        "Describe a shop or market: what is sold, how things are paid for and what was changed"
+      ],
+      "warmup": {
+        "intro": "How do you usually pay when you shop: cash, a card or your phone? Why?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is passive?", "options": ["They sell fresh fish here.", "We sell fresh fish.", "Fresh fish is sold here."], "answer": 2, "skill": "grammar", "explanation": "is + sold (past participle) = passive." },
+          { "type": "mcq", "prompt": "You pay for a coffee with your phone, not with coins or notes. This is…", "options": ["paying in cash", "paying by card or phone", "paying by cheque", "paying back"], "answer": 1, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "cash",
+          "pos": "noun",
+          "ipa": "/kæʃ/",
+          "definition": "money in coins and notes, not on a card",
+          "mn": "бэлэн мөнгө",
+          "examples": ["Do you take cash or card?", "I never carry much cash these days."],
+          "collocations": ["pay in cash", "cash or card", "run out of cash", "a lot of cash"],
+          "synonyms": [],
+          "antonyms": ["card"],
+          "mistake": "Say 'pay in cash' (or 'pay cash'), not 'pay with cash money'.",
+          "note": "Uncountable: 'I haven't got much cash', not 'many cashes'.",
+          "level": "B1",
+          "difficulty": 1
+        },
+        {
+          "word": "change",
+          "pos": "noun (uncountable)",
+          "ipa": "/tʃeɪndʒ/",
+          "definition": "the money that you get back when you pay more than the price; also small coins",
+          "mn": "хариулт мөнгө, задгай мөнгө",
+          "examples": ["Keep the change.", "Do you have change for a twenty-pound note?"],
+          "collocations": ["give someone change", "keep the change", "small change", "exact change"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In this meaning 'change' is uncountable: 'Here is your change', not 'Here are your changes'.",
+          "note": "Also a verb: 'Can you change a ten-pound note?'",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "cost",
+          "pos": "verb",
+          "ipa": "/kɒst/",
+          "definition": "to have a certain price",
+          "mn": "(тодорхой) үнэтэй байх, үнэ нь … байх",
+          "examples": ["How much does this jacket cost?", "The repair cost me thirty pounds."],
+          "collocations": ["cost a lot", "cost someone money", "cost ten pounds", "How much does it cost?"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'How much does it cost?' or 'How much is it?', not 'How much is cost?'.",
+          "note": "Irregular: cost – cost – cost. The thing costs; the person pays.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "afford",
+          "pos": "verb",
+          "ipa": "/əˈfɔːd/",
+          "definition": "to have enough money to buy something",
+          "mn": "(мөнгөний чадлаар) худалдан авч чадах, төлж чадах",
+          "examples": ["I'd love a new laptop, but I can't afford one.", "Can we afford to go on holiday this year?"],
+          "collocations": ["can't afford", "afford a car", "afford to buy something", "can easily afford"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use 'afford' with can or could: 'I can't afford it', not 'I don't afford it'. After afford, use to + verb.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "lend",
+          "pos": "verb",
+          "ipa": "/lend/",
+          "definition": "to give something to someone for a short time, and expect to get it back",
+          "mn": "зээлдүүлэх, түр өгөх",
+          "examples": ["Could you lend me ten pounds until Friday?", "I never lend my car to anyone."],
+          "collocations": ["lend someone money", "lend something to someone", "lend a hand", "lend me your pen"],
+          "synonyms": [],
+          "antonyms": ["borrow"],
+          "mistake": "Don't mix up lend and borrow: I lend my book TO you; you borrow it FROM me.",
+          "note": "Irregular: lend – lent – lent.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "borrow",
+          "pos": "verb",
+          "ipa": "/ˈbɒrəʊ/",
+          "definition": "to take something from someone for a short time and give it back later",
+          "mn": "зээлэх, түр авах",
+          "examples": ["Can I borrow your umbrella?", "She borrowed money from the bank to buy a flat."],
+          "collocations": ["borrow money", "borrow something from someone", "borrow a book", "borrow from the bank"],
+          "synonyms": [],
+          "antonyms": ["lend"],
+          "mistake": "We borrow FROM someone. 'Borrow me your pen' is wrong. Say 'Lend me your pen' or 'Can I borrow your pen?'",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "pay back",
+          "pos": "phrasal verb",
+          "ipa": "/ˌpeɪ ˈbæk/",
+          "definition": "to give money to someone that you owe them",
+          "mn": "(өр, зээлийг) буцааж төлөх",
+          "examples": ["I'll pay you back on Friday.", "It took her two years to pay back the money."],
+          "collocations": ["pay someone back", "pay back a loan", "pay back the money", "pay it back"],
+          "synonyms": ["repay"],
+          "antonyms": [],
+          "mistake": "With a pronoun, the pronoun goes in the middle: 'pay you back', 'pay it back', not 'pay back you'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "cash machine",
+          "pos": "noun",
+          "ipa": "/ˈkæʃ məˌʃiːn/",
+          "definition": "a machine in the street or at a bank where you take out money with your card",
+          "mn": "бэлэн мөнгө авдаг банкны автомат машин",
+          "examples": ["Is there a cash machine near here?", "The cash machine kept my card."],
+          "collocations": ["use a cash machine", "take money out of a cash machine", "a cash machine outside the bank"],
+          "synonyms": ["ATM", "cashpoint (UK)"],
+          "antonyms": [],
+          "mistake": "We 'take out' or 'withdraw' money from a cash machine, not 'take off' money.",
+          "note": "'ATM' is used all over the world. 'Cash machine' and 'cashpoint' are common in Britain.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "contactless",
+          "pos": "adjective",
+          "ipa": "/ˈkɒntæktləs/",
+          "definition": "a way of paying in which you touch a card or phone on a machine, without a PIN",
+          "mn": "картаа ойртуулж төлөх, контактгүй (төлбөр)",
+          "examples": ["I always pay contactless. It's so quick.", "Contactless cards are accepted on the bus."],
+          "collocations": ["pay contactless", "a contactless card", "contactless payment"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is one word, without a hyphen: 'contactless'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "exchange rate",
+          "pos": "noun",
+          "ipa": "/ɪksˈtʃeɪndʒ ˌreɪt/",
+          "definition": "the amount of one country's money that you get for another country's money",
+          "mn": "валютын ханш",
+          "examples": ["The exchange rate is better at the bank than at the airport.", "What's the exchange rate between pounds and euros?"],
+          "collocations": ["a good / bad exchange rate", "check the exchange rate", "the exchange rate between two currencies"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'the exchange rate between pounds and euros', not 'the exchange rate of pounds to euros'.",
+          "level": "B1+",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "passive-simple",
+      "speaking": {
+        "id": "s-describe-a-market",
+        "type": "describe",
+        "prompt": "Describe a shop or market that you know well. Say what is sold there, how things are paid for, and one thing that was changed there recently.",
+        "promptMn": "Өөрийн сайн мэддэг дэлгүүр эсвэл зах зээлийг тайлбарла. Тэнд юу зардаг, юуг хэрхэн төлдөг, саяхан юу өөрчлөгдсөн бэ гэдгийг хэл.",
+        "points": [
+          "Where the shop or market is and what kind of place it is",
+          "What is sold there (present passive: … is sold / are made)",
+          "How things are paid for: cash, card, contactless",
+          "One thing that was changed or opened recently (past passive)"
+        ],
+        "phrases": [
+          "The market is near…",
+          "Fruit and vegetables are sold…",
+          "Cash is / isn't accepted…",
+          "The shop was opened / repaired in…",
+          "I like it because…"
+        ],
+        "targetWords": ["cash", "cost", "afford", "contactless", "change"],
+        "prepSeconds": 45,
+        "speakSeconds": 90,
+        "sample": "I'd like to describe the market near my flat in Ulaanbaatar. Fresh fruit and vegetables are sold there every morning, and meat and milk products are sold in a big hall at the back. Prices are low, so you can afford to buy a lot. Cash is still preferred by most stall owners and they always give you the right change, but contactless payments are accepted at some of the bigger stalls. The market was opened about twenty years ago, and last year the roof was repaired. I go there every Saturday because the food is fresh and I can find a bargain. The only problem is that it's so crowded that it's hard to move."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "Tickets for the concert ___ online.", "options": ["are sold", "sell", "was sold"], "answer": 0, "explanation": "Present passive with a plural noun: are sold." },
+        { "type": "mcq", "skill": "grammar", "prompt": "The bakery ___ in 1998 by two brothers.", "options": ["opened", "is opened", "was opened"], "answer": 2, "explanation": "Past passive with a date: was opened." },
+        { "type": "gap", "skill": "grammar", "prompt": "Our bags ___ (steal) at the station yesterday.", "answers": ["were stolen"], "explanation": "Past passive, plural: were stolen." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["The shoes", "was made", "in Italy", "by hand."], "wrongIndex": 1, "correction": "were made", "explanation": "'The shoes' is plural, so the past passive is 'were made'." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "I forgot my wallet. Can you ___ me ten pounds? I'll pay you back tomorrow.", "options": ["lend", "borrow", "afford", "cost"], "answer": 0, "explanation": "You lend something to another person." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I'd love to buy that bag, but I can't ___ it. It's too expensive.", "answers": ["afford"], "options": ["cost", "lend", "afford", "borrow"] },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "I need to go to the cash machine to ___ some money.", "options": ["take on", "take off", "take out", "take away"], "answer": 2, "explanation": "We take out or withdraw money." }
+      ]
+    },
+    {
+      "id": "b1-10-l3",
+      "title": "It arrived damaged",
+      "focus": "listening",
+      "difficulty": 4,
+      "minutes": 25,
+      "objectives": [
+        "Understand a phone call to customer service about a damaged parcel",
+        "Use 10 words for orders, delivery and problems with products",
+        "Use rising and falling intonation to sound polite in requests",
+        "Role-play returning or exchanging something you bought"
+      ],
+      "warmup": {
+        "intro": "Have you ever received something that was broken, or the wrong thing? What did you do?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "You ordered a lamp online and it arrives with a broken glass. What do you do first?",
+            "options": ["Throw it away", "Write a review before you phone", "Buy another one", "Contact the shop's customer service"],
+            "answer": 3,
+            "skill": "vocabulary",
+            "tag": "function"
+          },
+          { "type": "mcq", "prompt": "Which sentence is a polite request?", "options": ["Could you send me a new one, please?", "You must send me a new one.", "Send me a new one.", "I want a new one now."], "answer": 0, "skill": "speaking", "tag": "function" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "customer service",
+          "pos": "noun",
+          "ipa": "/ˌkʌstəmə ˈsɜːvɪs/",
+          "definition": "the part of a company that helps customers with questions and problems",
+          "mn": "хэрэглэгчийн үйлчилгээний алба",
+          "examples": ["I called customer service and they sent me a new charger.", "The customer service in this shop is excellent."],
+          "collocations": ["contact customer service", "good / poor customer service", "a customer service adviser", "the customer service team"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't add -s: say 'customer service', not 'customers service' or 'customer services'.",
+          "note": "Uncountable: 'good customer service'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "damaged",
+          "pos": "adjective",
+          "ipa": "/ˈdæmɪdʒd/",
+          "definition": "broken or harmed, so that it does not work or look good",
+          "mn": "гэмтсэн, эвдэрсэн",
+          "examples": ["The box arrived damaged.", "I'd like to return this damaged lamp."],
+          "collocations": ["arrive damaged", "badly damaged", "damaged goods", "slightly damaged"],
+          "synonyms": ["broken"],
+          "antonyms": ["undamaged"],
+          "mistake": "Don't mix up the adjective 'damaged' and the noun 'damage': 'The box is damaged' / 'There is some damage to the box.'",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "replacement",
+          "pos": "noun",
+          "ipa": "/rɪˈpleɪsmənt/",
+          "definition": "something new that you get instead of something that is broken, lost or old",
+          "mn": "солих бараа, орлуулах зүйл",
+          "examples": ["They sent me a replacement the next day.", "We can offer you a replacement or a refund."],
+          "collocations": ["send a replacement", "a free replacement", "a replacement phone", "ask for a replacement"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'a replacement for the lamp', not 'a replacement of the lamp'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "exchange",
+          "pos": "verb / noun",
+          "ipa": "/ɪksˈtʃeɪndʒ/",
+          "definition": "to take something back to a shop and get a different one instead",
+          "mn": "(худалдаж авсан барааг) солих",
+          "examples": ["Can I exchange this shirt for a bigger size?", "You can exchange items within twenty-eight days."],
+          "collocations": ["exchange something for something", "an exchange policy", "exchange a gift", "exchange it for a smaller size"],
+          "synonyms": ["swap"],
+          "antonyms": [],
+          "mistake": "Say 'exchange it for another size', not 'exchange it to another size'.",
+          "note": "The stress is on the second syllable when it is a verb: ex-CHANGE.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "return",
+          "pos": "verb / noun",
+          "ipa": "/rɪˈtɜːn/",
+          "definition": "to take or send something back to the shop because you don't want it",
+          "mn": "(худалдаж авсан барааг) буцаах",
+          "examples": ["I returned the shoes because they were too small.", "What's your policy on returns?"],
+          "collocations": ["return an item", "return something to the shop", "a return policy", "free returns"],
+          "synonyms": ["take back", "send back"],
+          "antonyms": [],
+          "mistake": "Say 'return it to the shop' or 'take it back', not 'return back'. 'Return' already means 'back'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "delivery",
+          "pos": "noun",
+          "ipa": "/dɪˈlɪvəri/",
+          "definition": "the bringing of goods to your home or work",
+          "mn": "хүргэлт",
+          "examples": ["Free delivery on orders over thirty pounds.", "The delivery is always late."],
+          "collocations": ["free delivery", "next-day delivery", "a delivery address", "a delivery driver"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Delivery' is the noun and 'deliver' is the verb: 'free delivery', not 'free deliver'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "parcel",
+          "pos": "noun",
+          "ipa": "/ˈpɑːsl/",
+          "definition": "something wrapped in paper or put in a box that you send or receive by post",
+          "mn": "илгээмж, боодол",
+          "examples": ["A parcel arrived for you this morning.", "I sent a parcel to my sister in Mongolia."],
+          "collocations": ["send a parcel", "collect a parcel", "a parcel arrives", "track a parcel"],
+          "synonyms": ["package (American)"],
+          "antonyms": [],
+          "mistake": "Say it PAR-sl /ˈpɑːsl/. The second syllable is weak. Don't say 'par-SEL'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "order",
+          "pos": "noun / verb",
+          "ipa": "/ˈɔːdə(r)/",
+          "definition": "a request to a shop or company to bring you something (noun); to ask for something to be sent or brought to you (verb)",
+          "mn": "захиалга; захиалах",
+          "examples": ["I'd like to check on my order.", "I ordered a coat online last week."],
+          "collocations": ["place an order", "order online", "track your order", "an order number"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't add a preposition: 'I ordered a coat', not 'I ordered for a coat'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "helpline",
+          "pos": "noun",
+          "ipa": "/ˈhelplaɪn/",
+          "definition": "a telephone number that you can call to get help or information",
+          "mn": "лавлах утас, тусламжийн шугам",
+          "examples": ["Call the helpline if you have any questions.", "The helpline is open from nine to five."],
+          "collocations": ["call the helpline", "a helpline number", "a free helpline", "the bank's helpline"],
+          "synonyms": [],
+          "antonyms": [],
+          "note": "One word. Many companies also have an online chat or a 'contact us' form.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "on hold",
+          "pos": "adjective phrase",
+          "ipa": "/ɒn ˈhəʊld/",
+          "definition": "waiting on the telephone while the other person finds information or speaks to someone else",
+          "mn": "утсаар хүлээлгэнд байх",
+          "examples": ["I was on hold for twenty minutes.", "Could I put you on hold for a moment?"],
+          "collocations": ["be on hold", "put someone on hold", "wait on hold", "on hold for ages"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'I was on hold' or 'I was put on hold', not 'I was on waiting'.",
+          "level": "B1+",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-damaged-lamp",
+        "title": "A call to customer service",
+        "kind": "conversation",
+        "context": "Erdene ordered a lamp online. It arrived damaged, so she phones the company's customer service.",
+        "speakers": [
+          { "name": "Daniel", "voice": "male", "accent": "en-GB" },
+          { "name": "Erdene", "voice": "female", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Daniel", "text": "Good morning, Bright Home customer service. My name's Daniel. How can I help you?" },
+          { "speaker": "Erdene", "text": "Hello. I ordered a lamp from your website last week, and it arrived this morning, but it's damaged." },
+          { "speaker": "Daniel", "text": "Oh, I'm sorry to hear that. Could I have your order number, please?" },
+          { "speaker": "Erdene", "text": "Yes, it's four, seven, two, nine, one." },
+          { "speaker": "Daniel", "text": "Thank you. Would you mind holding for a moment while I find it? Sorry to put you on hold." },
+          { "speaker": "Erdene", "text": "No, not at all." },
+          { "speaker": "Daniel", "text": "Thank you for waiting. OK, I can see your order. Was the box damaged too?" },
+          { "speaker": "Erdene", "text": "Yes, one corner was broken, and the glass of the lamp is cracked. I've taken some photos. Shall I send them to you?" },
+          { "speaker": "Daniel", "text": "That would be great, thank you. Now, I can offer you two options. We can send you a replacement, or we can give you a full refund." },
+          { "speaker": "Erdene", "text": "A replacement would be fine, thanks. How long will it take?" },
+          { "speaker": "Daniel", "text": "It should be delivered within three working days. And you don't need to return the damaged lamp. The driver will take it when he brings the new one." },
+          { "speaker": "Erdene", "text": "That's very kind. Would you mind sending me an email to confirm everything?" },
+          { "speaker": "Daniel", "text": "Of course, no problem. You'll get one in a few minutes. Is there anything else I can help you with?" },
+          { "speaker": "Erdene", "text": "No, that's everything. Thanks for your help, Daniel. Bye!" }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "Why is Erdene calling customer service?", "options": ["She wants to cancel her order.", "Her order arrived damaged.", "She wants to buy a lamp.", "Her order hasn't arrived."], "answer": 1 },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Erdene choose?", "options": ["A full refund", "A discount on her next order", "A replacement", "To keep the lamp"], "answer": 2 }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Erdene's lamp arrived this morning.", "answer": "true", "explanation": "'It arrived this morning, but it's damaged.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "What is damaged?", "options": ["Only the box", "Only the glass", "The plug", "The box and the glass of the lamp"], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Erdene has taken photos of the damage.", "answer": "true" },
+          { "type": "gap", "tag": "detail", "prompt": "The new lamp should be delivered within ___ working days.", "answers": ["three", "3"] },
+          { "type": "tfng", "tag": "detail", "prompt": "Erdene has to post the damaged lamp back to the company.", "answer": "false", "explanation": "The driver will take it when he brings the new one." },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Erdene ask Daniel to do at the end?", "options": ["Send her an email to confirm", "Phone her tomorrow", "Give her a discount", "Send her a voucher"], "answer": 0 }
+        ],
+        "expressions": [
+          { "phrase": "How can I help you?", "meaning": "the usual way for customer service to start a call", "mn": "Би танд яаж туслах вэ?" },
+          { "phrase": "I'm sorry to hear that.", "meaning": "a polite way to show you are sorry about someone's problem", "mn": "Үүнийг сонсоод харамсаж байна." },
+          { "phrase": "Would you mind holding for a moment?", "meaning": "a polite way to ask someone to wait on the phone", "mn": "Түр хүлээж болох уу?" },
+          { "phrase": "That's very kind.", "meaning": "a polite way to say thank you for an offer", "mn": "Маш эелдэг байна, баярлалаа." },
+          { "phrase": "Is there anything else I can help you with?", "meaning": "a polite way to end a customer service call", "mn": "Өөр юугаар туслах уу?" }
+        ]
+      },
+      "pronunciation": "polite-intonation",
+      "speaking": {
+        "id": "s-return-an-item",
+        "type": "roleplay",
+        "prompt": "You bought a jacket online, but it is the wrong size. Phone the shop. Explain the problem, ask politely to exchange it or get a refund, and ask how long it will take. Play both parts, or speak to a partner who plays the shop assistant.",
+        "promptMn": "Та онлайнаар хүрэм худалдаж авсан боловч хэмжээ нь тохирсонгүй. Дэлгүүр лүү утасдаарай. Асуудлаа тайлбарлаж, солих эсвэл мөнгөө буцаан авахыг эелдгээр хүс, хэр удаан болохыг асуу. Хоёр дүрийг хоёуланг нь тогло, эсвэл худалдагчийн дүрд тоглох хамтрагчтай ярь.",
+        "points": [
+          "Say who you are and what you ordered",
+          "Explain the problem (the size is wrong)",
+          "Make a polite request: exchange or refund",
+          "Ask when and how it can be done",
+          "Thank the assistant and end the call politely"
+        ],
+        "phrases": [
+          "I'm calling about my order.",
+          "I'm afraid there's a problem with…",
+          "Could you exchange it for…?",
+          "Would you mind sending me…?",
+          "How long will it take?"
+        ],
+        "targetWords": ["order", "exchange", "return", "delivery", "customer service"],
+        "prepSeconds": 30,
+        "speakSeconds": 75,
+        "sample": "Hello, I'm calling about my order, number three-one-eight-five. I'm afraid there's a problem with it. I ordered a blue jacket in size medium, but it's too small. Could you exchange it for a large, please? — Of course. Would you mind returning the jacket to us first? — Certainly. Could you tell me how to send it back? — We'll email you a label. The new jacket will be sent in two days. — That's great. How long will the delivery take? — About three working days. — Perfect. Thank you very much for your help."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["parcel", "a box you send or receive by post"],
+            ["replacement", "a new thing instead of a broken one"],
+            ["helpline", "a phone number for help or information"],
+            ["delivery", "bringing goods to your home"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The jacket was too small, so I ___ it to the shop and got my money back.", "answers": ["returned"], "options": ["delivered", "ordered", "returned", "damaged"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "I was ___ hold for twenty minutes, and then the line went dead.", "options": ["in", "at", "on", "with"], "answer": 2 },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "Can I ___ this shirt for a bigger size?", "options": ["order for", "return back", "replace on", "exchange"], "answer": 3, "explanation": "exchange something for something." },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which request should have a RISING voice at the end?",
+          "options": ["Could you help me, please?", "When does the shop open?", "Where can I find the manager?", "How much is this?"],
+          "answer": 0,
+          "explanation": "Yes/no requests usually rise. Wh-questions usually fall."
+        },
+        { "type": "tfng", "skill": "listening", "prompt": "In the conversation, Erdene asks for a refund.", "answer": "false", "explanation": "She chooses a replacement." },
+        { "type": "mcq", "skill": "speaking", "tag": "function", "prompt": "Which phrase politely introduces a problem?", "options": ["Your shop is terrible.", "I'm afraid there's a problem with my order.", "Give me my money back.", "What's wrong with you?"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-10-l4",
+      "title": "Writing a complaint",
+      "focus": "writing",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Make polite requests with Could you…?, Would you mind…? and I was wondering if…",
+        "Use 8 words and 6 phrases for complaining politely in writing",
+        "Write a formal email of complaint (110–140 words)"
+      ],
+      "warmup": {
+        "intro": "Have you ever complained about a product or a service? Did you do it by phone, in person or in writing?",
+        "questions": [
+          { "type": "mcq", "prompt": "You write to a company you don't know. Which opening is best?", "options": ["Hi mate,", "Hey there!", "Dear Sir or Madam,", "What's up?"], "answer": 2, "skill": "writing", "tag": "register" },
+          { "type": "mcq", "prompt": "Would you mind ___ me a receipt?", "options": ["to give", "giving", "give"], "answer": 1, "skill": "grammar", "explanation": "Would you mind + -ing." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "request",
+          "pos": "noun / verb",
+          "ipa": "/rɪˈkwest/",
+          "definition": "the act of asking for something politely or formally (noun); to ask for something in this way (verb)",
+          "mn": "хүсэлт; (албан ёсоор) хүсэх",
+          "examples": ["I sent a request for a refund, but nobody replied.", "Guests can request an extra pillow at reception."],
+          "collocations": ["make a request", "a request for something", "on request", "a polite request"],
+          "synonyms": ["ask for"],
+          "antonyms": [],
+          "mistake": "Say 'a request for a refund', not 'a request of a refund'.",
+          "note": "'On request' = if you ask for it: 'Free parking is available on request.'",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "inconvenience",
+          "pos": "noun",
+          "ipa": "/ˌɪnkənˈviːniəns/",
+          "definition": "a small problem that makes things difficult or uncomfortable for you",
+          "mn": "тааламжгүй байдал, төвөг",
+          "examples": ["We apologise for any inconvenience.", "The delay caused a lot of inconvenience to our guests."],
+          "collocations": ["cause inconvenience", "apologise for the inconvenience", "any inconvenience", "great inconvenience"],
+          "synonyms": ["trouble"],
+          "antonyms": [],
+          "note": "Formal. You often see it on notices and in letters: 'We are sorry for any inconvenience.'",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "unacceptable",
+          "pos": "adjective",
+          "ipa": "/ˌʌnəkˈseptəbl/",
+          "definition": "too bad to be allowed or accepted",
+          "mn": "хүлээн зөвшөөрөх боломжгүй, зохисгүй",
+          "examples": ["A three-week delay is unacceptable.", "The way the staff spoke to us was completely unacceptable."],
+          "collocations": ["completely unacceptable", "totally unacceptable", "unacceptable behaviour", "find something unacceptable"],
+          "synonyms": [],
+          "antonyms": ["acceptable"],
+          "note": "A strong word. Use it in a complaint when the problem is serious, not for small problems.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "dissatisfied",
+          "pos": "adjective",
+          "ipa": "/dɪsˈsætɪsfaɪd/",
+          "definition": "not happy because something is not as good as you expected",
+          "mn": "сэтгэл ханамжгүй",
+          "examples": ["I am very dissatisfied with the service I received.", "Dissatisfied customers can ask for their money back."],
+          "collocations": ["dissatisfied with something", "very dissatisfied", "a dissatisfied customer", "feel dissatisfied"],
+          "synonyms": ["unhappy", "disappointed"],
+          "antonyms": ["satisfied"],
+          "mistake": "Use 'with': 'dissatisfied with the service', not 'dissatisfied from' or 'dissatisfied of'.",
+          "note": "More formal than 'unhappy'. Natural in complaint letters.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "resolve",
+          "pos": "verb",
+          "ipa": "/rɪˈzɒlv/",
+          "definition": "to find an answer to a problem",
+          "mn": "(асуудлыг) шийдвэрлэх, зохицуулах",
+          "examples": ["I hope we can resolve this problem quickly.", "The company resolved my complaint within two days."],
+          "collocations": ["resolve a problem", "resolve a complaint", "resolve the issue", "hard to resolve"],
+          "synonyms": ["solve", "sort out"],
+          "antonyms": [],
+          "note": "More formal than 'solve' or 'sort out'. Very common in business English.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "overcharge",
+          "pos": "verb",
+          "ipa": "/ˌəʊvəˈtʃɑːdʒ/",
+          "definition": "to ask someone to pay too much money for something",
+          "mn": "илүү үнэ тооцох, илүү төлбөр авах",
+          "examples": ["The restaurant overcharged us for the drinks.", "I think I was overcharged: the bill says forty pounds, but the menu price was thirty."],
+          "collocations": ["be overcharged", "overcharge a customer", "overcharge for something", "overcharged by ten pounds"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'They overcharged me' or 'I was overcharged', not 'They overcharged to me'.",
+          "note": "The passive is very common: 'I was overcharged.'",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "reply",
+          "pos": "verb / noun",
+          "ipa": "/rɪˈplaɪ/",
+          "definition": "to answer someone in speech or in writing",
+          "mn": "хариу өгөх, хариулах; хариу",
+          "examples": ["I wrote to the company two weeks ago, but nobody has replied.", "I'm still waiting for a reply to my email."],
+          "collocations": ["reply to an email", "reply to a message", "wait for a reply", "a quick reply"],
+          "synonyms": ["answer"],
+          "antonyms": [],
+          "mistake": "Say 'reply to an email', not 'reply an email'. (But you can say 'answer an email'.)",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "reasonable",
+          "pos": "adjective",
+          "ipa": "/ˈriːznəbl/",
+          "definition": "fair and sensible; for a price, not too high",
+          "mn": "боломжийн, үндэслэлтэй; (үнэ) хэт өндөр биш",
+          "examples": ["The prices in this café are very reasonable.", "It's reasonable to expect a reply within a week."],
+          "collocations": ["a reasonable price", "a reasonable request", "perfectly reasonable", "within a reasonable time"],
+          "synonyms": ["fair"],
+          "antonyms": ["unreasonable"],
+          "mistake": "For prices, 'reasonable' means 'not too expensive'. It doesn't mean 'cheap'.",
+          "level": "B1+",
+          "difficulty": 3
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "I'd like to make a complaint.",
+          "meaning": "I want to tell you formally about a problem.",
+          "mn": "Би гомдол гаргамаар байна.",
+          "register": "neutral",
+          "whenToUse": "At the start of a complaint, in person, on the phone or in writing. It is clear and polite. Follow it with the facts.",
+          "example": "I'd like to make a complaint about the service I received yesterday."
+        },
+        {
+          "phrase": "I'm afraid there's a problem with…",
+          "meaning": "a polite way to start giving bad news or a problem",
+          "mn": "Харамсалтай нь … -д асуудал гарсан байна.",
+          "register": "neutral",
+          "whenToUse": "Before you explain a problem. 'I'm afraid' is softer than 'There is a problem'. It doesn't mean you are scared.",
+          "example": "I'm afraid there's a problem with my order."
+        },
+        {
+          "phrase": "I was wondering if you could…",
+          "meaning": "a very polite way to ask someone to do something",
+          "mn": "Та … хийж өгч чадах болов уу гэж бодож байсан юм.",
+          "register": "neutral",
+          "whenToUse": "In speech and in emails, when you ask a stranger for something. Use could (not can) after wondering if.",
+          "example": "I was wondering if you could send me a replacement."
+        },
+        {
+          "phrase": "I would be grateful if you could…",
+          "meaning": "a formal way to ask for something in writing",
+          "mn": "Та … хийж өгвөл би талархах болно.",
+          "register": "formal",
+          "whenToUse": "In formal emails and letters to companies. Too formal for friends or for speech in a shop.",
+          "example": "I would be grateful if you could reply within a week."
+        },
+        {
+          "phrase": "Could I speak to the manager, please?",
+          "meaning": "a polite way to ask to talk to someone more senior",
+          "mn": "Менежертэй уулзаж болох уу?",
+          "register": "neutral",
+          "whenToUse": "When the assistant cannot solve your problem. Stay calm and polite; it works better than shouting.",
+          "example": "I'm sorry, but could I speak to the manager, please?"
+        },
+        {
+          "phrase": "I look forward to hearing from you.",
+          "meaning": "a polite way to end a formal email and ask for a reply",
+          "mn": "Таны хариуг хүлээж байна.",
+          "register": "formal",
+          "whenToUse": "At the end of a formal email or letter, just before 'Yours faithfully' or 'Yours sincerely'.",
+          "example": "I look forward to hearing from you."
+        }
+      ],
+      "grammar": "polite-requests",
+      "writing": {
+        "id": "w-complaint-email",
+        "type": "email_formal",
+        "prompt": "You ordered a winter coat online. It arrived with a broken zip. You phoned the helpline, but you were on hold for half an hour and nobody answered. Write an email (110–140 words) to the company's customer service. Explain what happened, say that you are dissatisfied, and politely ask for a replacement or a refund.",
+        "promptMn": "Та онлайнаар өвлийн цув захиалсан. Цув нь цахилгаан товч нь эвдэрсэн ирсэн. Лавлах утас руу залгахад хагас цаг хүлээлгэнд байсан ч хэн ч хариулсангүй. Компанийн хэрэглэгчийн үйлчилгээнд и-мэйл (110–140 үг) бичээрэй: юу болсныг тайлбарлаж, сэтгэл ханамжгүй байгаагаа хэлж, солих эсвэл мөнгөө буцаахыг эелдгээр хүс.",
+        "register": "formal",
+        "minWords": 110,
+        "maxWords": 140,
+        "points": [
+          "Say what you ordered and what the problem is",
+          "Say what happened when you phoned (passive: I was put on hold)",
+          "Say that you are dissatisfied",
+          "Make a polite request (I was wondering if… / I would be grateful if…)",
+          "End formally"
+        ],
+        "phrases": [
+          "Dear Sir or Madam,",
+          "I am writing to complain about…",
+          "I was wondering if you could…",
+          "I would be grateful if you could…",
+          "I look forward to hearing from you.",
+          "Yours faithfully,"
+        ],
+        "targetWords": ["dissatisfied", "resolve", "replacement", "reply", "unacceptable"],
+        "sample": "Dear Sir or Madam,\n\nI am writing to complain about an order that I received yesterday (order number 48215). I ordered a winter coat from your website, but when the parcel arrived, the zip was broken.\n\nI phoned your helpline this morning, but I was put on hold for thirty minutes and nobody answered. Waiting for so long is unacceptable, and I am very dissatisfied with the service.\n\nI was wondering if you could send me a replacement coat as soon as possible. If this is not possible, I would be grateful if you could refund the full price of £60. Would you mind confirming by email how long this will take? I hope that you can resolve this problem quickly.\n\nI look forward to hearing from you.\n\nYours faithfully,\nSaran Bold"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "Would you mind ___ the receipt in the bag?", "options": ["putting", "to put", "put"], "answer": 0, "explanation": "Would you mind + -ing." },
+        { "type": "gap", "skill": "grammar", "prompt": "I was wondering if you ___ change this for a larger size.", "answers": ["could"], "options": ["could", "must", "shall"], "explanation": "I was wondering if you could…" },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Could you to send me an email?", "answers": ["Could you send me an email?"], "explanation": "No 'to' after could you." },
+        { "type": "mcq", "skill": "grammar", "prompt": "'Would you mind opening the window?' You agree. What do you say?", "options": ["Yes, of course.", "Yes, I would.", "No, not at all.", "No, I wouldn't open it."], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I am very ___ with the service. I'd like to speak to the manager.", "answers": ["dissatisfied"], "options": ["dissatisfied", "reasonable", "overcharged", "unacceptable"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The restaurant ___ us. The bill was ten pounds more than the menu prices.", "options": ["overcharged", "replied", "resolved", "requested"], "answer": 0 },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is best to end a formal email of complaint?", "options": ["Bye for now!", "I look forward to hearing from you.", "Write back soon!", "See you later."], "answer": 1 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-green-door-books",
+      "title": "The Shop That Listens",
+      "genre": "article",
+      "text": [
+        "Green Door Books is a small online bookshop run by a married couple, Bilguun and Anna. The business was started in their kitchen in 2018, and today it sends about two hundred parcels every week.",
+        "At first, things didn't go well. Many parcels were delivered late, and some books arrived damaged because they were wrapped in thin paper. Customers were unhappy, and the couple received a lot of complaints. 'We were so embarrassed,' says Anna. 'We nearly closed the shop.'",
+        "Then they changed three things. First, every book is now wrapped in strong cardboard. Second, all emails are answered within twenty-four hours, even at weekends. Third, if a customer is not happy, the money is paid back at once. There are no forms and no questions.",
+        "The results were surprising. Fewer parcels are returned today than two years ago, and the shop's customers are much happier. Many of them now write kind reviews. 'A good complaint is a gift,' says Bilguun. 'It tells you what to fix.' Anna also writes a short thank-you note by hand for every parcel, and customers say that this small thing makes them smile.",
+        "Green Door Books is still small, and its prices are not the lowest. But customers keep coming back, because they know that somebody will always answer their emails."
+      ],
+      "glossary": [
+        { "term": "wrapped", "meaning": "covered with paper or plastic to protect something", "mn": "ороосон, боосон" },
+        { "term": "at once", "meaning": "immediately; without waiting", "mn": "тэр дор нь, шууд" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "How to wrap parcels safely",
+            "Why online bookshops are cheaper than real shops",
+            "How a small online shop improved by listening to its customers",
+            "A couple who closed their business"
+          ],
+          "answer": 2
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Green Door Books was started in 2018.", "answer": "true", "explanation": "Paragraph 1: 'started in their kitchen in 2018'." },
+        { "type": "tfng", "tag": "detail", "prompt": "At the beginning, all the parcels arrived on time.", "answer": "false", "explanation": "Paragraph 2: many parcels were delivered late." },
+        { "type": "tfng", "tag": "detail", "prompt": "Bilguun and Anna have two children.", "answer": "not_given", "explanation": "We only know that they are a married couple." },
+        { "type": "short", "tag": "detail", "prompt": "How quickly are emails answered?", "answers": ["within twenty-four hours", "within 24 hours", "twenty-four hours", "24 hours"], "explanation": "Paragraph 3: 'within twenty-four hours'." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'paid back at once' means paid back…", "options": ["slowly", "only in part", "only after filling in a form", "immediately"], "answer": 3 },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "At first, the parcels were {1} and some books arrived {2}. Now, if a customer is unhappy, the money is paid {3} at once.",
+          "bank": ["late", "damaged", "back", "cheaper", "wrapped"],
+          "answers": ["late", "damaged", "back"]
+        },
+        { "type": "mcq", "tag": "attitude", "prompt": "What does Bilguun mean by 'A good complaint is a gift'?", "options": ["A complaint helps the shop to get better.", "He likes angry customers.", "Customers should get presents.", "Complaints are always fair."], "answer": 0 }
+      ]
+    },
+    "listening": {
+      "id": "t-jacket-shop",
+      "title": "Buying a jacket",
+      "kind": "conversation",
+      "context": "Tom is in a clothes shop. He wants to buy a jacket and talks to a shop assistant, Leila.",
+      "speakers": [
+        { "name": "Leila", "voice": "female", "accent": "en-GB" },
+        { "name": "Tom", "voice": "male", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Leila", "text": "Hello, can I help you with anything?" },
+        { "speaker": "Tom", "text": "Yes, please. I was wondering if you had this black jacket in a medium. I tried the large, but it's too big." },
+        { "speaker": "Leila", "text": "Let me check. Oh, I'm afraid the medium is out of stock in black. But we have it in dark blue." },
+        { "speaker": "Tom", "text": "Dark blue is fine. Could I try it on, please?" },
+        { "speaker": "Leila", "text": "Of course. The fitting rooms are at the back, on the left." },
+        { "speaker": "Tom", "text": "It fits perfectly, thanks. How much is it?" },
+        { "speaker": "Leila", "text": "It was a hundred and twenty pounds, but it's in the sale, so today it costs eighty." },
+        { "speaker": "Tom", "text": "Great. And I've got a ten-pound voucher from my birthday. Can I use it?" },
+        { "speaker": "Leila", "text": "Yes, you can. So that's seventy pounds. Would you like to pay by card or in cash?" },
+        { "speaker": "Tom", "text": "Contactless, please. There you go. Could I have a receipt, please?" },
+        { "speaker": "Leila", "text": "Of course. And if you change your mind, the jacket can be returned within thirty days. Just keep the receipt." },
+        { "speaker": "Tom", "text": "Thank you. That's very helpful. Have a nice day." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is Tom doing?", "options": ["Returning a jacket", "Buying a jacket", "Complaining about a price", "Looking for a job"], "answer": 1 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Why can't Tom buy the black jacket in a medium?", "options": ["It is too expensive.", "It is damaged.", "It is out of stock.", "It is second-hand."], "answer": 2 },
+        { "type": "mcq", "tag": "detail", "prompt": "How much does Tom pay in the end?", "options": ["Eighty pounds", "A hundred and twenty pounds", "Sixty pounds", "Seventy pounds"], "answer": 3, "explanation": "Eighty pounds in the sale, minus the ten-pound voucher." },
+        { "type": "tfng", "tag": "detail", "prompt": "Tom pays in cash.", "answer": "false", "explanation": "He pays contactless." },
+        { "type": "tfng", "tag": "detail", "prompt": "The jacket can be returned within thirty days.", "answer": "true" },
+        { "type": "gap", "tag": "detail", "prompt": "Leila tells Tom to keep the ___.", "answers": ["receipt"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Tom has bought something from this shop before.", "answer": "not_given" }
+      ],
+      "expressions": [
+        { "phrase": "I was wondering if you had…", "meaning": "a polite way to ask if a shop has something", "mn": "Танайд … байгаа болов уу гэж бодож байсан юм." },
+        { "phrase": "There you go.", "meaning": "something you say when you give someone something", "mn": "Ингээд авна уу. / Заа, авлаа." },
+        { "phrase": "if you change your mind", "meaning": "if you decide something different later", "mn": "хэрэв санаа тань өөрчлөгдвөл" }
+      ]
+    },
+    "writing": {
+      "id": "t-stolen-wallet",
+      "type": "message",
+      "prompt": "Your friend Sam is visiting you next week. Yesterday your wallet was stolen. Write a message to Sam (80–110 words). Explain what happened, politely ask Sam to lend you some money, say when you will pay it back, and ask for one more small favour.",
+      "promptMn": "Найз Сэм дараа долоо хоногт танд зочилно. Өчигдөр таны түрийвч хулгайд алдагдсан. Сэмд зурвас (80–110 үг) бичээрэй: юу болсныг тайлбарлаж, мөнгө зээлдүүлэхийг эелдгээр хүсэж, хэзээ буцааж төлөхөө хэлж, өөр нэг жижиг тусламж хүс.",
+      "register": "informal",
+      "minWords": 80,
+      "maxWords": 110,
+      "points": [
+        "Say what happened (my wallet was stolen)",
+        "Ask politely for a loan (Could you…? / I was wondering if…)",
+        "Say when you will pay back the money",
+        "Ask for one more small favour (Would you mind…?)"
+      ],
+      "phrases": [
+        "I'm afraid I have some bad news.",
+        "I was wondering if you could…",
+        "I'll pay you back…",
+        "Would you mind…?",
+        "Thanks so much!"
+      ],
+      "targetWords": ["lend", "pay back", "cash", "cash machine"],
+      "sample": "Hi Sam,\n\nI'm afraid I have some bad news. My wallet was stolen on the bus yesterday, and all my cash and cards were in it. I phoned the bank, and they blocked my cards, but a new one will take a week to arrive.\n\nI was wondering if you could lend me fifty pounds when you come on Tuesday? I'll pay you back as soon as I get my new card. Also, would you mind bringing my charger? I think I left it at your flat last month.\n\nThanks so much, and see you soon!\nSaran"
+    },
+    "speaking": {
+      "id": "t-online-or-shops",
+      "type": "opinion",
+      "prompt": "Is it better to shop online or in real shops? Give your opinion and your reasons.",
+      "promptMn": "Онлайнаар худалдан авалт хийх нь дээр үү, бодит дэлгүүрт хэсэх нь дээр үү? Санал бодол, шалтгаанаа хэлээрэй.",
+      "points": ["Your opinion", "Advantages of online shopping", "Advantages of real shops", "Your conclusion"],
+      "phrases": ["In my opinion, …", "On the one hand, … On the other hand, …", "Things are delivered…", "I'd rather… because…"],
+      "targetWords": ["bargain", "queue", "delivery", "return", "try on"],
+      "prepSeconds": 45,
+      "speakSeconds": 90,
+      "sample": "In my opinion, online shopping is better for most things, but not for clothes. On the one hand, you can compare prices, find a bargain and avoid the queue at the checkout. Things are delivered to your door, and you don't have to carry heavy bags. On the other hand, you can't try things on, so clothes often don't fit, and returning them is a hassle. In a real shop you can see and touch things, and you can take them home at once. So I buy books and electronics online, but I go to a shop when I need new shoes."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The window ___ by the children yesterday.", "options": ["was broken", "broke", "were broken"], "answer": 0 },
+      { "type": "mcq", "skill": "grammar", "prompt": "These bags ___ in a small factory near the city.", "options": ["make", "is made", "are made"], "answer": 2 },
+      { "type": "gap", "skill": "grammar", "prompt": "My bike ___ (steal) last week, so now I walk to work.", "answers": ["was stolen"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The parcels was delivered to the wrong address.", "answers": ["The parcels were delivered to the wrong address."] },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given.", "sentence": "They didn't send the order on time.", "keyword": "wasn't", "answers": ["The order wasn't sent on time.", "The order was not sent on time."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["Where this jacket was made?", "Where was this jacket made?", "Where was made this jacket?"], "answer": 1 },
+      { "type": "mcq", "skill": "grammar", "tag": "function", "prompt": "The shop assistant is busy. You need help. What is the most polite thing to say?", "options": ["Come here.", "Help me, please.", "I need help now.", "Excuse me, could you help me for a moment?"], "answer": 3 },
+      { "type": "gap", "skill": "grammar", "prompt": "Would you mind ___ (close) the door?", "answers": ["closing"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Would you mind to lend me some money?", "answers": ["Would you mind lending me some money?"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "If you pay ___, you touch your card on the machine and you don't need to put in a PIN.", "options": ["contactless", "second-hand", "on hold", "out of stock"], "answer": 0 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I'd like to ___ this jumper for a bigger one, please.", "answers": ["exchange"], "options": ["afford", "borrow", "exchange", "queue"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A 'bargain' is something that…", "options": ["costs more than usual", "is out of stock", "you buy for a low price", "is broken"], "answer": 2 }
+    ]
+  }
+}

@@ -1,0 +1,949 @@
+{
+  "id": "b1p-05",
+  "level": "B1+",
+  "order": 5,
+  "title": "The World of Work",
+  "topic": "Careers",
+  "description": "Apply for jobs, prepare for interviews, talk about office life and write formal emails with confidence.",
+  "descriptionMn": "Ажилд өргөдөл гаргах, ажлын ярилцлагад бэлтгэх, оффисын амьдралын тухай ярих, албан имэйлийг итгэлтэй бичих.",
+  "objectives": [
+    { "text": "Use defining relative clauses (who, which, that, whose, where) to say exactly which person, thing or place you mean", "skills": ["grammar", "speaking"] },
+    { "text": "Use non-defining relative clauses with commas to add extra information, especially in formal writing", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for recruitment, office life and job interviews (vacancy, shortlist, line manager, initiative, notice period)", "skills": ["vocabulary"] },
+    { "text": "Understand an article about how employers read job applications and a podcast interview with a recruiter", "skills": ["reading", "listening"] },
+    { "text": "Describe your ideal job and answer interview questions with a short, clear story, pausing naturally in long sentences", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a formal application email with the correct opening, polite requests and closing", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Defining relative clauses: who, which, that, whose, where", "Non-defining relative clauses: extra information with commas"],
+    "vocabulary": ["recruitment and job applications", "office life", "job interviews", "formal email language"],
+    "reading": "A magazine article about how recruiters read job applications",
+    "listening": "A careers podcast in which a recruiter gives advice on interview questions",
+    "speaking": "Describe your ideal job, and answer three interview questions with a real example",
+    "writing": "A formal email applying for a job",
+    "pronunciation": "Pauses and intonation in defining and non-defining relative clauses"
+  },
+  "grammar": [
+    {
+      "id": "defining-relative-clauses",
+      "title": "Defining relative clauses: who, which, that, whose, where",
+      "level": "B1+",
+      "summary": "A defining relative clause tells us which person or thing we mean: 'the candidate who got the job'. Use who or that for people, which or that for things, whose for possession and where for places. There are no commas, and you can leave out who, which or that when it is the object of the clause.",
+      "summaryMn": "Тодорхойлох хамаарах өгүүлбэр (defining relative clause) нь яг аль хүн, аль зүйлийн тухай ярьж байгааг заана: 'the candidate who got the job' (ажилд орсон горилогч). Хүнд who/that, юманд which/that, харьяалалд whose, газарт where хэрэглэнэ. Таслал тавихгүй. Who/which/that нь хамаарах өгүүлбэрийнхээ тусагдахуун бол орхиж болно. Монгол хэлэнд тодотгол нь нэр үгийнхээ ӨМНӨ ордог ('миний ажилладаг компани'), харин англи хэлэнд нэр үгийн АРД who/which/that-аар холбогдож ордог тул холбох үгийг орхих, эсвэл илүү төлөөний үг (he, it) нэмэх алдаа их гардаг.",
+      "structure": [
+        "People: noun + who / that + verb → the manager who interviewed me · the people that work here",
+        "Things: noun + which / that + verb → a job which pays well · the email that arrived this morning",
+        "Possession: noun + whose + noun → a colleague whose desk is next to mine",
+        "Places: noun + where + subject + verb → the office where I work",
+        "The object pronoun can be left out → the job (that) I applied for · the woman (who) I met",
+        "The subject pronoun can NOT be left out → the woman who met me (NOT the woman met me)",
+        "Prepositions usually go at the end → the company (that) I work for · the people (who) I work with"
+      ],
+      "usage": [
+        { "use": "Say which person you mean", "example": "The woman who interviewed me was very friendly.", "useMn": "Аль хүний тухай ярьж байгааг тодорхойлох" },
+        { "use": "Say which thing you mean", "example": "Did you get the email that I sent this morning?", "useMn": "Аль зүйлийн тухай ярьж байгааг тодорхойлох" },
+        { "use": "Define a type of person, job or thing", "example": "A recruiter is someone who finds new staff for a company.", "useMn": "Хүн, ажил, юмны төрлийг тодорхойлж тайлбарлах" },
+        { "use": "Talk about possession with whose", "example": "We need a candidate whose English is excellent.", "useMn": "Whose-оор харьяалал заах (англи хэл нь маш сайн горилогч)" },
+        { "use": "Talk about places with where", "example": "This is the room where we hold our meetings.", "useMn": "Where-ээр газар, байршлыг тодорхойлох" }
+      ],
+      "examples": [
+        { "en": "The applicant who impressed us most had no degree.", "note": "who = the subject of 'impressed', so it can't be left out." },
+        { "en": "The job I applied for was in Singapore.", "note": "The object pronoun (that / which) is left out; the preposition 'for' stays at the end." },
+        { "en": "She works for a company that makes medical equipment.", "note": "that = which. In speech, 'that' is more common than 'which'." },
+        { "en": "He's the colleague whose laptop was stolen.", "note": "whose + noun — never 'who's laptop' or 'who his laptop'." },
+        { "en": "Is there a café near the building where you work?", "note": "where = in which. Don't add 'in' at the end." }
+      ],
+      "contrast": {
+        "with": "Subject and object relative clauses",
+        "pairs": [
+          { "a": "the manager who hired me", "b": "the manager (who) I met", "why": "In a, 'who' is the subject of 'hired', so you must keep it. In b, 'I' is the subject and 'who' is the object, so you can leave it out.", "whyMn": "a-д 'who' нь 'hired'-ийн эзэн тул заавал байна. b-д эзэн нь 'I', 'who' нь тусагдахуун тул орхиж болно." },
+          { "a": "the office where I work", "b": "the office (that) I work in", "why": "Use 'where' without a preposition, or 'that / which' with the preposition at the end — not 'the office where I work in'.", "whyMn": "'Where'-ийг угтвар үггүй хэрэглэнэ, эсвэл 'that / which'-ийг төгсгөлд нь угтвар үгтэй хэрэглэнэ. 'The office where I work in' гэж хэлэхгүй." },
+          { "a": "the people who work here", "b": "the company which employs them", "why": "who for people, which for things. 'That' is possible for both.", "whyMn": "Хүнд who, юманд which. 'That' нь хоёуланд нь болно." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "The man works in the next office is my line manager.", "right": "The man who works in the next office is my line manager.", "why": "You can't leave out a relative pronoun that is the subject of its clause.", "whyMn": "Хамаарах өгүүлбэрийн эзэн болж буй who/that-ийг орхиж болохгүй. Монголоор 'хажуу өрөөнд ажилладаг хүн' гэхэд холбох үг байдаггүй ч англиар заавал who/that орно." },
+        { "wrong": "The woman who she interviewed me was very kind.", "right": "The woman who interviewed me was very kind.", "why": "'Who' is already the subject. Don't add he, she, it or they after it.", "whyMn": "'Who' өөрөө эзэн болж байгаа тул араас нь he / she / it / they нэмж болохгүй." },
+        { "wrong": "This is the job that I applied for it.", "right": "This is the job that I applied for.", "why": "'That' replaces 'it', so don't repeat the object.", "whyMn": "'That' нь 'it'-ийг орлож байгаа тул тусагдахууныг дахин хэлэхгүй." },
+        { "wrong": "I have a colleague which speaks five languages.", "right": "I have a colleague who speaks five languages.", "why": "Use who (or that) for people. 'Which' is only for things.", "whyMn": "Хүнд who (эсвэл that) хэрэглэнэ. 'Which' нь зөвхөн юманд хэрэглэгдэнэ." },
+        { "wrong": "Everything what she said was true.", "right": "Everything that she said was true.", "why": "After a noun, or after everything / something / all, use 'that' (or nothing), not 'what'.", "whyMn": "Нэр үг болон everything / something / all-ийн дараа 'what' биш, 'that' хэрэглэнэ (эсвэл орхино)." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The recruiter ___ called me yesterday wants a second interview.", "options": ["which", "who", "whose"], "answer": 1, "explanation": "A person, and the subject of 'called' → who." },
+        { "type": "mcq", "prompt": "We're looking for someone ___ first language is Mongolian.", "options": ["who", "that", "whose"], "answer": 2, "explanation": "Possession (their first language) → whose + noun." },
+        { "type": "mcq", "prompt": "This is the building ___ I had my first job interview.", "options": ["where", "which", "who"], "answer": 0, "explanation": "A place + subject + verb → where." },
+        { "type": "mcq", "prompt": "In which sentence can you leave out 'that'?", "options": ["The company that hired me is in Erdenet.", "The email that arrived this morning was from HR.", "The form that I filled in was four pages long."], "answer": 2, "explanation": "In 'the form that I filled in', 'I' is the subject and 'that' is the object, so it can be left out. In the other two, 'that' is the subject." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["The manager who he interviewed me was late.", "The manager who interviewed me was late.", "The manager interviewed me was late."], "answer": 1, "explanation": "Keep 'who', and don't add 'he' after it." },
+        { "type": "mcq", "prompt": "She has a job ___ lets her work from home three days a week.", "options": ["that", "who", "where"], "answer": 0, "explanation": "A thing, and the subject of 'lets' → that / which." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "An intern is a person ___ works in a company for a short time to get experience.", "answers": ["who", "that"], "explanation": "A person, subject of 'works' → who (or that)." },
+        { "type": "gap", "prompt": "That's the colleague ___ car I borrowed last week.", "answers": ["whose"], "explanation": "Possession (the colleague's car) → whose." },
+        { "type": "transform", "prompt": "Join the sentences with a relative clause. Begin: The woman…", "sentence": "A woman interviewed me. She was the head of the department.", "answers": ["The woman who interviewed me was the head of the department.", "The woman that interviewed me was the head of the department."], "explanation": "who / that replaces 'she'; don't write 'who she'." },
+        { "type": "transform", "prompt": "Join the sentences with a relative clause. Begin: The job…", "sentence": "I applied for a job. It is in Singapore.", "answers": ["The job I applied for is in Singapore.", "The job that I applied for is in Singapore.", "The job which I applied for is in Singapore.", "The job for which I applied is in Singapore."], "explanation": "The pronoun is the object, so it can be left out. Keep the preposition 'for'." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The company that I work for it has two hundred employees.", "answers": ["The company that I work for has two hundred employees.", "The company I work for has two hundred employees.", "The company which I work for has two hundred employees.", "The company for which I work has two hundred employees."], "explanation": "'That' already replaces 'it'." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "non-defining-relative-clauses",
+      "title": "Non-defining relative clauses: extra information with commas",
+      "level": "B1+",
+      "summary": "A non-defining relative clause adds extra information about a person or thing that is already clear: 'My manager, who joined last year, is leaving.' Put commas around it, use who, which, whose or where — never that — and never leave the pronoun out. 'Which' can also comment on the whole clause before it.",
+      "summaryMn": "Нэмэлт мэдээллийн хамаарах өгүүлбэр (non-defining relative clause) нь хэн, юуны тухай ярьж байгаа нь аль хэдийн тодорхой үед нэмэлт мэдээлэл өгнө: 'My manager, who joined last year, is leaving.' Хоёр талд нь таслал тавина; who, which, whose, where хэрэглэнэ — that хэзээ ч хэрэглэхгүй, холбох үгийг орхиж болохгүй. 'Which' нь өмнөх бүхэл өгүүлбэрийг тайлбарлаж бас болно ('…, which was a surprise' — 'энэ нь гэнэтийн зүйл байлаа'). Энэ бүтэц албан имэйл, бичгийн хэлэнд их тохиолддог.",
+      "structure": [
+        "People: …, who + verb …, → Ms Bold, who leads the sales team, will interview you.",
+        "Things: …, which + verb …, → The Tokyo office, which opened in 2020, has fifty staff.",
+        "Possession: …, whose + noun …, → Mr Lee, whose team won the award, has been promoted.",
+        "Places: …, where + subject + verb → I grew up in Darkhan, where my parents still live.",
+        "The whole clause: …, which + verb → She got the job, which surprised everyone.",
+        "At the end of a sentence, one comma is enough → I am applying for the role of analyst, which was advertised on your website.",
+        "NOT 'that' · NOT without a pronoun · NOT without commas"
+      ],
+      "usage": [
+        { "use": "Add extra information about a person", "example": "Our director, who started as an intern, has worked here for twenty years.", "useMn": "Хүний тухай нэмэлт мэдээлэл өгөх" },
+        { "use": "Add extra information about a thing or an event", "example": "The interview, which lasted an hour, went very well.", "useMn": "Юм, үйл явдлын тухай нэмэлт мэдээлэл өгөх" },
+        { "use": "Comment on the whole idea before it", "example": "The company offered me the job, which was a wonderful surprise.", "useMn": "Өмнөх бүхэл өгүүлбэрийн санааг тайлбарлах, дүгнэх (', which …' — 'энэ нь …')" },
+        { "use": "Join two facts in one sentence in formal writing", "example": "I am currently working at Khan Bank, where I am responsible for customer accounts.", "useMn": "Албан бичгийн хэлэнд хоёр баримтыг нэг өгүүлбэрт нэгтгэх" }
+      ],
+      "examples": [
+        { "en": "My line manager, who is from Canada, speaks a little Mongolian.", "note": "I have only one line manager, so the clause is extra information." },
+        { "en": "I attach my CV, which gives full details of my experience.", "note": "Very common in application emails." },
+        { "en": "We moved to an open-plan office, which I didn't like at first.", "note": "which = the fact that we moved." },
+        { "en": "Sarah, whose desk is next to mine, is always on the phone.", "note": "whose + noun, between two commas." },
+        { "en": "My previous job, which I left in May, was in a call centre.", "note": "'Which' is the object here, but it still can't be left out." }
+      ],
+      "contrast": {
+        "with": "Defining relative clauses",
+        "pairs": [
+          { "a": "The candidates who had experience were invited to an interview.", "b": "The candidates, who had experience, were invited to an interview.", "why": "Without commas: only the candidates with experience were invited. With commas: all the candidates were invited — and, by the way, they all had experience.", "whyMn": "Таслалгүй бол: зөвхөн туршлагатай горилогчдыг урьсан. Таслалтай бол: бүх горилогчийг урьсан бөгөөд тэд бүгд туршлагатай байсан." },
+          { "a": "My brother who works in Seoul is an engineer.", "b": "My brother, who works in Seoul, is an engineer.", "why": "a: I have more than one brother, and the clause says which one. b: I have one brother, and the clause only adds information.", "whyMn": "a: Надад хэд хэдэн ах дүү бий, хамаарах өгүүлбэр нь алийг нь хэлж байгааг заана. b: Надад ганц ах (дүү) бий, хамаарах өгүүлбэр нь зөвхөн нэмэлт мэдээлэл өгч байна." },
+          { "a": "This is the report (that) I wrote.", "b": "This report, which I wrote last week, is thirty pages long.", "why": "Defining: that or which, and the object pronoun can be left out. Non-defining: only which, with commas, and it can't be left out.", "whyMn": "Тодорхойлох өгүүлбэрт that/which хоёулаа болно, тусагдахуун бол орхиж ч болно. Нэмэлт мэдээллийн өгүүлбэрт зөвхөн which, заавал таслалтай, орхиж болохгүй." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "My manager, that started last month, is very young.", "right": "My manager, who started last month, is very young.", "why": "Never use 'that' in a non-defining clause. Use who for people and which for things.", "whyMn": "Нэмэлт мэдээллийн (таслалтай) өгүүлбэрт 'that' хэзээ ч хэрэглэхгүй — хүнд who, юманд which." },
+        { "wrong": "Mr Batbold who is our director will meet you at ten.", "right": "Mr Batbold, who is our director, will meet you at ten.", "why": "A name already tells us who the person is, so the clause is extra information and needs commas.", "whyMn": "Нэр нь хэн болохыг аль хэдийн тодорхойлж байгаа тул хамаарах өгүүлбэр нь нэмэлт мэдээлэл болж, хоёр талдаа таслал авна." },
+        { "wrong": "He was late for the interview, what made a bad impression.", "right": "He was late for the interview, which made a bad impression.", "why": "To comment on the whole clause, use 'which', not 'what'.", "whyMn": "Өмнөх бүхэл өгүүлбэрийг тайлбарлахдаа 'what' биш, 'which' хэрэглэнэ." },
+        { "wrong": "The head office, I visited last year, is in Singapore.", "right": "The head office, which I visited last year, is in Singapore.", "why": "You can't leave out the pronoun in a non-defining clause, even when it is the object.", "whyMn": "Нэмэлт мэдээллийн өгүүлбэрт холбох үгийг тусагдахуун байсан ч орхиж болохгүй." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "Our CEO, ___ founded the company in 2010, still answers customer emails herself.", "options": ["that", "which", "who"], "answer": 2, "explanation": "A person in a non-defining clause → who (never that)." },
+        { "type": "mcq", "prompt": "I've applied to Golomt Bank, ___ has its head office in Ulaanbaatar.", "options": ["which", "that", "where"], "answer": 0, "explanation": "A thing, and the subject of 'has' → which. 'Where' would need a subject after it: where my sister works." },
+        { "type": "mcq", "prompt": "Which sentence has the correct punctuation?", "options": ["Ms Carter who manages the team, is on holiday.", "Ms Carter, who manages the team, is on holiday.", "Ms Carter, who manages the team is on holiday."], "answer": 1, "explanation": "A non-defining clause in the middle of a sentence needs a comma before it and after it." },
+        { "type": "mcq", "prompt": "'The interns, who worked hard, were offered jobs.' This means that…", "options": ["only the hard-working interns were offered jobs", "none of the interns were offered jobs", "all the interns were offered jobs"], "answer": 2, "explanation": "With commas, the clause is extra information about all the interns." },
+        { "type": "mcq", "prompt": "Nobody told me about the meeting, ___ was really annoying.", "options": ["what", "which", "that"], "answer": 1, "explanation": "'Which' comments on the whole clause before it." },
+        { "type": "mcq", "prompt": "Tom, ___ wife works in the same office, drives to work with her every day.", "options": ["whose", "who", "which"], "answer": 0, "explanation": "Possession (Tom's wife) → whose." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "My colleague Anu, ___ sits opposite me, has just been promoted.", "answers": ["who"], "explanation": "A person in a non-defining clause → who. 'That' is not possible after a comma." },
+        { "type": "gap", "prompt": "They offered me a pay rise, ___ I didn't expect at all.", "answers": ["which"], "explanation": "'Which' refers to the whole idea: they offered me a pay rise." },
+        { "type": "transform", "prompt": "Join the sentences with a non-defining relative clause. Begin: Our office, …", "sentence": "Our office is on the tenth floor. It has a wonderful view.", "answers": ["Our office, which is on the tenth floor, has a wonderful view.", "Our office, which has a wonderful view, is on the tenth floor."], "explanation": "which replaces 'it'; commas on both sides." },
+        { "type": "transform", "prompt": "Join the sentences with a non-defining relative clause. Begin: Mr Davies, …", "sentence": "Mr Davies will interview you. He is the head of marketing.", "answers": ["Mr Davies, who is the head of marketing, will interview you.", "Mr Davies, who will interview you, is the head of marketing."], "explanation": "who replaces 'he'; commas on both sides." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I am applying for the position of sales assistant, that I saw on your website.", "answers": ["I am applying for the position of sales assistant, which I saw on your website."], "explanation": "After a comma, use 'which', not 'that'." }
+      ],
+      "prerequisites": ["defining-relative-clauses"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "relative-clause-pauses",
+      "title": "Pauses and intonation in relative clauses",
+      "category": "intonation",
+      "explanation": "In speech, commas become pauses. A defining relative clause is said together with its noun in one smooth group, with no pause: 'the colleague who sits next to me'. A non-defining clause is a separate group: there is a short pause before and after it, and your voice drops a little lower for the extra information, as if it were in brackets: 'My manager | who's from Canada | speaks Mongolian.' The words who, which and that are not stressed, and 'that' is weak: /ðət/. Pausing in the right places makes long sentences much easier to follow — which is very useful in a job interview.",
+      "explanationMn": "Ярианд таслал нь завсарлага болж сонсогддог. Тодорхойлох хамаарах өгүүлбэрийг нэр үгтэй нь хамт нэг амьсгаагаар, завсарлагагүй хэлнэ: 'the colleague who sits next to me'. Харин нэмэлт мэдээллийн (non-defining) өгүүлбэр нь тусдаа бүлэг болно: өмнө болон хойно нь богино завсарлага авч, хаалтанд байгаа юм шиг дуугаа бага зэрэг намсгаж хэлнэ: 'My manager | who's from Canada | speaks Mongolian.' Who, which, that дээр өргөлт унахгүй, 'that' нь сул /ðət/ гэж дуудагдана. Зөв газар завсарлах нь урт өгүүлбэрийг ойлгомжтой болгодог — ажлын ярилцлагад маш хэрэгтэй.",
+      "items": [
+        { "display": "the colleague who sits next to me (no pause)", "say": "The colleague who sits next to me is from Brazil.", "tip": "One smooth group up to 'me'. 'Who' is quick and unstressed." },
+        { "display": "the job that I applied for — that = /ðət/", "say": "The job that I applied for is in Singapore.", "tip": "'That' is weak here: /ðət/, not /ðæt/." },
+        { "display": "the job I applied for (no pronoun)", "say": "The job I applied for is in Singapore.", "tip": "In speech, people usually leave out the object pronoun." },
+        { "display": "My manager | who's from Canada | speaks Mongolian.", "say": "My manager, who's from Canada, speaks Mongolian.", "tip": "Pause at each comma, and say the middle part a little lower and quicker." },
+        { "display": "The interview | which lasted an hour | went well.", "say": "The interview, which lasted an hour, went well.", "tip": "Your voice rises slightly on 'interview' and on 'hour', and falls at the end." },
+        { "display": "She got the job | which surprised everyone.", "say": "She got the job, which surprised everyone.", "tip": "Pause before 'which'; the voice falls at the end." },
+        { "display": "The staff who work remotely got laptops. / The staff | who work remotely | got laptops.", "say": "The staff who work remotely got laptops. The staff, who work remotely, got laptops.", "tip": "No pause = only some of the staff. Pauses = all the staff." }
+      ],
+      "shadowing": [
+        { "text": "The person who interviewed me was really friendly.", "stress": "The PERson who INterviewed me was REALLy FRIENDly.", "tip": "No pause before 'who' — it's a defining clause.", "difficult": ["interviewed"] },
+        { "text": "My last job, which I loved, was at a small travel company.", "stress": "My LAST JOB, which I LOVED, was at a SMALL TRAVel COMpany.", "tip": "Pause at both commas, and drop your voice for 'which I loved'.", "difficult": ["which I loved"] },
+        { "text": "I'm looking for a role where I can use my English.", "stress": "I'm LOOKing for a ROLE where I can USE my ENGlish.", "tip": "'where I can' is quick and weak.", "difficult": ["where I can"] },
+        { "text": "They offered me the job, which was a wonderful surprise.", "stress": "They OFFered me the JOB, which was a WONderful surPRISE.", "tip": "Pause after JOB, then fall at the end.", "difficult": ["wonderful surprise"] }
+      ],
+      "spokenForms": [
+        { "written": "the report that I wrote", "spoken": "the report /ðət/ I wrote · the report I wrote", "note": "In speech, 'that' is weak, and it is usually left out when it is the object." },
+        { "written": "the person to whom I spoke", "spoken": "the person I spoke to", "note": "'Whom' with a preposition before it is very formal. In speech, put the preposition at the end." },
+        { "written": "who is / who has", "spoken": "who's", "note": "'My manager, who's from Canada…' Don't confuse who's (= who is / who has) with whose (possession)." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-05-l1",
+      "title": "Ten seconds to impress",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words for recruitment and job applications",
+        "Understand the main idea, details and advice in a longer magazine article",
+        "Explain what makes a job application succeed or fail"
+      ],
+      "warmup": {
+        "intro": "Think about the last time you applied for something — a job, a course or a scholarship. How long do you think the reader spent on your application?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means 'a job that is available for someone to do'?", "options": ["vacation", "vacancy", "vaccine", "variety"], "answer": 1, "skill": "vocabulary", "explanation": "A vacancy is a free job. A vacation is a holiday (American English)." },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Ten Seconds to Impress'. What do you think it is about?", "options": ["How quickly employers decide about a job application", "How to run a hundred metres faster", "How to make a very short phone call"], "answer": 0, "skill": "reading", "tag": "prediction", "explanation": "'Impress' suggests that someone is judging you — here, an employer who reads your application." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "vacancy", "pos": "noun", "ipa": "/ˈveɪkənsi/",
+          "definition": "a job that is available for someone to do",
+          "mn": "сул орон тоо, сул ажлын байр",
+          "examples": ["We have a vacancy for a sales assistant in our Darkhan branch.", "There are very few vacancies for new graduates at the moment."],
+          "collocations": ["a job vacancy", "fill a vacancy", "advertise a vacancy", "a vacancy for a driver"],
+          "synonyms": ["opening"], "antonyms": [],
+          "mistake": "Say 'a vacancy FOR a teacher', not 'a vacancy of a teacher'. Don't confuse it with 'vacation' (a holiday).",
+          "note": "On a hotel sign, 'No vacancies' means that there are no free rooms.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "applicant", "pos": "noun", "ipa": "/ˈæplɪkənt/",
+          "definition": "a person who formally asks for a job or a place on a course",
+          "mn": "өргөдөл гаргагч, ажилд горилогч",
+          "examples": ["There were over two hundred applicants for the job.", "Successful applicants will be invited to an interview next week."],
+          "collocations": ["a job applicant", "a successful applicant", "applicants for the post"],
+          "synonyms": ["candidate"], "antonyms": [],
+          "mistake": "The stress is on the first syllable: AP-pli-cant — not ap-PLI-cant, like the verb 'apply'.",
+          "note": "Everyone who applies is an applicant. 'Candidate' is often used for the people who reach the interview stage.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "employer", "pos": "noun", "ipa": "/ɪmˈplɔɪə(r)/",
+          "definition": "a person or company that pays people to work for them",
+          "mn": "ажил олгогч",
+          "examples": ["My employer pays for my English lessons.", "Many employers look at your social media before they invite you to an interview."],
+          "collocations": ["a good employer", "a future employer", "your current employer", "a major employer"],
+          "synonyms": [], "antonyms": ["employee"],
+          "mistake": "Don't mix up 'employer' (the one who gives the job) and 'employee' (the one who does the job).",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "hire", "pos": "verb", "ipa": "/ˈhaɪə(r)/",
+          "definition": "to give someone a job",
+          "mn": "ажилд авах",
+          "examples": ["The company hired three new engineers last month.", "We need to hire someone who speaks Chinese."],
+          "collocations": ["hire new staff", "hire someone as a manager", "get hired", "hire and fire"],
+          "synonyms": ["employ", "take on"], "antonyms": ["fire", "dismiss"],
+          "mistake": "The company hires the person: 'They hired me last year' or 'I was hired last year', not 'I hired to the company'.",
+          "note": "In British English you can also 'hire' a car or a bike (= pay to use it for a short time).",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "recruit", "pos": "verb", "ipa": "/rɪˈkruːt/",
+          "definition": "to find new people to work for a company or join an organisation",
+          "mn": "(шинэ ажилтан) сонгон шалгаруулж авах, элсүүлэх",
+          "examples": ["The bank recruits about fifty graduates every year.", "It's getting harder to recruit experienced nurses."],
+          "collocations": ["recruit new staff", "recruit graduates", "recruit from abroad"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Spelling: r-e-c-r-u-i-t. The stress is on the second syllable: re-CRUIT.",
+          "note": "Word family: recruitment (the process), recruiter (the person whose job is to find new staff).",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "cover letter", "pos": "noun", "ipa": "/ˈkʌvə ˌletə(r)/",
+          "definition": "a letter or email that you send with your CV to explain why you want the job",
+          "mn": "CV-тэй хамт илгээдэг танилцуулга захидал, ажилд орох хүсэлтийн захидал",
+          "examples": ["Always write a new cover letter for each job.", "Her cover letter explained why she wanted to change careers."],
+          "collocations": ["write a cover letter", "send a CV and a cover letter", "a strong cover letter"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "A cover letter is not a copy of your CV. It answers one question: why do you want THIS job?",
+          "note": "British English also uses 'covering letter'. Today it is usually an email, not a paper letter.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "requirement", "pos": "noun", "ipa": "/rɪˈkwaɪəmənt/",
+          "definition": "something that you must have or do in order to get a job or a place on a course",
+          "mn": "шаардлага, тавигдах шаардлага",
+          "examples": ["A driving licence is a requirement for this job.", "Read the requirements carefully before you apply."],
+          "collocations": ["meet the requirements", "a basic requirement", "job requirements", "entry requirements"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'meet' or 'satisfy' requirements — we don't 'reach' or 'pass' them.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "relevant", "pos": "adjective", "ipa": "/ˈreləvənt/",
+          "definition": "closely connected with the subject or the job that you are talking about",
+          "mn": "холбогдолтой, хамааралтай",
+          "examples": ["Do you have any relevant experience?", "Only include information that is relevant to the job."],
+          "collocations": ["relevant experience", "relevant to the job", "relevant skills", "highly relevant"],
+          "synonyms": [], "antonyms": ["irrelevant"],
+          "mistake": "Say 'relevant TO something', not 'relevant with' or 'relevant for'. Spelling: rel-e-vant, not 'relevent'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "shortlist", "pos": "noun / verb", "ipa": "/ˈʃɔːtlɪst/",
+          "definition": "a small list of the best applicants, chosen from everyone who applied; to put someone on this list",
+          "mn": "эцсийн шатанд шалгарсан цөөн горилогчийн жагсаалт; уг жагсаалтад оруулах",
+          "examples": ["Five applicants are on the shortlist for the job.", "I've been shortlisted for an interview at the embassy."],
+          "collocations": ["be on the shortlist", "draw up a shortlist", "be shortlisted for a job"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'ON the shortlist', not 'in the shortlist'.",
+          "note": "Mainly British English. The verb is often passive: 'She was shortlisted.'",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "reference", "pos": "noun", "ipa": "/ˈrefrəns/",
+          "definition": "a letter written by someone who knows you, such as a former employer or teacher, which describes your character and abilities",
+          "mn": "тодорхойлолт (өмнөх ажил олгогч, багшийн бичсэн)",
+          "examples": ["My old manager wrote me an excellent reference.", "We will ask for two references before we offer you the job."],
+          "collocations": ["write someone a reference", "give someone a reference", "ask for references", "a good reference"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't call it a 'recommendation paper' or a 'characteristic'. The document is 'a reference'; the person who writes it is 'a referee'.",
+          "note": "'With reference to…' is also a formal phrase for starting an email.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "stand out", "pos": "phrasal verb", "ipa": "/ˌstænd ˈaʊt/",
+          "definition": "to be much better or more noticeable than other people or things",
+          "mn": "бусдаас ялгарах, тодрох",
+          "examples": ["Her application stood out because it was short and clear.", "What makes you stand out from the other candidates?"],
+          "collocations": ["stand out from the crowd", "stand out from other applicants", "really stand out"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'stand out FROM other people', not 'stand out of' or 'stand out than'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "submit", "pos": "verb", "ipa": "/səbˈmɪt/",
+          "definition": "to formally send a document, such as an application or a report, to someone so that they can consider it",
+          "mn": "(өргөдөл, баримт бичиг) албан ёсоор илгээх, өгөх",
+          "examples": ["You must submit your application by 30 June.", "I submitted my CV online and got a reply the next day."],
+          "collocations": ["submit an application", "submit a report", "submit something online", "submit by the deadline"],
+          "synonyms": ["send in", "hand in"], "antonyms": [],
+          "mistake": "Double the t: submitted, submitting.",
+          "note": "Formal. In conversation, people usually say 'send in' or 'hand in'.",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-ten-seconds",
+        "title": "Ten Seconds to Impress",
+        "genre": "article",
+        "text": [
+          "You have found the perfect vacancy. You have spent a whole evening on your application, and you finally press 'send'. What happens next? In many companies, the answer is disappointing. One well-known study, which followed recruiters' eyes as they read, found that they spent less than ten seconds on their first look at each CV. A popular job can attract hundreds of applicants, so employers simply do not have time to read every word.",
+          "In fact, the first reader may not be a person at all. Many large companies now use software that checks applications before a human sees them. The program looks for key words from the job advert — a qualification, a language, a particular skill. Applications that do not contain those words may be rejected automatically, which means that a good candidate can fail for a very simple reason.",
+          "So how can you make sure that your application reaches the shortlist? 'Read the advert like an exam question,' says Helen Marsh, who has recruited staff for international hotels for fifteen years. 'It tells you exactly what the employer wants. If the requirements include customer service and good English, those words should appear in your CV — with a real example next to them.' She also advises applicants to remove anything that is not relevant. 'I don't need to know about the swimming certificate you got when you were twelve.'",
+          "A cover letter gives you a second chance to stand out, but only if it is personal. Marsh says that she can recognise a letter which has been sent to fifty companies after one line. A good letter is short — three or four paragraphs — and answers one question: why are you the right person for this job, at this company?",
+          "Finally, check everything twice before you submit it. In one survey, more than half of the employers said that they would reject an application which contained spelling mistakes. Ask a friend to read it, check the name of the company, and make sure that the people who will write your references know that someone may contact them. 'Hiring someone is always a risk,' says Marsh. 'Your application has one job: to show me that you are a safe choice.'"
+        ],
+        "glossary": [
+          { "term": "reject", "meaning": "to say no to something; to refuse to accept it", "mn": "татгалзах, хүлээж авахгүй байх" },
+          { "term": "key word", "meaning": "an important word that a person or a computer program looks for", "mn": "түлхүүр үг" },
+          { "term": "automatically", "meaning": "by a machine, without a person deciding", "mn": "автоматаар" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why companies should stop using software to read CVs", "How employers read job applications, and how to make yours succeed", "How to answer difficult questions in a job interview", "Why most people dislike writing cover letters"], "answer": 1, "explanation": "The article explains how applications are read and gives advice from a recruiter." },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the study, recruiters spend less than ten seconds on their first look at a CV.", "answer": "true", "explanation": "Paragraph 1: 'they spent less than ten seconds on their first look at each CV'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The software that checks applications makes fewer mistakes than human recruiters.", "answer": "not_given", "explanation": "The article says software is used, but it doesn't compare its accuracy with people's." },
+          { "type": "tfng", "tag": "detail", "prompt": "Helen Marsh thinks applicants should list all their certificates, including very old ones.", "answer": "false", "explanation": "She advises removing anything that is not relevant, such as an old swimming certificate." },
+          { "type": "mcq", "tag": "detail", "prompt": "Why might a good candidate be rejected by a computer program?", "options": ["The CV is longer than two pages", "The application was sent too late", "The application does not include key words from the advert", "The candidate has applied to the company before"], "answer": 2, "explanation": "Paragraph 2: applications without the key words may be rejected automatically." },
+          { "type": "mcq", "tag": "inference", "prompt": "'Read the advert like an exam question' (paragraph 3) means that you should…", "options": ["read it very carefully to see exactly what is wanted", "answer it as quickly as possible", "feel nervous when you read it", "learn it by heart"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "How many paragraphs should a good cover letter have, according to the article?", "answers": ["three or four", "3 or 4", "3-4", "three to four", "3 to 4"], "explanation": "Paragraph 4: 'A good letter is short — three or four paragraphs'." },
+          { "type": "match", "tag": "summary", "prompt": "Match each paragraph with its main point.", "pairs": [["Paragraph 1", "Recruiters read applications very quickly"], ["Paragraph 2", "A computer may read your application first"], ["Paragraph 3", "Use the words of the job advert"], ["Paragraph 4", "Make your letter personal"], ["Paragraph 5", "Check everything before you send it"]] },
+          { "type": "mcq", "tag": "inference", "prompt": "What does Marsh mean by 'a safe choice' in the last paragraph?", "options": ["Someone who has never changed jobs", "Someone who will accept a low salary", "Someone who lives near the office", "Someone the employer can trust to do the job well"], "answer": 3, "explanation": "Hiring is a risk, so the employer wants to feel sure that the person will be good at the job." }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The company has a ___ for a part-time receptionist.", "answers": ["vacancy"], "options": ["reference", "requirement", "vacancy", "shortlist"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "An 'applicant' is a person who…", "options": ["offers jobs to other people", "has formally asked for a job", "writes references", "has just retired"], "answer": 1 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["meet", "the requirements"], ["submit", "an application"], ["relevant", "experience"], ["stand out", "from the crowd"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "My previous manager agreed to write me a ___ for my new job.", "answers": ["reference"], "options": ["reference", "vacancy", "requirement", "shortlist"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'We hired her in March' means that…", "options": ["she left the company in March", "she applied in March", "she was interviewed in March", "the company gave her a job in March"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Out of 120 applicants, only six were put on the ___ and invited to an interview.", "answers": ["shortlist", "short list"], "explanation": "The shortlist is the small list of the best applicants." }
+      ]
+    },
+    {
+      "id": "b1p-05-l2",
+      "title": "The office where I work",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use who, which, that, whose and where to say which person, thing or place you mean",
+        "Know when you can leave out the relative pronoun — and when you can't",
+        "Use vocabulary for office life: line manager, open-plan, remote, annual leave, perk",
+        "Describe your ideal job and workplace"
+      ],
+      "warmup": {
+        "intro": "In Mongolian you say 'миний ажилладаг оффис' — the description comes before the noun, and there is no linking word. In English, the description comes after the noun, and it usually needs who, which, that or where.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["The woman which hired me is Canadian.", "The woman hired me is Canadian.", "The woman who hired me is Canadian."], "answer": 2, "skill": "grammar", "explanation": "For a person, use who (or that) — and you can't leave it out when it is the subject." },
+          { "type": "mcq", "prompt": "The person who gives you your tasks at work and checks them is your…", "options": ["line manager", "intern", "applicant", "referee"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "line manager", "pos": "noun", "ipa": "/ˈlaɪn ˌmænɪdʒə(r)/",
+          "definition": "the person directly above you at work, who gives you tasks and checks your work",
+          "mn": "шууд удирдлага, шууд харьяалах дарга",
+          "examples": ["If you want to take a day off, ask your line manager first.", "My line manager and I have a short meeting every Monday."],
+          "collocations": ["your line manager", "report to your line manager", "speak to your line manager"],
+          "synonyms": ["supervisor"], "antonyms": [],
+          "mistake": "'Chief' and 'leader' are not natural words for your boss at work. Say 'my manager', 'my line manager' or, informally, 'my boss'.",
+          "note": "Mainly British English. Americans usually say 'supervisor' or just 'manager'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "intern", "pos": "noun", "ipa": "/ˈɪntɜːn/",
+          "definition": "a student or recent graduate who works in a company for a short time to get experience, often for little or no pay",
+          "mn": "дадлагажигч",
+          "examples": ["She started at the company as an intern and is now a director.", "We take on four interns every summer."],
+          "collocations": ["a summer intern", "work as an intern", "an unpaid intern", "hire an intern"],
+          "synonyms": ["trainee"], "antonyms": [],
+          "mistake": "The period of work is 'an internship', and you 'do' it: 'I did an internship at a bank', not 'I made an internship' or 'I passed an internship'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "open-plan", "pos": "adjective", "ipa": "/ˌəʊpən ˈplæn/",
+          "definition": "(of an office) having one large room without walls, where many people work together",
+          "mn": "задгай зохион байгуулалттай (тасалгаагүй нэг том өрөө)",
+          "examples": ["I find it hard to concentrate in an open-plan office.", "Our floor is open-plan, so everyone can hear my phone calls."],
+          "collocations": ["an open-plan office", "open-plan working", "an open-plan kitchen"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The usual adjective is 'open-plan', with a hyphen: 'an open-plan office', not 'an opened office'.",
+          "note": "Also used for homes: an open-plan kitchen and living room.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "remote", "pos": "adjective", "ipa": "/rɪˈməʊt/",
+          "definition": "(of work) done away from the office, usually at home, using the internet",
+          "mn": "зайнаас хийдэг, зайны (ажил)",
+          "examples": ["Remote work became normal for many people after 2020.", "The job is fully remote, so you can live anywhere in the country."],
+          "collocations": ["remote work", "a remote job", "fully remote", "a remote team"],
+          "synonyms": [], "antonyms": ["office-based"],
+          "mistake": "'Remote' is an adjective; the adverb is 'remotely': 'I work remotely', not 'I work remote'.",
+          "note": "'Hybrid working' means some days at home and some days in the office. 'Remote' also means far away: a remote village.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "shift", "pos": "noun", "ipa": "/ʃɪft/",
+          "definition": "one of the fixed periods of work in a place that is open for many hours, such as a hospital, factory or shop",
+          "mn": "ээлж",
+          "examples": ["I'm working the night shift this week.", "Nurses often work twelve-hour shifts."],
+          "collocations": ["the night shift", "work shifts", "a twelve-hour shift", "the early / late shift"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'work shifts' or 'be ON the night shift', not 'work by shifts' or 'in the night shift'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "annual leave", "pos": "noun", "ipa": "/ˌænjuəl ˈliːv/",
+          "definition": "the paid holiday that you are allowed to take from your job each year",
+          "mn": "ээлжийн амралт",
+          "examples": ["We get twenty-five days of annual leave a year.", "I'm on annual leave next week, so please contact Bold instead."],
+          "collocations": ["take annual leave", "be on annual leave", "twenty days of annual leave", "book annual leave"],
+          "synonyms": ["paid holiday"], "antonyms": [],
+          "mistake": "'Leave' is uncountable here: 'ten days of leave' or 'ten days' leave', not 'ten leaves'.",
+          "note": "Other kinds of leave: sick leave, maternity leave, unpaid leave.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "perk", "pos": "noun", "ipa": "/pɜːk/",
+          "definition": "something extra that you get from your job as well as your salary, such as free lunches or a company car",
+          "mn": "цалингаас гадуурх нэмэлт хангамж, хөнгөлөлт",
+          "examples": ["Free gym membership is one of the perks of the job.", "The salary isn't high, but the perks are excellent."],
+          "collocations": ["a perk of the job", "company perks", "enjoy the perks", "one of the perks"],
+          "synonyms": ["benefit"], "antonyms": [],
+          "mistake": "Say 'a perk OF the job', not 'a perk from the job'.",
+          "note": "Informal. In a contract or a job advert, the formal word is 'benefits'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "pay rise", "pos": "noun", "ipa": "/ˈpeɪ raɪz/",
+          "definition": "an increase in the money that you are paid for your job",
+          "mn": "цалингийн нэмэгдэл",
+          "examples": ["After two years, I finally asked for a pay rise.", "Everyone in the team got a three per cent pay rise."],
+          "collocations": ["ask for a pay rise", "get a pay rise", "a five per cent pay rise", "give someone a pay rise"],
+          "synonyms": [], "antonyms": ["pay cut"],
+          "mistake": "In British English the noun is 'a rise', not 'a raise'. And we say 'My salary went up', not 'My salary rised'.",
+          "note": "American English: 'a raise' or 'a pay raise'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "headquarters", "pos": "noun", "ipa": "/ˌhedˈkwɔːtəz/",
+          "definition": "the main office of a company or organisation",
+          "mn": "төв оффис, төв байр",
+          "examples": ["The company's headquarters are in Singapore.", "I spent a week at headquarters for training."],
+          "collocations": ["company headquarters", "the headquarters of a bank", "move the headquarters", "at headquarters"],
+          "synonyms": ["head office"], "antonyms": ["branch"],
+          "mistake": "It always ends in -s, even for one building: 'a headquarters', not 'a headquarter'.",
+          "note": "Often shortened to HQ. The verb can be singular or plural: 'The headquarters is / are in London.'",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "grammar": "defining-relative-clauses",
+      "speaking": {
+        "id": "s-ideal-job",
+        "type": "describe",
+        "prompt": "Describe your ideal job and workplace. What kind of company would you like to work for? What kind of manager and colleagues would you like? Where and when would you work? Use relative clauses: a job that…, a manager who…, an office where…",
+        "promptMn": "Өөрийн мөрөөдлийн ажил, ажлын байрыг дүрслэн ярина уу. Ямар компанид ажиллахыг хүсэх вэ? Ямар удирдлага, хамт олонтой байхыг хүсэх вэ? Хаана, ямар цагийн хуваарьтай ажиллах вэ? Хамаарах өгүүлбэр ашигла: a job that…, a manager who…, an office where…",
+        "points": ["The kind of job and company you would like", "The place where you would work (office, home or both)", "The kind of line manager and colleagues you would like", "The perks that matter most to you", "One thing you would NOT like"],
+        "phrases": ["My ideal job is one that…", "I'd like to work for a company which…", "The perfect workplace for me is a place where…", "I'd like a manager who…", "…is more important to me than…", "I wouldn't like a job where…"],
+        "targetWords": ["line manager", "open-plan", "remote", "perk", "shift"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "My ideal job is one that lets me use my English every day. I'd like to work for an international company whose headquarters are abroad but which has an office in Ulaanbaatar, because I don't want to leave my family. The perfect workplace for me is a small, quiet office where people can concentrate. I've worked in an open-plan office before, and I found it really noisy. I'd also like a job that offers hybrid working, with two remote days a week. As for people, I'd like a line manager who trusts the team and gives clear feedback, and colleagues who help each other. The salary matters, of course, but perks that support learning, like free language courses, are more important to me than a company car. Finally, I wouldn't like a job where I had to work night shifts!"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "The interns ___ joined us in June are all still at university.", "options": ["which", "whose", "who"], "answer": 2, "explanation": "People, and the subject of 'joined' → who." },
+        { "type": "mcq", "skill": "grammar", "prompt": "That's the company ___ I did my internship.", "options": ["which", "where", "who"], "answer": 1, "explanation": "A place + subject + verb → where (= at which)." },
+        { "type": "gap", "skill": "grammar", "prompt": "She's the manager ___ team won the award last year.", "answers": ["whose"], "explanation": "Possession (her team) → whose." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The colleague who he sits next to me is from Erdenet.", "answers": ["The colleague who sits next to me is from Erdenet.", "The colleague that sits next to me is from Erdenet."], "explanation": "'Who' is already the subject, so don't add 'he'." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a sentence.", "answer": "The job I applied for was in Singapore." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Free lunches and gym membership are examples of…", "options": ["perks", "shifts", "vacancies", "requirements"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b1p-05-l3",
+      "title": "Tell me about a time when…",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a podcast interview with a recruiter and understand her advice",
+        "Use vocabulary for job interviews: background, initiative, handle, prioritise, negotiate",
+        "Pause in the right places in sentences with relative clauses",
+        "Answer interview questions with a short, real story"
+      ],
+      "warmup": {
+        "intro": "Which interview question do you find hardest: 'Tell me about yourself', 'What is your biggest weakness?' or 'Do you have any questions for us?'",
+        "questions": [
+          { "type": "mcq", "prompt": "An interviewer says: 'Could you tell us a little about your background?' What does she want to know about?", "options": ["Your photo and how you look", "Your family's home address", "Your salary expectations", "Your education and work experience"], "answer": 3, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "background", "pos": "noun", "ipa": "/ˈbækɡraʊnd/",
+          "definition": "your education, work experience and family history",
+          "mn": "(боловсрол, ажлын) туршлага, намтар түүх, гарал",
+          "examples": ["Could you tell us a little about your background?", "We want people from different backgrounds in our team."],
+          "collocations": ["educational background", "a background in finance", "from different backgrounds", "professional background"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'a background IN marketing', not 'a background of marketing' or 'on marketing'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "demonstrate", "pos": "verb", "ipa": "/ˈdemənstreɪt/",
+          "definition": "to show clearly that you have a skill or quality, or that something is true",
+          "mn": "(ур чадвар, чанараа) тодорхой харуулах, нотлон үзүүлэх",
+          "examples": ["In an interview, use real examples to demonstrate your skills.", "Her answer demonstrated that she could stay calm under pressure."],
+          "collocations": ["demonstrate your skills", "demonstrate an ability to…", "clearly demonstrate", "demonstrate that…"],
+          "synonyms": ["show", "prove"], "antonyms": [],
+          "mistake": "No preposition: 'demonstrate your skills', not 'demonstrate about your skills'. In a job context it just means 'show clearly' — it has nothing to do with a street demonstration (a protest).",
+          "note": "More formal than 'show'. The stress is on the first syllable: DEM-on-strate.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "initiative", "pos": "noun", "ipa": "/ɪˈnɪʃətɪv/",
+          "definition": "the ability to decide what needs to be done and to do it, without waiting for someone to tell you",
+          "mn": "санаачилга, санаачилгатай байдал",
+          "examples": ["We want staff who can use their initiative.", "She showed real initiative when she organised the training herself."],
+          "collocations": ["use your initiative", "show initiative", "take the initiative", "on your own initiative"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'take the initiative' or 'use your initiative', not 'make an initiative'. It has four syllables: i-NI-sha-tiv.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "handle", "pos": "verb", "ipa": "/ˈhændl/",
+          "definition": "to deal with a situation, a problem or a person",
+          "mn": "(асуудал, нөхцөл байдлыг) зохицуулах, шийдвэрлэх",
+          "examples": ["How do you handle stress at work?", "She handled the customer's complaint very calmly."],
+          "collocations": ["handle a problem", "handle pressure", "handle a complaint", "handle a situation well"],
+          "synonyms": ["deal with", "manage"], "antonyms": [],
+          "mistake": "No preposition: 'handle a problem', not 'handle with a problem'. (But: 'deal WITH a problem'.)",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "prioritise", "pos": "verb", "ipa": "/praɪˈɒrətaɪz/",
+          "definition": "to decide which tasks are the most important and do them first",
+          "mn": "чухлаар нь эрэмбэлэх, нэн тэргүүнд тавих",
+          "examples": ["When I have a lot to do, I prioritise the most urgent tasks.", "A good manager helps the team to prioritise."],
+          "collocations": ["prioritise tasks", "prioritise your work", "learn to prioritise", "prioritise quality over speed"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't say 'make priority the tasks'. Say 'prioritise the tasks' or 'give priority TO the tasks'.",
+          "note": "British spelling: prioritise; American: prioritize. The noun is 'priority': 'My top priority is…'",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "enthusiastic", "pos": "adjective", "ipa": "/ɪnˌθjuːziˈæstɪk/",
+          "definition": "showing a lot of interest in something and excitement about it",
+          "mn": "ихэд сонирхож буй, халуун сэтгэлээр ханддаг, идэвх зүтгэлтэй",
+          "examples": ["Interviewers like candidates who are enthusiastic about the company.", "He gave an enthusiastic answer to every question."],
+          "collocations": ["enthusiastic about something", "an enthusiastic team", "sound enthusiastic", "very enthusiastic"],
+          "synonyms": ["keen"], "antonyms": ["unenthusiastic"],
+          "mistake": "Say 'enthusiastic ABOUT the job', not 'enthusiastic for the job' or 'enthusiastic to the job'.",
+          "note": "The noun is 'enthusiasm'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "expectation", "pos": "noun", "ipa": "/ˌekspekˈteɪʃn/",
+          "definition": "a belief about what will or should happen; what someone hopes to receive or achieve",
+          "mn": "хүлээлт, хүсэн хүлээж буй зүйл",
+          "examples": ["What are your salary expectations?", "The job met all my expectations, and I stayed for five years."],
+          "collocations": ["salary expectations", "meet expectations", "high expectations", "exceed expectations"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "We 'meet' or 'exceed' expectations — we don't 'reach' or 'pass' them. Also, Mongolian 'хүлээх' covers both 'wait' and 'expect': 'I'm waiting for a reply' (I'm staying here until it comes), but 'I expect a reply by Friday' (I think it will come).",
+          "note": "Usually plural. 'What are your salary expectations?' is a very common interview question.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "notice period", "pos": "noun", "ipa": "/ˈnəʊtɪs ˌpɪəriəd/",
+          "definition": "the amount of time that you must continue working after you tell your employer that you are leaving",
+          "mn": "ажлаас гарахаа урьдчилан мэдэгдэх хугацаа",
+          "examples": ["My notice period is one month, so I could start in May.", "Most managers have a three-month notice period."],
+          "collocations": ["a one-month notice period", "work your notice period", "a long notice period"],
+          "synonyms": [], "antonyms": [],
+          "note": "Related phrases: 'hand in your notice' and 'give notice' = tell your employer officially that you are leaving.",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "negotiate", "pos": "verb", "ipa": "/nɪˈɡəʊʃieɪt/",
+          "definition": "to discuss something in order to reach an agreement, for example about pay or conditions",
+          "mn": "хэлэлцээ хийх, тохиролцох",
+          "examples": ["Don't be afraid to negotiate your salary.", "We negotiated with the supplier and got a better price."],
+          "collocations": ["negotiate a salary", "negotiate with someone", "negotiate a contract", "negotiate a better deal"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "You negotiate a thing WITH a person: 'negotiate a pay rise with my manager', not 'negotiate my manager'.",
+          "note": "The noun is 'negotiation'. Pronunciation: ni-GOH-shi-eit.",
+          "level": "B2", "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-career-talk",
+        "title": "Career Talk: what interviewers really want",
+        "kind": "podcast",
+        "context": "On the podcast Career Talk, the host Ben asks recruiter Claire Dawson how to answer the most common interview questions.",
+        "speakers": [
+          { "name": "Ben", "voice": "male", "accent": "en-GB" },
+          { "name": "Claire", "voice": "female", "accent": "en-AU" }
+        ],
+        "lines": [
+          { "speaker": "Ben", "text": "Welcome back to Career Talk. Today I'm with Claire Dawson, who's interviewed, well, thousands of people in her twenty years as a recruiter. Claire, thanks for coming in." },
+          { "speaker": "Claire", "text": "Thanks for having me, Ben." },
+          { "speaker": "Ben", "text": "So let's start with the question that everybody hates. Tell me about yourself. What do you actually want to hear?" },
+          { "speaker": "Claire", "text": "Not your life story! I want about a minute. A little about your background, what you do now, and why you're here. The candidates who do this well have clearly practised it out loud." },
+          { "speaker": "Ben", "text": "OK. And what about those questions that begin, tell me about a time when?" },
+          { "speaker": "Claire", "text": "Ah, yes. For example, tell me about a challenging situation and how you handled it. The mistake most people make is that they stay too general. They say, I'm good under pressure, which tells me nothing." },
+          { "speaker": "Ben", "text": "So what should they say instead?" },
+          { "speaker": "Claire", "text": "Tell a short, real story. What was the situation, what did you do, and what was the result? Last week I met a young woman who'd organised a training day on her own initiative, because her manager was ill. That one story demonstrated more than ten adjectives ever could." },
+          { "speaker": "Ben", "text": "Nice. Now, is it OK to talk about money in a first interview?" },
+          { "speaker": "Claire", "text": "I'd wait until the interviewer mentions it. But do your homework before you go, so you know what the job usually pays. Then, if they ask about your salary expectations, you can give a realistic number. And yes, you can negotiate. Politely." },
+          { "speaker": "Ben", "text": "What about the end, when they ask, do you have any questions for us?" },
+          { "speaker": "Claire", "text": "Always say yes! Someone who has no questions doesn't sound very enthusiastic. Ask about the team, or about the company's long-term plans. Just don't ask about holidays in the first five minutes." },
+          { "speaker": "Ben", "text": "Ha! And is there one thing that people forget?" },
+          { "speaker": "Claire", "text": "Their notice period. If I ask, when could you start, and you don't know, it looks as if you haven't really thought about leaving your job." },
+          { "speaker": "Ben", "text": "Good point. And finally, your number one tip, in one sentence?" },
+          { "speaker": "Claire", "text": "Prioritise. You can't prepare for every question, so prepare three good stories, and practise them until they sound natural." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is this podcast episode mainly about?", "options": ["How to write a CV that recruiters will read", "Why Claire became a recruiter", "How to answer common job interview questions well", "How to ask your manager for more money"], "answer": 2 },
+          { "type": "mcq", "tag": "purpose", "prompt": "Who is this episode most useful for?", "options": ["Managers who interview staff", "People who are preparing for a job interview", "People who are about to retire", "Students who are choosing a university"], "answer": 1 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "How long should your answer to 'Tell me about yourself' be?", "options": ["About a minute", "About five minutes", "As long as possible", "Two or three words"], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "Claire thinks that 'I'm good under pressure' is a strong answer.", "answer": "false", "explanation": "She says that it 'tells me nothing' — it is too general." },
+          { "type": "mcq", "tag": "detail", "prompt": "Why did the young woman organise a training day?", "options": ["She wanted a pay rise", "The company told her to", "It was a normal part of her job", "Her manager was ill"], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Claire advises candidates to find out what the job usually pays before the interview.", "answer": "true", "explanation": "'Do your homework before you go, so you know what the job usually pays.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "According to Claire, what should you NOT ask about at the very start of an interview?", "options": ["The team", "Holidays", "The company's plans", "The job itself"], "answer": 1 },
+          { "type": "gap", "tag": "detail", "prompt": "Claire's number one tip is to prepare ___ good stories.", "answers": ["three", "3"] }
+        ],
+        "expressions": [
+          { "phrase": "Thanks for having me.", "meaning": "a polite reply when you are welcomed as a guest on a show or in someone's home", "mn": "Урьсанд баярлалаа." },
+          { "phrase": "do your homework", "meaning": "to prepare for something by finding information in advance", "mn": "урьдчилан сайн судлах, бэлтгэлээ базаах" },
+          { "phrase": "out loud", "meaning": "so that people can hear you; not silently", "mn": "дуу гарган, чангаар" },
+          { "phrase": "Good point.", "meaning": "I agree — that is a useful idea", "mn": "Зөв санаа байна." }
+        ]
+      },
+      "pronunciation": "relative-clause-pauses",
+      "speaking": {
+        "id": "s-interview-stories",
+        "type": "roleplay",
+        "prompt": "Role-play: You are at an interview for a job that you would really like. Answer the interviewer's three questions. 1) 'Tell me about yourself.' 2) 'Tell me about a challenging situation and how you handled it.' 3) 'What are your long-term goals?' For question 2, tell a short, real story: the situation, what you did, and the result.",
+        "promptMn": "Дүрд тоглох: Та маш их хүсэж буй ажлынхаа ярилцлагад орж байна. Ярилцлага авагчийн гурван асуултад хариулна уу. 1) 'Өөрийнхөө тухай ярина уу.' 2) 'Хүнд хэцүү нөхцөл байдал тулгарсан үе, түүнийг хэрхэн шийдсэн тухайгаа ярина уу.' 3) 'Таны урт хугацааны зорилго юу вэ?' Хоёрдугаар асуултад богино, бодит түүх ярь: нөхцөл байдал, таны хийсэн зүйл, үр дүн.",
+        "points": ["Question 1: about one minute — your background, what you do now, why you are here", "Question 2: the situation", "Question 2: what you did (use your initiative, prioritise, handle)", "Question 2: the result, and what it demonstrates about you", "Question 3: your long-term goals and why this job fits them"],
+        "phrases": ["I have a background in…", "I'm currently working for a company which…", "One situation that I remember well is…", "The first thing I did was…", "As a result, …", "In the long term, I'd like to…"],
+        "targetWords": ["background", "initiative", "prioritise", "handle", "demonstrate"],
+        "prepSeconds": 90,
+        "speakSeconds": 150,
+        "sample": "Thank you for inviting me. My name is Enkhjin, and I have a background in accounting. I graduated from the National University of Mongolia four years ago, and since then I've worked for a logistics company, where I'm responsible for the monthly reports. I'm here because I'd like a more challenging role in an international team. One situation that I remember well happened last year, when our system crashed two days before an important deadline. My line manager, who was abroad at the time, couldn't help. So I used my initiative. I prioritised the three most urgent reports, asked two colleagues to check the numbers, and called the client to explain. As a result, we sent everything only one day late, and the client, who had been quite worried, thanked us for being honest. I think this demonstrates that I can handle pressure. As for my long-term goals, I'd like to become a finance manager in a company that works internationally. That's why I'm so enthusiastic about this position."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you 'use your initiative', you…", "options": ["wait for instructions", "ask your manager about everything", "do what is needed without being told", "refuse to do extra work"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "How do you ___ customers who are angry or rude?", "answers": ["handle"], "options": ["negotiate", "handle", "prioritise", "hire"] },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each expression.", "pairs": [["salary", "expectations"], ["a one-month", "notice period"], ["negotiate", "a better deal"], ["a background", "in finance"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Where are the pauses when you say this sentence? 'My manager, who is from Canada, speaks Mongolian.'", "options": ["There are no pauses", "Only after 'who'", "After 'is' and after 'speaks'", "After 'manager' and after 'Canada'"], "answer": 3, "explanation": "Each comma around a non-defining clause is a short pause in speech." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Someone says, with no pauses: 'The staff who work remotely got new laptops.' Who got laptops?", "options": ["All the staff in the company", "Only the staff who work remotely", "Only the managers", "Nobody"], "answer": 1, "explanation": "No pauses = a defining clause: it tells us which staff." },
+        { "type": "tfng", "skill": "listening", "prompt": "Claire says that candidates should prepare an answer for every possible question.", "answer": "false", "explanation": "She says: 'You can't prepare for every question, so prepare three good stories.'" }
+      ]
+    },
+    {
+      "id": "b1p-05-l4",
+      "title": "I am writing to apply for…",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Add extra information with non-defining relative clauses and commas",
+        "Use formal vocabulary for applications: role, duties, gain, contribute, regarding",
+        "Use standard formal email phrases for opening, requesting and closing",
+        "Write a formal email applying for a job (140–180 words)"
+      ],
+      "warmup": {
+        "intro": "A formal email in English is not just a polite informal one. It has fixed phrases, full forms (I am, not I'm) and longer sentences — often with a relative clause between commas.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is correct in a formal email?", "options": ["My manager, that has worked here for ten years, will write my reference.", "My manager, who has worked here for ten years, will write my reference.", "My manager who has worked here for ten years, will write my reference."], "answer": 1, "skill": "grammar", "explanation": "Extra information about 'my manager' needs two commas and 'who', never 'that'." },
+          { "type": "mcq", "prompt": "Which opening is best for a job application email?", "options": ["Hey! I saw your job ad.", "I want this job.", "I am writing to apply for the position of sales assistant."], "answer": 2, "skill": "writing", "tag": "register" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "role", "pos": "noun", "ipa": "/rəʊl/",
+          "definition": "the position that someone has in a company, and the work that they are expected to do",
+          "mn": "(байгууллага дахь) ажлын байр, гүйцэтгэх үүрэг",
+          "examples": ["I am writing to apply for the role of office manager.", "In my current role, I manage a team of five."],
+          "collocations": ["apply for a role", "in my current role", "a senior role", "the role of manager"],
+          "synonyms": ["position", "post"], "antonyms": [],
+          "mistake": "Say 'the role OF sales assistant' and 'IN my role', not 'on my role'.",
+          "note": "In job adverts and emails, 'role' is now more common than 'post'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "duty", "pos": "noun", "ipa": "/ˈdjuːti/",
+          "definition": "a task that is part of your job (usually plural: duties)",
+          "mn": "ажлын үүрэг, хийх ёстой ажил",
+          "examples": ["My main duties include answering emails and organising meetings.", "One of my duties is to train new staff."],
+          "collocations": ["main duties", "duties include…", "carry out your duties", "daily duties"],
+          "synonyms": ["task", "responsibility"], "antonyms": [],
+          "mistake": "We 'carry out' or 'perform' duties — we don't 'make' duties. On a CV, write 'Duties included…'",
+          "note": "'On duty' = working at this moment (a nurse on duty); 'off duty' = not working.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "gain", "pos": "verb", "ipa": "/ɡeɪn/",
+          "definition": "to get something useful, such as experience, skills or knowledge, usually over a period of time",
+          "mn": "(туршлага, мэдлэг, ур чадвар) олж авах, хуримтлуулах",
+          "examples": ["I gained a lot of experience during my internship.", "This job is a good way to gain new skills."],
+          "collocations": ["gain experience", "gain skills", "gain knowledge", "gain confidence"],
+          "synonyms": ["acquire", "get"], "antonyms": ["lose"],
+          "mistake": "Say 'gain experience', not 'earn experience' or 'win experience'. (You earn money and win prizes.)",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "contribute", "pos": "verb", "ipa": "/kənˈtrɪbjuːt/",
+          "definition": "to give your ideas, time or work in order to help something succeed",
+          "mn": "хувь нэмэр оруулах",
+          "examples": ["I believe I could contribute a great deal to your team.", "Everyone contributed to the success of the project."],
+          "collocations": ["contribute to a team", "contribute ideas", "contribute to the success of", "contribute a great deal"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'contribute TO something': 'contribute to the project', not 'contribute for the project' or 'contribute the project'.",
+          "note": "The noun is 'contribution': make a contribution to something.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "suitable", "pos": "adjective", "ipa": "/ˈsuːtəbl/",
+          "definition": "right for a particular person, job or situation",
+          "mn": "тохирсон, тохиромжтой",
+          "examples": ["I believe I am a suitable candidate for this position.", "Please let me know a suitable time for the interview."],
+          "collocations": ["suitable for the job", "a suitable candidate", "a suitable time", "highly suitable"],
+          "synonyms": ["appropriate", "right"], "antonyms": ["unsuitable"],
+          "mistake": "Say 'suitable FOR the job', not 'suitable to the job' or 'suitable with the job'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "fluent", "pos": "adjective", "ipa": "/ˈfluːənt/",
+          "definition": "able to speak or write a language easily and well",
+          "mn": "(хэлээр) чөлөөтэй, гарамгай ярьдаг",
+          "examples": ["I am fluent in Mongolian and Russian.", "The job requires fluent English."],
+          "collocations": ["fluent in English", "a fluent speaker", "fluent Russian", "become fluent"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'fluent IN English', not 'fluent at English' or 'fluent on English'.",
+          "note": "On a CV: 'Fluent in Mongolian; good working knowledge of English.' The adverb is 'fluently'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "regarding", "pos": "preposition", "ipa": "/rɪˈɡɑːdɪŋ/",
+          "definition": "about; on the subject of (formal)",
+          "mn": "…-ийн талаар, …-тай холбогдуулан (албан хэллэг)",
+          "examples": ["I am writing regarding the vacancy for a project assistant.", "Please contact me if you have any questions regarding my application."],
+          "collocations": ["regarding your email", "questions regarding…", "information regarding…"],
+          "synonyms": ["concerning", "about"], "antonyms": [],
+          "mistake": "No extra preposition: 'regarding your email', not 'regarding to your email' or 'regarding about your email'. (But: 'with regard TO your email'.)",
+          "note": "Formal — for emails and letters. In conversation, just say 'about'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "grateful", "pos": "adjective", "ipa": "/ˈɡreɪtfl/",
+          "definition": "feeling that you want to thank someone because they have helped you",
+          "mn": "талархсан, талархалтай",
+          "examples": ["I would be grateful if you could send me more information.", "I am very grateful for your help with my application."],
+          "collocations": ["I would be grateful if…", "grateful for your help", "grateful to someone", "extremely grateful"],
+          "synonyms": ["thankful"], "antonyms": ["ungrateful"],
+          "mistake": "Spelling: grateful, not 'greatful'. You are grateful TO a person FOR a thing.",
+          "note": "'I would be grateful if you could…' is the standard polite request in a formal email.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "keen", "pos": "adjective", "ipa": "/kiːn/",
+          "definition": "wanting to do something very much; very interested",
+          "mn": "ихэд хүсэж эрмэлзсэн, сонирхолтой",
+          "examples": ["I am keen to develop my skills in an international company.", "She's very keen on working abroad."],
+          "collocations": ["keen to learn", "keen on something", "a keen interest in", "very keen"],
+          "synonyms": ["eager"], "antonyms": [],
+          "mistake": "keen TO + verb ('keen to learn'), but keen ON + noun or -ing ('keen on travelling') — not 'keen for learning'.",
+          "note": "Mainly British English. Common in applications: 'I am keen to gain experience in…'",
+          "level": "B2", "difficulty": 3
+        }
+      ],
+      "phrases": [
+        { "phrase": "I am writing to apply for…", "meaning": "the standard first sentence of a job application", "mn": "… ажлын байранд өргөдөл гаргаж байна.", "register": "formal", "whenToUse": "At the start of a formal application email or cover letter. Say which job you want and where you saw it. Don't use the contraction 'I'm' in a formal email.", "example": "I am writing to apply for the position of junior accountant, which was advertised on your website." },
+        { "phrase": "With reference to…", "meaning": "about; in connection with something already mentioned", "mn": "…-тай холбогдуулан", "register": "formal", "whenToUse": "To begin a formal email that answers an advert, a letter or a phone call. It is too stiff for colleagues you know well — with them, write 'About…' or 'Regarding…'.", "example": "With reference to your advertisement of 3 May, I would like to request an application form." },
+        { "phrase": "As you can see from my CV, …", "meaning": "used to point to information in your CV", "mn": "Миний CV-ээс харж болохчлон, …", "register": "professional", "whenToUse": "In a cover letter or at an interview, to introduce your experience or qualifications without repeating the whole CV.", "example": "As you can see from my CV, I have three years' experience in customer service." },
+        { "phrase": "I would be grateful if you could…", "meaning": "a very polite way to ask for something", "mn": "Та … боломжтой бол би талархах болно.", "register": "formal", "whenToUse": "For requests in formal emails to people you don't know. It is more polite than 'Please send me…' and much more polite than 'I want…'.", "example": "I would be grateful if you could confirm the date of the interview." },
+        { "phrase": "I would welcome the opportunity to…", "meaning": "I would be very pleased to have the chance to…", "mn": "… боломж олдвол би туйлын баяртай байх болно.", "register": "formal", "whenToUse": "Near the end of an application, to show that you would like an interview or a chance to work with the company. Sounds confident but polite.", "example": "I would welcome the opportunity to discuss my application with you in person." },
+        { "phrase": "Please do not hesitate to contact me.", "meaning": "you are welcome to contact me at any time", "mn": "Надтай хэдийд ч чөлөөтэй холбогдоно уу.", "register": "formal", "whenToUse": "Near the end of a formal email, usually after 'If you require any further information, …'. With colleagues, write 'Just let me know if you need anything else.'", "example": "If you require any further information, please do not hesitate to contact me." },
+        { "phrase": "I look forward to hearing from you.", "meaning": "I hope that you will reply", "mn": "Таны хариуг хүлээж байна.", "register": "formal", "whenToUse": "The standard last sentence of a formal email. After 'to', use -ing: 'hearing', not 'hear'. 'Looking forward to hearing from you' (without 'I') is less formal.", "example": "Thank you for considering my application. I look forward to hearing from you." },
+        { "phrase": "Yours sincerely, / Yours faithfully,", "meaning": "formal ways to end a letter or email before your name", "mn": "Хүндэтгэсэн,", "register": "formal", "whenToUse": "British rule: 'Yours sincerely' when you began with a name (Dear Ms Olsen); 'Yours faithfully' when you began with 'Dear Sir or Madam'. 'Kind regards' is a safe, slightly less formal choice.", "example": "Dear Ms Olsen, … Yours sincerely, Nomin Batbayar" }
+      ],
+      "grammar": "non-defining-relative-clauses",
+      "writing": {
+        "id": "w-application-email",
+        "type": "email_formal",
+        "prompt": "You have seen this advert on a company website: 'Blue Sky Tours, Ulaanbaatar, is looking for an Office Assistant. Requirements: good English, computer skills, experience of customer service. Send your CV and a cover email to Ms Emma Olsen.' Write your email to Ms Olsen.",
+        "promptMn": "Та нэгэн компанийн вэбсайтаас дараах зарыг харжээ: 'Улаанбаатар дахь Blue Sky Tours компани оффисын туслах ажилтан авна. Шаардлага: англи хэлний сайн мэдлэг, компьютерын ур чадвар, харилцагчийн үйлчилгээний туршлага. CV болон танилцуулга имэйлээ хатагтай Эмма Олсенд илгээнэ үү.' Хатагтай Олсенд албан имэйл бичээрэй.",
+        "register": "formal",
+        "minWords": 140,
+        "maxWords": 180,
+        "points": ["Say which role you are applying for and where you saw the advert", "Describe your current role, your duties and your relevant experience", "Say why you are suitable and what you could contribute", "Use at least two relative clauses, one of them between commas", "Mention your CV, say when you are available, and close formally"],
+        "phrases": ["I am writing to apply for the role of…, which was advertised…", "I am currently working as…, where my duties include…", "As you can see from my CV, …", "I believe I am a suitable candidate because…", "I would welcome the opportunity to…", "I look forward to hearing from you.", "Yours sincerely,"],
+        "targetWords": ["role", "duty", "gain", "suitable", "fluent"],
+        "sample": "Dear Ms Olsen,\n\nI am writing to apply for the role of Office Assistant, which was advertised on your website on 4 March.\n\nI am currently working as a receptionist at the Steppe Hotel, where my duties include answering enquiries, booking rooms and helping foreign guests. In this role I have gained two years' experience of customer service. I am fluent in Mongolian and have a good working knowledge of English, which I use every day with our guests. I am also confident with Word and Excel.\n\nI believe I am a suitable candidate because I am organised, reliable and keen to learn. I would welcome the opportunity to contribute to a company whose tours I have often recommended to visitors.\n\nPlease find attached my CV, which gives full details of my education and experience. I am available for an interview at any time that is convenient for you.\n\nI look forward to hearing from you.\n\nYours sincerely,\nNomin Batbayar"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "I am applying for the role of trainee manager, ___ was advertised on your website.", "options": ["which", "that", "what"], "answer": 0, "explanation": "After a comma, extra information about a thing → which." },
+        { "type": "gap", "skill": "grammar", "prompt": "Ms Olsen, ___ is the head of HR, will contact you next week.", "answers": ["who"], "options": ["that", "which", "who"], "explanation": "A person in a non-defining clause → who." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["Our head office,", "that is in Singapore,", "employs", "two hundred people."], "wrongIndex": 1, "correction": "which is in Singapore,", "explanation": "Never use 'that' in a clause between commas." },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I would be ___ if you could send me an application form.", "answers": ["grateful"], "options": ["keen", "grateful", "fluent", "suitable"] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I am fluent ___ Mongolian and English.", "answers": ["in"], "explanation": "fluent IN a language." },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "You began your email with 'Dear Sir or Madam'. How should you end it in British English?", "options": ["Cheers,", "Love,", "See you soon,", "Yours faithfully,"], "answer": 3, "explanation": "Dear Sir or Madam → Yours faithfully. Dear Ms Olsen → Yours sincerely." }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-four-day-week",
+      "title": "Four Days' Work, Five Days' Pay",
+      "genre": "article",
+      "text": [
+        "Imagine finishing work on Thursday afternoon and not coming back until Monday — without losing any pay. For most employees, it sounds like a dream. But in 2022, around sixty British companies, which together employed almost three thousand people, agreed to test exactly this idea for six months. Staff worked four days a week instead of five and received their full salary. In return, they promised to get the same amount of work done.",
+        "The results surprised even the researchers who organised the trial. When it ended, more than fifty of the companies decided to continue with the shorter week. Many employees reported that they felt less stressed and slept better. Fewer people took days off sick, and the number of staff who resigned fell sharply. Most importantly for the employers, the companies' income stayed about the same.",
+        "How is this possible? Managers who took part say that the secret is not working faster, but wasting less time. Many companies cut long meetings, which had often filled half the day, to thirty minutes. Others introduced 'quiet hours', when nobody is allowed to send messages or interrupt colleagues. 'We discovered how much of our week was just noise,' said the director of one marketing company. 'People who have three days to rest come back with more energy and better ideas.'",
+        "However, the four-day week does not suit everyone. Some businesses find that their customers still expect an answer on Fridays. In hospitals, shops and restaurants, where somebody has to be present all the time, a shorter week means hiring more staff, which is expensive. Some employees also complain that fitting five days of work into four makes each day longer and more tiring.",
+        "Supporters argue that these problems can be solved. They point out that the two-day weekend, which once seemed impossible too, only became normal about a hundred years ago. Critics reply that an idea which works for a small design company will not necessarily work for a factory. For now, the four-day week remains an experiment — but it is one that a growing number of employers are watching closely."
+      ],
+      "glossary": [
+        { "term": "trial", "meaning": "a test of something new to see if it works", "mn": "туршилт" },
+        { "term": "resign", "meaning": "to tell your employer officially that you are leaving your job", "mn": "ажлаас гарах өргөдөл өгөх, огцрох" },
+        { "term": "critic", "meaning": "a person who says that they disagree with an idea", "mn": "шүүмжлэгч" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the article mainly about?", "options": ["Why British workers are unhappy with their salaries", "How to organise shorter meetings", "The history of the two-day weekend", "A trial of the four-day working week, with its advantages and problems"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "During the trial, employees were paid less because they worked fewer days.", "answer": "false", "explanation": "Paragraph 1: they 'received their full salary'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Most of the companies kept the four-day week after the trial had ended.", "answer": "true", "explanation": "Paragraph 2: more than fifty of about sixty companies decided to continue." },
+        { "type": "tfng", "tag": "detail", "prompt": "The trial was paid for by the British government.", "answer": "not_given", "explanation": "The article doesn't say who paid for the trial." },
+        { "type": "mcq", "tag": "detail", "prompt": "According to the managers, how did staff manage to do the same work in four days?", "options": ["They worked much faster", "They wasted less time, for example in meetings", "They also worked at weekends", "They hired extra staff"], "answer": 1 },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, the director says that much of the week was 'just noise'. He means…", "options": ["activities that filled the day but were not really useful", "loud sounds in open-plan offices", "music that people played at work", "complaints from customers"], "answer": 0 },
+        { "type": "short", "tag": "detail", "prompt": "Name one type of workplace where a shorter week is expensive, according to paragraph 4.", "answers": ["hospitals", "shops", "restaurants", "hospital", "shop", "restaurant"], "explanation": "Paragraph 4: 'In hospitals, shops and restaurants … a shorter week means hiring more staff, which is expensive.'" },
+        { "type": "mcq", "tag": "purpose", "prompt": "Why does the writer mention the two-day weekend in the last paragraph?", "options": ["To show that weekends are too short", "To explain why factories close on Sundays", "To give an example of an idea that seemed impossible but became normal", "To prove that the four-day week will fail"], "answer": 2 },
+        { "type": "summary", "tag": "summary", "prompt": "Complete the summary with words from the box.", "text": "In the trial, staff worked four days a week but received their full {1}. Afterwards, many of them said that they felt less {2}. Companies saved time by making their {3} shorter. However, in places like hospitals the idea is {4}, because more staff are needed.", "bank": ["salary", "stressed", "meetings", "expensive", "holidays", "popular"], "answers": ["salary", "stressed", "meetings", "expensive"] }
+      ]
+    },
+    "listening": {
+      "id": "t-first-day",
+      "title": "First day at the office",
+      "kind": "conversation",
+      "context": "It is Leo's first morning in his new job. Marta shows him around the office.",
+      "speakers": [
+        { "name": "Marta", "voice": "female", "accent": "en-GB" },
+        { "name": "Leo", "voice": "male", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Marta", "text": "Morning, Leo! Welcome to the team. I'm Marta, your line manager. Did you find us all right?" },
+        { "speaker": "Leo", "text": "Morning! Yes, thanks. Well, I went to the wrong floor first, but someone at reception pointed me in the right direction." },
+        { "speaker": "Marta", "text": "Ah, everyone does that on their first day. Right, let me show you around. So this is the main office. It's open-plan, as you can see, and we don't have fixed desks. You just take any desk that's free." },
+        { "speaker": "Leo", "text": "OK. And is it always this quiet?" },
+        { "speaker": "Marta", "text": "On Mondays and Fridays, yes, because most people work from home. Tuesday to Thursday is when the whole team comes in, so those are the days when we have our meetings." },
+        { "speaker": "Leo", "text": "Got it. So I should be in the office from Tuesday to Thursday?" },
+        { "speaker": "Marta", "text": "Exactly. For your first month, though, I'd like you to come in every day, which will help you get to know everyone." },
+        { "speaker": "Leo", "text": "Sure, that makes sense. What about lunch? Is there a canteen?" },
+        { "speaker": "Marta", "text": "There's a small kitchen on this floor, and the café downstairs gives us ten per cent off. Oh, and on Wednesdays the company pays for lunch, which is probably our most popular perk." },
+        { "speaker": "Leo", "text": "Nice! I'll definitely be here on Wednesdays, then." },
+        { "speaker": "Marta", "text": "Ha! Now, this is Dev, who looks after all our computers. He'll give you your laptop and your password this afternoon, at two o'clock." },
+        { "speaker": "Leo", "text": "Great. And who should I ask if I have questions about, you know, holidays and things like that?" },
+        { "speaker": "Marta", "text": "That's Ingrid in HR, whose office is next to the lift. But for anything about your work, just come to me. We'll have a quick chat every Friday morning, online." },
+        { "speaker": "Leo", "text": "Perfect. Thanks, Marta. I think I'm going to like it here." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is happening in this conversation?", "options": ["A manager is interviewing Leo for a job", "Leo is complaining about his new office", "A manager is showing a new employee around on his first day", "Two colleagues are planning a team lunch"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What happened when Leo arrived at the building?", "options": ["He was late because of the traffic", "He went to the wrong floor", "He forgot his laptop", "He couldn't find the reception desk"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "Everyone in the office has their own fixed desk.", "answer": "false", "explanation": "Marta says: 'We don't have fixed desks. You just take any desk that's free.'" },
+        { "type": "mcq", "tag": "detail", "prompt": "On which days does the whole team come to the office?", "options": ["Every day from Monday to Friday", "Mondays and Fridays", "Only on Wednesdays", "From Tuesday to Thursday"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "During his first month, Leo should come to the office every day.", "answer": "true", "explanation": "Marta: 'For your first month, though, I'd like you to come in every day.'" },
+        { "type": "gap", "tag": "detail", "prompt": "The company pays for lunch on ___.", "answers": ["Wednesdays", "Wednesday"] },
+        { "type": "mcq", "tag": "detail", "prompt": "Who should Leo talk to about holidays?", "options": ["Ingrid in HR", "Dev", "Marta", "The receptionist"], "answer": 0 }
+      ],
+      "expressions": [
+        { "phrase": "Did you find us all right?", "meaning": "Was it easy to find our office?", "mn": "Манайхыг төвөггүй олсон уу?" },
+        { "phrase": "let me show you around", "meaning": "let me take you to see the different parts of this place", "mn": "би танд эргэн тойрныг үзүүлье" },
+        { "phrase": "Got it.", "meaning": "I understand (informal)", "mn": "Ойлголоо." }
+      ]
+    },
+    "writing": {
+      "id": "t-interview-email",
+      "type": "email_formal",
+      "prompt": "You applied for a job as a Customer Service Assistant at Northwind Airlines. The HR manager, Mr Daniel Reid, has invited you to an interview next Tuesday at 10 a.m., but you have a university examination at that time. Write a formal email to Mr Reid. Thank him for the invitation, explain the problem, ask for another time, and ask one question about the interview.",
+      "promptMn": "Та Northwind Airlines компанийн харилцагчийн үйлчилгээний туслах ажилтны ажилд өргөдөл гаргасан. Хүний нөөцийн менежер ноён Даниел Рийд таныг ирэх мягмар гарагийн 10 цагт ярилцлагад урьсан боловч тэр үед та их сургуулийн шалгалттай. Ноён Рийдэд албан имэйл бичээрэй: урилгад талархаж, асуудлаа тайлбарлаж, өөр цаг хүсэж, ярилцлагын талаар нэг асуулт асуу.",
+      "register": "formal",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": ["Thank Mr Reid and say which role the interview is for", "Explain politely why you cannot come at that time", "Ask for another time and say when you are available", "Ask one question about the interview", "Use at least one non-defining relative clause, and close formally"],
+      "phrases": ["Thank you for your email of…, in which…", "Unfortunately, …, which…", "I would be grateful if you could…", "Could you let me know whether…?", "I apologise for any inconvenience.", "I look forward to hearing from you."],
+      "targetWords": ["role", "shortlist", "grateful", "regarding", "keen"],
+      "sample": "Dear Mr Reid,\n\nThank you for your email of 12 May, in which you invited me to an interview for the role of Customer Service Assistant. I was delighted to hear that I am on the shortlist.\n\nUnfortunately, I have a university examination next Tuesday morning, which I am unable to change. I would be grateful if you could offer me another time. I am available on Tuesday afternoon or at any time on Wednesday or Thursday.\n\nI would also like to ask a question regarding the interview. Could you let me know whether I should bring my certificates, which are currently being translated into English?\n\nI apologise for any inconvenience, and I remain very keen to meet you and your team.\n\nI look forward to hearing from you.\n\nYours sincerely,\nTemuulen Ganbold"
+    },
+    "speaking": {
+      "id": "t-work-from-home",
+      "type": "opinion",
+      "prompt": "Some companies now let their staff work from home for most of the week. Do you think this is a good idea? Talk about the advantages and disadvantages for employees and for employers, and say what kind of working week you would choose yourself.",
+      "promptMn": "Зарим компани ажилтнууддаа долоо хоногийн ихэнх өдөр гэрээсээ ажиллахыг зөвшөөрдөг болсон. Энэ нь зөв санаа гэж та бодож байна уу? Ажилтан болон ажил олгогчид ямар давуу, сул талтайг ярьж, өөрөө ямар хуваарьтай долоо хоногийг сонгохоо хэлээрэй.",
+      "points": ["Give your opinion clearly", "One or two advantages for employees", "One advantage for employers", "One or two disadvantages", "The working week you would choose, and why"],
+      "phrases": ["In my opinion, …", "People who live far from the office…", "…, which means that…", "On the other hand, …", "Personally, I'd choose…", "…a place where…"],
+      "targetWords": ["remote", "open-plan", "line manager", "hire", "perk"],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "In my opinion, working from home is a good idea, but not for the whole week. The main advantage for employees is time. People who live far from the office can save two hours a day, which they can spend with their families. It's also easier to concentrate at home than in an open-plan office, where there are always phone calls and conversations. Employers benefit too, because they can hire talented people who live in other cities. On the other hand, remote work has some disadvantages. New staff, who need to learn from their colleagues, can feel lonely, and it's harder for a line manager to notice problems. Personally, I'd choose a hybrid week: three days in the office, when we could have our meetings, and two days at home for work that needs quiet. For me, that's the arrangement which offers the best of both worlds."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The woman ___ interviewed me asked about my long-term goals.", "options": ["which", "whose", "who"], "answer": 2 },
+      { "type": "mcq", "skill": "grammar", "prompt": "We need an assistant ___ English is good enough to deal with foreign clients.", "options": ["who", "whose", "which", "that"], "answer": 1 },
+      { "type": "gap", "skill": "grammar", "prompt": "Is this the office ___ you had your interview?", "answers": ["where", "in which"], "explanation": "A place + subject + verb → where (= in which)." },
+      { "type": "transform", "skill": "grammar", "prompt": "Join the sentences with a relative clause. Begin: The email…", "sentence": "I sent an email yesterday. It had my CV attached.", "answers": ["The email I sent yesterday had my CV attached.", "The email that I sent yesterday had my CV attached.", "The email which I sent yesterday had my CV attached."] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The manager who she hired me has left the company.", "answers": ["The manager who hired me has left the company.", "The manager that hired me has left the company."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "Our Seoul office, ___ opened last year, already has forty employees.", "options": ["that", "where", "who", "which"], "answer": 3 },
+      { "type": "mcq", "skill": "grammar", "prompt": "'The applicants, who spoke Chinese, were invited to a second interview.' This means that…", "options": ["all the applicants spoke Chinese, and all of them were invited", "only the Chinese-speaking applicants were invited", "none of the applicants spoke Chinese"], "answer": 0 },
+      { "type": "transform", "skill": "grammar", "prompt": "Join the sentences with a non-defining relative clause. Begin: Ms Park, …", "sentence": "Ms Park will be your line manager. She joined the company in 2019.", "answers": ["Ms Park, who joined the company in 2019, will be your line manager.", "Ms Park, who will be your line manager, joined the company in 2019."] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Before you apply, check that you meet all the ___ in the job advert.", "options": ["perks", "requirements", "shifts", "references"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I'm on annual ___ next week, so I won't be answering emails.", "answers": ["leave"], "options": ["leave", "shift", "notice", "rise"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the verbs and nouns.", "pairs": [["gain", "experience"], ["use", "your initiative"], ["fill", "a vacancy"], ["ask for", "a pay rise"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "She speaks three languages and is ___ in all of them — she never has to search for words.", "answers": ["fluent"] }
+    ]
+  }
+}

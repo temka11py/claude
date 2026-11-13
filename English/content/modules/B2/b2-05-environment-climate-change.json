@@ -1,0 +1,1714 @@
+{
+  "id": "b2-05",
+  "level": "B2",
+  "order": 5,
+  "title": "Environment & Climate Change",
+  "topic": "Climate",
+  "description": "Explain the causes and effects of climate change and discuss solutions: set conditions with unless, provided that and as long as, and link causes and results precisely in speech and writing.",
+  "descriptionMn": "Уур амьсгалын өөрчлөлтийн шалтгаан, үр дагаврыг тайлбарлаж, шийдлүүдийг хэлэлцэх: unless, provided that, as long as-аар нөхцөл тавьж, шалтгаан ба үр дүнг холбоос үгээр нарийвчлан холбох.",
+  "objectives": [
+    { "text": "Set and discuss conditions with unless, provided that and as long as, using the correct tense after them", "skills": ["grammar", "speaking"] },
+    { "text": "Explain causes and effects with the right linker: because of, due to, owing to, as a result, consequently, lead to, result in", "skills": ["grammar", "writing"] },
+    { "text": "Use B2 vocabulary for climate, energy and sustainability (greenhouse gas, tipping point, subsidy, net zero, greenwashing)", "skills": ["vocabulary"] },
+    { "text": "Follow a long article about climate change and an interview about green shopping, and pronounce the /θ/ and /ð/ sounds in climate words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Take part in a discussion about a local energy project and give a short presentation about a sustainable change", "skills": ["speaking"] },
+    { "text": "Write a clear report on the causes and effects of an environmental problem, with recommendations", "skills": ["writing", "grammar"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Conditions with unless, provided (that), providing (that), as long as and so long as",
+      "Cause and effect linkers: because of, due to, owing to, thanks to, since, as, therefore, consequently, as a result, lead to, result in, so… that, such… that"
+    ],
+    "vocabulary": [
+      "climate change and its effects",
+      "energy and technology for a low-carbon future",
+      "sustainable living and consumption",
+      "words for causes, effects and solutions"
+    ],
+    "reading": "A long magazine article about what is happening to the climate and why it matters",
+    "listening": "A radio interview with a sustainability adviser about green shopping and misleading claims",
+    "speaking": "Take part in a public meeting about a wind farm; give a short presentation on a sustainable change for your community",
+    "writing": "A report on the causes and effects of winter air pollution in a city, with recommendations",
+    "pronunciation": "The /θ/ and /ð/ sounds in climate words (earth, growth, weather, further)"
+  },
+  "grammar": [
+    {
+      "id": "unless-provided-as-long-as",
+      "title": "Conditions: unless, provided that, as long as",
+      "level": "B2",
+      "summary": "These conjunctions introduce a condition, like 'if', but with a more exact meaning. Unless means 'if … not'. Provided (that), providing (that), as long as and so long as mean 'only if': the result will happen on one condition. After them we use a present tense for the future (never will), and they are very common in speeches, reports and negotiations.",
+      "summaryMn": "Эдгээр холбоос үг 'if'-тэй адил нөхцөл илэрхийлдэг боловч утга нь илүү нарийн. Unless — 'if … not' (хэрэв … биш бол). Provided (that), providing (that), as long as, so long as — 'зөвхөн … тохиолдолд' (нэг нөхцөлтэйгөөр). Ирээдүйн утгатай ч нөхцөл өгүүлбэрт одоо цаг хэрэглэнэ (will хэрэглэхгүй). Үг хэл, тайлан, хэлэлцээрт маш элбэг.",
+      "structure": [
+        "unless + present simple (= if … not) → We will not reduce emissions unless governments act now. (= if governments do not act)",
+        "provided (that) / providing (that) + present simple → The project will go ahead provided that the council approves the money.",
+        "as long as / so long as + present simple → You can drive into the city as long as your car is electric.",
+        "Hypothetical meaning: unless / provided / as long as + past simple, would + base verb → I would cycle to work as long as there were safe bike lanes.",
+        "The condition clause never contains will: not 'unless it will rain' but 'unless it rains'.",
+        "Position: condition first with a comma, or second with no comma → Unless prices fall, few people will buy solar panels. · Few people will buy solar panels unless prices fall.",
+        "Unless already contains the negative idea, so don't add a negative verb after it (not: unless we don't act). Don't use unless for a feeling about something that doesn't happen: I'll be upset if the match is cancelled (not unless).",
+        "More formal: on condition that · Different meaning: in case (to be ready for something that may happen)."
+      ],
+      "usage": [
+        { "use": "Warning that something bad will continue if people do not act (unless)", "example": "Glaciers will keep shrinking unless we cut emissions.", "useMn": "Үйлдэл хийхгүй бол муу зүйл үргэлжилнэ гэж сануулах (unless)" },
+        { "use": "Allowing something on one condition (provided that, providing, as long as)", "example": "You may use the grant provided that the work is finished by June.", "useMn": "Нэг нөхцөлтэйгөөр зөвшөөрөх (provided that, providing, as long as)" },
+        { "use": "Promises, agreements and negotiations", "example": "We'll support the plan as long as local people are consulted.", "useMn": "Амлалт, тохиролцоо, хэлэлцээр" },
+        { "use": "Imaginary conditions (past simple + would)", "example": "More people would take the train as long as tickets were cheaper.", "useMn": "Төсөөллийн нөхцөл (past simple + would)" }
+      ],
+      "examples": [
+        { "en": "Unless we cut emissions quickly, sea levels will keep rising.", "note": "unless = if we don't. The verb after unless is positive: cut." },
+        { "en": "Electric cars are a good solution provided that the electricity comes from clean sources.", "note": "provided that + present simple. Rather formal." },
+        { "en": "I'm happy to pay more for energy as long as the money is used to build wind farms.", "note": "as long as = only if. Used a lot in speech." },
+        { "en": "The factory can stay open providing it reduces its pollution.", "note": "providing = provided. 'That' can be left out." },
+        { "en": "Don't leave appliances on standby unless you really need to.", "note": "unless also works after an instruction." }
+      ],
+      "contrast": {
+        "with": "unless vs if … not · provided that vs if · as long as (condition) vs as long as (time)",
+        "pairs": [
+          {
+            "a": "Unless we hurry, we'll miss the train.",
+            "b": "If we don't hurry, we'll miss the train.",
+            "why": "Same meaning: unless = if … not. But unless cannot be used when you describe a feeling about the 'if not' situation: I'll be sad if we don't win (not: unless we win).",
+            "whyMn": "Утга ижил: unless = if … not. Харин 'if not' нөхцөлд мэдрэмж илэрхийлэх үед unless хэрэглэж болохгүй."
+          },
+          {
+            "a": "I'll go provided that you come too.",
+            "b": "I'll go if you come too.",
+            "why": "Provided that means 'only if': it is a firm condition. If is more general and can leave other possibilities open.",
+            "whyMn": "Provided that = 'зөвхөн … бол', тодорхой нөхцөл. If нь илүү ерөнхий."
+          },
+          {
+            "a": "You can borrow my bike as long as you return it tomorrow.",
+            "b": "I have lived here as long as I can remember.",
+            "why": "As long as + present simple = on the condition that. As long as in the second sentence is about time (for the whole period), not a condition.",
+            "whyMn": "As long as + present simple = нөхцөл. Хоёр дахь өгүүлбэрт as long as нь хугацаа (тэр бүх хугацаанд) гэсэн утгатай, нөхцөл биш."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Unless we don't act now, the problem will get worse.",
+          "right": "Unless we act now, the problem will get worse.",
+          "why": "Unless already means 'if … not', so the verb after it must be positive. 'Unless we don't' would mean 'if we do'.",
+          "whyMn": "Unless аль хэдийн 'if … not' гэсэн утгатай тул дараагийн үйл үг батлах хэлбэртэй байна. 'Unless we don't' гэвэл утга нь эсрэгээр болно."
+        },
+        {
+          "wrong": "I will go unless it will rain.",
+          "right": "I will go unless it rains.",
+          "why": "Don't use will in the condition clause after unless, provided that or as long as. Use the present simple for the future.",
+          "whyMn": "Unless, provided that, as long as-ийн дараах нөхцөл өгүүлбэрт will хэрэглэхгүй. Ирээдүйд одоо цаг хэрэглэнэ."
+        },
+        {
+          "wrong": "I'll recycle my old phone provide that the shop takes it.",
+          "right": "I'll recycle my old phone provided that the shop takes it.",
+          "why": "It is the past participle 'provided' (or providing), not the base form 'provide'.",
+          "whyMn": "Энэ нь 'provided' (эсвэл providing) гэсэн хэлбэр, 'provide' биш."
+        },
+        {
+          "wrong": "I would cycle to work as long as there will be safe bike lanes.",
+          "right": "I would cycle to work as long as there were safe bike lanes.",
+          "why": "When the main clause has would, the condition clause uses the past simple, not will.",
+          "whyMn": "Гол өгүүлбэрт would байвал нөхцөл өгүүлбэрт past simple хэрэглэнэ, will биш."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "We will not reach our climate targets ___ governments take stronger action.", "options": ["provided", "unless", "as long as", "in case"], "answer": 1, "explanation": "unless = if … not." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence has the same meaning as 'If you don't recycle, you'll pay a fine'?",
+          "options": [
+            "Unless you will recycle, you'll pay a fine.",
+            "Unless you don't recycle, you'll pay a fine.",
+            "Unless you recycle, you'll pay a fine.",
+            "Provided that you recycle, you'll pay a fine."
+          ],
+          "answer": 2,
+          "explanation": "unless + positive verb."
+        },
+        { "type": "mcq", "prompt": "You can use the beach ___ you take your rubbish home.", "options": ["although", "unless", "in case", "provided that"], "answer": 3, "explanation": "provided that = only if." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "I will go unless it rains.",
+            "I will go unless it will rain.",
+            "I will go unless it doesn't rain.",
+            "I will go unless it is going to rain."
+          ],
+          "answer": 0,
+          "explanation": "No will after unless; no negative verb."
+        },
+        { "type": "gap", "prompt": "I would buy an electric car ___ charging points were easy to find.", "answers": ["as long as"], "options": ["although", "unless", "as long as", "in case"], "explanation": "as long as + past simple, hypothetical." },
+        { "type": "gap", "prompt": "Glaciers will keep melting ___ we cut emissions. (= if we do not cut emissions)", "answers": ["unless"], "explanation": "unless = if … not." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "You can enter the park ___ that you keep to the paths.", "answers": ["provided", "providing"], "explanation": "provided that / providing that." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Unless we don't change our habits, the planet will keep warming.", "answers": ["Unless we change our habits, the planet will keep warming."], "explanation": "No negative verb after unless." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "I will recycle my old phone provide that the shop takes it.",
+          "answers": [
+            "I will recycle my old phone provided that the shop takes it.",
+            "I will recycle my old phone provided the shop takes it.",
+            "I will recycle my old phone providing that the shop takes it.",
+            "I will recycle my old phone providing the shop takes it."
+          ],
+          "explanation": "provided / providing, not provide."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "If the government doesn't invest in public transport, traffic will get worse.",
+          "keyword": "unless",
+          "answers": [
+            "Unless the government invests in public transport, traffic will get worse.",
+            "Traffic will get worse unless the government invests in public transport."
+          ],
+          "explanation": "unless + positive verb in the present simple."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "People can use the new scheme only if they register first.",
+          "keyword": "long",
+          "answers": [
+            "People can use the new scheme as long as they register first.",
+            "As long as they register first, people can use the new scheme."
+          ],
+          "explanation": "as long as = only if."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "cause-effect-linkers",
+      "title": "Cause and effect linkers",
+      "level": "B2",
+      "summary": "To explain why something happens and what follows, we use linkers: because of, due to, owing to and thanks to (+ noun); because, since and as (+ clause); therefore, consequently, as a result and so for results; and verbs such as lead to, result in, cause and contribute to. Each linker has its own grammar and register, so choose carefully.",
+      "summaryMn": "Ямар нэг юм яагаад болсон, түүний үр дагавар юу вэ гэдгийг тайлбарлахад холбоос үг хэрэглэнэ: because of, due to, owing to, thanks to (+ нэр үг); because, since, as (+ өгүүлбэр); therefore, consequently, as a result, so — үр дагавар; мөн lead to, result in, cause, contribute to гэсэн үйл үгс. Холбоос бүр өөрийн дүрэм, хэв шинжтэй тул болгоомжтой сонго.",
+      "structure": [
+        "Cause + noun phrase: because of / due to / owing to / thanks to + noun → Crops failed because of the drought. · Flights were cancelled owing to heavy snow. (Thanks to is for a good result.)",
+        "Cause + clause: because / since / as + subject + verb → Because the ice is melting, sea levels are rising. (Since and as show a reason the reader already knows; they often start the sentence.)",
+        "Result in a new sentence or after a semicolon: therefore / consequently / as a result / for this reason + comma → The ice is melting. As a result, sea levels are rising. · The ice is melting; consequently, sea levels are rising.",
+        "Result in the same sentence: so (informal) + clause → The ice is melting, so sea levels are rising. Never join two sentences with 'therefore' and only a comma.",
+        "Verbs: A causes B · A leads to B · A results in B · A contributes to B → Burning coal leads to higher carbon dioxide levels. · B results from A · B is caused by A · B is due to A · B stems from A → Flooding results from heavy rain.",
+        "so + adjective + that / such + (a) + noun + that → The storm was so severe that thousands of homes were destroyed. · It was such a severe storm that thousands of homes were destroyed.",
+        "Register: so, thanks to, that's why are informal or neutral; consequently, owing to, hence, give rise to are formal. After the verb be, 'due to' is the safest choice: The delay was due to snow."
+      ],
+      "usage": [
+        { "use": "Explaining a cause with a noun phrase (because of, due to, owing to)", "example": "Many species are disappearing because of habitat loss.", "useMn": "Шалтгааныг нэр үгээр тайлбарлах (because of, due to, owing to)" },
+        { "use": "Explaining a cause with a clause (because, since, as)", "example": "Since forests absorb carbon dioxide, cutting them down makes global warming worse.", "useMn": "Шалтгааныг өгүүлбэрээр тайлбарлах (because, since, as)" },
+        { "use": "Showing a result between sentences (therefore, consequently, as a result)", "example": "Temperatures are rising. Consequently, many glaciers are shrinking.", "useMn": "Өгүүлбэр хоорондын үр дүнг харуулах (therefore, consequently, as a result)" },
+        {
+          "use": "Linking cause and effect with verbs in formal writing (lead to, result in, cause, contribute to)",
+          "example": "Heavy use of cars contributes to air pollution.",
+          "useMn": "Албан бичгийн хэлэнд шалтгаан, үр дагаврыг үйл үгээр холбох (lead to, result in, cause, contribute to)"
+        }
+      ],
+      "examples": [
+        { "en": "Because of rising temperatures, many farmers are changing their crops.", "note": "because of + noun phrase." },
+        { "en": "The harvest failed owing to the lack of rain.", "note": "owing to + noun phrase: formal." },
+        { "en": "Carbon dioxide traps heat in the atmosphere; as a result, the planet is getting warmer.", "note": "Semicolon + as a result + comma." },
+        { "en": "Deforestation results in the loss of habitat for wildlife.", "note": "result in + effect." },
+        { "en": "The summer was so dry that rivers almost disappeared.", "note": "so + adjective + that." }
+      ],
+      "contrast": {
+        "with": "because vs because of · so vs therefore · cause verbs vs result verbs",
+        "pairs": [
+          {
+            "a": "The match was cancelled because it rained.",
+            "b": "The match was cancelled because of the rain.",
+            "why": "Because is followed by a clause (subject + verb). Because of is followed by a noun phrase.",
+            "whyMn": "Because-ийн дараа өгүүлбэр (эзэн + үйл үг), because of-ийн дараа нэр үг орно."
+          },
+          {
+            "a": "It was raining, so we stayed in.",
+            "b": "It was raining. Therefore, we stayed in.",
+            "why": "So is informal and joins two clauses with a comma. Therefore is formal and usually starts a new sentence (or follows a semicolon).",
+            "whyMn": "So — албан бус, таслалаар хоёр өгүүлбэрийг холбоно. Therefore — албан ёсны, ихэвчлэн шинэ өгүүлбэр эхлүүлнэ."
+          },
+          {
+            "a": "Heavy rain causes floods.",
+            "b": "Floods result from heavy rain.",
+            "why": "Cause, lead to and result in are followed by the effect. Result from, be caused by and be due to are followed by the cause.",
+            "whyMn": "Cause, lead to, result in-ийн дараа үр дагавар орно. Result from, be caused by, be due to-ийн дараа шалтгаан орно."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Because of the glaciers are melting, sea levels are rising.",
+          "right": "Because the glaciers are melting, sea levels are rising.",
+          "why": "Because of needs a noun phrase. Before a clause with a subject and a verb, use because (or since, as).",
+          "whyMn": "Because of-ийн дараа нэр үг орно. Эзэн ба үйл үгтэй өгүүлбэрийн өмнө because (эсвэл since, as) хэрэглэнэ."
+        },
+        {
+          "wrong": "Temperatures are rising, therefore ice is melting.",
+          "right": "Temperatures are rising. Therefore, ice is melting. / Temperatures are rising, so ice is melting.",
+          "why": "Therefore is not a conjunction, so a comma alone cannot join two clauses. Use a full stop or semicolon, or use so.",
+          "whyMn": "Therefore нь холбоос биш тул таслал дангаараа хоёр өгүүлбэрийг холбож чадахгүй. Цэг, цэг таслал эсвэл so хэрэглэ."
+        },
+        {
+          "wrong": "Air pollution results to many health problems.",
+          "right": "Air pollution results in many health problems.",
+          "why": "The preposition is in: result in (the effect), and lead to. Not 'result to'.",
+          "whyMn": "Угтвар үг нь in: result in (үр дагавар), lead to. 'Result to' гэж болохгүй."
+        },
+        {
+          "wrong": "It was so a hot summer that crops died.",
+          "right": "It was such a hot summer that crops died. / The summer was so hot that crops died.",
+          "why": "Use so + adjective, but such + (a) + noun. When there is a noun, the pattern is such a hot summer.",
+          "whyMn": "So + тэмдэг нэр, харин such + (a) + нэр үг. Нэр үг байвал such a hot summer хэлбэр хэрэглэнэ."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "Crops failed ___ the long drought.", "options": ["because", "therefore", "because of", "so"], "answer": 2, "explanation": "because of + noun phrase." },
+        { "type": "mcq", "prompt": "Temperatures are rising. ___, many glaciers are shrinking.", "options": ["Because of", "Due to", "Since", "Consequently"], "answer": 3, "explanation": "Consequently starts a new sentence and shows the result." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Air pollution results in many health problems.",
+            "Air pollution results to many health problems.",
+            "Air pollution results of many health problems.",
+            "Air pollution results with many health problems."
+          ],
+          "answer": 0,
+          "explanation": "result in + effect."
+        },
+        { "type": "mcq", "prompt": "It was ___ hot summer that the river dried up.", "options": ["so a", "such a", "so", "such"], "answer": 1, "explanation": "such + a + adjective + noun." },
+        { "type": "gap", "prompt": "___ the ice is melting, sea levels are rising.", "answers": ["Since"], "options": ["Because of", "Consequently", "Therefore", "Since"], "explanation": "since + clause." },
+        { "type": "gap", "prompt": "Flooding often ___ from heavy rain and poor drainage. (result)", "answers": ["results"], "explanation": "result from + cause." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "The match was cancelled ___ the bad weather. (2 words)", "answers": ["because of", "due to", "owing to"], "explanation": "Followed by a noun phrase." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Because of the glaciers are melting, sea levels are rising.",
+          "answers": [
+            "Because the glaciers are melting, sea levels are rising.",
+            "Since the glaciers are melting, sea levels are rising.",
+            "As the glaciers are melting, sea levels are rising.",
+            "Because of the melting of the glaciers, sea levels are rising."
+          ],
+          "explanation": "Because + clause."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Temperatures are rising, therefore ice is melting.",
+          "answers": [
+            "Temperatures are rising. Therefore, ice is melting.",
+            "Temperatures are rising; therefore, ice is melting.",
+            "Temperatures are rising, so ice is melting.",
+            "Temperatures are rising and therefore ice is melting.",
+            "Temperatures are rising. As a result, ice is melting.",
+            "Temperatures are rising; as a result, ice is melting."
+          ],
+          "explanation": "A comma alone cannot join two clauses with therefore."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Heavy rain caused the flooding.",
+          "keyword": "from",
+          "answers": [
+            "The flooding resulted from heavy rain.",
+            "The flooding resulted from the heavy rain.",
+            "Flooding resulted from heavy rain."
+          ],
+          "explanation": "result from + cause."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It was a very hot summer, so the crops died.",
+          "keyword": "such",
+          "answers": ["It was such a hot summer that the crops died.", "It was such a hot summer that crops died."],
+          "explanation": "such + a + adjective + noun + that."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "th-sounds-climate",
+      "title": "The /θ/ and /ð/ sounds in climate words",
+      "category": "sounds",
+      "explanation": "Mongolian has no /θ/ or /ð/, so learners often replace them with /s/, /t/ or /z/, /d/. For both sounds, put the tip of your tongue lightly between your teeth and push the air out. /θ/ is voiceless (no vibration in your throat): earth, growth, threat, methane, thermal. /ð/ is voiced (you can feel a vibration): weather, further, southern, these, than. Saying 'sink' instead of 'think', or 'tree' instead of 'three', can make you hard to understand, and the words in climate talk are full of these sounds.",
+      "explanationMn": "Монгол хэлэнд /θ/, /ð/ авиа байдаггүй тул ихэвчлэн /s/, /t/ эсвэл /z/, /d/ гэж дууддаг. Хоёр авианд хэлний үзүүрийг шүдний хооронд хөнгөн гаргаад агаарыг гаргана. /θ/ — дуугүй (хоолой чичрэхгүй): earth, growth, threat, methane, thermal. /ð/ — дуутай (хоолой чичирнэ): weather, further, southern, these, than. 'Think'-ийг 'sink', 'three'-г 'tree' гэж хэлбэл ойлгомжгүй болдог бөгөөд цаг уур, уур амьсгалын ярианд эдгээр авиа маш олон байдаг.",
+      "items": [
+        { "display": "earth /ɜːθ/ · growth /ɡrəʊθ/", "say": "earth growth", "tip": "End with the tongue between your teeth. Don't finish with /s/ or /t/ ('ers', 'growt')." },
+        { "display": "threat /θret/ · thermal /ˈθɜːml/", "say": "threat thermal", "tip": "Start with the tongue between the teeth, not 'tret' or 'sret'." },
+        { "display": "methane /ˈmiːθeɪn/", "say": "methane", "tip": "The th is /θ/. Stress the first syllable: METHane. Don't say 'metane'." },
+        { "display": "weather /ˈweðə/ · further /ˈfɜːðə/", "say": "weather further", "tip": "Voiced /ð/: feel the vibration. 'Weather' and 'whether' sound exactly the same: /ˈweðə/." },
+        { "display": "southern /ˈsʌðən/ · northern /ˈnɔːðən/", "say": "southern northern", "tip": "The th is voiced /ð/ in both words, but voiceless /θ/ in 'north' and 'south' alone: /nɔːθ/, /saʊθ/." },
+        { "display": "breath /breθ/ (noun) · breathe /briːð/ (verb)", "say": "breath breathe", "tip": "The noun has a short vowel and /θ/; the verb has a long vowel and /ð/." },
+        { "display": "think /θɪŋk/ ≠ sink /sɪŋk/ · three /θriː/ ≠ tree /triː/", "say": "think sink three tree", "tip": "Practise the pairs slowly. Between the teeth for think and three; behind the teeth for sink and tree." }
+      ],
+      "shadowing": [
+        {
+          "text": "The weather is getting worse, and the threat of drought is growing.",
+          "stress": "The WEAther is GETting WORSE, and the THREAT of DROUGHT is GROWing.",
+          "tip": "Three th sounds: weather /ð/, the /ð/, threat /θ/. Say 'the' quickly and lightly.",
+          "difficult": ["weather", "threat", "the"]
+        },
+        {
+          "text": "Further north, the earth is warming faster than in the south.",
+          "stress": "FURther NORTH, the EARTH is WARMing FASTer than in the SOUTH.",
+          "tip": "Watch the voiceless /θ/ at the end of north, earth and south, and the voiced /ð/ in further and than.",
+          "difficult": ["further", "north", "earth", "than", "south"]
+        },
+        {
+          "text": "These three methods may reduce the threat of climate change.",
+          "stress": "These THREE METHods may reDUCE the THREAT of CLIMate CHANGE.",
+          "tip": "Stress THREE, METH and THREAT. The words 'these', 'may' and 'of' are weak. Keep your tongue relaxed between your teeth.",
+          "difficult": ["these", "three", "methods", "threat"]
+        }
+      ],
+      "spokenForms": [
+        { "written": "as long as", "spoken": "/əz ˈlɒŋ əz/", "note": "Both 'as' are weak /əz/; only LONG is stressed. Say it as one unit, like a single word." },
+        { "written": "provided that", "spoken": "/prəˈvaɪdɪd ðət/", "note": "'That' is weak (/ðət/). In speech people often drop it: provided you pay in advance." },
+        { "written": "the (before a vowel sound)", "spoken": "/ði/ before vowels, /ðə/ before consonants", "note": "the earth /ði ˈɜːθ/, the weather /ðə ˈweðə/. This helps your speech sound smooth." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-05-l1",
+      "title": "What is happening to our climate?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for climate change and its effects",
+        "Follow a long magazine article and understand how the writer links causes and effects",
+        "Explain in your own words why a tipping point worries scientists"
+      ],
+      "warmup": {
+        "intro": "Think about the weather where you live. Is it different from when you were a child? What has changed: the winters, the summers, the rain or the snow?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which of these is a greenhouse gas?", "options": ["Helium", "Oxygen", "Nitrogen", "Carbon dioxide"], "answer": 3, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'What Is Happening to Our Climate?'. What will the writer probably explain?",
+            "options": [
+              "The causes and effects of climate change",
+              "How to cook with solar energy",
+              "Why some countries have more rain",
+              "How to choose a holiday destination"
+            ],
+            "answer": 0,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "The title asks what is happening to the climate, so the article will explain causes and effects."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "greenhouse gas",
+          "pos": "noun",
+          "ipa": "/ˈɡriːnhaʊs ɡæs/",
+          "definition": "a gas, such as carbon dioxide or methane, that traps heat in the atmosphere",
+          "mn": "хүлэмжийн хий (нүүрсхүчлийн хий, метан зэрэг агаар мандалд дулааныг саатуулдаг хий)",
+          "examples": ["Cattle farming produces a lot of methane, a powerful greenhouse gas.", "Cars, factories and power stations all release greenhouse gases."],
+          "collocations": ["release greenhouse gases", "greenhouse gas emissions", "reduce greenhouse gases", "a powerful greenhouse gas"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't confuse 'greenhouse gas' (the gas in the air) with 'the greenhouse effect' (the warming that these gases cause).",
+          "note": "Written as two words, with 'greenhouse' as one word.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "atmosphere",
+          "pos": "noun",
+          "ipa": "/ˈætməsfɪə/",
+          "definition": "the layer of gases that surrounds the Earth",
+          "mn": "агаар мандал",
+          "examples": ["Carbon dioxide stays in the atmosphere for a very long time.", "Scientists measure the gases in the atmosphere to follow changes in the climate."],
+          "collocations": ["the Earth's atmosphere", "release into the atmosphere", "the upper atmosphere", "a friendly atmosphere"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't confuse the atmosphere (the air around the Earth) with the weather (the rain, sun and wind on a particular day).",
+          "note": "Stress the first syllable: ATmosphere. The same word also means the mood of a place: a friendly atmosphere.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "glacier",
+          "pos": "noun",
+          "ipa": "/ˈɡlæsiə/",
+          "definition": "a very large mass of ice that moves slowly down a mountain valley",
+          "mn": "мөсөн гол",
+          "examples": ["Many glaciers in the mountains have become much smaller in recent decades.", "The glacier is retreating by several metres every year."],
+          "collocations": ["a melting glacier", "glacier ice", "the retreat of a glacier", "a mountain glacier"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say GLAS-ee-er, not 'glatsier'. A glacier is on land; an iceberg is a large piece of ice floating in the sea.",
+          "note": "In British English the first syllable is usually /ɡlæs/; some speakers say /ɡleɪs/.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "sea level",
+          "pos": "noun",
+          "ipa": "/ˈsiː ˌlevl/",
+          "definition": "the average height of the surface of the sea",
+          "mn": "далайн түвшин",
+          "examples": ["The sea level is rising by a few millimetres every year.", "The city lies only two metres above sea level."],
+          "collocations": ["rising sea levels", "above / below sea level", "sea level rise", "at sea level"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't use 'the' in this phrase: 'above sea level', not 'above the sea level'.",
+          "note": "Often plural when people talk about the whole world: rising sea levels.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "wildfire",
+          "pos": "noun",
+          "ipa": "/ˈwaɪldfaɪə/",
+          "definition": "a large fire that spreads quickly through forests or dry land",
+          "mn": "ойн түймэр, байгалийн түймэр",
+          "examples": ["Hot, dry summers make wildfires more likely.", "Thousands of people left their homes because of the wildfire."],
+          "collocations": ["a wildfire spreads", "fight a wildfire", "wildfire smoke", "the wildfire season"],
+          "synonyms": ["forest fire"],
+          "antonyms": [],
+          "mistake": "Write it as one word: 'wildfire', not 'wild fire'. A 'bonfire' is a controlled fire that people make outdoors.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "extreme weather",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɪkˌstriːm ˈweðə/",
+          "definition": "very unusual or dangerous weather, such as severe storms, heatwaves or floods",
+          "mn": "ер бусын ширүүн цаг агаар (хэт халуун, хүчтэй шуурга, үер зэрэг)",
+          "examples": ["Extreme weather is becoming more frequent in many parts of the world.", "Farmers are struggling with extreme weather such as droughts and floods."],
+          "collocations": ["extreme weather events", "extreme weather conditions", "prepare for extreme weather", "a spell of extreme weather"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Weather' is uncountable: 'extreme weather', not 'extreme weathers'. To talk about separate occasions, say 'extreme weather events'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "biodiversity",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "definition": "the variety of plant and animal life in a particular place or in the world",
+          "mn": "биологийн олон янз байдал",
+          "examples": ["Tropical rainforests have the greatest biodiversity on Earth.", "Protecting biodiversity is important because every species has a role in its ecosystem."],
+          "collocations": ["a loss of biodiversity", "protect biodiversity", "rich in biodiversity", "a biodiversity hotspot"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'biodiversity is', not 'biodiversities'. Stress the fourth syllable: bi-o-di-VER-si-ty.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "coral reef",
+          "pos": "noun",
+          "ipa": "/ˈkɒrəl riːf/",
+          "definition": "a long line of hard structures just under the sea, built by tiny animals called coral, where many sea creatures live",
+          "mn": "шүр хад (шүрээс тогтсон, олон төрлийн далайн амьтны амьдрах орчин болдог хад)",
+          "examples": ["Warm seas can damage a coral reef and kill the coral.", "Divers travel to the island to see its beautiful coral reefs."],
+          "collocations": ["protect coral reefs", "a healthy coral reef", "a coral reef ecosystem", "coral bleaching"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Reef' rhymes with 'leaf' (/riːf/). Don't say 'coral rock' or 'coral wall' for a reef.",
+          "note": "When warm water stresses the coral it can turn white. This is called 'coral bleaching'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "irreversible",
+          "pos": "adjective",
+          "ipa": "/ˌɪrɪˈvɜːsəbl/",
+          "definition": "impossible to change back to how it was before",
+          "mn": "эргэж сэргээх боломжгүй, буцаах аргагүй",
+          "examples": ["Scientists fear that some damage to the ice sheets may already be irreversible.", "Cutting down an ancient forest is an irreversible decision."],
+          "collocations": ["irreversible damage", "an irreversible change", "an irreversible decision", "largely irreversible"],
+          "synonyms": ["permanent"],
+          "antonyms": ["reversible"],
+          "mistake": "The opposite is 'reversible', not 'unreversible'. Stress the third syllable: irreVERsible.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "tipping point",
+          "pos": "noun",
+          "ipa": "/ˈtɪpɪŋ pɔɪnt/",
+          "definition": "the moment when a small change causes a big, sudden and often permanent effect",
+          "mn": "эргэлтийн цэг, хязгаарын цэг (үүнээс хойш өөрчлөлт огцом, эргэшгүй болдог)",
+          "examples": ["Researchers fear that parts of the climate system may be close to a tipping point.", "Social media reached a tipping point when most people owned a smartphone."],
+          "collocations": ["reach a tipping point", "cross a tipping point", "a tipping point for", "close to a tipping point"],
+          "synonyms": ["threshold"],
+          "antonyms": [],
+          "mistake": "Don't mix it up with 'turning point' (a moment when a situation starts to change direction). A tipping point is a moment after which the change cannot easily be stopped.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "vulnerable",
+          "pos": "adjective",
+          "ipa": "/ˈvʌlnərəbl/",
+          "definition": "easily harmed or affected, because you are weak or have little protection",
+          "mn": "эмзэг, амархан хохирдог, хамгаалалт султай",
+          "examples": ["Low-lying islands are especially vulnerable to rising seas.", "Poor communities are the most vulnerable when extreme weather strikes."],
+          "collocations": ["vulnerable to", "particularly vulnerable", "the most vulnerable", "vulnerable groups"],
+          "synonyms": ["exposed"],
+          "antonyms": ["protected", "resilient"],
+          "mistake": "Use 'vulnerable to' something: vulnerable to floods, not 'vulnerable for floods'. Pronounce the l: VUL-ne-ra-ble.",
+          "note": "The noun is 'vulnerability'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "ice cap",
+          "pos": "noun",
+          "ipa": "/ˈaɪs kæp/",
+          "definition": "a large area of thick ice that covers the land in the polar regions",
+          "mn": "туйлын мөсөн бүрхүүл",
+          "examples": ["The polar ice caps are getting smaller as temperatures rise.", "Satellites help scientists to measure how the ice cap changes from year to year."],
+          "collocations": ["the polar ice caps", "a melting ice cap", "ice caps and glaciers", "shrinking ice caps"],
+          "synonyms": ["ice sheet"],
+          "antonyms": [],
+          "mistake": "Write it as two words: 'ice cap'. It is different from an 'iceberg', which is a large piece of floating ice.",
+          "note": "Usually plural when we mean the North and South Poles: the polar ice caps.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-climate-whats-happening",
+        "title": "What Is Happening to Our Climate?",
+        "genre": "article",
+        "text": [
+          "The climate of the Earth has always changed, but the speed of today's change is unusual. Since the nineteenth century the average temperature of the planet has risen, and scientists agree that human activity is the main reason. When we burn coal, oil and gas for electricity, transport and heating, we release carbon dioxide and other greenhouse gases into the atmosphere. These gases act like a blanket around the planet: they let the sun's heat in but stop some of it from escaping.",
+          "The effects are already visible. In many regions glaciers and the polar ice caps are shrinking, and because the oceans are warming and ice is melting, the sea level is rising, which threatens low-lying coastal cities and islands. Extreme weather, such as heatwaves, heavy storms and long droughts, is becoming more frequent in many places, and wildfires now spread more easily through dry forests. Scientists are careful to say that no single storm or fire can be blamed on climate change alone; what has changed is the overall pattern.",
+          "Nature is under pressure too. Warm seas can damage coral reefs, which are home to an enormous variety of marine life. When one species disappears, others that depend on it may follow, so a loss of biodiversity can weaken a whole ecosystem. People are vulnerable as well: farmers in dry regions may lose their harvests, and communities near the sea may have to move.",
+          "What worries researchers most is the idea of a tipping point: a moment after which a change becomes irreversible, even if we stop causing it. A large ice sheet that has melted, for example, cannot easily be rebuilt, and some damage to ecosystems may last for centuries. It is not known exactly when such thresholds might be crossed, but the risk is a reason to act early rather than late.",
+          "Governments have tried to respond. In 2015 countries agreed in Paris to try to keep global warming well below two degrees Celsius above pre-industrial levels, and to aim for one and a half. Many nations have since promised to cut their emissions, build more renewable energy and protect forests. But promises are only the first step, and critics say that current plans are not yet strong enough.",
+          "Individuals can contribute, too, by using less energy, wasting less food and choosing public transport when possible. However, most experts agree that personal choices alone are not enough. Large-scale change in how we produce energy and run our economies is essential, and the sooner it begins, the easier it will be."
+        ],
+        "glossary": [
+          { "term": "pre-industrial", "meaning": "from the time before large factories and machines were common, before about 1800", "mn": "аж үйлдвэрийн хувьсгалаас өмнөх" },
+          { "term": "low-lying", "meaning": "at a low height, close to the level of the sea", "mn": "намхан, далайн түвшинтэй ойрхон байрласан" },
+          { "term": "marine life", "meaning": "the animals and plants that live in the sea", "mn": "далайн амьтан ургамал" },
+          { "term": "threshold", "meaning": "a level at which something changes or starts to happen", "mn": "босго, хязгаар" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To describe the best places for a holiday by the sea",
+              "To explain the causes and effects of climate change and why action is needed",
+              "To prove that only governments can solve the problem",
+              "To argue that climate change is not serious"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each paragraph with its main topic.",
+            "pairs": [
+              ["Paragraph 1", "How greenhouse gases warm the planet"],
+              ["Paragraph 3", "Risks to nature and people"],
+              ["Paragraph 4", "A point of no return"],
+              ["Paragraph 5", "What governments have promised"]
+            ]
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "The article says that scientists blame every single storm on climate change.", "answer": "false", "explanation": "Paragraph 2: no single storm or fire can be blamed on climate change alone." },
+          { "type": "tfng", "tag": "detail", "prompt": "Warm seas can damage coral reefs.", "answer": "true", "explanation": "Paragraph 3." },
+          { "type": "tfng", "tag": "detail", "prompt": "Most scientists believe that nuclear power is the best solution to climate change.", "answer": "not_given", "explanation": "Nuclear power is not mentioned in the article." },
+          { "type": "short", "tag": "detail", "prompt": "According to the article, what do greenhouse gases act like around the planet?", "answers": ["a blanket", "blanket", "like a blanket"], "explanation": "Paragraph 1." },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Burning coal, oil and gas releases {1}, which traps heat in the atmosphere. As a result, glaciers are shrinking and the {2} is rising. Researchers fear that the climate may reach a {3} after which the damage cannot be reversed.",
+            "bank": ["carbon dioxide", "sea level", "tipping point", "biodiversity", "wildfires"],
+            "answers": ["carbon dioxide", "sea level", "tipping point"]
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 4, 'irreversible' means…",
+            "options": ["very fast", "difficult to measure", "impossible to change back", "easy to repair"],
+            "answer": 2,
+            "explanation": "'A large ice sheet that has melted … cannot easily be rebuilt.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does the writer suggest about individual action?",
+            "options": [
+              "It is only possible for rich people.",
+              "It is a waste of time.",
+              "It is more important than government action.",
+              "It is useful, but it is not enough on its own."
+            ],
+            "answer": 3,
+            "explanation": "Paragraph 6: 'personal choices alone are not enough'."
+          },
+          {
+            "type": "mcq",
+            "tag": "reference",
+            "prompt": "In paragraph 4, 'such thresholds' refers to…",
+            "options": [
+              "points after which a change becomes irreversible",
+              "levels of pollution in cities",
+              "limits on the speed of cars",
+              "targets agreed in Paris"
+            ],
+            "answer": 0,
+            "explanation": "It refers to tipping points mentioned earlier in the paragraph."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Carbon dioxide and methane are both examples of ___ gases.", "answers": ["greenhouse"], "options": ["irreversible", "vulnerable", "greenhouse", "marine"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["glacier", "a large mass of ice that moves slowly down a valley"],
+            ["wildfire", "a fire that spreads quickly through forest or dry land"],
+            ["biodiversity", "the variety of plant and animal life in an area"],
+            ["coral reef", "an underwater structure built by tiny sea animals"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If a change is 'irreversible', it…", "options": ["can be stopped easily", "happens every year", "cannot be changed back", "affects only one country"], "answer": 2 },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "People or places that are 'vulnerable' are…", "options": ["far from the sea", "very rich", "very large", "easily harmed"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ___ is the layer of gases around the Earth.", "answers": ["atmosphere"] },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "According to the article, what is a 'tipping point'?",
+          "options": [
+            "A moment after which a change cannot easily be reversed",
+            "The warmest day of the year",
+            "A place where ice is thickest",
+            "A meeting between governments"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2-05-l2",
+      "title": "On one condition: the energy debate",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use unless, provided that, as long as and providing correctly, with the right tense",
+        "Avoid the common mistakes: unless + negative verb and will after unless",
+        "Use 9 words for energy and technology in a low-carbon future",
+        "Take part in a public meeting about a local energy project and set conditions"
+      ],
+      "warmup": {
+        "intro": "Where does the electricity in your home come from? Do you know whether it comes from coal, gas, water, wind or the sun? Would you pay more for cleaner energy?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means 'if … not'?", "options": ["provided", "unless", "although", "because"], "answer": 1, "skill": "grammar" },
+          { "type": "mcq", "prompt": "A wind turbine produces electricity from…", "options": ["sunlight", "burning coal", "moving air", "hot water"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wind turbine",
+          "pos": "noun",
+          "ipa": "/ˈwɪnd ˌtɜːbaɪn/",
+          "definition": "a tall machine with large blades that turn in the wind to produce electricity",
+          "mn": "салхин турбин (салхинд эргэдэг том ир бүхий цахилгаан үүсгэгч машин)",
+          "examples": ["A single wind turbine can supply electricity to many homes.", "Local people objected to the new wind turbines near the village."],
+          "collocations": ["an offshore wind turbine", "build wind turbines", "a wind turbine blade", "a wind farm"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't call a modern electricity machine a 'windmill'. A windmill is the old type that grinds grain. Stress the first syllable of 'turbine': TUR-bine.",
+          "note": "A group of wind turbines is called a 'wind farm'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "nuclear power",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌnjuːkliə ˈpaʊə/",
+          "definition": "electricity produced by using the energy that is released from atoms",
+          "mn": "цөмийн эрчим хүч",
+          "examples": ["Supporters of nuclear power say that it is reliable, but critics worry about waste and safety.", "Some countries are building new reactors because nuclear power produces very little carbon dioxide while it is operating."],
+          "collocations": ["a nuclear power station", "a nuclear power plant", "generate nuclear power", "the debate over nuclear power"],
+          "synonyms": ["nuclear energy"],
+          "antonyms": [],
+          "mistake": "Say /ˈnjuːkliə/ (NEW-klee-uh). Don't say 'nucular': there is no 'u' between the 'c' and the 'l'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "power plant",
+          "pos": "noun",
+          "ipa": "/ˈpaʊə plɑːnt/",
+          "definition": "a large industrial building where electricity is produced",
+          "mn": "цахилгаан станц",
+          "examples": ["The old coal power plant will close next year.", "A new power plant that burns gas has been built near the river."],
+          "collocations": ["a coal-fired power plant", "build a power plant", "shut down a power plant", "a nuclear power plant"],
+          "synonyms": ["power station"],
+          "antonyms": [],
+          "mistake": "'Plant' here is not a living plant. In British English people usually say 'power station'; 'power plant' is also understood everywhere.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "national grid",
+          "pos": "noun",
+          "ipa": "/ˌnæʃnəl ˈɡrɪd/",
+          "definition": "the system of cables and equipment that carries electricity across a country",
+          "mn": "улсын цахилгаан дамжуулах сүлжээ",
+          "examples": ["The solar farm in the desert is connected to the national grid.", "A storm cut the power lines, and part of the national grid failed."],
+          "collocations": ["connect to the national grid", "feed electricity into the grid", "off the grid", "the grid is under pressure"],
+          "synonyms": ["the grid"],
+          "antonyms": [],
+          "mistake": "Use 'the' with this phrase when you mean your country's system: 'connected to the national grid', not 'connected to national grid'.",
+          "note": "'Off the grid' means living without a connection to the public electricity supply.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "energy-efficient",
+          "pos": "adjective",
+          "ipa": "/ˌenədʒi ɪˈfɪʃnt/",
+          "definition": "using less energy to do the same job",
+          "mn": "эрчим хүч хэмнэсэн, эрчим хүчний үр ашигтай",
+          "examples": ["Energy-efficient light bulbs use much less electricity than old ones.", "We bought an energy-efficient fridge to cut our bills."],
+          "collocations": ["energy-efficient appliances", "an energy-efficient home", "become more energy-efficient", "energy-efficient lighting"],
+          "synonyms": [],
+          "antonyms": ["wasteful"],
+          "mistake": "Use a hyphen before a noun: an energy-efficient home. The noun is 'energy efficiency': 'improve energy efficiency'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "insulation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌɪnsjuˈleɪʃn/",
+          "definition": "material that stops heat from escaping from a building",
+          "mn": "дулаалга (барилгаас дулаан гарахаас хамгаалдаг материал)",
+          "examples": ["Good insulation can reduce heating bills.", "We put extra insulation in the roof before winter."],
+          "collocations": ["roof insulation", "loft insulation", "install insulation", "thermal insulation"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'good insulation', not 'an insulation' or 'insulations'. The verb is 'insulate'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "phase out",
+          "pos": "phrasal verb",
+          "ipa": "/ˌfeɪz ˈaʊt/",
+          "definition": "to stop using or producing something gradually, over a period of time",
+          "mn": "аажмаар зогсоох, ашиглалтаас аажмаар гаргах",
+          "examples": ["The country plans to phase out coal power over the next twenty years.", "Petrol cars will be gradually phased out in many cities."],
+          "collocations": ["phase out coal", "gradually phase out", "be phased out", "phase out plastic bags"],
+          "synonyms": ["gradually stop"],
+          "antonyms": ["phase in"],
+          "mistake": "It is separable: 'phase out coal' or 'phase coal out'. Don't say 'phase off'. The noun is 'a phase-out'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "subsidy",
+          "pos": "noun",
+          "ipa": "/ˈsʌbsədi/",
+          "definition": "money that a government gives to help an industry or to make something cheaper",
+          "mn": "татаас, субсиди (засгийн газраас өгдөг дэмжлэг)",
+          "examples": ["The government offers a subsidy to families that install solar panels.", "Critics say that subsidies for fossil fuels slow down the switch to clean energy."],
+          "collocations": ["a government subsidy", "receive subsidies", "cut subsidies", "subsidies for / to"],
+          "synonyms": ["grant"],
+          "antonyms": [],
+          "mistake": "The plural is 'subsidies' (y becomes ies). The verb is 'subsidise'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "electric vehicle",
+          "pos": "noun",
+          "ipa": "/ɪˌlektrɪk ˈviːəkl/",
+          "definition": "a car, bus or other vehicle that is powered by electricity instead of petrol or diesel",
+          "mn": "цахилгаан тээврийн хэрэгсэл (цахилгаан машин)",
+          "examples": ["Sales of electric vehicles are growing in many countries.", "You can charge an electric vehicle at home overnight."],
+          "collocations": ["buy an electric vehicle", "an electric vehicle charging point", "electric vehicle owners", "electric vehicle sales"],
+          "synonyms": ["EV", "electric car"],
+          "antonyms": [],
+          "mistake": "Say 'electric', not 'electrical': an electric car. 'Electrical' is used for equipment and work: electrical appliances.",
+          "note": "Often shortened to EV /ˌiː ˈviː/. Stress: eLECtric.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "unless-provided-as-long-as",
+      "speaking": {
+        "id": "s-wind-farm-meeting",
+        "type": "roleplay",
+        "prompt": "Roleplay: your town council wants to build a wind farm on the hills near your town. You are a resident speaking at a public meeting. Say whether you support the plan and under which conditions. Use at least three of these: unless, provided that, providing, as long as.",
+        "promptMn": "Дүрд тоглолт: танай хотын зөвлөл хотын ойролцоох толгод дээр салхин цахилгаан станц барихыг хүсч байна. Та олон нийтийн хурал дээр үг хэлж буй оршин суугч. Төслийг дэмжиж байгаа эсэхээ, ямар нөхцөлтэйгөөр дэмжихээ хэл. Unless, provided that, providing, as long as-аас дор хаяж гурвыг хэрэглээрэй.",
+        "points": [
+          "Greet the meeting and say if you support the plan",
+          "Condition 1 (about noise or distance from homes)",
+          "Condition 2 (about money or benefits for local people)",
+          "A warning with 'unless'",
+          "Thank the council and sum up"
+        ],
+        "phrases": [
+          "I'd like to say that I support the plan, but only if…",
+          "I'll support it as long as…",
+          "Provided that the council…, …",
+          "Unless you…, I don't think people can…",
+          "In short, my answer is yes, provided that…"
+        ],
+        "targetWords": ["wind turbine", "subsidy", "national grid", "power plant", "energy-efficient", "insulation"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Good evening, everyone. I'd like to say that I support the wind farm, but only on certain conditions. First, I will support it as long as the turbines are built far enough from the houses, because noise is a real worry for families. Second, the town should receive some of the money, provided that the company agrees to invest in local schools. Third, unless the council explains how the wind farm will be connected to the national grid, I don't think people can make an informed decision. Of course, the alternative is an old power plant that burns coal, and that would pollute our air for decades. A government subsidy could also help local families to improve their insulation and use less energy. So, in short, my answer is yes, providing that the council listens to local people and keeps its promises. Thank you."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "What is a 'subsidy'?", "options": ["A tax on petrol", "A law against pollution", "A machine that stores electricity", "Money from the government to help make something cheaper"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Houses lose less heat if they have good ___ in the roof and walls.", "answers": ["insulation"], "options": ["subsidy", "insulation", "grid", "turbine"] },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "I'll use public transport unless the weather will be terrible.",
+            "I'll use public transport unless the weather is terrible.",
+            "I'll use public transport unless the weather isn't terrible.",
+            "I'll use public transport unless the weather being terrible."
+          ],
+          "answer": 1,
+          "explanation": "unless + present simple, positive verb."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "You can use the grant provide that the work is finished on time.",
+          "answers": [
+            "You can use the grant provided that the work is finished on time.",
+            "You can use the grant provided the work is finished on time.",
+            "You can use the grant providing that the work is finished on time.",
+            "You can use the grant providing the work is finished on time."
+          ],
+          "explanation": "provided / providing, not provide."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "People will not switch to electric vehicles if charging points aren't easy to find.",
+          "keyword": "unless",
+          "answers": [
+            "People will not switch to electric vehicles unless charging points are easy to find.",
+            "Unless charging points are easy to find, people will not switch to electric vehicles."
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The country plans to ___ coal power over the next twenty years.", "options": ["phase in", "phase off", "phase out", "phase up"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-05-l3",
+      "title": "Is it really green?",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed interview about green shopping and misleading environmental claims",
+        "Use 9 words for sustainable living and consumption (net zero, greenwashing, circular economy, overconsumption)",
+        "Pronounce /θ/ and /ð/ correctly in words such as earth, growth, weather and further",
+        "Give a short, organised presentation about a sustainable change in your community"
+      ],
+      "warmup": {
+        "intro": "Think about the last thing you bought, such as a pair of shoes or a phone. Did you think about where it came from, or about what would happen to it when you threw it away?",
+        "questions": [
+          { "type": "mcq", "prompt": "'Fast fashion' means clothes that are…", "options": ["very expensive and made to last", "sold only in winter", "made only from natural materials", "cheap, made quickly and not meant to last long"], "answer": 3, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear an interview about 'green shopping'. Which topic is most likely?",
+            "options": [
+              "How to tell whether a product is really good for the environment",
+              "How to cook healthy food quickly",
+              "Where to find the cheapest flights",
+              "How to repair a car engine"
+            ],
+            "answer": 0,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "carbon neutral",
+          "pos": "adjective",
+          "ipa": "/ˌkɑːbən ˈnjuːtrəl/",
+          "definition": "not adding any carbon dioxide to the atmosphere overall, because any emissions are balanced by removing the same amount",
+          "mn": "нүүрстөрөгчийн хувьд саармаг (ялгаруулсан хэмжээгээрээ шингээж, цэвэр ялгарал нэмдэггүй)",
+          "examples": ["The airline claims that its new service is carbon neutral.", "Our city wants to become carbon neutral by the middle of the century."],
+          "collocations": ["become carbon neutral", "a carbon neutral product", "claim to be carbon neutral", "carbon neutral by 2050"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't use 'carbon neutral' to mean 'produces no carbon at all'. It means that emissions are balanced by savings or removal elsewhere.",
+          "note": "Often written with a hyphen before a noun: a carbon-neutral company.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "net zero",
+          "pos": "noun",
+          "ipa": "/ˌnet ˈzɪərəʊ/",
+          "definition": "a situation in which the amount of greenhouse gas put into the air is no more than the amount taken out",
+          "mn": "цэвэр тэг ялгарал (агаарт нэмсэн хий, агаараас авсан хийн хэмжээтэй тэнцүү байх)",
+          "examples": ["Many countries have promised to reach net zero emissions by the middle of the century.", "Reaching net zero will require changes in energy, transport and farming."],
+          "collocations": ["net zero emissions", "reach net zero", "a net zero target", "net zero by 2050"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Write 'net zero' as two words. 'Net' means 'after taking away', so net zero does not mean that there are no emissions at all.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "offset",
+          "pos": "verb",
+          "ipa": "/ˌɒfˈset/",
+          "definition": "to balance the harmful effect of something by doing something that has an equal good effect",
+          "mn": "нөхөн хаах, тэнцвэржүүлэх (нэг сөрөг нөлөөг нөгөө сайн үйлдлээр)",
+          "examples": ["You can offset the emissions of your flight by paying for trees to be planted.", "The higher wages were offset by rising prices."],
+          "collocations": ["offset emissions", "offset the cost", "partly offset", "carbon offsetting"],
+          "synonyms": ["balance out", "compensate for"],
+          "antonyms": [],
+          "mistake": "It is irregular and does not change: offset – offset – offset. Don't say 'offsetted'.",
+          "note": "The noun 'offset' (/ˈɒfset/) means a payment or project that balances emissions: a carbon offset.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "circular economy",
+          "pos": "noun",
+          "ipa": "/ˌsɜːkjələ ɪˈkɒnəmi/",
+          "definition": "an economic system in which things are reused, repaired and recycled instead of being thrown away",
+          "mn": "эргэлтийн эдийн засаг (зүйлийг дахин ашиглаж, засаж, дахин боловсруулдаг систем)",
+          "examples": ["In a circular economy, old phones are repaired or recycled instead of being thrown away.", "Some companies now rent out products to support a circular economy."],
+          "collocations": ["move towards a circular economy", "a circular economy model", "a linear economy", "the principles of a circular economy"],
+          "synonyms": [],
+          "antonyms": ["linear economy"],
+          "mistake": "Say 'circular economy', not 'round economy'. The opposite idea, in which things are made, used and thrown away, is called a 'linear economy'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "greenwashing",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈɡriːnˌwɒʃɪŋ/",
+          "definition": "when a company or organisation pretends to be more friendly to the environment than it really is",
+          "mn": "ногоон хуурмаг (байгальд ээлтэй мэт дүр эсгэх, үнэн хэрэгтээ тийм биш байх)",
+          "examples": ["Shoppers should be careful of greenwashing: a green label does not always mean a green product.", "The campaign was criticised as greenwashing because the company kept polluting."],
+          "collocations": ["accuse a company of greenwashing", "a case of greenwashing", "guilty of greenwashing", "spot greenwashing"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of greenwashing', not 'greenwashings'. The verb is 'greenwash' and a company that does it is 'greenwashing'.",
+          "note": "Formed from 'green' and 'whitewash' (to hide faults).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "fast fashion",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌfɑːst ˈfæʃn/",
+          "definition": "cheap clothes that are made quickly to follow the latest trends and are not meant to last",
+          "mn": "хурдан загвар (хямдхан, шуурхай үйлдвэрлэсэн, удаан үл эдэлдэг хувцас)",
+          "examples": ["Fast fashion encourages people to buy more clothes than they need.", "She stopped buying fast fashion and now shops in second-hand markets."],
+          "collocations": ["the fast fashion industry", "avoid fast fashion", "fast fashion brands", "a fast fashion shop"],
+          "synonyms": [],
+          "antonyms": ["slow fashion"],
+          "mistake": "It is uncountable: 'fast fashion is cheap', not 'a fast fashion'. For one item, say 'a cheap shirt'.",
+          "note": "Often criticised because of the waste and pollution it causes.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "biodegradable",
+          "pos": "adjective",
+          "ipa": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+          "definition": "able to be broken down naturally by bacteria, so that it does not harm the environment",
+          "mn": "биологийн аргаар задардаг (байгальд өөрөө ялзарч, хор хөнөөл учруулдаггүй)",
+          "examples": ["These bags are biodegradable, so they break down in a compost heap within months.", "Biodegradable packaging is replacing plastic in some shops."],
+          "collocations": ["biodegradable packaging", "biodegradable plastic", "fully biodegradable", "biodegradable waste"],
+          "synonyms": [],
+          "antonyms": ["non-biodegradable"],
+          "mistake": "'Biodegradable' does not always mean 'quick' or 'harmless': it depends on the conditions. The verb is 'biodegrade'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "overconsumption",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌəʊvəkənˈsʌmpʃn/",
+          "definition": "using or buying more of something than is necessary or sustainable",
+          "mn": "хэт их хэрэглээ, хэрэгцээнээс хэтэрсэн хэрэглээ",
+          "examples": ["Overconsumption of natural resources is putting pressure on the planet.", "Advertising can encourage overconsumption."],
+          "collocations": ["overconsumption of resources", "fight overconsumption", "a culture of overconsumption", "overconsumption and waste"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable and written as one word. Stress the third syllable: overconSUMPtion.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "conservation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌkɒnsəˈveɪʃn/",
+          "definition": "the protection of nature, wildlife, energy or old buildings from damage or loss",
+          "mn": "хамгаалал, нөөц баялгийг хамгаалах (байгаль, ан амьтан, эрчим хүч)",
+          "examples": ["The charity works on wildlife conservation in the mountains.", "Water conservation is important in dry regions."],
+          "collocations": ["wildlife conservation", "energy conservation", "a conservation area", "conservation efforts"],
+          "synonyms": ["protection"],
+          "antonyms": [],
+          "mistake": "Don't confuse 'conservation' (protecting) with 'conversation' (talking). The verb is 'conserve'.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-green-shopping",
+        "title": "Can shopping ever be green?",
+        "kind": "interview",
+        "context": "On a radio programme called Green Matters, the presenter Callum interviews Dr Hannah Brooks, who advises companies on sustainability, about green shopping and misleading claims.",
+        "speakers": [
+          { "name": "Callum", "voice": "male", "accent": "en-IE" },
+          { "name": "Hannah", "voice": "female", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Callum", "text": "Welcome to Green Matters. Today we're asking a simple question: can shopping ever be green? My guest is Dr Hannah Brooks, who advises companies on sustainability. Hannah, welcome." },
+          { "speaker": "Hannah", "text": "Thanks, Callum. Happy to be here." },
+          { "speaker": "Callum", "text": "Let's start with clothes. Fast fashion seems to be everywhere. What's the problem with it?" },
+          {
+            "speaker": "Hannah",
+            "text": "Well, the clothes are so cheap that we tend to treat them as disposable. People buy something, wear it a few times and throw it away. That's overconsumption in a nutshell. And making all those clothes uses a lot of water and energy, so the impact adds up. The best advice is still the simplest: buy less, buy better and wear things for longer."
+          },
+          { "speaker": "Callum", "text": "But lots of companies now say their products are green. How can shoppers tell the truth?" },
+          {
+            "speaker": "Hannah",
+            "text": "That's the tricky part, because there's a lot of greenwashing out there. A shirt might have a leaf on the label, but the company says nothing about how it's made. I'd be suspicious of vague words like 'eco' or 'natural'. Look for specific information instead: what the material is, where the clothes are made, and whether an independent organisation has checked the claims."
+          },
+          { "speaker": "Callum", "text": "What about 'carbon neutral'? I see that on a lot of products." },
+          {
+            "speaker": "Hannah",
+            "text": "It can be genuine, but be careful. Often it means a company has paid for projects elsewhere, such as planting trees, to offset its emissions. That can help, as long as the company is also cutting its own emissions. If it's just buying offsets instead of changing anything, I'd call that a weak promise."
+          },
+          { "speaker": "Callum", "text": "So what should a company actually do?" },
+          {
+            "speaker": "Hannah",
+            "text": "Think about the whole life of a product. Can it be repaired? Can the materials be reused or recycled? That's what people mean by a circular economy. Unless companies design products to last, we won't solve the problem by recycling alone."
+          },
+          { "speaker": "Callum", "text": "And for listeners? What's one thing they can do this week?" },
+          { "speaker": "Hannah", "text": "Repair something instead of replacing it. A broken zip, a pair of shoes, even a phone. It sounds small, but if enough of us do it, companies will notice." },
+          { "speaker": "Callum", "text": "Dr Hannah Brooks, thank you very much." },
+          { "speaker": "Hannah", "text": "My pleasure." }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How to cook with fewer ingredients",
+              "How to shop more sustainably and spot misleading green claims",
+              "How to become a fashion designer",
+              "Why recycling is always enough"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Hannah's attitude to 'carbon neutral' claims?",
+            "options": [
+              "She thinks they are always honest.",
+              "She thinks they are always lies.",
+              "She thinks they can be genuine, but shoppers should be careful.",
+              "She has never seen them on products."
+            ],
+            "answer": 2,
+            "explanation": "'It can be genuine, but be careful.'"
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Hannah say that fast fashion leads to overconsumption?",
+            "options": [
+              "People wear the same clothes every day.",
+              "The clothes are too expensive to repair.",
+              "Shops give clothes away free.",
+              "The clothes are so cheap that people treat them as disposable."
+            ],
+            "answer": 3
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Hannah advises people to buy less, buy better and wear things for longer.", "answer": "true" },
+          { "type": "gap", "tag": "detail", "prompt": "Hannah says that we should be suspicious of vague words like 'eco' or '___'.", "answers": ["natural"], "explanation": "'Vague words like \"eco\" or \"natural\".'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Hannah thinks that carbon offsets are always a weak promise.", "answer": "false", "explanation": "She says they can help as long as the company is also cutting its own emissions." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to Hannah, what does a circular economy involve?",
+            "options": [
+              "Products that can be repaired, reused or recycled",
+              "Cheaper clothes in every shop",
+              "Using more energy to make goods faster",
+              "Selling only to local customers"
+            ],
+            "answer": 0
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Hannah says that recycling alone can solve the problem.", "answer": "false", "explanation": "'Unless companies design products to last, we won't solve the problem by recycling alone.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Hannah owns a clothing company.", "answer": "not_given", "explanation": "She advises companies on sustainability, but we are not told that she owns one." }
+        ],
+        "expressions": [
+          { "phrase": "in a nutshell", "meaning": "in a few words, to sum up", "mn": "товчхондоо, нэг үгээр хэлбэл" },
+          { "phrase": "That's the tricky part.", "meaning": "that is the difficult thing", "mn": "Хамгийн хэцүү хэсэг нь энэ." },
+          { "phrase": "the impact adds up", "meaning": "many small effects become a big effect together", "mn": "жижиг нөлөөнүүд хуримтлагдаж том нөлөө болдог" },
+          { "phrase": "I'd be suspicious of…", "meaning": "I wouldn't trust…; I would doubt…", "mn": "…-д би эргэлзэх байсан" }
+        ]
+      },
+      "pronunciation": "th-sounds-climate",
+      "speaking": {
+        "id": "s-sustainable-change-presentation",
+        "type": "presentation",
+        "prompt": "Give a short presentation (about two minutes) on one change that your school, workplace or community could make to become more sustainable. Describe the problem, explain your proposal, give the benefits, mention one difficulty, and finish by asking your audience to act.",
+        "promptMn": "Танай сургууль, ажлын газар эсвэл нийгэмлэг илүү тогтвортой болохын тулд хийж болох нэг өөрчлөлтийн талаар богино илтгэл (ойролцоогоор хоёр минут) тавь. Асуудлыг тайлбарлаж, санал болгож буй зүйлээ хэлж, ашиг тусыг дурдаж, нэг бэрхшээлийг хэлээд, төгсгөлд нь сонсогчдыг үйлдэлд уриал.",
+        "points": [
+          "Introduce your topic",
+          "The problem",
+          "Your proposal",
+          "Benefits (at least two)",
+          "One difficulty and how to deal with it",
+          "A clear call to action"
+        ],
+        "phrases": [
+          "I'd like to talk about…",
+          "The problem is that…",
+          "My proposal is…",
+          "This would help because…",
+          "The only difficulty is…",
+          "I hope you'll agree that…"
+        ],
+        "targetWords": ["fast fashion", "overconsumption", "biodegradable", "conservation", "circular economy"],
+        "prepSeconds": 90,
+        "speakSeconds": 150,
+        "sample": "Good morning, everyone. I'd like to talk about a simple idea that could help our community: a monthly clothes swap. The problem is overconsumption. Fast fashion makes clothes so cheap that many of us buy more than we need and throw things away after a few wears. My proposal is that once a month people bring clothes they no longer wear to the community centre and take home something new. This would help for several reasons. First, it saves money. Second, it keeps good clothes in use, which is exactly what a circular economy tries to do. Third, it reduces waste, because fewer clothes would end up in the rubbish. The only difficulty is finding volunteers and a space, but the council already supports conservation projects, so I think it would help. I hope you'll agree that this is a small step with a real effect. Thank you."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match to make common phrases.",
+          "pairs": [
+            ["reach", "net zero"],
+            ["offset", "emissions"],
+            ["biodegradable", "packaging"],
+            ["accuse a company of", "greenwashing"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Wildlife ___ projects try to protect rare animals and their habitats.", "answers": ["conservation"], "options": ["consumption", "conversation", "conservation", "convention"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A company that pretends to be greener than it really is is guilty of…", "options": ["conservation", "overconsumption", "greenwashing", "insulation"], "answer": 2 },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Which word contains the voiced /ð/ sound?", "options": ["earth", "growth", "threat", "weather"], "answer": 3, "explanation": "Weather has /ð/. Earth, growth and threat all have the voiceless /θ/." },
+        { "type": "mcq", "skill": "listening", "prompt": "What does Hannah suggest that listeners do this week?", "options": ["Repair something instead of replacing it", "Buy a new phone", "Stop buying clothes completely", "Write to their local council"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Making things last longer is part of a ___ economy, where things are reused and repaired instead of thrown away.", "answers": ["circular"] }
+      ]
+    },
+    {
+      "id": "b2-05-l4",
+      "title": "Causes, effects and solutions",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words and phrases to explain causes, effects and solutions (root cause, stem from, mitigate, curb)",
+        "Choose the right linker for a cause or a result: because of, due to, as a result, consequently, lead to, result in",
+        "Use natural linking phrases in formal writing and in speech",
+        "Write a clear report on the causes and effects of an environmental problem, with recommendations (220–260 words)"
+      ],
+      "warmup": {
+        "intro": "Think about an environmental problem in your town or city, such as air pollution, rubbish, flooding or heat. What are its causes, and what are its effects on people's lives?",
+        "questions": [
+          { "type": "mcq", "prompt": "In a formal report, which linker is most suitable to start a sentence that shows a result?", "options": ["That's why", "Consequently,", "Cos", "So,"], "answer": 1, "skill": "writing", "tag": "register" },
+          { "type": "mcq", "prompt": "A 'vicious circle' is a situation in which…", "options": ["people work together", "a problem is solved quickly", "one bad thing causes another, which makes the first worse", "a road goes round a town"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "consequence",
+          "pos": "noun",
+          "ipa": "/ˈkɒnsɪkwəns/",
+          "definition": "a result or effect of an action or situation, especially a bad one",
+          "mn": "үр дагавар, үр дүн (ихэвчлэн муу)",
+          "examples": ["The consequences of deforestation include flooding and the loss of wildlife.", "If we ignore the warnings, the consequences could be serious."],
+          "collocations": ["serious consequences", "as a consequence of", "face the consequences", "far-reaching consequences"],
+          "synonyms": ["result", "effect"],
+          "antonyms": [],
+          "mistake": "Say 'as a consequence of' + noun, or 'as a consequence,' + comma at the start of a sentence. Don't say 'as a consequence that'.",
+          "note": "Stress the first syllable: CONsequence. The adverb 'consequently' is the linker.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "root cause",
+          "pos": "noun",
+          "ipa": "/ˈruːt kɔːz/",
+          "definition": "the main, basic reason why a problem exists",
+          "mn": "үндсэн шалтгаан, гол үндэс",
+          "examples": ["Poverty is often the root cause of illegal logging.", "To solve the problem, we must find its root cause and not only treat the symptoms."],
+          "collocations": ["the root cause of", "address the root cause", "identify the root cause", "the underlying cause"],
+          "synonyms": ["underlying cause"],
+          "antonyms": [],
+          "mistake": "Say 'the root cause of' a problem, not 'root cause for'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "stem from",
+          "pos": "phrasal verb",
+          "ipa": "/ˈstem frəm/",
+          "definition": "to have its origin in something, or to be caused by it",
+          "mn": "…-аас үүдэлтэй, …-аас эх үүсвэртэй",
+          "examples": ["Many of the town's problems stem from its dependence on a single factory.", "The flooding stems from a combination of heavy rain and blocked drains."],
+          "collocations": ["stem from a lack of", "stem from poverty", "problems that stem from", "stem from the fact that"],
+          "synonyms": ["result from", "arise from"],
+          "antonyms": [],
+          "mistake": "Use 'stem from', and don't use the passive: not 'is stemmed from'. After 'from' you need a noun phrase or 'the fact that'.",
+          "note": "Formal. It names the cause, like 'result from': the effect is the subject.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "give rise to",
+          "pos": "phrasal verb",
+          "ipa": "/ɡɪv ˈraɪz tə/",
+          "definition": "to cause something to happen or exist, especially something unexpected or unwelcome",
+          "mn": "…-ийг үүсгэх, …-д хүргэх (ихэвчлэн санамсаргүй, сөрөг зүйлийг)",
+          "examples": ["Burning forests gives rise to thick smoke that harms people's health.", "The new law gave rise to a heated debate."],
+          "collocations": ["give rise to problems", "give rise to concern", "give rise to doubts", "give rise to speculation"],
+          "synonyms": ["cause", "lead to"],
+          "antonyms": [],
+          "mistake": "Keep all three words: 'give rise to', not 'give rise' or 'give rising to'. The effect comes after 'to'.",
+          "note": "Formal. In speech, say 'cause' or 'lead to'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "knock-on effect",
+          "pos": "noun",
+          "ipa": "/ˌnɒk ɒn ɪˈfekt/",
+          "definition": "an indirect result of one event that causes other events or problems",
+          "mn": "дам нөлөө, дараалсан үр дагавар (нэг үйл явдлаас үүдсэн хоёрдогч үр дагавар)",
+          "examples": ["A drought in one region can have a knock-on effect on food prices around the world.", "The factory's closure had a knock-on effect on local shops."],
+          "collocations": ["have a knock-on effect on", "a knock-on effect for", "the knock-on effects of", "a knock-on effect on prices"],
+          "synonyms": ["ripple effect"],
+          "antonyms": [],
+          "mistake": "Use 'effect on' something, not 'effect to'. 'Effect' is the noun; 'affect' is the verb.",
+          "note": "Mainly British English. Neutral, but common in news.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "vicious circle",
+          "pos": "noun",
+          "ipa": "/ˌvɪʃəs ˈsɜːkl/",
+          "definition": "a situation in which one bad thing causes another, which then makes the first bad thing worse",
+          "mn": "хорон тойрог (нэг муу зүйл нөгөөг үүсгэж, нөгөө нь эхнийхийг дордуулдаг байдал)",
+          "examples": ["Warmer temperatures melt the ice, and with less ice to reflect sunlight, the planet warms even more: it is a vicious circle.", "Poverty and illness can create a vicious circle."],
+          "collocations": ["break the vicious circle", "trapped in a vicious circle", "a vicious circle of debt", "create a vicious circle"],
+          "synonyms": ["vicious cycle"],
+          "antonyms": ["virtuous circle"],
+          "mistake": "Pronounce 'vicious' as /ˈvɪʃəs/ (VISH-us), not 'vi-see-us'. In American English, 'vicious cycle' is more common.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "ipa": "/ˈmɪtɪɡeɪt/",
+          "definition": "to make something bad less severe, harmful or serious",
+          "mn": "сулруулах, хор уршгийг бууруулах",
+          "examples": ["Planting trees in cities can help to mitigate the effects of heatwaves.", "Governments must mitigate climate change as well as adapt to it."],
+          "collocations": ["mitigate the effects of", "mitigate the risk", "mitigate climate change", "mitigation measures"],
+          "synonyms": ["reduce", "lessen"],
+          "antonyms": ["worsen"],
+          "mistake": "Don't mix up 'mitigate' with 'militate' (to work against something). To mitigate a problem is to reduce the damage, not to prevent it completely.",
+          "note": "Formal. The noun is 'mitigation'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "detrimental",
+          "pos": "adjective",
+          "ipa": "/ˌdetrɪˈmentl/",
+          "definition": "causing harm or damage",
+          "mn": "хор хохиролтой, сөргөөр нөлөөлөх",
+          "examples": ["Cutting down forests is detrimental to the local climate and wildlife.", "A long period of heat can be detrimental to children's health."],
+          "collocations": ["detrimental to", "have a detrimental effect on", "highly detrimental", "potentially detrimental"],
+          "synonyms": ["harmful", "damaging"],
+          "antonyms": ["beneficial"],
+          "mistake": "Use 'detrimental to' something, not 'detrimental for' or 'detrimental of'.",
+          "note": "Formal; common in reports and essays.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "curb",
+          "pos": "verb",
+          "ipa": "/kɜːb/",
+          "definition": "to control or limit something that is harmful",
+          "mn": "хязгаарлах, хазаарлах (хортой зүйлийг)",
+          "examples": ["The government introduced a tax to curb car use in the city centre.", "New rules are meant to curb emissions from factories."],
+          "collocations": ["curb emissions", "curb pollution", "curb spending", "curb the spread of"],
+          "synonyms": ["limit", "restrict"],
+          "antonyms": [],
+          "mistake": "The verb is 'curb' in both British and American English. The edge of a road is spelt 'kerb' in British English, but 'curb' in American English.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "As a result, …",
+          "meaning": "because of this; this is the effect",
+          "mn": "Үүний үр дүнд, …",
+          "register": "neutral",
+          "whenToUse": "At the start of a sentence in essays, reports and speech, to introduce an effect. Put a comma after it: As a result, many fish are moving north.",
+          "example": "The sea is warming. As a result, many fish are moving north."
+        },
+        {
+          "phrase": "Consequently, …",
+          "meaning": "therefore; as a result of what has just been said",
+          "mn": "Иймээс, …",
+          "register": "formal",
+          "whenToUse": "In formal writing, at the start of a sentence or after a semicolon. It sounds too stiff in casual talk.",
+          "example": "Rainfall has decreased; consequently, farmers are harvesting less."
+        },
+        {
+          "phrase": "This, in turn, …",
+          "meaning": "this then causes something else (a chain of effects)",
+          "mn": "Энэ нь эргээд …",
+          "register": "formal",
+          "whenToUse": "To show a chain of causes: A causes B, and B then causes C. Useful in reports and essays.",
+          "example": "Higher temperatures dry out the soil. This, in turn, makes wildfires more likely."
+        },
+        {
+          "phrase": "Owing to the fact that…",
+          "meaning": "because (a formal way to give a reason)",
+          "mn": "…гэдэг үндэслэлээр, …учраас",
+          "register": "formal",
+          "whenToUse": "In formal reports and letters when you need a clause after the linker. Avoid it in speech; use 'because' instead.",
+          "example": "Owing to the fact that the river has dried up, the village has lost its water supply."
+        },
+        {
+          "phrase": "That's why…",
+          "meaning": "for this reason (said about something you have just explained)",
+          "mn": "Тийм учраас …",
+          "register": "informal",
+          "whenToUse": "In conversation, to give the result of what you have just said. Don't use it in a formal report.",
+          "example": "I don't own a car. That's why I walk everywhere."
+        },
+        {
+          "phrase": "Hence, …",
+          "meaning": "for this reason; therefore",
+          "mn": "Иймээс, …",
+          "register": "academic",
+          "whenToUse": "In academic or very formal writing, often with a noun phrase after it (hence the need for…). Very rare in speech.",
+          "example": "Cities are warmer than the countryside; hence the need for more green spaces."
+        }
+      ],
+      "grammar": "cause-effect-linkers",
+      "writing": {
+        "id": "w-report-air-pollution",
+        "type": "report",
+        "prompt": "The council of a city with serious winter air pollution has asked you, as an environmental officer, to write a short report (220–260 words). Explain the main causes of the problem, describe its effects, and make two recommendations. Use headings, at least four different cause and effect linkers, and at least three words from this lesson.",
+        "promptMn": "Өвлийн улиралд агаарын бохирдол хүнд байдаг хотын зөвлөл таныг байгаль орчны ажилтны хувьд богино тайлан (220–260 үг) бичихийг хүссэн. Асуудлын гол шалтгааныг тайлбарлаж, үр дагаврыг дүрсэлж, хоёр зөвлөмж өг. Гарчиг ашиглаж, шалтгаан ба үр дагаврын дор хаяж дөрвөн өөр холбоос, мөн энэ хичээлийн дор хаяж гурван үг хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 220,
+        "maxWords": 260,
+        "points": [
+          "Introduction: the purpose of the report",
+          "Causes: at least two, linked with because of / due to / stem from",
+          "Effects: health, school and work, the economy (as a result, consequently, lead to)",
+          "Recommendations: two clear actions",
+          "Conclusion: what is likely to happen with or without action"
+        ],
+        "phrases": [
+          "This report examines…",
+          "The main cause of … is…",
+          "Owing to…, …",
+          "As a result, …",
+          "This, in turn, …",
+          "It is recommended that…",
+          "Unless …, …"
+        ],
+        "targetWords": ["root cause", "stem from", "consequence", "mitigate", "curb", "detrimental"],
+        "sample": "Report: Winter air pollution in our city\n\nIntroduction\nThis report examines the causes and effects of the heavy air pollution that affects our city every winter, and it recommends two actions for the council.\n\nCauses\nThe main cause of the problem is the burning of coal and wood for heating. Many families live in houses without central heating and, because of the very cold winters, they burn large amounts of fuel. In addition, the number of cars has increased rapidly. Our city lies in a valley, so the polluted air cannot easily escape; this is why the smoke stays close to the ground for weeks.\n\nEffects\nAir pollution leads to a rise in breathing problems, especially among children and older people. As a result, hospitals are busier in winter and many pupils miss school. Consequently, the problem also damages the economy, because families spend more on medicine and workers lose days of work. Poor air quality also results in a bad reputation for the city among visitors.\n\nRecommendations\nFirst, the council should offer subsidies so that families can improve the insulation of their homes and buy cleaner stoves, provided that they stop burning raw coal. Second, it should curb traffic in the centre by improving public transport.\n\nConclusion\nUnless the council acts soon, the problem is likely to get worse. However, these measures could mitigate its effects within a few years."
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Poor health often ___ from poor housing and low incomes.", "answers": ["stems"], "options": ["stems", "gives", "leads", "causes"] },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Owing to the heavy snow, the schools closed.",
+            "Owing to it snowed heavily, the schools closed.",
+            "Owing the heavy snow, the schools closed.",
+            "Owing of heavy snow, the schools closed."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["root cause", "the main, basic reason for a problem"],
+            ["vicious circle", "bad things that keep making each other worse"],
+            ["knock-on effect", "an indirect result that causes other problems"],
+            ["mitigate", "make something less serious"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Smoking is ___ to your health.", "options": ["essential", "detrimental", "similar", "beneficial"], "answer": 1 },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Air pollution results to serious health problems.",
+          "answers": ["Air pollution results in serious health problems.", "Air pollution leads to serious health problems."],
+          "explanation": "result in, lead to."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The city introduced a tax to ___ car use in the centre.", "options": ["stem", "offset", "curb", "mitigate"], "answer": 2 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-brightwater",
+      "title": "Brightwater's Big Switch: A Town Goes Green",
+      "genre": "article",
+      "source": "A case study (the town of Brightwater is fictional)",
+      "text": [
+        "Five years ago, the council of Brightwater, a town of about forty thousand people, faced a difficult choice. Its old coal-fired power plant was expensive to run, and the air in the town was getting worse every winter. The council could keep paying for repairs, or it could try something new. It chose the second option, and its plan, which neighbouring towns have watched with interest, is now called the 'Big Switch'.",
+        "The first step was to close the power plant, but only after replacement energy was available. A wind farm on the hills and solar panels on public buildings were built with the help of a government subsidy. The council promised that nobody would lose their job unless they refused retraining, and most of the plant's workers now maintain the turbines or install insulation in people's homes.",
+        "The results have been encouraging. Because of the cleaner energy, the winter smog has decreased, and doctors report fewer breathing problems among children. Electricity bills have not fallen as much as the council promised, however, owing to the high cost of connecting the new turbines to the national grid. Some residents are therefore unhappy, and a few argue that the money would have been better spent on roads.",
+        "There have been lessons. Brightwater's plan worked partly because the town is windy; a town in a calm valley would probably need a different mix of energy sources. The council also learnt that people support change as long as they are consulted. When it held public meetings early, opposition fell; when it announced the first turbines suddenly, residents were angry. One councillor admitted that the council had made mistakes: ‘We explained the plan too late, and we should have listened first.’",
+        "Critics point out that a town cannot completely switch off from the wider system: on still, cloudy days Brightwater still buys electricity from the grid, some of which comes from fossil fuels. Engineers say that large batteries could store extra power, but they are expensive and the technology is still developing.",
+        "Brightwater's story is not a perfect success, but it shows that the move to clean energy is possible provided that politicians plan carefully, communities are involved and money is available. The town is now working on its next goal: to become carbon neutral within ten years. Whether it succeeds will depend, once again, on the support of the people who live there."
+      ],
+      "glossary": [
+        { "term": "coal-fired", "meaning": "using coal as fuel to produce energy", "mn": "нүүрсээр ажилладаг" },
+        { "term": "smog", "meaning": "thick, dirty air that is a mixture of smoke and fog", "mn": "утаа манан, утаат манан" },
+        { "term": "consulted", "meaning": "asked for your opinion before a decision is made", "mn": "санал асуулгад хамрагдсан, зөвлөлдсөн" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main idea of the article?",
+          "options": [
+            "Politicians cannot be trusted with energy decisions.",
+            "Wind energy is always cheaper than coal.",
+            "Small towns should never close power plants.",
+            "A town's switch to clean energy has brought real benefits and some problems, and it offers lessons for others."
+          ],
+          "answer": 3
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "The council closed the coal power plant before the replacement energy was ready.", "answer": "false", "explanation": "Paragraph 2: the plant was closed only after replacement energy was available." },
+        { "type": "tfng", "tag": "detail", "prompt": "Winter smog in Brightwater has decreased.", "answer": "true", "explanation": "Paragraph 3." },
+        { "type": "tfng", "tag": "detail", "prompt": "Electricity bills have fallen by more than the council promised.", "answer": "false", "explanation": "Paragraph 3: bills have not fallen as much as promised." },
+        { "type": "tfng", "tag": "detail", "prompt": "Brightwater is the only town in its country with a wind farm.", "answer": "not_given", "explanation": "The article does not compare Brightwater with other towns in this way." },
+        { "type": "short", "tag": "detail", "prompt": "What helped to pay for the wind farm and the solar panels?", "answers": ["a government subsidy", "government subsidy", "a subsidy", "subsidy"], "explanation": "Paragraph 2." },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Opposition fell when the council held {1} meetings early. On still, cloudy days the town still buys electricity from the {2}. Large {3} could store extra power, but they are expensive.",
+          "bank": ["public", "grid", "batteries", "roads", "coal"],
+          "answers": ["public", "grid", "batteries"]
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 5, 'a town cannot completely switch off from the wider system' means that a town…",
+          "options": [
+            "cannot stop depending on the wider electricity system",
+            "cannot make its own electricity",
+            "cannot use wind or solar energy",
+            "cannot save money"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer mention that Brightwater is windy?",
+          "options": [
+            "To explain why people dislike the town",
+            "To show that the same plan might not work everywhere",
+            "To prove that wind farms are noisy",
+            "To suggest that the town should build more roads"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-electric-car-chat",
+      "title": "Should I go electric?",
+      "kind": "conversation",
+      "context": "Two friends, Emma and Raj, talk about whether Raj should replace his old car with an electric one.",
+      "speakers": [
+        { "name": "Emma", "voice": "female", "accent": "en-GB" },
+        { "name": "Raj", "voice": "male", "accent": "en-IN" }
+      ],
+      "lines": [
+        { "speaker": "Emma", "text": "So, have you decided about the car? You said your old one was about to die." },
+        { "speaker": "Raj", "text": "Pretty much. I'm thinking about going electric, but I keep going back and forth." },
+        { "speaker": "Emma", "text": "What's stopping you?" },
+        { "speaker": "Raj", "text": "Mainly the charging. I live in a flat, so I can't charge at home. Unless the council puts charging points on our street, I'd have to use the ones at the supermarket, and that's not very convenient." },
+        { "speaker": "Emma", "text": "Hmm. Don't they have a scheme for that?" },
+        { "speaker": "Raj", "text": "They're supposed to be installing some next year, but you know how it is with councils. And then there's the price. Even with the government grant, it costs a lot more than a petrol car." },
+        { "speaker": "Emma", "text": "True, but you'd save on fuel. And servicing is cheaper too, I think, because there are fewer moving parts." },
+        { "speaker": "Raj", "text": "That's what everybody says. I'd definitely do it as long as the battery lasted ten years or so. A friend of my brother's had to replace his after only five, and it cost a fortune." },
+        { "speaker": "Emma", "text": "That sounds like bad luck. Most people I know have had no trouble. Why don't you try one first? A lot of garages let you rent one for a weekend, provided that you're over twenty-five." },
+        { "speaker": "Raj", "text": "Oh, that's a good idea. I'm thirty-two, so that's fine. I could even take it on a long trip to see how far it goes." },
+        { "speaker": "Emma", "text": "Exactly. And don't forget the environment. You'd cut your emissions, although it does depend on how your electricity is made." },
+        { "speaker": "Raj", "text": "Right, that's the bit I find confusing. Anyway, I'll book a test drive this week." },
+        { "speaker": "Emma", "text": "Good. Let me know how it goes." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What are Emma and Raj mainly discussing?", "options": ["How to repair an old engine", "Where to go on holiday", "Whether Raj should buy an electric car", "Which supermarket is the cheapest"], "answer": 2 },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Raj feel about buying an electric car?",
+          "options": [
+            "He has refused the idea completely.",
+            "He thinks that nobody should buy one.",
+            "He has already bought one.",
+            "He is interested, but he is not sure yet."
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "What is Raj's main problem with charging?", "options": ["He lives in a flat and can't charge at home.", "He never drives long distances.", "Charging takes a whole week.", "He doesn't know how to use the charger."], "answer": 0 },
+        { "type": "tfng", "tag": "detail", "prompt": "The council has already installed charging points on Raj's street.", "answer": "false", "explanation": "Raj says they are supposed to install some next year." },
+        { "type": "gap", "tag": "detail", "prompt": "Raj would buy an electric car as long as the battery lasted about ___ years.", "answers": ["ten", "10"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Emma thinks that servicing an electric car is cheaper than servicing a petrol car.", "answer": "true", "explanation": "'Servicing is cheaper too, I think, because there are fewer moving parts.'" },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Emma suggest?", "options": ["Buying the cheapest car available", "Renting an electric car for a weekend first", "Asking his brother for a car", "Waiting ten years"], "answer": 1 },
+        { "type": "tfng", "tag": "detail", "prompt": "Raj's brother owns an electric car.", "answer": "not_given", "explanation": "Raj mentions a friend of his brother's, not his brother." },
+        { "type": "tfng", "tag": "detail", "prompt": "Emma says that an electric car always reduces emissions by the same amount.", "answer": "false", "explanation": "She says it depends on how the electricity is made." }
+      ],
+      "expressions": [
+        { "phrase": "I keep going back and forth.", "meaning": "I can't make a decision; I change my mind again and again", "mn": "Би шийдэж чадахгүй, дахин дахин бодлоо өөрчилсөөр байна." },
+        { "phrase": "you know how it is with…", "meaning": "you know what usually happens with…", "mn": "…-тай хамт юу болдгийг чи мэдэж байгаа биз дээ" },
+        { "phrase": "it cost a fortune", "meaning": "it was extremely expensive", "mn": "асар их мөнгө болсон" },
+        { "phrase": "it does depend on…", "meaning": "the answer is different in different situations", "mn": "…-аас хамаарна" }
+      ]
+    },
+    "writing": {
+      "id": "t-letter-car-free-sundays",
+      "type": "letter_formal",
+      "prompt": "Your town council plans to close the town centre to cars on Sundays. Write a formal letter to the council (150–180 words). Say that you support the plan, give two reasons with a cause or effect linker, and state two conditions using unless, provided that or as long as.",
+      "promptMn": "Танай хотын зөвлөл ням гарагт хотын төвийг машинд хаахаар төлөвлөж байна. Зөвлөлд албан ёсны захидал (150–180 үг) бич. Төлөвлөгөөг дэмжиж буйгаа хэл, шалтгаан эсвэл үр дагаврын холбоос ашиглан хоёр шалтгаан өг, мөн unless, provided that эсвэл as long as ашиглан хоёр нөхцөл тавь.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 180,
+      "points": [
+        "Say why you are writing and that you support the plan",
+        "Give two reasons (health, safety, local business)",
+        "State two conditions",
+        "Offer to help and end politely"
+      ],
+      "phrases": [
+        "I am writing to express my support for…",
+        "As a result, …",
+        "My support depends on…",
+        "provided that / as long as / unless",
+        "I would be happy to…",
+        "Yours faithfully,"
+      ],
+      "targetWords": ["emissions", "provided that", "as long as", "unless", "as a result"],
+      "sample": "Dear Sir or Madam,\n\nI am writing to express my support for the council's proposal to close the town centre to cars on Sundays.\n\nI believe that this plan will bring clear benefits. First, because of the reduction in traffic, emissions will fall, the air in the centre will be cleaner, and families will be able to walk and cycle safely. As a result, local cafés and shops may also attract more visitors.\n\nHowever, my support depends on certain conditions. The scheme should go ahead provided that the council improves the bus service on Sundays, because otherwise elderly residents will find it difficult to reach the town. In addition, unless parking is available at the edge of the town, shoppers may decide to go elsewhere.\n\nI would be happy to attend a public meeting on this subject. As long as residents are consulted properly, I am confident that the scheme will succeed.\n\nYours faithfully,\nAnna Whitfield"
+    },
+    "speaking": {
+      "id": "t-ban-petrol-cars",
+      "type": "debate",
+      "prompt": "Some people say that governments should ban the sale of new petrol and diesel cars within the next fifteen years. Others say that this is unfair and unrealistic. Choose a side and argue your case. Use at least two of unless, provided that and as long as, and answer the strongest argument against your view.",
+      "promptMn": "Зарим хүн засгийн газар ойрын арван таван жилд шинэ бензин, дизель машин худалдахыг хориглох ёстой гэдэг. Бусад нь үүнийг шударга бус, бодит бус гэдэг. Нэг талыг сонгож, өөрийн байр сууриа нотол. Unless, provided that, as long as-аас дор хаяж хоёрыг хэрэглэж, эсрэг талын хамгийн хүчтэй аргументад хариул.",
+      "points": [
+        "State your position clearly",
+        "Give two or three reasons",
+        "Say under what conditions the ban would work",
+        "Respond to the opposing argument",
+        "Conclude"
+      ],
+      "phrases": [
+        "I'd argue that…",
+        "The main reason is that…",
+        "This would only work provided that…",
+        "Critics might say that…, but…",
+        "On balance, …"
+      ],
+      "targetWords": ["electric vehicle", "phase out", "subsidy", "net zero", "vulnerable"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "I'd argue that governments should phase out petrol and diesel cars, but only if they do it carefully. The main reason is that transport produces a large share of greenhouse gases, and we will not reach net zero unless we change the way we travel. Electric vehicles are getting cheaper every year, and a clear date gives companies a reason to invest. However, a ban would only work provided that there are enough charging points, and as long as there is a subsidy to help families on low incomes to buy a car. Critics might say that a ban is unfair to people in the countryside who need to drive long distances. That is a fair point, and it is the reason why fifteen years is a sensible time limit: it gives people time to prepare, and the technology will improve. On balance, I think that a ban with fair support is better than waiting while the climate keeps warming."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The new bridge will open next month ___ the weather stays dry.", "options": ["although", "whereas", "provided that", "unless"], "answer": 2 },
+      { "type": "gap", "skill": "grammar", "prompt": "I won't buy a new phone ___ my old one breaks. (= if it doesn't break)", "answers": ["unless"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "The match will go ahead unless it will rain.", "answers": ["The match will go ahead unless it rains."] },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["You can use", "the car park", "provide that", "you register first."], "wrongIndex": 2, "correction": "provided that", "explanation": "provided (or providing), not provide." },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "You may camp here only if you leave no rubbish.",
+        "keyword": "provided",
+        "answers": ["You may camp here provided that you leave no rubbish.", "You may camp here provided you leave no rubbish."],
+        "explanation": "provided that = only if."
+      },
+      { "type": "mcq", "skill": "grammar", "prompt": "The village was flooded ___ the river burst its banks.", "options": ["because of", "due to", "owing to", "because"], "answer": 3, "explanation": "A clause (the river burst its banks) needs 'because'." },
+      { "type": "mcq", "skill": "grammar", "prompt": "The earthquake damaged many roads. ___, aid could not reach the villages quickly.", "options": ["Consequently", "Due to", "Because", "Owing to"], "answer": 0 },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["It was", "so a hot summer", "that the river", "dried up."], "wrongIndex": 1, "correction": "such a hot summer", "explanation": "such + a + adjective + noun." },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Scientists fear that the melting ice sheets may cross a ___ after which the damage cannot be reversed.", "answers": ["tipping point"], "options": ["coral reef", "wind turbine", "tipping point", "subsidy"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "We should stop ___: buying far more than we need puts pressure on the planet's resources.", "options": ["insulation", "subsidy", "overconsumption", "biodiversity"], "answer": 2 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Pollution from the factory has a ___ effect on the health of people who live nearby.", "options": ["renewable", "energy-efficient", "carbon neutral", "detrimental"], "answer": 3 },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "prompt": "Match the words with their meanings.",
+        "pairs": [
+          ["net zero", "greenhouse gases put into the air are no more than those taken out"],
+          ["insulation", "material that keeps heat inside a building"],
+          ["vulnerable", "easily harmed"],
+          ["stem from", "have its origin in"]
+        ]
+      }
+    ]
+  }
+}

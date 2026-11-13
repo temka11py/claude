@@ -1,0 +1,929 @@
+{
+  "id": "b1p-03",
+  "level": "B1+",
+  "order": 3,
+  "title": "Health & Wellbeing",
+  "topic": "Health",
+  "description": "Discuss wellbeing, rules and advice: talk about stress, fitness and sleep, and say what people must, should and don't have to do.",
+  "descriptionMn": "Сайн сайхан байдал, дүрэм журам, зөвлөгөөний тухай ярилцах: стресс, биеийн тамир, нойрны талаар ярьж, юуг заавал хийх ёстой, юуг хийвэл зохих, юуг хийх албагүйг илэрхийлэх.",
+  "objectives": [
+    { "text": "Use must, have to, need to, should, ought to and had better to talk about obligation and to give advice", "skills": ["grammar", "speaking"] },
+    { "text": "Distinguish mustn't (it is forbidden) from don't have to (it isn't necessary)", "skills": ["grammar", "writing"] },
+    { "text": "Use B1+ vocabulary for mental health, fitness and lifestyle (burnout, overwhelmed, warm up, stamina, insomnia)", "skills": ["vocabulary"] },
+    { "text": "Understand a longer article about burnout and a radio interview with a sleep specialist", "skills": ["reading", "listening"] },
+    { "text": "Give advice about fitness and sleep, using natural weak forms of modal verbs (have to /ˈhæftə/, mustn't /ˈmʌsnt/)", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a clear, polite email explaining what people must, mustn't and don't have to do", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": ["Modals of obligation and advice: must, have to, need to, should, ought to, had better", "mustn't vs don't have to"],
+    "vocabulary": ["mental health and stress", "fitness and exercise", "sleep and lifestyle", "rules and medical advice"],
+    "reading": "A magazine article about burnout and why rest is necessary",
+    "listening": "A radio interview with a sleep specialist",
+    "speaking": "Advise a friend who is joining a gym, and discuss sleep habits and healthy routines",
+    "writing": "An email to a group explaining what they must, mustn't and don't have to do on a wellbeing weekend",
+    "pronunciation": "Modal verbs in natural speech: have to /ˈhæftə/, mustn't /ˈmʌsnt/, should /ʃəd/"
+  },
+  "grammar": [
+    {
+      "id": "modals-obligation-advice",
+      "title": "Modals of obligation and advice: must, have to, need to, should, had better",
+      "level": "B1+",
+      "summary": "Use must and have to for strong obligation, need to for something that is necessary, and should or ought to for advice. 'Had better' gives strong advice about a particular situation, often with a warning. All of them are followed by the infinitive.",
+      "summaryMn": "Must, have to нь хатуу үүрэг, шаардлагыг ('заавал … ёстой'), need to нь хэрэгцээг ('… хэрэгтэй'), should / ought to нь зөвлөгөөг ('…-сан нь дээр, …-вал зохино') илэрхийлнэ. 'Had better' нь тодорхой нөхцөл байдалд өгөх хатуу зөвлөгөө бөгөөд дагахгүй бол муу үр дагавартай гэсэн сануулгыг агуулна. Эдгээрийн дараа үйл үг үндсэн хэлбэрээрээ орно. Монголоор бүгд 'ёстой', 'хэрэгтэй' гэж орчуулагддаг тул хүч, өнгө аясыг нь ялгах нь чухал.",
+      "structure": [
+        "must + infinitive (without to) → I must go to bed earlier. · All visitors must wash their hands.",
+        "have to / has to + infinitive → I have to take this medicine twice a day. · She has to wear glasses. · Do you have to work tonight?",
+        "need to + infinitive → You need to drink more water. · Does he need to see a doctor?",
+        "should / ought to + infinitive → You should eat more vegetables. · You ought to get more sleep. · You shouldn't skip meals.",
+        "had better (not) + infinitive (without to) → You'd better see a doctor. · You'd better not go to work today.",
+        "Past and future: 'must' has no past or future form, so use 'have to' → I had to stay in bed yesterday. · You'll have to rest for a week."
+      ],
+      "usage": [
+        { "use": "must: a strong obligation that the speaker feels, a strong recommendation, or a written rule", "example": "I must book a check-up. / You must try this tea! / Patients must arrive ten minutes early.", "useMn": "must: ярьж буй хүний өөрийнх нь хатуу шаардлага, чин сэтгэлийн зөвлөмж, эсвэл бичгээр гаргасан дүрэм" },
+        { "use": "have to: an obligation that comes from outside — a rule, another person or the situation", "example": "Nurses have to wear a uniform.", "useMn": "have to: гаднаас ирж буй үүрэг — дүрэм журам, өөр хүний шаардлага, нөхцөл байдал" },
+        { "use": "need to: something is necessary", "example": "You need to warm up before you run.", "useMn": "need to: ямар нэг зүйл хэрэгтэй, шаардлагатай" },
+        { "use": "should / ought to: advice or an opinion about what is right ('ought to' is a little more formal and less common)", "example": "You should take a break. / You ought to see someone about that cough.", "useMn": "should / ought to: зөвлөгөө, зөв гэж үзсэн санал ('ought to' арай албан ёсны, ховор хэрэглэгддэг)" },
+        { "use": "had better: strong advice about a particular situation now — something bad may happen if you don't do it", "example": "You'd better put on some sunscreen, or you'll burn.", "useMn": "had better: яг одоогийн тодорхой нөхцөлд өгөх хатуу зөвлөгөө — дагахгүй бол муу зүйл болж магадгүй" }
+      ],
+      "examples": [
+        { "en": "I have to get up at five tomorrow — my shift starts at six.", "note": "The obligation comes from the situation (the job), so 'have to' is natural." },
+        { "en": "I really must do more exercise.", "note": "The speaker's own strong feeling: must." },
+        { "en": "You should see a doctor if the pain continues.", "note": "Advice: should + infinitive without 'to'." },
+        { "en": "You'd better not lift that box with your bad back.", "note": "Negative: had better not + infinitive. It warns about a specific danger." },
+        { "en": "I had to wait two hours at the clinic yesterday.", "note": "Past obligation: had to (never 'musted' or 'must' + yesterday)." }
+      ],
+      "contrast": {
+        "with": "must vs have to · should vs had better",
+        "pairs": [
+          { "a": "I must go to the dentist — my tooth really hurts.", "b": "I have to go to the dentist at four — I've got an appointment.", "why": "'Must' often shows the speaker's own feeling; 'have to' shows an arrangement or rule from outside. In everyday speech 'have to' is more common, and in many sentences both are possible.", "whyMn": "'Must' нь ихэвчлэн ярьж буй хүний өөрийн мэдрэмж, шийдвэрийг; 'have to' нь гаднаас тогтоосон дүрэм, тохиролцоог илтгэнэ. Өдөр тутмын ярианд 'have to' илүү түгээмэл бөгөөд олон тохиолдолд хоёулаа болно." },
+          { "a": "You should do some exercise.", "b": "You must do some exercise.", "why": "'Should' is advice — the listener can choose. 'Must' is much stronger, like an order from a doctor.", "whyMn": "'Should' бол зөвлөгөө — сонсогч өөрөө шийднэ. 'Must' нь хамаагүй хүчтэй, эмчийн тушаал мэт сонсогдоно." },
+          { "a": "You should take an umbrella when you visit England.", "b": "You'd better take an umbrella — look at those clouds.", "why": "'Should' is general advice. 'Had better' is for a specific situation now, and it suggests a problem if you don't follow the advice.", "whyMn": "'Should' бол ерөнхий зөвлөгөө. 'Had better' нь яг одоогийн тодорхой нөхцөлд хэрэглэгдэж, дагахгүй бол асуудал гарна гэдгийг сануулна." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "You must to see a doctor.", "right": "You must see a doctor.", "why": "After must and should, use the infinitive without 'to'.", "whyMn": "Must, should-ийн дараа 'to'-гүй үндсэн хэлбэр орно." },
+        { "wrong": "I must go to hospital yesterday.", "right": "I had to go to hospital yesterday.", "why": "'Must' has no past form. Use 'had to' for past obligation.", "whyMn": "'Must' өнгөрсөн цагийн хэлбэргүй. Өнгөрсөн үүргийг 'had to'-оор илэрхийлнэ." },
+        { "wrong": "She have to rest for a week.", "right": "She has to rest for a week.", "why": "'Have to' changes like a normal verb: he/she/it has to; questions and negatives use do/does.", "whyMn": "'Have to' энгийн үйл үг шиг хувирна: he/she/it has to; асуулт, үгүйсгэлд do/does хэрэглэнэ." },
+        { "wrong": "You had better to stay in bed.", "right": "You'd better stay in bed.", "why": "'Had better' is followed by the infinitive without 'to'. It is 'had', not 'would' or 'have'.", "whyMn": "'Had better'-ийн дараа 'to'-гүй үндсэн хэлбэр орно. Мөн 'would better', 'have better' биш, 'had better' гэнэ." },
+        { "wrong": "I need drink more water.", "right": "I need to drink more water.", "why": "Unlike must and should, 'need' and 'have' are followed by 'to'.", "whyMn": "Must, should-оос ялгаатай нь 'need', 'have'-ийн дараа 'to' заавал орно. Монголоор 'ус уух хэрэгтэй' гэдэг тул 'to'-г орхих нь элбэг." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "You look really pale. You ___ see a doctor.", "options": ["should", "should to", "ought"], "answer": 0, "explanation": "should + infinitive without 'to'. ('Ought' needs 'to': you ought to see…)" },
+        { "type": "mcq", "prompt": "Nurses ___ wash their hands before they touch a patient. It's a hospital rule.", "options": ["should to", "have to", "had better to"], "answer": 1, "explanation": "A rule from outside → have to." },
+        { "type": "mcq", "prompt": "I had a terrible headache yesterday, so I ___ leave work early.", "options": ["must", "have to", "had to"], "answer": 2, "explanation": "Past obligation → had to. 'Must' has no past form." },
+        { "type": "mcq", "prompt": "It's getting late. We ___ go, or we'll miss the last bus.", "options": ["had better to", "had better", "would better"], "answer": 1, "explanation": "had better + infinitive without 'to' — a specific situation with a bad result if we don't act." },
+        { "type": "mcq", "prompt": "Which question is correct?", "options": ["Does she must take the medicine every day?", "Do she have to take the medicine every day?", "Does she have to take the medicine every day?"], "answer": 2, "explanation": "Questions about obligation normally use do/does + have to." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "Yesterday I felt so ill that I ___ to go home at lunchtime. (have)", "answers": ["had"], "explanation": "Past obligation: had to." },
+        { "type": "gap", "prompt": "You'd ___ not lift that box — you'll hurt your back.", "answers": ["better"], "explanation": "had better not + infinitive: strong advice with a warning." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "You must to drink more water.", "answers": ["You must drink more water."], "explanation": "No 'to' after must." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "He have to take this medicine twice a day.", "answers": ["He has to take this medicine twice a day."], "explanation": "Third person singular: has to." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: You…", "sentence": "It's a good idea for you to go to bed earlier.", "keyword": "ought", "answers": ["You ought to go to bed earlier."], "explanation": "ought to + infinitive = should." }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "mustnt-dont-have-to",
+      "title": "mustn't vs don't have to",
+      "level": "B1+",
+      "summary": "Mustn't means that something is forbidden — don't do it. Don't have to means that something is not necessary — you can do it if you want, but there is no obligation. The positive forms (must / have to) are similar in meaning, but the negatives are completely different.",
+      "summaryMn": "'Mustn't' нь хориглосон утгатай — 'хийж болохгүй'. 'Don't have to' нь шаардлагагүй гэсэн утгатай — 'заавал хийх албагүй', хүсвэл хийж болно. Эерэг хэлбэрүүд (must / have to) ойролцоо утгатай ч үгүйсгэл нь огт өөр. 'Don't have to'-г 'хийх ёсгүй' гэж буруу ойлгох нь элбэг тул сайн ялгаарай.",
+      "structure": [
+        "mustn't + infinitive = it is forbidden, or it is a very bad idea → You mustn't smoke in the hospital.",
+        "don't / doesn't have to + infinitive = it isn't necessary → You don't have to pay — it's free. · She doesn't have to work on Saturdays.",
+        "don't need to / needn't + infinitive = it isn't necessary (the same as don't have to) → You don't need to bring a towel. · You needn't worry.",
+        "can't / not allowed to = also used for rules, and more common than mustn't in conversation → You can't park here. · We're not allowed to use our phones.",
+        "Past: didn't have to (it wasn't necessary) · wasn't / weren't allowed to, couldn't (it was forbidden) → I didn't have to wait. · We weren't allowed to leave."
+      ],
+      "usage": [
+        { "use": "mustn't: rules and prohibitions", "example": "Patients mustn't eat for six hours before the operation.", "useMn": "mustn't: дүрэм журам, хориг — 'хийж болохгүй'" },
+        { "use": "mustn't: strong advice not to do something", "example": "You mustn't ignore a pain in your chest.", "useMn": "mustn't: ямар нэг зүйлийг огт хийж болохгүй гэсэн хатуу зөвлөгөө" },
+        { "use": "don't have to: there is no obligation — you can choose", "example": "You don't have to join a gym to get fit.", "useMn": "don't have to: үүрэг байхгүй, өөрөө сонгоно — 'заавал … албагүй'" },
+        { "use": "don't have to / needn't: to reassure someone politely", "example": "You don't have to decide now. / You needn't bring anything.", "useMn": "don't have to / needn't: хэн нэгнийг эелдгээр тайвшруулах — 'санаа зовох хэрэггүй'" }
+      ],
+      "examples": [
+        { "en": "You mustn't take these tablets with alcohol.", "note": "It is dangerous — a prohibition." },
+        { "en": "You don't have to take these tablets with food.", "note": "It isn't necessary, but you can if you want." },
+        { "en": "He doesn't have to wear glasses any more.", "note": "Third person: doesn't have to." },
+        { "en": "We didn't have to pay for the health check.", "note": "Past: didn't have to = it wasn't necessary." },
+        { "en": "You're not allowed to bring food into the gym.", "note": "'Not allowed to' means the same as 'mustn't' and is very common for rules." }
+      ],
+      "contrast": {
+        "with": "mustn't",
+        "pairs": [
+          { "a": "You mustn't take these tablets with alcohol.", "b": "You don't have to take these tablets with food.", "why": "a = it is forbidden or dangerous. b = it isn't necessary; you can choose.", "whyMn": "a = хориотой, аюултай. b = шаардлагагүй; өөрөө мэднэ." },
+          { "a": "You mustn't be late.", "b": "You don't have to be early.", "why": "Being late is not acceptable (mustn't). Arriving early is not necessary (don't have to).", "whyMn": "Хоцорч болохгүй (mustn't). Эрт ирэх шаардлагагүй (don't have to)." },
+          { "a": "You mustn't come to work if you have a fever.", "b": "You don't have to come to work tomorrow.", "why": "a = stay at home; coming is not permitted. b = you are free to stay at home, but you can come if you want.", "whyMn": "a = ажилдаа ирж болохгүй, гэртээ бай. b = ирэх албагүй, гэхдээ хүсвэл ирж болно." }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "The class is free, so you mustn't pay.", "right": "The class is free, so you don't have to pay.", "why": "Paying is not forbidden — it is simply not necessary. Use 'don't have to'.", "whyMn": "Төлбөр төлөх нь хориотой биш, зүгээр л шаардлагагүй. Тиймээс 'don't have to' хэрэглэнэ." },
+        { "wrong": "You don't have to smoke here. It's against the law.", "right": "You mustn't smoke here. It's against the law.", "why": "For something that is forbidden, use 'mustn't' (or 'can't' / 'not allowed to').", "whyMn": "Хориглосон зүйлд 'mustn't' (эсвэл 'can't', 'not allowed to') хэрэглэнэ." },
+        { "wrong": "You don't must run every day.", "right": "You don't have to run every day.", "why": "'Don't must' doesn't exist. The negative of 'must' is 'mustn't', and it means something different.", "whyMn": "'Don't must' гэсэн хэлбэр байхгүй. 'Must'-ийн үгүйсгэл нь 'mustn't' бөгөөд утга нь өөр." },
+        { "wrong": "She hasn't to work tomorrow.", "right": "She doesn't have to work tomorrow.", "why": "The negative of 'have to' is made with don't / doesn't.", "whyMn": "'Have to'-гийн үгүйсгэлийг don't / doesn't-оор хийнэ." },
+        { "wrong": "We mustn't wear a uniform at my old school, so I wore jeans.", "right": "We didn't have to wear a uniform at my old school, so I wore jeans.", "why": "'Mustn't' has no past form. For 'it wasn't necessary', use 'didn't have to'; for 'it was forbidden', use 'wasn't / weren't allowed to'.", "whyMn": "'Mustn't' өнгөрсөн цагийн хэлбэргүй. 'Шаардлагагүй байсан' гэхэд 'didn't have to', 'хориотой байсан' гэхэд 'wasn't / weren't allowed to' хэрэглэнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The swimming pool is free for hotel guests. You ___ pay.", "options": ["mustn't", "don't have to", "don't must"], "answer": 1, "explanation": "It isn't necessary to pay → don't have to." },
+        { "type": "mcq", "prompt": "You ___ touch that pan — it's very hot!", "options": ["mustn't", "don't have to", "haven't to"], "answer": 0, "explanation": "A strong warning: don't do it → mustn't." },
+        { "type": "mcq", "prompt": "Tomorrow is a holiday, so she ___ get up early.", "options": ["mustn't", "don't have to", "doesn't have to"], "answer": 2, "explanation": "It isn't necessary; third person singular → doesn't have to." },
+        { "type": "mcq", "prompt": "This medicine is only for adults. Children ___ take it.", "options": ["don't have to", "mustn't", "needn't"], "answer": 1, "explanation": "It is forbidden and dangerous → mustn't." },
+        { "type": "mcq", "prompt": "Which sentence means 'It isn't necessary to book'?", "options": ["You needn't book.", "You mustn't book.", "You can't book."], "answer": 0, "explanation": "needn't = don't have to = it isn't necessary." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "It's a secret, so you ___ tell anyone. (must)", "answers": ["mustn't", "must not"], "explanation": "Don't do it → mustn't." },
+        { "type": "gap", "prompt": "The doctor says I'm completely fine, so I ___ go back for another check-up. (have to)", "answers": ["don't have to", "do not have to"], "explanation": "It isn't necessary → don't have to." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "You don't have to smoke in a hospital because it is forbidden.", "answers": ["You mustn't smoke in a hospital because it is forbidden.", "You must not smoke in a hospital because it is forbidden.", "You can't smoke in a hospital because it is forbidden.", "You cannot smoke in a hospital because it is forbidden."], "explanation": "Forbidden → mustn't (or can't)." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She mustn't wear glasses now because the operation was a success.", "answers": ["She doesn't have to wear glasses now because the operation was a success.", "She does not have to wear glasses now because the operation was a success.", "She doesn't need to wear glasses now because the operation was a success.", "She does not need to wear glasses now because the operation was a success.", "She needn't wear glasses now because the operation was a success."], "explanation": "Glasses are no longer necessary → doesn't have to / doesn't need to." },
+        { "type": "transform", "prompt": "Rewrite the sentence using the word given. Begin: You…", "sentence": "It isn't necessary for you to bring your own yoga mat.", "keyword": "have", "answers": ["You don't have to bring your own yoga mat.", "You do not have to bring your own yoga mat."], "explanation": "It isn't necessary = don't have to." }
+      ],
+      "prerequisites": ["modals-obligation-advice"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "modal-weak-forms",
+      "title": "Modal verbs in natural speech: have to /ˈhæftə/, mustn't /ˈmʌsnt/, should /ʃəd/",
+      "category": "weak_forms",
+      "explanation": "Modal verbs are usually said quickly, because the main stress falls on the verb that follows. 'Have to' is pronounced /ˈhæftə/ ('hafta') and 'has to' is /ˈhæstə/ ('hasta'): the /v/ and /z/ sounds become /f/ and /s/ before the /t/. In 'mustn't' the first t is silent: /ˈmʌsnt/. Positive 'must' is often weak, /məs(t)/, and it loses its t before a consonant: 'I must go' /aɪ məs ˈɡəʊ/. 'Should' is weak, /ʃəd/, and the l is never pronounced. Negative forms such as mustn't, shouldn't and don't (have to) are stressed, because the negative meaning is important.",
+      "explanationMn": "Туслах (модаль) үйл үгс ихэвчлэн хурдан, сул дуудагддаг, учир нь гол өргөлт дараагийн үндсэн үйл үг дээр унадаг. 'Have to' нь /ˈhæftə/ ('хафтэ'), 'has to' нь /ˈhæstə/ ('хастэ') гэж дуудагдана: /t/-ийн өмнө /v/, /z/ авиа /f/, /s/ болж хувирдаг. 'Mustn't'-ийн эхний t дуудагдахгүй: /ˈmʌsnt/. Эерэг 'must' ихэвчлэн сул /məs(t)/ бөгөөд гийгүүлэгчийн өмнө t нь гээгдэнэ: 'I must go' /aɪ məs ˈɡəʊ/. 'Should' сул /ʃəd/ гэж дуудагдах ба l үсэг хэзээ ч дуудагдахгүй. Харин mustn't, shouldn't, don't (have to) зэрэг үгүйсгэх хэлбэрүүд өргөлттэй дуудагдана, учир нь үгүйсгэсэн утга чухал.",
+      "items": [
+        { "display": "have to /ˈhæftə/ — I have to go.", "say": "I have to go.", "tip": "Say 'hafta': /v/ becomes /f/ before /t/." },
+        { "display": "has to /ˈhæstə/ — She has to rest.", "say": "She has to rest.", "tip": "Say 'hasta', with /s/, not /z/." },
+        { "display": "don't have to /dəʊnt ˈhæftə/ — You don't have to pay.", "say": "You don't have to pay.", "tip": "Stress DON'T and PAY." },
+        { "display": "mustn't /ˈmʌsnt/ — You mustn't worry.", "say": "You mustn't worry.", "tip": "The first t is silent: MUS-nt." },
+        { "display": "must (weak) /məs/ — I must go to bed.", "say": "I must go to bed.", "tip": "Before a consonant the t disappears: 'I mus go'." },
+        { "display": "should /ʃəd/ — You should see a doctor.", "say": "You should see a doctor.", "tip": "No /l/ sound. Weak and quick; stress SEE and DOC." },
+        { "display": "shouldn't /ˈʃʊdnt/ — You shouldn't skip breakfast.", "say": "You shouldn't skip breakfast.", "tip": "The negative is stressed: SHOULDn't." },
+        { "display": "you'd better /jud ˈbetə/ — You'd better sit down.", "say": "You'd better sit down.", "tip": "The 'd is very short. Stress BET and DOWN." }
+      ],
+      "shadowing": [
+        { "text": "You have to drink more water.", "stress": "You HAVE to DRINK more WAter.", "tip": "'Have to' = /ˈhæftə/.", "difficult": ["have to"] },
+        { "text": "You mustn't eat before the operation.", "stress": "You MUSTn't EAT before the opeRAtion.", "tip": "Silent t in 'mustn't': /ˈmʌsnt/.", "difficult": ["mustn't", "operation"] },
+        { "text": "You don't have to come if you're tired.", "stress": "You DON'T have to COME if you're TIRED.", "tip": "The negative 'don't' is strong and clear.", "difficult": ["don't have to"] },
+        { "text": "You should try to get more sleep.", "stress": "You should TRY to get MORE SLEEP.", "tip": "'Should' is weak: /ʃəd/.", "difficult": ["should try"] }
+      ],
+      "spokenForms": [
+        { "written": "have to", "spoken": "/ˈhæftə/ (hafta)", "note": "You may see 'hafta' in song lyrics or text messages, but never write it in normal English." },
+        { "written": "have got to", "spoken": "/ˈɡɒtə/ (gotta)", "note": "'I've got to go' often sounds like 'I gotta go'. 'Gotta' is for informal speech only." },
+        { "written": "you had better", "spoken": "/ju ˈbetə/ (you better)", "note": "In fast, informal speech 'had' almost disappears. In writing, always use 'you'd better' or 'you had better'." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1p-03-l1",
+      "title": "Running on empty",
+      "focus": "vocabulary",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use 12 words and phrases for stress, mental health and recovery",
+        "Understand the main idea, details and vocabulary in context in a longer article about burnout",
+        "Talk about the signs of stress and how you recharge"
+      ],
+      "warmup": {
+        "intro": "When did you last have a whole day with no work, no study and no messages? How did you feel afterwards?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word describes the state of being extremely tired and unable to work well because you have worked too hard for too long?", "options": ["boredom", "burnout", "breakfast", "background"], "answer": 1, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "The article in this lesson is called 'Running on Empty: Why Rest Is Not a Luxury'. What do you think 'running on empty' means?", "options": ["Continuing to work when you have no energy left", "Going for a run before breakfast", "Driving a car very fast"], "answer": 0, "skill": "reading", "tag": "prediction", "explanation": "A car that is 'running on empty' has almost no fuel. We use the phrase for people who have no energy left but keep going." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wellbeing", "pos": "noun", "ipa": "/ˈwelbiːɪŋ/",
+          "definition": "the state of being healthy, happy and comfortable",
+          "mn": "сайн сайхан байдал, эрүүл энх амьдрал",
+          "examples": ["Regular exercise is good for your physical and mental wellbeing.", "The company has started a programme to improve staff wellbeing."],
+          "collocations": ["mental wellbeing", "physical wellbeing", "a sense of wellbeing", "staff wellbeing"],
+          "synonyms": ["welfare"], "antonyms": [],
+          "mistake": "It is uncountable: 'my wellbeing', not 'a wellbeing' or 'wellbeings'.",
+          "note": "Also written 'well-being'. It is wider than 'health': it includes feeling happy and satisfied with your life.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "mental health", "pos": "noun", "ipa": "/ˌmentl ˈhelθ/",
+          "definition": "the condition of your mind and your feelings",
+          "mn": "сэтгэцийн эрүүл мэнд, сэтгэл зүйн эрүүл мэнд",
+          "examples": ["Talking to friends is important for your mental health.", "More and more companies offer mental health support to their staff."],
+          "collocations": ["look after your mental health", "mental health problems", "good mental health", "mental health support"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "It is uncountable and usually has no article: 'Sleep affects mental health', not 'a mental health' or 'mental healths'.",
+          "note": "Its partner is 'physical health' (the health of your body).",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "burnout", "pos": "noun", "ipa": "/ˈbɜːnaʊt/",
+          "definition": "the state of being extremely tired and unable to work well because you have worked too hard for a long time",
+          "mn": "ажлын хэт ачааллаас болж туйлдах байдал, ажлаас халшрах хам шинж",
+          "examples": ["After three years without a holiday, she was close to burnout.", "Burnout is common among doctors and nurses."],
+          "collocations": ["suffer from burnout", "close to burnout", "avoid burnout", "signs of burnout"],
+          "synonyms": ["exhaustion"], "antonyms": [],
+          "mistake": "The noun is one word (burnout), but the verb is two words: 'You'll burn out if you don't rest.'",
+          "note": "Adjective: burnt out — 'I'm completely burnt out.'",
+          "level": "B2+", "difficulty": 4
+        },
+        {
+          "word": "anxious", "pos": "adjective", "ipa": "/ˈæŋkʃəs/",
+          "definition": "feeling worried or nervous about something that might happen",
+          "mn": "түгшсэн, сэтгэл зовсон",
+          "examples": ["I always feel anxious before a medical test.", "She was anxious about starting her new job."],
+          "collocations": ["feel anxious", "anxious about something", "get anxious", "an anxious moment"],
+          "synonyms": ["worried", "nervous"], "antonyms": ["calm", "relaxed"],
+          "mistake": "The preposition is 'about': 'anxious about the exam', not 'anxious for the exam' or 'anxious of the exam'.",
+          "note": "Noun: anxiety /æŋˈzaɪəti/ — notice the different pronunciation.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overwhelmed", "pos": "adjective", "ipa": "/ˌəʊvəˈwelmd/",
+          "definition": "feeling that you have too much to do or too many problems to deal with",
+          "mn": "(ажил, асуудалд) дарагдсан, яахаа мэдэхээ больсон",
+          "examples": ["I felt completely overwhelmed by the amount of work.", "New parents often feel overwhelmed and exhausted."],
+          "collocations": ["feel overwhelmed", "overwhelmed by something", "completely overwhelmed", "overwhelmed with work"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'overwhelmed' (how you feel) with 'overwhelming' (the thing that causes the feeling): 'The workload is overwhelming, so I feel overwhelmed.'",
+          "level": "B2", "difficulty": 4
+        },
+        {
+          "word": "mood", "pos": "noun", "ipa": "/muːd/",
+          "definition": "the way you feel at a particular time",
+          "mn": "сэтгэл санааны байдал, ааш зан",
+          "examples": ["A short walk in the fresh air always improves my mood.", "He's been in a bad mood all morning."],
+          "collocations": ["in a good mood", "in a bad mood", "improve your mood", "in the mood for something"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'I'm IN a good mood', not 'I have a good mood'. And say 'I'm not in the mood for a party' (= I don't feel like it), not 'I have no mood'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "affect", "pos": "verb", "ipa": "/əˈfekt/",
+          "definition": "to cause a change in someone or something",
+          "mn": "нөлөөлөх",
+          "examples": ["Too little sleep affects your memory and your mood.", "The noise from the street affected my concentration."],
+          "collocations": ["affect your health", "badly affect", "seriously affect", "affect someone's mood"],
+          "synonyms": ["influence"], "antonyms": [],
+          "mistake": "'Affect' is the verb; 'effect' is the noun: 'Stress affects sleep', but 'Stress has an effect on sleep'. There is no preposition after 'affect': not 'affect to my health' or 'affect on my health'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "suffer", "pos": "verb", "ipa": "/ˈsʌfə(r)/",
+          "definition": "to be badly affected by an illness, pain or a difficult situation",
+          "mn": "(өвчин, зовлонд) шаналах, зовох",
+          "examples": ["Many office workers suffer from back pain.", "She has suffered from headaches since she was a teenager."],
+          "collocations": ["suffer from stress", "suffer from an illness", "suffer badly", "suffer in silence"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "With illnesses and health problems, use 'from': 'suffer FROM headaches', not 'suffer headaches' or 'suffer of headaches'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "unwind", "pos": "verb", "ipa": "/ˌʌnˈwaɪnd/",
+          "definition": "to relax after a period of work or stress",
+          "mn": "тайвшрах, ядаргаагаа гаргах, амсхийх",
+          "examples": ["A hot bath helps me to unwind after work.", "On Friday evenings we unwind with a film and a pizza."],
+          "collocations": ["unwind after work", "help you unwind", "time to unwind", "unwind with a book"],
+          "synonyms": ["relax", "wind down"], "antonyms": [],
+          "mistake": "Pronunciation: the vowel is /aɪ/, as in 'find' — /ˌʌnˈwaɪnd/. It is not like the 'wind' /wɪnd/ that blows.",
+          "note": "Irregular: unwind – unwound – unwound.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "recharge", "pos": "verb", "ipa": "/ˌriːˈtʃɑːdʒ/",
+          "definition": "to get your energy back by resting for a while",
+          "mn": "эрч хүчээ сэлбэх, тэнхээ авах",
+          "examples": ["I need a quiet weekend at home to recharge.", "A week by the lake helped her to recharge her batteries."],
+          "collocations": ["recharge your batteries", "time to recharge", "rest and recharge"],
+          "synonyms": [], "antonyms": [],
+          "note": "The literal meaning is to put electricity back into a battery: 'recharge your phone'. 'Recharge your batteries' is a very common idiom for people.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "work-life balance", "pos": "noun", "ipa": "/ˌwɜːk laɪf ˈbæləns/",
+          "definition": "the amount of time you spend working, compared with the time you spend with your family and on things you enjoy",
+          "mn": "ажил амьдралын тэнцвэр",
+          "examples": ["Since I stopped working at weekends, I've had a much better work-life balance.", "Many young people say that work-life balance is more important than a high salary."],
+          "collocations": ["a good work-life balance", "a healthy work-life balance", "improve your work-life balance", "achieve a work-life balance"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The word order is fixed: 'work-life balance', not 'life-work balance'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "recover", "pos": "verb", "ipa": "/rɪˈkʌvə(r)/",
+          "definition": "to get well again after an illness, an injury or a difficult time",
+          "mn": "эдгэрэх, тэнхрэх, сэргэх",
+          "examples": ["It took him two weeks to recover from the flu.", "She is recovering well after the operation."],
+          "collocations": ["recover from an illness", "fully recover", "recover quickly", "take time to recover"],
+          "synonyms": ["get better", "get over"], "antonyms": [],
+          "mistake": "Use 'from': 'recover FROM a cold', not 'recover a cold'.",
+          "note": "Noun: recovery — 'make a full recovery'.",
+          "level": "B2", "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-running-on-empty",
+        "title": "Running on Empty: Why Rest Is Not a Luxury",
+        "genre": "article",
+        "text": [
+          "Tsolmon was the kind of employee every manager dreams of. She answered emails at midnight, never took a full lunch break and had not had a proper holiday for three years. Then, one Monday morning, the 31-year-old project manager sat down at her desk and found that she could not read a single line on her screen. 'I wasn't sad exactly,' she says. 'I was just empty, like a phone with no battery.'",
+          "Her doctor had a name for it: burnout. In 2019, the World Health Organization officially described burnout as the result of long-term stress at work that has not been successfully managed. It is not classed as an illness, but its signs are easy to recognise. People who suffer from it feel exhausted all the time, become negative about their job and find it harder and harder to do their work well.",
+          "Burnout does not arrive suddenly. It builds up slowly, and the early signs are easy to miss. You feel anxious on Sunday evenings. Small tasks leave you overwhelmed. Your mood changes quickly, and you get angry with the people you love. Many people also notice physical problems, such as headaches or difficulty sleeping, because long-term stress affects the body as well as the mind.",
+          "What can we do about it? Experts agree that rest is not a luxury — it is something the brain needs. Short breaks during the day help us to recharge, and it is important to unwind properly in the evening, away from screens and work messages. Regular exercise, enough sleep and time with friends all protect our mental health. A good work-life balance also means learning to say no: nobody can do everything.",
+          "Tsolmon took two months off to recover. She started walking every morning, switched off her work phone at seven each evening and, for the first time, talked honestly to her manager about her workload. Today she is back at work, and her wellbeing comes first. 'I used to think that resting was lazy,' she says. 'Now I know that looking after myself is part of doing my job well.'"
+        ],
+        "glossary": [
+          { "term": "luxury", "meaning": "something pleasant that you do not really need", "mn": "тансаглал" },
+          { "term": "World Health Organization", "meaning": "the part of the United Nations that deals with health", "mn": "Дэлхийн эрүүл мэндийн байгууллага (ДЭМБ)" },
+          { "term": "build up", "meaning": "to increase slowly over a period of time", "mn": "аажмаар хуримтлагдах" },
+          { "term": "be classed as", "meaning": "to be officially put into a particular group", "mn": "…гэж ангилагдах" }
+        ],
+        "questions": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the main message of the article?", "options": ["Hard-working employees are always the best ones.", "Burnout builds up slowly, and proper rest is necessary to avoid it.", "People with burnout should look for a different job.", "Burnout is an illness that only doctors can cure."], "answer": 1, "explanation": "The article explains what burnout is, how it develops and why rest protects us." },
+          { "type": "tfng", "tag": "detail", "prompt": "Tsolmon had taken a long holiday the year before she became ill.", "answer": "false", "explanation": "Paragraph 1: she 'had not had a proper holiday for three years'." },
+          { "type": "tfng", "tag": "detail", "prompt": "The World Health Organization classes burnout as an illness.", "answer": "false", "explanation": "Paragraph 2: 'It is not classed as an illness'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Feeling anxious on Sunday evenings can be an early sign of burnout.", "answer": "true", "explanation": "Paragraph 3 lists this among the early signs." },
+          { "type": "tfng", "tag": "detail", "prompt": "Tsolmon's manager gave her less work when she returned.", "answer": "not_given", "explanation": "We know that she talked to her manager about her workload, but the article doesn't say what the manager did." },
+          { "type": "mcq", "tag": "inference", "prompt": "Why does Tsolmon compare herself to 'a phone with no battery'?", "options": ["She had forgotten to charge her phone.", "She was spending too much time on her phone.", "She wanted to stop talking to people.", "She had no energy left at all."], "answer": 3 },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, to 'unwind' means to…", "options": ["relax after work or stress", "finish your work quickly", "check your messages", "go to bed early"], "answer": 0 },
+          { "type": "short", "tag": "detail", "prompt": "How long did Tsolmon stay away from work in order to recover? (2 words)", "answers": ["two months", "2 months"], "explanation": "Paragraph 5: 'Tsolmon took two months off to recover.'" },
+          { "type": "summary", "tag": "summary", "prompt": "Complete the summary with words from the box.", "text": "Burnout is caused by long-term {1} at work. People with burnout feel {2} all the time and become negative about their job. Experts say that {3} is necessary, not a luxury, and that we should protect our free time by learning to say {4}.", "bank": ["stress", "exhausted", "rest", "no", "money", "bored", "yes"], "answers": ["stress", "exhausted", "rest", "no"] }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "Too much screen time before bed can ___ the quality of your sleep.", "answers": ["affect"], "options": ["effect", "affect", "suffer", "recover"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you feel overwhelmed, you…", "options": ["are full of energy", "are bored because you have nothing to do", "have too much to deal with", "feel proud of your work"], "answer": 2 },
+        { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the words to make collocations.", "pairs": [["recharge", "your batteries"], ["be in", "a bad mood"], ["suffer from", "burnout"], ["a healthy work-life", "balance"]] },
+        { "type": "gap", "skill": "vocabulary", "prompt": "She's still ___ from the operation, so she can't play tennis yet.", "answers": ["recovering"], "options": ["recharging", "unwinding", "affecting", "recovering"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which person has a good work-life balance?", "options": ["Oyun answers work emails during family dinners.", "Bat hasn't had a holiday for four years.", "Tom takes his laptop to bed every night.", "Sara finishes at six and spends her evenings with friends or at the pool."], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "A walk in the park always puts me in a good ___.", "answers": ["mood"] }
+      ]
+    },
+    {
+      "id": "b1p-03-l2",
+      "title": "You really should warm up first",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Use must, have to, need to, should, ought to and had better for obligation and advice",
+        "Talk about past obligation with had to",
+        "Use fitness vocabulary: warm up, stretch, injury, pace, stamina",
+        "Give a friend advice about getting fit safely"
+      ],
+      "warmup": {
+        "intro": "Quick check: how do you tell someone what is necessary, and what is just a good idea? Trust your first feeling.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["You must to rest.", "You must rest.", "You must resting."], "answer": 1, "skill": "grammar", "explanation": "must + infinitive without 'to'." },
+          { "type": "mcq", "prompt": "What should you do before you start running, to prepare your body?", "options": ["wake up", "wash up", "warm up", "look up"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "warm up", "pos": "phrasal verb", "ipa": "/ˌwɔːm ˈʌp/",
+          "definition": "to do gentle exercises to prepare your body before sport or hard exercise",
+          "mn": "биеэ халаах, халаалт хийх",
+          "examples": ["You should always warm up before you run.", "The players warmed up for ten minutes before the match."],
+          "collocations": ["warm up properly", "warm up before exercise", "warm up your muscles"],
+          "synonyms": [], "antonyms": ["cool down"],
+          "mistake": "Pronunciation: 'warm' is /wɔːm/ (it rhymes with 'form'), not /wɑːm/.",
+          "note": "Noun: a warm-up (with a hyphen). After exercise you 'cool down'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "stretch", "pos": "verb", "ipa": "/stretʃ/",
+          "definition": "to make your arms, legs or body as long as possible, to keep your muscles healthy",
+          "mn": "суниах, сунгалтын дасгал хийх",
+          "examples": ["Remember to stretch after a long run.", "She stretches for ten minutes every morning."],
+          "collocations": ["stretch your legs", "stretch your muscles", "stretch after exercise", "do some stretching"],
+          "synonyms": [], "antonyms": [],
+          "note": "'Stretch your legs' also means to go for a short walk after sitting for a long time.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "injury", "pos": "noun", "ipa": "/ˈɪndʒəri/",
+          "definition": "harm done to a part of your body, for example in an accident or while doing sport",
+          "mn": "гэмтэл, бэртэл",
+          "examples": ["He can't play this season because of a knee injury.", "Warming up properly helps you to avoid injuries."],
+          "collocations": ["a knee injury", "a serious injury", "avoid injury", "recover from an injury"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The verb is 'injure': say 'I injured my back' or 'I got injured', not 'I injuried my back'.",
+          "note": "Use 'injury' for accidents and sport; a 'wound' is a cut or hole in the skin, usually made by a knife or other weapon.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "muscle", "pos": "noun", "ipa": "/ˈmʌsl/",
+          "definition": "one of the parts inside your body that you use to move",
+          "mn": "булчин",
+          "examples": ["Swimming uses almost every muscle in your body.", "I pulled a muscle in my leg playing football."],
+          "collocations": ["build muscle", "pull a muscle", "leg muscles", "relax your muscles"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "The c is silent: /ˈmʌsl/, not /ˈmʌskl/. (In the adjective 'muscular' you do hear the /k/.)",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "ache", "pos": "verb / noun", "ipa": "/eɪk/",
+          "definition": "to feel a continuous pain that is not very strong; a pain of this kind",
+          "mn": "(тасралтгүй, уйтгартай) өвдөх, янгинах; өвдөлт",
+          "examples": ["My legs ached for two days after the race.", "I've got a dull ache in my lower back."],
+          "collocations": ["my legs ache", "aches and pains", "a dull ache", "ache all over"],
+          "synonyms": ["hurt"], "antonyms": [],
+          "mistake": "Pronunciation: 'ache' is /eɪk/ (it rhymes with 'make'), not /eɪtʃ/. You hear the same sound in headache, backache and stomach ache.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "posture", "pos": "noun", "ipa": "/ˈpɒstʃə(r)/",
+          "definition": "the way you hold your body when you sit or stand",
+          "mn": "бие барих байдал, суух, зогсох хэв",
+          "examples": ["Sitting at a computer all day is bad for your posture.", "Yoga has really improved my posture."],
+          "collocations": ["good posture", "bad posture", "improve your posture", "correct your posture"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "In this meaning it is uncountable: 'She has good posture', not 'a good posture'.",
+          "level": "B2+", "difficulty": 3
+        },
+        {
+          "word": "pace", "pos": "noun", "ipa": "/peɪs/",
+          "definition": "the speed at which you walk, run or do something",
+          "mn": "хурд, хэмнэл",
+          "examples": ["Start at a slow pace and speed up after ten minutes.", "Everyone in the class can work at their own pace."],
+          "collocations": ["at your own pace", "a steady pace", "a slow pace", "keep up the pace"],
+          "synonyms": ["speed"], "antonyms": [],
+          "mistake": "The preposition is 'at': 'at a fast pace', not 'in a fast pace' or 'with a fast pace'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "overdo it", "pos": "phrase", "ipa": "/ˌəʊvəˈduː ɪt/",
+          "definition": "to do too much of something, especially exercise or work, so that you become tired or hurt yourself",
+          "mn": "хэтрүүлэх, биеэ хэт ядраах",
+          "examples": ["It's your first week at the gym, so don't overdo it.", "I think I've been overdoing it at work lately — I'm exhausted."],
+          "collocations": ["don't overdo it", "overdo it at the gym", "be careful not to overdo it"],
+          "synonyms": [], "antonyms": [],
+          "note": "Irregular: overdo – overdid – overdone. You can also overdo a thing: 'Don't overdo the salt.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "stamina", "pos": "noun", "ipa": "/ˈstæmɪnə/",
+          "definition": "the physical or mental strength that lets you do something difficult for a long time",
+          "mn": "тэсвэр хатуужил, удаан тэсвэрлэх чадвар",
+          "examples": ["You need a lot of stamina to run a marathon.", "Cycling to work is a great way to build stamina."],
+          "collocations": ["build stamina", "have stamina", "improve your stamina", "physical stamina"],
+          "synonyms": ["endurance"], "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of stamina', not 'a stamina' or 'many staminas'.",
+          "level": "B2+", "difficulty": 4
+        }
+      ],
+      "grammar": "modals-obligation-advice",
+      "speaking": {
+        "id": "s-gym-advice",
+        "type": "roleplay",
+        "prompt": "Your friend Sam has decided to get fit and is joining a gym for the first time. Sam plans to train for two hours every day, starting tomorrow. Give Sam some advice: say what he or she should do, must do and had better not do, and explain one rule at your gym.",
+        "promptMn": "Найз Сэм тань биеэ чийрэгжүүлэхээр шийдэж, анх удаа фитнесс клубт элсэх гэж байна. Тэр маргаашнаас эхлэн өдөр бүр хоёр цаг дасгал хийхээр төлөвлөжээ. Сэмд зөвлөгөө өгөөрэй: юу хийвэл зохих, юуг заавал хийх ёстой, юуг хийхгүй байсан нь дээр болохыг хэлж, өөрийн явдаг клубийн нэг дүрмийг тайлбарлана уу.",
+        "points": ["React to Sam's plan in a friendly way", "Say what Sam should and shouldn't do in the first weeks", "Give strong advice or a warning (must / had better)", "Explain one thing that members have to do at your gym", "Encourage Sam"],
+        "phrases": ["That's great news, but…", "You really should…", "You must…, or you'll…", "You'd better not…", "At my gym, you have to…", "You ought to…", "Take it easy at first."],
+        "targetWords": ["warm up", "stretch", "injury", "pace", "overdo it"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "That's great news, Sam — good for you! But two hours every day? Honestly, you'd better not start like that, or you'll be exhausted by Friday. You should begin with three sessions a week and go at your own pace. And you must warm up first, for at least ten minutes, or you'll get an injury. I pulled a muscle in my first month because I didn't. You ought to stretch at the end as well, otherwise your legs will ache for days. At my gym, new members have to do a short session with a trainer before they can use the machines, and everyone has to bring a towel. It sounds boring, but it's really useful. You need to rest too, because that's when your body gets stronger and your stamina improves. So don't overdo it. Take it easy at first, and in a couple of months you'll feel fantastic."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "When I broke my arm, I ___ wear a cast for six weeks.", "options": ["must", "have to", "had to"], "answer": 2, "explanation": "Past obligation → had to." },
+        { "type": "mcq", "skill": "grammar", "prompt": "You ___ better see a doctor about that cough.", "options": ["had", "would", "should"], "answer": 0, "explanation": "The form is 'had better' (you'd better)." },
+        { "type": "gap", "skill": "grammar", "prompt": "You ought ___ drink less coffee in the evening.", "answers": ["to"], "explanation": "ought to + infinitive." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "You should to stretch after running.", "answers": ["You should stretch after running."], "explanation": "No 'to' after should." },
+        { "type": "words", "skill": "grammar", "prompt": "Put the words in order to make a question.", "answer": "Do I have to book the class in advance?" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Don't overdo it' means…", "options": ["Don't be late.", "Don't do too much.", "Don't stop too early.", "Don't do it again."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1p-03-l3",
+      "title": "Why can't I sleep?",
+      "focus": "listening",
+      "difficulty": 5,
+      "minutes": 30,
+      "objectives": [
+        "Follow a radio interview with a sleep specialist and understand the advice in detail",
+        "Use vocabulary for sleep and lifestyle: insomnia, caffeine, nap, lie-in, alert",
+        "Pronounce modal verbs naturally: have to /ˈhæftə/, mustn't /ˈmʌsnt/, should /ʃəd/",
+        "Discuss your own sleep habits and give advice to someone who is always tired"
+      ],
+      "warmup": {
+        "intro": "How many hours did you sleep last night? And what was the last thing you did before you closed your eyes?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which word means a short sleep during the day?", "options": ["a nap", "a snack", "a lap", "a gap"], "answer": 0, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "'You don't have to sleep for exactly eight hours' means…", "options": ["Sleeping for eight hours is forbidden.", "Sleeping for eight hours is a bad idea.", "Sleeping for exactly eight hours isn't necessary."], "answer": 2, "skill": "grammar", "explanation": "don't have to = it isn't necessary." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "insomnia", "pos": "noun", "ipa": "/ɪnˈsɒmniə/",
+          "definition": "the condition of being unable to sleep, night after night",
+          "mn": "нойргүйдэл",
+          "examples": ["She has suffered from insomnia since she changed jobs.", "Stress is one of the most common causes of insomnia."],
+          "collocations": ["suffer from insomnia", "have insomnia", "terrible insomnia", "cure insomnia"],
+          "synonyms": ["sleeplessness"], "antonyms": [],
+          "mistake": "It is uncountable: 'I have insomnia', not 'I have an insomnia'. For one bad night, just say 'I couldn't sleep last night'.",
+          "level": "B2+", "difficulty": 3
+        },
+        {
+          "word": "caffeine", "pos": "noun", "ipa": "/ˈkæfiːn/",
+          "definition": "the substance in coffee, tea and some soft drinks that makes you feel more awake",
+          "mn": "кофеин",
+          "examples": ["I avoid caffeine after lunch because it keeps me awake.", "Energy drinks contain a lot of caffeine and sugar."],
+          "collocations": ["contain caffeine", "avoid caffeine", "too much caffeine", "caffeine-free"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Pronunciation: two syllables, with the stress on the first — /ˈkæfiːn/ (KAF-een), not 'ka-fe-in'.",
+          "note": "'Decaf' (informal) = decaffeinated coffee, which has had the caffeine taken out.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "nap", "pos": "noun / verb", "ipa": "/næp/",
+          "definition": "a short sleep, especially during the day; to have a short sleep",
+          "mn": "дуг нойр, түр зуурын унтлага; дуг хийх",
+          "examples": ["I usually take a twenty-minute nap after lunch.", "The baby naps for an hour every afternoon."],
+          "collocations": ["take a nap", "have a nap", "an afternoon nap", "a quick nap"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Say 'take a nap' or 'have a nap', not 'do a nap' or 'sleep a nap'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "lack of", "pos": "phrase", "ipa": "/ˈlæk əv/",
+          "definition": "the state of not having something, or of not having enough of it",
+          "mn": "…-ийн дутагдал, хомсдол",
+          "examples": ["Lack of sleep makes it difficult to concentrate.", "A lack of exercise can lead to health problems."],
+          "collocations": ["lack of sleep", "lack of exercise", "lack of time", "a complete lack of something"],
+          "synonyms": ["shortage of"], "antonyms": [],
+          "mistake": "As a noun, 'lack' takes 'of': 'a lack OF sleep'. As a verb it has no preposition: 'He lacks confidence', not 'He lacks of confidence'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "alert", "pos": "adjective", "ipa": "/əˈlɜːt/",
+          "definition": "awake and able to think clearly and react quickly",
+          "mn": "сэргэг, сонор сэрэмжтэй",
+          "examples": ["A cold shower in the morning makes me feel alert.", "Drivers need to stay alert, especially at night."],
+          "collocations": ["feel alert", "stay alert", "mentally alert", "fully alert"],
+          "synonyms": ["wide awake"], "antonyms": ["sleepy"],
+          "note": "As a noun, an 'alert' is a warning: 'a weather alert'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "stay up", "pos": "phrasal verb", "ipa": "/ˌsteɪ ˈʌp/",
+          "definition": "to go to bed later than usual",
+          "mn": "орой болтол унтахгүй суух",
+          "examples": ["I stayed up until two o'clock to finish the report.", "You shouldn't stay up late the night before an exam."],
+          "collocations": ["stay up late", "stay up all night", "stay up until midnight", "stay up watching TV"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'stay up' (not go to bed) with 'get up' (leave your bed) or 'wake up' (stop sleeping).",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "lie-in", "pos": "noun", "ipa": "/ˌlaɪ ˈɪn/",
+          "definition": "a time when you stay in bed later than usual in the morning",
+          "mn": "өглөө орондоо удаан хэвтэх, оройтож босох",
+          "examples": ["I love having a lie-in on Sunday mornings.", "We had a long lie-in after the party."],
+          "collocations": ["have a lie-in", "a long lie-in", "a Sunday lie-in"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse 'have a lie-in' (you choose to stay in bed) with 'oversleep' (you wake up later than you planned, by accident).",
+          "note": "British English, informal. Americans say 'sleep in': 'I slept in on Sunday.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "immune system", "pos": "noun", "ipa": "/ɪˈmjuːn ˌsɪstəm/",
+          "definition": "the system in your body that protects you against illness",
+          "mn": "дархлааны систем, дархлаа",
+          "examples": ["A healthy diet helps to keep your immune system strong.", "Stress and bad sleep can weaken your immune system."],
+          "collocations": ["a strong immune system", "weaken your immune system", "boost your immune system", "a weak immune system"],
+          "synonyms": [], "antonyms": [],
+          "note": "The related noun 'immunity' means protection against one particular illness. In everyday health advice, 'immune system' is the usual word.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "breathe", "pos": "verb", "ipa": "/briːð/",
+          "definition": "to take air into your body and let it out again",
+          "mn": "амьсгалах",
+          "examples": ["Breathe in slowly through your nose and out through your mouth.", "I couldn't breathe properly because the room was so smoky."],
+          "collocations": ["breathe in", "breathe out", "breathe deeply", "breathe slowly"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't confuse the verb 'breathe' /briːð/ (long vowel, with a final -e) with the noun 'breath' /breθ/ (short vowel): 'Take a deep breath', but 'Breathe deeply'.",
+          "level": "B1+", "difficulty": 2
+        }
+      ],
+      "listening": {
+        "id": "l-sleep-doctor",
+        "title": "Healthy Living: the sleep doctor",
+        "kind": "interview",
+        "context": "On the radio programme 'Healthy Living', the presenter Helen talks to Dr Raj Mehta, who runs a sleep clinic.",
+        "speakers": [
+          { "name": "Helen", "voice": "female", "accent": "en-GB" },
+          { "name": "Dr Mehta", "voice": "male", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Helen", "text": "Welcome back to Healthy Living. With me today is Dr Raj Mehta, who runs a sleep clinic in Bristol. Dr Mehta, lots of our listeners say they can't sleep. Is insomnia really that common?" },
+          { "speaker": "Dr Mehta", "text": "It is, yes. Around one in three adults has trouble sleeping at some point. And, well, lack of sleep isn't just annoying. It affects your mood, your memory and even your immune system." },
+          { "speaker": "Helen", "text": "So how much sleep do we actually need? Does everybody have to get eight hours?" },
+          { "speaker": "Dr Mehta", "text": "No, you don't have to get exactly eight. Most adults need between seven and nine hours, but everyone's different. If you feel alert during the day, you're probably getting enough." },
+          { "speaker": "Helen", "text": "OK. Let's talk about habits. I have to admit, I often stay up until midnight looking at my phone." },
+          { "speaker": "Dr Mehta", "text": "You and millions of others! Look, you really should stop using screens about an hour before bed. And you mustn't keep your phone next to your pillow. I mean, if it's there, you'll check it." },
+          { "speaker": "Helen", "text": "Right, that's me told. And what about coffee? I love my afternoon espresso." },
+          { "speaker": "Dr Mehta", "text": "Well, caffeine stays in your body for hours. You don't have to give up coffee completely, but you shouldn't have any after about two o'clock." },
+          { "speaker": "Helen", "text": "Two o'clock! Hmm. And is a nap in the afternoon a good idea or a bad one?" },
+          { "speaker": "Dr Mehta", "text": "A short nap is fine. Twenty minutes, no more. But you'd better not sleep for two hours on the sofa, or you'll be wide awake at midnight." },
+          { "speaker": "Helen", "text": "What about weekends? I love a lie-in on Sunday morning." },
+          { "speaker": "Dr Mehta", "text": "I'm sorry to say this, but a long lie-in confuses your body clock. You ought to get up at more or less the same time every day, even at weekends. An extra hour is OK." },
+          { "speaker": "Helen", "text": "And if I'm lying in bed and I just can't fall asleep?" },
+          { "speaker": "Dr Mehta", "text": "Then you mustn't lie there getting stressed. Get up, go to another room and do something quiet. Read a book, or try breathing slowly. Breathe in for four seconds and out for six. Go back to bed when you feel sleepy." },
+          { "speaker": "Helen", "text": "Dr Mehta, thank you. I think I need to make a few changes!" }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["How a sleep clinic works", "Why coffee is bad for your health", "How to sleep better by changing your habits", "Why people need less sleep as they get older"], "answer": 2 },
+          { "type": "mcq", "tag": "purpose", "prompt": "What is Dr Mehta's general message?", "options": ["Small changes in your daily habits can help you to sleep better.", "Most sleep problems need medicine.", "Everybody must sleep for exactly eight hours.", "Sleep problems are not serious."], "answer": 0 }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "According to Dr Mehta, how can you tell that you are getting enough sleep?", "options": ["You sleep for exactly eight hours.", "You never need coffee.", "You fall asleep in less than ten minutes.", "You feel alert during the day."], "answer": 3 },
+          { "type": "tfng", "tag": "detail", "prompt": "Dr Mehta says that people with sleep problems must stop drinking coffee completely.", "answer": "false", "explanation": "He says you don't have to give up coffee completely, but you shouldn't have any after about two o'clock." },
+          { "type": "mcq", "tag": "detail", "prompt": "What does Dr Mehta say about phones?", "options": ["You should switch them off at nine o'clock.", "You mustn't keep your phone next to your pillow.", "You don't have to worry about screens.", "You should only use them for reading."], "answer": 1 },
+          { "type": "gap", "tag": "detail", "prompt": "A nap should be no longer than ___ minutes.", "answers": ["twenty", "20"] },
+          { "type": "tfng", "tag": "detail", "prompt": "Dr Mehta thinks that one extra hour in bed at the weekend is acceptable.", "answer": "true", "explanation": "He says: 'An extra hour is OK.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "What should you do if you can't fall asleep?", "options": ["Stay in bed and keep your eyes closed", "Look at your phone until you feel tired", "Get up and do something quiet in another room", "Have a hot drink with sugar"], "answer": 2 }
+        ],
+        "expressions": [
+          { "phrase": "You and millions of others!", "meaning": "you are not the only one; a lot of people do the same thing", "mn": "Та ганцаараа биш, сая сая хүн тэгдэг!" },
+          { "phrase": "That's me told.", "meaning": "(informal, humorous) I have just been corrected or criticised", "mn": "За, би ч сайн зэмлүүллээ дээ." },
+          { "phrase": "more or less", "meaning": "approximately; almost", "mn": "ойролцоогоор, бараг" },
+          { "phrase": "wide awake", "meaning": "completely awake, not sleepy at all", "mn": "нойр огт хүрэхгүй сэргэг" },
+          { "phrase": "I'm sorry to say this, but…", "meaning": "a polite way to introduce something that the listener won't like", "mn": "Ингэж хэлэхэд уучлаарай, гэхдээ…" }
+        ]
+      },
+      "pronunciation": "modal-weak-forms",
+      "speaking": {
+        "id": "s-sleep-habits",
+        "type": "discussion",
+        "prompt": "Talk about sleep and healthy routines. How well do you sleep? Which of Dr Mehta's rules do you follow, and which do you break? What advice would you give to someone who always feels tired?",
+        "promptMn": "Нойр болон эрүүл дэглэмийн тухай ярина уу. Та хэр сайн унтдаг вэ? Доктор Мехтагийн зөвлөгөөнөөс алийг нь дагадаг, алийг нь зөрчдөг вэ? Байнга ядардаг хүнд ямар зөвлөгөө өгөх вэ?",
+        "points": ["Describe your own sleep habits", "Say which advice from the interview you agree or disagree with", "Say what people must, should and don't have to do in order to sleep well", "Give advice to a friend who is always tired"],
+        "phrases": ["To be honest, I'm not a great sleeper.", "I know I shouldn't…, but…", "I think you really have to…", "You don't have to…, but…", "In my experience, …", "If a friend asked me, I'd say…"],
+        "targetWords": ["stay up", "caffeine", "nap", "lie-in", "alert"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "To be honest, I'm not a great sleeper. I usually stay up until about half past twelve, and I know I shouldn't look at my phone in bed, but I do it almost every night. Then I have to get up at seven for work, so I'm probably not getting enough sleep. I agree with most of the doctor's advice. I think you really have to avoid caffeine in the evening — if I drink coffee after four, I can't fall asleep. But I don't completely agree about weekends. In my experience, a lie-in on Sunday helps me to feel alert again after a busy week. If a friend told me they were always tired, I'd say: you don't have to change everything at once, but you must go to bed at the same time every night. And a short nap after lunch is much better than a third cup of coffee."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you have a lie-in, you…", "options": ["go to bed very late", "stay in bed later than usual in the morning", "sleep for a short time in the afternoon", "can't sleep at all"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I can't drink coffee in the evening — the ___ keeps me awake all night.", "answers": ["caffeine"], "options": ["insomnia", "nap", "caffeine", "posture"] },
+        { "type": "match", "skill": "vocabulary", "prompt": "Match the words with their meanings.", "pairs": [["insomnia", "being unable to sleep"], ["nap", "a short sleep during the day"], ["alert", "awake and thinking clearly"], ["stay up", "go to bed later than usual"]] },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "How is 'have to' usually pronounced in 'I have to go'?", "options": ["/ˈheɪv tuː/", "/həv ˈtuː/", "/ˈhævd tə/", "/ˈhæftə/"], "answer": 3, "explanation": "The /v/ becomes /f/ before /t/, and 'to' is weak: /ˈhæftə/." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Which letter is silent in 'mustn't'?", "options": ["the first t", "the s", "the n", "the m"], "answer": 0, "explanation": "mustn't = /ˈmʌsnt/." },
+        { "type": "tfng", "skill": "listening", "prompt": "According to Dr Mehta, lack of sleep can affect your memory.", "answer": "true", "explanation": "He says it affects your mood, your memory and even your immune system." }
+      ]
+    },
+    {
+      "id": "b1p-03-l4",
+      "title": "You don't have to, but you mustn't…",
+      "focus": "writing",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Choose correctly between mustn't and don't have to",
+        "Use vocabulary for rules and health advice: optional, ban, allow, essential",
+        "Use natural phrases for giving and softening advice (If I were you, It's up to you)",
+        "Write a clear, polite email explaining what people must, mustn't and don't have to do (120–160 words)"
+      ],
+      "warmup": {
+        "intro": "In Mongolian, 'хийж болохгүй' and 'хийх албагүй' are easy to tell apart. In English the two forms look similar — mustn't and don't have to — but their meanings are completely different.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence means 'It is forbidden'?", "options": ["You don't have to park here.", "You needn't park here.", "You mustn't park here."], "answer": 2, "skill": "grammar", "explanation": "mustn't = it is forbidden. 'Don't have to' and 'needn't' mean that it isn't necessary." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "optional", "pos": "adjective", "ipa": "/ˈɒpʃənl/",
+          "definition": "that you can choose to do or have if you want to, but that you do not have to do or have",
+          "mn": "заавал биш, сонголтоор хийх, сайн дурын",
+          "examples": ["The morning yoga class is optional, so you can sleep longer if you like.", "Breakfast is included in the price, but the evening meal is optional."],
+          "collocations": ["an optional class", "completely optional", "optional extras", "an optional subject"],
+          "synonyms": ["voluntary"], "antonyms": ["compulsory"],
+          "mistake": "Don't confuse 'optional' (you can choose) with 'optimal' (the best possible).",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "ban", "pos": "verb / noun", "ipa": "/bæn/",
+          "definition": "to say officially that something is not allowed; an official rule that says this",
+          "mn": "хориглох; хориг",
+          "examples": ["Smoking is banned in all hospitals.", "The school has introduced a ban on mobile phones in class."],
+          "collocations": ["ban smoking", "be banned from doing something", "a ban on something", "a complete ban"],
+          "synonyms": ["forbid", "prohibit"], "antonyms": ["allow", "permit"],
+          "mistake": "The noun takes 'on': 'a ban ON smoking', not 'a ban of smoking'. For people, say 'He was banned FROM driving', not 'banned to drive'.",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "allow", "pos": "verb", "ipa": "/əˈlaʊ/",
+          "definition": "to let someone do something; to say that someone can do something",
+          "mn": "зөвшөөрөх",
+          "examples": ["The gym doesn't allow children under sixteen to use the machines.", "Are we allowed to bring our own food?"],
+          "collocations": ["be allowed to do something", "allow someone to do something", "not allowed", "allow time for something"],
+          "synonyms": ["let", "permit"], "antonyms": ["ban", "forbid"],
+          "mistake": "Use allow + person + TO + verb, and in the passive start with the person: 'You are not allowed to smoke here', not 'It is not allowed to smoke here' or 'You are not allowed smoking'.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "advise", "pos": "verb", "ipa": "/ədˈvaɪz/",
+          "definition": "to tell someone what you think they should do",
+          "mn": "зөвлөх",
+          "examples": ["My doctor advised me to take more exercise.", "We advise you to arrive fifteen minutes before your appointment."],
+          "collocations": ["advise someone to do something", "strongly advise", "advise against something", "advise someone on something"],
+          "synonyms": ["recommend"], "antonyms": [],
+          "mistake": "'Advise' /ədˈvaɪz/ is the verb; 'advice' /ədˈvaɪs/ is the noun, and it is uncountable: 'She advised me', but 'She gave me some advice' (not 'an advice' or 'advices').",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "essential", "pos": "adjective", "ipa": "/ɪˈsenʃl/",
+          "definition": "completely necessary; extremely important",
+          "mn": "зайлшгүй шаардлагатай, нэн чухал",
+          "examples": ["Sleep is essential for good health.", "It is essential to drink plenty of water in hot weather."],
+          "collocations": ["essential for something", "absolutely essential", "it is essential to do something", "essential information"],
+          "synonyms": ["vital", "necessary"], "antonyms": ["optional", "unnecessary"],
+          "mistake": "'Essential' is already very strong, so don't say 'very essential'. Say 'absolutely essential'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "prevent", "pos": "verb", "ipa": "/prɪˈvent/",
+          "definition": "to stop something from happening, or to stop someone from doing something",
+          "mn": "урьдчилан сэргийлэх, болиулах, саад болох",
+          "examples": ["Washing your hands helps to prevent colds and flu.", "A knee injury prevented him from running the race."],
+          "collocations": ["prevent illness", "prevent someone from doing something", "prevent an accident", "help to prevent"],
+          "synonyms": ["stop", "avoid"], "antonyms": [],
+          "mistake": "Use prevent + person + FROM + verb-ing: 'The rain prevented us from going out', not 'prevented us to go out'.",
+          "note": "Noun: prevention — 'Prevention is better than cure.'",
+          "level": "B2", "difficulty": 3
+        },
+        {
+          "word": "check-up", "pos": "noun", "ipa": "/ˈtʃek ʌp/",
+          "definition": "a general medical examination by a doctor or dentist to make sure that you are healthy",
+          "mn": "эрүүл мэндийн урьдчилан сэргийлэх үзлэг",
+          "examples": ["You should go for a dental check-up every six months.", "The doctor found the problem during a routine check-up."],
+          "collocations": ["go for a check-up", "have a check-up", "a routine check-up", "a dental check-up"],
+          "synonyms": ["examination"], "antonyms": [],
+          "mistake": "Say 'have a check-up' or 'go for a check-up', not 'do a check-up' or 'take a check-up'.",
+          "level": "B2", "difficulty": 2
+        },
+        {
+          "word": "appointment", "pos": "noun", "ipa": "/əˈpɔɪntmənt/",
+          "definition": "an arrangement to see someone, such as a doctor, at a particular time",
+          "mn": "(эмч зэрэгт үзүүлэхээр) товлосон цаг, уулзалтын цаг",
+          "examples": ["I've got an appointment with the dentist at ten o'clock.", "You have to make an appointment before you see the nurse."],
+          "collocations": ["make an appointment", "have an appointment", "a doctor's appointment", "cancel an appointment"],
+          "synonyms": [], "antonyms": [],
+          "mistake": "Don't translate 'цаг авах' as 'take a time'. Say 'make an appointment'. And with a doctor or dentist you have an 'appointment', not a 'meeting' — meetings are for business.",
+          "level": "B1+", "difficulty": 2
+        },
+        {
+          "word": "risk", "pos": "noun", "ipa": "/rɪsk/",
+          "definition": "the possibility that something bad or dangerous will happen",
+          "mn": "эрсдэл",
+          "examples": ["Regular exercise reduces the risk of heart disease.", "People who smoke are at risk of serious illness."],
+          "collocations": ["reduce the risk of something", "increase the risk", "at risk", "take a risk"],
+          "synonyms": ["danger"], "antonyms": [],
+          "mistake": "Say 'the risk OF something' and 'AT risk': 'the risk of injury', 'children at risk' — not 'the risk for injury' or 'in risk'.",
+          "level": "B2", "difficulty": 2
+        }
+      ],
+      "phrases": [
+        { "phrase": "If I were you, I'd…", "meaning": "used to give friendly advice by imagining yourself in the other person's situation", "mn": "Би чиний оронд байсан бол …", "register": "neutral", "whenToUse": "The most common way to give personal advice in conversation and informal emails. It sounds softer than 'You must' or 'You should'.", "example": "If I were you, I'd see a doctor about that cough." },
+        { "phrase": "You'd better (not)…", "meaning": "strong advice about a particular situation — something bad may happen if you don't follow it", "mn": "…-сан нь дээр шүү (тэгэхгүй бол…)", "register": "spoken", "whenToUse": "With friends and family, about a specific situation now. It can sound like a warning, so don't use it with your boss or with customers — say 'It would be a good idea to…' instead.", "example": "You'd better take a jacket — it's freezing outside." },
+        { "phrase": "It's up to you.", "meaning": "you can decide; it is your choice", "mn": "Өөрөө мэд. / Чи өөрөө шийд.", "register": "neutral", "whenToUse": "After explaining that something is optional. It is friendly when you say it warmly, but it can sound cold if you say it flatly.", "example": "The afternoon walk isn't compulsory. It's up to you." },
+        { "phrase": "There's no need to…", "meaning": "it isn't necessary to…", "mn": "…-х шаардлагагүй.", "register": "neutral", "whenToUse": "A polite way to say 'you don't have to', in both speech and emails. Very useful for reassuring people.", "example": "There's no need to bring towels — the hotel provides them." },
+        { "phrase": "Take it easy.", "meaning": "relax; don't work or exercise too hard", "mn": "Биеэ бодоорой. / Тайван амраарай.", "register": "informal", "whenToUse": "To a friend who is ill, tired or stressed, or as a friendly goodbye. It is too informal for a formal letter.", "example": "You've only just recovered, so take it easy for a few days." }
+      ],
+      "grammar": "mustnt-dont-have-to",
+      "writing": {
+        "id": "w-wellbeing-weekend",
+        "type": "email_formal",
+        "prompt": "You are organising a 'Wellbeing Weekend' in the countryside for fifteen colleagues from your company. Write an email to the participants. Explain what they must do before the trip, what they need to bring, what they mustn't do during the weekend and what is optional.",
+        "promptMn": "Та компанийнхаа арван таван хамт ажиллагчид зориулж хөдөө 'Эрүүл мэндийн амралтын өдрүүд' зохион байгуулж байна. Оролцогчдод имэйл бичээрэй. Аяллын өмнө юуг заавал хийх ёстой, юу авчрах хэрэгтэй, амралтын үеэр юу хийж болохгүй, юу нь сайн дурынх болохыг тайлбарлана уу.",
+        "register": "neutral",
+        "minWords": 120,
+        "maxWords": 160,
+        "points": ["Greet the group and say why you are writing", "Say what participants must do before the trip (must / have to)", "Say what they need to bring", "Explain one or two things that are not allowed (mustn't / not allowed to)", "Explain what is optional (don't have to / there's no need to)", "Close politely"],
+        "phrases": ["I'm writing to give you some information about…", "First, you must…", "You will need to bring…", "Please note that you mustn't…", "We are not allowed to…", "There's no need to…", "…is optional, so you don't have to…", "If you have any questions, please let me know."],
+        "targetWords": ["optional", "allow", "essential", "advise", "prevent"],
+        "sample": "Subject: Wellbeing Weekend, 14–15 June\n\nDear all,\n\nI'm writing to give you some information about our Wellbeing Weekend in Terelj.\n\nFirst, you must confirm your place by Friday, and you have to tell me about any health problems or food allergies. The bus leaves the office at 8 a.m. on Saturday, so please don't be late.\n\nYou will need to bring warm clothes and comfortable walking shoes. Sunscreen is essential, and I'd advise you to bring a hat to prevent sunburn. There's no need to bring towels or bedding, because the camp provides them.\n\nPlease note that you mustn't bring laptops, and we are not allowed to light fires near the forest. The Sunday morning yoga class is optional, so you don't have to get up at six. It's up to you!\n\nIf you have any questions, please let me know.\n\nBest regards,\nNaraa"
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "You ___ bring a towel — the gym gives you one.", "options": ["don't have to", "mustn't", "don't must"], "answer": 0, "explanation": "It isn't necessary → don't have to." },
+        { "type": "gap", "skill": "grammar", "prompt": "You ___ take more than eight of these tablets in one day. It's dangerous.", "answers": ["mustn't"], "options": ["don't have to", "needn't", "mustn't"], "explanation": "It is dangerous and forbidden → mustn't." },
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["Last year", "we mustn't pay", "for the health check", "because it was free."], "wrongIndex": 1, "correction": "we didn't have to pay", "explanation": "'Mustn't' has no past form, and here the meaning is 'it wasn't necessary' → didn't have to." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The evening class is optional. This means that…", "options": ["everybody must go", "nobody is allowed to go", "it has been cancelled", "you can choose whether to go"], "answer": 3 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Smoking is ___ in all public buildings. If you smoke there, you will have to pay a fine.", "answers": ["banned"], "options": ["advised", "banned", "prevented", "optional"] },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is the most polite way to tell a group of colleagues that something is not necessary?", "options": ["Don't bring food.", "You mustn't bring food.", "There's no need to bring food — lunch is provided.", "You'd better not bring food."], "answer": 2 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-ten-thousand-steps",
+      "title": "Do You Really Have to Walk 10,000 Steps?",
+      "genre": "article",
+      "text": [
+        "Look at any fitness app or smart watch, and you will probably see the same daily target: 10,000 steps. Millions of people feel guilty when they don't reach it. But where does this number come from? Surprisingly, not from medical research.",
+        "In 1965, a Japanese company started selling a small device that counted steps. They called it the Manpo-kei, which means '10,000 steps meter'. The name was easy to remember, and it helped to sell the product. The number became famous around the world, although at that time no scientist had tested whether 10,000 steps was really the right goal.",
+        "More recently, researchers have looked at the question properly. In one large American study, published in 2019, about 17,000 older women wore a step counter for a week, and the researchers then followed their health for several years. Women who took around 4,400 steps a day were less likely to die during the study than those who took only 2,700. The benefits continued to grow up to about 7,500 steps, but after that there was no further improvement.",
+        "So what does this mean for the rest of us? First, you don't have to reach 10,000 steps to be healthy. If you currently do very little, even an extra 2,000 steps a day — about twenty minutes of walking — can make a real difference. Second, doctors say that speed matters too. Health organisations recommend that adults should do at least 150 minutes of moderate activity a week. 'Moderate' means that your heart beats faster and you feel warmer, but you can still hold a conversation.",
+        "Finally, experts warn that we mustn't see walking as the only kind of exercise that counts. Adults should also do activities that make their muscles stronger, such as carrying heavy shopping, climbing stairs or doing yoga, at least twice a week. The best advice is simple: sit less, move more, and choose something that you enjoy. A goal that you actually reach is better than a perfect number that makes you give up."
+      ],
+      "glossary": [
+        { "term": "guilty", "meaning": "feeling bad because you think you have done something wrong", "mn": "буруутай мэт санагдах, гэмшсэн" },
+        { "term": "step counter", "meaning": "a small machine that counts how many steps you take", "mn": "алхам тоологч" },
+        { "term": "moderate", "meaning": "not too much and not too little; medium", "mn": "дунд зэргийн" }
+      ],
+      "questions": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the main idea of the article?", "options": ["Walking is the only exercise that adults need.", "Fitness apps give people wrong information on purpose.", "Older women should walk more than younger women.", "The 10,000-step target is not based on science, and smaller goals can still improve your health."], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "The number 10,000 was first chosen by doctors.", "answer": "false", "explanation": "It came from the name of a Japanese step counter, not from medical research." },
+        { "type": "tfng", "tag": "detail", "prompt": "In the 2019 study, the benefits stopped increasing after about 7,500 steps a day.", "answer": "true", "explanation": "Paragraph 3: 'after that there was no further improvement'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The Manpo-kei was more expensive than other step counters.", "answer": "not_given", "explanation": "The article says nothing about its price." },
+        { "type": "mcq", "tag": "detail", "prompt": "According to the article, what is 'moderate' activity?", "options": ["Activity that makes your heart beat faster but still lets you talk", "Activity that is so hard that you cannot speak", "Any activity that lasts more than 150 minutes", "Slow walking around the house"], "answer": 0 },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 1, people 'feel guilty' because they…", "options": ["are proud of their results", "think they have failed to do something they should do", "have walked too much", "don't understand their fitness app"], "answer": 1 },
+        { "type": "short", "tag": "detail", "prompt": "According to the last paragraph, how often should adults do activities that make their muscles stronger? At least … a week. (1–2 words)", "answers": ["twice", "two times", "2 times", "two", "2", "twice a week", "at least twice", "at least twice a week"], "explanation": "'…at least twice a week.'" },
+        { "type": "match", "tag": "detail", "prompt": "Match each number with what it refers to in the article.", "pairs": [["1965", "the year the step counter went on sale"], ["2,700", "the daily steps of the least active women in the study"], ["150", "the recommended minutes of moderate activity a week"], ["2,000", "extra daily steps that can already help"]] },
+        { "type": "mcq", "tag": "inference", "prompt": "What does the writer suggest in the last sentence?", "options": ["A perfect goal is necessary for success.", "People should stop counting their steps.", "A goal that you can really keep is more useful than an ideal one.", "Most people give up exercise after a few weeks."], "answer": 2 }
+      ]
+    },
+    "listening": {
+      "id": "t-leisure-centre",
+      "title": "Joining the leisure centre",
+      "kind": "conversation",
+      "context": "Amar phones his local leisure centre to ask about joining the gym. Karen, the receptionist, answers.",
+      "speakers": [
+        { "name": "Karen", "voice": "female", "accent": "en-GB" },
+        { "name": "Amar", "voice": "male", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Karen", "text": "Good morning, Riverside Leisure Centre, Karen speaking. How can I help?" },
+        { "speaker": "Amar", "text": "Oh, hi. I'm thinking of joining the gym, and I've got a few questions, if that's OK." },
+        { "speaker": "Karen", "text": "Of course. Go ahead." },
+        { "speaker": "Amar", "text": "First of all, do I have to pay for a whole year? I'm only here until September." },
+        { "speaker": "Karen", "text": "No, you don't have to. We've got a monthly membership. It's thirty-two pounds a month, and you can cancel at any time. You just have to tell us one week before." },
+        { "speaker": "Amar", "text": "Great. And do I need to book before I come?" },
+        { "speaker": "Karen", "text": "Not for the gym itself, no. You can just turn up. But you must book the classes, like yoga or spinning, because they get full very quickly." },
+        { "speaker": "Amar", "text": "OK. I've never really used gym machines before. Is that a problem?" },
+        { "speaker": "Karen", "text": "Not at all. All new members have to do a thirty-minute introduction with one of our trainers before they use the equipment. It's free, and to be honest, it's really useful." },
+        { "speaker": "Amar", "text": "That sounds good. Oh, and what should I bring?" },
+        { "speaker": "Karen", "text": "Well, you have to wear clean indoor trainers. You mustn't wear the shoes you came in. You should bring a towel and a water bottle too. You don't need to bring a lock, though. The lockers work with your membership card." },
+        { "speaker": "Amar", "text": "Perfect. And one last thing. What time do you close?" },
+        { "speaker": "Karen", "text": "Ten o'clock on weekdays and six at weekends. But, um, you ought to avoid Monday evenings if you can. It's our busiest time." },
+        { "speaker": "Amar", "text": "Ha, good tip. Thanks, Karen. I'll come in tomorrow and sign up." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "Why is Amar calling the leisure centre?", "options": ["To complain about a class", "To cancel his membership", "To ask about joining the gym", "To book a yoga class"], "answer": 2 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "Why doesn't Amar want a one-year membership?", "options": ["It is too expensive.", "He will only be in the area until September.", "He doesn't like the gym.", "He already has one."], "answer": 1 },
+        { "type": "gap", "tag": "detail", "prompt": "The monthly membership costs ___ pounds.", "answers": ["thirty-two", "32", "thirty two"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Members have to book before they use the gym.", "answer": "false", "explanation": "They can just turn up for the gym; only the classes must be booked." },
+        { "type": "mcq", "tag": "detail", "prompt": "What do all new members have to do?", "options": ["Pay for a personal trainer", "Buy a card for the lockers", "Take a fitness test with a doctor", "Do a free introduction with a trainer"], "answer": 3 },
+        { "type": "mcq", "tag": "detail", "prompt": "What mustn't members do?", "options": ["Wear their outdoor shoes in the gym", "Bring their own towel", "Come on Monday evenings", "Use the lockers"], "answer": 0 },
+        { "type": "tfng", "tag": "detail", "prompt": "The centre closes earlier at weekends than on weekdays.", "answer": "true", "explanation": "It closes at ten on weekdays and at six at weekends." }
+      ],
+      "expressions": [
+        { "phrase": "Go ahead.", "meaning": "please start; you have my permission", "mn": "За, тэг тэг. / Асуугаарай." },
+        { "phrase": "turn up", "meaning": "to arrive, especially without booking or planning", "mn": "(урьдчилан захиалалгүй) хүрээд ирэх" },
+        { "phrase": "one last thing", "meaning": "used before your final question or point", "mn": "сүүлчийн нэг зүйл" },
+        { "phrase": "Good tip.", "meaning": "that is a useful piece of advice", "mn": "Хэрэгтэй зөвлөгөө байна." }
+      ]
+    },
+    "writing": {
+      "id": "t-advice-reply",
+      "type": "email_informal",
+      "prompt": "Your friend Jess has written to you: 'I've started a new job and I'm exhausted. I work until nine most evenings, I can't sleep, and I live on coffee and takeaway food. What should I do?' Write a reply (110–150 words). Show that you understand, give her advice with should, ought to or had better, tell her one thing she mustn't do, and one thing she doesn't have to do.",
+      "promptMn": "Найз Жесс тань танд ингэж бичжээ: 'Би шинэ ажилд ороод туйлдаж байна. Ихэнх орой есөн цаг хүртэл ажилладаг, унтаж чадахгүй байна, кофе, бэлэн хоолоор л амь зогоож байна. Би яах ёстой вэ?' Хариу бичээрэй (110–150 үг). Түүнийг ойлгож байгаагаа илэрхийлж, should, ought to эсвэл had better ашиглан зөвлөгөө өгч, хийж болохгүй нэг зүйл, заавал хийх албагүй нэг зүйлийг хэлээрэй.",
+      "register": "informal",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": ["Show sympathy", "Give two or three pieces of advice (should / ought to / had better)", "Say one thing she mustn't do", "Reassure her: say one thing she doesn't have to do", "Close warmly"],
+      "phrases": ["I'm so sorry to hear that…", "If I were you, I'd…", "You really should…", "You mustn't…", "You don't have to…", "Take it easy.", "Let me know how it goes."],
+      "targetWords": ["burnout", "unwind", "caffeine", "overwhelmed", "recharge"],
+      "sample": "Hi Jess,\n\nI'm so sorry to hear that you're feeling exhausted. A new job is always hard, but please be careful — this sounds like the road to burnout.\n\nIf I were you, I'd talk to your manager. You don't have to stay until nine every evening just to show that you're a good employee. You really should leave on time at least three days a week.\n\nYou ought to drink less coffee too, especially after lunch, because all that caffeine is stopping you from sleeping. And you mustn't take your laptop to bed! Try to unwind for an hour before you go to sleep: have a bath or read a book.\n\nYou'd better cook something simple at the weekend as well, so that you have proper food for a few days.\n\nTake it easy, and let me know how it goes.\n\nLove,\nAnu"
+    },
+    "speaking": {
+      "id": "t-healthy-office",
+      "type": "presentation",
+      "prompt": "Your company wants to make the office a healthier place to work. Give a short presentation to your colleagues. Suggest two or three changes, and explain what staff should do, what they mustn't do and what they don't have to do.",
+      "promptMn": "Танай компани оффисоо эрүүл мэндэд ээлтэй ажлын байр болгохыг хүсэж байна. Хамт ажиллагсаддаа богино илтгэл тавина уу. Хоёр, гурван өөрчлөлт санал болгож, ажилтнууд юу хийвэл зохих, юу хийж болохгүй, юуг заавал хийх албагүйг тайлбарлаарай.",
+      "points": ["Introduce your topic", "Suggest two or three changes and give reasons", "Say what people should do and what they mustn't do", "Mention something that is optional (don't have to)", "Finish with a short summary"],
+      "phrases": ["Today I'd like to talk about…", "First of all, I think we should…", "Managers mustn't…", "It's completely optional, so you don't have to…", "To sum up, …", "Thank you for listening."],
+      "targetWords": ["wellbeing", "posture", "stretch", "optional", "work-life balance"],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "Good morning, everyone. Today I'd like to talk about three simple ways to make our office a healthier place. First of all, I think we should move more. Most of us sit for eight hours a day, which is terrible for our posture, so I suggest a five-minute break every hour to stand up and stretch. Second, we ought to protect our lunch break. Nobody should eat at their desk, and managers mustn't arrange meetings between twelve and one. Third, I'd like to start a walking group on Wednesdays after work. It's completely optional, so you don't have to join, but it's a nice way to unwind and get to know each other. Finally, we mustn't forget our work-life balance: in my opinion, nobody should have to answer emails after seven in the evening. To sum up, small changes like these cost almost nothing, but they could really improve our wellbeing. Thank you for listening."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "All passengers ___ wear a seat belt. It's the law.", "options": ["should to", "must", "ought", "had better to"], "answer": 1 },
+      { "type": "mcq", "skill": "grammar", "prompt": "You ___ see a dentist soon, or that tooth will get worse.", "options": ["had better", "would better", "have better", "better to"], "answer": 0 },
+      { "type": "gap", "skill": "grammar", "prompt": "When I was at school, we ___ to wear a uniform every day. (have)", "answers": ["had"], "explanation": "Past obligation: had to." },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "She must to take this medicine three times a day.", "answers": ["She must take this medicine three times a day."] },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: You…", "sentence": "It's a good idea for you to drink more water.", "keyword": "should", "answers": ["You should drink more water."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "It's Saturday tomorrow, so I ___ set my alarm.", "options": ["mustn't", "haven't to", "don't have to"], "answer": 2, "explanation": "It isn't necessary → don't have to." },
+      { "type": "gap", "skill": "grammar", "prompt": "You ___ give this medicine to children under six — it could harm them.", "answers": ["mustn't"], "options": ["don't have to", "needn't", "don't need to", "mustn't"] },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence using the word given. Begin: You…", "sentence": "It isn't necessary for you to bring any food.", "keyword": "have", "answers": ["You don't have to bring any food.", "You do not have to bring any food."] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "After a long, stressful week, I like to ___ with a good book and a cup of tea.", "options": ["overdo", "prevent", "ban", "unwind"], "answer": 3 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Always warm up before you run, or you might get an ___.", "answers": ["injury"], "options": ["injury", "insomnia", "appointment", "immune system"] },
+      { "type": "match", "skill": "vocabulary", "tag": "collocation", "prompt": "Match the two halves of each collocation.", "pairs": [["make", "an appointment"], ["take", "a nap"], ["go for", "a check-up"], ["suffer from", "insomnia"]] },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I'm not in the ___ for a party tonight — I just want to stay at home.", "answers": ["mood"] }
+    ]
+  }
+}

@@ -1,0 +1,1549 @@
+{
+  "id": "b2-03",
+  "level": "B2",
+  "order": 3,
+  "title": "Work-Life Balance & Productivity",
+  "topic": "Productivity",
+  "description": "Discuss productivity, stress and balance, and use verbs such as remember, stop, try and regret correctly with -ing and to + infinitive.",
+  "descriptionMn": "Бүтээмж, стресс, ажил амьдралын тэнцвэрийн талаар ярилцах; remember, stop, try, regret зэрэг үйл үгийг -ing болон to + infinitive-тэй зөв хэрэглэх.",
+  "objectives": [
+    { "text": "Use remember, forget, stop, try, regret, go on and mean with -ing or to + infinitive, and explain how the meaning changes", "skills": ["grammar", "speaking"] },
+    { "text": "Choose -ing or to + infinitive correctly after other common verbs (suggest, decide, allow, look forward to, need)", "skills": ["grammar", "writing"] },
+    { "text": "Use B2 vocabulary for productivity, stress and time management (procrastinate, delegate, resilience, wind down, allocate, juggle)", "skills": ["vocabulary"] },
+    { "text": "Understand an article about being busy versus being productive and a podcast about managing your time", "skills": ["reading", "listening"] },
+    { "text": "Tell a story about a lesson you learned and give a short talk with time-management tips, using correct word stress in the 'productive' word family", "skills": ["speaking", "pronunciation"] },
+    { "text": "Write a report that describes a problem at work and makes clear recommendations", "skills": ["writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Verbs that change meaning with -ing / to: remember, forget, stop, try, regret, go on, mean",
+      "Verb patterns after other verbs: suggest doing, decide to do, allow someone to do, look forward to doing"
+    ],
+    "vocabulary": ["productivity and efficiency at work", "stress and wellbeing", "time management", "flexible working and balance"],
+    "reading": "An opinion article about why being busy is not the same as being productive, and what actually helps",
+    "listening": "A podcast conversation about how one colleague learned to manage his time",
+    "speaking": "Tell a story about a mistake or a lesson (remember / forget / regret); give a short talk with time-management tips",
+    "writing": "A report for a manager that describes a problem with workload and recommends changes",
+    "pronunciation": "Word stress in word families: produce, product, productive, productivity"
+  },
+  "grammar": [
+    {
+      "id": "verbs-change-meaning-ing-to",
+      "title": "Verbs that change meaning: remember, forget, stop, try, regret, go on, mean",
+      "level": "B2",
+      "summary": "Some verbs can be followed by either -ing or to + infinitive, and the meaning changes. In general, -ing is used for something that happens, has happened or is an experience or result, while to + infinitive is used for a purpose, an intention or the next step.",
+      "summaryMn": "Зарим үйл үгийн ард -ing эсвэл to + infinitive аль нь ч орж болох ба утга нь өөрчлөгдөнө. Ерөнхийдөө -ing нь болсон, болж буй үйл явдал, туршлага, үр дүнг, харин to + infinitive нь зорилго, санаа, дараагийн алхмыг илэрхийлнэ. Монгол хэлэнд 'санах', 'мартах', 'зогсох' гэсэн нэг үгээр хоёр утгыг хэлдэг тул англиар ялгахад хэцүү байдаг.",
+      "structure": [
+        "remember to do = not forget a task · remember doing = recall a past action → Remember to lock the door. · I remember locking the door; I can still see myself doing it.",
+        "forget to do = fail to do something · forget doing = lose the memory of a past action (mostly after never or can't) → I forgot to call him. · I'll never forget meeting my first boss.",
+        "stop to do = pause one activity in order to do another · stop doing = end an activity → She stopped to answer the phone. · She stopped answering the phone (she doesn't do it any more).",
+        "try to do = make an effort (it may be hard or fail) · try doing = do something as an experiment to see what happens → I tried to open the window, but it was stuck. · Try opening the window; it might get cooler.",
+        "regret to do = formal: sorry to say or tell (with say, tell, inform, announce) · regret doing = feel sorry about a past action → We regret to inform you that… · I regret not studying harder.",
+        "go on to do = do the next thing, after finishing something · go on doing = continue the same activity → She studied law and went on to become a judge. · He went on talking for an hour.",
+        "mean to do = intend · mean doing = involve, result in → I didn't mean to wake you. · The new job means working at weekends."
+      ],
+      "usage": [
+        {
+          "use": "remember / forget: -ing looks back at a memory; to + infinitive is about a task that is, or is not, done",
+          "example": "I remember sending the email, so it must be in your inbox. But I forgot to attach the file.",
+          "useMn": "remember / forget: -ing нь өнгөрсөн дурсамжийг, to + infinitive нь хийх ёстой (хийсэн/мартсан) ажлыг заана"
+        },
+        {
+          "use": "stop: to + infinitive gives the reason for stopping; -ing is the activity that ends",
+          "example": "I stopped to check my messages. / I stopped checking my messages after nine p.m.",
+          "useMn": "stop: to + infinitive нь зогссоны шалтгаан; -ing нь дуусгавар болсон үйлдэл"
+        },
+        { "use": "try: to + infinitive is an attempt; -ing is a test or experiment", "example": "I tried to concentrate, but it was too noisy. Then I tried wearing headphones.", "useMn": "try: to + infinitive нь оролдлого; -ing нь үр дүнг харахын тулд хийж үзэх туршилт" },
+        {
+          "use": "regret: -ing for a past action you feel sorry about; to + infinitive only in formal announcements of bad news",
+          "example": "I regret not taking a holiday last year. / We regret to announce that the office will close.",
+          "useMn": "regret: -ing нь харамсаж буй өнгөрсөн үйлдэл; to + infinitive нь албан ёсны муу мэдээ дуулгах үед"
+        },
+        {
+          "use": "go on: to + infinitive is the next stage; -ing is continuing the same thing",
+          "example": "After the meeting, she went on to explain the new plan. / He went on working until midnight.",
+          "useMn": "go on: to + infinitive нь дараагийн алхам; -ing нь нэг үйлдлийг үргэлжлүүлэх"
+        },
+        { "use": "mean: to + infinitive is intention; -ing is a necessary result or consequence", "example": "I didn't mean to hurt you. / Meeting the deadline will mean working late.", "useMn": "mean: to + infinitive нь санаа зорилго; -ing нь зайлшгүй үр дагавар" }
+      ],
+      "examples": [
+        { "en": "I stopped to have a coffee on the way to work.", "note": "Stop + to + infinitive: I paused my journey in order to have a coffee." },
+        { "en": "She stopped having coffee after lunch because it kept her awake.", "note": "Stop + -ing: she ended a habit." },
+        { "en": "Did you remember to switch off the computer?", "note": "Remember + to + infinitive: Did you do this task?" },
+        { "en": "I'll never forget giving my first presentation.", "note": "Forget + -ing: the memory of a past event, usually with never or can't." },
+        { "en": "We regret to inform you that your flight has been delayed.", "note": "Regret + to + infinitive: a formal announcement of bad news." }
+      ],
+      "contrast": {
+        "with": "Same verb, two meanings",
+        "pairs": [
+          {
+            "a": "She stopped to talk to her colleague.",
+            "b": "She stopped talking to her colleague.",
+            "why": "a = she paused what she was doing in order to talk to him. b = she ended the conversation (she did not talk any more).",
+            "whyMn": "a = өөр зүйлээ зогсоогоод хамт олонтойгоо ярихаар зогссон. b = ярианаасаа татгалзсан, ярихаа больсон."
+          },
+          {
+            "a": "Try drinking more water.",
+            "b": "Try to drink more water.",
+            "why": "a = an experiment: drink more and see if you feel better. b = make an effort to do it, because it may be difficult.",
+            "whyMn": "a = илүү их ус уугаад үр дүнг нь харах туршилт. b = хэцүү байж болох тул хичээж оролдох."
+          },
+          {
+            "a": "I regret telling her.",
+            "b": "I regret to tell her.",
+            "why": "a = I told her and now I feel sorry. b = I am sorry that I have to tell her (bad news) now; it is formal.",
+            "whyMn": "a = хэлчихээд одоо харамсаж байна. b = муу мэдээг хэлэх ёстой болсондоо харамсаж байна (албан ёсны)."
+          },
+          { "a": "He went on talking about the project.", "b": "He went on to talk about the budget.", "why": "a = he continued with the same topic. b = he moved on to a new topic.", "whyMn": "a = нэг сэдвээ үргэлжлүүлсэн. b = өөр шинэ сэдэв рүү шилжсэн." }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I stopped to smoke last year, and I feel much better.",
+          "right": "I stopped smoking last year, and I feel much better.",
+          "why": "To end a habit, use stop + -ing. 'Stopped to smoke' would mean that you paused something in order to have a cigarette.",
+          "whyMn": "Зуршлаа больсон гэх бол stop + -ing хэрэглэнэ. 'Stopped to smoke' гэвэл тамхи татахаар зогссон гэж ойлгогдоно."
+        },
+        {
+          "wrong": "I forgot locking the door, and somebody walked in.",
+          "right": "I forgot to lock the door, and somebody walked in.",
+          "why": "To say that you didn't do a task, use forget + to + infinitive.",
+          "whyMn": "Хийх ёстой зүйлээ мартсан гэж хэлэхдээ forget + to + infinitive хэрэглэнэ."
+        },
+        { "wrong": "I remember to meet her at a conference in 2019.", "right": "I remember meeting her at a conference in 2019.", "why": "For a memory of a past event, use remember + -ing.", "whyMn": "Өнгөрсөн явдлыг санаж байгаа бол remember + -ing хэрэглэнэ." },
+        {
+          "wrong": "I regret to say that to my boss. Now he doesn't trust me.",
+          "right": "I regret saying that to my boss. Now he doesn't trust me.",
+          "why": "To feel sorry about something you did in the past, use regret + -ing. 'Regret to say' is only for formal announcements.",
+          "whyMn": "Өнгөрсөн үйлдэлдээ харамсаж байгаа бол regret + -ing. 'Regret to say' нь албан ёсны мэдэгдэлд л хэрэглэгдэнэ."
+        },
+        { "wrong": "This job means to work at weekends.", "right": "This job means working at weekends.", "why": "When 'mean' = 'involve' or 'result in', it takes -ing.", "whyMn": "'Mean' нь 'үр дагавартай, шаардлагатай' гэсэн утгатай үед -ing авна." },
+        {
+          "wrong": "She talked for an hour and then went on to talk for another hour.",
+          "right": "She talked for an hour and then went on talking for another hour.",
+          "why": "To continue the same activity, use go on + -ing. 'Go on to talk' means to move to something new.",
+          "whyMn": "Нэг үйлдлээ үргэлжлүүлэх бол go on + -ing. 'Go on to talk' нь шинэ зүйл рүү шилжихийг заана."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I'm sure I locked the door. I clearly remember ___ it.", "options": ["to lock", "locking", "to locking", "lock"], "answer": 1, "explanation": "A memory of a past action → remember + -ing." },
+        { "type": "mcq", "prompt": "Please remember ___ the lights when you leave the office.", "options": ["turning off", "turned off", "to turn off", "turn off"], "answer": 2, "explanation": "A task that you must do → remember + to + infinitive." },
+        { "type": "mcq", "prompt": "We regret ___ you that the training session has been cancelled.", "options": ["informing", "to informing", "inform", "to inform"], "answer": 3, "explanation": "A formal announcement of bad news → regret + to + infinitive." },
+        { "type": "mcq", "prompt": "After five years in sales, she went on ___ the company's director.", "options": ["to become", "become", "becoming", "being become"], "answer": 0, "explanation": "The next stage in a career → go on + to + infinitive." },
+        { "type": "mcq", "prompt": "On the way home from work, I stopped ___ some milk.", "options": ["buying", "to buy", "buy", "bought"], "answer": 1, "explanation": "I paused my journey in order to buy milk → stop + to + infinitive." },
+        { "type": "mcq", "prompt": "Accepting the promotion will mean ___ to another city.", "options": ["to move", "move", "moving", "to moving"], "answer": 2, "explanation": "A necessary result → mean + -ing." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I'll never forget ___ (see) the mountains for the first time.", "answers": ["seeing"], "explanation": "A memory of a past event, with 'never' → forget + -ing." },
+        { "type": "gap", "prompt": "Sorry, I didn't mean ___ (shout) at you.", "answers": ["to shout"], "explanation": "mean + to + infinitive = intend." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "I stopped to eat sweets last month, and I feel healthier.", "answers": ["I stopped eating sweets last month, and I feel healthier."], "explanation": "To end a habit, use stop + -ing." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given. Begin: I…",
+          "sentence": "It's a pity that I didn't study harder at school.",
+          "keyword": "regret",
+          "answers": ["I regret not studying harder at school.", "I regret not having studied harder at school."],
+          "explanation": "regret + -ing (negative: not + -ing) for a past action you feel sorry about."
+        },
+        { "type": "gap", "prompt": "If your laptop freezes, try ___ (turn) it off and on again. It often works.", "answers": ["turning"], "explanation": "A suggestion to experiment and see what happens → try + -ing." },
+        { "type": "words", "prompt": "Put the words in order to make a sentence.", "answer": "She went on to become a famous doctor.", "distractors": ["becoming", "doctors"] }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "verb-patterns-ing-to",
+      "title": "Verb patterns: -ing, to + infinitive or both?",
+      "level": "B2",
+      "summary": "Most verbs are followed by only one pattern. Some take -ing (enjoy, suggest, avoid), some take to + infinitive (decide, manage, refuse), and some take an object before to (allow someone to do). A few verbs (like, love, prefer, start) take either with almost no change in meaning.",
+      "summaryMn": "Ихэнх үйл үгийн ард зөвхөн нэг хэлбэр орно: зарим нь -ing (enjoy, suggest, avoid), зарим нь to + infinitive (decide, manage, refuse), зарим нь тусагдахуун + to (allow someone to do). Цөөн хэдэн үйл үг (like, love, prefer, start) хоёр хэлбэрийг утга бараг өөрчлөхгүйгээр авна. Монгол хэлэнд ийм ялгаа байхгүй тул үйл үг бүрийн хэлбэрийг бүлэглэж цээжлэх хэрэгтэй.",
+      "structure": [
+        "verb + -ing: enjoy, avoid, suggest, recommend, consider, finish, keep, practise, mind, risk, give up, put off, miss → I suggest introducing flexitime. · We're considering hiring more staff.",
+        "verb + to + infinitive: decide, plan, manage, afford, refuse, hope, agree, promise, expect, learn, seem, offer, would like → We decided to introduce flexitime. · She managed to finish early.",
+        "verb + object + to + infinitive: advise, allow, encourage, persuade, remind, ask, tell, want, expect → The manager allowed us to work from home. · She encouraged me to apply.",
+        "make / let + object + infinitive without to → My boss let me leave early. · The noise made me lose focus. (Passive: I was made to stay late.)",
+        "like, love, hate, prefer, start, begin, continue: both patterns, almost the same meaning → I prefer working / to work in the morning. (would like / would prefer + to + infinitive)",
+        "Verbs and phrases with the preposition 'to' take -ing: look forward to, be used to, object to, be committed to → I look forward to hearing from you.",
+        "need + to do (it is necessary for someone) · need + -ing (passive meaning) → I need to check the figures. · The figures need checking. (= need to be checked)"
+      ],
+      "usage": [
+        {
+          "use": "After suggest, recommend, consider and avoid use -ing, and never 'to' (suggest can also be followed by a that-clause)",
+          "example": "I recommend moving the meeting to Friday. / I suggest that we move the meeting to Friday.",
+          "useMn": "suggest, recommend, consider, avoid-ийн ард -ing хэрэглэнэ, 'to' хэрэглэхгүй"
+        },
+        { "use": "After decide, plan, manage, refuse, hope and agree use to + infinitive", "example": "The company decided to cut overtime.", "useMn": "decide, plan, manage, refuse, hope, agree-ийн ард to + infinitive" },
+        {
+          "use": "After advise, allow, encourage, persuade and remind put the object first, then to + infinitive",
+          "example": "Our manager encouraged us to take regular breaks.",
+          "useMn": "advise, allow, encourage, persuade, remind-ийн дараа эхлээд тусагдахуун, дараа нь to + infinitive"
+        },
+        {
+          "use": "like, love, hate, prefer: -ing is for general enjoyment; to + infinitive is for a particular choice or habit; would like / would prefer always take to + infinitive",
+          "example": "I like working from home. / I'd like to work from home on Fridays.",
+          "useMn": "like, love, hate, prefer: -ing нь ерөнхий таашаал; would like / would prefer-ийн ард үргэлж to + infinitive"
+        }
+      ],
+      "examples": [
+        { "en": "I can't afford to take a month off work.", "note": "afford + to + infinitive." },
+        { "en": "She avoids checking her email after seven in the evening.", "note": "avoid + -ing." },
+        { "en": "Flexible hours allow parents to collect their children from school.", "note": "allow + object + to + infinitive." },
+        { "en": "I'm looking forward to meeting the new team.", "note": "look forward to + -ing: 'to' is a preposition here." },
+        { "en": "My laptop needs charging, and I need to charge it before the meeting.", "note": "need + -ing = needs to be charged; need to + infinitive = it is necessary for me." }
+      ],
+      "contrast": {
+        "with": "-ing or to + infinitive after the same verb or idea",
+        "pairs": [
+          {
+            "a": "I suggest working from home on Fridays.",
+            "b": "I advise you to work from home on Fridays.",
+            "why": "suggest takes -ing (never 'to'). advise takes an object + to + infinitive. Both can also take -ing without an object: 'I advise working…'.",
+            "whyMn": "suggest-ийн ард -ing (хэзээ ч 'to' биш). advise-ийн ард тусагдахуун + to + infinitive."
+          },
+          {
+            "a": "I like working early in the morning.",
+            "b": "I'd like to work early tomorrow.",
+            "why": "-ing = general enjoyment. would like + to + infinitive = a wish for a particular occasion.",
+            "whyMn": "-ing = ерөнхий таашаал. would like + to + infinitive = тодорхой тохиолдлын хүсэл."
+          },
+          {
+            "a": "She started to feel stressed.",
+            "b": "She started feeling stressed.",
+            "why": "Both are correct with almost no difference. After a continuous form (is starting), use to + infinitive: 'She is starting to feel stressed.'",
+            "whyMn": "Хоёулаа зөв, утга бараг адил. Гэхдээ continuous хэлбэрийн дараа to + infinitive хэрэглэнэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I suggest to introduce a four-day week.",
+          "right": "I suggest introducing a four-day week.",
+          "why": "After suggest, use -ing (or a that-clause), never to + infinitive.",
+          "whyMn": "Suggest-ийн ард -ing (эсвэл that-өгүүлбэр) орно, to + infinitive хэзээ ч орохгүй. Монголоор 'нэвтрүүлэхийг санал болгох' нэг хэлбэртэй тул алдаа гардаг."
+        },
+        { "wrong": "We decided introducing flexitime.", "right": "We decided to introduce flexitime.", "why": "Decide is followed by to + infinitive.", "whyMn": "Decide-ийн ард to + infinitive орно." },
+        {
+          "wrong": "The manager made me to stay late.",
+          "right": "The manager made me stay late.",
+          "why": "After make + object (active), use the infinitive without 'to'. In the passive, 'to' returns: I was made to stay late.",
+          "whyMn": "Make + тусагдахуун (идэвхтэй) -ийн ард 'to'-гүй үйл үг. Идэвхгүй хэлбэрт 'to' буцаж орно."
+        },
+        { "wrong": "The company allowed us working from home.", "right": "The company allowed us to work from home.", "why": "allow + object + to + infinitive.", "whyMn": "allow + тусагдахуун + to + infinitive." },
+        { "wrong": "I look forward to hear from you.", "right": "I look forward to hearing from you.", "why": "In 'look forward to', 'to' is a preposition, so we use -ing.", "whyMn": "'Look forward to'-ийн 'to' нь угтвар үг тул -ing хэрэглэнэ." },
+        { "wrong": "I enjoy to work in a team.", "right": "I enjoy working in a team.", "why": "Enjoy is always followed by -ing.", "whyMn": "Enjoy-ийн ард үргэлж -ing орно." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I suggest ___ the meeting to Thursday.", "options": ["to move", "to moving", "move", "moving"], "answer": 3, "explanation": "suggest + -ing." },
+        { "type": "mcq", "prompt": "The company has decided ___ its working hours.", "options": ["to change", "change", "changing", "to changing"], "answer": 0, "explanation": "decide + to + infinitive." },
+        { "type": "mcq", "prompt": "My manager allowed me ___ from home on Fridays.", "options": ["work", "to work", "working", "to working"], "answer": 1, "explanation": "allow + object + to + infinitive." },
+        { "type": "mcq", "prompt": "I'm looking forward to ___ you at the conference.", "options": ["meet", "to meet", "meeting", "have met"], "answer": 2, "explanation": "'To' is a preposition after look forward, so use -ing." },
+        { "type": "mcq", "prompt": "The noise in the open-plan office made me ___ my concentration.", "options": ["losing", "to lose", "lost", "lose"], "answer": 3, "explanation": "make + object + infinitive without to." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "She managed ___ (finish) the report before the deadline.", "answers": ["to finish"], "explanation": "manage + to + infinitive." },
+        { "type": "gap", "prompt": "I avoid ___ (check) my emails during dinner.", "answers": ["checking"], "explanation": "avoid + -ing." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The manager encouraged us taking regular breaks.", "answers": ["The manager encouraged us to take regular breaks."], "explanation": "encourage + object + to + infinitive." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "We would like discussing your proposal.", "answers": ["We would like to discuss your proposal."], "explanation": "would like + to + infinitive." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given. Begin: I…",
+          "sentence": "My advice is to take a short break every hour.",
+          "keyword": "recommend",
+          "answers": ["I recommend taking a short break every hour.", "I recommend that you take a short break every hour."],
+          "explanation": "recommend + -ing (or a that-clause)."
+        }
+      ],
+      "prerequisites": ["verbs-change-meaning-ing-to"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-productive-family",
+      "title": "Word stress in word families: produce, product, productive, productivity",
+      "category": "word_stress",
+      "explanation": "In English, the stressed syllable often moves when a word changes its ending. Compare: PROduct /ˈprɒdʌkt/, proDUCtive /prəˈdʌktɪv/, producTIVity /ˌprɒdʌkˈtɪvəti/. Words ending in -ity, -ion and -ic are stressed on the syllable BEFORE the ending: producTIVity, organiSAtion, motiVAtion, ecoNOmic. Many two-syllable words are stressed on the first syllable when they are nouns and on the second when they are verbs: the PROduce (vegetables) /ˈprɒdjuːs/ but to proDUCE /prəˈdjuːs/; an INcrease but to inCREASE. A few words keep the same stress but change the last vowel: the noun DELegate /ˈdelɪɡət/ and the verb DELegate /ˈdelɪɡeɪt/. The vowel in unstressed syllables is usually weak /ə/ or /ɪ/: proCRAStinate /prəʊˈkræstɪneɪt/.",
+      "explanationMn": "Англи хэлэнд үгийн төгсгөл өөрчлөгдөхөд өргөлттэй үе байраа сольдог. Харьцуулна уу: PROduct /ˈprɒdʌkt/, proDUCtive /prəˈdʌktɪv/, producTIVity /ˌprɒdʌkˈtɪvəti/. -ity, -ion, -ic төгсгөлтэй үгэнд өргөлт төгсгөлийн ӨМНӨХ үе дээр унана: producTIVity, organiSAtion, motiVAtion. Хоёр үетэй олон үгэнд нэр үг бол эхний үе, үйл үг бол хоёр дахь үе дээр өргөлт унана: the PROduce /ˈprɒdjuːs/ (хүнс) ба to proDUCE /prəˈdjuːs/ (үйлдвэрлэх). Өргөлтгүй үеийн эгшиг ихэвчлэн сул /ə/ эсвэл /ɪ/ байна.",
+      "items": [
+        { "display": "PROduct /ˈprɒdʌkt/ · proDUCtive /prəˈdʌktɪv/ · producTIVity /ˌprɒdʌkˈtɪvəti/", "say": "product, productive, productivity", "tip": "The stress moves: PRO-, -DUC-, -TIV-. Say all three, then say them again, keeping the rhythm." },
+        { "display": "proCRAStinate /prəʊˈkræstɪneɪt/", "say": "procrastinate", "tip": "Stress CRAS. The first syllable is weak: /prəʊ/, not /prɒ/. The ending -ate is /eɪt/ in the verb." },
+        { "display": "interRUPtion /ˌɪntəˈrʌpʃn/", "say": "interruption", "tip": "The stress is on RUP, just before -tion /ʃn/." },
+        { "display": "the PROduce /ˈprɒdjuːs/ (noun) vs to proDUCE /prəˈdjuːs/ (verb)", "say": "The produce is fresh. They produce fresh vegetables.", "tip": "Noun: first syllable. Verb: second syllable." },
+        { "display": "DELegate /ˈdelɪɡət/ (noun) vs DELegate /ˈdelɪɡeɪt/ (verb)", "say": "She is a delegate. He likes to delegate work.", "tip": "The stress is the same, but the last vowel changes: noun /ət/, verb /eɪt/." },
+        { "display": "organiSAtion /ˌɔːɡənaɪˈzeɪʃn/ · ORganise /ˈɔːɡənaɪz/", "say": "organise, organisation", "tip": "The noun is stressed on SA, the syllable before -tion; the verb is stressed on the first syllable." },
+        { "display": "multiTASK /ˌmʌltiˈtɑːsk/", "say": "multitask", "tip": "The main stress is on TASK, with a lighter stress on MUL-. The syllable -ti- is weak." }
+      ],
+      "shadowing": [
+        { "text": "Multitasking doesn't improve your productivity.", "stress": "multiTASKing DOEsn't imPROVE your producTIVity.", "tip": "Stress TASK, -PROVE and -TIV-; the rest is quick.", "difficult": ["multitasking", "productivity"] },
+        { "text": "I always procrastinate when I have an important deadline.", "stress": "I ALways proCRAStinate when I have an imPORtant DEADline.", "tip": "'Procrastinate' has the stress on CRAS; 'important' on POR.", "difficult": ["procrastinate", "important"] },
+        { "text": "Every interruption costs you time and concentration.", "stress": "EVery interRUPtion COSTS you TIME and concenTRAtion.", "tip": "Stress RUP and TRA, the syllable before -tion.", "difficult": ["interruption", "concentration"] },
+        { "text": "Try to delegate tasks that other people can do.", "stress": "TRY to DELegate TASKS that OTHer people can DO.", "tip": "'Try to' is weak: /traɪ tə/; 'delegate' (verb) ends in /eɪt/.", "difficult": ["delegate"] }
+      ],
+      "spokenForms": [
+        { "written": "try to", "spoken": "/ˈtraɪ tə/ (try-ta)", "note": "'To' is weak /tə/ after most verbs: try to, need to, forget to, remember to. You need to understand it; you don't need to exaggerate it." },
+        { "written": "need to", "spoken": "/ˈniːd tə/ (need-ta)", "note": "The two d/t sounds join. Write 'need to', never 'needa' (informal text messages only)." },
+        { "written": "going to", "spoken": "/ˈɡəʊɪŋ tə/ or /ˈɡʌnə/ (gonna)", "note": "'Gonna' is informal speech only. In writing, always use 'going to'." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-03-l1",
+      "title": "Busy is not the same as productive",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 words and collocations to talk about productivity and working efficiently",
+        "Understand the main idea, details and the writer's attitude in an article about being busy versus being productive",
+        "Talk about what helps and what harms your productivity"
+      ],
+      "warmup": {
+        "intro": "Think about your last really good day at work or study, when you got a lot done. What was different about it? Now think about a day when you were busy from morning to night but, at the end, felt that you had achieved nothing.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'Busy Is Not the Same as Productive'. What do you think the writer will say?",
+            "options": [
+              "That being busy and getting useful work done are different things",
+              "That the people who work the longest hours always achieve the most",
+              "That nobody should ever be busy at work",
+              "That productivity is only important for managers"
+            ],
+            "answer": 0,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "The title says that 'busy' and 'productive' are not the same."
+          },
+          { "type": "mcq", "prompt": "In a process, the one stage where everything has to wait and progress slows down is called a…", "options": ["workflow", "bottleneck", "to-do list", "interruption"], "answer": 1, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "procrastinate",
+          "pos": "verb",
+          "ipa": "/prəʊˈkræstɪneɪt/",
+          "definition": "to keep delaying something that you should do, usually because you don't want to do it",
+          "mn": "(дургүй хүрсэн ажлаа) хойшлуулсаар байх, цаг алдах",
+          "examples": ["I procrastinate whenever I have to write a long report.", "Stop procrastinating and start the essay!"],
+          "collocations": ["tend to procrastinate", "stop procrastinating", "procrastinate over a decision", "a serious procrastinator"],
+          "synonyms": ["put off", "delay"],
+          "antonyms": [],
+          "mistake": "'Procrastinate' has no direct object. You can't say 'I procrastinated the report'. Say 'I procrastinated over the report' or 'I put off the report'.",
+          "note": "More formal and stronger than 'put off'. Noun: procrastination. The person is a procrastinator.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "stay on top of",
+          "pos": "phrase",
+          "ipa": "/ˌsteɪ ɒn ˈtɒp əv/",
+          "definition": "to manage to deal with everything that you need to do, so that you stay in control",
+          "mn": "бүх зүйлээ хяналтдаа байлгах, ажлаа дийлж барих",
+          "examples": ["I check my to-do list every morning to stay on top of my work.", "It's hard to stay on top of your emails when you receive two hundred a day."],
+          "collocations": ["stay on top of your work", "keep on top of your emails", "stay on top of your workload", "struggle to stay on top of things"],
+          "synonyms": ["keep control of", "keep up with"],
+          "antonyms": ["fall behind"],
+          "mistake": "The preposition is 'of': 'stay on top OF your work', not 'stay on top to'. After 'of' use a noun or -ing: 'stay on top of answering emails'.",
+          "note": "Neutral to informal. 'Keep on top of' means the same. It is often used in job interviews and CVs ('I'm good at staying on top of deadlines').",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "delegate",
+          "pos": "verb",
+          "ipa": "/ˈdelɪɡeɪt/",
+          "definition": "to give part of your work or responsibility to another person",
+          "mn": "(ажил, үүрэг, эрх мэдлийг) бусдад даалгах, шилжүүлэх",
+          "examples": ["A good manager knows when to delegate.", "She delegated the booking of the venue to her assistant."],
+          "collocations": ["delegate a task to someone", "delegate responsibility", "learn to delegate", "delegate work"],
+          "synonyms": ["hand over"],
+          "antonyms": [],
+          "mistake": "We 'delegate something TO someone', not 'delegate for someone'. The noun 'a delegate' (a representative at a conference) is pronounced differently, with /ət/ at the end: /ˈdelɪɡət/.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "interruption",
+          "pos": "noun",
+          "ipa": "/ˌɪntəˈrʌpʃn/",
+          "definition": "something or someone that stops you while you are doing something",
+          "mn": "тасалдал, саад",
+          "examples": ["Constant phone calls were a major interruption to my work.", "Without interruptions, I can finish this report in an hour."],
+          "collocations": ["a constant interruption", "an interruption to something", "without interruption", "a brief interruption"],
+          "synonyms": ["disturbance"],
+          "antonyms": [],
+          "mistake": "The spelling has two r's: interruption. We say 'an interruption TO my work', not 'of my work'. The verb is 'interrupt': 'Sorry to interrupt, but…'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "momentum",
+          "pos": "noun",
+          "ipa": "/məˈmentəm/",
+          "definition": "the energy or force that keeps something moving or developing, especially when progress is getting faster",
+          "mn": "урагшлах хүч, явц эрчимжих байдал",
+          "examples": ["After the first successful week, the team gained momentum.", "Don't stop now, or you'll lose momentum."],
+          "collocations": ["gain momentum", "lose momentum", "build momentum", "keep up the momentum"],
+          "synonyms": ["drive"],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: moMENtum, not MOmentum. Don't confuse it with 'moment' /ˈməʊmənt/ (a very short time). It is uncountable: 'a lot of momentum', not 'momentums'.",
+          "note": "Often used for projects, campaigns and habits: it is easier to continue when you have momentum than to start again.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "focus",
+          "pos": "verb / noun",
+          "ipa": "/ˈfəʊkəs/",
+          "definition": "to give all your attention to one thing; the main thing that you give attention to",
+          "mn": "анхаарлаа төвлөрүүлэх; гол анхаарал, төвлөрөл",
+          "examples": ["It's hard to focus when people keep talking next to you.", "My focus this week is finishing the budget."],
+          "collocations": ["focus on something", "lose focus", "stay focused", "the main focus"],
+          "synonyms": ["concentrate"],
+          "antonyms": ["get distracted"],
+          "mistake": "The preposition is 'on': 'focus ON the task', not 'focus in' or 'focus at'. Past tense: focused (one s) or, less often, focussed.",
+          "note": "Very common in modern English: 'I can't focus' is more natural than 'I can't concentrate' in many conversations.",
+          "level": "B2",
+          "difficulty": 2
+        },
+        {
+          "word": "to-do list",
+          "pos": "noun",
+          "ipa": "/ˈtuː duː ˌlɪst/",
+          "definition": "a list of the things that you need to do",
+          "mn": "хийх ажлын жагсаалт",
+          "examples": ["I write a to-do list every morning before I open my email.", "My to-do list gets longer every day."],
+          "collocations": ["make a to-do list", "cross something off your to-do list", "at the top of my to-do list", "a long to-do list"],
+          "synonyms": ["task list"],
+          "antonyms": [],
+          "mistake": "We 'make' or 'write' a list, not 'do' a list. Write the hyphens: 'to-do list'.",
+          "note": "In British English you 'tick something off' a list; in American English you 'check it off'. Both mean 'mark it as done'.",
+          "level": "B2",
+          "difficulty": 2
+        },
+        {
+          "word": "automate",
+          "pos": "verb",
+          "ipa": "/ˈɔːtəmeɪt/",
+          "definition": "to make a process work by itself, using machines or software, without a person doing it",
+          "mn": "автоматжуулах",
+          "examples": ["We automated the monthly report, so it now takes seconds.", "You can automate repetitive tasks like sending reminders."],
+          "collocations": ["automate a process", "automate repetitive tasks", "fully automated", "automate a system"],
+          "synonyms": ["computerise"],
+          "antonyms": [],
+          "mistake": "The verb is 'automate'; the noun is 'automation'. Don't say 'automatize'. The stress is on the first syllable: AU-to-mate.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "cut corners",
+          "pos": "phrase",
+          "ipa": "/ˌkʌt ˈkɔːnəz/",
+          "definition": "to do something in a cheaper or quicker way by not doing it as carefully or completely as you should",
+          "mn": "(чанарыг хайрлалгүй) хялбар, хямд аргаар хийх, зарим алхмыг алгасах",
+          "examples": ["The builders cut corners to finish before the deadline.", "Don't cut corners on safety; it always costs more later."],
+          "collocations": ["cut corners on safety", "tempted to cut corners", "without cutting corners", "accused of cutting corners"],
+          "synonyms": ["take shortcuts"],
+          "antonyms": [],
+          "mistake": "The idiom uses the plural: 'cut corners', not 'cut a corner'. It is always negative; it means doing a job badly to save time or money.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "workflow",
+          "pos": "noun",
+          "ipa": "/ˈwɜːkfləʊ/",
+          "definition": "the order in which the tasks of a job or project are done, from one stage to the next",
+          "mn": "ажлын урсгал, ажил гүйцэтгэх дараалал",
+          "examples": ["The new software improved our workflow.", "A clear workflow means that everyone knows what to do next."],
+          "collocations": ["improve your workflow", "a smooth workflow", "workflow management", "disrupt the workflow"],
+          "synonyms": ["process"],
+          "antonyms": [],
+          "mistake": "Write it as one word. It is about the sequence of tasks, not the amount of work: don't confuse it with 'workload' (the amount of work you have).",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "bottleneck",
+          "pos": "noun",
+          "ipa": "/ˈbɒtlnek/",
+          "definition": "a point in a process where progress is slowed down because there is too much work, or too few people or resources",
+          "mn": "ажлын явцыг удаашруулдаг нарийн цэг, саатал үүсэх газар",
+          "examples": ["The approval stage is a bottleneck: every report waits for one person to sign it.", "Adding more staff won't help if the real bottleneck is the old software."],
+          "collocations": ["a bottleneck in the process", "cause a bottleneck", "remove a bottleneck", "a major bottleneck"],
+          "synonyms": ["obstacle"],
+          "antonyms": [],
+          "mistake": "A bottleneck is not just any problem; it is the one narrow point that slows everything else down. Write it as one word.",
+          "note": "The word comes from the narrow neck of a bottle. It also describes traffic: 'a bottleneck on the motorway'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "output",
+          "pos": "noun",
+          "ipa": "/ˈaʊtpʊt/",
+          "definition": "the amount of something that a person, machine or company produces",
+          "mn": "гаргалт, үйлдвэрлэсэн хэмжээ, ажлын үр дүн",
+          "examples": ["Her output increased after she moved to a quieter desk.", "Factory output fell last winter because of the cold weather."],
+          "collocations": ["increase output", "daily output", "economic output", "output per hour"],
+          "synonyms": ["production"],
+          "antonyms": ["input"],
+          "mistake": "In this meaning 'output' is uncountable: 'low output', not 'an output' or 'outputs'. The stress is on the first syllable: OUT-put.",
+          "note": "The opposite is 'input' (what you put in: time, money, effort).",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-busy-productive",
+        "title": "Busy Is Not the Same as Productive",
+        "genre": "article",
+        "text": [
+          "We live in the age of the busy person. Ask a colleague how they are, and the answer is often 'Busy!', said with a mixture of pride and exhaustion. Many of us work long hours just to stay on top of our work, and still feel that we are falling behind. But being busy and being productive are not the same thing. Productivity is about output: how much useful work you produce in the time you have. And many of us, it turns out, are not very good at it.",
+          "The first enemy is multitasking. Many people believe that they can reply to emails, listen to a meeting and finish a report at the same time. In reality, the brain cannot do several demanding things at once; it switches quickly from one to another, and each switch costs time and attention. Researchers who study attention have found that people who multitask often make more mistakes and take longer overall. Even a single interruption, such as a message notification, can destroy your focus and your momentum for much longer than the few seconds it takes to read it.",
+          "The second enemy is procrastination. We all procrastinate. There is an important report to write, so we tidy the desk, check social media and make another coffee. The task is not necessarily difficult; it just feels unpleasant, and we put off the discomfort. Parkinson's Law, named after the British writer C. Northcote Parkinson, says that work expands to fill the time available. If you give yourself a week to write a one-page letter, it will take a week. A useful remedy is to set short, strict time limits. The Pomodoro technique, invented by Francesco Cirillo, asks you to work for twenty-five minutes with no interruptions, then take a five-minute break.",
+          "Third, many workers lose hours on tasks that should not be done by hand, or should not be done by them at all. Smart professionals look carefully at their workflow and ask where the bottleneck is: the one step where everything has to wait. They automate repetitive jobs, such as sorting emails or filling in standard forms, and they delegate tasks that other people can do just as well. They also resist the temptation to cut corners, because rushed work usually has to be redone, which costs more time in the end.",
+          "Finally, a good to-do list is not a long one. Productivity coaches suggest choosing no more than three important tasks for the day and doing the hardest one first, when your energy is highest. A list of thirty items does not make you more productive; it simply makes you feel guilty.",
+          "None of these ideas is complicated. The hard part is practising them every day. But people who do so often discover something surprising: they finish earlier, feel calmer and still have an evening left to enjoy."
+        ],
+        "glossary": [
+          { "term": "notification", "meaning": "a message on a phone or computer that tells you that something has happened", "mn": "мэдэгдэл (утас, компьютерийн)" },
+          { "term": "remedy", "meaning": "a way of solving a problem", "mn": "арга хэмжээ, шийдэл" },
+          { "term": "repetitive", "meaning": "involving the same action again and again", "mn": "давтагддаг, нэг хэвийн" },
+          { "term": "guilty", "meaning": "feeling bad because you think you have done something wrong or have not done something you should", "mn": "буруутай мэт санагдах" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main message of the article?",
+            "options": [
+              "People should work only twenty-five minutes a day",
+              "Multitasking is the best way to get work done",
+              "Working long hours does not make you productive, but some simple habits can",
+              "Managers should give employees longer deadlines"
+            ],
+            "answer": 2,
+            "explanation": "The article explains several things that waste time and gives simple solutions."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "According to the article, the brain switches quickly between tasks when we multitask.", "answer": "true", "explanation": "Paragraph 2: 'it switches quickly from one to another, and each switch costs time and attention'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Parkinson's Law says that work is finished more quickly when you have more time.", "answer": "false", "explanation": "Paragraph 3: 'work expands to fill the time available', so more time makes the work take longer." },
+          { "type": "tfng", "tag": "detail", "prompt": "The writer uses the Pomodoro technique every day.", "answer": "not_given", "explanation": "The writer only describes the technique; he or she never says that they use it." },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "How many minutes does the Pomodoro technique ask you to work without interruption? (a number)",
+            "answers": ["25", "twenty-five", "twenty five", "25 minutes", "twenty-five minutes", "twenty five minutes"],
+            "explanation": "Paragraph 3: 'work for twenty-five minutes with no interruptions'."
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 4, 'cut corners' means to…",
+            "options": [
+              "stop working for a short break",
+              "drive a shorter way to work",
+              "make a task simpler by asking for help",
+              "do something less carefully in order to save time"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "match",
+            "tag": "summary",
+            "prompt": "Match each paragraph with the best heading.",
+            "pairs": [
+              ["Paragraph 2", "Doing too many things at once"],
+              ["Paragraph 3", "Putting unpleasant tasks off"],
+              ["Paragraph 4", "Wasting time on work that could be done differently"],
+              ["Paragraph 5", "Keeping your daily list short"]
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the advice in the article?",
+            "options": [
+              "Positive: it is simple but it needs daily practice",
+              "Doubtful: he or she thinks that it is too complicated",
+              "Critical: he or she thinks that it will not help anyone",
+              "Neutral: he or she does not give any opinion"
+            ],
+            "answer": 0,
+            "explanation": "'None of these ideas is complicated. The hard part is practising them every day.'"
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the box.",
+            "text": "Being busy is not the same as being productive. People who {1} often make more mistakes, and each {2} makes it harder to concentrate. Smart workers {3} repetitive tasks and {4} some tasks to colleagues. These habits improve the quality of their {5}.",
+            "bank": ["multitask", "interruption", "automate", "delegate", "output", "workflow"],
+            "answers": ["multitask", "interruption", "automate", "delegate", "output"]
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A person who procrastinates…", "options": ["finishes every task early", "delays tasks that they should do", "does several tasks at once", "gives work to other people"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I turn off my notifications because every ___ breaks my concentration.", "answers": ["interruption"], "options": ["to-do list", "workflow", "output", "interruption"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match the words to make collocations.",
+          "pairs": [
+            ["gain", "momentum"],
+            ["cut", "corners"],
+            ["clear", "a bottleneck"],
+            ["stay", "on top of your work"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Instead of copying the figures by hand, we ___ the process with a simple script. (The word begins with a.)", "answers": ["automated"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A good manager knows when to delegate. This means that a good manager knows when to…", "options": ["leave the office early", "refuse to do any work", "ask for a pay rise", "give a task to someone else"], "answer": 3 },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which word means 'the amount of goods that a factory makes'?", "options": ["output", "workflow", "focus", "interruption"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-03-l2",
+      "title": "I forgot to… I regret…",
+      "focus": "grammar",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Use remember, forget, stop, try, regret, go on and mean with -ing or to + infinitive and explain the difference",
+        "Use 9 words and phrases for stress and wellbeing: resilience, anxiety, take a toll, wind down",
+        "Tell a story about a mistake or a lesson, using the right verb pattern"
+      ],
+      "warmup": {
+        "intro": "Quick check: do these two sentences mean the same? 'I stopped to talk to her.' and 'I stopped talking to her.' Think about what changes before you read on.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence means 'I paused my walk so that I could take a photo'?",
+            "options": ["I stopped taking a photo.", "I stopped to take a photo.", "I stopped to taking a photo.", "I stopped take a photo."],
+            "answer": 1,
+            "skill": "grammar",
+            "explanation": "stop + to + infinitive = pause in order to do something else."
+          },
+          { "type": "mcq", "prompt": "If you 'wind down' after work, you…", "options": ["start a second job", "finish work early to travel", "relax and calm down", "feel angry"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "resilience",
+          "pos": "noun",
+          "ipa": "/rɪˈzɪliəns/",
+          "definition": "the ability to recover quickly after something difficult or unpleasant",
+          "mn": "тэсвэр хатуужил, хүндрэлээс хурдан сэргэх чадвар",
+          "examples": ["Children develop resilience by solving small problems on their own.", "The team showed great resilience after losing their biggest client."],
+          "collocations": ["build resilience", "show resilience", "emotional resilience", "resilience to stress"],
+          "synonyms": ["toughness"],
+          "antonyms": ["vulnerability"],
+          "mistake": "'Resilience' is uncountable. The adjective is 'resilient' /rɪˈzɪliənt/. Don't confuse it with 'resistance' (opposing something).",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "anxiety",
+          "pos": "noun",
+          "ipa": "/æŋˈzaɪəti/",
+          "definition": "a feeling of worry or fear about something that may happen",
+          "mn": "түгшүүр, сэтгэлийн түгшүүр",
+          "examples": ["Many students feel anxiety before exams.", "Her anxiety about the presentation kept her awake all night."],
+          "collocations": ["feel anxiety", "anxiety about something", "social anxiety", "reduce anxiety"],
+          "synonyms": ["worry", "unease"],
+          "antonyms": ["calm"],
+          "mistake": "We say 'anxiety ABOUT / over something', not 'anxiety for'. The x sounds like /gz/ with the nasal: /æŋˈzaɪəti/. The adjective is 'anxious'.",
+          "note": "Stronger than 'worry'. It can also be a medical word: an 'anxiety disorder'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "take a toll",
+          "pos": "phrase",
+          "ipa": "/ˌteɪk ə ˈtəʊl/",
+          "definition": "to have a bad effect on someone or something, especially over a long time",
+          "mn": "муугаар нөлөөлөх, аажмаар хүч тэнхээг нь шавхах",
+          "examples": ["Long hours are starting to take a toll on his health.", "Constant stress took a heavy toll on the whole team."],
+          "collocations": ["take a toll on something", "take a heavy toll", "take its toll", "the toll of stress"],
+          "synonyms": ["have a bad effect on"],
+          "antonyms": [],
+          "mistake": "The preposition is 'on': 'take a toll ON your health', not 'to'. Also common: 'The stress is taking its toll.' (without 'on').",
+          "note": "A slightly formal idiom, common in news articles and reports.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "stressed out",
+          "pos": "adjective",
+          "ipa": "/ˌstrest ˈaʊt/",
+          "definition": "extremely worried and tense because of pressure",
+          "mn": "стресст автсан, маш ихээр түгшиж ядарсан",
+          "examples": ["I'm so stressed out about the deadline that I can't sleep.", "She looked stressed out after a week of back-to-back meetings."],
+          "collocations": ["feel stressed out", "get stressed out", "totally stressed out", "stressed out about something"],
+          "synonyms": ["overwhelmed"],
+          "antonyms": ["relaxed"],
+          "mistake": "Don't mix up 'stressed' (how a person feels) and 'stressful' (what causes stress): 'I'm stressed' and 'the job is stressful', not 'I'm stress' or 'the job is stressed'.",
+          "note": "Informal and very common in speech. In formal writing use 'under a lot of stress' or 'overwhelmed'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "wind down",
+          "pos": "phrasal verb",
+          "ipa": "/ˌwaɪnd ˈdaʊn/",
+          "definition": "to relax and become calm after a period of activity or stress",
+          "mn": "тайвширч амрах, ачааллаас салж тайвширах",
+          "examples": ["I like to wind down with a book after work.", "It takes me an hour to wind down after a busy day."],
+          "collocations": ["wind down after work", "time to wind down", "a wind-down routine", "help someone wind down"],
+          "synonyms": ["relax", "unwind"],
+          "antonyms": ["wind up"],
+          "mistake": "Here 'wind' rhymes with 'find' /waɪnd/, not with 'win' /wɪnd/. With the meaning 'relax', it has no object: 'I wind down', not 'I wind down myself'.",
+          "note": "'Wind down' also means 'to reduce an activity gradually until it stops' (to wind down a business).",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "boundary",
+          "pos": "noun",
+          "ipa": "/ˈbaʊndri/",
+          "definition": "a limit that you set for yourself or for others about what is acceptable; a line that marks the edge of something",
+          "mn": "хил хязгаар (ажил ба хувийн амьдралын зааг гэх мэт)",
+          "examples": ["It's important to set clear boundaries between work and home.", "My boss respects my boundaries and never calls me at weekends."],
+          "collocations": ["set boundaries", "clear boundaries", "cross a boundary", "boundaries between work and home"],
+          "synonyms": ["limit"],
+          "antonyms": [],
+          "mistake": "Spelling: boundary (plural boundaries), not 'bondary'. In British English it is pronounced with two syllables: /ˈbaʊndri/. We say 'boundaries BETWEEN work and home'.",
+          "note": "'Set boundaries' is very common in advice about stress and work-life balance.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "workaholic",
+          "pos": "noun",
+          "ipa": "/ˌwɜːkəˈhɒlɪk/",
+          "definition": "a person who works too much and finds it hard to stop",
+          "mn": "ажилд донтсон хүн, ажлаасаа салж чаддаггүй хүн",
+          "examples": ["My brother is a workaholic: he even answers emails on holiday.", "I'm not a workaholic, but I do enjoy my job."],
+          "collocations": ["a self-confessed workaholic", "a typical workaholic", "workaholic habits", "become a workaholic"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Write it as one word, not 'work-holic'. It is not a compliment: 'a hard worker' is positive, but a 'workaholic' works too much, in an unhealthy way.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "drained",
+          "pos": "adjective",
+          "ipa": "/dreɪnd/",
+          "definition": "extremely tired, with no energy left, physically or emotionally",
+          "mn": "ядарч туйлдсан, хүч тэнхээгүй болсон",
+          "examples": ["After the long meeting, I felt completely drained.", "She looked drained after a week of night shifts."],
+          "collocations": ["feel drained", "emotionally drained", "physically drained", "completely drained"],
+          "synonyms": ["exhausted", "worn out"],
+          "antonyms": ["energetic"],
+          "mistake": "Use the -ed form for how you feel: 'I feel drained', not 'I feel drain'. 'Drained' means that your energy has gone; it is stronger than 'tired' and has nothing to do with boredom.",
+          "note": "The verb is 'drain': 'Long meetings drain my energy.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "mindfulness",
+          "pos": "noun",
+          "ipa": "/ˈmaɪndflnəs/",
+          "definition": "a way of calming your mind by paying attention to the present moment, your thoughts and your feelings",
+          "mn": "ухамсартай байдал, одоо цагт анхаарлаа төвлөрүүлэх бясалгал",
+          "examples": ["Ten minutes of mindfulness every morning helps me to stay calm.", "The company offers a mindfulness course to reduce stress."],
+          "collocations": ["practise mindfulness", "a mindfulness exercise", "mindfulness meditation", "a mindfulness app"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable and written as one word: not 'a mindfulness' or 'mind fullness'. The adjective is 'mindful'.",
+          "level": "B2",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "verbs-change-meaning-ing-to",
+      "speaking": {
+        "id": "s-lesson-learned",
+        "type": "story",
+        "prompt": "Tell the story of a time when you forgot to do something important, or when you did something that you regret. What happened? What did you try to do about it? What did you learn, and what do you do differently now?",
+        "promptMn": "Чухал нэг зүйлээ мартсан, эсвэл харамсах үйлдэл хийсэн тохиолдлоо ярина уу. Юу болсон бэ? Тэр үед юу хийхээр оролдсон бэ? Юу сурсан бэ, одоо юуг өөрөөр хийдэг болсон бэ?",
+        "points": [
+          "What you forgot to do (or what you regret doing) and when it happened",
+          "What you remember about that day (remember doing)",
+          "What you tried to do, or tried doing, to solve the problem",
+          "What the result was and how you felt (stressed out, drained, anxiety)",
+          "What you stopped doing, or went on to do, afterwards"
+        ],
+        "phrases": [
+          "I'll never forget…ing…",
+          "I forgot to…, so…",
+          "I tried to…, but… / Then I tried…ing…",
+          "I regret not…ing…",
+          "Since then, I've stopped…ing…",
+          "I went on to…"
+        ],
+        "targetWords": ["stressed out", "take a toll", "drained", "anxiety", "wind down"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Last year I was so stressed out at work that I forgot to renew my passport. I'd meant to do it in January, but I kept putting it off. In June I booked a holiday in Italy, and only three weeks before the flight I remembered to check the date. It had expired two months earlier! I tried to get an emergency appointment, but there was nothing available, so I tried phoning the passport office every morning. It didn't help, and in the end I had to cancel the trip. I regret not checking earlier, but the stress had taken its toll, and I was too drained to think clearly. Since then I've stopped leaving important things until the last minute. Every Friday I stop to look at my to-do list, and I go on to plan the next week. I'll never forget seeing the cancelled tickets in my inbox."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "Sorry, I forgot ___ your book. I'll bring it tomorrow.", "options": ["bring", "bringing", "to bringing", "to bring"], "answer": 3, "explanation": "A task that you didn't do → forget + to + infinitive." },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "She finished the introduction, and then she went on ___ about the budget.",
+          "options": ["to talk", "talking", "talk", "to talking"],
+          "answer": 0,
+          "explanation": "The next part of the presentation (a new topic) → go on + to + infinitive."
+        },
+        { "type": "gap", "skill": "grammar", "prompt": "He was exhausted, so he stopped ___ (work) and went home.", "answers": ["working"], "explanation": "He ended the activity → stop + -ing." },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "I regret to leave my old job; it was a big mistake.",
+          "answers": ["I regret leaving my old job; it was a big mistake.", "I regret leaving my old job. It was a big mistake."],
+          "explanation": "A past action that you feel sorry about → regret + -ing."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which sentence is correct?", "options": ["I'm stress about the exam.", "I'm stressed out about the exam.", "The exam is stressed.", "I felt very stressful."], "answer": 1 },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "'Long hours are taking a toll on her health' means that her health is…",
+          "options": [
+            "not affected by them",
+            "getting better because of them",
+            "slowly getting worse because of them",
+            "more important than her job"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2-03-l3",
+      "title": "The worst time manager in the office",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural podcast conversation about managing time and understand the details",
+        "Use 9 words and phrases for time management: allocate, juggle, squeeze in, get around to",
+        "Use correct word stress in the 'productive' word family",
+        "Give a short talk with your best time-management tips"
+      ],
+      "warmup": {
+        "intro": "Think about your week. Which jobs always get done on time, and which jobs stay on your list for months? What do you think is the difference?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "In this lesson you will hear a podcast with Tom, who says that he used to be 'the worst time manager in the office'. What do you think changed his habits?",
+            "options": ["A new boss", "A new computer", "A holiday abroad", "A strong reason to change and a simple new routine"],
+            "answer": 3,
+            "skill": "listening",
+            "tag": "prediction",
+            "explanation": "The podcast is about how he improved his time management; the reason and the routine are the focus."
+          },
+          { "type": "mcq", "prompt": "If you 'allocate' an hour to a task, you…", "options": ["decide to use an hour for it", "waste an hour on it", "finish it in an hour", "forget about it for an hour"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "time management",
+          "pos": "noun phrase",
+          "ipa": "/ˈtaɪm ˌmænɪdʒmənt/",
+          "definition": "the way in which you plan and control how you spend your time",
+          "mn": "цагийн менежмент, цаг төлөвлөлт",
+          "examples": ["Good time management helped her to balance work and study.", "He took an online course in time management."],
+          "collocations": ["improve your time management", "time-management skills", "poor time management", "effective time management"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable (no 'a time management'). Use a hyphen only before a noun: 'time-management skills', but 'good time management'.",
+          "level": "B2",
+          "difficulty": 2
+        },
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "ipa": "/ˈæləkeɪt/",
+          "definition": "to decide to use a certain amount of time, money or other resources for a particular purpose",
+          "mn": "(цаг, мөнгө, нөөцийг) хуваарилах, зориулахаар төлөвлөх",
+          "examples": ["I allocate the first hour of the day to my most difficult task.", "The college allocated more money to online courses."],
+          "collocations": ["allocate time to something", "allocate resources", "allocate funds", "allocate tasks"],
+          "synonyms": ["assign", "set aside"],
+          "antonyms": [],
+          "mistake": "We 'allocate something TO a purpose or person': 'allocate time to emails', not 'allocate time for emails'. Don't confuse it with 'locate' (to find).",
+          "note": "More formal than 'set aside' or 'give'. The noun is 'allocation'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "juggle",
+          "pos": "verb",
+          "ipa": "/ˈdʒʌɡl/",
+          "definition": "to try to deal with several different jobs or responsibilities at the same time",
+          "mn": "(олон ажил, үүргийг) зэрэг зохицуулах гэж оролдох, хослуулах",
+          "examples": ["She juggles a full-time job with evening classes.", "It's hard to juggle work and family life."],
+          "collocations": ["juggle work and family", "juggle commitments", "juggle several projects", "juggle priorities"],
+          "synonyms": ["balance"],
+          "antonyms": [],
+          "mistake": "Spelling: juggle has two g's. The original meaning is to keep several balls in the air at once, so it suggests that managing everything is difficult.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "squeeze in",
+          "pos": "phrasal verb",
+          "ipa": "/ˌskwiːz ˈɪn/",
+          "definition": "to find a little time to do something, even though you are very busy",
+          "mn": "завгүй байхад ч жаахан цаг олж багтаах, шахаж оруулах",
+          "examples": ["I can squeeze you in at four o'clock on Thursday.", "It's hard to squeeze in exercise when you work long hours."],
+          "collocations": ["squeeze in a meeting", "squeeze something in", "squeeze someone in", "squeeze in a quick lunch"],
+          "synonyms": ["fit in"],
+          "antonyms": [],
+          "mistake": "It is separable: 'I'll squeeze it in', not 'I'll squeeze in it'. The ending is /iːz/: squeeze.",
+          "note": "Informal. It suggests that your day is already very full.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "get around to",
+          "pos": "phrasal verb",
+          "ipa": "/ˌɡet əˈraʊnd tə/",
+          "definition": "to find the time to do something that you have been intending to do for a long time",
+          "mn": "(удаан хойшлуулсан зүйлээ) эцэст нь хийх цаг гаргах, ээлж хүрэх",
+          "examples": ["I finally got around to replying to her email.", "I've been meaning to clean the garage for months, but I never get around to it."],
+          "collocations": ["get around to doing something", "never get around to it", "finally get around to", "haven't got around to it yet"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In this phrasal verb 'to' is a preposition, so the next verb takes -ing: 'get around to writing', not 'get around to write'.",
+          "note": "Informal. It is often used with 'never' or 'finally'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "behind schedule",
+          "pos": "phrase",
+          "ipa": "/bɪˌhaɪnd ˈʃedjuːl/",
+          "definition": "later than planned",
+          "mn": "хуваарь, төлөвлөгөөнөөс хоцорсон",
+          "examples": ["The project is two weeks behind schedule.", "We're running behind schedule, so we'll skip the coffee break."],
+          "collocations": ["be behind schedule", "run behind schedule", "fall behind schedule", "ahead of schedule"],
+          "synonyms": ["late", "delayed"],
+          "antonyms": ["ahead of schedule", "on schedule"],
+          "mistake": "Say 'behind schedule' without an article, not 'behind the schedule'. The opposite is 'ahead of schedule' or 'on schedule'.",
+          "note": "British English says /ˈʃedjuːl/; American English says /ˈskedʒuːl/.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "block out",
+          "pos": "phrasal verb",
+          "ipa": "/ˌblɒk ˈaʊt/",
+          "definition": "to keep a period of time free in your diary for a particular activity",
+          "mn": "(хуанлидаа) тодорхой үйл ажиллагаанд цаг тусгайлан нөөцлөх",
+          "examples": ["I block out two hours every morning for my most difficult work.", "Try to block out time for exercise in your diary."],
+          "collocations": ["block out time", "block out a morning", "block out an hour for something", "block out time in your calendar"],
+          "synonyms": ["reserve"],
+          "antonyms": [],
+          "mistake": "In this meaning say 'block out time FOR something'. Don't confuse it with the other meaning, 'block out the noise' (to stop yourself from hearing or seeing something).",
+          "note": "Planning your day in blocks is often called 'time-blocking'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "tight",
+          "pos": "adjective",
+          "ipa": "/taɪt/",
+          "definition": "with very little time or money available",
+          "mn": "давчуу, хязгаарлагдмал (хуваарь, хугацаа, төсөв)",
+          "examples": ["We're working to a very tight deadline.", "My schedule is tight this week, so I can't meet on Tuesday."],
+          "collocations": ["a tight schedule", "a tight deadline", "a tight budget", "time is tight"],
+          "synonyms": ["limited"],
+          "antonyms": ["flexible", "loose"],
+          "mistake": "We say 'a tight deadline' or 'a tight schedule', not 'a narrow deadline' or 'a close schedule'.",
+          "note": "'Tight' has many other meanings (a tight sweater, a tight knot), so check the context.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "knock off",
+          "pos": "phrasal verb",
+          "ipa": "/ˌnɒk ˈɒf/",
+          "definition": "to stop work at the end of the day or the end of a shift",
+          "mn": "(өдрийн ажлаа) дуусгах, ажлаасаа гарах, тараах",
+          "examples": ["We usually knock off at five on Fridays.", "I'll knock off early today; I've got a dentist's appointment."],
+          "collocations": ["knock off early", "knock off at five", "knock off work", "time to knock off"],
+          "synonyms": ["finish work"],
+          "antonyms": ["clock in"],
+          "mistake": "'Knock off' has several other meanings (reduce a price, steal, copy), so use it for finishing work only in informal British English.",
+          "note": "Informal and mostly British. In formal language say 'finish work' or 'leave work'.",
+          "level": "B2",
+          "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-worst-time-manager",
+        "title": "The worst time manager in the office",
+        "kind": "podcast",
+        "context": "On the podcast The Working Week, presenter Maya talks to Tom Reyes, who says that he used to be terrible at managing his time.",
+        "speakers": [
+          { "name": "Maya", "voice": "female", "accent": "en-GB" },
+          { "name": "Tom", "voice": "male", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Maya", "text": "Hello and welcome to The Working Week. Today I'm joined by Tom Reyes, who says that his time management used to be a disaster. Tom, is that fair?" },
+          { "speaker": "Tom", "text": "Completely fair, Maya. I was always behind schedule. I'd say yes to everything, and then I'd be juggling six projects and finishing them all at the last minute." },
+          { "speaker": "Maya", "text": "So what was the turning point?" },
+          {
+            "speaker": "Tom",
+            "text": "I missed my daughter's school play because of a deadline. I remember sitting in the office at eight in the evening, thinking, 'This is ridiculous. I'll never get this time back.' I really regret not leaving earlier, but it made me change."
+          },
+          { "speaker": "Maya", "text": "And what did you do first?" },
+          { "speaker": "Tom", "text": "I started by finding out where my time actually went. I tried tracking everything for a week, and it was shocking. I was spending nearly two hours a day on emails." },
+          { "speaker": "Maya", "text": "Two hours! And what did you do about it?" },
+          { "speaker": "Tom", "text": "I stopped checking my inbox every few minutes. Now I allocate two short slots a day to email, one in the late morning and one after lunch. The rest of the time it's closed." },
+          { "speaker": "Maya", "text": "And the real work?" },
+          {
+            "speaker": "Tom",
+            "text": "I block out the first two hours of every morning, so nobody can book a meeting then. That's when I do the hardest tasks, while my head is clear. My schedule's still tight, of course, but I can usually squeeze in an extra meeting if I have to."
+          },
+          { "speaker": "Maya", "text": "What about the jobs you never get around to? Everybody has those." },
+          { "speaker": "Tom", "text": "Oh, definitely. Mine was the filing system. I'd been meaning to sort it out for two years. Now I put a job like that in my diary like any other meeting. 'Friday, three o'clock, filing.' And it finally got done." },
+          { "speaker": "Maya", "text": "And what about the end of the day?" },
+          { "speaker": "Tom", "text": "I knock off at half past five, and I really mean it. I put my laptop in a drawer. And honestly, my output hasn't dropped. If anything, it's gone up." },
+          { "speaker": "Maya", "text": "Wonderful. Tom, thank you so much for talking to us." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What is the podcast mainly about?", "options": ["Why Tom changed his job", "How Tom improved the way he manages his time", "The history of the filing system", "How to run a successful podcast"], "answer": 1 },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "How does Tom feel about his old way of working?",
+            "options": [
+              "He thinks that his old way of working was fine.",
+              "He is proud of how much he used to achieve.",
+              "He admits that it was a problem and he is glad he changed.",
+              "He regrets changing his routine."
+            ],
+            "answer": 2
+          }
+        ],
+        "detail": [
+          { "type": "mcq", "tag": "detail", "prompt": "What made Tom decide to change?", "options": ["He read a book about productivity.", "He lost his job.", "A colleague criticised him.", "He missed his daughter's school play because of a deadline."], "answer": 3 },
+          { "type": "gap", "tag": "detail", "prompt": "Tom found that he was spending nearly ___ hours a day on emails.", "answers": ["two", "2"], "explanation": "'I was spending nearly two hours a day on emails.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "How does Tom deal with email now?", "options": ["He checks it at two short times a day.", "He never reads it.", "He checks it every few minutes.", "He asks an assistant to read it."], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "Nobody can book a meeting with Tom in the first two hours of the morning.", "answer": "true", "explanation": "'I block out the first two hours of every morning, so nobody can book a meeting then.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Tom's manager has praised his new routine.", "answer": "not_given", "explanation": "Tom never mentions what his manager thinks." },
+          { "type": "tfng", "tag": "detail", "prompt": "Tom still finishes work at half past six.", "answer": "false", "explanation": "He knocks off at half past five." }
+        ],
+        "expressions": [
+          { "phrase": "I'll never get this time back.", "meaning": "I can't recover the time that I have lost or wasted", "mn": "Энэ цагийг би хэзээ ч буцааж авч чадахгүй." },
+          { "phrase": "I really mean it.", "meaning": "I am serious about what I'm saying or doing", "mn": "Би үнэхээр ноцтой хэлж байна." },
+          { "phrase": "If anything, …", "meaning": "used to say that something is more true than the opposite, in a small way", "mn": "Бүр ч илүү гэвэл…, харин ч …" },
+          { "phrase": "It was shocking.", "meaning": "It was very surprising and unpleasant", "mn": "Гайхаж, цочирдмоор байлаа." }
+        ]
+      },
+      "pronunciation": "stress-productive-family",
+      "speaking": {
+        "id": "s-time-tips",
+        "type": "presentation",
+        "prompt": "Give a short talk called 'My three best tips for managing time', for a group of new students or new employees. Introduce the topic, give three tips with a short reason or example for each, and finish with a clear conclusion.",
+        "promptMn": "'Цагаа зөв төлөвлөх миний гурван шилдэг зөвлөгөө' сэдвээр шинэ оюутнууд эсвэл шинэ ажилчдад зориулсан богино илтгэл тавина уу. Сэдвээ танилцуулж, гурван зөвлөгөө бүрийг товч шалтгаан эсвэл жишээтэй тайлбарлаад, тодорхой дүгнэлтээр төгсгөнө үү.",
+        "points": [
+          "Introduce the topic and say why time management matters",
+          "Tip 1, with a reason or example",
+          "Tip 2, with a reason or example",
+          "Tip 3, with a reason or example (try doing…, remember to…, stop doing…)",
+          "Conclude and thank the audience"
+        ],
+        "phrases": [
+          "Today I'd like to talk about…",
+          "My first tip is to…",
+          "Another thing that really helps is…",
+          "Finally, remember to…",
+          "I used to…, but I stopped…ing…",
+          "To sum up, …"
+        ],
+        "targetWords": ["time management", "allocate", "block out", "juggle", "behind schedule"],
+        "prepSeconds": 90,
+        "speakSeconds": 120,
+        "sample": "Good morning, everyone. Today I'd like to talk about time management, because when you start a new job, it's easy to feel behind schedule from the first week. My first tip is to allocate your time before the day begins. Every evening I spend five minutes deciding what the three most important tasks for tomorrow are. Second, block out time for your hardest work. I keep the first two hours of the morning free, and I try not to look at my phone during that time. Finally, remember to stop and take a break. I used to work for five hours without moving, and I felt drained by the afternoon. Now I try taking a ten-minute walk after lunch, and it makes a real difference. So, to sum up: plan the day, protect your best hours and don't forget to rest. Thank you for listening."
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The building project is now six weeks ___ schedule.", "answers": ["behind"], "options": ["under", "after", "behind", "below"] },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "'I've never got around to learning Italian' means that…",
+          "options": [
+            "I learned Italian very quickly",
+            "I have never been to Italy",
+            "I have never found the time to do something I intended to do",
+            "I refuse to learn Italian"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Where is the main stress in the word 'productivity'?",
+          "options": ["PRO-duc-tiv-i-ty", "pro-DUC-tiv-i-ty", "pro-duc-tiv-I-ty", "pro-duc-TIV-i-ty"],
+          "answer": 3,
+          "explanation": "Words ending in -ity are stressed on the syllable before the ending: produc-TIV-ity."
+        },
+        { "type": "gap", "skill": "grammar", "prompt": "I never get around to ___ (clean) the garage.", "answers": ["cleaning"], "explanation": "In 'get around to', 'to' is a preposition, so the verb takes -ing." },
+        { "type": "mcq", "skill": "grammar", "prompt": "Please remember ___ the report before you knock off.", "options": ["to send", "sending", "to sending", "send"], "answer": 0, "explanation": "A task that you must do → remember + to + infinitive." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "I finally got around to write the email.", "answers": ["I finally got around to writing the email."], "explanation": "get around to + -ing." }
+      ]
+    },
+    {
+      "id": "b2-03-l4",
+      "title": "A report on staff wellbeing",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for flexible working, balance and job satisfaction in formal writing",
+        "Use -ing, to + infinitive or an object + to correctly after verbs such as suggest, recommend, allow and encourage",
+        "Use five natural expressions about being busy and stopping work",
+        "Write a short report that describes a problem and recommends changes"
+      ],
+      "warmup": {
+        "intro": "Imagine that your manager asks you to write a short report about why staff are tired and stressed. What parts would a report like that have? What kind of language would you use: chatty or formal?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is most suitable for a report to a manager?",
+            "options": [
+              "You really should let us leave early, guys!",
+              "I suggest introducing flexitime for all staff.",
+              "Why don't we just go home at four?",
+              "Flexitime would be amazing, honestly."
+            ],
+            "answer": 1,
+            "skill": "writing",
+            "tag": "register",
+            "explanation": "A report uses a neutral or formal tone. 'I suggest introducing…' is a standard way to make a recommendation."
+          },
+          { "type": "mcq", "prompt": "If you have 'autonomy' at work, you…", "options": ["have a lot of free time", "work only from home", "are allowed to make your own decisions about how you work", "earn a high salary"], "answer": 2, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "flexitime",
+          "pos": "noun",
+          "ipa": "/ˈfleksitaɪm/",
+          "definition": "a system in which employees can choose when they start and finish work, as long as they work a fixed number of hours",
+          "mn": "уян хатан цагийн хуваарь (ажилтан эхлэх, дуусах цагаа сонгодог)",
+          "examples": ["Our company offers flexitime, so I start at seven and leave at three.", "Flexitime helps parents to take their children to school."],
+          "collocations": ["work flexitime", "a flexitime system", "be on flexitime", "introduce flexitime"],
+          "synonyms": ["flexible hours"],
+          "antonyms": ["fixed hours"],
+          "mistake": "It is one word and uncountable: 'flexitime', not 'a flexitime' or 'flexi time'. American English says 'flextime'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "hybrid working",
+          "pos": "noun phrase",
+          "ipa": "/ˈhaɪbrɪd ˌwɜːkɪŋ/",
+          "definition": "a way of working in which employees spend some days in the office and some days at home",
+          "mn": "холимог ажиллагаа (зарим өдөр оффист, зарим өдөр гэрээсээ ажиллах)",
+          "examples": ["Under our hybrid working policy, we come to the office on Tuesdays and Thursdays.", "Many employees prefer hybrid working to a five-day week in the office."],
+          "collocations": ["a hybrid working policy", "move to hybrid working", "a hybrid working model", "offer hybrid working"],
+          "synonyms": ["blended working"],
+          "antonyms": ["office-based work", "fully remote work"],
+          "mistake": "Don't confuse it with 'remote working' (all the time away from the office). Hybrid = a mixture of both. The first syllable is /haɪ/: HY-brid.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "job satisfaction",
+          "pos": "noun phrase",
+          "ipa": "/ˌdʒɒb sætɪsˈfækʃn/",
+          "definition": "the feeling of being happy and content with your work",
+          "mn": "ажлаасаа сэтгэл хангалуун байх байдал",
+          "examples": ["Money isn't everything; job satisfaction matters too.", "Surveys suggest that job satisfaction rises when workers have more control over their time."],
+          "collocations": ["high job satisfaction", "improve job satisfaction", "a lack of job satisfaction", "get job satisfaction from"],
+          "synonyms": [],
+          "antonyms": ["job dissatisfaction"],
+          "mistake": "It is uncountable and a noun: 'job satisfaction', not 'job satisfy'. We 'get satisfaction FROM our work'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "autonomy",
+          "pos": "noun",
+          "ipa": "/ɔːˈtɒnəmi/",
+          "definition": "the freedom to make your own decisions about what you do and how you do it",
+          "mn": "бие даасан байдал, өөрөө шийдвэр гаргах эрх чөлөө",
+          "examples": ["Employees with more autonomy are often more motivated.", "The new manager gave us autonomy over our own schedules."],
+          "collocations": ["have autonomy", "give someone autonomy", "autonomy over something", "a degree of autonomy"],
+          "synonyms": ["independence", "freedom"],
+          "antonyms": ["control"],
+          "mistake": "We say 'autonomy OVER our work' (or 'in our work'). The stress is on the second syllable: auTONomy. The adjective is 'autonomous'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "sabbatical",
+          "pos": "noun",
+          "ipa": "/səˈbætɪkl/",
+          "definition": "a long period of leave from work, often paid, that people take to study, travel or rest",
+          "mn": "урт хугацааны чөлөө (суралцах, аялах, амрахад зориулсан; ихэвчлэн цалинтай)",
+          "examples": ["She took a six-month sabbatical to write a book.", "Some universities offer their teachers a sabbatical every seven years."],
+          "collocations": ["take a sabbatical", "be on sabbatical", "a year's sabbatical", "go on sabbatical"],
+          "synonyms": ["extended leave"],
+          "antonyms": [],
+          "mistake": "We 'take a sabbatical' (not 'make' one) and we are 'ON sabbatical', not 'in sabbatical'.",
+          "note": "Originally used for university teachers; now many companies offer sabbaticals too.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "downtime",
+          "pos": "noun",
+          "ipa": "/ˈdaʊntaɪm/",
+          "definition": "time when you are not working and can relax",
+          "mn": "амрах цаг, ажлаас чөлөөтэй цаг",
+          "examples": ["Everyone needs some downtime to recover from a busy week.", "I protect my downtime by never checking email on Sundays."],
+          "collocations": ["need downtime", "enjoy some downtime", "a bit of downtime", "protect your downtime"],
+          "synonyms": ["rest", "free time"],
+          "antonyms": [],
+          "mistake": "It is uncountable: not 'a downtime' or 'downtimes' when you mean relaxation.",
+          "note": "In technology, 'downtime' means the time when a machine or system is not working: 'The website had two hours of downtime.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "fulfilling",
+          "pos": "adjective",
+          "ipa": "/fʊlˈfɪlɪŋ/",
+          "definition": "making you feel happy and satisfied because you are using your abilities and doing something useful",
+          "mn": "сэтгэл ханамж өгөх, утга учиртай (ажил, амьдрал)",
+          "examples": ["Teaching is a very fulfilling career.", "She found her new job more fulfilling than her old one."],
+          "collocations": ["a fulfilling job", "a fulfilling life", "deeply fulfilling", "find something fulfilling"],
+          "synonyms": ["rewarding", "satisfying"],
+          "antonyms": ["unfulfilling"],
+          "mistake": "Spelling: British English writes 'fulfil' with one l at the end and 'fulfilling' with two l's. A person who feels satisfied is 'fulfilled': 'I feel fulfilled', not 'I feel fulfilling'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "entitlement",
+          "pos": "noun",
+          "ipa": "/ɪnˈtaɪtlmənt/",
+          "definition": "the official right to have or to do something, for example a number of days of holiday",
+          "mn": "хуулиар олгогдсон эрх (амралтын хоногийн эрх гэх мэт)",
+          "examples": ["Our holiday entitlement is twenty-five days a year.", "Employees have an entitlement to a rest break after six hours."],
+          "collocations": ["holiday entitlement", "a legal entitlement", "entitlement to something", "pay entitlement"],
+          "synonyms": ["right"],
+          "antonyms": [],
+          "mistake": "The preposition is 'to': 'an entitlement TO holiday pay'. The verb is 'be entitled to': 'You are entitled to a break.'",
+          "note": "More official than 'right'. You will often see 'holiday entitlement' in contracts.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "presenteeism",
+          "pos": "noun",
+          "ipa": "/ˌprezənˈtiːɪzəm/",
+          "definition": "the habit of staying at work for long hours, or of coming to work when you are ill, in order to look committed, even though it does not help your work",
+          "mn": "хэрэггүй удаан суух, эсвэл өвчтэй байхдаа ч ажилдаа ирж үүргээ харуулах зуршил",
+          "examples": ["Presenteeism is common in offices where managers stay late every night.", "Coming to work with a fever is a form of presenteeism that can spread illness to colleagues."],
+          "collocations": ["a culture of presenteeism", "tackle presenteeism", "presenteeism at work", "presenteeism and burnout"],
+          "synonyms": [],
+          "antonyms": ["absenteeism"],
+          "mistake": "Don't confuse it with 'attendance' (simply being present) or 'absenteeism' (being absent too often). The main stress is on -TEE-.",
+          "note": "A fairly new word in business and HR writing. It is always critical.",
+          "level": "B2",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "I'm snowed under.",
+          "meaning": "I have so much work that I can hardly deal with it",
+          "mn": "Ажил дарчихсан, толгой өргөх зав алга.",
+          "register": "informal",
+          "whenToUse": "To explain why you can't take on more work or haven't replied yet. Natural in conversation and friendly emails; too informal for a formal report.",
+          "example": "Sorry I haven't replied; I've been snowed under with the end-of-year reports."
+        },
+        {
+          "phrase": "burn the candle at both ends",
+          "meaning": "to do too much, working very hard and going to bed late, until you are exhausted",
+          "mn": "өдөр шөнөгүй ажиллаж хүч тэнхээгээ шавхах",
+          "register": "neutral",
+          "whenToUse": "As a warning or a description of someone who is working and socialising too much. It is a fixed idiom; don't change the words.",
+          "example": "You can't work all day and study all night; you'll burn the candle at both ends."
+        },
+        {
+          "phrase": "call it a day",
+          "meaning": "to stop working for the day, or to stop doing an activity",
+          "mn": "Өнөөдрийн ажлаа дуусгая.",
+          "register": "informal",
+          "whenToUse": "When you or a group decide to finish work or an activity. Common in British English, in speech and friendly messages.",
+          "example": "We've been at this for ten hours. Let's call it a day."
+        },
+        {
+          "phrase": "have a lot on my plate",
+          "meaning": "to have many tasks or problems to deal with",
+          "mn": "Миний хийх ажил их байна, толгой дүүрэн зүйлтэй.",
+          "register": "informal",
+          "whenToUse": "To say politely that you are very busy or worried about many things. Often a gentle way to say 'no' to a new request.",
+          "example": "I'd love to help, but I've got a lot on my plate this week."
+        },
+        {
+          "phrase": "touch base",
+          "meaning": "to contact someone briefly, to share news or check progress",
+          "mn": "товч холбогдож, мэдээ солилцох, байдлыг шалгах",
+          "register": "professional",
+          "whenToUse": "In workplace emails and meetings, in a friendly business style. Avoid it in a very formal letter.",
+          "example": "Let's touch base on Friday to see how the project is going."
+        }
+      ],
+      "grammar": "verb-patterns-ing-to",
+      "writing": {
+        "id": "w-wellbeing-report",
+        "type": "report",
+        "prompt": "You work in the Human Resources department of a company. Managers are worried because staff look tired and stressed, and productivity is falling. Write a short report for the Head of HR. Describe the problem, give reasons for it and make three recommendations about working hours, flexibility or breaks.",
+        "promptMn": "Та компанийн Хүний нөөцийн хэлтэст ажилладаг. Ажилтнууд ядарч, стресст орсон, бүтээмж буурч байгаа тул менежерүүд санаа зовж байна. Хүний нөөцийн даргад зориулсан богино тайлан бичээрэй. Асуудлыг тодорхойлж, шалтгааныг нь тайлбарлаад, ажлын цаг, уян хатан байдал эсвэл завсарлагатай холбоотой гурван зөвлөмж өгнө үү.",
+        "register": "formal",
+        "minWords": 180,
+        "maxWords": 240,
+        "points": [
+          "Write a title and clear headings (Introduction, Findings, Recommendations, Conclusion)",
+          "State the purpose of the report",
+          "Describe the problem and its causes (stressed out, drained, tight deadlines)",
+          "Make three recommendations (suggest / recommend + -ing; allow / encourage + someone + to)",
+          "Finish with a short conclusion"
+        ],
+        "phrases": [
+          "The purpose of this report is to…",
+          "Many employees feel…",
+          "As a result, …",
+          "I suggest introducing…",
+          "I recommend allowing staff to…",
+          "It would also be worth considering…",
+          "Managers should encourage employees to…",
+          "I would therefore ask the management to…"
+        ],
+        "targetWords": ["flexitime", "hybrid working", "job satisfaction", "autonomy", "downtime", "presenteeism"],
+        "sample": "Report on Staff Workload and Wellbeing\n\nIntroduction\nThe purpose of this report is to describe the problems that staff have reported with workload and tiredness, and to recommend ways of improving work-life balance.\n\nFindings\nMany employees feel stressed out and drained at the end of the week. Most staff said that they cannot avoid working late, because deadlines are tight and meetings fill the day. Some also admitted checking emails at weekends. As a result, job satisfaction has fallen, and several people are thinking of leaving the company.\n\nRecommendations\nFirst, I suggest introducing flexitime, so that employees can choose when to start and finish work. Second, I recommend allowing staff to work from home two days a week under a hybrid working policy. Third, managers should encourage employees to take their full lunch break and to switch off their phones in the evening. It would also be worth considering banning internal emails after seven p.m.\n\nConclusion\nThese changes would cost very little, and they would give staff more autonomy. I would therefore ask the management to consider trialling them for three months."
+      },
+      "quiz": [
+        { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["I suggest", "to introduce", "flexitime", "next month."], "wrongIndex": 1, "correction": "introducing", "explanation": "suggest + -ing (never to + infinitive)." },
+        { "type": "mcq", "skill": "grammar", "prompt": "The company's new policy allows ___ from home on Fridays.", "options": ["to us work", "us working", "we to work", "us to work"], "answer": 3, "explanation": "allow + object + to + infinitive." },
+        { "type": "gap", "skill": "grammar", "prompt": "We're looking forward to ___ (hear) your decision.", "answers": ["hearing"], "explanation": "In 'look forward to', 'to' is a preposition, so the verb takes -ing." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which word describes a system where you can choose your own start and finish times?", "options": ["flexitime", "sabbatical", "downtime", "entitlement"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Everyone needs a little ___ to recover after a very busy week.", "answers": ["downtime"], "options": ["entitlement", "autonomy", "downtime", "presenteeism"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If you say 'I'm snowed under', you mean that…", "options": ["you are on holiday", "the weather is stopping you from working", "you have too much work to deal with", "you have finished all your work"], "answer": 2 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-four-day-week",
+      "title": "Friday Is the New Saturday",
+      "genre": "article",
+      "source": "Adapted feature about a fictional company",
+      "text": [
+        "When the managers of Larkspur Software, a company of about forty people in the north of England, announced that the firm would try a four-day week, most employees were delighted. Some were also worried. 'I remember thinking that there was no way we could finish everything in four days,' says project manager Aisha Khan. The company decided to run a six-month trial, with no cut in pay.",
+        "The first step was to find out where time was being lost. For two weeks, staff kept a diary of their working day, and the results were uncomfortable. A large part of the week was spent in meetings that could easily have been emails. 'We stopped holding meetings without an agenda,' says Khan, 'and we tried keeping all the other meetings to thirty minutes.' The teams also agreed to switch off email notifications for the first two hours of the morning, so that people could concentrate on difficult tasks without interruption.",
+        "The results surprised even the sceptics. Output stayed at the same level, and in some teams it rose. Staff reported lower stress and fewer sick days. Developer Ben Torres says that he used to feel drained by Thursday. 'Now I have a long weekend to recover, and I come back on Monday with fresh ideas. I regret not asking for this years ago.'",
+        "Not everything was easy. The customer support team had to organise cover so that someone was always available, and a few employees discovered that they were simply working the same number of hours in fewer days, which left them just as tired. 'Stop trying to squeeze five days into four,' warns chief executive Marta Lind. 'That misses the point. Try doing less, not the same things faster.'",
+        "After six months, the company decided to continue. Lind admits that the model will not suit every business, and that some jobs, such as caring for patients in a hospital, cannot be reduced in this way. But she believes that the main lesson applies everywhere. 'For years we went on working in the old way simply because that was how it had always been done. Now we ask a different question: does this task need to be done at all?'"
+      ],
+      "glossary": [
+        { "term": "trial", "meaning": "a test of something new, for a short period, to see if it works", "mn": "туршилт" },
+        { "term": "agenda", "meaning": "a list of the things to be discussed at a meeting", "mn": "хурлын хэлэлцэх асуудлын жагсаалт" },
+        { "term": "sceptic", "meaning": "a person who doubts that something is true or will work", "mn": "эргэлзэгч, шүүмжлэлтэй хүн" },
+        { "term": "cover", "meaning": "arrangements so that someone does the work of a person who is absent", "mn": "орлох ажилтан, нөхөн хариуцах зохион байгуулалт" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "Why employees should work at weekends",
+            "A software company that is closing because of financial problems",
+            "How to write better emails at work",
+            "A company's trial of a four-day week and what it learned from it"
+          ],
+          "answer": 3
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Employees' pay was reduced during the trial.", "answer": "false", "explanation": "Paragraph 1: the trial was 'with no cut in pay'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The company's output stayed at the same level or rose during the trial.", "answer": "true", "explanation": "Paragraph 3: 'Output stayed at the same level, and in some teams it rose.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Other companies in the area have copied Larkspur's four-day week.", "answer": "not_given", "explanation": "The article does not mention any other company." },
+        { "type": "short", "tag": "detail", "prompt": "How long did the trial last? (two words)", "answers": ["six months", "6 months"], "explanation": "Paragraph 1: 'a six-month trial'." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'sceptics' are people who…", "options": ["doubted that the idea would work", "paid for the trial", "invented the four-day week", "worked in the customer support team"], "answer": 0 },
+        {
+          "type": "match",
+          "tag": "detail",
+          "prompt": "Match each person with what the article says about them.",
+          "pairs": [
+            ["Aisha Khan", "was worried at the beginning of the trial"],
+            ["Ben Torres", "used to feel drained by Thursday"],
+            ["Marta Lind", "warns against squeezing five days into four"],
+            ["The customer support team", "had to organise cover"]
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Marta Lind mean by 'That misses the point'?",
+          "options": [
+            "The four-day week is a bad idea.",
+            "The aim is to reduce unnecessary work, not just to work faster.",
+            "Staff should work at weekends.",
+            "Meetings are always a waste of time."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Lind feel about the four-day week at the end of the article?",
+          "options": [
+            "Disappointed with the results",
+            "Certain that every business should copy it",
+            "Positive, but realistic about its limits",
+            "Uninterested in the results"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-project-meeting",
+      "title": "A project that is running late",
+      "kind": "meeting",
+      "context": "Karen, a team manager, meets two of her colleagues, Ali and Priya, because an important project is behind schedule.",
+      "speakers": [
+        { "name": "Karen", "voice": "female", "accent": "en-GB" },
+        { "name": "Ali", "voice": "male", "accent": "en-US" },
+        { "name": "Priya", "voice": "female", "accent": "en-IN" }
+      ],
+      "lines": [
+        { "speaker": "Karen", "text": "Thanks for coming, both of you. I wanted to touch base about the Henderson project, because I'm worried we're behind schedule." },
+        { "speaker": "Ali", "text": "Yeah, I'm sorry, Karen. I've got a lot on my plate at the moment. I've been juggling the Henderson work with the training for the new interns." },
+        { "speaker": "Priya", "text": "Same here. I forgot to send you the draft on Friday, and I'm really sorry. I was snowed under with client calls." },
+        { "speaker": "Karen", "text": "Please don't apologise. I'd rather understand the problem. Priya, how many calls are you taking a day?" },
+        { "speaker": "Priya", "text": "Sometimes ten or twelve. And each one means writing a follow-up email, so there's hardly any time left for the actual project." },
+        { "speaker": "Karen", "text": "OK, that's clearly not sustainable. So here's what I'm thinking. Ali, I'd like you to stop doing the intern training for two weeks. I'll ask Mark to take it over." },
+        { "speaker": "Ali", "text": "That would help a lot, thanks. I did try to hand some of it to other people, but nobody had the time." },
+        { "speaker": "Karen", "text": "And Priya, let's keep two hours free every afternoon when you don't take any calls. I'll make sure the whole team knows." },
+        { "speaker": "Priya", "text": "That would be great. Could I also try using the standard email templates? I've never got around to setting them up, but they'd save me about an hour a day." },
+        { "speaker": "Karen", "text": "Please do. Now, the deadline. The client expects the final version by the twentieth, but I think we can ask for an extension until the twenty-seventh. I'll call them this afternoon." },
+        { "speaker": "Ali", "text": "Do you think they'll agree?" },
+        { "speaker": "Karen", "text": "I can't promise anything, but they've been flexible before. Let's meet again on Thursday and see where we are. Does ten o'clock suit you both?" },
+        { "speaker": "Priya", "text": "Ten is fine for me." },
+        { "speaker": "Ali", "text": "Fine for me too. Thanks, Karen. This helps." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the meeting mainly about?", "options": ["Hiring more interns", "Choosing a new client", "Planning a holiday for the team", "Finding ways to get a late project back on track"], "answer": 3 },
+        { "type": "mcq", "tag": "tone", "prompt": "How would you describe Karen's manner?", "options": ["Understanding and practical", "Angry and impatient", "Careless and uninterested", "Nervous and confused"], "answer": 0 }
+      ],
+      "detail": [
+        { "type": "tfng", "tag": "detail", "prompt": "Priya forgot to send Karen the draft on Friday.", "answer": "true", "explanation": "Priya: 'I forgot to send you the draft on Friday'." },
+        { "type": "mcq", "tag": "detail", "prompt": "What will Ali stop doing for two weeks?", "options": ["Working on the Henderson project", "Training the interns", "Taking client calls", "Writing emails"], "answer": 1 },
+        { "type": "gap", "tag": "detail", "prompt": "Priya will have two hours without calls every ___.", "answers": ["afternoon"], "explanation": "'Let's keep two hours free every afternoon when you don't take any calls.'" },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Priya say about the email templates?", "options": ["They are too difficult to use.", "They have already solved her problem.", "They would save her about an hour a day.", "She doesn't want to use them."], "answer": 2 },
+        { "type": "gap", "tag": "detail", "prompt": "Karen will ask the client for an extension until the ___ (give the date, for example 'the fifth').", "answers": ["twenty-seventh", "27th", "twenty seventh", "the twenty-seventh", "the 27th", "27"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Karen is certain that the client will agree to the extension.", "answer": "false", "explanation": "'I can't promise anything, but they've been flexible before.'" }
+      ],
+      "expressions": [
+        { "phrase": "touch base", "meaning": "to contact someone briefly to share news or check progress", "mn": "товч холбогдож, байдлыг шалгах" },
+        { "phrase": "I've got a lot on my plate.", "meaning": "I have many tasks to deal with", "mn": "Миний хийх ажил их байна." },
+        { "phrase": "That's clearly not sustainable.", "meaning": "That situation cannot continue for long", "mn": "Ингэж удаан үргэлжилж чадахгүй нь ойлгомжтой." },
+        { "phrase": "I can't promise anything.", "meaning": "I can't be sure that it will happen", "mn": "Юу ч амлаж чадахгүй." }
+      ]
+    },
+    "writing": {
+      "id": "t-flexible-email",
+      "type": "email_formal",
+      "prompt": "You would like to try a new working pattern, for example flexitime or working from home two days a week. Write a formal email to your line manager. Explain why you would like to change, suggest how it could work, say how you will make sure that your work is done, and ask for a meeting to discuss it. Write 150–200 words.",
+      "promptMn": "Та ажиллах шинэ хуваарь, жишээ нь уян хатан цаг эсвэл долоо хоногт хоёр өдөр гэрээсээ ажиллахыг туршиж үзэхийг хүсэж байна. Шууд удирдлагадаа албан имэйл бичээрэй. Яагаад өөрчлөлт хүсч байгаагаа тайлбарлаж, хэрхэн хэрэгжиж болохыг санал болгоод, ажлаа яаж гүйцэтгэхээ хэлж, хэлэлцэх уулзалт хүсээрэй. 150–200 үг бичнэ үү.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 200,
+      "points": [
+        "Say why you are writing",
+        "Explain why you would like the change (stress, commuting, productivity)",
+        "Suggest a specific arrangement (suggest / would like to / propose + -ing)",
+        "Explain how you will make sure the work is done (promise / manage / be willing to + infinitive)",
+        "Ask for a meeting and close politely (look forward to + -ing)"
+      ],
+      "phrases": [
+        "I am writing to ask whether…",
+        "I would like to propose…",
+        "I would be willing to…",
+        "I suggest trying this for three months.",
+        "I would be grateful for the opportunity to discuss this.",
+        "I look forward to hearing from you.",
+        "Kind regards,"
+      ],
+      "targetWords": ["flexitime", "hybrid working", "autonomy", "productivity", "boundaries", "commute"],
+      "sample": "Subject: Request to try a hybrid working pattern\n\nDear Mr Clarke,\n\nI am writing to ask whether I could try a hybrid working pattern, with two days a week at home.\n\nMy commute currently takes almost two hours a day, and I often arrive at the office already tired. I believe that working from home on Tuesdays and Thursdays would improve my productivity, because I could use the time I save to concentrate on complex tasks without interruptions. I would also have more energy for my evening classes.\n\nI propose trying this arrangement for three months. During that time, I would be willing to attend all team meetings online, and I promise to answer messages quickly. I would also send you a short summary of my progress every Friday, so that you can see that my work is on track. If the trial is not successful, I will be happy to return to the office full time.\n\nI would be grateful for the opportunity to discuss this with you at a convenient time. I look forward to hearing from you.\n\nKind regards,\nSara Bold"
+    },
+    "speaking": {
+      "id": "t-email-ban",
+      "type": "debate",
+      "prompt": "Some countries have discussed laws that would stop employers from sending work emails to their staff outside working hours. Should such a law exist? Give your opinion, explain your reasons, and respond to one argument from the other side.",
+      "promptMn": "Зарим улс ажлын цагаас гадуур ажилтнууддаа ажлын имэйл илгээхийг ажил олгогчдод хориглох хуулийн талаар хэлэлцсэн. Ийм хууль байх ёстой юу? Саналаа хэлж, шалтгаанаа тайлбарлаад, эсрэг талын нэг аргументад хариулна уу.",
+      "points": [
+        "State your position clearly",
+        "Give two reasons (stress, boundaries, productivity, trust)",
+        "Mention an argument from the other side and respond to it",
+        "Give an example",
+        "Conclude"
+      ],
+      "phrases": [
+        "I strongly believe that…",
+        "The main reason is that…",
+        "Some people argue that…, but…",
+        "I'd suggest allowing/introducing…",
+        "That's why I think…",
+        "On balance, …"
+      ],
+      "targetWords": ["boundaries", "downtime", "presenteeism", "take a toll", "autonomy"],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "I strongly believe that such a law would be a good idea. The main reason is that without clear boundaries, work takes over our free time. When managers send messages at ten at night, employees feel that they have to reply, and this constant pressure takes a toll on their health. People need real downtime to recover. Some people argue that a law like this would reduce flexibility, because some staff prefer to work in the evening and to start later in the morning. I understand that, but I think a law could allow exceptions in an emergency or when the employee chooses to work. I once worked for a company where we were expected to answer emails on Sundays, and I remember feeling drained all the time. On balance, I think a law would protect staff and, in the long run, it would improve productivity, too."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "I clearly remember ___ my keys on the kitchen table this morning, so they must be in the flat.", "options": ["to putting", "to put", "put", "putting"], "answer": 3, "explanation": "A memory of a past action → remember + -ing." },
+      { "type": "mcq", "skill": "grammar", "prompt": "Oh no, I forgot ___ my phone, so I can't call you from the train.", "options": ["to charge", "charging", "to charging", "charge"], "answer": 0, "explanation": "A task that I didn't do → forget + to + infinitive." },
+      { "type": "gap", "skill": "grammar", "prompt": "The doctor told him to stop ___ (eat) so much sugar.", "answers": ["eating"], "explanation": "Ending a habit → stop + -ing." },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "I regret to quit my job last year; it was a mistake.",
+        "answers": ["I regret quitting my job last year; it was a mistake.", "I regret quitting my job last year. It was a mistake."],
+        "explanation": "A past action that you feel sorry about → regret + -ing."
+      },
+      { "type": "gap", "skill": "grammar", "prompt": "Taking the new position will mean ___ (work) at weekends.", "answers": ["working"], "explanation": "mean = involve → mean + -ing." },
+      { "type": "mcq", "skill": "grammar", "prompt": "My manager encouraged me ___ a course in time management.", "options": ["taking", "to take", "take", "to taking"], "answer": 1, "explanation": "encourage + object + to + infinitive." },
+      { "type": "error", "skill": "grammar", "prompt": "Tap the part with the mistake.", "segments": ["The company", "decided introducing", "a four-day week", "last year."], "wrongIndex": 1, "correction": "decided to introduce", "explanation": "decide + to + infinitive." },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "Someone who often stays late at work just to look committed, even when it doesn't help, is showing…", "options": ["flexitime", "autonomy", "presenteeism", "downtime"], "answer": 2 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Her job is stressful, but it is also very ___: she feels that her work really matters.", "answers": ["fulfilling"], "options": ["fulfilling", "drained", "tight", "hybrid"] },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "tag": "collocation",
+        "prompt": "Match the two halves of each collocation.",
+        "pairs": [
+          ["set", "clear boundaries"],
+          ["build", "resilience"],
+          ["take", "a sabbatical"],
+          ["allocate", "time to a task"]
+        ]
+      },
+      { "type": "gap", "skill": "vocabulary", "prompt": "I'll try to squeeze ___ a quick meeting before lunch.", "answers": ["in"] },
+      { "type": "mcq", "skill": "pronunciation", "prompt": "Which word has the main stress on the second syllable?", "options": ["procrastinate", "workflow", "delegate", "output"], "answer": 0, "explanation": "pro-CRAS-ti-nate. The others are stressed on the first syllable." }
+    ]
+  }
+}

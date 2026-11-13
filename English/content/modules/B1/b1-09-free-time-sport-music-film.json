@@ -4,56 +4,1351 @@
   "order": 9,
   "title": "Free Time: Sport, Music & Film",
   "topic": "Free Time",
-  "description": "Talk about hobbies, entertainment and feelings.",
+  "description": "Talk about hobbies, entertainment and feelings: describe how you feel and what causes the feeling (bored / boring), make your opinions stronger with so and such, talk about activities in general (Swimming is fun), and write a short review of a film or series.",
+  "descriptionMn": "Хобби, зугаа цэнгэл, мэдрэмжийнхээ тухай ярих: өөрийн мэдрэмж болон түүнийг төрүүлж буй зүйлийг ялгах (bored — boring), so ба such-аар санал бодлоо хүчтэй илэрхийлэх, үйл ажиллагааны тухай ерөнхийд нь ярих (Swimming is fun), кино, цуврал сурталчилсан богино тойм бичих.",
   "objectives": [
-    {
-      "text": "Use key vocabulary about free time",
-      "skills": [
-        "vocabulary"
-      ]
-    },
-    {
-      "text": "Understand a short text on the topic",
-      "skills": [
-        "reading"
-      ]
-    }
+    { "text": "Use -ed and -ing adjectives correctly to say how you feel and what causes the feeling (I'm bored. The film is boring.)", "skills": ["grammar", "speaking"] },
+    { "text": "Use so and such to make feelings and opinions stronger (so boring / such a boring film)", "skills": ["grammar", "writing"] },
+    { "text": "Use gerunds as subjects to talk about activities in general (Swimming is good for you.)", "skills": ["grammar", "writing"] },
+    { "text": "Use natural words and collocations for sport, music, films and series (score a goal, a catchy song, the plot)", "skills": ["vocabulary"] },
+    { "text": "Understand a blog about joining a football team and a conversation about choosing a series, and pronounce -ed endings clearly", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Describe music you love and write a short review of a film or series", "skills": ["speaking", "writing"] }
   ],
   "targets": {
-    "grammar": [],
-    "vocabulary": []
+    "grammar": ["-ed and -ing adjectives", "so and such", "Gerunds as subjects"],
+    "vocabulary": ["sport", "music", "films and series", "hobbies and reviews"],
+    "reading": "A blog about a beginner who joins a community football team",
+    "listening": "Two flatmates decide what to watch on Saturday night",
+    "speaking": "Describe a concert or music you love; act out choosing a film with a friend",
+    "writing": "A short review of a film or series",
+    "pronunciation": "-ed endings: /t/, /d/ and /ɪd/ (relaxed, bored, excited)"
   },
-  "status": "draft",
-  "grammar": [],
-  "pronunciation": [],
-  "lessons": [
+  "grammar": [
     {
-      "id": "b1-09-l1",
-      "title": "First lesson",
-      "focus": "vocabulary",
-      "difficulty": 3,
-      "minutes": 20,
-      "objectives": [
-        "Learn new words about the topic",
-        "Use them in sentences"
+      "id": "ed-ing-so-such",
+      "title": "Feelings and opinions: -ed / -ing adjectives, so and such",
+      "level": "B1",
+      "summary": "Use an -ed adjective for how a person feels (I'm bored) and an -ing adjective for the thing or person that causes the feeling (The film is boring). Use so before an adjective or adverb and such before a noun to make an opinion stronger: so boring, such a boring film.",
+      "summaryMn": "-ed төгсгөлтэй тэмдэг нэрээр хүн ямар мэдрэмж төрж байгааг (I'm bored — Надад уйтгартай байна), -ing төгсгөлтэй тэмдэг нэрээр тэр мэдрэмжийг төрүүлж буй зүйл, хүнийг (The film is boring — Кино уйтгартай) илэрхийлнэ. so-г тэмдэг нэр, дайвар үгийн өмнө, such-ийг нэр үгийн өмнө хэрэглэж санал бодлоо хүчтэй болгоно: so boring, such a boring film.",
+      "structure": [
+        "-ed adjective = how someone feels: I'm bored. · She was surprised. · We felt tired.",
+        "-ing adjective = what causes the feeling: The match was boring. · It's an exciting series. · What a tiring day!",
+        "Common pairs: bored / boring · excited / exciting · interested / interesting · tired / tiring · surprised / surprising · disappointed / disappointing · relaxed / relaxing · frightened / frightening · confused / confusing",
+        "Prepositions after -ed adjectives: interested in · excited about · bored with / of · worried about · surprised at / by",
+        "so + adjective / adverb: The film was so slow! · He plays so well.",
+        "such + (a / an) + (adjective) + noun: It was such a slow film! · They're such good players.",
+        "Result with that: so + adjective + that … / such + noun + that … · The film was so long that I fell asleep. · It was such a long film that I fell asleep."
       ],
-      "warmup": {
-        "intro": "Warm up before the lesson.",
-        "questions": [
+      "usage": [
+        { "use": "Your own feeling → -ed adjective", "example": "I was really excited before the concert.", "useMn": "Өөрийн мэдрэмж → -ed тэмдэг нэр" },
+        { "use": "The thing or person that causes the feeling → -ing adjective", "example": "The concert was really exciting.", "useMn": "Мэдрэмжийг төрүүлсэн зүйл, хүн → -ing тэмдэг нэр" },
+        { "use": "so + adjective or adverb (no noun after it)", "example": "The tickets were so expensive!", "useMn": "so + тэмдэг нэр / дайвар үг (араас нь нэр үг орохгүй)" },
+        { "use": "such + noun (with or without an adjective)", "example": "It was such an expensive ticket!", "useMn": "such + нэр үг (тэмдэг нэртэй эсвэл тэмдэг нэргүй)" },
+        { "use": "Say what the result was with that", "example": "The match was so exciting that nobody wanted to leave.", "useMn": "that-ээр үр дүнг хэлнэ" }
+      ],
+      "examples": [
+        { "en": "I'm bored. This film is boring.", "note": "-ed = my feeling (bored); -ing = the film causes it (boring)." },
+        { "en": "We were surprised by the ending. It was a surprising ending.", "note": "The same verb, two adjectives: surprised (person) / surprising (thing)." },
+        { "en": "The singer was so good that everyone stood up.", "note": "so + adjective + that = result." },
+        { "en": "It was such a good concert that we stayed until midnight.", "note": "such + a + adjective + noun." },
+        { "en": "They are such nice people. The food was so delicious!", "note": "such + adjective + plural noun (no 'a'); so + adjective with no noun." }
+      ],
+      "contrast": {
+        "with": "-ed vs -ing · so vs such",
+        "pairs": [
           {
-            "type": "mcq",
-            "prompt": "Replace this warm-up question.",
-            "options": [
-              "Option A",
-              "Option B"
-            ],
-            "answer": 0
+            "a": "I'm boring.",
+            "b": "I'm bored.",
+            "why": "'I'm boring' means other people think I am dull. 'I'm bored' means I feel bored. The feeling is -ed.",
+            "whyMn": "'I'm boring' — би бусдад уйтгартай хүн. 'I'm bored' — надад уйтгартай байна. Өөрийн мэдрэмж нь -ed байна."
+          },
+          {
+            "a": "The match was so exciting!",
+            "b": "It was such an exciting match!",
+            "why": "Both mean the same. After so there is an adjective only. After such there is a noun (match), so we need a / an in the singular.",
+            "whyMn": "Хоёулаа ижил утгатай. so-ийн дараа зөвхөн тэмдэг нэр, such-ийн дараа нэр үг (match) орно, ганц тоонд a / an хэрэгтэй."
+          },
+          { "a": "They are such good players.", "b": "They play so well.", "why": "Such + adjective + noun (players). So + adverb (well) because there is no noun.", "whyMn": "Such + тэмдэг нэр + нэр үг (players). Нэр үг байхгүй үед so + дайвар үг (well)." }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I'm very boring today. I don't know what to do.",
+          "right": "I'm very bored today. I don't know what to do.",
+          "why": "To say how you feel, use -ed. 'I'm boring' means you are a dull person.",
+          "whyMn": "Өөрийн мэдрэмжийг хэлэхдээ -ed хэрэглэнэ. 'I'm boring' гэвэл чи уйтгартай хүн гэсэн утгатай болно."
+        },
+        { "wrong": "The match was very bored.", "right": "The match was very boring.", "why": "The match causes the feeling, so use -ing.", "whyMn": "Тоглолт нь уйтгар төрүүлж байгаа тул -ing хэрэглэнэ." },
+        { "wrong": "It was so good film.", "right": "It was such a good film.", "why": "Before a noun use such (a), not so.", "whyMn": "Нэр үгийн өмнө so биш such (a) хэрэглэнэ." },
+        { "wrong": "The food was such delicious.", "right": "The food was so delicious.", "why": "There is no noun after delicious, so use so.", "whyMn": "delicious-ийн дараа нэр үг байхгүй тул so хэрэглэнэ." },
+        {
+          "wrong": "I'm interested to football.",
+          "right": "I'm interested in football.",
+          "why": "Learn the preposition with the adjective: interested in, excited about, bored with.",
+          "whyMn": "Угтвар үгийг тэмдэг нэртэй нь хамт цээжил: interested in, excited about, bored with."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "I'm ___ in jazz. I've just bought my first record.", "options": ["interesting", "interested", "interest"], "answer": 1, "explanation": "It is my feeling → -ed: interested (in)." },
+        { "type": "mcq", "prompt": "The final was so ___ that half of the crowd went home early.", "options": ["boring", "bored", "bore"], "answer": 0, "explanation": "The final causes the feeling → boring." },
+        { "type": "mcq", "prompt": "It was ___ good concert that we stayed until the end.", "options": ["so", "such", "such a"], "answer": 2, "explanation": "Before a singular noun with an adjective: such a good concert." },
+        { "type": "gap", "prompt": "The tickets were ___ expensive that we couldn't buy them.", "answers": ["so"], "options": ["such", "too much", "so"], "explanation": "There is no noun after expensive → so." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": ["The news was very surprising.", "I felt very surprising when I heard the news.", "The news was very surprised."],
+          "answer": 0,
+          "explanation": "The news causes the feeling → surprising. A person feels surprised."
+        },
+        { "type": "mcq", "prompt": "My little brother hates horror films. He says they're really ___.", "options": ["frightened", "fright", "frightening"], "answer": 2, "explanation": "The films cause the fear → frightening." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "I was so ___ (excite) before the match that I couldn't sleep.", "answers": ["excited"], "explanation": "My feeling → excited." },
+        { "type": "gap", "prompt": "That was ___ an amazing goal!", "answers": ["such"], "explanation": "such + a/an + adjective + noun." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The film was so bored that I almost fell asleep.",
+          "answers": ["The film was so boring that I almost fell asleep.", "The film was so boring that I nearly fell asleep."],
+          "explanation": "The film causes the feeling → boring."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "The concert was very loud. I couldn't hear my friend.",
+          "keyword": "so",
+          "answers": ["The concert was so loud that I couldn't hear my friend.", "The concert was so loud I couldn't hear my friend."],
+          "explanation": "so + adjective + that + result."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given. Begin with 'It was'.",
+          "sentence": "The match was so exciting that everybody stood up.",
+          "keyword": "such",
+          "answers": ["It was such an exciting match that everybody stood up.", "It was such an exciting match that everyone stood up."],
+          "explanation": "such + an + adjective + noun."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "gerund-subject",
+      "title": "Gerunds as subjects: Swimming is good for you",
+      "level": "B1",
+      "summary": "A gerund (verb + -ing) can be the subject of a sentence, like a noun. Use it to talk about an activity in general. The verb after it is always singular: Swimming is fun.",
+      "summaryMn": "Үйл үгийн -ing хэлбэр (gerund) нэр үг шиг өгүүлбэрийн эзэн болж чадна. Үйл ажиллагааны тухай ерөнхийд нь ярихад хэрэглэнэ. Араас нь орох үйл үг үргэлж ганц тоотой байна: Swimming is fun.",
+      "structure": [
+        "Gerund + singular verb + comment: Swimming is good exercise. · Running helps me relax.",
+        "Gerund + object: Playing the guitar takes a lot of practice. · Watching films in English improves your listening.",
+        "Negative: Not + -ing: Not getting enough sleep is bad for you.",
+        "Same idea with it: It's fun to play football. = Playing football is fun.",
+        "Always singular: Watching horror films makes me nervous. (not make)"
+      ],
+      "usage": [
+        { "use": "Talk about an activity in general", "example": "Cycling is a cheap way to keep fit.", "useMn": "Үйл ажиллагааны тухай ерөнхийд нь ярих" },
+        { "use": "Give an opinion", "example": "Learning to play the piano isn't easy.", "useMn": "Санал бодлоо хэлэх" },
+        { "use": "Give advice or say what is important", "example": "Warming up before a match is important.", "useMn": "Зөвлөгөө өгөх, юу чухал болохыг хэлэх" },
+        { "use": "Say what is good or bad for you", "example": "Not doing any exercise is bad for your health.", "useMn": "Юу эрүүл мэндэд сайн, муу болохыг хэлэх" },
+        { "use": "Say how an activity makes you feel", "example": "Listening to live music makes me happy.", "useMn": "Үйл ажиллагаа танд ямар мэдрэмж төрүүлдгийг хэлэх" }
+      ],
+      "examples": [
+        { "en": "Swimming is my favourite way to relax.", "note": "Gerund subject + is." },
+        { "en": "Learning the lyrics of a song takes time.", "note": "Gerund + object (the lyrics) + singular verb takes." },
+        { "en": "Not warming up can cause injuries.", "note": "Negative: not + -ing." },
+        { "en": "Playing games with friends is more fun than playing alone.", "note": "Two gerunds in one sentence; the verb is still singular (is)." }
+      ],
+      "contrast": {
+        "with": "Gerund subject vs it + to-infinitive · subject vs object",
+        "pairs": [
+          {
+            "a": "Playing chess is relaxing.",
+            "b": "It's relaxing to play chess.",
+            "why": "Both mean the same. The first sounds like a general statement; the second is very common in everyday speech.",
+            "whyMn": "Хоёулаа ижил утгатай. Эхнийх нь ерөнхий дүгнэлт шиг сонсогдоно, хоёр дахь нь өдөр тутмын ярианд их тохиолддог."
+          },
+          {
+            "a": "Playing games is fun.",
+            "b": "I enjoy playing games.",
+            "why": "In the first sentence the gerund is the subject. In the second it is the object of the verb enjoy.",
+            "whyMn": "Эхний өгүүлбэрт gerund нь эзэн. Хоёр дахь өгүүлбэрт enjoy үйл үгийн додоо болж байна."
           }
         ]
       },
-      "vocabulary": [],
-      "phrases": [],
-      "quiz": []
+      "mistakes": [
+        { "wrong": "Swim is good for you.", "right": "Swimming is good for you.", "why": "A verb cannot be the subject. Use the -ing form.", "whyMn": "Үйл үг эзэн болж чадахгүй. -ing хэлбэрийг хэрэглэнэ." },
+        { "wrong": "Playing computer games are fun.", "right": "Playing computer games is fun.", "why": "The subject is the activity (playing), not 'games', so the verb is singular.", "whyMn": "Эзэн нь үйл ажиллагаа (playing) тул үйл үг ганц тоотой байна, games нь биш." },
+        { "wrong": "Watching horror films make me nervous.", "right": "Watching horror films makes me nervous.", "why": "Gerund subjects take the singular verb: makes.", "whyMn": "Gerund эзэнтэй үед ганц тооны үйл үг (makes) хэрэглэнэ." },
+        {
+          "wrong": "Don't doing any exercise is bad for your health.",
+          "right": "Not doing any exercise is bad for your health.",
+          "why": "To make a gerund negative, put not before it. Don't is for commands and do-questions.",
+          "whyMn": "Gerund-ыг үгүйсгэхдээ өмнө нь not тавина. Don't нь тушаал болон асуулт үүсгэхэд хэрэглэгддэг."
+        },
+        { "wrong": "My hobby is play football.", "right": "My hobby is playing football.", "why": "After My hobby is … use -ing (or: I like to play football).", "whyMn": "My hobby is … -ийн дараа -ing хэлбэр хэрэглэнэ." }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "___ is a great way to meet new people.", "options": ["Join a club", "Joining a club", "Joined a club"], "answer": 1, "explanation": "A gerund can be the subject: Joining a club is…" },
+        { "type": "mcq", "prompt": "Learning new songs ___ time.", "options": ["takes", "taking", "take"], "answer": 0, "explanation": "A gerund subject takes a singular verb: takes." },
+        { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["Don't doing exercise is bad for you.", "Not do exercise is bad for you.", "Not doing exercise is bad for you."], "answer": 2, "explanation": "Negative gerund: not + -ing." },
+        { "type": "gap", "prompt": "___ before a match is important.", "answers": ["Warming up"], "options": ["Warm up", "To warming up", "Warming up"], "explanation": "Gerund subject: Warming up." },
+        { "type": "mcq", "prompt": "Which sentence means the same as 'It's boring to wait for a bus'?", "options": ["Waiting for a bus is boring.", "Wait for a bus is boring.", "Waiting for a bus are boring."], "answer": 0, "explanation": "Gerund subject + singular verb." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "___ (swim) is good for your back.", "answers": ["Swimming"], "explanation": "Gerund as subject." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "Watching horror films make me nervous.", "answers": ["Watching horror films makes me nervous."], "explanation": "Gerund subject → singular verb: makes." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "It's relaxing to listen to music.",
+          "keyword": "Listening",
+          "answers": ["Listening to music is relaxing."],
+          "explanation": "It's + adjective + to-infinitive = gerund subject + is + adjective."
+        },
+        { "type": "words", "prompt": "Put the words in order.", "answer": "Playing the guitar takes a lot of practice.", "distractors": ["take"] }
+      ],
+      "prerequisites": []
     }
-  ]
+  ],
+  "pronunciation": [
+    {
+      "id": "ed-endings",
+      "title": "-ed endings: /t/, /d/ and /ɪd/",
+      "category": "sounds",
+      "explanation": "The -ed in adjectives like bored, relaxed and excited is said in three ways. After a voiceless sound (p, k, f, s, sh, ch) it is /t/: relaxed /rɪˈlækst/. After a voiced sound or a vowel it is /d/: bored /bɔːd/, surprised /səˈpraɪzd/. After t or d it is /ɪd/ and makes an extra syllable: excited /ɪkˈsaɪtɪd/. Most mistakes are saying an extra syllable where there isn't one (bor-ed) or dropping it where there is one (excite).",
+      "explanationMn": "bored, relaxed, excited зэрэг үгийн -ed гурван янзаар дуудагдана. Хоолойгүй гийгүүлэгчийн (p, k, f, s, sh, ch) дараа /t/: relaxed /rɪˈlækst/. Хоолойтой гийгүүлэгч, эгшгийн дараа /d/: bored /bɔːd/, surprised /səˈpraɪzd/. t эсвэл d-ийн дараа /ɪd/ болж нэг үе нэмэгдэнэ: excited /ɪkˈsaɪtɪd/. Хамгийн их алдаа нь байхгүй газар нэмэлт үе нэмэх (bor-ed) эсвэл байх ёстой газар орхих (excite) явдал.",
+      "items": [
+        { "display": "bored /bɔːd/ — ends in /d/ (1 syllable)", "say": "bored", "tip": "One syllable only. Don't say 'bor-ed'." },
+        { "display": "relaxed /rɪˈlækst/ — ends in /t/", "say": "relaxed", "tip": "The x is /ks/, so the next sound is a soft /t/: re-LAXT." },
+        { "display": "excited /ɪkˈsaɪtɪd/ — ends in /ɪd/ (3 syllables)", "say": "excited", "tip": "After a t sound, add the extra syllable: ex-CI-ted." },
+        { "display": "surprised /səˈpraɪzd/ — ends in /d/", "say": "surprised", "tip": "Two syllables: sur-PRISED. The -ed is a quick /d/." },
+        { "display": "disappointed /ˌdɪsəˈpɔɪntɪd/ — ends in /ɪd/ (4 syllables)", "say": "disappointed", "tip": "Stress the third syllable: dis-a-POIN-ted." },
+        { "display": "shocked /ʃɒkt/ — ends in /t/", "say": "shocked", "tip": "After k, the -ed is a short /t/." }
+      ],
+      "shadowing": [
+        { "text": "I was so bored that I stopped watching.", "stress": "I was so BORED that I STOPPED WATCHing.", "tip": "Bored is one syllable with /d/; stopped ends in /t/.", "difficult": ["bored", "stopped"] },
+        { "text": "We were excited, but the film was disappointing.", "stress": "We were exCIted, but the FILM was disapPOINTing.", "tip": "Excited has three syllables. Say the /ɪd/ clearly.", "difficult": ["excited", "disappointing"] },
+        { "text": "She looked surprised and a bit confused.", "stress": "She looked surPRISED and a bit conFUSED.", "tip": "Surprised and confused both end in a quick /d/.", "difficult": ["surprised", "confused"] }
+      ],
+      "spokenForms": [
+        { "written": "-ed after p, k, f, s, sh, ch (relaxed, shocked)", "spoken": "/t/", "note": "No extra syllable." },
+        { "written": "-ed after voiced sounds and vowels (bored, surprised, annoyed)", "spoken": "/d/", "note": "No extra syllable." },
+        { "written": "-ed after t or d (excited, interested, disappointed)", "spoken": "/ɪd/", "note": "An extra syllable is added." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1-09-l1",
+      "title": "My first season",
+      "focus": "vocabulary",
+      "difficulty": 3,
+      "minutes": 25,
+      "objectives": [
+        "Use 11 words and collocations for playing and watching sport",
+        "Understand the main idea and details of a blog about joining a football team",
+        "Talk about sport that you play or watch"
+      ],
+      "warmup": {
+        "intro": "Do you play a sport, or do you prefer to watch it? Think about the last match you played or saw.",
+        "questions": [
+          { "type": "mcq", "prompt": "Who makes sure that the players follow the rules in a football match?", "options": ["the referee", "the coach", "the supporter", "the opponent"], "answer": 0, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "The blog in this lesson is called 'My First Season'. What do you think it is about?",
+            "options": [
+              "A famous player's last year",
+              "A person's first year in a sports team",
+              "How to buy football tickets",
+              "The history of football"
+            ],
+            "answer": 1,
+            "explanation": "'First season' suggests the first year of playing in a team.",
+            "skill": "reading",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "match",
+          "pos": "noun",
+          "ipa": "/mætʃ/",
+          "definition": "a game between two teams or two players",
+          "mn": "тоглолт, тэмцээн (баг эсвэл тоглогч хоорондын)",
+          "examples": ["We've got an important match on Saturday.", "Did you watch the match last night?"],
+          "collocations": ["watch a match", "play a match", "a football / tennis match", "win / lose a match"],
+          "synonyms": ["game"],
+          "antonyms": [],
+          "mistake": "We 'play' or 'watch' a match, not 'do' or 'make' one.",
+          "note": "In British English a 'match' is one game of football, tennis, etc. 'Game' is also possible and is more common in American English.",
+          "level": "A2",
+          "difficulty": 1
+        },
+        {
+          "word": "referee",
+          "pos": "noun",
+          "ipa": "/ˌrefəˈriː/",
+          "definition": "the person who makes sure that the players follow the rules in a game",
+          "mn": "шүүгч",
+          "examples": ["The referee gave the player a yellow card.", "Everyone shouted at the referee after the goal."],
+          "collocations": ["the referee blew the whistle", "a fair referee", "the referee's decision"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the last syllable: ref-er-EE, not REF-er-ee.",
+          "note": "In tennis, cricket and some other sports the person is called an 'umpire'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "coach",
+          "pos": "noun",
+          "ipa": "/kəʊtʃ/",
+          "definition": "a person who trains a player or a team",
+          "mn": "дасгалжуулагч",
+          "examples": ["Our coach makes us run for twenty minutes before every training session.", "She's a swimming coach at the local club."],
+          "collocations": ["a football coach", "the head coach", "a swimming coach", "a personal coach"],
+          "synonyms": ["trainer"],
+          "antonyms": [],
+          "note": "In British English a 'coach' can also be a long-distance bus ('a coach to London'), so say 'my football coach' if it is not clear.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "tournament",
+          "pos": "noun",
+          "ipa": "/ˈtʊənəmənt/",
+          "definition": "a competition in which many players or teams play against each other until there is a winner",
+          "mn": "тэмцээн (олон баг, тоглогч оролцож ялагч тодордог цуврал тэмцээн)",
+          "examples": ["Our school team is playing in a chess tournament this weekend.", "She won her first tennis tournament at the age of fifteen."],
+          "collocations": ["enter a tournament", "win a tournament", "a football tournament", "a chess tournament"],
+          "synonyms": ["competition"],
+          "antonyms": [],
+          "mistake": "Say 'take part in a tournament', not 'participate to a tournament'.",
+          "note": "A 'tournament' has many matches. One game is just a 'match'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "opponent",
+          "pos": "noun",
+          "ipa": "/əˈpəʊnənt/",
+          "definition": "the person or team that you play against in a game",
+          "mn": "өрсөлдөгч, эсрэг тоглогч (баг)",
+          "examples": ["Our opponents were much taller than us.", "He shook hands with his opponent after the match."],
+          "collocations": ["a strong / tough opponent", "beat an opponent", "face an opponent", "a worthy opponent"],
+          "synonyms": ["rival"],
+          "antonyms": ["teammate"],
+          "mistake": "Don't use 'enemy' for sport. An enemy is someone you fight or hate; in a game it is an 'opponent'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "score",
+          "pos": "verb / noun",
+          "ipa": "/skɔː(r)/",
+          "definition": "to get a goal or a point in a game (verb); the number of goals or points each side has (noun)",
+          "mn": "гоол оруулах, оноо авах; (тоглолтын) оноо, харьцаа",
+          "examples": ["She scored two goals in the first half.", "What was the final score? — Three–two."],
+          "collocations": ["score a goal", "the final score", "score a point", "the score is two–one"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'score a goal', not 'make a goal' or 'do a goal'.",
+          "note": "In British football, nought is 'nil': 'We won two–nil.' Say the scores as 'two–one', 'three–three'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "pitch",
+          "pos": "noun",
+          "ipa": "/pɪtʃ/",
+          "definition": "the area of grass where football, rugby or cricket is played",
+          "mn": "(хөлбөмбөг, регби, крикетийн) тоглоомын талбай",
+          "examples": ["The pitch was so wet that we couldn't play.", "Fans ran onto the pitch after the final whistle."],
+          "collocations": ["a football pitch", "on the pitch", "a muddy pitch", "walk onto the pitch"],
+          "synonyms": ["field"],
+          "antonyms": [],
+          "mistake": "In British English we say 'football pitch', not 'football field'. A 'field' is where animals or crops are.",
+          "note": "Other sports use other words: a tennis or basketball 'court', a running 'track'. Americans say 'field' for football and baseball.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "supporter",
+          "pos": "noun",
+          "ipa": "/səˈpɔːtə(r)/",
+          "definition": "a person who likes a team and wants it to win",
+          "mn": "дэмжигч, хөгжөөн дэмжигч, фен",
+          "examples": ["Thousands of supporters travelled to the final by train.", "I've been a supporter of the same team all my life."],
+          "collocations": ["football supporters", "a loyal supporter", "a supporters' club", "home / away supporters"],
+          "synonyms": ["fan"],
+          "antonyms": [],
+          "mistake": "The verb is 'support' with no preposition: 'I support this team', not 'I support for this team'.",
+          "note": "'Fan' is more common in everyday speech. In British football people usually say 'supporter' for the team they follow.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "beat",
+          "pos": "verb",
+          "ipa": "/biːt/",
+          "definition": "to win against someone in a game or competition",
+          "mn": "(тоглолтод) ялах, хожих",
+          "examples": ["Our team beat the champions three–one.", "I've never beaten my brother at chess."],
+          "collocations": ["beat the champions", "beat someone at tennis", "narrowly beat", "beat the other team"],
+          "synonyms": ["defeat"],
+          "antonyms": ["lose to"],
+          "mistake": "We 'beat' a team, but we 'win' a match: 'We beat them' or 'We won the match', not 'We won them'.",
+          "note": "Irregular verb: beat – beat – beaten.",
+          "level": "B1",
+          "difficulty": 3
+        },
+        {
+          "word": "draw",
+          "pos": "noun / verb",
+          "ipa": "/drɔː/",
+          "definition": "a game that ends with the same score for both sides (noun); to finish a game with the same score (verb)",
+          "mn": "тэнцэх; тэнцсэн дүн",
+          "examples": ["The match ended in a draw: one–one.", "We drew two–two with the best team in the league."],
+          "collocations": ["end in a draw", "a goalless draw", "a one–one draw", "draw a match"],
+          "synonyms": ["tie (American)"],
+          "antonyms": ["win", "defeat"],
+          "mistake": "Say 'The game ended in a draw' or 'We drew', not 'We played in draw'.",
+          "note": "Irregular verb: draw – drew – drawn. 'Draw' also means to make a picture with a pencil.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "take part in",
+          "pos": "phrasal verb",
+          "ipa": "/ˌteɪk ˈpɑːt ɪn/",
+          "definition": "to join an activity or competition together with other people",
+          "mn": "оролцох",
+          "examples": ["More than two hundred runners took part in the race.", "Do you want to take part in the school tournament?"],
+          "collocations": ["take part in a race", "take part in a competition", "take part in a discussion"],
+          "synonyms": ["participate in"],
+          "antonyms": [],
+          "mistake": "Always use 'in': 'take part in the race', not 'take part the race' or 'take part to the race'.",
+          "level": "B1",
+          "difficulty": 2
+        }
+      ],
+      "reading": {
+        "id": "r-my-first-season",
+        "title": "My First Season",
+        "genre": "blog",
+        "text": [
+          "Six months ago I couldn't even kick a ball properly. Now I play for the Darkhan Wanderers, a small team for adults who love football but aren't very good at it. My friend Naran asked me to join, and I said yes because I wanted to get fit and meet new people.",
+          "Our coach, Mr Ganbold, is a retired teacher and he is very patient. We train twice a week on a muddy pitch behind the school, and he never shouts at us. In my first match I was so nervous that I forgot all his advice. The referee had to ask me to move out of the way three times!",
+          "Last month we took part in our first tournament. It lasted one weekend, and eight teams played in it. In our first match, our opponents were much younger than us, and we lost four–nil. In the second match we drew one–one. On Sunday we beat the last team two–nil, and I scored the second goal! We didn't win the tournament, but I have never been so happy.",
+          "Not everything is perfect. Training in winter is cold, and my legs hurt for two days after every match. But I have never felt so fit. And my mother is now our biggest supporter. She comes to every match with a flask of tea and a very loud voice.",
+          "If you are thinking about joining a team, my advice is simple: do it. You don't have to be good. You only have to take part."
+        ],
+        "glossary": [
+          { "term": "kick", "meaning": "to hit something with your foot", "mn": "өшиглэх" },
+          { "term": "patient", "meaning": "able to wait or to teach calmly, without getting angry", "mn": "тэвчээртэй" },
+          { "term": "flask", "meaning": "a bottle that keeps drinks hot or cold", "mn": "термос" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the blog mainly about?",
+            "options": [
+              "A man who becomes a professional footballer",
+              "How to organise a football tournament",
+              "A beginner who enjoys playing in a community football team",
+              "Why football is better than other sports"
+            ],
+            "answer": 2,
+            "explanation": "The writer describes joining a small team for adults and enjoying it."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Naran asked the writer to join the team.", "answer": "true", "explanation": "Paragraph 1: 'My friend Naran asked me to join'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Mr Ganbold shouts at the players when they make mistakes.", "answer": "false", "explanation": "Paragraph 2: 'he never shouts at us'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Mr Ganbold used to teach at the school behind the pitch.", "answer": "not_given", "explanation": "We know he is a retired teacher, but not which school he taught at." },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, 'we drew one–one' means…",
+            "options": [
+              "we won by one goal",
+              "we lost by one goal",
+              "we scored only one goal and left",
+              "we finished with the same score as the other team"
+            ],
+            "answer": 3,
+            "explanation": "A draw is a result in which both sides have the same score."
+          },
+          { "type": "short", "tag": "detail", "prompt": "How many teams played in the tournament?", "answers": ["eight", "8"], "explanation": "Paragraph 3: 'eight teams played in it'." },
+          { "type": "order", "tag": "detail", "prompt": "Put the events in the order they happened.", "items": ["The writer joined the team.", "The team lost four–nil to younger opponents.", "The team drew one–one.", "The writer scored a goal."] },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "How does the writer feel about playing for the team now?",
+            "options": [
+              "Very happy, although it is not always easy",
+              "Sad because the team never wins",
+              "Angry with the coach",
+              "Tired of football"
+            ],
+            "answer": 0,
+            "explanation": "'I have never been so happy' and 'I have never felt so fit', even though training in winter is cold."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ___ gave him a red card for kicking another player.", "answers": ["referee"], "options": ["coach", "supporter", "referee", "opponent"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The match finished one–one. It was a…", "options": ["tournament", "pitch", "draw", "score"], "answer": 2 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["opponent", "the player or team you play against"],
+            ["coach", "a person who trains a team"],
+            ["supporter", "a person who wants a team to win"],
+            ["pitch", "the grass area where football is played"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "She ___ the winning goal in the last minute.", "options": ["made", "did", "beat", "scored"], "answer": 3, "explanation": "We 'score' a goal." },
+        { "type": "gap", "skill": "vocabulary", "tag": "collocation", "prompt": "Our team ___ the champions two–nil and everybody was delighted.", "answers": ["beat"], "options": ["won", "beat", "drew", "took"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "More than a hundred people ___ part in the race.", "options": ["made", "took", "did", "played"], "answer": 1, "explanation": "take part in = join an activity." },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "What does the writer's mother bring to every match?",
+          "options": ["A camera", "Cakes for the team", "A flask of tea", "A football"],
+          "answer": 2,
+          "explanation": "Paragraph 4: she comes with a flask of tea and a very loud voice."
+        }
+      ]
+    },
+    {
+      "id": "b1-09-l2",
+      "title": "Music that moves me",
+      "focus": "grammar",
+      "difficulty": 3,
+      "minutes": 25,
+      "objectives": [
+        "Use -ed and -ing adjectives to say how you feel and what causes the feeling",
+        "Use so and such to make your opinions stronger",
+        "Describe a concert or a type of music that you love"
+      ],
+      "warmup": {
+        "intro": "Think of a song that makes you feel happy, sad or full of energy. What do you do when you hear it?",
+        "questions": [
+          { "type": "mcq", "prompt": "The film was very ___, so I fell asleep.", "options": ["boring", "bored", "bore"], "answer": 0, "skill": "grammar", "explanation": "The film causes the feeling → -ing." },
+          { "type": "mcq", "prompt": "I'm really ___ about the concert on Saturday!", "options": ["exciting", "excite", "excited"], "answer": 2, "skill": "grammar", "explanation": "It is my feeling → -ed." }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "album",
+          "pos": "noun",
+          "ipa": "/ˈælbəm/",
+          "definition": "a group of songs that a singer or band puts out together, on a CD, a record or online",
+          "mn": "цомог, альбом",
+          "examples": ["Her new album comes out in March.", "I've listened to this album twenty times."],
+          "collocations": ["release an album", "a debut album", "a new album", "the title of an album"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "We 'listen to' an album when we do it on purpose. 'Hear' means the sound simply reaches your ears.",
+          "note": "'Album' is also a book for photos: a photo album.",
+          "level": "B1",
+          "difficulty": 1
+        },
+        {
+          "word": "track",
+          "pos": "noun",
+          "ipa": "/træk/",
+          "definition": "one song or piece of music on an album or playlist",
+          "mn": "(цомог, жагсаалтын) нэг дуу",
+          "examples": ["The first track on the album is my favourite.", "Skip this track — I don't like it."],
+          "collocations": ["the title track", "skip a track", "the first / last track", "a bonus track"],
+          "synonyms": ["song"],
+          "antonyms": [],
+          "mistake": "Don't mix it up with 'truck': track /træk/, truck /trʌk/.",
+          "note": "'Track' is also a path for running and a railway line.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "lyrics",
+          "pos": "noun (plural)",
+          "ipa": "/ˈlɪrɪks/",
+          "definition": "the words of a song",
+          "mn": "дууны үг",
+          "examples": ["I don't understand all the lyrics, but I love the melody.", "She writes beautiful lyrics about her home town."],
+          "collocations": ["write the lyrics", "learn the lyrics", "song lyrics", "the lyrics of a song"],
+          "synonyms": ["words"],
+          "antonyms": [],
+          "mistake": "'Lyrics' is always plural: 'The lyrics are easy', not 'The lyrics is easy'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "concert",
+          "pos": "noun",
+          "ipa": "/ˈkɒnsət/",
+          "definition": "a live music show for an audience",
+          "mn": "хөгжмийн тоглолт, концерт",
+          "examples": ["We went to a concert in the park last summer.", "The concert starts at eight, so let's meet at seven."],
+          "collocations": ["go to a concert", "a rock / classical concert", "a free concert", "book tickets for a concert"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The noun is stressed on the first syllable: CON-cert, not con-CERT.",
+          "level": "A2",
+          "difficulty": 1
+        },
+        {
+          "word": "gig",
+          "pos": "noun",
+          "ipa": "/ɡɪɡ/",
+          "definition": "an informal word for a concert, usually by a band in a small place",
+          "mn": "(жижиг танхим, клубын) хөгжмийн тоглолт (ярианы үг)",
+          "examples": ["There's a great gig at the Blue Room on Friday.", "We saw their last gig before the band split up."],
+          "collocations": ["go to a gig", "play a gig", "a live gig", "a gig in a pub"],
+          "synonyms": ["concert"],
+          "antonyms": [],
+          "note": "Informal and very common in British English. A 'gig' is usually smaller than a 'concert'. 'Gig' can also mean a short job for a musician.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "festival",
+          "pos": "noun",
+          "ipa": "/ˈfestɪvl/",
+          "definition": "a series of events, often music, that takes place in one place for a few days",
+          "mn": "наадам, фестиваль (хэдэн өдөр үргэлжилдэг хөгжим, урлагийн арга хэмжээ)",
+          "examples": ["We camped at a music festival for three days.", "The film festival takes place in a different city every year."],
+          "collocations": ["a music festival", "go to a festival", "a film festival", "a folk festival"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'go to a festival', not 'go on a festival'.",
+          "note": "In Britain many music festivals are held in fields, and people usually sleep in tents.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "venue",
+          "pos": "noun",
+          "ipa": "/ˈvenjuː/",
+          "definition": "a place where an event such as a concert or a party takes place",
+          "mn": "арга хэмжээ болох газар, тоглолтын танхим",
+          "examples": ["The venue holds about two thousand people.", "It's a small venue, so the tickets sell out quickly."],
+          "collocations": ["a concert venue", "book a venue", "a sports venue", "a wedding venue"],
+          "synonyms": ["place"],
+          "antonyms": [],
+          "mistake": "The end of the word is long: VEN-yoo /ˈvenjuː/, not 'ven-yu' with a short sound.",
+          "note": "Used for event places, not for ordinary places like a shop.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "catchy",
+          "pos": "adjective",
+          "ipa": "/ˈkætʃi/",
+          "definition": "easy to remember and nice to listen to, so that you keep singing it",
+          "mn": "амархан цээжлэгдэж, толгойноос гардаггүй (дуу, аялгуу)",
+          "examples": ["The chorus is so catchy that I sing it all day.", "It's a very catchy song — you'll hear it everywhere this summer."],
+          "collocations": ["a catchy tune", "a catchy song", "a catchy chorus", "catchy lyrics"],
+          "synonyms": [],
+          "antonyms": [],
+          "note": "Informal. It can also describe a short advertising line: a catchy slogan.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "playlist",
+          "pos": "noun",
+          "ipa": "/ˈpleɪlɪst/",
+          "definition": "a list of songs that you choose to play one after another",
+          "mn": "тоглуулах жагсаалт (дууны жагсаалт)",
+          "examples": ["I've made a playlist for our road trip.", "Her running playlist has only fast songs."],
+          "collocations": ["make a playlist", "a workout playlist", "add a song to a playlist", "my favourite playlist"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is one word, not 'play list'. The stress is on PLAY.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "live",
+          "pos": "adjective / adverb",
+          "ipa": "/laɪv/",
+          "definition": "happening or played in front of people at that moment, not recorded",
+          "mn": "шууд (тоглолт, дамжуулалт), амьд",
+          "examples": ["I prefer live music to recorded music.", "The final will be shown live on TV tonight."],
+          "collocations": ["live music", "a live concert", "live on TV", "a live recording"],
+          "synonyms": [],
+          "antonyms": ["recorded"],
+          "mistake": "The adjective 'live' is /laɪv/ and rhymes with 'five'. The verb 'live' (have your home) is /lɪv/. They sound different.",
+          "level": "B1",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "ed-ing-so-such",
+      "speaking": {
+        "id": "s-music-i-love",
+        "type": "describe",
+        "prompt": "Describe a concert, a song or a type of music that you love. Say how you feel when you listen to it and why you would recommend it.",
+        "promptMn": "Өөрийн дуртай концерт, дуу эсвэл хөгжмийн төрлийг тайлбарла. Түүнийг сонсоход ямар мэдрэмж төрдөг, яагаад бусдад санал болгох вэ гэдгээ хэл.",
+        "points": [
+          "What music or concert you are describing, and when you first heard it",
+          "How you feel when you listen to it (-ed adjectives: relaxed, excited…)",
+          "What is special about it (-ing adjectives: amazing, moving…)",
+          "Why you would recommend it (so / such)"
+        ],
+        "phrases": [
+          "I'd like to talk about…",
+          "It makes me feel…",
+          "The lyrics are so…",
+          "It's such a… song that…",
+          "I'd definitely recommend it because…"
+        ],
+        "targetWords": ["lyrics", "catchy", "venue", "live", "concert"],
+        "prepSeconds": 45,
+        "speakSeconds": 90,
+        "sample": "I'd like to talk about a concert I went to last summer. It was a live concert by a Mongolian folk band in a small venue in Ulaanbaatar. I was so excited before it started that I arrived an hour early! The audience was very enthusiastic, and the music was so catchy that I couldn't stop humming it for days. It was such a beautiful sound that some people were almost crying. I don't understand every word, but the lyrics are very moving. When I listen to the album at home, I feel relaxed and a bit homesick. I'd definitely recommend it, because it's such a special kind of music."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "I was really ___ when I heard that the concert was cancelled.", "options": ["disappointing", "disappointed", "disappoint"], "answer": 1, "explanation": "My feeling → -ed." },
+        { "type": "mcq", "skill": "grammar", "prompt": "It was ___ great song that I listened to it ten times.", "options": ["such a", "so", "such"], "answer": 0, "explanation": "such a + adjective + singular noun." },
+        { "type": "gap", "skill": "grammar", "prompt": "The singer's voice was ___ beautiful that everyone stopped talking.", "answers": ["so"], "options": ["so", "such", "such a"], "explanation": "so + adjective (no noun)." },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part with the mistake.",
+          "segments": ["The concert was", "amazing, but", "I was very", "tiring after it."],
+          "wrongIndex": 3,
+          "correction": "tired",
+          "explanation": "I feel tired → -ed adjective. The concert was tiring, but I was tired."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'It's a really catchy song' means the song is…", "options": ["easy to remember and enjoyable", "very old", "very sad", "difficult to understand"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I don't know the words of this song. Can you find the ___ online?", "answers": ["lyrics"], "options": ["audience", "venue", "lyrics", "album"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "We watched the concert ___ on TV, at the same time as it was happening.", "options": ["recorded", "lively", "live", "alive"], "answer": 2, "explanation": "'Live' = happening at that moment, not recorded." }
+      ]
+    },
+    {
+      "id": "b1-09-l3",
+      "title": "What shall we watch?",
+      "focus": "listening",
+      "difficulty": 4,
+      "minutes": 25,
+      "objectives": [
+        "Understand a conversation in which two friends choose something to watch",
+        "Use 10 words for films and series: plot, cast, episode, sequel",
+        "Say -ed adjectives clearly: bored, relaxed, excited",
+        "Suggest, accept and refuse ideas when you choose a film with a friend"
+      ],
+      "warmup": {
+        "intro": "How do you usually choose a film or a series? Do you read about it first, or do you just start watching?",
+        "questions": [
+          { "type": "mcq", "prompt": "A short video that shows parts of a film to make people want to see it is a…", "options": ["subtitle", "scene", "sequel", "trailer"], "answer": 3, "skill": "vocabulary" },
+          { "type": "mcq", "prompt": "Friends are choosing what to watch. Which sentence is a polite suggestion?", "options": ["Why don't we watch a comedy?", "Watch this one.", "I don't care.", "Comedy is boring."], "answer": 0, "skill": "speaking", "tag": "function" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "plot",
+          "pos": "noun",
+          "ipa": "/plɒt/",
+          "definition": "the story of a film, a book or a series",
+          "mn": "(кино, номын) үйл явдал, сэдвийн шугам",
+          "examples": ["The plot is simple: two friends get lost in the mountains.", "I didn't enjoy the film because the plot made no sense."],
+          "collocations": ["a simple / complicated plot", "follow the plot", "the main plot", "a plot twist"],
+          "synonyms": ["story"],
+          "antonyms": [],
+          "mistake": "Say 'The plot is confusing', not 'The plot is confused'. Use an -ing adjective for the thing that causes the feeling.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "cast",
+          "pos": "noun",
+          "ipa": "/kɑːst/",
+          "definition": "all the actors in a film, a play or a series",
+          "mn": "жүжигчид, жүжигчдийн бүрэлдэхүүн",
+          "examples": ["The cast includes some very famous actors.", "The whole cast was brilliant, especially the young girl."],
+          "collocations": ["a strong cast", "the main cast", "a cast of young actors", "a member of the cast"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Cast' means the whole group. For one person, say 'an actor' or 'a member of the cast'.",
+          "note": "'Cast' is also a verb (cast – cast – cast): 'They cast a new actor as the hero.'",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "scene",
+          "pos": "noun",
+          "ipa": "/siːn/",
+          "definition": "one short part of a film, a play or a book in which something happens in one place",
+          "mn": "(киноны) үзэгдэл, хэсэг",
+          "examples": ["The last scene made everyone cry.", "My favourite scene is the one on the train."],
+          "collocations": ["a funny / sad scene", "the opening scene", "the final scene", "a scene from a film"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It sounds exactly like 'seen' /siːn/. Don't pronounce the c as /k/.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "episode",
+          "pos": "noun",
+          "ipa": "/ˈepɪsəʊd/",
+          "definition": "one part of a TV series",
+          "mn": "(цувралын) анги",
+          "examples": ["I watched three episodes last night.", "A new episode comes out every Friday."],
+          "collocations": ["watch an episode", "the first / final episode", "a new episode", "the next episode"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't say 'a part' or 'a serie' for a TV episode. 'Episode' is the normal word.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "series",
+          "pos": "noun",
+          "ipa": "/ˈsɪəriːz/",
+          "definition": "a TV programme with many episodes that tell a story",
+          "mn": "цуврал (телевизийн)",
+          "examples": ["I'm watching a really good crime series at the moment.", "We finished the whole series in one weekend."],
+          "collocations": ["a TV series", "a crime / comedy series", "watch a series", "a new series"],
+          "synonyms": ["show"],
+          "antonyms": [],
+          "mistake": "'Series' has the same form in the singular and the plural: one series, two series. Never 'a serie'.",
+          "note": "In American English people often say 'show' or 'TV show'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "subtitles",
+          "pos": "noun (plural)",
+          "ipa": "/ˈsʌbtaɪtlz/",
+          "definition": "the words at the bottom of the screen that show what the people are saying",
+          "mn": "хадмал орчуулга",
+          "examples": ["I always watch English films with English subtitles.", "Can you turn on the subtitles? I can't hear very well."],
+          "collocations": ["turn on / off the subtitles", "English subtitles", "with subtitles", "without subtitles"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use the plural: 'Turn on the subtitles', not 'Turn on the subtitle'.",
+          "note": "In a 'dubbed' film another voice replaces the original actors, so there are no subtitles.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "trailer",
+          "pos": "noun",
+          "ipa": "/ˈtreɪlə(r)/",
+          "definition": "a short video that shows parts of a film to make people want to see it",
+          "mn": "киноны трейлер, сурталчилгааны богино хэсэг",
+          "examples": ["Have you seen the trailer for the new film?", "The trailer looked great, but the film was disappointing."],
+          "collocations": ["watch a trailer", "the official trailer", "a trailer for a film", "a trailer for a series"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'a trailer for the film', not 'a trailer of the film'.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "sequel",
+          "pos": "noun",
+          "ipa": "/ˈsiːkwəl/",
+          "definition": "a film or book that continues the story of an earlier one",
+          "mn": "үргэлжлэл (кино, ном)",
+          "examples": ["The sequel isn't as good as the first film.", "They're making a sequel to my favourite film."],
+          "collocations": ["a sequel to a film", "make a sequel", "a long-awaited sequel", "the first sequel"],
+          "synonyms": [],
+          "antonyms": ["the original"],
+          "mistake": "Don't say 'continuation' for a second film. In English it is a 'sequel' (or 'Part 2').",
+          "note": "A story set before the original is a 'prequel'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "thriller",
+          "pos": "noun",
+          "ipa": "/ˈθrɪlə(r)/",
+          "definition": "an exciting film or book about crime or danger",
+          "mn": "түгшүүртэй, сэтгэл хөдөлгөм кино, ном (триллер)",
+          "examples": ["I love a good thriller. I can't stop watching until I know the ending.", "This psychological thriller kept me awake all night."],
+          "collocations": ["a crime thriller", "a spy thriller", "a psychological thriller", "a political thriller"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Start with /θ/ (tongue between the teeth), not /s/ or /t/: THRILL-er.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "genre",
+          "pos": "noun",
+          "ipa": "/ˈʒɒnrə/",
+          "definition": "a type of film, book or music, for example comedy, thriller or jazz",
+          "mn": "төрөл (кино, ном, хөгжмийн)",
+          "examples": ["What's your favourite film genre?", "Horror is not my favourite genre, but I like thrillers."],
+          "collocations": ["a film genre", "my favourite genre", "a popular genre", "a music genre"],
+          "synonyms": ["type", "kind"],
+          "antonyms": [],
+          "mistake": "Say it /ˈʒɒnrə/ ('ZHON-ra'), with the same first sound as the s in 'television'. It is not 'gen-ree'.",
+          "note": "Also used for books and music: 'Crime is a popular genre of fiction.'",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-what-to-watch",
+        "title": "What shall we watch tonight?",
+        "kind": "conversation",
+        "context": "Zaya and her flatmate Ben are trying to decide what to watch on Saturday night.",
+        "speakers": [
+          { "name": "Zaya", "voice": "female", "accent": "en-GB" },
+          { "name": "Ben", "voice": "male", "accent": "en-US" }
+        ],
+        "lines": [
+          { "speaker": "Ben", "text": "So, what shall we watch tonight? I'm so bored of scrolling through the same old films." },
+          { "speaker": "Zaya", "text": "Me too. How about that new crime series everyone's talking about? I saw the trailer, and it looked really exciting." },
+          { "speaker": "Ben", "text": "Hmm, I'm not sure. I watched the first episode with Sam last week, and I was a bit disappointed. The plot was so slow." },
+          { "speaker": "Zaya", "text": "Really? My sister says the second episode is much better. And the cast is brilliant." },
+          { "speaker": "Ben", "text": "Maybe. What about a film instead? There's a thriller on at nine. My friends say it's fantastic." },
+          { "speaker": "Zaya", "text": "Oh, I can't watch thrillers late at night. They're so frightening that I can't sleep! Why don't we watch a documentary? There's one about pandas on the nature channel." },
+          { "speaker": "Ben", "text": "A documentary about pandas? That's such a nice idea, but I'd rather watch a comedy. I need to laugh after this week." },
+          { "speaker": "Zaya", "text": "OK, fair enough. Oh, I know! The sequel to that funny film we saw in the summer is on the streaming site now." },
+          { "speaker": "Ben", "text": "Is it? I loved the first one. Is it any good?" },
+          { "speaker": "Zaya", "text": "My friend says it's even funnier. The same cast is in it, and there's a really hilarious scene at a wedding." },
+          { "speaker": "Ben", "text": "Perfect. Let's watch that. Can you turn on the subtitles, though? Last time I couldn't hear half of the jokes." },
+          { "speaker": "Zaya", "text": "Sure. I'll make the popcorn. Oh, and you're choosing next Saturday, OK? No complaining!" }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What are Zaya and Ben doing?", "options": ["Writing a review of a film they saw", "Deciding what to watch tonight", "Planning a trip to the cinema", "Talking about Zaya's sister"], "answer": 1 },
+          { "type": "mcq", "tag": "detail", "prompt": "What do they decide to watch?", "options": ["A crime series", "A thriller", "The sequel to a comedy", "A documentary about pandas"], "answer": 2 }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Ben has already seen the first episode of the crime series.", "answer": "true", "explanation": "He says: 'I watched the first episode with Sam last week.'" },
+          { "type": "mcq", "tag": "detail", "prompt": "Why doesn't Zaya want to watch the thriller?", "options": ["It is too long.", "She has already seen it.", "She doesn't like the cast.", "She can't sleep after frightening films."], "answer": 3 },
+          { "type": "gap", "tag": "detail", "prompt": "The documentary on the nature channel is about ___.", "answers": ["pandas", "panda", "pandas on the nature channel"] },
+          { "type": "mcq", "tag": "detail", "prompt": "Why does Ben want to turn on the subtitles?", "options": ["He couldn't hear all the jokes last time.", "The film is in another language.", "Zaya can't hear well.", "He wants to learn new words."], "answer": 0 },
+          { "type": "tfng", "tag": "detail", "prompt": "The comedy sequel is on at the cinema near their flat.", "answer": "false", "explanation": "Zaya says it is on the streaming site." },
+          { "type": "tfng", "tag": "detail", "prompt": "Ben will choose what to watch next Saturday.", "answer": "true" }
+        ],
+        "expressions": [
+          { "phrase": "What shall we watch?", "meaning": "a way to ask for ideas when two people decide together", "mn": "Юу үзэх вэ?" },
+          { "phrase": "Why don't we watch…?", "meaning": "a friendly way to suggest an idea", "mn": "…үзэх үү?" },
+          { "phrase": "I'd rather watch a comedy.", "meaning": "I prefer to watch a comedy", "mn": "Би инээдмийн кино үзэхийг илүүд үзнэ." },
+          { "phrase": "OK, fair enough.", "meaning": "I accept your reason, even if it isn't my choice", "mn": "За, зөв юм байна." },
+          { "phrase": "No complaining!", "meaning": "a friendly way to say 'don't say anything bad about my choice'", "mn": "Гомдоллож болохгүй шүү!" },
+          { "phrase": "documentary", "meaning": "a film or programme about real events or people", "mn": "баримтат кино" }
+        ]
+      },
+      "pronunciation": "ed-endings",
+      "speaking": {
+        "id": "s-choose-a-film",
+        "type": "roleplay",
+        "prompt": "You and a friend want to spend the evening watching something. Take turns to suggest a film, a series or a documentary, give reasons, accept or refuse ideas politely, and decide together. Play both parts, or speak to a partner.",
+        "promptMn": "Та найзтайгаа орой ямар нэг юм үзэхээр боллоо. Ээлжлэн кино, цуврал эсвэл баримтат кино санал болгож, шалтгаанаа хэлж, санал зөвшөөрөх, эелдгээр татгалзаж, хамт шийд. Хоёр дүрийг хоёуланг нь тогло, эсвэл хамтрагчтайгаа ярь.",
+        "points": [
+          "Ask what to watch",
+          "Suggest an idea and give a reason (so / such)",
+          "Say what you don't want to watch and why (-ed / -ing adjectives)",
+          "Agree on one thing and make a plan"
+        ],
+        "phrases": ["What shall we watch?", "Why don't we…?", "I'd rather…", "I'm not in the mood for…", "OK, fair enough. Let's…"],
+        "targetWords": ["plot", "cast", "series", "thriller", "sequel"],
+        "prepSeconds": 30,
+        "speakSeconds": 75,
+        "sample": "Hi! What shall we watch tonight? Why don't we watch a thriller? I saw the trailer and the plot looks really exciting. — Hmm, I'd rather not. Thrillers are so frightening that I can't sleep afterwards. — OK, fair enough. What about a documentary? There's one about birds on tonight. — Birds? That sounds a bit boring. I'm not in the mood for something serious. — Then let's watch the sequel to that comedy we saw last month. The cast is brilliant, and it's such a funny film. — Great idea! I'll turn on the subtitles and you make the tea."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["plot", "the story of a film"],
+            ["cast", "all the actors in a film"],
+            ["sequel", "a film that continues an earlier story"],
+            ["genre", "a type of film, such as comedy or thriller"]
+          ]
+        },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I watched two ___ of the new series last night, and I want to watch more.", "answers": ["episodes"], "options": ["trailers", "scenes", "episodes", "subtitles"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which word is the same in the singular and plural?", "options": ["episode", "trailer", "series", "scene"], "answer": 2 },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "How many syllables does 'excited' have?", "options": ["two", "four", "one", "three"], "answer": 3, "explanation": "ex-CI-ted: after the t sound, -ed is /ɪd/ and adds a syllable." },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "In which word is -ed pronounced /t/?", "options": ["relaxed", "bored", "excited", "surprised"], "answer": 0, "explanation": "After /ks/ (a voiceless sound) the -ed is /t/: relaxed /rɪˈlækst/." },
+        { "type": "tfng", "skill": "listening", "prompt": "In the conversation, Zaya wants to watch a thriller.", "answer": "false", "explanation": "She says she can't watch thrillers late at night." },
+        { "type": "mcq", "skill": "speaking", "tag": "function", "prompt": "Which phrase politely refuses an idea?", "options": ["Why don't we…?", "I'd rather watch something else.", "What shall we watch?", "Let's do that."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-09-l4",
+      "title": "Would you recommend it?",
+      "focus": "writing",
+      "difficulty": 4,
+      "minutes": 30,
+      "objectives": [
+        "Use gerunds as subjects to talk about activities in general",
+        "Use natural phrases to talk about hobbies and to recommend (or not recommend) something",
+        "Write a short review of a film or series (100–130 words)"
+      ],
+      "warmup": {
+        "intro": "Have you ever chosen a film or series because of a review or a star rating? Did it help?",
+        "questions": [
+          { "type": "mcq", "prompt": "___ a new language takes time and patience.", "options": ["Learn", "To learning", "Learning"], "answer": 2, "skill": "grammar", "explanation": "Gerund as subject: Learning…" },
+          {
+            "type": "mcq",
+            "prompt": "You are writing a review of a film for a website. Which sentence is best at the end?",
+            "options": ["Bye for now!", "See you tomorrow.", "Dear Sir or Madam,", "Overall, I'd give it four out of five."],
+            "answer": 3,
+            "skill": "writing",
+            "tag": "register"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "review",
+          "pos": "noun / verb",
+          "ipa": "/rɪˈvjuː/",
+          "definition": "a piece of writing that gives someone's opinion about a film, a book, a restaurant or a product",
+          "mn": "тойм, сэтгэгдэл (кино, номын тухай)",
+          "examples": ["I read a few reviews before I booked the tickets.", "She wrote a short review of the film on her blog."],
+          "collocations": ["write a review", "read reviews", "a good / bad review", "a review of a film"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In British English 'revise' means 'study again for an exam'. A 'review' is an opinion about something you have seen or read.",
+          "note": "Stress the second syllable: re-VIEW.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "rating",
+          "pos": "noun",
+          "ipa": "/ˈreɪtɪŋ/",
+          "definition": "a score, often in stars or numbers, that shows how good something is",
+          "mn": "үнэлгээ, одны оноо",
+          "examples": ["The film has a high rating: four and a half stars.", "I always check the rating before I download an app."],
+          "collocations": ["a high / low rating", "a five-star rating", "give something a rating", "a rating of 8 out of 10"],
+          "synonyms": ["score"],
+          "antonyms": [],
+          "mistake": "Say 'a rating of 8 out of 10', not '8 from 10'.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "hobby",
+          "pos": "noun",
+          "ipa": "/ˈhɒbi/",
+          "definition": "something you enjoy doing in your free time",
+          "mn": "хобби, сонирхол",
+          "examples": ["My main hobby is photography.", "Do you have any hobbies?"],
+          "collocations": ["have a hobby", "take up a hobby", "an expensive hobby", "turn a hobby into a job"],
+          "synonyms": ["pastime"],
+          "antonyms": [],
+          "mistake": "After 'My hobby is…' use -ing: 'My hobby is playing chess', not 'My hobby is play chess'. The plural is 'hobbies'.",
+          "level": "A2",
+          "difficulty": 1
+        },
+        {
+          "word": "pastime",
+          "pos": "noun",
+          "ipa": "/ˈpɑːstaɪm/",
+          "definition": "something you do for fun when you are not working or studying",
+          "mn": "чөлөөт цагийн зугаа цэнгэл, ажил хийхгүй үеийн үйл",
+          "examples": ["Fishing is my grandfather's favourite pastime.", "Cycling is a popular pastime in many cities."],
+          "collocations": ["a favourite pastime", "a popular pastime", "a national pastime", "a relaxing pastime"],
+          "synonyms": ["hobby"],
+          "antonyms": [],
+          "mistake": "It is one word, not 'past time'.",
+          "note": "A little more formal and more written than 'hobby'. A pastime is usually less serious than a hobby.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "get into",
+          "pos": "phrasal verb",
+          "ipa": "/ˌɡet ˈɪntuː/",
+          "definition": "to start to like something or become interested in it",
+          "mn": "сонирхож эхлэх, дурлах",
+          "examples": ["I got into jazz when I was at university.", "How did you get into photography?"],
+          "collocations": ["get into music", "get really into", "get into a series", "get into something quickly"],
+          "synonyms": ["become interested in"],
+          "antonyms": [],
+          "mistake": "Use 'get into' for the start of an interest and 'be into' for the interest now: 'I got into running last year. I'm really into it now.'",
+          "note": "'Get into' also means 'enter': get into a car.",
+          "level": "B1+",
+          "difficulty": 3
+        },
+        {
+          "word": "hang out",
+          "pos": "phrasal verb",
+          "ipa": "/ˌhæŋ ˈaʊt/",
+          "definition": "to spend free time with friends, often without a special plan",
+          "mn": "найзуудтайгаа цагийг өнгөрүүлэх, хамт зугаалах (ярианы)",
+          "examples": ["On Fridays we usually hang out at my cousin's flat.", "Where do you and your friends hang out?"],
+          "collocations": ["hang out with friends", "hang out at the park", "hang out together", "a place to hang out"],
+          "synonyms": ["spend time"],
+          "antonyms": [],
+          "mistake": "Say 'hang out with friends', not 'hang out to friends'.",
+          "note": "Informal, spoken.",
+          "level": "B1",
+          "difficulty": 2
+        },
+        {
+          "word": "gripping",
+          "pos": "adjective",
+          "ipa": "/ˈɡrɪpɪŋ/",
+          "definition": "so exciting and interesting that you cannot stop watching or reading",
+          "mn": "сэтгэлийг татсан, тасралтгүй сонирхуулж буй",
+          "examples": ["It's a gripping story. I read it in one night.", "The last episode was absolutely gripping."],
+          "collocations": ["a gripping story", "a gripping thriller", "a gripping film", "absolutely gripping"],
+          "synonyms": ["exciting", "thrilling"],
+          "antonyms": ["boring"],
+          "note": "It is an -ing adjective: the film is gripping, and you are 'gripped' by it.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "predictable",
+          "pos": "adjective",
+          "ipa": "/prɪˈdɪktəbl/",
+          "definition": "easy to guess because it is exactly what you expect",
+          "mn": "урьдчилан таамаглахад амархан, тааж болохуйц",
+          "examples": ["The ending was so predictable that I guessed it in the first ten minutes.", "He's very predictable. He always orders the same pizza."],
+          "collocations": ["a predictable ending", "completely predictable", "a predictable plot", "highly predictable"],
+          "synonyms": [],
+          "antonyms": ["surprising", "unpredictable"],
+          "mistake": "The adjective is 'predictable', not 'predictive'.",
+          "level": "B2",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "It's not my cup of tea.",
+          "meaning": "I don't really like it; it isn't the kind of thing I enjoy.",
+          "mn": "Энэ надад таардаггүй, миний сонирхол биш.",
+          "register": "informal",
+          "whenToUse": "To say politely that you don't like something. It is softer than 'I hate it'. Very common in British English; not used in formal writing.",
+          "example": "Horror films aren't really my cup of tea."
+        },
+        {
+          "phrase": "I'm really into …",
+          "meaning": "I like it very much and it is a big interest of mine.",
+          "mn": "Би … -д маш их дуртай, сонирхдог.",
+          "register": "informal",
+          "whenToUse": "In conversation when you tell someone about your hobbies. Use a noun or -ing after into. Not for formal writing.",
+          "example": "I'm really into hiking at the moment."
+        },
+        {
+          "phrase": "Spoiler alert!",
+          "meaning": "a warning that you are going to tell someone what happens in a story",
+          "mn": "Анхаар, төгсгөлийг нь хэлэх гэж байна!",
+          "register": "informal",
+          "whenToUse": "Before you say how a film, book or series ends. People also write it at the top of online reviews.",
+          "example": "Spoiler alert: the hero doesn't win the race."
+        },
+        {
+          "phrase": "binge-watch",
+          "meaning": "to watch many episodes of a series, one after another",
+          "mn": "цувралыг дараалуулан олон анги үзэх",
+          "register": "informal",
+          "whenToUse": "In speech and informal writing, for a weekend with a good series. It can sound slightly negative, as if you watch too much.",
+          "example": "We binge-watched the whole series in one weekend."
+        },
+        {
+          "phrase": "It's well worth watching.",
+          "meaning": "It is very good, so you should see it.",
+          "mn": "Заавал үзэх хэрэгтэй, үзэх үнэтэй.",
+          "register": "neutral",
+          "whenToUse": "To recommend a film, series or documentary in speech or in a review. 'Well worth' makes the recommendation stronger.",
+          "example": "The documentary is well worth watching, even if you don't like sport."
+        },
+        {
+          "phrase": "I'd give it four out of five.",
+          "meaning": "My opinion is that it is good, but not perfect (4/5).",
+          "mn": "Би үүнд таваас дөрөв өгнө.",
+          "register": "neutral",
+          "whenToUse": "At the end of a spoken or written review to give your rating. Say the number you really think.",
+          "example": "Overall, I'd give it four out of five."
+        }
+      ],
+      "grammar": "gerund-subject",
+      "writing": {
+        "id": "w-film-review",
+        "type": "review",
+        "prompt": "A website for English learners is collecting reviews. Write a short review (100–130 words) of a film or series that you have seen. Say what it is about, what you liked and didn't like, and give a rating.",
+        "promptMn": "Англи хэл сурагчдад зориулсан вэбсайт тойм цуглуулж байна. Өөрийн үзсэн кино эсвэл цувралын тухай богино тойм (100–130 үг) бич. Юуны тухай болох, юу таалагдсан, юу таалагдаагүй, мөн үнэлгээгээ бич.",
+        "register": "neutral",
+        "minWords": 100,
+        "maxWords": 130,
+        "points": [
+          "Name the film or series and say what the plot is about",
+          "Say what you liked (use so / such and -ing adjectives)",
+          "Say what you didn't like (use predictable, disappointing…)",
+          "Use at least one gerund as a subject (Watching it is…)",
+          "Finish with a rating and a recommendation"
+        ],
+        "phrases": [
+          "The film / series is about…",
+          "What I liked most was…",
+          "The plot is so… that…",
+          "Watching it is…",
+          "It's well worth watching.",
+          "I'd give it … out of five."
+        ],
+        "targetWords": ["plot", "cast", "gripping", "predictable", "rating"],
+        "sample": "Spoiler-free review: 'The Last Train'\n\nThis series is about six strangers who get stuck on a night train in the mountains. The plot is so gripping that I watched all eight episodes in two days. The cast is excellent, and the actors make the characters feel like real people. Watching the first episode is enough to make you want more.\n\nThe only problem is the last episode. It is such a predictable ending that I guessed it in the first five minutes, and I was a little disappointed.\n\nOverall, it's well worth watching if you enjoy mysteries. I'd give it four out of five."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "grammar", "prompt": "___ a new instrument is a great hobby.", "options": ["Learning", "To learning", "Learn"], "answer": 0, "explanation": "Gerund as subject." },
+        { "type": "gap", "skill": "grammar", "prompt": "Reading reviews before you go to the cinema ___ useful.", "answers": ["is"], "options": ["is", "are", "be"], "explanation": "A gerund subject takes a singular verb." },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Go to concerts are my favourite way to relax.", "answers": ["Going to concerts is my favourite way to relax."], "explanation": "Gerund subject + singular verb." },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "You guessed the ending in the first ten minutes. The film was…", "options": ["gripping", "live", "predictable", "catchy"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "I ___ into jazz when I was a teenager, and I still love it.", "answers": ["got"], "options": ["got", "took", "went", "made"] },
+        { "type": "mcq", "skill": "vocabulary", "tag": "register", "prompt": "Which phrase politely says you don't like something?", "options": ["It's not really my cup of tea.", "It's well worth watching.", "Spoiler alert!", "I'm really into it."], "answer": 0 },
+        { "type": "mcq", "skill": "writing", "tag": "register", "prompt": "Which sentence is best for the end of a review?", "options": ["Hang out with me!", "Overall, I'd give it three out of five.", "Yours faithfully,", "What a day!"], "answer": 1 }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-hilltop-festival",
+      "title": "My First Music Festival",
+      "genre": "blog",
+      "text": [
+        "Last weekend I went to my first music festival, and I'm still tired, but in the best way. The Hilltop Folk Weekend is a small festival in a village in the countryside, with only about a thousand visitors. My cousin Sara invited me, and I'm so glad I said yes.",
+        "We arrived on Friday afternoon and put up our tent in a field next to a river. The weather was perfect, so we spent the first evening sitting on the grass and listening to a young singer from the village. Her voice was so beautiful that even the children stopped running around.",
+        "On Saturday the bigger bands played. The best was a six-piece band from the north. They played for two hours on the main stage, and the audience danced the whole time. I'm not usually a dancer, but their music was so catchy that I couldn't stand still. The only bad thing was the food. Waiting for a burger took forty minutes, and it was cold when I got it.",
+        "Camping isn't for everybody. Sleeping in a tent is uncomfortable, and the showers were freezing. Still, waking up to the sound of a guitar is something I'll never forget.",
+        "Would I go again? Definitely. Next year I'm going to bring warm socks, a better sleeping bag and three more friends."
+      ],
+      "glossary": [
+        { "term": "put up a tent", "meaning": "to build a tent so that you can sleep in it", "mn": "майхан барих" },
+        { "term": "freezing", "meaning": "very cold", "mn": "маш хүйтэн" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the writer mainly doing in this blog post?",
+          "options": [
+            "Explaining how to organise a festival",
+            "Telling people not to go to festivals",
+            "Describing a weekend at a small music festival",
+            "Complaining about the food at a festival"
+          ],
+          "answer": 2
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "The festival takes place in a big city.", "answer": "false", "explanation": "Paragraph 1: it is in a village in the countryside." },
+        { "type": "tfng", "tag": "detail", "prompt": "The writer slept in a hotel during the festival.", "answer": "false", "explanation": "They put up a tent in a field." },
+        { "type": "tfng", "tag": "detail", "prompt": "Sara has been to the festival before.", "answer": "not_given", "explanation": "We only know that she invited the writer." },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'I couldn't stand still' means…", "options": ["I felt ill", "I wanted to leave", "I was too tired to stand", "I wanted to move to the music"], "answer": 3 },
+        { "type": "short", "tag": "detail", "prompt": "How long did the best band play on the main stage?", "answers": ["two hours", "2 hours", "for two hours"], "explanation": "Paragraph 3: 'They played for two hours'." },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "The writer went to a small festival with a {1}. On Saturday, a {2} played on the main stage and everybody danced. The writer didn't enjoy the {3}, because a burger took a long time and was cold.",
+          "bank": ["cousin", "band", "food", "tent", "river"],
+          "answers": ["cousin", "band", "food"]
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What does the writer think about camping at the festival?",
+          "options": [
+            "It is uncomfortable, but the experience is worth it.",
+            "It is only for young people.",
+            "It is cheap and comfortable.",
+            "It is better than staying in a hotel."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-sports-centre",
+      "title": "News from Parkside Sports Centre",
+      "kind": "announcement",
+      "context": "You are at Parkside Sports Centre. You hear this announcement about the week's activities.",
+      "speakers": [
+        { "name": "Kate", "voice": "female", "accent": "en-GB" }
+      ],
+      "lines": [
+        { "speaker": "Kate", "text": "Good morning, everyone, and welcome to Parkside Sports Centre. Here's some important news for this week." },
+        { "speaker": "Kate", "text": "First, the swimming pool will be closed on Tuesday and Wednesday, because we're repairing the heating." },
+        { "speaker": "Kate", "text": "It will open again on Thursday at seven in the morning. We're very sorry about that." },
+        { "speaker": "Kate", "text": "Second, our popular Saturday football tournament for young people is back. It starts at ten o'clock, and teams of seven players can still sign up at reception." },
+        { "speaker": "Kate", "text": "It costs five pounds for each team. If you don't have a team, don't worry. Our coach, Maria, will put you into a group." },
+        { "speaker": "Kate", "text": "Please bring your own water bottle, because the café will be closed that day." },
+        { "speaker": "Kate", "text": "Third, we have something new on Friday evening: a live music night in the main hall. A local band called The Night Owls will play from half past seven." },
+        { "speaker": "Kate", "text": "Tickets are only three pounds, and children under twelve go free. The hall holds two hundred people, so please buy your ticket early. You can book online or at reception." },
+        { "speaker": "Kate", "text": "Finally, a quick reminder. The car park is always full on Saturday mornings, so we suggest coming by bus or by bike." },
+        { "speaker": "Kate", "text": "Thank you for listening, and have a great week." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "purpose", "prompt": "What is the main purpose of the announcement?", "options": ["To sell membership cards", "To give news about activities at the centre", "To advertise a hotel", "To close the sports centre"], "answer": 1 }
+      ],
+      "detail": [
+        { "type": "mcq", "tag": "detail", "prompt": "When will the swimming pool open again?", "options": ["Tuesday at seven", "Wednesday morning", "Thursday at seven in the morning", "Friday at seven"], "answer": 2 },
+        { "type": "gap", "tag": "detail", "prompt": "The football tournament starts at ___ o'clock on Saturday.", "answers": ["ten", "10"] },
+        { "type": "tfng", "tag": "detail", "prompt": "It costs five pounds to enter a team in the tournament.", "answer": "true" },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Kate ask the players to bring?", "options": ["a football", "a coat", "some money", "their own water bottle"], "answer": 3 },
+        { "type": "tfng", "tag": "detail", "prompt": "Children under twelve have to pay for the music night.", "answer": "false", "explanation": "Children under twelve go free." },
+        { "type": "gap", "tag": "detail", "prompt": "Tickets for the music night cost ___ pounds.", "answers": ["three", "3"] },
+        { "type": "tfng", "tag": "detail", "prompt": "The Night Owls have played at the centre before.", "answer": "not_given" }
+      ],
+      "expressions": [
+        { "phrase": "sign up", "meaning": "to put your name on a list to join something", "mn": "бүртгүүлэх, нэрээ өгөх" },
+        { "phrase": "go free", "meaning": "to not have to pay", "mn": "үнэ төлбөргүй орох" },
+        { "phrase": "a quick reminder", "meaning": "a short message to help people remember something", "mn": "товч сануулга" }
+      ]
+    },
+    "writing": {
+      "id": "t-weekend-email",
+      "type": "email_informal",
+      "prompt": "Your friend Alex has written to you: 'I'm so bored this weekend! Any ideas?' Write a reply (90–120 words). Suggest one free-time activity (a concert, a match, a film or a hobby), explain why it will be fun, use at least one gerund as a subject, and ask Alex one question.",
+      "promptMn": "Найз Алекс танд 'Энэ амралтын өдрүүдэд надад маш уйтгартай байна! Санаа байна уу?' гэж бичжээ. Хариу бичээрэй (90–120 үг): чөлөөт цагийн нэг үйл ажиллагаа (концерт, тоглолт, кино эсвэл хобби) санал болгож, яагаад хөгжилтэй байх тайлбарлаж, gerund-ыг эзэн болгон ядаж нэг удаа хэрэглэж, Алекст нэг асуулт асуугаарай.",
+      "register": "informal",
+      "minWords": 90,
+      "maxWords": 120,
+      "points": [
+        "Suggest one activity",
+        "Explain why it will be fun (so / such, -ing adjectives)",
+        "Use a gerund as a subject (Listening to… is…)",
+        "Ask Alex one question"
+      ],
+      "phrases": ["Why don't you come to…?", "It's so… that…", "It's such a… way to…", "I'm really excited about…", "Are you free on…?"],
+      "targetWords": ["concert", "live", "hang out"],
+      "sample": "Hi Alex,\n\nThanks for your message! Don't be bored, because I've got a great idea. Why don't you come to the open-air concert in the park on Saturday? It's free, and the band is so good that last year the whole audience was dancing. Listening to live music in the sun is such a relaxing way to spend an afternoon, and I'm really excited about it.\n\nWe can have a picnic first and then hang out on the grass until the concert ends. Bring a blanket and something to drink. Are you free around two o'clock?\n\nLet me know soon,\nSaran"
+    },
+    "speaking": {
+      "id": "t-play-or-watch",
+      "type": "compare",
+      "prompt": "Compare playing a sport with watching it. Which do you prefer, and why?",
+      "promptMn": "Спортоор хичээллэх, спорт үзэхийг харьцуул. Алийг нь илүүд үздэг вэ, яагаад?",
+      "points": [
+        "What is good about playing sport",
+        "What is good about watching it",
+        "Which one you prefer and why",
+        "How each one makes you feel"
+      ],
+      "phrases": ["Playing… is…, but watching… is…", "On the one hand, … On the other hand, …", "I find… so… that…", "I'd rather… because…"],
+      "targetWords": ["match", "supporter", "score", "take part in"],
+      "prepSeconds": 45,
+      "speakSeconds": 90,
+      "sample": "I think playing a sport and watching it are very different. Playing football is great exercise, and taking part in a match makes me feel alive. On the other hand, it can be tiring, and I sometimes get injured. Watching a match is relaxing, and it's such a good way to spend time with friends. When our team scores, the whole room is excited and everybody shouts. But I think watching is a bit passive, because you don't use your body. So I'd rather play, but I enjoy watching the big matches on TV with my family."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "My sister was ___ by the result of the match. She didn't expect our team to win.", "options": ["surprised", "surprising", "surprise"], "answer": 0 },
+      { "type": "mcq", "skill": "grammar", "prompt": "That was a really ___ hike. We walked for eight hours without a break.", "options": ["exhaust", "exhausted", "exhausting"], "answer": 2 },
+      { "type": "gap", "skill": "grammar", "prompt": "The ending of the series was really ___ (disappoint).", "answers": ["disappointing"] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "I felt very embarrassing when I forgot the words.", "answers": ["I felt very embarrassed when I forgot the words."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "It was ___ cold day that we stayed at home.", "options": ["so", "such a", "such"], "answer": 1 },
+      { "type": "gap", "skill": "grammar", "prompt": "The seats were ___ uncomfortable that I couldn't enjoy the game.", "answers": ["so"], "options": ["such", "so", "such an"] },
+      { "type": "transform", "skill": "grammar", "prompt": "Rewrite the sentence with the word given. Begin with 'It was'.", "sentence": "The concert was so long that we left early.", "keyword": "such", "answers": ["It was such a long concert that we left early."] },
+      { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "Watch films in English helps you learn new words.", "answers": ["Watching films in English helps you learn new words."] },
+      { "type": "mcq", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["Eat healthy food are important.", "Eat healthy food is important.", "Eating healthy food is important."], "answer": 2 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "In football, if the score is two–two at the end of the match, the result is a…", "options": ["pitch", "draw", "referee", "opponent"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Thousands of people go to the music ___ every summer to see their favourite bands.", "answers": ["festival"], "options": ["trailer", "track", "lyrics", "festival"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "If someone says 'Horror films are not my cup of tea', they…", "options": ["love horror films", "want some tea", "are afraid of tea", "don't really like horror films"], "answer": 3 }
+    ]
+  }
 }
