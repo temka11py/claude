@@ -1,0 +1,3572 @@
+{
+  "id": "b2p-08",
+  "level": "B2+",
+  "order": 8,
+  "title": "Professional Communication",
+  "topic": "Professional English",
+  "description": "Write and speak professionally in formal register: choose between formal, neutral and informal language, replace phrasal verbs with their formal equivalents (find out → ascertain, set up → establish, carry out → conduct), use the impersonal and agentless passive (It is believed that…, Your request has been received) in emails and reports, follow a podcast about meetings and presentations, and write a formal email and a short report.",
+  "descriptionMn": "Мэргэжлийн орчинд албан ёсны хэв маягаар бичиж, ярих: formal, neutral, informal хэллэгийг ялгах, phrasal verb-ийг албан ёсны дүйцэх үгээр солих (find out → ascertain, set up → establish, carry out → conduct), и-мэйл болон тайланд impersonal ба agentless passive (It is believed that…, Your request has been received) хэрэглэх, уулзалт ба илтгэлийн тухай подкаст ойлгох, албан ёсны и-мэйл болон богино тайлан бичих.",
+  "objectives": [
+    {
+      "text": "Choose the right register for an email, a meeting or a report, and describe language precisely (register, jargon, concise, tactful, courteous, ambiguous, verbose, colloquial)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Replace informal and phrasal-verb expressions with their formal equivalents (find out → ascertain, set up → establish, speed up → expedite, sort out → rectify) without mixing registers",
+      "skills": [
+        "grammar",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Use the impersonal and agentless passive for formal reports and emails (It is believed that…, The company is expected to…, Your request has been received)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Talk about meetings and presentations with professional vocabulary (reiterate, elaborate, substantiate, liaise, concur, debrief, forestall, paraphrase) and give a short formal presentation",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a podcast interview about running meetings and speaking formally, and stress formal multi-syllable verbs correctly (ascerTAIN, reITerate, subSTANtiate)",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a formal email and a short report in a consistent professional register, using suitable fixed phrases and the passive",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Formal register: formal, neutral and informal vocabulary and structures (can you → I would be grateful if you could; the person who I spoke to → the person to whom I spoke); formal single verbs that replace phrasal verbs (find out → ascertain, carry out → conduct, set up → establish, come up with → devise, leave out → omit, speed up → expedite, sort out → rectify)",
+      "Passive for formality: the agentless passive (Your order has been dispatched), the impersonal passive (It is believed / reported / understood that…; He is said to have…), and the passive in reports and emails (Staff are reminded that…, You are advised to…)"
+    ],
+    "vocabulary": [
+      "language and tone at work (register, jargon, concise, tactful, courteous, ambiguous, convey, articulate, correspondence, colloquial, verbose, discretion)",
+      "formal equivalents of phrasal verbs (ascertain, commence, terminate, conduct, establish, devise, omit, expedite, rectify)",
+      "meetings and presentations (reiterate, elaborate, substantiate, liaise, concur, debrief, forestall, paraphrase, circulate)",
+      "formal emails and reports (enquire, acknowledge, notify, enclose, undertake, reimburse, pertinent, prompt, outstanding)"
+    ],
+    "reading": "A long article about choosing the right register at work: formal, neutral and informal language in emails, meetings and reports",
+    "listening": "A podcast interview with a communication coach about running meetings and speaking formally",
+    "speaking": "A formal telephone roleplay with a supplier, a short professional presentation of a recommendation, and a comparison of ways of communicating",
+    "writing": "A formal email of complaint and request, and a short workplace report using the passive",
+    "pronunciation": "Word stress in formal Latinate verbs (ascerTAIN, TERminate, reITerate, subSTANtiate) and a calm, falling tone for formal requests"
+  },
+  "grammar": [
+    {
+      "id": "formal-register",
+      "title": "Formal, neutral and informal: choosing your register",
+      "level": "B2+",
+      "summary": "The same message can be written at three levels of formality. Informal language is for friends and quick team chat; neutral language suits most colleagues; formal language is for clients, officials, contracts, reports and anyone you do not know. Formal English prefers single, often Latin-based verbs to phrasal verbs (find out → ascertain), avoids contractions and slang, and uses indirect, polite structures (I would be grateful if you could…).",
+      "summaryMn": "Нэг мессежийг гурван түвшинд бичиж болно. Informal нь найз нөхөд, багийн хурдан чатад; neutral нь ихэнх хамт олонд; formal нь үйлчлүүлэгч, албан тушаалтан, гэрээ, тайлан, танихгүй хүнд тохирно. Formal англи хэл phrasal verb-ийн оронд нэг үгтэй (ихэвчлэн Латин гаралтай) үйл үг (find out → ascertain) хэрэглэж, товчлол болон ярианы үг хэллэгээс зайлсхийж, шууд бус эелдэг бүтэц (I would be grateful if you could…) ашигладаг.",
+      "structure": [
+        "Formal verbs for phrasal verbs: find out → ascertain · set up → establish · carry out → conduct · come up with → devise · leave out → omit · speed up → expedite · sort out → rectify · put off → postpone / defer · put up with → tolerate · look into → investigate · turn down → decline · call off → cancel / terminate · ask for → request · need → require · tell → inform / notify · start → commence.",
+        "Requests become longer and more indirect as formality rises: Can you send the file? (informal) → Could you send the file, please? (neutral) → I would be grateful if you could send the file. (formal).",
+        "No contractions in formal writing: do not, cannot, I would, we have. Contractions are normal in speech and informal emails.",
+        "Relative clauses: the person (who) I spoke to (informal) → the person to whom I spoke (formal). Move the preposition before whom or which only in formal writing; in speech it sounds stiff.",
+        "Formal Latin-based verbs usually take a direct object and no preposition: discuss the plan (not discuss about), investigate the complaint (not investigate into), consider the offer, approach the client, request information.",
+        "Nouns often replace verbs: because we failed to reply → owing to our failure to reply · when the contract ends → upon termination of the contract.",
+        "Openings and endings must match: Hi Sam, … Best / Cheers (informal) · Dear Ms Okoye, … Kind regards / Yours sincerely (named person) · Dear Sir or Madam, … Yours faithfully (unnamed person). Never mix levels in one message."
+      ],
+      "usage": [
+        {
+          "use": "Writing to a client, an official or someone you do not know",
+          "example": "I am writing to enquire whether the venue is available on 14 March.",
+          "useMn": "Үйлчлүүлэгч, албан тушаалтан, танихгүй хүнд бичихэд"
+        },
+        {
+          "use": "Contracts, notices, policies and formal reports",
+          "example": "The contract may be terminated by either party with thirty days' notice.",
+          "useMn": "Гэрээ, мэдэгдэл, дүрэм журам, албан тайланд"
+        },
+        {
+          "use": "Formal speech: presentations, interviews and official meetings",
+          "example": "I should like to begin by thanking you all for attending.",
+          "useMn": "Илтгэл, ярилцлага, албан ёсны хурал дээр"
+        },
+        {
+          "use": "Making a request or a complaint politely but firmly",
+          "example": "I would be grateful if you could rectify the error at your earliest convenience."
+        },
+        {
+          "use": "Choosing neutral instead of formal when a message is short and friendly",
+          "example": "Thanks for your email. I will find out and let you know on Monday."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We need to find out why the shipment was late. → We need to ascertain why the shipment was late.",
+          "note": "A phrasal verb is replaced by a single formal verb. Both versions are correct; the second is for formal writing."
+        },
+        {
+          "en": "The council set up a group to look into the complaint. → The council established a working group to investigate the complaint.",
+          "note": "Two phrasal verbs, two formal verbs; investigate takes a direct object."
+        },
+        {
+          "en": "Can you get back to me by Friday? → I would be grateful if you could reply by Friday.",
+          "note": "Informal request versus formal request: more words, more distance, more politeness."
+        },
+        {
+          "en": "The colleague who I spoke to has left. → The colleague to whom I spoke has left.",
+          "note": "Preposition + whom is formal; in everyday speech people leave the preposition at the end."
+        },
+        {
+          "en": "Sorry about the mix-up; we'll sort it out today. → We apologise for the error, which will be rectified today.",
+          "note": "Contraction, slang noun and phrasal verb are all replaced; the apology also becomes impersonal."
+        },
+        {
+          "en": "Should you require further information, please contact the office.",
+          "note": "Inversion with should replaces If you need…; typical of formal notices and emails."
+        }
+      ],
+      "contrast": {
+        "with": "informal ↔ neutral ↔ formal",
+        "pairs": [
+          {
+            "a": "Can you get back to me by Friday?",
+            "b": "I would be grateful if you could reply by Friday.",
+            "why": "The first is natural between colleagues who know each other. The second is for an unknown reader or an official situation. The formal version is not \"better\": it is simply the one that fits a client, an authority or a first email.",
+            "whyMn": "Эхнийх нь бие биеийг мэддэг хамт олонд зохино. Хоёр дахь нь танихгүй уншигч, албан ёсны нөхцөлд тохирно. Formal хувилбар «илүү сайн» биш, зөвхөн нөхцөлд таарч байгаа хэлбэр."
+          },
+          {
+            "a": "We've put off the launch because we can't get the parts.",
+            "b": "The launch has been postponed owing to the unavailability of the parts.",
+            "why": "The second sentence uses a single verb (postponed), a passive, no contractions and a noun phrase (the unavailability of) instead of a clause. This is what formal register looks like in a report or a notice."
+          },
+          {
+            "a": "Who did you speak to?",
+            "b": "To whom did you speak?",
+            "why": "The first is correct and natural in speech and in neutral writing. The second is correct but very formal; in conversation it sounds stiff or even humorous."
+          },
+          {
+            "a": "Sorry, but we can't carry on with the deal.",
+            "b": "We regret that we are unable to proceed with the agreement.",
+            "why": "Both refuse politely, but the second avoids the contraction and the phrasal verb, and uses regret that instead of sorry. Use the second form in a letter to another company."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Dear Mr Evans, I wanna ask about the price.",
+          "right": "Dear Mr Evans, I would like to ask about the price.",
+          "why": "Wanna is a spoken form and does not belong in a letter to a named business contact. Keep the whole message at one level: a formal opening needs formal language all the way through.",
+          "whyMn": "Wanna бол ярианы хэлбэр; нэрлэсэн бизнесийн хүнд бичих захидалд тохирохгүй. Мессежийн эхнээс эцэс хүртэл нэг түвшинд барь."
+        },
+        {
+          "wrong": "I am writing you to complain about the delay.",
+          "right": "I am writing to you to complain about the delay.",
+          "why": "In British English we write to someone. \"Write someone\" is American. Mongolian has no preposition here, so learners drop it.",
+          "whyMn": "Британи англи хэлэнд write to someone. «Write someone» нь америк хэлбэр. Монгол хэлэнд урьдчилсан үг байхгүй тул орхигдуулдаг."
+        },
+        {
+          "wrong": "We will discuss about the contract on Monday.",
+          "right": "We will discuss the contract on Monday.",
+          "why": "Discuss, investigate, consider, approach and request take a direct object. Adding about or into is a very common error caused by the Mongolian pattern \"… талаар ярилцах\".",
+          "whyMn": "Discuss, investigate, consider зэрэг үйл үг шууд объекттой; өмнө нь about/into нэмэхгүй. Монгол «… талаар ярилцах» бүтцээс үүдсэн түгээмэл алдаа."
+        },
+        {
+          "wrong": "The committee will investigate into the complaint.",
+          "right": "The committee will investigate the complaint.",
+          "why": "The verb investigate does not need into. (The noun can be followed by into: an investigation into the complaint.)"
+        },
+        {
+          "wrong": "Dear Mr Evans, … Yours faithfully, Priya Shah",
+          "right": "Dear Mr Evans, … Yours sincerely, Priya Shah",
+          "why": "In British English, Yours sincerely goes with a named person (Dear Mr Evans). Yours faithfully goes with Dear Sir or Madam."
+        },
+        {
+          "wrong": "To whom it may concern, I hereby wish to inform you that I shall be ten minutes late. (to a close colleague)",
+          "right": "Hi Sam, I'm going to be ten minutes late.",
+          "why": "Formal language in the wrong place is also a mistake: it sounds cold, humorous or even unfriendly. Register must fit the reader as well as the topic.",
+          "whyMn": "Буруу газарт хэрэглэсэн formal хэл ч алдаа: хүйтэн, инээдтэй эсвэл найрсаг бус сонсогдоно. Register нь уншигчид таарах ёстой."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Which verb is the most formal equivalent of \"find out\"?",
+          "options": [
+            "discover",
+            "ascertain",
+            "check out",
+            "work out"
+          ],
+          "answer": 1,
+          "explanation": "Ascertain is the formal single verb; the others are neutral or phrasal."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is the most formal?",
+          "options": [
+            "Can you let us know by Monday?",
+            "Let us know by Monday, please.",
+            "Please tell us by Monday.",
+            "I would be grateful if you could inform us by Monday."
+          ],
+          "answer": 3,
+          "explanation": "Would be grateful if you could is the most indirect and formal pattern."
+        },
+        {
+          "type": "gap",
+          "prompt": "The manager asked the team to ___ a new system for tracking orders.",
+          "answers": [
+            "devise"
+          ],
+          "options": [
+            "devise",
+            "omit",
+            "rectify",
+            "expedite"
+          ],
+          "explanation": "Devise = come up with a plan or system."
+        },
+        {
+          "type": "mcq",
+          "prompt": "She is the colleague ___ I spoke yesterday. (formal writing)",
+          "options": [
+            "who to",
+            "whom to",
+            "to whom",
+            "to who"
+          ],
+          "answer": 2,
+          "explanation": "Formal: preposition + whom."
+        },
+        {
+          "type": "gap",
+          "prompt": "\"Dear Sir or Madam, … Yours ___\" (British English)",
+          "answers": [
+            "faithfully"
+          ],
+          "options": [
+            "sincerely",
+            "truly",
+            "faithfully",
+            "friendly"
+          ],
+          "explanation": "Dear Sir or Madam is followed by Yours faithfully."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which pair is NOT a correct match (informal verb → formal verb)?",
+          "options": [
+            "set up → terminate",
+            "carry out → conduct",
+            "put up with → tolerate",
+            "leave out → omit"
+          ],
+          "answer": 0,
+          "explanation": "Set up means to establish; terminate means to end."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "We are writing to ___ whether the goods have been dispatched. (a formal verb for \"find out\", starts with a)",
+          "answers": [
+            "ascertain"
+          ],
+          "explanation": "Ascertain is followed by whether or a that-clause."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence in a formal register, without a phrasal verb.",
+          "sentence": "We'll have to put off the meeting until next week.",
+          "keyword": "postpone",
+          "answers": [
+            "We will have to postpone the meeting until next week",
+            "We shall have to postpone the meeting until next week",
+            "We will need to postpone the meeting until next week",
+            "The meeting will have to be postponed until next week",
+            "The meeting will need to be postponed until next week"
+          ],
+          "explanation": "Put off → postpone; no contraction."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the request in a formal register. Begin: I would be grateful if",
+          "sentence": "Can you send me the latest figures?",
+          "answers": [
+            "I would be grateful if you could send me the latest figures",
+            "I would be grateful if you would send me the latest figures",
+            "I should be grateful if you could send me the latest figures",
+            "I should be grateful if you would send me the latest figures"
+          ],
+          "explanation": "I would be grateful if you could + base verb."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "We will discuss about the problem with the supplier.",
+          "answers": [
+            "We will discuss the problem with the supplier"
+          ],
+          "explanation": "Discuss takes a direct object."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake (British English).",
+          "sentence": "I am writing you to complain about the service.",
+          "answers": [
+            "I am writing to you to complain about the service",
+            "I am writing to complain about the service"
+          ],
+          "explanation": "Write to someone."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "passive-for-formality",
+      "title": "The passive for formality: agentless, impersonal and in reports",
+      "level": "B2+",
+      "summary": "In formal writing we often use the passive to put the focus on the action or the result, not on the person who did it. The agentless passive leaves out the doer (Your order has been dispatched). The impersonal passive reports opinions and findings without saying who holds them (It is believed that…; The company is said to be…). Both sound objective and are common in reports, notices and emails. Overused, they make writing vague, heavy and evasive.",
+      "summaryMn": "Албан ёсны бичгэнд үйлдлийг хийсэн хүнийг бус үйлдэл, үр дүнг онцлохын тулд passive-ийг ихэвчлэн хэрэглэнэ. Agentless passive нь үйлдэгчийг орхино (Your order has been dispatched). Impersonal passive нь байр суурийг хэн баримталж буйг хэлэлгүйгээр санал, дүгнэлтийг мэдээлнэ (It is believed that…; The company is said to be…). Тайлан, мэдэгдэл, и-мэйлд түгээмэл. Хэт их хэрэглэвэл бичвэр бүдэг, хүнд, зайлсхийсэн мэт болно.",
+      "structure": [
+        "Passive = be + past participle, in every tense and with modals: is being processed · has been received · was approved · will be reviewed · must be submitted · should have been completed.",
+        "Agentless passive: used when the doer is unknown, obvious or unimportant, or when you want to sound objective or tactful. Visitors are asked to sign in at reception. · The wrong form was sent.",
+        "Add by + agent only when it gives new or important information: The audit was carried out by an independent firm.",
+        "Impersonal passive with It: It + is / was / has been + reporting verb + that-clause. It is believed / thought / said / reported / estimated / understood / expected / agreed / recommended / alleged that… · It has been agreed that the budget will be reviewed.",
+        "Personal passive with an infinitive: Subject + passive reporting verb + to + base verb (now or future) or to have + past participle (earlier). The firm is expected to announce its results on Friday. · The manager is said to have left the country.",
+        "Fixed passive frames in notices and emails: You are advised to… · Staff are reminded that… · Visitors are requested to… · Your application has been received and will be processed within five working days. · It is proposed that the policy (should) be reviewed.",
+        "With verbs that have two objects, make the thing the subject: The procedure was explained to all staff (not Staff were explained the procedure).",
+        "Only transitive verbs have a passive. Happen, occur, take place, arise, appear, exist and seem never do: The meeting took place on Monday (not was taken place)."
+      ],
+      "usage": [
+        {
+          "use": "Reporting what happened in an objective, neutral way",
+          "example": "The fault was discovered on Monday and has since been repaired.",
+          "useMn": "Юу болсныг бодитой, төвийг сахисан байдлаар мэдээлэх"
+        },
+        {
+          "use": "Avoiding blame, so as to stay tactful",
+          "example": "The wrong form was sent to some customers.",
+          "useMn": "Буруутгахаас зайлсхийж, ухаалаг зөөлөн хэлэх"
+        },
+        {
+          "use": "Reporting opinions, findings and expectations",
+          "example": "The merger is expected to be completed by the end of the year.",
+          "useMn": "Үзэл бодол, дүгнэлт, хүлээлтийг мэдээлэх"
+        },
+        {
+          "use": "Giving instructions and rules politely",
+          "example": "Passengers are requested to remain seated until the aircraft has stopped."
+        },
+        {
+          "use": "Confirming what has been done in an email",
+          "example": "Your complaint has been logged and will be investigated within seven days."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Your request has been received and is being processed.",
+          "note": "Two agentless passives: present perfect and present continuous. The company is not named, and does not need to be."
+        },
+        {
+          "en": "It is estimated that the repairs will cost more than £40,000.",
+          "note": "Impersonal passive with It + that-clause: the speaker does not say who made the estimate."
+        },
+        {
+          "en": "The company is believed to have lost several major clients last year.",
+          "note": "Personal passive + perfect infinitive for an earlier event."
+        },
+        {
+          "en": "Staff are reminded that all expenses must be submitted by the 5th of each month.",
+          "note": "A standard frame in workplace emails, plus a modal passive."
+        },
+        {
+          "en": "It has been decided to postpone the launch until further notice.",
+          "note": "It has been decided + to-infinitive is correct (it was decided that… is also possible)."
+        },
+        {
+          "en": "The new procedure was explained to all staff on their first day.",
+          "note": "The thing is the subject; to marks the receiver."
+        }
+      ],
+      "contrast": {
+        "with": "active ↔ agentless passive ↔ impersonal passive",
+        "pairs": [
+          {
+            "a": "We have received your application.",
+            "b": "Your application has been received.",
+            "why": "The first is a neutral active sentence; the second is the agentless passive of a formal email. Both are correct. The passive puts the reader's application first and sounds institutional.",
+            "whyMn": "Эхнийх нь төвийг сахисан active өгүүлбэр; хоёр дахь нь албан и-мэйлийн agentless passive. Хоёулаа зөв. Passive нь уншигчийн өргөдлийг эхэнд тавьж, байгууллагын өнгө аястай болгодог."
+          },
+          {
+            "a": "Everyone says the minister has resigned.",
+            "b": "The minister is said to have resigned.",
+            "why": "The impersonal passive reports a belief without naming the source. The perfect infinitive (to have resigned) shows that the resignation happened before the reporting."
+          },
+          {
+            "a": "Mistakes were made.",
+            "b": "We made mistakes.",
+            "why": "The agentless passive hides the person responsible, which can be tactful in a neutral report but sounds evasive in an apology. When you are clearly responsible, the active version sounds more honest.",
+            "whyMn": "Agentless passive нь хариуцагчийг далдалдаг. Төвийг сахисан тайланд ухаалаг сонсогдож болох ч уучлалт гуйхад зайлсхийсэн мэт. Өөрөө буруутай үедээ active хэлбэр илүү шудрага сонсогдоно."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The meeting was taken place in Room 4.",
+          "right": "The meeting took place in Room 4.",
+          "why": "Take place is intransitive: it has no passive. The same is true of happen, occur and arise. Mongolian forms many passives with a suffix, so learners apply the passive to verbs that cannot take it.",
+          "whyMn": "Take place нь өөрөө үйлт үг тул passive болдоггүй (happen, occur, arise мөн адил). Монгол хэлэнд -гд- залгавараар олон үйл үгийг passive болгодог тул англиар ч passive болгож алддаг."
+        },
+        {
+          "wrong": "The accident was happened on Friday evening.",
+          "right": "The accident happened on Friday evening.",
+          "why": "Happen cannot be passive."
+        },
+        {
+          "wrong": "I was explained the procedure by the HR team.",
+          "right": "The procedure was explained to me by the HR team.",
+          "why": "Explain takes the person with to. The thing explained becomes the subject of the passive.",
+          "whyMn": "Explain үйл үгэд хүнийг to-оор залгана. Passive-д тайлбарласан зүйл нь subject болно."
+        },
+        {
+          "wrong": "It is believed him to be responsible.",
+          "right": "He is believed to be responsible. / It is believed that he is responsible.",
+          "why": "Choose one of two patterns: the personal passive (He is believed to…) or It + that-clause. Do not mix them."
+        },
+        {
+          "wrong": "It has been decided to postponing the launch.",
+          "right": "It has been decided to postpone the launch.",
+          "why": "After to in this pattern we need the base verb, not the -ing form."
+        },
+        {
+          "wrong": "It was suggested to hold a meeting on Friday.",
+          "right": "It was suggested that a meeting should be held on Friday.",
+          "why": "Suggest is followed by a that-clause or an -ing form (It was suggested that we hold…), not by a to-infinitive."
+        },
+        {
+          "wrong": "The documents were been sent yesterday.",
+          "right": "The documents were sent yesterday.",
+          "why": "Use only one form of be: were sent. Been belongs to the perfect passive (have been sent)."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence contains an agentless passive?",
+          "options": [
+            "We have processed your refund.",
+            "The finance team processed your refund.",
+            "Someone is processing it for you.",
+            "Your refund has been processed."
+          ],
+          "answer": 3,
+          "explanation": "Has been processed with no agent mentioned."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The meeting was taken place on 3 May.",
+            "The meeting took place on 3 May.",
+            "The meeting was took place on 3 May.",
+            "The meeting has been taken place on 3 May."
+          ],
+          "answer": 1,
+          "explanation": "Take place has no passive."
+        },
+        {
+          "type": "gap",
+          "prompt": "The new policy is ___ to reduce costs by ten per cent.",
+          "answers": [
+            "expected"
+          ],
+          "options": [
+            "expecting",
+            "expect",
+            "expects",
+            "expected"
+          ],
+          "explanation": "Personal passive: is expected to + base verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "It is ___ that the factory will close next year.",
+          "answers": [
+            "reported"
+          ],
+          "options": [
+            "reporting",
+            "reported",
+            "report",
+            "reports"
+          ],
+          "explanation": "It is reported that…: impersonal passive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The minister is said ___ the country last night.",
+          "options": [
+            "to leave",
+            "leaving",
+            "to have left",
+            "that left"
+          ],
+          "answer": 2,
+          "explanation": "Earlier event: perfect infinitive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is the most suitable for a formal notice?",
+          "options": [
+            "Visitors are requested to report to reception on arrival.",
+            "Please get yourselves signed in at reception.",
+            "You guys need to check in with reception.",
+            "Report to reception when you get here."
+          ],
+          "answer": 0,
+          "explanation": "Passive frame plus formal vocabulary."
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the company as the subject of a passive reporting verb.",
+          "sentence": "People say that the company is losing money.",
+          "keyword": "said",
+          "answers": [
+            "The company is said to be losing money"
+          ],
+          "explanation": "Subject + is said + to be + -ing."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence in the passive, without \"we\".",
+          "sentence": "We have received your application and we will review it within five days.",
+          "answers": [
+            "Your application has been received and will be reviewed within five days",
+            "Your application has been received and it will be reviewed within five days"
+          ],
+          "explanation": "Two agentless passives."
+        },
+        {
+          "type": "transform",
+          "prompt": "Begin: He is believed",
+          "sentence": "Everyone believes that he made the error.",
+          "answers": [
+            "He is believed to have made the error"
+          ],
+          "explanation": "Earlier action: perfect infinitive."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "The inspection was taken place last week.",
+          "answers": [
+            "The inspection took place last week"
+          ],
+          "explanation": "Take place has no passive."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "We were explained the new rules by the manager.",
+          "answers": [
+            "The new rules were explained to us by the manager",
+            "The new rules were explained to us"
+          ],
+          "explanation": "The thing explained is the subject; to marks the receiver."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "formal-word-stress",
+      "title": "Stress in formal verbs: ascerTAIN, TERminate, reITerate",
+      "category": "word_stress",
+      "explanation": "Many formal verbs are long, Latin-based words, and putting the stress in the wrong place makes them hard to understand. Useful patterns: two-syllable verbs usually have the stress on the second syllable (comMENCE, deVISE, oMIT, conCUR). Verbs ending in -ate with three or more syllables put the main stress on the third syllable from the end (TERminate, CIRculate, reITerate, subSTANtiate, eLABorate), and the ending -ate is pronounced /eɪt/ in the verb. Verbs ending in -ify stress the first syllable in short words (RECtify). Notice also ascerTAIN and liAISE, where the stress falls on the last syllable. In formal requests and statements, the voice usually falls at the end, with a short pause at each comma; avoid a high rising tune, which can sound uncertain or impatient.",
+      "explanationMn": "Олон формал үйл үг нь урт, Латин гаралтай тул өргөлтийг буруу тавивал ойлгомжгүй болно. Хоёр үетэй үйл үг ихэвчлэн хоёр дахь үедээ өргөлттэй (comMENCE, deVISE, oMIT, conCUR). Гурав ба түүнээс олон үетэй -ate төгсгөлтэй үйл үгийн гол өргөлт төгсгөлөөс гурав дахь үе дээр (TERminate, CIRculate, reITerate, subSTANtiate), -ate нь үйл үгэнд /eɪt/ гэж дуудагдана. ascerTAIN, liAISE нь сүүлийн үе дээр өргөлттэй. Албан ёсны хүсэлт, мэдэгдэлд өгүүлбэрийн төгсгөлд дуу доош унаж, таслал бүрт богино түр зогсолт хийнэ.",
+      "items": [
+        {
+          "display": "ascerTAIN /ˌæsəˈteɪn/",
+          "say": "ascertain",
+          "tip": "Stress the last syllable: as-cer-TAIN. Say it in the sentence \"We need to ascertain the facts\"."
+        },
+        {
+          "display": "comMENCE /kəˈmens/",
+          "say": "commence",
+          "tip": "Two syllables, stress on the second. The first syllable is a weak /kə/."
+        },
+        {
+          "display": "TERminate /ˈtɜːmɪneɪt/",
+          "say": "terminate",
+          "tip": "Stress is third from the end; the last syllable is a full /eɪt/."
+        },
+        {
+          "display": "reITerate /riˈɪtəreɪt/",
+          "say": "reiterate",
+          "tip": "Four syllables: re-IT-er-ate. Do not stress the first syllable."
+        },
+        {
+          "display": "subSTANtiate /səbˈstænʃieɪt/",
+          "say": "substantiate",
+          "tip": "The -ti- is pronounced /ʃ/, as in \"station\": sub-STAN-shi-ate."
+        },
+        {
+          "display": "liAISE /liˈeɪz/",
+          "say": "liaise",
+          "tip": "Two syllables, stress on the second: li-AISE. It rhymes with \"days\"."
+        },
+        {
+          "display": "EXpedite /ˈekspədaɪt/",
+          "say": "expedite",
+          "tip": "Stress on the first syllable; the ending /daɪt/ rhymes with \"night\"."
+        },
+        {
+          "display": "RECtify /ˈrektɪfaɪ/",
+          "say": "rectify",
+          "tip": "Stress on the first syllable; the last syllable is /faɪ/."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "I would be grateful if you could ascertain the cause of the delay.",
+          "stress": "I would be GRATEful if you could ascerTAIN the CAUSE of the deLAY.",
+          "tip": "Keep would, be, if, you and could weak and quick. Fall on delay.",
+          "difficult": [
+            "grateful",
+            "ascertain",
+            "delay"
+          ]
+        },
+        {
+          "text": "We will circulate the minutes and liaise with the supplier.",
+          "stress": "We will CIRculate the MINutes and liAISE with the supPLIer.",
+          "tip": "Circulate: stress on the first syllable. Liaise: stress on the second.",
+          "difficult": [
+            "circulate",
+            "liaise",
+            "supplier"
+          ]
+        },
+        {
+          "text": "Let me reiterate the main point and elaborate on the figures.",
+          "stress": "Let me reITerate the MAIN POINT and eLABorate on the FIGures.",
+          "tip": "Reiterate and elaborate both have the stress on the second syllable. Slow down at and.",
+          "difficult": [
+            "reiterate",
+            "elaborate",
+            "figures"
+          ]
+        },
+        {
+          "text": "The contract will be terminated once the outstanding invoices have been settled.",
+          "stress": "The CONtract will be TERminated once the outSTANDing INvoices have been SETtled.",
+          "tip": "Stress the content words; will be, once and have been are weak. Fall on settled.",
+          "difficult": [
+            "terminated",
+            "outstanding",
+            "invoices"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "I would be grateful if you could…",
+          "spoken": "/aɪ wəd bi ˈɡreɪtfl ɪf jə kəd/",
+          "note": "In a formal presentation or phone call, all the little words are weak. Stress only GRATEful and the main verb that follows."
+        },
+        {
+          "written": "liaise with",
+          "spoken": "/liˈeɪz wɪð/",
+          "note": "Written liaise looks like it has two syllables, but it is li-AISE with a clear /eɪ/ in the second one."
+        },
+        {
+          "written": "terminate / terminated",
+          "spoken": "/ˈtɜːmɪneɪt/ · /ˈtɜːmɪneɪtɪd/",
+          "note": "The -ate ending is /eɪt/ in the verb but /ət/ in the adjective (a delicate matter). Say the vowel clearly in the verb."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-08-l1",
+      "title": "The language of work: register and tone",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 12 precise words to describe professional language (register, jargon, concise, tactful, courteous, ambiguous, verbose, discretion)",
+        "Follow a long article about formality and tone at work and identify the writer's purpose and attitude",
+        "Explain, with an example, why one message suits a situation better than another"
+      ],
+      "warmup": {
+        "intro": "Think of two messages you wrote this week: one to a friend and one to a teacher, a manager or a stranger. Did you use the same words? Try the questions before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called \"Dear colleagues, hi all, hey guys\". What is it most probably about?",
+            "options": [
+              "Choosing language that suits the reader and the situation at work",
+              "How to write the longest possible email",
+              "Why greetings are unnecessary in business",
+              "How to learn grammar in one week"
+            ],
+            "answer": 0,
+            "explanation": "The title lists three different greetings, so the article is about choosing the right level of formality."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which word describes language that is normal in conversation but too casual for a formal report?",
+            "options": [
+              "concise",
+              "ambiguous",
+              "colloquial",
+              "courteous"
+            ],
+            "answer": 2,
+            "explanation": "Colloquial language belongs to informal conversation."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "register",
+          "pos": "noun",
+          "ipa": "/ˈredʒɪstə/",
+          "definition": "the level of formality in the language you use, for example formal, neutral or informal",
+          "mn": "хэлний хэв маяг, албан ёсны байдлын түвшин (албан, энгийн, ярианы)",
+          "examples": [
+            "The register of the email was far too casual for a message to a client.",
+            "She moves easily between a formal register in meetings and a relaxed one at lunch."
+          ],
+          "collocations": [
+            "a formal register",
+            "an informal register",
+            "switch register",
+            "adjust your register"
+          ],
+          "synonyms": [
+            "level of formality",
+            "style"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse register (level of formality) with dialect (a regional way of speaking). Say \"in a formal register\", with the article a.",
+          "note": "A linguistic term, now common in business and education. In other contexts a register is an official list (a hotel register).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "jargon",
+          "pos": "noun",
+          "ipa": "/ˈdʒɑːɡən/",
+          "definition": "special words or expressions used by one profession or group that other people find hard to understand",
+          "mn": "мэргэжлийн хэллэг, жаргон (бусдад ойлгомжгүй мэргэжлийн үг хэллэг)",
+          "examples": [
+            "The report was so full of legal jargon that the clients could not follow it.",
+            "Try to avoid jargon when you write to people outside your department."
+          ],
+          "collocations": [
+            "technical jargon",
+            "legal jargon",
+            "business jargon",
+            "cut the jargon"
+          ],
+          "synonyms": [
+            "technical language",
+            "terminology"
+          ],
+          "antonyms": [],
+          "mistake": "Jargon is uncountable: say \"a lot of jargon\", not \"a lot of jargons\".",
+          "note": "Often slightly negative, because it suggests language that excludes outsiders. The neutral words are \"terminology\" and \"technical terms\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "concise",
+          "pos": "adjective",
+          "ipa": "/kənˈsaɪs/",
+          "definition": "giving all the necessary information in as few words as possible",
+          "mn": "товч бөгөөд тодорхой, үг цөөн ч утга дүүрэн",
+          "examples": [
+            "Keep your summary concise: one page at most.",
+            "She gave a concise answer and then stopped."
+          ],
+          "collocations": [
+            "a concise summary",
+            "clear and concise",
+            "a concise report",
+            "a concise style"
+          ],
+          "synonyms": [
+            "brief",
+            "succinct"
+          ],
+          "antonyms": [
+            "verbose",
+            "long-winded",
+            "wordy"
+          ],
+          "mistake": "Concise is a positive word. Do not use it for something that is short but incomplete; use \"brief\" or \"short\" for that.",
+          "note": "Typical advice in writing guides: \"be clear and concise\".",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "tactful",
+          "pos": "adjective",
+          "ipa": "/ˈtæktfəl/",
+          "definition": "careful not to say or do anything that could upset or embarrass other people",
+          "mn": "бусдын сэтгэлийг хөндөхгүй, зөөлөн ухаалгаар харьцдаг, тактай",
+          "examples": [
+            "It was not very tactful to mention his salary in front of the whole team.",
+            "A tactful manager gives criticism in private."
+          ],
+          "collocations": [
+            "a tactful remark",
+            "a tactful way of saying",
+            "a tactful reply",
+            "remain tactful"
+          ],
+          "synonyms": [
+            "diplomatic",
+            "sensitive"
+          ],
+          "antonyms": [
+            "tactless",
+            "blunt"
+          ],
+          "mistake": "Learners mix the noun and the adjective: \"She has a lot of tact\" or \"She is very tactful\", not \"She is very tact\".",
+          "note": "Positive; used about people and about what they say or write.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "courteous",
+          "pos": "adjective",
+          "ipa": "/ˈkɜːtiəs/",
+          "definition": "polite and showing respect for other people",
+          "mn": "эелдэг, соёлтой, хүндэтгэлтэй",
+          "examples": [
+            "The hotel staff were courteous even when the guests were rude.",
+            "Please send a short, courteous reply to the customer."
+          ],
+          "collocations": [
+            "courteous and efficient",
+            "a courteous manner",
+            "a courteous reply",
+            "polite and courteous"
+          ],
+          "synonyms": [
+            "polite",
+            "civil"
+          ],
+          "antonyms": [
+            "rude",
+            "discourteous"
+          ],
+          "mistake": "Mind the spelling: courteous (adjective) and courtesy (noun). Do not write \"courtious\".",
+          "note": "More formal than \"polite\". Common in complaints and references: \"courteous and professional\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "ambiguous",
+          "pos": "adjective",
+          "ipa": "/æmˈbɪɡjuəs/",
+          "definition": "able to be understood in more than one way, so that the meaning is not clear",
+          "mn": "хоёр ба түүнээс олон утгаар ойлгогдох боломжтой, тодорхойгүй",
+          "examples": [
+            "The contract wording was ambiguous, so the two sides disagreed about the price.",
+            "Her reply was deliberately ambiguous."
+          ],
+          "collocations": [
+            "ambiguous wording",
+            "an ambiguous statement",
+            "deliberately ambiguous",
+            "morally ambiguous"
+          ],
+          "synonyms": [
+            "unclear",
+            "vague"
+          ],
+          "antonyms": [
+            "clear",
+            "unambiguous"
+          ],
+          "mistake": "Do not confuse ambiguous with ambitious (wanting success). The noun is ambiguity.",
+          "note": "Often used about wording, instructions and legal texts.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "convey",
+          "pos": "verb",
+          "ipa": "/kənˈveɪ/",
+          "definition": "to communicate an idea, a feeling or a piece of information to someone",
+          "mn": "(санаа, мэдээлэл, мэдрэмжийг) хүргэх, илэрхийлэх",
+          "examples": [
+            "The email conveyed the wrong tone: it sounded angry, but I was only in a hurry.",
+            "Please convey my thanks to the whole team."
+          ],
+          "collocations": [
+            "convey a message",
+            "convey information",
+            "convey respect",
+            "convey the impression that"
+          ],
+          "synonyms": [
+            "communicate",
+            "express"
+          ],
+          "antonyms": [],
+          "mistake": "The person is not the direct object: say \"convey my thanks to him\", not \"convey him my thanks\".",
+          "note": "Neutral to formal; more common in writing than in casual speech.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "articulate",
+          "pos": "adjective",
+          "ipa": "/ɑːˈtɪkjələt/",
+          "definition": "able to express your ideas clearly and effectively in words",
+          "mn": "санаагаа тодорхой, ойлгомжтой илэрхийлж чаддаг",
+          "examples": [
+            "She is an articulate speaker who rarely needs notes.",
+            "He was too nervous to be articulate in the interview."
+          ],
+          "collocations": [
+            "an articulate speaker",
+            "highly articulate",
+            "articulate and confident",
+            "an articulate explanation"
+          ],
+          "synonyms": [
+            "eloquent",
+            "well-spoken"
+          ],
+          "antonyms": [
+            "inarticulate"
+          ],
+          "mistake": "The adjective ends /-lət/ and the verb \"to articulate\" ends /-leɪt/. Articulate is about clarity, not about speaking a lot, and it is not used for languages (say \"fluent in English\").",
+          "note": "Positive; used about speakers and writers. The opposite is inarticulate.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "correspondence",
+          "pos": "noun",
+          "ipa": "/ˌkɒrəˈspɒndəns/",
+          "definition": "the letters and emails that people send and receive; the activity of writing to each other",
+          "mn": "захидал харилцаа, бичгийн харилцаа (захидал, и-мэйл)",
+          "examples": [
+            "All correspondence with the client must be kept for seven years.",
+            "Please address any further correspondence to the finance department."
+          ],
+          "collocations": [
+            "business correspondence",
+            "email correspondence",
+            "an exchange of correspondence",
+            "deal with correspondence"
+          ],
+          "synonyms": [
+            "letters",
+            "emails"
+          ],
+          "antonyms": [],
+          "mistake": "Correspondence is uncountable: \"a lot of correspondence\", not \"correspondences\". Note the ending -ence.",
+          "note": "Formal. In everyday speech people say \"emails\" or \"messages\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "colloquial",
+          "pos": "adjective",
+          "ipa": "/kəˈləʊkwiəl/",
+          "definition": "used in normal informal conversation but not in formal speech or writing",
+          "mn": "ярианы хэлний, албан бус (ярианд хэрэглэдэг)",
+          "examples": [
+            "\"Loads of\" is a colloquial way of saying \"a large number of\".",
+            "The report was spoiled by a few colloquial expressions."
+          ],
+          "collocations": [
+            "colloquial English",
+            "a colloquial expression",
+            "a colloquial term",
+            "colloquial speech"
+          ],
+          "synonyms": [
+            "informal",
+            "conversational"
+          ],
+          "antonyms": [
+            "formal",
+            "literary"
+          ],
+          "mistake": "Colloquial is not the same as rude or slang: a colloquial phrase is normal and correct in conversation, only too casual for formal writing. Do not confuse it with \"colloquium\" (an academic meeting).",
+          "note": "Dictionaries usually label such words \"informal\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "verbose",
+          "pos": "adjective",
+          "ipa": "/vɜːˈbəʊs/",
+          "definition": "using more words than are needed",
+          "mn": "үг олонтой, илүү үгтэй, урт хэллэгтэй",
+          "examples": [
+            "His emails are so verbose that people stop reading after the first paragraph.",
+            "Cut the verbose introduction and begin with the main point."
+          ],
+          "collocations": [
+            "a verbose style",
+            "a verbose explanation",
+            "overly verbose",
+            "verbose and confusing"
+          ],
+          "synonyms": [
+            "wordy",
+            "long-winded"
+          ],
+          "antonyms": [
+            "concise",
+            "succinct"
+          ],
+          "mistake": "Verbose describes the style, not the amount of information: a detailed report is not necessarily verbose. Stress the second syllable: verBOSE.",
+          "note": "Negative and fairly formal; the everyday words are \"wordy\" and \"long-winded\".",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "discretion",
+          "pos": "noun",
+          "ipa": "/dɪˈskreʃn/",
+          "definition": "careful judgement about what to say or do, especially to keep private information secret; the freedom to decide for yourself",
+          "mn": "болгоомж, нууц хадгалах чадвар; мөн өөрийн үзэмжээр шийдэх эрх",
+          "examples": [
+            "The assistant handles confidential files with great discretion.",
+            "Extra leave is granted at the manager's discretion."
+          ],
+          "collocations": [
+            "use your discretion",
+            "at your discretion",
+            "with discretion",
+            "exercise discretion"
+          ],
+          "synonyms": [
+            "tact",
+            "judgement"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse discreet (careful, private) with discrete (separate). Discretion is the noun for the first one.",
+          "note": "Formal. \"At the manager's discretion\" is very common in HR documents and policies.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "reading": {
+        "id": "r-choosing-your-register",
+        "title": "Dear colleagues, hi all, hey guys: choosing your register at work",
+        "genre": "article",
+        "text": [
+          "Last spring, Tomas Ward, a project manager at an invented firm called Larkfield Logistics, sent two messages within ten minutes. To his team he wrote: \"Hi all, quick one: can someone sort out the Hartley delivery today? Cheers.\" To the client's finance director he wrote: \"Dear Ms Adeyemi, I am writing to confirm the arrangements for Thursday's delivery, and I should be grateful if you would let me know whether the revised invoice is acceptable.\" Both messages were perfectly good. What differed was the register: the level of formality that a speaker or writer chooses to suit the situation. Most people switch register without thinking in their first language. In a second language the switch is harder, and at work the cost of getting it wrong is higher than almost anywhere else.",
+          "Linguists usually describe three broad levels. Informal language is relaxed and often colloquial: it uses contractions, short phrases, phrasal verbs and expressions that belong to speech, such as \"get back to me\" or \"sort it out\". Neutral language is the safe middle: clear, polite and suitable for most readers. Formal language is more distant and precise. It prefers longer, often Latin-based words (ascertain rather than find out), avoids contractions and uses structures such as the passive to sound objective. Choosing between the levels depends on three questions. Who is reading? What is the medium? And what do I want to achieve? A note to a close colleague, a legal notice and a post on the company chat all call for different answers.",
+          "Correspondence is where register is most visible, because the reader cannot ask what you meant. A tactful writer chooses words that protect the relationship as well as convey the message. Compare \"You didn't send the figures\" with \"I don't seem to have received the figures; could you check whether they were sent?\" The second version accuses nobody. It is also what many managers mean by being courteous: showing respect through small choices of language, such as please, thank you and an indirect request instead of an order.",
+          "Formality, however, is not the same as complexity. A common mistake is to believe that the longer a sentence is, the more professional it sounds. Verbose writing, full of words that add nothing (\"at this point in time\" instead of \"now\"), tires the reader and hides the message. Good professional writing is concise: it says what is needed in as few words as possible without sounding abrupt. Jargon creates a similar problem. Terms such as \"touch base\" or \"circle back\" may feel efficient inside one team, but a client or a new colleague may not understand them. A useful test is to ask whether an intelligent outsider would follow the sentence.",
+          "Ambiguity is the other enemy. An ambiguous sentence can be read in more than one way, and in a work email the wrong reading can be expensive. \"We will review the proposal next week\": does the review start next week, or finish then? \"Please reply by Friday\": before Friday, or on Friday itself? Careful writers add the missing detail: \"We will begin reviewing the proposal on Monday and send you our decision by the end of that week.\"",
+          "Speaking brings its own demands. An articulate speaker can express complex ideas clearly and in a logical order, but that does not mean using difficult words. Discretion matters too: knowing what not to say, and whom not to copy into a message. An email that criticises a colleague should never be sent to a group, however politely it is written.",
+          "How can learners, and professionals in any language, improve? Three habits help. First, read real workplace documents (reports, notices, letters) and notice the phrases they repeat. Second, keep a small bank of formal equivalents, so that \"find out\", \"put off\" and \"sort out\" each have a more formal partner ready. Third, mirror the register of the person you are writing to: if a client begins with \"Dear Mr Hall\" and ends with \"Yours sincerely\", answer in the same way, and move to a lighter tone only when they do. None of this requires perfect English. It requires attention to the reader."
+        ],
+        "source": "Fluent Path original article",
+        "glossary": [
+          {
+            "term": "abrupt",
+            "meaning": "sudden and rather rude because it is too short or direct",
+            "mn": "огцом, хурц, бүдүүлэг товчхон"
+          },
+          {
+            "term": "call for",
+            "meaning": "to need or require something",
+            "mn": "шаардах, хэрэгтэй болгох"
+          },
+          {
+            "term": "mirror",
+            "meaning": "to copy someone's behaviour or style",
+            "mn": "дууриах, ижил хэв маягаар хариулах"
+          },
+          {
+            "term": "touch base",
+            "meaning": "to make brief contact with someone (business jargon)",
+            "mn": "товч холбоо барих (бизнесийн жаргон)"
+          },
+          {
+            "term": "circle back",
+            "meaning": "to return to a subject later (business jargon)",
+            "mn": "дараа нь тухайн асуудал руу эргэж орох (бизнесийн жаргон)"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main point of the article?",
+            "options": [
+              "Formal English is always better than informal English",
+              "Professional writing should match the reader, the medium and the purpose, and be clear rather than long",
+              "Managers should never write short messages",
+              "Jargon makes a message sound more professional"
+            ],
+            "answer": 1,
+            "explanation": "The article describes three levels of register and says to choose according to who is reading, the medium and the goal, and to value clarity."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The writer says that changing register is usually easier in a person's first language than in a second language.",
+            "answer": "true",
+            "explanation": "Paragraph 1: \"Most people switch register without thinking in their first language. In a second language the switch is harder.\""
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The writer believes that long sentences make a text sound more professional.",
+            "answer": "false",
+            "explanation": "Paragraph 4 calls this \"a common mistake\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The article says that Ms Adeyemi replied to Tomas Ward's email on the same day.",
+            "answer": "not_given",
+            "explanation": "The article never says whether or when she replied."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The writer advises answering a formal message in a casual tone, so that you appear friendly.",
+            "answer": "false",
+            "explanation": "Paragraph 7: answer in the same register and \"move to a lighter tone only when they do\"."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Which wordy phrase does the writer suggest replacing with \"now\"?",
+            "answers": [
+              "at this point in time"
+            ],
+            "match": "exact",
+            "explanation": "Paragraph 4: \"at this point in time\" instead of \"now\"."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Match each paragraph with its subject.",
+            "pairs": [
+              [
+                "Paragraph 2",
+                "the three levels of register and three questions to ask"
+              ],
+              [
+                "Paragraph 3",
+                "politeness in written messages"
+              ],
+              [
+                "Paragraph 4",
+                "long sentences and technical terms that hide the message"
+              ],
+              [
+                "Paragraph 5",
+                "sentences that can be read in two ways"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Register means the level of {1} that you choose for a situation. Good professional writing is {2} rather than long-winded, and it avoids {3} that outsiders cannot follow. It also avoids {4} sentences that can be read in two ways.",
+            "bank": [
+              "formality",
+              "concise",
+              "jargon",
+              "ambiguous",
+              "verbose",
+              "colloquial"
+            ],
+            "answers": [
+              "formality",
+              "concise",
+              "jargon",
+              "ambiguous"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "purpose",
+            "prompt": "Why does the writer begin with Tomas Ward's two messages?",
+            "options": [
+              "To prove that Tomas made a serious mistake",
+              "To explain how logistics companies work",
+              "To show that clients prefer informal emails",
+              "To show that one person can write differently to different readers and be right both times"
+            ],
+            "answer": 3,
+            "explanation": "The article says \"Both messages were perfectly good\": the difference was register."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, the word \"convey\" is closest in meaning to",
+            "options": [
+              "hide",
+              "communicate",
+              "repeat",
+              "delay"
+            ],
+            "answer": 1,
+            "explanation": "To convey a message is to communicate it."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "prompt": "What would the writer probably advise a manager who is writing to a new client?",
+            "options": [
+              "Use as much jargon as possible to show expertise",
+              "Write the email in the most colloquial style",
+              "Send the message to the whole department",
+              "Avoid expressions such as \"touch base\" unless the client uses them first"
+            ],
+            "answer": 3,
+            "explanation": "Paragraph 4 says that clients may not understand jargon; paragraph 7 suggests mirroring the other person."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude towards learners of English?",
+            "options": [
+              "Encouraging: attention to the reader matters more than perfect English",
+              "Critical: most learners write too informally",
+              "Doubtful: formal English is too hard to learn",
+              "Neutral: the writer does not mention learners at all"
+            ],
+            "answer": 0,
+            "explanation": "Paragraph 7: \"None of this requires perfect English. It requires attention to the reader.\""
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Please keep your answers ___: one or two sentences is enough.",
+          "answers": [
+            "concise"
+          ],
+          "options": [
+            "ambiguous",
+            "colloquial",
+            "concise",
+            "verbose"
+          ],
+          "explanation": "Concise means short and clear."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "jargon",
+              "special words used by one profession"
+            ],
+            [
+              "tactful",
+              "careful not to upset other people"
+            ],
+            [
+              "ambiguous",
+              "can be understood in two ways"
+            ],
+            [
+              "verbose",
+              "using more words than necessary"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The contract was so ___ that both companies claimed it supported their view.",
+          "answers": [
+            "ambiguous"
+          ],
+          "options": [
+            "courteous",
+            "articulate",
+            "ambiguous",
+            "concise"
+          ],
+          "explanation": "Ambiguous wording allows more than one reading."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is the most tactful?",
+          "options": [
+            "The report needs a few changes; could we go through it together?",
+            "You wrote this report badly.",
+            "This report is useless.",
+            "Do it again."
+          ],
+          "answer": 0,
+          "explanation": "It makes a suggestion and protects the relationship."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"The extra leave is granted at the manager's discretion.\" This means that",
+          "options": [
+            "the manager must always give it",
+            "the leave is secret",
+            "the manager has not decided yet",
+            "the manager decides whether to give it"
+          ],
+          "answer": 3,
+          "explanation": "At someone's discretion = they are free to decide."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word best describes a speaker who expresses complex ideas clearly and in a logical order?",
+          "options": [
+            "verbose",
+            "articulate",
+            "courteous",
+            "colloquial"
+          ],
+          "answer": 1,
+          "explanation": "Articulate = able to express ideas clearly."
+        }
+      ]
+    },
+    {
+      "id": "b2p-08-l2",
+      "title": "From \"find out\" to \"ascertain\": formal register",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Replace phrasal verbs with their formal equivalents (find out → ascertain, set up → establish, speed up → expedite)",
+        "Move a message up and down the scale from informal to formal without mixing registers",
+        "Take part in a formal telephone conversation with a supplier"
+      ],
+      "warmup": {
+        "intro": "Phrasal verbs are the heart of everyday English, but in a formal letter they can sound too casual. Before the lesson, try to match the register of each sentence.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence would you expect to find in a formal letter to a client?",
+            "options": [
+              "Sorry, but we can't carry on with the deal.",
+              "We're not up for it any more.",
+              "It's a no from us, I'm afraid.",
+              "We regret that we are unable to proceed with the agreement."
+            ],
+            "answer": 3,
+            "explanation": "Regret that, unable to and proceed with are formal."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which single verb is a formal equivalent of \"set up\" in \"set up a committee\"?",
+            "options": [
+              "omit",
+              "establish",
+              "rectify",
+              "expedite"
+            ],
+            "answer": 1,
+            "explanation": "Establish a committee = set up a committee."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "ascertain",
+          "pos": "verb",
+          "ipa": "/ˌæsəˈteɪn/",
+          "definition": "to find out something and be certain about it, usually by checking",
+          "mn": "шалгаж тодорхой болгох, мэдэж авах (албан)",
+          "examples": [
+            "The inspectors visited the site to ascertain the cause of the fire.",
+            "We need to ascertain whether the goods were damaged before or after delivery."
+          ],
+          "collocations": [
+            "ascertain the facts",
+            "ascertain the cause",
+            "ascertain whether",
+            "difficult to ascertain"
+          ],
+          "synonyms": [
+            "establish",
+            "determine"
+          ],
+          "antonyms": [],
+          "mistake": "Ascertain is followed directly by an object or by whether / that. Do not add \"out\": not \"ascertain out the facts\".",
+          "note": "Formal; the everyday verb is \"find out\". The stress is on the last syllable: ascerTAIN.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "commence",
+          "pos": "verb",
+          "ipa": "/kəˈmens/",
+          "definition": "to begin (formal)",
+          "mn": "эхлэх, ажиллагаа эхлүүлэх (албан)",
+          "examples": [
+            "The ceremony will commence at ten o'clock.",
+            "Work on the new building is due to commence in March."
+          ],
+          "collocations": [
+            "commence work",
+            "commence proceedings",
+            "due to commence",
+            "commence at"
+          ],
+          "synonyms": [
+            "begin",
+            "start"
+          ],
+          "antonyms": [
+            "finish",
+            "conclude"
+          ],
+          "mistake": "In casual speech \"Shall we commence?\" sounds comic. Say \"Shall we start?\" and keep commence for announcements, schedules and legal texts.",
+          "note": "Formal. Typical in programmes, timetables and legal documents. The noun is commencement.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "terminate",
+          "pos": "verb",
+          "ipa": "/ˈtɜːmɪneɪt/",
+          "definition": "to end something officially, for example a contract or an agreement",
+          "mn": "албан ёсоор дуусгах, цуцлах (гэрээ, үйлчилгээ)",
+          "examples": [
+            "The company terminated his contract after six months.",
+            "This agreement may be terminated by either party with thirty days' notice."
+          ],
+          "collocations": [
+            "terminate a contract",
+            "terminate an agreement",
+            "terminate employment",
+            "terminate a service"
+          ],
+          "synonyms": [
+            "end",
+            "cancel"
+          ],
+          "antonyms": [
+            "begin",
+            "commence"
+          ],
+          "mistake": "Terminate suggests a formal, deliberate ending. Do not use it for a lesson or a film that simply ends: say \"The film ends at nine\".",
+          "note": "Formal; common in legal and business documents. \"Terminate someone's employment\" often means dismiss.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "conduct",
+          "pos": "verb",
+          "ipa": "/kənˈdʌkt/",
+          "definition": "to organise and carry out an activity such as a survey, an investigation or an interview",
+          "mn": "(судалгаа, шалгалт, ярилцлага) явуулах, зохион байгуулж гүйцэтгэх",
+          "examples": [
+            "The firm conducted a survey of two thousand customers.",
+            "Interviews will be conducted by a panel of three managers."
+          ],
+          "collocations": [
+            "conduct a survey",
+            "conduct an investigation",
+            "conduct an interview",
+            "conduct business"
+          ],
+          "synonyms": [
+            "carry out"
+          ],
+          "antonyms": [],
+          "mistake": "The stress changes: the verb is conDUCT, the noun is CONduct (behaviour). Do not say \"make a survey\"; use conduct or carry out.",
+          "note": "A common formal replacement for \"carry out\". \"Conduct yourself\" means \"behave\".",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "establish",
+          "pos": "verb",
+          "ipa": "/ɪˈstæblɪʃ/",
+          "definition": "to set up an organisation or system; to find out and prove the facts",
+          "mn": "байгуулах, үүсгэн тогтоох; (баримтаар) тогтоох",
+          "examples": [
+            "The company was established in the north of England by two engineers.",
+            "The inquiry aims to establish who was responsible for the error."
+          ],
+          "collocations": [
+            "establish a committee",
+            "establish a reputation",
+            "establish the facts",
+            "well established"
+          ],
+          "synonyms": [
+            "set up",
+            "found"
+          ],
+          "antonyms": [],
+          "mistake": "In the passive you need was: \"The company was established in 1998\", not \"The company established in 1998\".",
+          "note": "Neutral to formal. As a formal equivalent of \"set up\" or of \"find out\" (establish the facts).",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "devise",
+          "pos": "verb",
+          "ipa": "/dɪˈvaɪz/",
+          "definition": "to invent or plan a method, a system or a plan by careful thought",
+          "mn": "(арга, төлөвлөгөө, тогтолцоо) зохион бүтээх, боловсруулах",
+          "examples": [
+            "The team devised a simple system for tracking complaints.",
+            "She devised a plan to reduce waiting times."
+          ],
+          "collocations": [
+            "devise a plan",
+            "devise a strategy",
+            "devise a scheme",
+            "devise a method"
+          ],
+          "synonyms": [
+            "invent",
+            "design",
+            "come up with"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse the verb devise /-aɪz/ with the noun device /-aɪs/ (a machine or tool).",
+          "note": "Formal; in speech people say \"come up with\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "omit",
+          "pos": "verb",
+          "ipa": "/əˈmɪt/",
+          "definition": "to leave something out, by mistake or on purpose",
+          "mn": "орхигдуулах, хасах, оруулахгүй орхих",
+          "examples": [
+            "The report omitted several key figures.",
+            "Please do not omit your phone number from the form."
+          ],
+          "collocations": [
+            "omit a detail",
+            "omit to mention",
+            "accidentally omit",
+            "omitted from"
+          ],
+          "synonyms": [
+            "leave out",
+            "exclude"
+          ],
+          "antonyms": [
+            "include"
+          ],
+          "mistake": "Spelling: one m in omit, but the t is doubled in omitted and omitting. Learners often write \"ommit\".",
+          "note": "Formal; \"leave out\" in speech. The noun is omission.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "expedite",
+          "pos": "verb",
+          "ipa": "/ˈekspədaɪt/",
+          "definition": "to make a process or a task happen more quickly",
+          "mn": "(үйл явц, ажлыг) түргэсгэх, хурдасгах (албан)",
+          "examples": [
+            "We will expedite your order if you pay the extra fee.",
+            "The manager agreed to expedite the visa application."
+          ],
+          "collocations": [
+            "expedite delivery",
+            "expedite a request",
+            "expedite the process",
+            "expedite matters"
+          ],
+          "synonyms": [
+            "speed up",
+            "accelerate"
+          ],
+          "antonyms": [
+            "delay",
+            "hold up"
+          ],
+          "mistake": "Expedite is about speed, not about sending: do not confuse it with expel (to force someone to leave) or expedition (a journey).",
+          "note": "Formal and business English; the everyday phrase is \"speed up\".",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "rectify",
+          "pos": "verb",
+          "ipa": "/ˈrektɪfaɪ/",
+          "definition": "to put right something that is wrong",
+          "mn": "засч залруулах, алдааг арилгах",
+          "examples": [
+            "We apologise for the mistake and will rectify it immediately.",
+            "The fault was rectified within an hour."
+          ],
+          "collocations": [
+            "rectify a mistake",
+            "rectify the situation",
+            "rectify an error",
+            "rectify a problem"
+          ],
+          "synonyms": [
+            "correct",
+            "put right",
+            "sort out"
+          ],
+          "antonyms": [],
+          "mistake": "Rectify is for faults and errors in a product or a process. For a student's grammar mistake, say \"correct\". The ending is pronounced /faɪ/.",
+          "note": "Formal; common in complaints and customer-service replies.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "formal-register",
+      "speaking": {
+        "id": "s-supplier-phone-call",
+        "type": "roleplay",
+        "prompt": "You are Alex Morgan, the operations manager at Larkfield Logistics (an invented company). You phone Ms Reyes at Brightwater Packaging, your supplier. Your last delivery of 500 boxes arrived two days late, and 120 of the boxes were damaged. Speak formally and politely but firmly. Explain the problem, ask her to ascertain the cause, request replacement boxes by a specific date, and ask what the company will do about the extra costs. Use at least four of the formal verbs from this lesson (ascertain, commence, terminate, conduct, establish, devise, omit, expedite, rectify).",
+        "promptMn": "Та Larkfield Logistics (зохиомол компани)-ийн үйл ажиллагааны менежер Alex Morgan. Нийлүүлэгч Brightwater Packaging-ийн Ms Reyes руу утасдана. 500 хайрцаг хоёр өдөр хоцорч ирсэн бөгөөд 120 нь гэмтсэн. Албан ёсны, эелдэг боловч хатуу ярь: асуудлыг тайлбарла, шалтгааныг тогтоохыг хүс, солих хайрцгийг тодорхой огноогоор хүс, нэмэлт зардлын талаар асуу. Энэ хичээлийн албан ёсны үйл үгээс дор хаяж дөрвийг хэрэглэ.",
+        "points": [
+          "A polite opening: who you are and why you are calling",
+          "The problem: late delivery and damaged boxes (give numbers)",
+          "A request to ascertain the cause",
+          "A request for replacements by a clear date (expedite)",
+          "The extra costs and what you expect",
+          "A polite closing and a summary of what has been agreed"
+        ],
+        "phrases": [
+          "I am calling regarding…",
+          "I should like to…",
+          "I would be grateful if you could…",
+          "Could you please ascertain…?",
+          "We would appreciate it if the matter could be rectified…",
+          "I regret to say that…"
+        ],
+        "targetWords": [
+          "ascertain",
+          "rectify",
+          "expedite",
+          "conduct",
+          "establish",
+          "devise"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "Good morning, Ms Reyes. This is Alex Morgan from Larkfield Logistics. Thank you for taking my call. I am calling regarding the delivery of five hundred boxes that arrived on Tuesday. I regret to say that it arrived two days late, and a hundred and twenty of the boxes were damaged. I would be grateful if you could ascertain what went wrong, and perhaps conduct a short inspection of your packing process. More importantly, we need replacements as soon as possible. Could you expedite a new delivery, so that the boxes reach us by next Monday? I should also like to establish who will cover the extra costs, since we had to hire temporary staff to repack the order. If the matter can be rectified quickly, we shall be happy to continue our cooperation. Perhaps you could confirm the details in an email by the end of today? Thank you very much for your help, Ms Reyes. I look forward to hearing from you."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"The inspectors visited the site to ascertain the cause of the fire.\" What does ascertain mean here?",
+          "options": [
+            "start officially",
+            "cancel",
+            "find out for certain",
+            "leave out"
+          ],
+          "answer": 2,
+          "explanation": "Ascertain = to find out and be certain."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "We apologise for the error and will ___ it immediately.",
+          "answers": [
+            "rectify"
+          ],
+          "options": [
+            "rectify",
+            "commence",
+            "omit",
+            "terminate"
+          ],
+          "explanation": "Rectify = put right."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each phrasal verb with its formal equivalent.",
+          "pairs": [
+            [
+              "find out",
+              "ascertain"
+            ],
+            [
+              "leave out",
+              "omit"
+            ],
+            [
+              "come up with",
+              "devise"
+            ],
+            [
+              "speed up",
+              "expedite"
+            ]
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence in a formal register. Use the word given.",
+          "sentence": "The firm set up a committee to look into the complaint.",
+          "keyword": "established",
+          "answers": [
+            "The firm established a committee to investigate the complaint",
+            "The company established a committee to investigate the complaint"
+          ],
+          "explanation": "Set up → established; look into → investigate."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Work on the new library is due to ___ in September.",
+          "answers": [
+            "commence"
+          ],
+          "options": [
+            "commence",
+            "omit",
+            "rectify",
+            "devise"
+          ],
+          "explanation": "Commence = begin; formal."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The agency will conduct about a survey of local businesses.",
+            "The agency will conduct out a survey of local businesses.",
+            "The agency will conduct a survey of local businesses.",
+            "The agency will conduct to a survey of local businesses."
+          ],
+          "answer": 2,
+          "explanation": "Conduct takes a direct object; no particle or preposition."
+        }
+      ]
+    },
+    {
+      "id": "b2p-08-l3",
+      "title": "Meetings that work: speaking formally",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 9 professional verbs for meetings and presentations (reiterate, elaborate, substantiate, liaise, concur, debrief, forestall, paraphrase, circulate)",
+        "Understand a podcast interview and identify advice, examples and the speaker's attitude",
+        "Stress formal multi-syllable verbs correctly and give a short professional presentation"
+      ],
+      "warmup": {
+        "intro": "Meetings can be helpful or a complete waste of time. Think about the last meeting you attended. What made it useful or useless? Then try the questions.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "In a podcast about meetings, which advice would you expect to hear?",
+            "options": [
+              "Never write anything down in a meeting",
+              "Send the agenda before the meeting so that people can prepare",
+              "Always speak for as long as possible",
+              "Avoid making any decisions"
+            ],
+            "answer": 1,
+            "explanation": "Preparation, structure and follow-up are the usual advice."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "To \"circulate\" a document means to",
+            "options": [
+              "delete it",
+              "translate it",
+              "keep it secret",
+              "send it to a group of people"
+            ],
+            "answer": 3,
+            "explanation": "Circulate = pass round or distribute."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "reiterate",
+          "pos": "verb",
+          "ipa": "/riˈɪtəreɪt/",
+          "definition": "to say something again in order to emphasise it",
+          "mn": "(онцлохын тулд) давтан хэлэх, дахин тодруулах",
+          "examples": [
+            "I would like to reiterate that the deadline cannot be moved.",
+            "She reiterated her support for the plan at the end of the meeting."
+          ],
+          "collocations": [
+            "reiterate a point",
+            "reiterate our commitment",
+            "worth reiterating",
+            "reiterate that"
+          ],
+          "synonyms": [
+            "restate",
+            "repeat"
+          ],
+          "antonyms": [],
+          "mistake": "Do not say \"reiterate again\": the prefix re- already means again. Reiterate is for your own main point, not for repeating what someone else said.",
+          "note": "Formal; common in speeches, meetings and official statements. The stress is on the second syllable: reITerate.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "elaborate",
+          "pos": "verb",
+          "ipa": "/ɪˈlæbəreɪt/",
+          "definition": "to give more details about something you have said",
+          "mn": "дэлгэрэнгүй тайлбарлах, нарийвчлан ярих",
+          "examples": [
+            "Could you elaborate on the second point?",
+            "He declined to elaborate on the reasons for his decision."
+          ],
+          "collocations": [
+            "elaborate on",
+            "elaborate further",
+            "decline to elaborate",
+            "elaborate on a point"
+          ],
+          "synonyms": [
+            "expand on",
+            "go into detail"
+          ],
+          "antonyms": [],
+          "mistake": "Elaborate is followed by on, not about: \"elaborate on this point\". The adjective (an elaborate plan = complicated) ends in /-ət/, the verb in /-eɪt/.",
+          "note": "Neutral to formal; common in interviews and meetings: \"Could you elaborate?\"",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "substantiate",
+          "pos": "verb",
+          "ipa": "/səbˈstænʃieɪt/",
+          "definition": "to give evidence that shows a claim or statement is true",
+          "mn": "(баримт, нотолгоогоор) батлах, үнэн гэдгийг нотлох",
+          "examples": [
+            "The article makes serious accusations but fails to substantiate them.",
+            "You will need figures to substantiate that claim."
+          ],
+          "collocations": [
+            "substantiate a claim",
+            "substantiate an allegation",
+            "fail to substantiate",
+            "substantiate with evidence"
+          ],
+          "synonyms": [
+            "back up",
+            "prove",
+            "verify"
+          ],
+          "antonyms": [
+            "disprove"
+          ],
+          "mistake": "Do not confuse substantiate with substitute (to replace one thing with another).",
+          "note": "Formal; used in legal, academic and business contexts. The adjective is unsubstantiated (an unsubstantiated rumour).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "liaise",
+          "pos": "verb",
+          "ipa": "/liˈeɪz/",
+          "definition": "to communicate and work with another person or organisation so that you understand each other",
+          "mn": "холбоо тогтоож хамтран ажиллах, зохицуулах",
+          "examples": [
+            "Our office will liaise with the local council about the road closure.",
+            "She is responsible for liaising between the engineers and the customers."
+          ],
+          "collocations": [
+            "liaise with",
+            "liaise between",
+            "liaise closely",
+            "liaise with the police"
+          ],
+          "synonyms": [
+            "coordinate",
+            "communicate"
+          ],
+          "antonyms": [],
+          "mistake": "Liaise needs with: \"liaise with the team\", not \"liaise the team\". The noun is liaison /liˈeɪzn/, which has the same unusual spelling.",
+          "note": "Mainly British; professional register. A \"liaison officer\" is the person who does this job.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "concur",
+          "pos": "verb",
+          "ipa": "/kənˈkɜː/",
+          "definition": "to agree with someone or with an opinion",
+          "mn": "санал нийлэх, ижил байр суурьтай байх (албан)",
+          "examples": [
+            "I concur with the committee's conclusion.",
+            "The two experts concurred that the building was unsafe."
+          ],
+          "collocations": [
+            "concur with",
+            "concur that",
+            "I concur",
+            "fully concur"
+          ],
+          "synonyms": [
+            "agree"
+          ],
+          "antonyms": [
+            "disagree",
+            "differ"
+          ],
+          "mistake": "Say \"concur with someone / something\", not \"concur to\". The past forms double the r: concurred, concurring.",
+          "note": "Formal and rare in everyday speech; in a normal conversation say \"I agree\".",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "debrief",
+          "pos": "verb",
+          "ipa": "/ˌdiːˈbriːf/",
+          "definition": "to hold a meeting after an event or task to discuss what happened and what you learned",
+          "mn": "ажил, үйл явдлын дараа үр дүн, сургамжийг хэлэлцэх (debrief хийх)",
+          "examples": [
+            "The team debriefed for an hour after the client presentation.",
+            "Please debrief the new staff at the end of their first week."
+          ],
+          "collocations": [
+            "debrief the team",
+            "debrief after",
+            "a quick debrief",
+            "debrief on"
+          ],
+          "synonyms": [
+            "review"
+          ],
+          "antonyms": [
+            "brief"
+          ],
+          "mistake": "You brief a team before a task and debrief it afterwards. The noun is a debrief or a debriefing.",
+          "note": "Neutral business English; also used by the police and the military.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "forestall",
+          "pos": "verb",
+          "ipa": "/fɔːˈstɔːl/",
+          "definition": "to act first in order to deal with a problem, question or criticism before it happens",
+          "mn": "(асуудал, шүүмжлэл, эсэргүүцлийг) урьдчилан таслан зогсоох, өмнөөс нь хариу бэлдэх",
+          "examples": [
+            "She forestalled the criticism by mentioning the high cost herself.",
+            "You can forestall most objections if you prepare the figures in advance."
+          ],
+          "collocations": [
+            "forestall criticism",
+            "forestall a question",
+            "forestall an objection",
+            "forestall a problem"
+          ],
+          "synonyms": [
+            "pre-empt",
+            "head off",
+            "prevent"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse forestall with forecast (to predict). To forestall something you do not only guess what will happen, you act first so that it cannot happen. Stress: foreSTALL.",
+          "note": "Formal-neutral; common in politics and business.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "paraphrase",
+          "pos": "verb",
+          "ipa": "/ˈpærəfreɪz/",
+          "definition": "to say something again in different words, usually to make it clearer or shorter",
+          "mn": "өөр үгээр дахин хэлэх, утгыг нь хадгалан өөрчлөн хэлэх",
+          "examples": [
+            "Let me paraphrase your question to check that I have understood it.",
+            "In your report, paraphrase the source rather than copying it word for word."
+          ],
+          "collocations": [
+            "paraphrase a question",
+            "paraphrase a quotation",
+            "paraphrase in your own words",
+            "loosely paraphrased"
+          ],
+          "synonyms": [
+            "rephrase",
+            "reword"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: PARaphrase. It is also a noun: \"a paraphrase of the text\". Do not use \"translate\" for rewording in the same language.",
+          "note": "Neutral; essential in academic writing and in listening skills.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "circulate",
+          "pos": "verb",
+          "ipa": "/ˈsɜːkjəleɪt/",
+          "definition": "to send or pass something, such as a document, to a group of people",
+          "mn": "(баримт бичгийг) хүмүүст тараах, түгээх",
+          "examples": [
+            "The agenda will be circulated to all participants on Monday.",
+            "Please circulate the draft report before the meeting."
+          ],
+          "collocations": [
+            "circulate a document",
+            "circulate the minutes",
+            "circulate widely",
+            "circulate among staff"
+          ],
+          "synonyms": [
+            "distribute",
+            "send round"
+          ],
+          "antonyms": [],
+          "mistake": "Say \"circulate the minutes to the team\", not \"circulate the team the minutes\". Without an object it can mean to move around (rumours circulate).",
+          "note": "Formal / business; also about blood, air and rumours.",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "pronunciation": "formal-word-stress",
+      "listening": {
+        "id": "l-the-working-voice",
+        "title": "The Working Voice: how to speak in meetings",
+        "kind": "podcast",
+        "context": "On a podcast about communication at work, the host Hannah interviews the communication coach Daniel Okafor about running and speaking in meetings.",
+        "speakers": [
+          {
+            "name": "Hannah",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Daniel",
+            "voice": "male",
+            "accent": "en-IE"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Hannah",
+            "text": "Hello and welcome to The Working Voice, the podcast about communication at work. I'm Hannah Clarke, and today we're talking about meetings, and how to speak in them so that people actually listen. My guest is Daniel Okafor, a communication coach who works with managers. Daniel, welcome."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Thanks, Hannah. Great to be here."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Let's start with the obvious question. Why do so many meetings feel like a waste of time?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Well, in my experience it's usually because nobody has decided what the meeting is for. If the agenda isn't circulated in advance, people turn up unprepared, and half the time is spent working out why they're there. So my first rule is simple: circulate the agenda at least a day before, with a clear purpose for each item."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "And once you're in the room, what makes someone sound professional?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "I think a lot of people believe it's about using formal words. It isn't, really. It's about structure. Say what you want from the meeting, give your main points, and then reiterate the key decision at the end. Repetition feels unnatural on paper, but when people are listening, it's what keeps them with you."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "So reiterate the main point, even if everyone has heard it."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Exactly. Something like, \"To reiterate, we need approval for the budget by Friday.\" Short, clear, and then you stop."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "What about when someone challenges you? I always freeze a bit."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Most of us do. I'd suggest two tricks. First, paraphrase the question before you answer. \"If I understand correctly, you're asking whether the timeline is realistic.\" That gives you a few seconds to think, and it shows respect. Second, if you've made a claim, be ready to substantiate it. Don't just say sales are down; say by how much, and compared with when."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "So, back it up with figures."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Yes. And if someone asks you to elaborate, do, but don't go on for ten minutes. Give one example and ask whether that answers the question."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "I've noticed that some people are very good at dealing with objections before anyone has even raised them."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "That's what we call forestalling. If you know the finance team will worry about the cost, you mention the cost yourself and explain how you've handled it. You look prepared, and the discussion becomes much calmer."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "How should people agree or disagree politely in a formal meeting?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "For agreement, a phrase like \"I concur with Maria's point\" is perfectly natural in a formal setting, though in a team chat you'd just say \"I agree\". For disagreement, soften it: \"I see your point, but I wonder whether we've considered the risks.\" Nobody feels attacked, and the point is still made."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "And after the meeting? Is the job done once everyone leaves the room?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Not at all. Send the minutes within twenty-four hours, with a name next to each action. If a task involves other departments, say who will liaise with whom. And if the meeting was important, hold a short debrief with your own team: what went well, what would we change? That's where people really learn."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Daniel Okafor, thank you very much."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "My pleasure, Hannah."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How to write a formal report",
+              "Practical ways to prepare, speak and follow up in meetings so that you sound professional",
+              "Why meetings should be abolished",
+              "How to learn a second language quickly"
+            ],
+            "answer": 1,
+            "explanation": "The guest covers the agenda, speaking, answering challenges, agreeing and the debrief."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "prompt": "What does Daniel think about using formal words in meetings?",
+            "options": [
+              "Formal words are the only way to sound professional",
+              "Formal words should be avoided completely",
+              "Formal words are only useful in emails",
+              "Professional speech depends more on structure than on formal vocabulary"
+            ],
+            "answer": 3,
+            "explanation": "He says it is \"not about using formal words... it's about structure\"."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Daniel, why do many meetings feel like a waste of time?",
+            "options": [
+              "Nobody has decided what the meeting is for",
+              "The rooms are too small",
+              "People arrive too early",
+              "There are never enough chairs"
+            ],
+            "answer": 0,
+            "explanation": "\"it's usually because nobody has decided what the meeting is for\"."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Daniel recommends circulating the agenda at least ___ before the meeting.",
+            "answers": [
+              "a day",
+              "one day",
+              "1 day",
+              "a day before"
+            ],
+            "explanation": "\"circulate the agenda at least a day before\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Daniel says that he has trained managers in more than twenty countries.",
+            "answer": "not_given",
+            "explanation": "The host says he works with managers; the number of countries is never mentioned."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What is the first trick Daniel suggests when someone challenges you?",
+            "options": [
+              "Change the subject at once",
+              "Ask the person to leave",
+              "Paraphrase the question before you answer",
+              "Answer as quickly as possible"
+            ],
+            "answer": 2,
+            "explanation": "\"First, paraphrase the question before you answer.\""
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What should you give when someone asks you to elaborate?",
+            "answers": [
+              "one example",
+              "an example",
+              "a single example"
+            ],
+            "match": "keywords",
+            "explanation": "\"Give one example and ask whether that answers the question.\""
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What does Daniel mean by \"forestalling\"?",
+            "options": [
+              "Interrupting other speakers",
+              "Cancelling a meeting early",
+              "Mentioning likely objections yourself before others raise them",
+              "Asking for more time"
+            ],
+            "answer": 2,
+            "explanation": "\"you mention the cost yourself and explain how you've handled it\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Daniel says that in a team chat he would write \"I concur\" instead of \"I agree\".",
+            "answer": "false",
+            "explanation": "He says that in a team chat you would just say \"I agree\"."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "The minutes should be sent within ___ hours of the meeting.",
+            "answers": [
+              "twenty-four",
+              "24",
+              "twenty four"
+            ],
+            "explanation": "\"Send the minutes within twenty-four hours\"."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "turn up",
+            "meaning": "to arrive, often without being invited or prepared",
+            "mn": "ирэх, тохиолдож ирэх"
+          },
+          {
+            "phrase": "a waste of time",
+            "meaning": "an activity that gives no useful result",
+            "mn": "цаг дэмий үрэх зүйл"
+          },
+          {
+            "phrase": "go on for ten minutes",
+            "meaning": "to continue talking for a long time",
+            "mn": "арван минут ярьсаар байх, уртасгах"
+          },
+          {
+            "phrase": "back it up with figures",
+            "meaning": "to support a claim with numbers as evidence",
+            "mn": "нотолгоог тоон мэдээллээр баталгаажуулах"
+          },
+          {
+            "phrase": "I see your point, but…",
+            "meaning": "a polite way to start disagreeing",
+            "mn": "таны санааг ойлголоо, гэхдээ… (эелдэг үгүйсгэл)"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-presentation-no-meeting-wednesday",
+        "type": "presentation",
+        "prompt": "You work for Larkfield Logistics (an invented company). Present a recommendation to the management team: introduce a \"no-meeting Wednesday\" for a three-month trial. Open formally, state the purpose, give two or three reasons (use invented figures, for example that staff spend a large share of the week in meetings), forestall one objection, reiterate your recommendation and invite questions. Use at least four words from this lesson.",
+        "promptMn": "Та Larkfield Logistics (зохиомол компани)-д ажилладаг. Удирдлагын багт санал танилцуул: гурван сарын туршилтаар «Лхагвар гарагт хурал хийхгүй» дэглэм нэвтрүүл. Албан ёсоор эхэл, зорилгоо хэл, хоёр гурван шалтгаан (зохиомол тоо хэрэглэж болно) өг, нэг эсэргүүцлийг урьдчилан хариул, саналаа давтан онцол, асуулт хүлээж ав. Энэ хичээлийн дор хаяж дөрвөн үг хэрэглэ.",
+        "points": [
+          "A formal opening and the purpose of the presentation",
+          "Reason one, substantiated with a figure",
+          "Reason two, with a short example",
+          "An objection that you forestall",
+          "A reiterated recommendation",
+          "An invitation to ask questions"
+        ],
+        "phrases": [
+          "Good morning, everyone. The purpose of this presentation is to…",
+          "I would like to begin by…",
+          "To substantiate this, …",
+          "You may be wondering whether…",
+          "To reiterate, I recommend that…",
+          "I would be happy to elaborate on any point."
+        ],
+        "targetWords": [
+          "reiterate",
+          "substantiate",
+          "forestall",
+          "circulate",
+          "liaise",
+          "elaborate"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Good morning, everyone, and thank you for your time. The purpose of this presentation is to recommend a three-month trial of a no-meeting Wednesday. I would like to make two points. First, time. Our survey suggests that staff spend nearly a third of their week in meetings, which leaves very little time for focused work. I can substantiate this: the figures will be circulated after the session. Second, results. Teams that protected one day a week for individual work reported that projects were finished earlier. Now, you may be wondering whether clients will be affected. I would like to forestall that concern. Urgent client calls will still take place, and the sales team will liaise with each department on Tuesdays to deal with anything that cannot wait. To reiterate, I recommend a trial of three months, with a short debrief at the end to decide whether to continue. I would be happy to elaborate on any point. Thank you. Are there any questions?"
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which verb means \"to say something again in order to emphasise it\"?",
+          "options": [
+            "reiterate",
+            "liaise",
+            "concur",
+            "circulate"
+          ],
+          "answer": 0,
+          "explanation": "Reiterate = repeat for emphasis."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Please ___ the agenda to all participants before Monday.",
+          "answers": [
+            "circulate"
+          ],
+          "options": [
+            "concur",
+            "substantiate",
+            "debrief",
+            "circulate"
+          ],
+          "explanation": "Circulate = send round."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "substantiate",
+              "give evidence that a claim is true"
+            ],
+            [
+              "liaise",
+              "communicate and work with another organisation"
+            ],
+            [
+              "concur",
+              "agree"
+            ],
+            [
+              "forestall",
+              "deal with something before it happens"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Could you ___ on the second point, please?",
+          "answers": [
+            "elaborate"
+          ],
+          "options": [
+            "reiterate",
+            "elaborate",
+            "liaise",
+            "debrief"
+          ],
+          "explanation": "Elaborate on = give more details about."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Let me paraphrase your question to check that I have understood it.\" Which action is described?",
+          "options": [
+            "answering it at once",
+            "ignoring it",
+            "writing it down",
+            "saying it again in different words"
+          ],
+          "answer": 3,
+          "explanation": "Paraphrase = rephrase."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The marketing team will liaise the sales department.",
+            "The marketing team will liaise with the sales department.",
+            "The marketing team will liaise to the sales department.",
+            "The marketing team will liaise about the sales department."
+          ],
+          "answer": 1,
+          "explanation": "Liaise is always followed by with."
+        }
+      ]
+    },
+    {
+      "id": "b2p-08-l4",
+      "title": "Writing formally: emails, reports and the passive",
+      "focus": "writing",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 9 words and 6 fixed phrases for formal emails (enquire, acknowledge, notify, enclose, undertake, reimburse, pertinent, prompt, outstanding)",
+        "Use the agentless and impersonal passive in emails and reports",
+        "Write a formal email of complaint and request in a consistent register"
+      ],
+      "warmup": {
+        "intro": "Formal emails follow patterns: a clear first sentence, an objective description of what happened, a polite request and a closing formula. Try the questions before you start.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "writing",
+            "prompt": "Which opening sentence is the best for a first email to a hotel you do not know?",
+            "options": [
+              "Hi, are your rooms free in March?",
+              "Hey guys, quick question about your rooms.",
+              "I am writing to enquire about the availability of your conference rooms.",
+              "Tell me if you have a room in March."
+            ],
+            "answer": 2,
+            "explanation": "It states the purpose in a formal register."
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence is more suitable for a formal report?",
+            "options": [
+              "The fault was discovered on Monday and has since been repaired.",
+              "We found the fault on Monday and we fixed it.",
+              "Some bloke noticed the fault on Monday.",
+              "The fault got sorted out."
+            ],
+            "answer": 0,
+            "explanation": "Passive voice and neutral vocabulary."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "enquire",
+          "pos": "verb",
+          "ipa": "/ɪnˈkwaɪə/",
+          "definition": "to ask for information about something (formal)",
+          "mn": "лавлах, асууж лавлах (албан)",
+          "examples": [
+            "I am writing to enquire about the availability of rooms in March.",
+            "She enquired whether the offer was still open."
+          ],
+          "collocations": [
+            "enquire about",
+            "enquire whether",
+            "make enquiries",
+            "enquire after (someone's health)"
+          ],
+          "synonyms": [
+            "ask",
+            "inquire"
+          ],
+          "antonyms": [],
+          "mistake": "Say \"enquire about the price\", not \"enquire for the price\" or \"enquire to someone\". The person is not the object: \"enquire of someone\" is very formal and rare.",
+          "note": "Formal. In British English enquire and inquire are both used; many writers keep inquire for official investigations. The noun is enquiry.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "acknowledge",
+          "pos": "verb",
+          "ipa": "/əkˈnɒlɪdʒ/",
+          "definition": "to say that you have received something, or to accept that something is true",
+          "mn": "хүлээн авснаа мэдэгдэх; үнэн гэдгийг хүлээн зөвшөөрөх",
+          "examples": [
+            "Please acknowledge receipt of this email.",
+            "The company acknowledged that the delay was its fault."
+          ],
+          "collocations": [
+            "acknowledge receipt",
+            "acknowledge a mistake",
+            "acknowledge that",
+            "widely acknowledged"
+          ],
+          "synonyms": [
+            "admit",
+            "confirm"
+          ],
+          "antonyms": [
+            "deny",
+            "ignore"
+          ],
+          "mistake": "The k is pronounced (/əkˈnɒlɪdʒ/) and the spelling has -ledge: not \"aknowledge\" or \"acknowlege\".",
+          "note": "Neutral to formal. \"Acknowledge receipt\" is a set phrase in business letters.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "notify",
+          "pos": "verb",
+          "ipa": "/ˈnəʊtɪfaɪ/",
+          "definition": "to tell someone officially about something",
+          "mn": "албан ёсоор мэдэгдэх",
+          "examples": [
+            "Please notify us at least a week before you plan to leave.",
+            "Staff were notified of the changes by email."
+          ],
+          "collocations": [
+            "notify someone of",
+            "notify the authorities",
+            "notify in writing",
+            "be notified immediately"
+          ],
+          "synonyms": [
+            "inform"
+          ],
+          "antonyms": [],
+          "mistake": "The person is the direct object: \"notify the manager of the delay\", not \"notify to the manager\". After the person use of or that.",
+          "note": "Formal; the noun is notification and notice. In everyday speech people say \"let someone know\".",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "enclose",
+          "pos": "verb",
+          "ipa": "/ɪnˈkləʊz/",
+          "definition": "to put something in the same envelope or package as a letter; to attach (formal)",
+          "mn": "(захидалтай хамт) хавсаргах, дугтуйнд хийж илгээх",
+          "examples": [
+            "I enclose a copy of the invoice.",
+            "Please find enclosed the signed contract."
+          ],
+          "collocations": [
+            "enclose a copy",
+            "please find enclosed",
+            "an enclosed document",
+            "enclose a cheque"
+          ],
+          "synonyms": [
+            "attach",
+            "include"
+          ],
+          "antonyms": [],
+          "mistake": "Enclose is for paper letters and parcels. In an email we attach a file: \"Please find attached the report\".",
+          "note": "Formal. At the bottom of a paper letter you may see \"Enc.\" or \"Encs.\" meaning enclosures.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "undertake",
+          "pos": "verb",
+          "ipa": "/ˌʌndəˈteɪk/",
+          "definition": "to promise or agree to do something; to begin and take responsibility for a task",
+          "mn": "хариуцан гүйцэтгэх, амлах, үүрэг хүлээх",
+          "examples": [
+            "We undertake to reply to all complaints within five working days.",
+            "The firm will undertake a review of its safety procedures."
+          ],
+          "collocations": [
+            "undertake a task",
+            "undertake to do something",
+            "undertake a review",
+            "undertake responsibility"
+          ],
+          "synonyms": [
+            "commit to",
+            "take on"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is irregular: undertake, undertook, undertaken. Learners say \"undertaked\". The noun \"an undertaking\" means a formal promise or a large task.",
+          "note": "Formal; common in contracts, policies and official letters.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "reimburse",
+          "pos": "verb",
+          "ipa": "/ˌriːɪmˈbɜːs/",
+          "definition": "to pay back money that someone has spent",
+          "mn": "зарцуулсан мөнгийг нөхөн төлөх, буцаан олгох",
+          "examples": [
+            "The company will reimburse all travel expenses.",
+            "You will be reimbursed within thirty days if you keep your receipts."
+          ],
+          "collocations": [
+            "reimburse expenses",
+            "reimburse costs",
+            "reimburse someone for",
+            "be reimbursed in full"
+          ],
+          "synonyms": [
+            "pay back",
+            "refund",
+            "compensate"
+          ],
+          "antonyms": [],
+          "mistake": "The person is the direct object and the cost follows for: \"reimburse me for the ticket\", not \"reimburse to me\".",
+          "note": "Formal. Reimburse is used for expenses and employees; refund is used for customers who return goods.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pertinent",
+          "pos": "adjective",
+          "ipa": "/ˈpɜːtɪnənt/",
+          "definition": "directly connected with the subject being discussed",
+          "mn": "хэлэлцэж буй асуудалд шууд хамаатай",
+          "examples": [
+            "She asked several pertinent questions about the budget.",
+            "Please include all pertinent details in your report."
+          ],
+          "collocations": [
+            "a pertinent question",
+            "pertinent information",
+            "pertinent to",
+            "highly pertinent"
+          ],
+          "synonyms": [
+            "relevant",
+            "applicable"
+          ],
+          "antonyms": [
+            "irrelevant"
+          ],
+          "mistake": "Pertinent is followed by to, not for: \"pertinent to the case\". It is more formal than relevant.",
+          "note": "Formal; used in reports, legal writing and meetings.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "prompt",
+          "pos": "adjective",
+          "ipa": "/prɒmpt/",
+          "definition": "done quickly, without delay",
+          "mn": "түргэн шуурхай, хоцрохгүй",
+          "examples": [
+            "Thank you for your prompt reply.",
+            "The company is known for its prompt service."
+          ],
+          "collocations": [
+            "a prompt reply",
+            "prompt payment",
+            "prompt action",
+            "prompt service"
+          ],
+          "synonyms": [
+            "quick",
+            "immediate"
+          ],
+          "antonyms": [
+            "slow",
+            "late"
+          ],
+          "mistake": "Do not add -ly to the adjective: \"a prompt reply\", not \"a promptly reply\". The adverb is promptly.",
+          "note": "Formal-neutral; standard in business thanks: \"Thank you for your prompt reply\". Prompt is also a verb (to cause) and a noun (a reminder).",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "outstanding",
+          "pos": "adjective",
+          "ipa": "/aʊtˈstændɪŋ/",
+          "definition": "not yet paid, done or solved",
+          "mn": "төлөгдөөгүй, шийдэгдээгүй, үлдсэн (төлбөр, ажил)",
+          "examples": [
+            "Please settle the outstanding invoice by the end of the month.",
+            "Several outstanding issues remain to be resolved."
+          ],
+          "collocations": [
+            "an outstanding payment",
+            "the outstanding balance",
+            "outstanding issues",
+            "outstanding debt"
+          ],
+          "synonyms": [
+            "unpaid",
+            "unresolved"
+          ],
+          "antonyms": [
+            "paid",
+            "settled"
+          ],
+          "mistake": "Outstanding also means excellent (an outstanding performance). In business letters about money or tasks it means \"not yet dealt with\"; context tells you which.",
+          "note": "Formal; common in accounts, invoices and project reports.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "I am writing to enquire about…",
+          "meaning": "a formal way to begin an email that asks for information",
+          "mn": "Би … талаар лавлахын тулд бичиж байна",
+          "register": "formal",
+          "whenToUse": "As the opening sentence of a first email to a company or an official. Too formal for a colleague you know; say \"Could you tell me…?\" there.",
+          "example": "I am writing to enquire about the availability of conference rooms in March."
+        },
+        {
+          "phrase": "Please find attached…",
+          "meaning": "a polite way to say that you have attached a file to an email",
+          "mn": "Хавсралтаар … -ийг хүргүүлж байна",
+          "register": "professional",
+          "whenToUse": "In emails, when you attach a document. For a paper letter use \"I enclose…\". Do not use it when nothing is attached.",
+          "example": "Please find attached the signed contract and a copy of the invoice."
+        },
+        {
+          "phrase": "I would be grateful if you could…",
+          "meaning": "a very polite, indirect request",
+          "mn": "Та … -ыг хийж өгвөл талархах болно",
+          "register": "formal",
+          "whenToUse": "When you ask a stranger, a client or an official to do something. Natural in writing; in conversation it sounds stiff unless the situation is formal.",
+          "example": "I would be grateful if you could confirm the booking in writing."
+        },
+        {
+          "phrase": "Further to our telephone conversation, …",
+          "meaning": "following on from something we discussed earlier",
+          "mn": "Бидний утсаар ярьсны дагуу …",
+          "register": "formal",
+          "whenToUse": "When an email follows a recent call or message. Do not use it for a first contact, because there is nothing to follow.",
+          "example": "Further to our telephone conversation this morning, I am writing to confirm the new delivery date."
+        },
+        {
+          "phrase": "I regret to inform you that…",
+          "meaning": "a formal way to give bad news",
+          "mn": "Танд … гэдгийг харамсалтайгаар мэдэгдэж байна",
+          "register": "formal",
+          "whenToUse": "In letters of refusal, rejection or cancellation. It is a serious, rather cold phrase; for small problems between colleagues say \"Unfortunately…\".",
+          "example": "I regret to inform you that your application has not been successful."
+        },
+        {
+          "phrase": "Should you require any further information, please do not hesitate to contact me.",
+          "meaning": "a polite closing sentence that invites questions",
+          "mn": "Нэмэлт мэдээлэл шаардлагатай бол надтай холбоо барихаас бүү эргэлзээрэй",
+          "register": "formal",
+          "whenToUse": "At the end of a formal email or letter. It is a standard formula, so use it once and keep the rest of the email personal.",
+          "example": "Should you require any further information, please do not hesitate to contact me."
+        }
+      ],
+      "grammar": "passive-for-formality",
+      "writing": {
+        "id": "w-double-booking-email",
+        "type": "email_formal",
+        "prompt": "You are the events coordinator at Marlowe & Finch Consulting (an invented company). The Harbourview Hotel (invented) confirmed in writing that the Tern Room was booked for your staff training day on 14 March, and a deposit has been paid. Yesterday, by telephone, you were told that the room has been double-booked, and that a smaller room for sixty people could be offered instead. One hundred and twenty colleagues have already been invited.\n\nWrite a formal email (180–220 words) to the events manager, Ms Dana Okoye. Explain the problem, say what you require (the original room, or an equivalent one), ask for the cost of reprinting the invitations to be reimbursed, and ask for a reply within three working days. Use at least four passive structures (for example has been confirmed, was informed, will be reimbursed, is expected to) and at least four words or phrases from this lesson.",
+        "promptMn": "Та Marlowe & Finch Consulting (зохиомол компани)-ийн арга хэмжээний зохицуулагч. Harbourview Hotel (зохиомол) 14 March-ын ажилтны сургалтад Tern Room-ыг бичгээр баталгаажуулж, урьдчилгаа төлөгдсөн. Өчигдөр утсаар өрөө давхар захиалагдсан тул 60 хүний багтаамжтай жижиг өрөө санал болгосон гэж танд хэлсэн. Гэтэл 120 хамт олон аль хэдийн урилга авсан. Зочид буудлын арга хэмжээний менежер Ms Dana Okoye-д 180–220 үгтэй албан ёсны и-мэйл бич: асуудлыг тайлбарла, шаардлагаа (анхны өрөө эсвэл адил хэмжээтэй өрөө) тодорхойл, урилгыг дахин хэвлэх зардлыг нөхөн төлөхийг хүс, гурван ажлын өдрийн дотор хариу хүс. Дор хаяж дөрвөн passive бүтэц, энэ хичээлийн дор хаяж дөрвөн үг, хэллэг хэрэглэ.",
+        "register": "formal",
+        "minWords": 180,
+        "maxWords": 220,
+        "points": [
+          "A clear subject line and a formal greeting (Dear Ms Okoye,)",
+          "The reason for writing and the booking details",
+          "What happened, in neutral passive sentences",
+          "What you require, and a request for reimbursement",
+          "A deadline for the reply",
+          "A formal closing and Yours sincerely"
+        ],
+        "phrases": [
+          "I am writing regarding…",
+          "The booking was confirmed in writing on…",
+          "I was informed by telephone that…",
+          "I would be grateful if you could…",
+          "I would expect the cost to be reimbursed.",
+          "Please acknowledge receipt of this email.",
+          "Should you require any further information, please do not hesitate to contact me."
+        ],
+        "targetWords": [
+          "notify",
+          "acknowledge",
+          "reimburse",
+          "outstanding",
+          "prompt",
+          "undertake",
+          "pertinent",
+          "enclose"
+        ],
+        "sample": "Subject: Booking of the Tern Room on 14 March: urgent request\n\nDear Ms Okoye,\n\nI am writing regarding the booking of the Tern Room for our staff training day on 14 March. The booking was confirmed in writing on 2 February, and the deposit has been paid in full.\n\nYesterday I was informed by telephone that the room had been double-booked, and that a smaller room for sixty people could be offered instead. This is not acceptable, because one hundred and twenty colleagues have already been invited and the programme cannot be rearranged at such short notice. I regret that we were not notified earlier.\n\nI would be grateful if you could confirm that the Tern Room will be available as originally agreed. If that is impossible, we would require a room of equivalent size, either at the hotel or at a nearby venue, with the transfer arranged by the hotel. In addition, I would expect the cost of reprinting the invitations to be reimbursed.\n\nPlease acknowledge receipt of this email and let me have your reply within three working days. Should you require any further information, please do not hesitate to contact me.\n\nI look forward to your prompt response.\n\nYours sincerely,\nJordan Hale\nEvents Coordinator, Marlowe & Finch Consulting"
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is correct for an email?",
+          "options": [
+            "Please find attached the revised contract.",
+            "Please find attaching the revised contract.",
+            "Please find attach the revised contract.",
+            "Please find me attached with the revised contract."
+          ],
+          "answer": 0,
+          "explanation": "In an email we attach a file. Please find attached is the fixed phrase."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "We will ___ all travel expenses within thirty days of receiving your receipts.",
+          "answers": [
+            "reimburse"
+          ],
+          "options": [
+            "notify",
+            "enclose",
+            "reimburse",
+            "acknowledge"
+          ],
+          "explanation": "Reimburse = pay back money spent."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence in the passive, without \"we\". Begin with \"Your request\".",
+          "sentence": "We have received your request and we are processing it.",
+          "answers": [
+            "Your request has been received and is being processed",
+            "Your request has been received and it is being processed"
+          ],
+          "explanation": "Agentless passive: has been received, is being processed."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "notify",
+              "tell someone officially"
+            ],
+            [
+              "pertinent",
+              "directly relevant"
+            ],
+            [
+              "outstanding",
+              "not yet paid or done"
+            ],
+            [
+              "prompt",
+              "done without delay"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the mistake.",
+          "sentence": "The company undertaked a full review of its procedures.",
+          "answers": [
+            "The company undertook a full review of its procedures"
+          ],
+          "explanation": "Undertake is irregular: undertook, undertaken."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "\"It is believed that the fault was caused by a software update.\" What is the effect of the impersonal passive here?",
+          "options": [
+            "It shows that the writer is certain",
+            "The source of the belief is not named, so the statement sounds objective",
+            "It makes the sentence more personal",
+            "It means someone is angry"
+          ],
+          "answer": 1,
+          "explanation": "The impersonal passive reports a belief without naming who holds it."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-eastmoor-letters",
+      "title": "When official letters fail: how a council rewrote its mail",
+      "genre": "article",
+      "text": [
+        "Eastmoor, an invented town of about sixty thousand people, has a council that sends out several thousand letters a month: notices about rubbish collection, parking permits, planning applications and unpaid bills. Two years ago a review of those letters produced an uncomfortable result. Of the two hundred letters examined, fewer than one in five could be understood at the first reading by the volunteers who tested them. The council's own staff, who had written the letters, saw nothing wrong with them.",
+        "The problem was not a lack of politeness. If anything, the letters were too formal. Sentences such as \"It has been determined that your application is not in compliance with the relevant regulations\" were common, and many paragraphs began with phrases such as \"Pursuant to the aforementioned provisions\". The review team found that the passive was used in almost every sentence, so that readers often could not tell who had made a decision or who was supposed to act next. \"Payment is required\" did not say who must pay, or by when. Much of the language was little more than official jargon.",
+        "The council did not decide to abandon formality altogether. Residents expect an official letter to sound respectful, and a legal notice must be exact. Instead, the review team wrote a short guide with three rules. First, put the action that the reader must take in the first paragraph. Second, say who is doing what: write \"We have received your application\" rather than \"Your application has been received\", unless the person who acted genuinely does not matter. Third, replace rare formal words with plain ones wherever the meaning does not change: \"send\" for \"forward\", \"start\" for \"commence\", \"help\" for \"assist\".",
+        "The results were encouraging. After six months a second test showed that more than half of the readers understood the new letters at once. The number of telephone calls asking what a letter meant fell by about a third, and the department that sends parking notices reported that fewer payments were late. Staff were less enthusiastic at first. Some felt that the plain style sounded too friendly for official correspondence, and one manager complained that \"we are not writing to our neighbours\". Others pointed out that certain passages, such as the wording of legal notices, cannot be changed because the law fixes them.",
+        "Language experts who studied the project warned against drawing too simple a conclusion. The passive is not wrong, they argued; it is useful when the doer is unknown or unimportant, or when the writer wishes to be tactful. The real danger comes when a whole letter becomes impersonal, so that the reader feels addressed by a machine. The best letters, they suggested, combine a formal framework with a human voice: a respectful greeting, a clear request, the name of a person to contact and a polite close.",
+        "Eastmoor Council now trains every new employee in this approach, and it has shared the guide with other councils in the region. A spokesperson said that the aim was not to make official letters casual but to make them usable. \"A letter that is polite but cannot be understood,\" she said, \"has failed twice.\""
+      ],
+      "source": "Fluent Path original article",
+      "glossary": [
+        {
+          "term": "compliance",
+          "meaning": "the fact of following a rule or law",
+          "mn": "дүрэм, хуулийг мөрдөх байдал"
+        },
+        {
+          "term": "pursuant to",
+          "meaning": "in accordance with (very formal)",
+          "mn": "…-ийн дагуу (маш албан ёсны)"
+        },
+        {
+          "term": "provision",
+          "meaning": "a clause or condition in a law or contract",
+          "mn": "хууль, гэрээний заалт"
+        },
+        {
+          "term": "framework",
+          "meaning": "a basic structure that supports something",
+          "mn": "суурь бүтэц, хүрээ"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "Councils should stop using the passive voice completely",
+            "Legal notices can always be written in plain English",
+            "Residents prefer to receive fewer letters",
+            "Official letters work best when a formal framework is combined with clear, direct language"
+          ],
+          "answer": 3,
+          "explanation": "The review found letters too heavy; the solution was a formal framework with a human, clear voice."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Before the review, the council's own staff did not think there was a problem with the letters.",
+          "answer": "true",
+          "explanation": "Paragraph 1: the staff \"saw nothing wrong with them\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The review found that the old letters were impolite.",
+          "answer": "false",
+          "explanation": "Paragraph 2: \"The problem was not a lack of politeness.\""
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Eastmoor Council has reduced the number of letters that it sends each month.",
+          "answer": "not_given",
+          "explanation": "The article mentions fewer calls and late payments, but not fewer letters."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The language experts said that the passive should never be used in official letters.",
+          "answer": "false",
+          "explanation": "Paragraph 5: \"The passive is not wrong\"."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "According to the new guide, what must the writer put in the first paragraph?",
+          "answers": [
+            "the action the reader must take",
+            "the action that the reader must take",
+            "what the reader must do",
+            "the action"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 3: \"put the action that the reader must take in the first paragraph\"."
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Match each paragraph with its subject.",
+          "pairs": [
+            [
+              "Paragraph 1",
+              "the result of testing the old letters"
+            ],
+            [
+              "Paragraph 2",
+              "why the old letters were hard to understand"
+            ],
+            [
+              "Paragraph 4",
+              "results and reactions after six months"
+            ],
+            [
+              "Paragraph 5",
+              "the opinion of language experts"
+            ]
+          ]
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "The council's old letters were hard to follow because they contained official {1} and used the {2} in almost every sentence. The new guide asks writers to put the {3} first. The experts warned that a letter should not become too {4}.",
+          "bank": [
+            "jargon",
+            "passive",
+            "action",
+            "impersonal",
+            "apology",
+            "deadline"
+          ],
+          "answers": [
+            "jargon",
+            "passive",
+            "action",
+            "impersonal"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 4, the word \"encouraging\" means",
+          "options": [
+            "very surprising",
+            "giving hope that something is working",
+            "too expensive",
+            "difficult to measure"
+          ],
+          "answer": 1,
+          "explanation": "The results were positive: more readers understood the letters."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "attitude",
+          "prompt": "Why did one manager say \"we are not writing to our neighbours\"?",
+          "options": [
+            "He wanted the council to write fewer letters",
+            "He believed that neighbours should not receive letters",
+            "He thought the letters were too formal",
+            "He thought the plain style sounded too friendly for official letters"
+          ],
+          "answer": 3,
+          "explanation": "Paragraph 4: some staff felt that the plain style sounded \"too friendly for official correspondence\"."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "purpose",
+          "prompt": "Why does the writer end with the spokesperson's remark?",
+          "options": [
+            "To sum up the idea that politeness is not enough if the message is unclear",
+            "To show that the council has finished the project",
+            "To criticise the language experts",
+            "To explain how the guide was written"
+          ],
+          "answer": 0,
+          "explanation": "\"A letter that is polite but cannot be understood has failed twice.\""
+        }
+      ]
+    },
+    "listening": {
+      "id": "tl-wording-the-delay-email",
+      "title": "Agreeing the wording of a difficult email",
+      "kind": "meeting",
+      "context": "Three colleagues at an invented software company, Brightline Systems, discuss how to word an email to a client about a delayed project.",
+      "speakers": [
+        {
+          "name": "Nadia",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Greg",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Mei",
+          "voice": "female",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Nadia",
+          "text": "Right, thanks for staying behind, both of you. We need to get this email to Mr Sandhu today, and I want us to agree the wording before anyone presses send."
+        },
+        {
+          "speaker": "Greg",
+          "text": "Fine. I've written a draft. It starts, \"Hi Raj, bad news, we've messed up the launch date.\" Is that too much?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Honest, yes, but a bit too casual. Mr Sandhu signs every email \"Yours sincerely\", so I'd mirror that. Something like, \"Dear Mr Sandhu, I am writing to inform you that the launch will be delayed by two weeks.\""
+        },
+        {
+          "speaker": "Mei",
+          "text": "I'd probably say \"I regret to inform you\", given that it's bad news. And I'd keep it short. He's busy, and he won't read three paragraphs of apology."
+        },
+        {
+          "speaker": "Greg",
+          "text": "Okay, but what about the reason? I'd rather not blame our supplier by name."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Then use the passive. \"The delay was caused by a problem in the testing environment.\" Nobody's named, and it's still true."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Good idea, although I'd be careful. If the whole email is passive, it sounds as if nobody is taking responsibility. So I'd write, \"The problem has been identified and is being fixed\", and then follow it with, \"I will update you personally every Friday.\""
+        },
+        {
+          "speaker": "Greg",
+          "text": "So passive for the fault, active for the commitment."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Exactly. What about the apology?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "\"We apologise for any inconvenience\" is what everyone writes, but it's a bit empty, isn't it? How about, \"We apologise for the delay, and we understand the effect it will have on your plans\"?"
+        },
+        {
+          "speaker": "Greg",
+          "text": "I like that. It sounds sincere without being dramatic."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Agreed. And the ending? \"Should you wish to discuss the matter, I would be happy to arrange a call this week.\""
+        },
+        {
+          "speaker": "Mei",
+          "text": "Maybe offer a specific time rather than leave it open. \"I am available on Thursday morning.\""
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Good. Greg, can you rewrite it with all of that and send it to me before three? I'll check it and send it under my own name."
+        },
+        {
+          "speaker": "Greg",
+          "text": "Will do. Should I attach the new timeline as well?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Yes, please. Attach it as a PDF, and mention it in the email: \"Please find attached the revised timeline.\""
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What are the three colleagues mainly doing?",
+          "options": [
+            "Planning a product launch party",
+            "Training a new employee",
+            "Agreeing how to word an email about a delay",
+            "Choosing a new supplier"
+          ],
+          "answer": 2,
+          "explanation": "They discuss the greeting, the reason, the apology and the ending of an email to the client."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "prompt": "What does Nadia think about an email that is passive from start to finish?",
+          "options": [
+            "It is the only professional style",
+            "It is too short for a client",
+            "It sounds as if nobody is taking responsibility",
+            "It is easy to translate"
+          ],
+          "answer": 2,
+          "explanation": "\"If the whole email is passive, it sounds as if nobody is taking responsibility.\""
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why does Nadia think that Greg's draft is too casual?",
+          "options": [
+            "The client signs his emails formally, so the reply should match",
+            "The draft is too long for an email",
+            "The client is a close friend",
+            "It contains spelling mistakes"
+          ],
+          "answer": 0,
+          "explanation": "\"Mr Sandhu signs every email 'Yours sincerely', so I'd mirror that.\""
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why does Mei suggest the passive for the reason for the delay?",
+          "options": [
+            "It hides the real reason from the client",
+            "It makes the sentence shorter than the active",
+            "It is required by the law",
+            "It avoids naming the supplier, and the statement is still true"
+          ],
+          "answer": 3,
+          "explanation": "\"Nobody's named, and it's still true.\""
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Mei suggests writing a long, detailed apology.",
+          "answer": "false",
+          "explanation": "She wants the email to be short: \"he won't read three paragraphs of apology\"."
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Nadia will promise to update the client every ___.",
+          "answers": [
+            "Friday"
+          ],
+          "explanation": "\"I will update you personally every Friday.\""
+        },
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What does Mei suggest offering at the end, so that the ending is not left open?",
+          "answers": [
+            "a specific time",
+            "a time",
+            "thursday morning",
+            "a call on thursday morning"
+          ],
+          "match": "keywords",
+          "explanation": "\"offer a specific time rather than leave it open. I am available on Thursday morning.\""
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Greg has worked at Brightline Systems for more than ten years.",
+          "answer": "not_given",
+          "explanation": "His length of service is never mentioned."
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Nadia will send the final email under her own ___.",
+          "answers": [
+            "name"
+          ],
+          "explanation": "\"send it under my own name\"."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What is Greg asked to attach to the email?",
+          "options": [
+            "A copy of the contract",
+            "The revised timeline, as a PDF",
+            "The minutes of the meeting",
+            "A list of suppliers"
+          ],
+          "answer": 1,
+          "explanation": "\"Attach it as a PDF... the revised timeline.\""
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "stay behind",
+          "meaning": "to remain somewhere after other people have left",
+          "mn": "бусад нь явсны дараа үлдэх"
+        },
+        {
+          "phrase": "mess up",
+          "meaning": "to make a mistake or spoil something (informal)",
+          "mn": "алдах, эвдэх (албан бус)"
+        },
+        {
+          "phrase": "press send",
+          "meaning": "to send an email or message",
+          "mn": "илгээх товч дарах"
+        },
+        {
+          "phrase": "send it under my own name",
+          "meaning": "to send a message as yourself, with your name as the writer",
+          "mn": "өөрийн нэрээр илгээх"
+        },
+        {
+          "phrase": "Will do.",
+          "meaning": "an informal way of saying \"I will do it\"",
+          "mn": "Тэгье / Хийнэ (албан бус)"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-student-services-report",
+      "type": "report",
+      "prompt": "You are an administrative officer at Northfield College (an invented college). Last term the student services office introduced an online booking system for advice appointments. You have these notes:\n\n- 340 appointments were booked online\n- the average waiting time fell from nine days to four\n- 18 per cent of students said that the system was difficult to use\n- the system crashed twice in enrolment week\n- some staff have not been trained to use it\n\nWrite a short report (220–260 words) for the Head of Student Services. Include a short introduction, the main findings, and two or three recommendations. Use a formal register, at least four passive structures (at least one impersonal, such as It is recommended that… or The system is expected to…) and at least three words or phrases from this module.",
+      "promptMn": "Та Northfield College (зохиомол коллеж)-ийн захиргааны ажилтан. Өнгөрсөн улиралд оюутны үйлчилгээний алба зөвлөгөөний цаг захиалах онлайн системийг нэвтрүүлсэн. Тэмдэглэл: 340 цаг онлайнаар захиалагдсан; хүлээх дундаж хугацаа 9 хоногоос 4 хоног болж буурсан; оюутнуудын 18 хувь систем хэрэглэхэд хэцүү гэсэн; бүртгэлийн долоо хоногт систем хоёр удаа ажиллахаа больсон; зарим ажилтан сургагдаагүй. Оюутны үйлчилгээний даргад зориулсан 220–260 үгтэй богино тайлан бич: оршил, гол дүгнэлт, хоёр гурван зөвлөмж. Албан ёсны хэв маяг, дор хаяж дөрвөн passive (нэг нь impersonal) болон энэ модулийн дор хаяж гурван үг, хэллэг хэрэглэ.",
+      "register": "formal",
+      "minWords": 220,
+      "maxWords": 260,
+      "points": [
+        "Title and a one-sentence introduction (purpose of the report)",
+        "Findings about the number of bookings and waiting times (agentless passive)",
+        "Problems: difficulty of use, crashes, staff training",
+        "An impersonal passive (It is recommended that…)",
+        "Two or three recommendations",
+        "A formal closing sentence"
+      ],
+      "phrases": [
+        "The purpose of this report is to…",
+        "It was found that…",
+        "The system was introduced in…",
+        "It is recommended that…",
+        "Staff should be trained to…",
+        "Should further information be required, …"
+      ],
+      "targetWords": [
+        "conduct",
+        "establish",
+        "rectify",
+        "expedite",
+        "liaise",
+        "outstanding",
+        "prompt",
+        "pertinent"
+      ],
+      "sample": "Report on the Online Booking System for Advice Appointments\n\nIntroduction\nThe purpose of this report is to evaluate the online booking system that was introduced by student services last term, and to recommend improvements.\n\nFindings\nA total of 340 appointments were booked online during the term. The average waiting time for an appointment has been reduced from nine days to four, which is a significant improvement. However, a number of problems were also identified. First, 18 per cent of students stated that the system was difficult to use. Second, the system crashed twice during enrolment week, when demand was at its highest. Finally, it was found that several members of staff had not been trained to use the system, and some enquiries were therefore dealt with slowly.\n\nRecommendations\nIt is recommended that the following steps be taken:\n1. A short guide for students should be produced, and a simple video should be added to the website.\n2. The supplier should be asked to rectify the technical fault before the next enrolment period, and a back-up booking method should be established.\n3. All staff should be trained, and a coordinator should be appointed to liaise with the supplier.\n\nIf these measures are implemented promptly, the system is expected to be fully reliable by the start of next term. Should further information be required, I would be pleased to provide it."
+    },
+    "speaking": {
+      "id": "ts-email-or-call",
+      "type": "compare",
+      "prompt": "Compare two ways of telling a client or a colleague bad news: a formal email and a telephone or video call. Say what each gives you (for example, a written record, a chance to be tactful, immediate reactions), which one you would choose for a serious problem such as a delayed project, and why. Use a formal register and at least three words from this module.",
+      "promptMn": "Үйлчлүүлэгч эсвэл хамт олонд муу мэдээ дамжуулах хоёр аргыг харьцуул: албан ёсны и-мэйл ба утас/видео дуудлага. Тус бүрийн давуу тал (бичгээр баримт үлдэх, ухаалаг зөөлөн хэлэх боломж, шууд хариу) юу вэ, ноцтой асуудал (жишээ нь төсөл хойшилсон) гарвал алийг сонгох, яагаад гэдгээ тайлбарла. Албан ёсны хэв маяг, энэ модулийн дор хаяж гурван үг хэрэглэ.",
+      "points": [
+        "What an email offers",
+        "What a call offers",
+        "The risk of each (for example ambiguity or no time to prepare)",
+        "Your choice for a serious problem and your reasons",
+        "A closing recommendation"
+      ],
+      "phrases": [
+        "On the one hand… on the other hand…",
+        "The main advantage of … is that…",
+        "A written message can be kept as a record.",
+        "It is important to be tactful.",
+        "On balance, I would choose…"
+      ],
+      "targetWords": [
+        "tactful",
+        "ambiguous",
+        "concise",
+        "convey",
+        "acknowledge",
+        "notify"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 90,
+      "sample": "Both an email and a call have clear advantages. An email gives you a written record, and it allows you to choose your words carefully. You can make sure that the message is concise and not ambiguous, and the client can read it more than once. However, tone is difficult to convey in writing, and a client may feel that bad news in an email is cold. A call, on the other hand, lets you be tactful. You can listen to the reaction, answer questions at once and show that you take the problem seriously. The risk is that nothing is recorded, and that you may forget an important detail. For a serious problem, such as a delayed project, I would do both. First I would telephone the client to notify him personally, and then I would send a short formal email to confirm what was agreed and to acknowledge the inconvenience. On balance, the call shows respect, and the email provides the evidence."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is written in the most formal register?",
+        "options": [
+          "We'll find out what went wrong and get back to you.",
+          "We're looking into what went wrong; we'll let you know.",
+          "We'll work out the problem and tell you.",
+          "We shall ascertain what went wrong and reply in due course."
+        ],
+        "answer": 3,
+        "explanation": "Shall, ascertain and in due course are all formal."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The new rules will ___ on 1 September. (a formal verb for \"begin\", starts with c)",
+        "answers": [
+          "commence"
+        ],
+        "explanation": "Commence = begin; formal."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the mistake.",
+        "sentence": "The accident was occurred at the entrance to the car park.",
+        "answers": [
+          "The accident occurred at the entrance to the car park"
+        ],
+        "explanation": "Occur has no passive."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Begin: It is",
+        "sentence": "Experts estimate that the repairs will take three weeks.",
+        "answers": [
+          "It is estimated that the repairs will take three weeks"
+        ],
+        "explanation": "Impersonal passive with It + that-clause."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence formally, in the passive. Use the word given.",
+        "sentence": "We will sort out your complaint within five days.",
+        "keyword": "resolved",
+        "answers": [
+          "Your complaint will be resolved within five days"
+        ],
+        "explanation": "Sort out → resolved, with the agentless passive."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "We will",
+          "discuss about",
+          "the proposal",
+          "at the next meeting."
+        ],
+        "wrongIndex": 1,
+        "correction": "discuss",
+        "explanation": "Discuss takes a direct object: discuss the proposal."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "A good report includes only ___ information, that is, information directly connected with the subject.",
+        "answers": [
+          "pertinent"
+        ],
+        "options": [
+          "verbose",
+          "pertinent",
+          "colloquial",
+          "outstanding"
+        ],
+        "explanation": "Pertinent = directly relevant."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The company promised to ___ any employee who had paid for travel personally.",
+        "answers": [
+          "reimburse"
+        ],
+        "options": [
+          "circulate",
+          "omit",
+          "reimburse",
+          "terminate"
+        ],
+        "explanation": "Reimburse = pay back money spent."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is the most suitable for a notice in a hospital?",
+        "options": [
+          "Visitors are requested to switch off their mobile phones.",
+          "Please turn your phones off, guys.",
+          "You must get your phone switched off.",
+          "Switch off your phones or else."
+        ],
+        "answer": 0,
+        "explanation": "Passive frame, polite and formal."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in order to make a correct sentence.",
+        "answer": "The report is expected to be published next month.",
+        "distractors": [
+          "expecting",
+          "been"
+        ],
+        "explanation": "Passive reporting verb + to be + past participle."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The suppliers have been asked to ___ closely with our team. (a verb meaning \"communicate and work together\", starts with l)",
+        "answers": [
+          "liaise"
+        ],
+        "explanation": "Liaise with = communicate and work with."
+      },
+      {
+        "type": "mcq",
+        "skill": "speaking",
+        "prompt": "Which phrase is the best way to begin disagreeing politely in a formal meeting?",
+        "options": [
+          "I see your point, but I wonder whether we have considered the risks.",
+          "No, that is wrong.",
+          "You have not understood.",
+          "Rubbish, I disagree."
+        ],
+        "answer": 0,
+        "explanation": "It acknowledges the point, softens the disagreement and keeps the register formal."
+      }
+    ]
+  }
+}

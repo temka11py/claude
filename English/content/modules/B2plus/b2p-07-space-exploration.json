@@ -1,0 +1,3291 @@
+{
+  "id": "b2p-07",
+  "level": "B2+",
+  "order": 7,
+  "title": "Space & Exploration",
+  "topic": "Space",
+  "description": "Discuss space exploration and describe complex processes: understand how missions, spacecraft and telescopes work, weigh the costs and benefits of exploring space, pack information into compact sentences with reduced relative clauses (the probe orbiting Mars, data collected by the rover, the astronauts on the station), and build the long noun phrases that scientific and academic writing depends on (a recently discovered, Earth-sized planet orbiting a nearby star).",
+  "descriptionMn": "Сансрын судалгааны тухай ярилцаж, нарийн үйл явцыг дүрслэх: нислэг, сансрын хөлөг, дурангийн ажиллагааг ойлгох, сансрыг судлахын зардал ба ашгийг тунгаан дүгнэх, reduced relative clause-аар (the probe orbiting Mars, data collected by the rover, the astronauts on the station) мэдээллийг товч өгүүлбэрт багтаах, мөн шинжлэх ухаан, эрдэм шинжилгээний бичгийн үндэс болох урт noun phrase-ийг (a recently discovered, Earth-sized planet orbiting a nearby star) бүтээх.",
+  "objectives": [
+    {
+      "text": "Talk about space missions with precise vocabulary (orbit, probe, payload, trajectory, propulsion, rover, space debris, mission control)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Describe objects and processes in astronomy (light-year, exoplanet, celestial, observatory, supernova, nebula, luminous)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use reduced relative clauses (participle and prepositional reductions): the probe orbiting Mars, data collected by the rover, the astronauts on the station",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Build and read complex noun phrases with pre- and post-modification, and turn clauses into noun phrases (the successful landing of the probe)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Follow a podcast interview with a mission engineer, and use stress in long science words and clear phrasing in long noun phrases",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a balanced analytical report on funding space exploration, using compact, formal noun phrases",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Reduced relative clauses: participle reductions (the probe orbiting Mars, the data collected by the rover) and reductions with prepositional phrases, adjectives and nouns (the astronauts on the station, a planet similar to Earth)",
+      "Complex noun phrases: pre-modification (a ten-year space exploration programme), post-modification (the discovery of water on Mars, images sent by the probe) and nominalisation (the successful landing of the probe)"
+    ],
+    "vocabulary": [
+      "spacecraft and missions (orbit, satellite, probe, spacecraft, payload, trajectory, propulsion, lunar, crewed, rover, space debris, mission control)",
+      "astronomy (light-year, exoplanet, celestial, observatory, supernova, nebula, luminous, constellation, eclipse)",
+      "living and working in space (microgravity, re-entry, docking, lander, booster, countdown, radiation, habitable, extraterrestrial)",
+      "the future of exploration (interstellar, colonise, feasible, terrestrial, finite, stewardship, governance, extraction, justify)"
+    ],
+    "reading": "A long article about why humans keep returning to space, and what robots and crews each do best",
+    "listening": "A podcast interview with a mission engineer about a crewed flight, life in microgravity and what can go wrong",
+    "speaking": "Describing a process (how a rocket puts a satellite into orbit) with reduced relatives, and a debate about crewed or robotic exploration",
+    "writing": "An analytical report that evaluates a proposal to fund a national space programme",
+    "pronunciation": "Stress in long science words (astronomy, astronomical, atmospheric, gravitational) and phrasing of long noun phrases"
+  },
+  "grammar": [
+    {
+      "id": "reduced-relative-clauses",
+      "title": "Reduced relative clauses: the probe orbiting Mars, data collected by the rover",
+      "level": "B2+",
+      "summary": "A relative clause can often be shortened by taking out the relative pronoun (who, which, that) and the verb be, or by changing the verb to an -ing or -ed form. The result is a compact phrase that comes AFTER the noun: the probe orbiting Mars, the data collected by the rover, the astronauts on the station. Scientific writing, news reports, captions and abstracts use these reductions all the time.",
+      "summaryMn": "Харьцангуй өгүүлбэрийг богиносгож болно: who, which, that болон be-г хасах, эсвэл үйл үгийг -ing / -ed хэлбэрт оруулах. Үр дүнд нь нэрийн ДАРАА орох товч хэллэг гарна: the probe orbiting Mars, the data collected by the rover, the astronauts on the station. Монгол хэлэнд «Ангарагийг тойрч буй хөлөг» гэж тодотгол нэрийн ӨМНӨ орддог бол англиар ийм тодотгол нэрийн ДАРАА орно. Энэ бол хамгийн их алдаа гардаг зүйл.",
+      "structure": [
+        "Subject pronoun + be + -ing: remove both. The probe that is orbiting Mars → the probe orbiting Mars. Scientists who are working at the observatory → scientists working at the observatory.",
+        "Subject pronoun + active verb (no be): change the verb to -ing. A satellite that carries four instruments → a satellite carrying four instruments. Engineers who design rockets → engineers designing rockets. This works for general or continuing actions, not for one finished action in the past.",
+        "Subject pronoun + passive (be + past participle): remove the pronoun and be. The data that were collected by the rover → the data collected by the rover. A crater which was named after a scientist → a crater named after a scientist.",
+        "Subject pronoun + be + prepositional phrase, adjective or noun: remove the pronoun and be. The astronauts who are on the station → the astronauts on the station. A planet that is similar to Earth → a planet similar to Earth. Dr Kim, who is the director of the observatory → Dr Kim, the director of the observatory.",
+        "Stative verbs (have, own, know, belong, contain) do not normally take -ing here: a moon that has water → a moon with water (not a moon having water). A box that contains the samples → a box containing the samples is acceptable, but with is more natural for have.",
+        "Only subject relatives reduce. If the pronoun is the object, you can drop it (the data that we collected → the data we collected), but you cannot make a participle phrase from it.",
+        "Defining reductions have no commas: the probe orbiting Mars. Non-defining reductions have commas: The Kestrel lander, launched in March, reached the Moon in four days.",
+        "Position: a reduced clause goes after the noun. A single participle can move before the noun (a damaged satellite, the collected data) but a longer phrase must stay after it (a satellite damaged by space debris)."
+      ],
+      "usage": [
+        {
+          "use": "Packing extra information into one sentence in science writing and abstracts",
+          "example": "The samples collected during the mission contain traces of ice.",
+          "useMn": "Шинжлэх ухааны бичигт нэг өгүүлбэрт нэмэлт мэдээлэл багтаах"
+        },
+        {
+          "use": "Describing who or what is where in a news report or caption",
+          "example": "The astronauts on the station watched the eclipse through a special window.",
+          "useMn": "Мэдээ, зургийн тайлбарт хэн, юу хаана байгааг товч хэлэх"
+        },
+        {
+          "use": "Describing a continuing or general activity",
+          "example": "Telescopes searching for new planets have found thousands so far."
+        },
+        {
+          "use": "Identifying something by its name, origin or date",
+          "example": "The crater named after the astronomer is visible from Earth."
+        },
+        {
+          "use": "Adding background information about a person or thing (non-defining)",
+          "example": "The Halcyon rover, built by a team of students, survived the lunar night."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The spacecraft carrying the supplies will dock tomorrow morning.",
+          "note": "that carries → carrying: active verb → -ing."
+        },
+        {
+          "en": "Images sent back by the probe show a surface covered in dust.",
+          "note": "that were sent → sent: passive → past participle. covered in dust = that is covered in dust."
+        },
+        {
+          "en": "Anyone wishing to visit the observatory should book in advance.",
+          "note": "who wishes → wishing. Common in notices and formal instructions."
+        },
+        {
+          "en": "The planet closest to the Sun is also the smallest in the Solar System.",
+          "note": "that is closest → closest. The superlative adjective phrase follows the noun."
+        },
+        {
+          "en": "The astronauts living on the station eat food prepared on Earth.",
+          "note": "Two reductions: who live → living; that is prepared → prepared."
+        },
+        {
+          "en": "A moon with liquid water under its surface is a good target for exploration.",
+          "note": "Have → with: the reduction for a state or a feature."
+        }
+      ],
+      "contrast": {
+        "with": "full relative clause · reduced relative clause · participle phrase with a different meaning (time or reason)",
+        "pairs": [
+          {
+            "a": "The satellite that was launched in 2012 still works.",
+            "b": "The satellite launched in 2012 still works.",
+            "why": "Both are correct. The second is shorter and more typical of written English. The meaning is the same."
+          },
+          {
+            "a": "The engineers who worked on the project were proud.",
+            "b": "The engineers working on the project were proud.",
+            "why": "The first clause is about work that has finished, so a full clause (who worked) is best. The second suggests that they are still working. Do not reduce a finished single action with -ing.",
+            "whyMn": "Эхний өгүүлбэр дууссан ажлыг хэлж байгаа тул бүтэн clause (who worked) тохиромжтой. Хоёр дахь нь ажил үргэлжилж байгааг илтгэнэ. Дууссан нэг үйлдлийг -ing-ээр богиносгож болохгүй."
+          },
+          {
+            "a": "The probe orbiting Mars sent new images.",
+            "b": "Orbiting Mars, the probe sent new images.",
+            "why": "The first is a reduced relative clause: it identifies WHICH probe. The second is a participle clause at the start: it adds information about the probe and the sentence needs a comma. Do not confuse the two."
+          },
+          {
+            "a": "Telescopes that search for planets are expensive.",
+            "b": "Telescopes searching for planets are expensive.",
+            "why": "Both describe a general activity; the -ing form is the usual reduction when the verb has no be."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The orbiting Mars probe sent new images.",
+          "right": "The probe orbiting Mars sent new images.",
+          "why": "A participle with an object or other words must follow the noun. Only a single word can go before it (the orbiting probe).",
+          "whyMn": "Монгол хэлэнд «Ангарагийг тойрч буй хөлөг» гэж нэрийн өмнө тодотгодог. Англиар object-той participle хэллэг нэрийн ДАРАА орно: the probe orbiting Mars."
+        },
+        {
+          "wrong": "The data collecting by the rover are stored on Earth.",
+          "right": "The data collected by the rover are stored on Earth.",
+          "why": "The meaning is passive (the data are collected by the rover), so the past participle collected is needed, not -ing.",
+          "whyMn": "Өгөгдөл нь цуглуулагддаг тул (passive) -ed хэлбэр collected хэрэгтэй, collecting биш."
+        },
+        {
+          "wrong": "The scientists worked on the telescope are celebrating.",
+          "right": "The scientists who worked on the telescope are celebrating. / The scientists working on the telescope are celebrating.",
+          "why": "A past tense verb cannot be used as a reduced clause. Keep who + worked, or use -ing."
+        },
+        {
+          "wrong": "The planet which orbiting a red star is cold.",
+          "right": "The planet orbiting a red star is cold. / The planet which orbits a red star is cold.",
+          "why": "Do not keep the relative pronoun and also use -ing without be. Choose one: remove which, or use a full verb.",
+          "whyMn": "which-ийг үлдээгээд -ing хэрэглэж болохгүй: which-ийг хас, эсвэл бүтэн үйл үг (which orbits) хэрэглэ."
+        },
+        {
+          "wrong": "The probe landing last week sent the first pictures.",
+          "right": "The probe that landed last week sent the first pictures.",
+          "why": "A single completed event in the past cannot be reduced with -ing. Keep the full clause."
+        },
+        {
+          "wrong": "The discovery announcing yesterday surprised everyone.",
+          "right": "The discovery announced yesterday surprised everyone.",
+          "why": "The discovery is announced (passive), so use the past participle announced."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Choose the best reduced form: \"The satellite that is orbiting the Earth takes pictures of the weather.\"",
+          "options": [
+            "The satellite orbited the Earth takes pictures of the weather.",
+            "The satellite orbiting the Earth takes pictures of the weather.",
+            "The orbiting the Earth satellite takes pictures of the weather.",
+            "The satellite which orbiting the Earth takes pictures of the weather."
+          ],
+          "answer": 1,
+          "explanation": "that is orbiting → orbiting. The phrase follows the noun."
+        },
+        {
+          "type": "gap",
+          "prompt": "The data ___ by the rover will be analysed next month.",
+          "answers": [
+            "collected"
+          ],
+          "options": [
+            "collecting",
+            "collect",
+            "were collecting",
+            "collected"
+          ],
+          "explanation": "Passive meaning: that were collected → collected."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the correct reduction of \"a crater that was named after a scientist\"?",
+          "options": [
+            "a crater named after a scientist",
+            "a crater naming after a scientist",
+            "a crater was named after a scientist",
+            "a named crater after a scientist"
+          ],
+          "answer": 0,
+          "explanation": "Passive: remove that was; keep the past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is NOT correct?",
+          "options": [
+            "The data we collected were incomplete.",
+            "The data collected by us were incomplete.",
+            "The data collected we were incomplete.",
+            "The data that we collected were incomplete."
+          ],
+          "answer": 2,
+          "explanation": "Only subject relatives can become participle phrases. With an object relative you can drop the pronoun (the data we collected), but you cannot put the participle before the subject."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The scientists ___ the signal are based in Chile.",
+          "options": [
+            "studied",
+            "who studying",
+            "studying",
+            "are studying"
+          ],
+          "answer": 2,
+          "explanation": "who are studying → studying (reduced). Studied would be a past participle with a passive meaning."
+        },
+        {
+          "type": "gap",
+          "prompt": "The planet is a world ___ to Earth in size, but it is much hotter.",
+          "answers": [
+            "similar"
+          ],
+          "options": [
+            "similar",
+            "similarity",
+            "resembling of",
+            "which similar"
+          ],
+          "explanation": "Reduction with an adjective: that is similar to Earth in size → similar to Earth in size."
+        },
+        {
+          "type": "error",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "The images",
+            "sending back by the probe",
+            "show",
+            "a dusty surface."
+          ],
+          "wrongIndex": 1,
+          "correction": "sent back by the probe",
+          "explanation": "The images are sent (passive), so use the past participle sent."
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with a reduced relative clause.",
+          "sentence": "The telescope that was built in the desert is the largest of its kind.",
+          "keyword": "built",
+          "answers": [
+            "The telescope built in the desert is the largest of its kind."
+          ],
+          "explanation": "that was built → built."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with a reduced relative clause.",
+          "sentence": "Scientists who study distant galaxies need huge telescopes.",
+          "keyword": "studying",
+          "answers": [
+            "Scientists studying distant galaxies need huge telescopes."
+          ],
+          "explanation": "who study → studying."
+        },
+        {
+          "type": "gap",
+          "prompt": "The rocket ___ (carry) the two satellites will be launched tomorrow.",
+          "answers": [
+            "carrying"
+          ],
+          "explanation": "who / that carries → carrying."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The orbiting Mars probe sent new images.",
+          "answers": [
+            "The probe orbiting Mars sent new images."
+          ],
+          "explanation": "A longer participle phrase goes after the noun."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with two reduced relative clauses. Begin with \"The astronauts\".",
+          "sentence": "The astronauts who live on the station eat food that was prepared on Earth.",
+          "keyword": "living",
+          "answers": [
+            "The astronauts living on the station eat food prepared on Earth."
+          ],
+          "explanation": "who live → living; that was prepared → prepared."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "complex-noun-phrases",
+      "title": "Complex noun phrases: pre- and post-modification in scientific writing",
+      "level": "B2+",
+      "summary": "In academic and scientific English, much of the information sits inside long noun phrases: a head noun with many modifiers before it (pre-modification) and after it (post-modification). The recently discovered, Earth-sized planet orbiting a nearby red dwarf star is one noun phrase. Learning to build and unpack these phrases helps you to read research papers and to write in a compact, formal style.",
+      "summaryMn": "Эрдэм шинжилгээний англи хэлэнд мэдээлэл ихэвчлэн урт noun phrase дотор багтдаг: гол нэрийн өмнө (pre-modification) болон ард (post-modification) олон тодотгол орно. The recently discovered, Earth-sized planet orbiting a nearby red dwarf star бол нэг noun phrase. Монгол хэлэнд бүх тодотгол нэрийн ӨМНӨ ордог тул англиар урт тодотгол (of, participle, relative) нэрийн ДАРАА шилжинэ гэдгийг санаарай.",
+      "structure": [
+        "Pre-modification: determiner + adjectives + noun modifiers + HEAD NOUN. Typical order of adjectives: opinion → size → age → shape → colour → origin → material → purpose. a remarkable large ancient rocky planet; a small round blue Earth-like planet.",
+        "Noun modifiers (a noun before another noun) are singular: a space station, a satellite dish, the mission control centre. Numbers + noun modifiers use hyphens and the singular: a ten-year mission, a two-metre antenna (NOT a ten-years mission).",
+        "Compound adjectives are formed with hyphens: Earth-sized, long-term, high-resolution, newly discovered (newly-discovered is also used), well-known, far-reaching.",
+        "Post-modification (after the head noun): prepositional phrases (the discovery of water on Mars), participle phrases (images sent by the probe), relative clauses (a telescope that can see infrared light), to-infinitives (the ability to land precisely) and that-clauses with abstract nouns (the claim that the signal came from space).",
+        "Nominalisation turns verbs and adjectives into nouns, which packs more information into the subject: The probe landed successfully → the probe's successful landing; Astronomers analysed the data carefully → the careful analysis of the data by astronomers.",
+        "Possession: use 's with a short, specific owner (the probe's trajectory, Jupiter's moons) and the of-structure when the owner is long or is a thing (the trajectory of the spacecraft that left last week). Do not stack two possessives.",
+        "Commas between adjectives only when they are of the same kind and could be joined by and: a bright, distant star. Do not put commas between adjectives of different kinds: a large rocky planet.",
+        "Do not make noun phrases too heavy. Three or four noun modifiers in a row become hard to read: space exploration funding decision committee. Break the phrase with of or for: the committee that decides funding for space exploration."
+      ],
+      "usage": [
+        {
+          "use": "Making subjects and objects richer and more precise in scientific writing",
+          "example": "A newly discovered Earth-sized planet orbiting a nearby star may hold liquid water.",
+          "useMn": "Шинжлэх ухааны бичигт өгүүлэгдэхүүн, гүйцэтгэгчийг баялаг, нарийн болгох"
+        },
+        {
+          "use": "Turning a process into a topic by nominalisation",
+          "example": "The successful docking of the two spacecraft took more than an hour.",
+          "useMn": "Үйл явцыг сэдэв болгон нэр үг болгох"
+        },
+        {
+          "use": "Writing headlines, abstracts and titles in a compact way",
+          "example": "Detection of water vapour in the atmosphere of a distant exoplanet"
+        },
+        {
+          "use": "Reading long, dense sentences in articles and research papers",
+          "example": "The failure of the booster to separate from the main stage caused the loss of the mission."
+        },
+        {
+          "use": "Describing a technical object with exact detail",
+          "example": "a solar-powered, six-wheeled rover equipped with a high-resolution camera"
+        }
+      ],
+      "examples": [
+        {
+          "en": "a large ancient rocky planet",
+          "note": "size → age → material, then the head noun planet. No commas between different kinds of adjectives."
+        },
+        {
+          "en": "a ten-year space exploration programme",
+          "note": "ten-year is a singular compound adjective; space exploration are noun modifiers; programme is the head noun."
+        },
+        {
+          "en": "the discovery of water on Mars by the 2020 mission",
+          "note": "Head noun discovery, then three prepositional phrases as post-modification."
+        },
+        {
+          "en": "images of the Moon taken by a camera fixed to the lander",
+          "note": "Prepositional phrase + participle phrases after the noun images."
+        },
+        {
+          "en": "the ability of the telescope to detect faint light",
+          "note": "Post-modification with of and a to-infinitive."
+        },
+        {
+          "en": "the widespread belief that there is life on other planets",
+          "note": "The that-clause explains the abstract noun belief."
+        }
+      ],
+      "contrast": {
+        "with": "a clause with a verb · the same idea as a noun phrase (nominalisation)",
+        "pairs": [
+          {
+            "a": "The probe landed successfully, and this surprised the engineers.",
+            "b": "The probe's successful landing surprised the engineers.",
+            "why": "The second sentence turns the clause into a noun phrase and puts it in subject position. It is shorter and more formal."
+          },
+          {
+            "a": "Astronomers discovered a planet. It orbits a star. The star is near us.",
+            "b": "Astronomers discovered a planet orbiting a nearby star.",
+            "why": "One noun phrase (a planet orbiting a nearby star) replaces three sentences. Pre-modifier nearby + post-modifier orbiting a nearby star."
+          },
+          {
+            "a": "the funding of space exploration",
+            "b": "space exploration funding",
+            "why": "Both are possible. The of-phrase is clearer in careful writing, while the noun string is typical of headlines and titles. Keep noun strings short."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "a ten-years mission",
+          "right": "a ten-year mission",
+          "why": "A compound adjective before a noun stays singular: a ten-year mission, but the mission lasts ten years.",
+          "whyMn": "Нэрийн өмнөх нийлмэл тэмдэг нэр үргэлж ганц тоо: a ten-year mission. Харин «the mission lasts ten years»."
+        },
+        {
+          "wrong": "a rocky large planet",
+          "right": "a large rocky planet",
+          "why": "Adjectives follow a normal order: size (large) before material or type (rocky). The most defining word stays next to the noun.",
+          "whyMn": "Тэмдэг нэрийн дараалал: хэмжээ → нас → хэлбэр → өнгө → гарал → материал. Хамгийн тодорхойлогч үг нэрийн дэргэд байна."
+        },
+        {
+          "wrong": "the discovering of the planet surprised everybody",
+          "right": "the discovery of the planet surprised everybody",
+          "why": "After the, use the noun discovery. The -ing form (the discovering of) is rare and clumsy."
+        },
+        {
+          "wrong": "a space stations crew",
+          "right": "a space station crew",
+          "why": "A noun modifier is singular, even when the idea is plural."
+        },
+        {
+          "wrong": "The Moon's surface's temperature varies widely.",
+          "right": "The temperature of the Moon's surface varies widely.",
+          "why": "Do not stack possessives. Use the of-structure for the second link.",
+          "whyMn": "Хоёр possessive дараалуулж болохгүй: the temperature of the Moon's surface."
+        },
+        {
+          "wrong": "an Earth sized planet",
+          "right": "an Earth-sized planet",
+          "why": "A compound adjective before a noun needs a hyphen: Earth-sized, long-term, high-resolution."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Which noun phrase has the adjectives in the natural order?",
+          "options": [
+            "a rocky ancient large planet",
+            "an ancient rocky large planet",
+            "a rocky large ancient planet",
+            "a large ancient rocky planet"
+          ],
+          "answer": 3,
+          "explanation": "Size → age → material → head noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase is correct?",
+          "options": [
+            "a ten-years research programme",
+            "a ten-year research programme",
+            "a ten year's research programme",
+            "a research programme of ten-year"
+          ],
+          "answer": 1,
+          "explanation": "A number + noun compound adjective stays singular and has a hyphen."
+        },
+        {
+          "type": "gap",
+          "prompt": "The ___ of the two spacecraft took several hours. (The two spacecraft docked successfully.)",
+          "answers": [
+            "docking"
+          ],
+          "options": [
+            "dock",
+            "docked",
+            "to dock",
+            "docking"
+          ],
+          "explanation": "Nominalisation: docked → the docking of the spacecraft."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In \"the claim that the signal came from space\", what does the that-clause do?",
+          "options": [
+            "It describes the signal",
+            "It explains the abstract noun claim",
+            "It replaces the verb",
+            "It is a main clause"
+          ],
+          "answer": 1,
+          "explanation": "A that-clause after claim, belief, fact or idea gives the content of the noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the head noun in \"the recently discovered Earth-sized planet orbiting a nearby star\"?",
+          "options": [
+            "star",
+            "Earth-sized",
+            "planet",
+            "discovered"
+          ],
+          "answer": 2,
+          "explanation": "The head noun is the main noun that the others modify: planet."
+        },
+        {
+          "type": "error",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "The mission",
+            "was a three-years",
+            "project to explore",
+            "the outer planets."
+          ],
+          "wrongIndex": 1,
+          "correction": "a three-year",
+          "explanation": "A compound adjective before a noun is singular: a three-year project."
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence so that the subject is a noun phrase. Begin with \"The successful\".",
+          "sentence": "The probe landed successfully, which surprised the engineers.",
+          "keyword": "landing",
+          "answers": [
+            "The successful landing of the probe surprised the engineers."
+          ],
+          "explanation": "Nominalisation: landed successfully → the successful landing of the probe."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the noun phrase in the sentence.",
+          "sentence": "A space stations crew trained for a two-years mission.",
+          "answers": [
+            "A space station crew trained for a two-year mission."
+          ],
+          "explanation": "Noun modifiers and compound adjectives are singular."
+        },
+        {
+          "type": "gap",
+          "prompt": "The ___ (discover) of ice on the Moon changed the plans of several space agencies.",
+          "answers": [
+            "discovery"
+          ],
+          "explanation": "After the, use the noun discovery."
+        },
+        {
+          "type": "words",
+          "prompt": "Build a noun phrase and put it in a sentence: arrange the words.",
+          "answer": "The newly discovered planet orbiting a nearby star may be habitable.",
+          "distractors": [
+            "discovering",
+            "stars"
+          ],
+          "explanation": "Pre-modification (newly discovered) + head noun + post-modification (orbiting a nearby star)."
+        },
+        {
+          "type": "transform",
+          "prompt": "Combine the three sentences into one sentence with a long noun phrase. Begin with \"Astronomers\".",
+          "sentence": "Astronomers found a planet. The planet is small and rocky. It orbits a distant star.",
+          "keyword": "orbiting",
+          "answers": [
+            "Astronomers found a small rocky planet orbiting a distant star.",
+            "Astronomers found a small, rocky planet orbiting a distant star."
+          ],
+          "explanation": "Pre-modifiers (small rocky) and a reduced relative clause (orbiting a distant star)."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-in-science-words",
+      "title": "Stress in long science words and phrasing in long noun phrases",
+      "category": "word_stress",
+      "explanation": "Many science words are long, and their stress moves when the ending changes. Learn the patterns. Long words ending in -y are usually stressed on the third syllable from the end (asTROnomy, GRAvity). Words ending in -ic, -ical, -tion and -tional are stressed on the syllable just before the ending (atmosPHERic, astroNOMical, obserVAtion, graviTAtional). In long noun phrases, speakers group the words into chunks of meaning, with a short pause between chunks, and put the main stress on the last important word of each chunk: the recently discovered ↗ | Earth-sized planet ↗ | orbiting a nearby star ↘.",
+      "explanationMn": "Шинжлэх ухааны олон үг урт бөгөөд төгсгөл өөрчлөгдөхөд өргөлт нүүдэг. -y төгсгөлтэй урт үгэнд ихэвчлэн төгсгөлөөс тооцоход гуравдугаар үе дээр өргөлт буудаг (asTROnomy, GRAvity); -ic, -ical, -tion, -tional төгсгөлтэй үгэнд төгсгөлийн яг өмнөх үе дээр (atmosPHERic, astroNOMical, obserVAtion, graviTAtional). Урт noun phrase-ийг утгын хэсгүүдэд хувааж, хооронд нь богино түр зогсолт хийн, хэсэг бүрийн сүүлчийн чухал үг дээр өргөлт тавина.",
+      "items": [
+        {
+          "display": "asTROnomy → asTROnomer → astroNOMical /əˈstrɒnəmi, əˈstrɒnəmə, ˌæstrəˈnɒmɪkl/",
+          "say": "astronomy, astronomer, astronomical",
+          "tip": "The stress jumps to the syllable before the ending: -omy and -omer keep it on TRO, but -ical moves it to NOM."
+        },
+        {
+          "display": "ATmosphere → atmosPHERic /ˈætməsfɪə, ˌætməsˈferɪk/",
+          "say": "atmosphere, atmospheric",
+          "tip": "The ending -ic pulls the stress onto the syllable before it: atmosPHERic."
+        },
+        {
+          "display": "GRAvity → graviTAtional /ˈɡrævəti, ˌɡrævɪˈteɪʃnəl/",
+          "say": "gravity, gravitational",
+          "tip": "The ending -tional pulls the main stress to TA: grav-i-TA-tion-al. The first syllable keeps a weaker, secondary stress."
+        },
+        {
+          "display": "trajECtory /trəˈdʒektəri/",
+          "say": "trajectory",
+          "tip": "Stress on the second syllable: traJECtory. The first syllable is weak /trə/."
+        },
+        {
+          "display": "microGRAvity /ˌmaɪkrəʊˈɡrævəti/",
+          "say": "microgravity",
+          "tip": "Main stress on GRAV (as in gravity), with a weaker secondary stress on MI."
+        },
+        {
+          "display": "the recently discovered ↗ | Earth-sized planet ↗ | orbiting a nearby star ↘",
+          "say": "The recently discovered, Earth-sized planet orbiting a nearby star may hold water.",
+          "tip": "Say each chunk with its own stress, rise slightly at the end of the first two chunks, and fall at the end of the last one."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The astronomical observations made from the orbiting telescope changed our picture of the universe.",
+          "stress": "The astroNOMical obserVAtions made from the ORbiting TELescope CHANGED our PICture of the UNiverse.",
+          "tip": "Observations has its main stress on VA. Keep made from the orbiting telescope as one chunk.",
+          "difficult": [
+            "astronomical",
+            "observations",
+            "universe"
+          ]
+        },
+        {
+          "text": "The failure of the booster to separate from the main stage caused the loss of the mission.",
+          "stress": "The FAILure of the BOOSter to SEParate from the MAIN stage CAUSED the LOSS of the MISsion.",
+          "tip": "A long subject: pause lightly after stage, before caused. Here separate is a verb, /ˈsepəreɪt/; the adjective /ˈseprət/ sounds different.",
+          "difficult": [
+            "booster",
+            "separate",
+            "mission"
+          ]
+        },
+        {
+          "text": "Images sent back by the probe show a surface covered in fine grey dust.",
+          "stress": "IMages SENT BACK by the PROBE show a SURface COvered in FINE GREY DUST.",
+          "tip": "Sent back by the probe is one chunk. Three strong words at the end: fine, grey, dust.",
+          "difficult": [
+            "surface",
+            "covered",
+            "dust"
+          ]
+        },
+        {
+          "text": "The gravitational pull of the Moon is much weaker than that of the Earth.",
+          "stress": "The graviTAtional PULL of the MOON is much WEAKer than THAT of the EARTH.",
+          "tip": "Gravitational has its main stress on TA (grav-i-TA-tion-al). That of the Earth is quick and light.",
+          "difficult": [
+            "gravitational",
+            "weaker"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "a ten-year mission",
+          "spoken": "/ə ˈten jɪə ˈmɪʃn/",
+          "note": "In a compound adjective, year is singular, never \"years\": ten-year, not ten-years."
+        },
+        {
+          "written": "the speed of light",
+          "spoken": "/ðə ˈspiːd əv ˈlaɪt/",
+          "note": "Of is weak /əv/ in fast speech. Stress SPEED and LIGHT."
+        },
+        {
+          "written": "astronomers have found",
+          "spoken": "/əˈstrɒnəməz əv ˈfaʊnd/",
+          "note": "Have is weak /əv/ after a noun. The stress falls on the noun and on found."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-07-l1",
+      "title": "Why we keep going back to the Moon",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Talk about space missions with 12 precise words (orbit, satellite, probe, payload, trajectory, propulsion, rover, space debris, mission control)",
+        "Understand a long article about crewed and robotic exploration",
+        "Notice reduced relative clauses and long noun phrases in a real text",
+        "Use the vocabulary of missions in short spoken and written answers"
+      ],
+      "warmup": {
+        "intro": "Think about the last time that you read or heard about a space mission. Was it a robot or a crew? What was it trying to find out? Try the questions below before the lesson.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which word means \"the path that an object follows through space\"?",
+            "options": [
+              "trajectory",
+              "payload",
+              "propulsion",
+              "debris"
+            ],
+            "answer": 0,
+            "explanation": "Trajectory = the path of a moving object. Payload is what a rocket carries; propulsion is the force that pushes it."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A vehicle that drives across the surface of another planet to study it is called a…",
+            "options": [
+              "rover",
+              "satellite",
+              "booster",
+              "telescope"
+            ],
+            "answer": 0,
+            "explanation": "A rover moves across a surface; a satellite moves around a planet in orbit."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "orbit",
+          "pos": "noun / verb",
+          "ipa": "/ˈɔːbɪt/",
+          "definition": "the curved path of an object that moves around a planet, moon or star; to travel around it",
+          "mn": "тойрог зам; тойрох",
+          "examples": [
+            "The satellite stays in a stable orbit around the Earth.",
+            "The Moon orbits the Earth about once a month."
+          ],
+          "collocations": [
+            "in orbit",
+            "enter orbit",
+            "low Earth orbit",
+            "orbit the Earth"
+          ],
+          "synonyms": [
+            "path"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse orbit (travel around another body) with rotate or spin (turn on its own axis). The verb takes a direct object: orbit the Earth. 'Orbit around the Earth' is also used, but the short form is better.",
+          "note": "Neutral to scientific. Very common in news about space and in science teaching.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "satellite",
+          "pos": "noun",
+          "ipa": "/ˈsætəlaɪt/",
+          "definition": "an object that moves around a planet; most are machines that people have sent into space",
+          "mn": "хиймэл дагуул; гаригийг тойрон эргэх биет",
+          "examples": [
+            "A weather satellite sends pictures of clouds every few minutes.",
+            "Modern navigation depends on a network of satellites."
+          ],
+          "collocations": [
+            "launch a satellite",
+            "a communications satellite",
+            "satellite images",
+            "a natural satellite"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: SATellite. The Moon is a natural satellite of the Earth, but in everyday speech satellite usually means a machine.",
+          "note": "Neutral. Satellite is also used before other nouns: satellite television, satellite images.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "probe",
+          "pos": "noun",
+          "ipa": "/prəʊb/",
+          "definition": "an uncrewed spacecraft that is sent to study planets, moons or other objects in space",
+          "mn": "сансар, гараг судлах хүнгүй судалгааны хөлөг",
+          "examples": [
+            "The probe took several years to reach the outer planets.",
+            "A probe was sent to collect dust from the surface of the asteroid."
+          ],
+          "collocations": [
+            "a space probe",
+            "launch a probe",
+            "a robotic probe",
+            "send a probe to"
+          ],
+          "synonyms": [
+            "uncrewed spacecraft"
+          ],
+          "antonyms": [],
+          "mistake": "Probe is also a verb meaning to investigate deeply (to probe the causes of a problem). A probe does not carry people.",
+          "note": "Neutral. In medicine, a probe is also a thin instrument used to examine the body.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "spacecraft",
+          "pos": "noun",
+          "ipa": "/ˈspeɪskrɑːft/",
+          "definition": "a vehicle that travels in space, with or without people on board",
+          "mn": "сансрын хөлөг",
+          "examples": [
+            "Several spacecraft are currently studying the Sun.",
+            "The spacecraft separated from the rocket eight minutes after launch."
+          ],
+          "collocations": [
+            "a spacecraft docks",
+            "launch a spacecraft",
+            "an uncrewed spacecraft",
+            "spacecraft design"
+          ],
+          "synonyms": [
+            "space vehicle"
+          ],
+          "antonyms": [],
+          "mistake": "The plural is the same: one spacecraft, three spacecraft (not 'spacecrafts'). It is a general word that includes probes, capsules, landers and shuttles.",
+          "note": "Neutral. Used in news and science writing.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "payload",
+          "pos": "noun",
+          "ipa": "/ˈpeɪləʊd/",
+          "definition": "the equipment, people or goods that a rocket or spacecraft carries for its mission",
+          "mn": "пуужин, хөлгөөр зөөж буй ачаа, багаж төхөөрөмж",
+          "examples": [
+            "The rocket's payload included two weather satellites.",
+            "The heavier the payload is, the more fuel the rocket needs."
+          ],
+          "collocations": [
+            "carry a payload",
+            "a heavy payload",
+            "the payload of a rocket",
+            "payload capacity"
+          ],
+          "synonyms": [
+            "cargo"
+          ],
+          "antonyms": [],
+          "mistake": "The payload is the useful load, not the rocket itself or its fuel. It is one word. Also used for aircraft and for the effect of a computer virus.",
+          "note": "Technical and neutral. Common in space news.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "trajectory",
+          "pos": "noun",
+          "ipa": "/trəˈdʒektəri/",
+          "definition": "the path that a moving object follows through space or air; a course of development over time",
+          "mn": "нисэх зам, траектори; хөгжлийн чиг",
+          "examples": [
+            "Engineers adjusted the probe's trajectory so that it would pass close to the moon.",
+            "A tiny error at launch can change the whole trajectory of a rocket."
+          ],
+          "collocations": [
+            "follow a trajectory",
+            "change trajectory",
+            "a flight trajectory",
+            "an upward trajectory"
+          ],
+          "synonyms": [
+            "path",
+            "course"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: traJECtory. The word is also used for careers and economies: a career trajectory.",
+          "note": "Scientific, and neutral in business writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "propulsion",
+          "pos": "noun (uncountable)",
+          "ipa": "/prəˈpʌlʃn/",
+          "definition": "the force or system that pushes a vehicle forward",
+          "mn": "түлхэх хүч, хөдөлгүүрийн систем",
+          "examples": [
+            "Ion propulsion uses electricity to push a spacecraft gently but steadily.",
+            "A failure in the propulsion system ended the mission."
+          ],
+          "collocations": [
+            "a propulsion system",
+            "ion propulsion",
+            "rocket propulsion",
+            "jet propulsion"
+          ],
+          "synonyms": [
+            "thrust"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable. The verb is propel (propel a spacecraft), and the adjective is propulsive. Do not say 'a propulsion'.",
+          "note": "Technical. Typical of engineering and space writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "lunar",
+          "pos": "adjective",
+          "ipa": "/ˈluːnə/",
+          "definition": "relating to the Moon",
+          "mn": "сартай холбоотой, сарны",
+          "examples": [
+            "The lunar surface is covered with a layer of fine dust.",
+            "The first lunar landing took place in 1969."
+          ],
+          "collocations": [
+            "the lunar surface",
+            "lunar orbit",
+            "a lunar landing",
+            "a lunar eclipse"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Lunar is the adjective for the Moon; solar is the adjective for the Sun. In general speech, 'Moon landing' is more common than 'lunar landing', but lunar is typical in science.",
+          "note": "Formal and scientific. The related noun phrase is the Moon; the root is Latin luna.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "crewed",
+          "pos": "adjective",
+          "ipa": "/kruːd/",
+          "definition": "with people on board (of a spacecraft or mission)",
+          "mn": "хүн (багийнхан) бүхий",
+          "examples": [
+            "The first crewed flight to the new station will take place next year.",
+            "Crewed missions cost far more than robotic ones."
+          ],
+          "collocations": [
+            "a crewed mission",
+            "crewed spaceflight",
+            "a crewed spacecraft",
+            "a crewed landing"
+          ],
+          "synonyms": [
+            "manned"
+          ],
+          "antonyms": [
+            "uncrewed",
+            "robotic"
+          ],
+          "mistake": "Crewed is now preferred to 'manned' because it includes women and men. The opposite is uncrewed (or robotic). It is pronounced as one syllable: /kruːd/.",
+          "note": "Neutral to formal. Standard in modern space writing.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "rover",
+          "pos": "noun",
+          "ipa": "/ˈrəʊvə/",
+          "definition": "a vehicle that drives across the surface of a moon or planet to study it",
+          "mn": "гаригийн гадаргуугаар явж судалдаг хөдөлгөөнт аппарат",
+          "examples": [
+            "The rover drove slowly across the dusty plain, stopping to photograph rocks.",
+            "A small camera on the rover's arm took close-up pictures of the soil."
+          ],
+          "collocations": [
+            "a Mars rover",
+            "deploy a rover",
+            "drive a rover",
+            "a six-wheeled rover"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A rover moves; a lander stays where it lands. The rover is usually carried to the surface inside a lander.",
+          "note": "Neutral. Rover is also a general word for someone who wanders (a rover).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "space debris",
+          "pos": "noun phrase (uncountable)",
+          "ipa": "/ˈspeɪs ˈdebriː/",
+          "definition": "pieces of old rockets, satellites and other human-made objects that travel round the Earth and can cause damage",
+          "mn": "сансар дахь хуучин пуужин, дагуулын хог хаягдал",
+          "examples": [
+            "Space debris travels so fast that even a tiny fragment can damage a satellite.",
+            "Engineers now design satellites to leave orbit at the end of their lives to reduce space debris."
+          ],
+          "collocations": [
+            "a growing amount of space debris",
+            "avoid space debris",
+            "track space debris",
+            "a collision with space debris"
+          ],
+          "synonyms": [
+            "space junk"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of space debris' (not 'debrises'). The final s in debris is silent: /ˈdebriː/. 'Space junk' is a more informal phrase.",
+          "note": "Neutral and scientific. Frequent in articles about the future of orbit.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "mission control",
+          "pos": "noun phrase",
+          "ipa": "/ˈmɪʃn kənˌtrəʊl/",
+          "definition": "the team and the place on Earth that guide and monitor a space flight",
+          "mn": "сансрын нислэгийг дэлхийгээс удирдан хянадаг төв, баг",
+          "examples": [
+            "Mission control confirmed that the capsule had separated from the rocket.",
+            "Everybody in mission control watched the screens in silence."
+          ],
+          "collocations": [
+            "contact mission control",
+            "a mission control centre",
+            "from mission control",
+            "call mission control"
+          ],
+          "synonyms": [
+            "flight control"
+          ],
+          "antonyms": [],
+          "mistake": "Often used without an article as the name of an institution (mission control confirmed…) or with the (the mission control room). The stress is on the first word of each part: MISsion conTROL.",
+          "note": "Neutral. Also used in the film phrase Houston, we have a problem, but only as a quotation.",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-the-new-race-to-the-moon",
+        "title": "Why we keep going back",
+        "genre": "article",
+        "source": "Adapted feature article (invented programme)",
+        "text": [
+          "In July 1969, two astronauts walked on the surface of the Moon while hundreds of millions of people watched on television. Twelve people in all walked there between 1969 and 1972. For decades afterwards, crews stayed in low Earth orbit, the region only a few hundred kilometres above us where the International Space Station circles the planet, while uncrewed spacecraft did the exploring. Robotic probes, built to survive conditions that no human could endure, have now visited every planet in the Solar System. Today, however, a new generation of missions is bringing people back into the story.",
+          "Consider the invented but typical Halcyon programme. Its first stage was an uncrewed lander, Kestrel, sent to test a landing site near the Moon's south pole, an area believed to hold ice in craters that never see sunlight. Kestrel's payload included a small rover designed to measure that ice. In mission control, engineers working in shifts around the clock followed the descent with a short delay, because radio signals need a little over a second to reach the Moon. When the lander touched down within a few metres of its target, the room, according to one report, fell silent for a moment before it erupted in applause.",
+          "Why return at all? Supporters offer three main arguments. The first is science: a rock brought back to a laboratory can reveal far more than any instrument carried by a probe, because it holds a record of how the Solar System formed. The second is technology. Equipment developed for spaceflight, such as materials able to resist extreme heat, often finds its way into everyday life. The third is harder to measure but just as powerful: the ambition to explore, which, supporters argue, inspires young people to study science and engineering.",
+          "Critics reply that robots are cheaper, safer and tireless. A probe needs no food, no air and no return ticket, and it can follow a trajectory to the outer planets that no crew could survive. Propulsion is also easier when the payload is light. Meanwhile, space debris, the thousands of fragments from old rockets and dead satellites now circling the Earth, is a growing hazard, and every launch adds to the problem. Some critics add that the money spent on a lunar base could be used to solve urgent problems on Earth.",
+          "Most researchers therefore argue that people and machines should work together. Robots can scout dangerous places and carry out repetitive tasks, whereas humans can make quick decisions, notice the unexpected and repair equipment that has failed. A rover cannot easily decide that an odd-looking rock deserves a second look; a trained geologist often can. In practice, the most successful missions have combined the two.",
+          "The question, then, is not whether to explore but how, and at what price. Any programme claiming to be worth its cost needs clear goals, honest budgets and a plan for the debris that it will create. The Moon landings showed what a determined effort can achieve. The challenge now is to achieve it more carefully and in a way that the next generation can afford."
+        ],
+        "glossary": [
+          {
+            "term": "erupt in applause",
+            "meaning": "suddenly start clapping and cheering loudly",
+            "mn": "хүчтэй алга ташин дэлбэрэх"
+          },
+          {
+            "term": "scout",
+            "meaning": "to explore a place in advance to get information",
+            "mn": "урьдчилан тандах, тагнах"
+          },
+          {
+            "term": "tireless",
+            "meaning": "working very hard without getting tired",
+            "mn": "ядрахгүй, ухаж ажилладаг"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main idea of the article?",
+            "options": [
+              "Crewed missions are a waste of money and should end",
+              "Robots will soon replace all scientists",
+              "Crews and robots both have a role, and the real question is how to explore and at what cost",
+              "The Halcyon programme is the best in the world"
+            ],
+            "answer": 2,
+            "explanation": "The article presents both arguments and ends: \"the question is not whether to explore but how, and at what price\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The article says that twelve people walked on the Moon between 1969 and 1972.",
+            "answer": "true",
+            "explanation": "Paragraph 1: \"Twelve people in all walked there between 1969 and 1972.\""
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The Kestrel lander landed several kilometres away from its target.",
+            "answer": "false",
+            "explanation": "Paragraph 2: it touched down within a few metres of its target."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The Halcyon programme costs less than a programme that uses only robots.",
+            "answer": "not_given",
+            "explanation": "The article does not compare the cost of Halcyon with a robotic programme."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "According to the article, how long does a radio signal need to reach the Moon?",
+            "answers": [
+              "a little over a second",
+              "just over a second",
+              "over a second",
+              "about a second"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 2: \"a little over a second\"."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 5, the verb \"scout\" means…",
+            "options": [
+              "to take pictures of the Earth",
+              "to explore ahead in order to find out what is there",
+              "to repair a machine",
+              "to make a loud announcement"
+            ],
+            "answer": 1,
+            "explanation": "Robots go to dangerous places first and report what is there."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "Match each heading with the paragraph (1–6) it best describes.",
+            "pairs": [
+              [
+                "From the Moon landings to robot explorers",
+                "Paragraph 1"
+              ],
+              [
+                "An example mission",
+                "Paragraph 2"
+              ],
+              [
+                "Arguments for sending people",
+                "Paragraph 3"
+              ],
+              [
+                "Arguments for using robots",
+                "Paragraph 4"
+              ],
+              [
+                "Why a partnership works best",
+                "Paragraph 5"
+              ],
+              [
+                "How and at what price",
+                "Paragraph 6"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Critics say that robots are {1}, safer and tireless, while supporters say that people can make quick {2} and repair broken equipment. Another worry is {3}, which grows with every launch. The article concludes that a programme needs clear goals and honest {4}.",
+            "bank": [
+              "cheaper",
+              "decisions",
+              "space debris",
+              "budgets",
+              "rovers",
+              "orbits"
+            ],
+            "answers": [
+              "cheaper",
+              "decisions",
+              "space debris",
+              "budgets"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The rocket's ___ consisted of a communications satellite and a small telescope.",
+          "options": [
+            "propulsion",
+            "trajectory",
+            "orbit",
+            "payload"
+          ],
+          "answer": 3,
+          "explanation": "The payload is what the rocket carries into space for the mission."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Controllers ___ the probe's trajectory after they noticed a small error.",
+          "answers": [
+            "corrected",
+            "adjusted"
+          ],
+          "options": [
+            "launched",
+            "corrected",
+            "orbited",
+            "debris"
+          ],
+          "explanation": "We correct or adjust a trajectory."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Engineers are studying how to remove old ___ that is circling the Earth.",
+          "answers": [
+            "space debris"
+          ],
+          "options": [
+            "mission control",
+            "a rover",
+            "a payload",
+            "space debris"
+          ],
+          "explanation": "Space debris is uncountable and means old human-made objects in orbit."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Three spacecraft are now studying the planet.",
+            "Three spacecrafts are now studying the planet.",
+            "Three spacecraft is now studying the planet.",
+            "Three a spacecraft are now studying the planet."
+          ],
+          "answer": 0,
+          "explanation": "The plural of spacecraft is spacecraft."
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "prompt": "Correct the sentence.",
+          "sentence": "The Moon orbits around of the Earth.",
+          "answers": [
+            "The Moon orbits the Earth.",
+            "The Moon orbits around the Earth."
+          ],
+          "explanation": "Orbit is followed directly by its object: the Earth."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "rover",
+              "a vehicle that drives across a planet's surface"
+            ],
+            [
+              "crewed",
+              "with people on board"
+            ],
+            [
+              "lunar",
+              "relating to the Moon"
+            ],
+            [
+              "propulsion",
+              "the force that pushes a vehicle forward"
+            ],
+            [
+              "mission control",
+              "the team on Earth that guides a flight"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-07-l2",
+      "title": "The planet orbiting a nearby star: describing complex processes",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Shorten relative clauses with participles and prepositional phrases (the probe orbiting Mars, data collected by the rover, the astronauts on the station)",
+        "Know when a relative clause can and cannot be reduced",
+        "Talk about stars, planets and observation with 9 precise words (light-year, exoplanet, celestial, observatory, supernova, nebula, luminous, constellation, eclipse)",
+        "Describe a process step by step in a short spoken explanation"
+      ],
+      "warmup": {
+        "intro": "Look at this sentence: \"The spacecraft that is carrying the supplies will dock tomorrow.\" Can you say it in a shorter way? Think about it, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which is a correct shorter version of \"The spacecraft that is carrying the supplies will dock tomorrow\"?",
+            "options": [
+              "The carrying supplies spacecraft will dock tomorrow.",
+              "The spacecraft carried the supplies will dock tomorrow.",
+              "The spacecraft carrying the supplies will dock tomorrow.",
+              "The spacecraft that carrying the supplies will dock tomorrow."
+            ],
+            "answer": 2,
+            "explanation": "Remove that is and keep -ing. The phrase goes after the noun."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A light-year is a unit of…",
+            "options": [
+              "time",
+              "speed",
+              "distance",
+              "brightness"
+            ],
+            "answer": 2,
+            "explanation": "A light-year is the distance that light travels in one year."
+          }
+        ]
+      },
+      "grammar": "reduced-relative-clauses",
+      "vocabulary": [
+        {
+          "word": "light-year",
+          "pos": "noun",
+          "ipa": "/ˈlaɪt jɪə/",
+          "definition": "the distance that light travels in one year, used to measure very large distances in space",
+          "mn": "гэрлийн жил (гэрэл нэг жилд туулах зай)",
+          "examples": [
+            "The nearest star beyond the Sun is more than four light-years away.",
+            "A light-year is a measure of distance, not of time."
+          ],
+          "collocations": [
+            "light-years away",
+            "thousands of light-years",
+            "a distance of ten light-years",
+            "light-years across"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A light-year measures distance, not time. The plural is light-years, and the compound before a noun is singular: a four-light-year journey. 'Light-years ahead' also means much more advanced.",
+          "note": "Neutral. In everyday speech it also appears in the idiom light-years ahead (far more advanced).",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "exoplanet",
+          "pos": "noun",
+          "ipa": "/ˈeksəʊplænɪt/",
+          "definition": "a planet that orbits a star other than our Sun",
+          "mn": "нарнаас бусад оддыг тойрдог гараг",
+          "examples": [
+            "Astronomers have found thousands of exoplanets orbiting other stars.",
+            "Some exoplanets are so close to their stars that a year there lasts only a few days."
+          ],
+          "collocations": [
+            "discover an exoplanet",
+            "an Earth-sized exoplanet",
+            "exoplanet research",
+            "detect exoplanets"
+          ],
+          "synonyms": [
+            "extrasolar planet"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: EXoplanet. The prefix exo- means outside. Do not say 'extra-planet'.",
+          "note": "Scientific. Often used in news about the search for life.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "celestial",
+          "pos": "adjective",
+          "ipa": "/səˈlestiəl/",
+          "definition": "relating to the sky or to outer space",
+          "mn": "тэнгэр, огторгуйтай холбоотой",
+          "examples": [
+            "Stars, planets and comets are celestial bodies.",
+            "Sailors once used celestial navigation to find their way across the oceans."
+          ],
+          "collocations": [
+            "a celestial body",
+            "a celestial object",
+            "celestial navigation",
+            "a celestial event"
+          ],
+          "synonyms": [
+            "heavenly"
+          ],
+          "antonyms": [
+            "terrestrial"
+          ],
+          "mistake": "In poetry, celestial can also mean heavenly or divine, but in science it simply means 'of the sky'. The stress is on the second syllable: ceLESTial.",
+          "note": "Formal and scientific. The opposite is terrestrial (of the Earth).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "observatory",
+          "pos": "noun",
+          "ipa": "/əbˈzɜːvətri/",
+          "definition": "a building or place with telescopes and other equipment for studying stars, planets and the weather",
+          "mn": "одон орон, цаг уурыг ажиглах төв (ажиглалтын газар)",
+          "examples": [
+            "The observatory stands on a mountain, far from the lights of the city.",
+            "Several observatories around the world watched the eclipse."
+          ],
+          "collocations": [
+            "an astronomical observatory",
+            "visit an observatory",
+            "a space-based observatory",
+            "the director of the observatory"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: obSERvatory. Do not confuse it with 'observation' (the act of watching).",
+          "note": "Neutral. Observatories are often built on mountains because the air there is clear.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "supernova",
+          "pos": "noun",
+          "ipa": "/ˌsuːpəˈnəʊvə/",
+          "definition": "a huge explosion that happens when a very large star comes to the end of its life",
+          "mn": "том одны үхлийн дэлбэрэлт (хэт шинэ од)",
+          "examples": [
+            "When a massive star runs out of fuel, it may end its life as a supernova.",
+            "The light from a distant supernova can briefly outshine its whole galaxy."
+          ],
+          "collocations": [
+            "a supernova explosion",
+            "observe a supernova",
+            "a supernova remnant",
+            "the remains of a supernova"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The plural is supernovae (/ˌsuːpəˈnəʊviː/) or supernovas. The stress is on NO: superNOva.",
+          "note": "Scientific, but also used figuratively in news about sudden, huge success.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "nebula",
+          "pos": "noun",
+          "ipa": "/ˈnebjələ/",
+          "definition": "a cloud of gas and dust in space, where new stars can form",
+          "mn": "од үүсэх хий, тоосны үүл (мананцар)",
+          "examples": [
+            "New stars form inside a nebula, where gas and dust collapse under gravity.",
+            "The photograph showed a glowing nebula, many thousands of light-years from Earth."
+          ],
+          "collocations": [
+            "a glowing nebula",
+            "a nebula of gas and dust",
+            "inside a nebula",
+            "photograph a nebula"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The plural is nebulae (/ˈnebjuliː/). The related adjective nebulous also means vague (a nebulous idea). The stress is on the first syllable: NEbula.",
+          "note": "Scientific. Nebula is also common in astronomy pictures and in science fiction.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "luminous",
+          "pos": "adjective",
+          "ipa": "/ˈluːmɪnəs/",
+          "definition": "giving out light; very bright and shining",
+          "mn": "гэрэлтдэг, гэрэл цацруулдаг",
+          "examples": [
+            "The Sun is by far the most luminous object in our sky.",
+            "Luminous clouds of gas were visible even through a small telescope."
+          ],
+          "collocations": [
+            "a luminous object",
+            "luminous paint",
+            "extremely luminous",
+            "a luminous cloud"
+          ],
+          "synonyms": [
+            "glowing",
+            "radiant"
+          ],
+          "antonyms": [
+            "dark",
+            "dim"
+          ],
+          "mistake": "Luminous means that something gives out light itself, not just reflects it. The noun luminosity is a measure of a star's total light output. The stress is on the first syllable: LUminous.",
+          "note": "Scientific and literary. In everyday speech, people say glowing or bright.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "constellation",
+          "pos": "noun",
+          "ipa": "/ˌkɒnstəˈleɪʃn/",
+          "definition": "a group of stars that seems to make a pattern in the night sky",
+          "mn": "од гэрлийн бүлэг (тэнгэрийн зураглал)",
+          "examples": [
+            "Orion is one of the best-known constellations in the night sky.",
+            "Different cultures have seen different pictures in the same constellation."
+          ],
+          "collocations": [
+            "a constellation of stars",
+            "identify a constellation",
+            "the constellation of Orion",
+            "a constellation of factors"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stars of a constellation are usually not close to each other; they only seem to form a pattern when seen from Earth. Figuratively, 'a constellation of factors' means a group of related things.",
+          "note": "Neutral. The stress is on the third syllable: constelLAtion.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "eclipse",
+          "pos": "noun / verb",
+          "ipa": "/ɪˈklɪps/",
+          "definition": "an event in which one object in space blocks the light from another",
+          "mn": "нар, сарны хиртэлт",
+          "examples": [
+            "During a total solar eclipse, the Moon completely covers the Sun for a few minutes.",
+            "A lunar eclipse happens when the Earth passes between the Sun and the Moon."
+          ],
+          "collocations": [
+            "a solar eclipse",
+            "a lunar eclipse",
+            "a total eclipse",
+            "watch an eclipse"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Never look at the Sun directly during a solar eclipse without special protection. As a verb, eclipse also means to be much more important than something else: His later work eclipsed his earlier success.",
+          "note": "Neutral. The stress is on the second syllable: eCLIPSE.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "speaking": {
+        "id": "s-describe-a-process",
+        "type": "describe",
+        "prompt": "Describe, step by step, how a rocket puts a satellite into orbit (or another process that you know well, such as how astronomers find a planet around another star). Use at least four reduced relative clauses.",
+        "promptMn": "Пуужин хиймэл дагуулыг тойрог замд хэрхэн гаргадгийг (эсвэл өөр сайн мэдэх үйл явц, жишээлбэл одон орон судлаачид өөр одыг тойрох гаригийг хэрхэн олдгийг) алхам алхмаар тайлбарлана уу. Дор хаяж дөрвөн reduced relative clause хэрэглэнэ.",
+        "points": [
+          "Start with an overview sentence",
+          "Describe at least three stages in order (First… Then… After that… Finally…)",
+          "Use at least four reduced relative clauses (the rocket carrying…, the data sent back…, the engineers working at…)",
+          "Explain why one stage matters"
+        ],
+        "phrases": [
+          "The process begins when",
+          "As soon as",
+          "Once the satellite has",
+          "This is the key point:",
+          "After that,"
+        ],
+        "targetWords": [
+          "orbit",
+          "payload",
+          "trajectory",
+          "propulsion",
+          "mission control"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "A satellite is put into orbit in several stages. First, the rocket carrying the satellite lifts off vertically and climbs through the thickest part of the atmosphere. As the fuel in the first stage runs out, that stage separates and falls away, and the second stage ignites. The engine of the upper stage keeps burning until the satellite reaches the speed needed to stay in orbit. This is the key point: a satellite does not hang in space. It is falling around the Earth, but it is travelling so fast sideways that the ground curves away beneath it. Once it has reached the right height and speed, the satellite is released and its solar panels unfold. After that, controllers working at mission control check each instrument aboard the satellite, and the data sent back are used to correct its position when necessary."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Astronomers use ___ to measure the huge distances between stars.",
+          "options": [
+            "light-years",
+            "eclipses",
+            "nebulae",
+            "constellations"
+          ],
+          "answer": 0,
+          "explanation": "A light-year is a unit of distance."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The ___ stands on a mountain, where the air is clear and there is little light pollution.",
+          "answers": [
+            "observatory"
+          ],
+          "options": [
+            "supernova",
+            "constellation",
+            "exoplanet",
+            "observatory"
+          ],
+          "explanation": "An observatory is a building with telescopes."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Stars, planets and comets can all be called ___ bodies.",
+          "options": [
+            "luminous",
+            "celestial",
+            "lunar",
+            "terrestrial"
+          ],
+          "answer": 1,
+          "explanation": "Celestial = relating to the sky and outer space."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The telescope has found a rocky planet ___ a cool red star.",
+          "answers": [
+            "orbiting"
+          ],
+          "options": [
+            "orbited",
+            "which orbiting",
+            "orbits of",
+            "orbiting"
+          ],
+          "explanation": "A reduced relative clause: that is orbiting → orbiting."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with a reduced relative clause.",
+          "sentence": "The images that were sent back by the probe show a surface covered in dust.",
+          "keyword": "sent",
+          "answers": [
+            "The images sent back by the probe show a surface covered in dust."
+          ],
+          "explanation": "that were sent → sent."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The astronomers worked at the observatory are very excited.",
+          "answers": [
+            "The astronomers working at the observatory are very excited.",
+            "The astronomers who worked at the observatory are very excited.",
+            "The astronomers who work at the observatory are very excited."
+          ],
+          "explanation": "Use -ing (working) or a full clause (who work / who worked)."
+        }
+      ]
+    },
+    {
+      "id": "b2p-07-l3",
+      "title": "From countdown to splashdown",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a podcast interview about a crewed flight: launch, life in microgravity, docking and re-entry",
+        "Use 9 precise words for living and working in space (microgravity, radiation, docking, re-entry, booster, countdown, lander, habitable, extraterrestrial)",
+        "Stress long science words correctly (astronomy, atmospheric, gravitational, trajectory)",
+        "Argue for or against crewed missions in a short debate"
+      ],
+      "warmup": {
+        "intro": "Imagine that you are in a spacecraft ready for launch. What is the last hour like: exciting, frightening or calm? What could go wrong? Think about it, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "The interviewee is a flight systems engineer. Which topic is she LEAST likely to talk about?",
+            "options": [
+              "How a rocket is launched",
+              "The history of European painting",
+              "How astronauts live in orbit",
+              "How spacecraft return to Earth"
+            ],
+            "answer": 1,
+            "explanation": "A flight systems engineer would talk about launch, orbit and return, not painting."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "The counting backwards before a launch is called the…",
+            "options": [
+              "booster",
+              "payload",
+              "countdown",
+              "docking"
+            ],
+            "answer": 2,
+            "explanation": "A countdown is the count before a launch: ten, nine, eight..."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "microgravity",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌmaɪkrəʊˈɡrævəti/",
+          "definition": "the condition of very weak gravity, in which people and objects seem to float inside a spacecraft in orbit",
+          "mn": "хүндийн хүч маш сул байх нөхцөл (тойрог замд «жингүй» мэт санагдах)",
+          "examples": [
+            "Plants grown in microgravity do not know which way is up.",
+            "In microgravity, muscles and bones weaken because they do much less work."
+          ],
+          "collocations": [
+            "in microgravity",
+            "a microgravity experiment",
+            "long-term exposure to microgravity",
+            "the effects of microgravity"
+          ],
+          "synonyms": [
+            "weightlessness"
+          ],
+          "antonyms": [],
+          "mistake": "Astronauts in orbit are not outside gravity. Gravity there is still strong; the crew and the spacecraft are in continuous free fall around the Earth. Stress: microGRAvity.",
+          "note": "Scientific. In everyday talk, people say zero gravity or weightlessness, which are less exact.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "re-entry",
+          "pos": "noun",
+          "ipa": "/ˌriː ˈentri/",
+          "definition": "the return of a spacecraft into the Earth's atmosphere",
+          "mn": "сансрын хөлөг дэлхийн агаар мандалд буцаж орох үе",
+          "examples": [
+            "The capsule's heat shield protects the crew during re-entry.",
+            "Re-entry is one of the most dangerous stages of a space flight."
+          ],
+          "collocations": [
+            "atmospheric re-entry",
+            "survive re-entry",
+            "re-entry speed",
+            "a re-entry capsule"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is written with a hyphen in British English (reentry is also used, especially in American English). Stress: re-ENtry. In other contexts, re-entry means returning to a place or a job.",
+          "note": "Technical and neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "docking",
+          "pos": "noun",
+          "ipa": "/ˈdɒkɪŋ/",
+          "definition": "the joining of two spacecraft together in space",
+          "mn": "хоёр сансрын хөлөг сансарт залгагдах үйл явц",
+          "examples": [
+            "The docking took more than an hour because the two spacecraft had to move extremely slowly.",
+            "Automatic docking systems reduce the risk of human error."
+          ],
+          "collocations": [
+            "a docking manoeuvre",
+            "automatic docking",
+            "a docking port",
+            "a successful docking"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "undocking"
+          ],
+          "mistake": "The verb is dock: a spacecraft docks WITH the station (not 'to'). The opposite is undocking. The word is also used for ships arriving in a port.",
+          "note": "Technical and neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "lander",
+          "pos": "noun",
+          "ipa": "/ˈlændə/",
+          "definition": "a spacecraft that is designed to land on a moon or planet",
+          "mn": "саран, гараг дээр буухад зориулсан сансрын хөлөг",
+          "examples": [
+            "The lander's legs absorbed the shock of touching down.",
+            "Unlike a rover, a lander stays where it lands."
+          ],
+          "collocations": [
+            "a lunar lander",
+            "a Mars lander",
+            "the lander touched down",
+            "deploy a rover from a lander"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Lander is the machine; landing is the action. A lander does not travel across the surface, but it can carry a rover inside it.",
+          "note": "Technical. Often used in news about moon and Mars missions.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "booster",
+          "pos": "noun",
+          "ipa": "/ˈbuːstə/",
+          "definition": "an extra rocket that gives a space vehicle more power for the first stage of a launch",
+          "mn": "хөөргөх үед нэмэлт хүч өгөх туслах пуужин",
+          "examples": [
+            "The two side boosters fell away two minutes after launch.",
+            "Some boosters are designed to land upright so that they can be used again."
+          ],
+          "collocations": [
+            "a rocket booster",
+            "a solid-fuel booster",
+            "separate the boosters",
+            "a booster stage"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse it with a booster dose of a vaccine, or a confidence booster. All these meanings come from boost (to increase).",
+          "note": "Technical. The verb boost is used everywhere: boost sales, boost confidence.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "countdown",
+          "pos": "noun",
+          "ipa": "/ˈkaʊntdaʊn/",
+          "definition": "the counting backwards to zero before a launch; the period before an important event",
+          "mn": "хөөргөхийн өмнөх буцаан тоолол; чухал үйл явдлын өмнөх үе",
+          "examples": [
+            "The countdown was stopped for ten minutes because of a problem with a sensor.",
+            "The countdown to the election has begun."
+          ],
+          "collocations": [
+            "begin the countdown",
+            "the final countdown",
+            "a countdown clock",
+            "the countdown to launch"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "As a noun it is one word (the countdown). The verb is two words: to count down. Do not say 'the count down'.",
+          "note": "Neutral. Also used figuratively for any time before an event.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "radiation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌreɪdiˈeɪʃn/",
+          "definition": "energy sent out as waves or tiny particles, which can be harmful in large amounts",
+          "mn": "цацраг, цацрагийн энерги",
+          "examples": [
+            "Outside the protection of the Earth's magnetic field, astronauts would receive much more radiation.",
+            "Thick walls and water tanks help to shield the crew from radiation."
+          ],
+          "collocations": [
+            "exposure to radiation",
+            "cosmic radiation",
+            "radiation levels",
+            "a radiation shield"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'a lot of radiation', not 'many radiations'. The stress is on the third syllable: radiAtion. Do not confuse it with 'radioactive' (the property of a material).",
+          "note": "Scientific and neutral. Sunlight is also radiation, but the word usually suggests risk.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "habitable",
+          "pos": "adjective",
+          "ipa": "/ˈhæbɪtəbl/",
+          "definition": "suitable for people or other living things to live in",
+          "mn": "амьдрахад тохиромжтой, оршин суух боломжтой",
+          "examples": [
+            "Scientists search for planets in the \"habitable zone\", where water could exist as a liquid.",
+            "The building was so badly damaged that it was no longer habitable."
+          ],
+          "collocations": [
+            "a habitable planet",
+            "the habitable zone",
+            "barely habitable",
+            "make a place habitable"
+          ],
+          "synonyms": [
+            "livable"
+          ],
+          "antonyms": [
+            "uninhabitable"
+          ],
+          "mistake": "The opposite is uninhabitable, not 'inhabitable' (which also means habitable). The stress is on the first syllable: HAbitable.",
+          "note": "Neutral to scientific. In housing, habitable means fit to live in.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "extraterrestrial",
+          "pos": "adjective / noun",
+          "ipa": "/ˌekstrətəˈrestriəl/",
+          "definition": "coming from, or existing, outside the Earth",
+          "mn": "дэлхийн гаднах, харь гаригийн",
+          "examples": [
+            "No extraterrestrial life has ever been confirmed.",
+            "Scientists use radio telescopes to look for signals of possible extraterrestrial origin."
+          ],
+          "collocations": [
+            "extraterrestrial life",
+            "extraterrestrial intelligence",
+            "of extraterrestrial origin",
+            "an extraterrestrial signal"
+          ],
+          "synonyms": [
+            "alien"
+          ],
+          "antonyms": [
+            "terrestrial"
+          ],
+          "mistake": "Extraterrestrial is the careful scientific word; alien is more informal and is common in fiction. The stress is on the fourth syllable: extraterRESTrial.",
+          "note": "Scientific and formal. The informal short form is ET.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "pronunciation": "stress-in-science-words",
+      "listening": {
+        "id": "l-from-countdown-to-splashdown",
+        "title": "Beyond the Sky: what it takes to fly people into space",
+        "kind": "interview",
+        "context": "On a science podcast, the presenter Marcus talks to Dr Elena Marsh, an engineer who has worked on crewed space flights, about launch, life in orbit and the return to Earth.",
+        "speakers": [
+          {
+            "name": "Marcus",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Elena",
+            "voice": "female",
+            "accent": "en-US"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Marcus",
+            "text": "Hello and welcome to Beyond the Sky. Today we're asking what it takes to send people into space and bring them home again. My guest is Dr Elena Marsh, a flight systems engineer who has spent twelve years working on crewed missions. Elena, welcome."
+          },
+          {
+            "speaker": "Elena",
+            "text": "Thanks, Marcus. It's lovely to be here."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Let's begin at the beginning. Launch day. What's the last hour like?"
+          },
+          {
+            "speaker": "Elena",
+            "text": "Honestly, it's calmer than people expect. The countdown is a long checklist, and the whole point is that nothing surprising should happen. Controllers confirm each system, one by one. And if anything is out of range, say a sensor reading that looks odd, or bad weather near the launch site, the countdown is stopped. We'd much rather wait a day than take a risk."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "And then the rocket lifts off, and the boosters do the early work."
+          },
+          {
+            "speaker": "Elena",
+            "text": "Right. The boosters on the sides provide most of the thrust at the start. After about two minutes they've used up their fuel, so they separate and fall away, and the main engines carry on. Within roughly ten minutes, the spacecraft is travelling fast enough to stay in orbit."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Once the crew is up there, what changes?"
+          },
+          {
+            "speaker": "Elena",
+            "text": "Everything. People say that astronauts float because there's no gravity, but that isn't quite right. Gravity is still strong at that height. The crew and the spacecraft are in continuous free fall around the Earth, so everything inside falls together, and we call that microgravity. It's wonderful, but it's also hard on the body. Muscles and bones weaken, fluids move towards the head, and sleeping takes practice."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "What about radiation?"
+          },
+          {
+            "speaker": "Elena",
+            "text": "It's one of the biggest long-term worries. In low orbit the Earth's magnetic field gives some protection, but on a journey beyond it, the crew would receive much more. Designers put water tanks and supplies around the sleeping area as extra shielding."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Now, docking. Everybody has seen it in films, two spacecraft meeting in orbit."
+          },
+          {
+            "speaker": "Elena",
+            "text": "In films it's quick and dramatic. In reality it's slow and deliberately boring. Relative to the ground both vehicles are moving at enormous speed, but relative to each other they must be nearly still. An automatic system does most of the work, and the crew can take over if they need to. A good docking is one where nobody notices anything."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "And the way home. Re-entry."
+          },
+          {
+            "speaker": "Elena",
+            "text": "That's the most dangerous part of any flight. The capsule hits the upper atmosphere at tremendous speed, and friction heats the outside to extreme temperatures, so the heat shield is vital. For a few minutes radio contact is lost, and mission control just has to wait."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Looking ahead, do you think we will see a lunar base, and then Mars?"
+          },
+          {
+            "speaker": "Elena",
+            "text": "A lunar base is realistic within a generation. Before anybody lives there, uncrewed landers will deliver supplies and equipment. Mars is a different scale: the journey is long, the radiation exposure is high, and there's no quick way home. And I'd add a note of caution. People love to ask about habitable planets and extraterrestrial life. So far nothing has been confirmed, and every exciting headline deserves careful reading."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "What would you say to a young listener who wants to do your job?"
+          },
+          {
+            "speaker": "Elena",
+            "text": "Study maths and physics, of course, but also learn to communicate and to stay calm with a checklist. Space flight is teamwork. Thousands of people work so that a few can fly."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Dr Elena Marsh, thank you very much."
+          },
+          {
+            "speaker": "Elena",
+            "text": "Thank you, Marcus."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "The stages of a crewed space flight, from launch to the return to Earth",
+              "How to build a telescope",
+              "The history of the first Moon landing",
+              "How to become an astronaut in one year"
+            ],
+            "answer": 0,
+            "explanation": "Elena talks about countdown, launch, microgravity, radiation, docking and re-entry."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "prompt": "What is Elena's attitude to launch day?",
+            "options": [
+              "It is calm and controlled, because the aim is that nothing surprising happens",
+              "It is the most exciting and chaotic day of the year",
+              "It is unimportant compared with the return",
+              "It is stressful because the crew is afraid"
+            ],
+            "answer": 0,
+            "explanation": "She says it is \"calmer than people expect\" and based on a checklist."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What happens to the boosters after about two minutes?",
+            "options": [
+              "They are switched off and stay attached to the rocket",
+              "They fire again to slow the rocket",
+              "They separate and fall away when their fuel has been used",
+              "They are used as a heat shield"
+            ],
+            "answer": 2,
+            "explanation": "Elena: \"they've used up their fuel, so they separate and fall away\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Elena says that astronauts float in orbit because there is no gravity there.",
+            "answer": "false",
+            "explanation": "She says gravity is still strong; the crew is in continuous free fall."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "inference",
+            "prompt": "Why does Elena say that \"a good docking is one where nobody notices anything\"?",
+            "options": [
+              "Because docking happens in the dark",
+              "Because a slow, controlled docking means that there are no surprises",
+              "Because astronauts are asleep during docking",
+              "Because docking is not important"
+            ],
+            "answer": 1,
+            "explanation": "In reality docking is \"slow and deliberately boring\", mostly automatic."
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Elena, what is the most dangerous part of any flight? (One word.)",
+            "answers": [
+              "re-entry",
+              "reentry",
+              "the re-entry",
+              "the return",
+              "re entry"
+            ],
+            "match": "keywords",
+            "explanation": "She says re-entry is the most dangerous part."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Elena has travelled to space herself on a crewed mission.",
+            "answer": "not_given",
+            "explanation": "She says that she has worked on crewed missions as an engineer; she does not say whether she has flown."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Elena says that before anybody lives on the Moon, uncrewed ___ will deliver supplies and equipment.",
+            "answers": [
+              "landers"
+            ],
+            "explanation": "Uncrewed landers will deliver supplies."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "out of range",
+            "meaning": "outside the safe or expected limits",
+            "mn": "зөвшөөрөгдөх хязгаараас гадуур"
+          },
+          {
+            "phrase": "free fall",
+            "meaning": "falling freely under gravity, with no force stopping it",
+            "mn": "чөлөөт уналт"
+          },
+          {
+            "phrase": "take over",
+            "meaning": "start to control something that another person or system was controlling",
+            "mn": "удирдлагыг авах"
+          },
+          {
+            "phrase": "a different scale",
+            "meaning": "much bigger or more difficult",
+            "mn": "өөр цар хэмжээтэй"
+          },
+          {
+            "phrase": "a note of caution",
+            "meaning": "a warning to be careful",
+            "mn": "болгоомжлох сануулга"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-crewed-or-robotic",
+        "type": "debate",
+        "prompt": "Debate: \"Space agencies should spend their money on robotic missions only, because crewed missions cost far too much and are too dangerous.\" Choose a side (for or against), give two arguments, and answer one argument from the other side.",
+        "promptMn": "Мэтгэлцээн: «Сансрын агентлагууд зөвхөн роботын нислэгт мөнгөө зарцуулах ёстой, учир нь хүнтэй нислэг хэт үнэтэй, аюултай.» Нэг талыг сонгож, хоёр аргумент гаргаад, эсрэг талын нэг аргументад хариулна уу.",
+        "points": [
+          "Say clearly which side you are on",
+          "Give two arguments with a reason or an example (cost, danger, science, inspiration, repairs)",
+          "Answer one argument from the other side politely",
+          "Use at least three words from the lesson (crewed, radiation, probe, payload, lander, re-entry)"
+        ],
+        "phrases": [
+          "I strongly believe that",
+          "The main argument for this is",
+          "My opponent says that… but",
+          "In the long run,",
+          "To sum up,"
+        ],
+        "targetWords": [
+          "crewed",
+          "radiation",
+          "microgravity",
+          "lander",
+          "re-entry"
+        ],
+        "prepSeconds": 45,
+        "speakSeconds": 120,
+        "sample": "I'm speaking against the motion. It is true that crewed missions cost far more than robotic ones, but I don't think money is the only measure. My first argument is that people can do things that robots cannot. A robot follows its instructions, but a trained geologist can notice an odd-looking rock and change the plan in a moment, and an astronaut can repair a damaged instrument. My second argument is that crewed flights inspire young people, and that is hard to measure but very valuable. My opponent says that crewed missions are too dangerous because of radiation and re-entry. That is a serious point, but engineers reduce these risks with every mission, and I'd say that exploration has always involved some risk. In the long run, I believe that robots and people should work together. To sum up, we should not give up crewed missions; we should make them safer and more efficient."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The crew had to wait ten minutes because the ___ was stopped after a sensor failed.",
+          "answers": [
+            "countdown"
+          ],
+          "options": [
+            "payload",
+            "trajectory",
+            "docking",
+            "countdown"
+          ],
+          "explanation": "The countdown is the count before launch."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word means \"suitable for living in\"?",
+          "options": [
+            "luminous",
+            "habitable",
+            "celestial",
+            "extraterrestrial"
+          ],
+          "answer": 1,
+          "explanation": "Habitable = suitable for people or living things to live in."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Astronauts on the station seem to float because they are in…",
+          "options": [
+            "re-entry",
+            "a countdown",
+            "a docking",
+            "microgravity"
+          ],
+          "answer": 3,
+          "explanation": "In orbit, the crew and spacecraft are in continuous free fall: microgravity."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "During ___, friction with the atmosphere heats the outside of the capsule.",
+          "answers": [
+            "re-entry"
+          ],
+          "options": [
+            "re-entry",
+            "docking",
+            "a countdown",
+            "lift-off"
+          ],
+          "explanation": "Re-entry = the return of a spacecraft into the atmosphere."
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "prompt": "Correct the sentence.",
+          "sentence": "The capsule docked to the station at noon.",
+          "answers": [
+            "The capsule docked with the station at noon."
+          ],
+          "explanation": "We say dock WITH a station."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "booster",
+              "an extra rocket that adds power at launch"
+            ],
+            [
+              "radiation",
+              "harmful energy sent out as waves or particles"
+            ],
+            [
+              "lander",
+              "a spacecraft built to land on a moon or planet"
+            ],
+            [
+              "extraterrestrial",
+              "coming from outside the Earth"
+            ],
+            [
+              "countdown",
+              "the counting backwards before a launch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-07-l4",
+      "title": "Is it worth the cost? Writing a report on a space programme",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Write an analytical report that evaluates options and ends with a recommendation",
+        "Build long, precise noun phrases with pre- and post-modification, and use nominalisation to write in a formal, compact style",
+        "Use 9 precise words and 6 real-life phrases about the future of space exploration (feasible, finite, stewardship, governance, justify, reach for the stars)",
+        "Check a draft for stacked nouns, singular compound adjectives and heavy sentences"
+      ],
+      "warmup": {
+        "intro": "Imagine that your country can spend a fixed sum of money on one of two things: a satellite programme or a crewed mission to the Moon. Which would you choose, and why? Make two notes, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which version is more typical of formal report writing?",
+            "options": [
+              "The first stage was completed successfully, and this made the investors feel encouraged.",
+              "The investors felt good because they finished the first stage well.",
+              "The successful completion of the first stage encouraged the investors.",
+              "The first stage went well so the investors were happy."
+            ],
+            "answer": 2,
+            "explanation": "The noun phrase the successful completion of the first stage is a nominalisation: compact and formal."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a plan is \"feasible\", it is…",
+            "options": [
+              "very expensive",
+              "already finished",
+              "possible and practical to carry out",
+              "illegal in most countries"
+            ],
+            "answer": 2,
+            "explanation": "Feasible = able to be done in practice."
+          }
+        ]
+      },
+      "grammar": "complex-noun-phrases",
+      "vocabulary": [
+        {
+          "word": "interstellar",
+          "pos": "adjective",
+          "ipa": "/ˌɪntəˈstelə/",
+          "definition": "between the stars",
+          "mn": "одод хоорондын",
+          "examples": [
+            "Interstellar travel would take far longer than a human lifetime with today's technology.",
+            "Interstellar space is almost empty: there is very little gas and dust between the stars."
+          ],
+          "collocations": [
+            "interstellar travel",
+            "interstellar space",
+            "an interstellar journey",
+            "interstellar dust"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "interplanetary"
+          ],
+          "mistake": "Do not confuse interstellar (between stars) with interplanetary (between planets, within one solar system). Stress: interSTELlar.",
+          "note": "Scientific and also common in fiction. The prefix inter- means between.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "colonise",
+          "pos": "verb",
+          "ipa": "/ˈkɒlənaɪz/",
+          "definition": "to send people to live in a new place and take control of it",
+          "mn": "шинэ газар нутагт суурьшиж, эзэмших",
+          "examples": [
+            "Some entrepreneurs dream of colonising Mars within this century.",
+            "The plan to colonise the Moon raises difficult legal questions."
+          ],
+          "collocations": [
+            "colonise a planet",
+            "colonise the Moon",
+            "colonise new territories",
+            "attempt to colonise"
+          ],
+          "synonyms": [
+            "settle"
+          ],
+          "antonyms": [],
+          "mistake": "British spelling is -ise (American -ize). On Earth the word has a negative history of conquest, so many scientists prefer settle or establish a permanent base. The noun is colony or colonisation.",
+          "note": "Neutral to formal. In the space context it is common but can be controversial.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "feasible",
+          "pos": "adjective",
+          "ipa": "/ˈfiːzəbl/",
+          "definition": "possible to do in a practical way",
+          "mn": "хэрэгжүүлэх боломжтой, бодит",
+          "examples": [
+            "A permanent base on the Moon is technically feasible, but it would be extremely expensive.",
+            "Engineers are studying whether the plan is economically feasible."
+          ],
+          "collocations": [
+            "technically feasible",
+            "economically feasible",
+            "a feasible plan",
+            "a feasibility study"
+          ],
+          "synonyms": [
+            "workable",
+            "viable"
+          ],
+          "antonyms": [
+            "impractical"
+          ],
+          "mistake": "Feasible is about plans, ideas and actions, not people. Do not say 'He is feasible'. The noun is feasibility. Stress: FEAsible.",
+          "note": "Neutral to formal. Very common in reports and business writing.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "terrestrial",
+          "pos": "adjective",
+          "ipa": "/təˈrestriəl/",
+          "definition": "relating to the Earth, or to land rather than sea or air",
+          "mn": "дэлхийтэй холбоотой; хуурай газрын",
+          "examples": [
+            "Mars is a terrestrial planet, made mostly of rock, like the Earth and Venus.",
+            "Many technologies developed for space have found terrestrial uses."
+          ],
+          "collocations": [
+            "a terrestrial planet",
+            "terrestrial life",
+            "terrestrial uses",
+            "terrestrial ecosystems"
+          ],
+          "synonyms": [
+            "earthly"
+          ],
+          "antonyms": [
+            "extraterrestrial",
+            "celestial"
+          ],
+          "mistake": "Do not confuse it with 'territorial' (relating to territory) or with 'extraterrestrial' (the opposite). Stress: terRESTrial.",
+          "note": "Formal and scientific. Terrestrial television also means ordinary broadcast television.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "finite",
+          "pos": "adjective",
+          "ipa": "/ˈfaɪnaɪt/",
+          "definition": "having a limit or an end",
+          "mn": "хязгаартай, төгсгөлтэй",
+          "examples": [
+            "Money for space research is finite, so every project competes with the others.",
+            "The Earth's resources are finite."
+          ],
+          "collocations": [
+            "finite resources",
+            "a finite number",
+            "a finite supply",
+            "finite time"
+          ],
+          "synonyms": [
+            "limited"
+          ],
+          "antonyms": [
+            "infinite",
+            "unlimited"
+          ],
+          "mistake": "Pronounce it /ˈfaɪnaɪt/, with the stress on the first syllable (not 'fi-NITE'). In grammar, finite verb forms are those that show tense and subject agreement.",
+          "note": "Formal and academic. Frequent in discussions of resources and budgets.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "stewardship",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈstjuːədʃɪp/",
+          "definition": "the careful and responsible management of something that belongs to many people or to the future",
+          "mn": "хамтын өмч, ирээдүйн өмчийг хариуцлагатай удирдах, хамгаалах үүрэг",
+          "examples": [
+            "Environmental stewardship should include the orbits around our planet.",
+            "The company promised responsible stewardship of the land."
+          ],
+          "collocations": [
+            "responsible stewardship",
+            "environmental stewardship",
+            "good stewardship",
+            "the stewardship of resources"
+          ],
+          "synonyms": [
+            "careful management"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable and formal. A steward is a person who looks after something. Do not use it for managing a small private business.",
+          "note": "Formal. Used in environmental and public policy writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "governance",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈɡʌvənəns/",
+          "definition": "the way in which a country, organisation or system is controlled and managed",
+          "mn": "засаглал, удирдлагын тогтолцоо",
+          "examples": [
+            "Clear governance is needed to decide who owns the resources that are found on the Moon.",
+            "Good governance depends on openness and accountability."
+          ],
+          "collocations": [
+            "good governance",
+            "global governance",
+            "corporate governance",
+            "a system of governance"
+          ],
+          "synonyms": [
+            "management"
+          ],
+          "antonyms": [],
+          "mistake": "Governance is not the same as government. Government is the group of people who rule; governance is the process and the rules. It is uncountable.",
+          "note": "Formal. Typical of politics, law and business.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "extraction",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɪkˈstrækʃn/",
+          "definition": "the removal of something, especially a material, from the ground or from a larger mixture",
+          "mn": "газраас, хольцоос гаргаж авах, олборлолт",
+          "examples": [
+            "Some companies want to begin the extraction of water ice from the Moon.",
+            "The extraction of minerals from asteroids is still a distant idea."
+          ],
+          "collocations": [
+            "resource extraction",
+            "the extraction of minerals",
+            "oil extraction",
+            "extraction costs"
+          ],
+          "synonyms": [
+            "mining"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is extract /ɪkˈstrækt/ and the noun in another meaning is extract /ˈekstrækt/ (a short piece from a text). Stress the second syllable in extraction: exTRACtion.",
+          "note": "Formal to technical. Used in mining, medicine (tooth extraction) and law.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "justify",
+          "pos": "verb",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "definition": "to show or prove that something is reasonable, fair or worth doing",
+          "mn": "үндэслэлтэй, зөв гэдгийг нь харуулах, зөвтгөх",
+          "examples": [
+            "Supporters say that the scientific results justify the cost of the mission.",
+            "It is hard to justify spending so much on one project when other needs are urgent."
+          ],
+          "collocations": [
+            "justify the cost",
+            "justify a decision",
+            "hard to justify",
+            "justify spending"
+          ],
+          "synonyms": [
+            "defend",
+            "explain"
+          ],
+          "antonyms": [],
+          "mistake": "After justify use a noun or an -ing form: justify spending (not 'justify to spend'). The noun is justification.",
+          "note": "Neutral to formal. Very common in reports and discussions of money.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "reach for the stars",
+          "meaning": "to have a very ambitious aim",
+          "mn": "өндөр зорилго тавих",
+          "register": "neutral",
+          "whenToUse": "Natural in speeches, motivational talks and conclusions. In a technical report it sounds too poetic unless you are introducing a vision.",
+          "example": "The programme is designed to inspire young people to reach for the stars."
+        },
+        {
+          "phrase": "it's not rocket science",
+          "meaning": "it is not difficult to understand or do",
+          "mn": "тийм ч хэцүү зүйл биш",
+          "register": "informal",
+          "whenToUse": "Spoken and informal writing, used with humour when something is easy. Avoid it in formal writing, and do not use it when talking to someone who finds the problem hard.",
+          "example": "Turning off the lights when you leave is not rocket science."
+        },
+        {
+          "phrase": "once in a blue moon",
+          "meaning": "very rarely",
+          "mn": "маш ховор, ердөө нэг удаа",
+          "register": "informal",
+          "whenToUse": "Spoken and informal. It describes something that happens almost never. Do not use it in a report; write very rarely instead.",
+          "example": "We go to the observatory once in a blue moon, usually for a school trip."
+        },
+        {
+          "phrase": "come back down to earth",
+          "meaning": "to return to reality after a time of excitement or big plans",
+          "mn": "бодит байдалд эргэж ирэх",
+          "register": "neutral",
+          "whenToUse": "Useful in speech and essays when you move from a big dream to practical limits.",
+          "example": "After an inspiring speech about Mars, the minister came back down to earth and talked about the budget."
+        },
+        {
+          "phrase": "the sky's the limit",
+          "meaning": "there is no limit to what can be achieved",
+          "mn": "хязгаар гэж үгүй",
+          "register": "informal",
+          "whenToUse": "Informal and positive. Use it in speech or friendly writing, not in a formal evaluation of risk and cost.",
+          "example": "With enough funding and good teams, the sky's the limit."
+        },
+        {
+          "phrase": "a giant leap forward",
+          "meaning": "a very big step in progress",
+          "mn": "гайхалтай том дэвшил",
+          "register": "neutral",
+          "whenToUse": "Neutral and common in news, speeches and reports to describe real progress. It echoes a famous remark made on the Moon, so it often appears in space writing.",
+          "example": "The new engine represents a giant leap forward for deep-space travel."
+        }
+      ],
+      "writing": {
+        "id": "w-space-programme-report",
+        "type": "report",
+        "prompt": "The government of a medium-sized country wants to spend a fixed sum each year on a national space programme. Two options are being considered: Option A, a programme of Earth-observation and communications satellites; Option B, a share in an international crewed mission to the Moon. You have been asked to write a report for the minister. Evaluate the two options and recommend one.",
+        "promptMn": "Дунд хэмжээний улсын засгийн газар жил бүр тогтмол хэмжээний мөнгийг үндэсний сансрын хөтөлбөрт зарцуулахыг хүсч байна. Хоёр хувилбар байна: А — дэлхийн ажиглалт, холбооны хиймэл дагуулын хөтөлбөр; Б — Сар руу чиглэсэн олон улсын хүнтэй нислэгт оролцох. Сайдад зориулсан тайлан бичиж, хоёр хувилбарыг үнэлээд нэгийг нь санал болгоно уу.",
+        "register": "formal",
+        "minWords": 250,
+        "maxWords": 350,
+        "points": [
+          "Use clear headings (Introduction, Option A, Option B, Conclusion and recommendation)",
+          "Evaluate benefits, costs and risks of each option with at least one specific reason",
+          "Use long noun phrases (pre- and post-modification) and at least two nominalisations (the successful completion of…, the removal of…)",
+          "Use at least three reduced relative clauses (satellites providing…, the data collected by…)",
+          "Make a clear recommendation and say under what conditions it should proceed"
+        ],
+        "phrases": [
+          "The purpose of this report is to",
+          "The main advantage of",
+          "However, the cost of",
+          "It is therefore recommended that",
+          "Provided that"
+        ],
+        "targetWords": [
+          "feasible",
+          "finite",
+          "justify",
+          "governance",
+          "stewardship",
+          "terrestrial"
+        ],
+        "sample": "Report: options for a national space programme\n\nIntroduction\nThe purpose of this report is to evaluate two options for a national space programme and to recommend one of them. Option A is a programme of Earth-observation and communications satellites. Option B is a share in an international crewed mission to the Moon.\n\nOption A: satellites\nThe main advantage of Option A is its practical value. Satellites providing accurate weather data, monitoring crops and supporting communications in remote regions can improve decisions in farming, transport and emergency response. The technology is proven and the cost is moderate, so the programme is both technically and economically feasible. The principal risk is space debris: every satellite adds to the crowding of orbit, so the design must include a plan for its safe removal at the end of its life.\n\nOption B: a crewed mission\nOption B would raise national prestige and could inspire young people to study science. However, the outlay would be many times larger, and the benefits are much harder to justify. Crewed flights also carry unavoidable risks, such as radiation and the dangers of re-entry. In my view, most of the scientific data collected by a crewed mission could be obtained more cheaply by uncrewed probes.\n\nConclusion and recommendation\nTaken together, the evidence suggests that Option A offers a much better return on the money invested. It is therefore recommended that the government adopt Option A and join an international partnership for later lunar projects, provided that clear rules of governance and responsible stewardship of orbit are agreed. Public money is finite, and the first duty of a space programme is to justify itself by improving life on Earth."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Taking into account the budget, the plan is not economically ___.",
+          "answers": [
+            "feasible"
+          ],
+          "options": [
+            "feasible",
+            "finite",
+            "interstellar",
+            "terrestrial"
+          ],
+          "explanation": "Feasible = possible in practice."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which statement about \"finite\" is correct?",
+          "options": [
+            "Finite means \"without any limit\".",
+            "Finite means \"the same as infinite\".",
+            "Finite is pronounced fi-NITE.",
+            "Finite resources will run out one day."
+          ],
+          "answer": 3,
+          "explanation": "Finite = limited. Pronounced /ˈfaɪnaɪt/."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "It will be hard to ___ the cost of the project if it produces no scientific results.",
+          "options": [
+            "colonise",
+            "justify",
+            "extract",
+            "orbit"
+          ],
+          "answer": 1,
+          "explanation": "Justify the cost = show that it is reasonable."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which noun phrase is correct?",
+          "options": [
+            "a space stations crew",
+            "a crew space station",
+            "a crew of space station's",
+            "a space station crew"
+          ],
+          "answer": 3,
+          "explanation": "A noun modifier is singular: a space station crew."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence so that the subject is a noun phrase. Begin with \"The\".",
+          "sentence": "The company removed the old satellite successfully, and this reduced the risk of collisions.",
+          "keyword": "removal",
+          "answers": [
+            "The successful removal of the old satellite reduced the risk of collisions."
+          ],
+          "explanation": "Nominalisation: removed successfully → the successful removal of the old satellite."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The satellites provided weather data are used by farmers.",
+          "answers": [
+            "The satellites providing weather data are used by farmers.",
+            "The satellites that provide weather data are used by farmers.",
+            "The satellites which provide weather data are used by farmers."
+          ],
+          "explanation": "Use -ing (providing) or a full relative clause."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-how-a-telescope-finds-a-planet",
+      "title": "How do astronomers find a planet around another star?",
+      "genre": "academic",
+      "source": "Adapted science feature (invented telescope)",
+      "text": [
+        "Finding a planet around another star is an extraordinary challenge. A star is many millions of times brighter than any planet circling it, and the distances involved are measured in light-years: even the nearest star beyond our Sun is more than four light-years away. In most cases the planets cannot be seen directly. Instead, astronomers look for the tiny effects that a planet has on the light of its star.",
+        "The most productive method is known as the transit method. Imagine a telescope that watches a distant star for months. If the orbit of a planet happens to be edge-on to us, the planet passes in front of the star once in every orbit and blocks a small part of its light. The brightness of the star dips slightly and then recovers. By measuring the depth of the dip, astronomers can estimate the size of the planet; by measuring the time between dips, they can calculate how long the planet takes to complete one orbit.",
+        "The invented Lantern space telescope, placed in an orbit far above the blurring effect of the atmosphere, was designed for exactly this task. During its first mission, the instrument observing a patch of sky containing many thousands of stars recorded more than a hundred possible planets, each one marked by a regular, repeating dip in brightness. Engineers working on the project describe the signals as extremely faint: a planet the size of the Earth blocks less than one hundredth of one percent of the light of a star like the Sun.",
+        "A dip alone is not proof. Dark spots on a star, a second star passing in front of it, or errors in the electronics can all produce similar signals. For that reason each candidate is checked with a second method, often an observatory on the ground that measures the tiny changes in the star's motion caused by the planet's gravity. Only a candidate that passes several tests is confirmed as an exoplanet.",
+        "Once a planet has been confirmed, the next question is what it is made of. When a planet crosses the face of its star, a little of the starlight filters through the planet's atmosphere, if it has one. The gases in the atmosphere absorb particular colours, and the resulting pattern acts like a chemical fingerprint. Researchers have used this technique to detect water vapour in the atmospheres of several distant worlds.",
+        "Scientists are careful, however, about what such discoveries mean. A planet in the so-called habitable zone, where water could in principle remain liquid, is not necessarily habitable, and the detection of a single gas is not evidence of life. The Lantern team therefore describes its findings as \"a catalogue of targets for future study\" and avoids any claim about extraterrestrial life."
+      ],
+      "glossary": [
+        {
+          "term": "edge-on",
+          "meaning": "seen from the side, so that a flat object looks like a line",
+          "mn": "хажуугаас нь харагдах (нимгэн шугам мэт)"
+        },
+        {
+          "term": "candidate",
+          "meaning": "something that might be a planet but has not yet been confirmed",
+          "mn": "нэр дэвшигч (батлагдаагүй боломжит гараг)"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the main purpose of the text?",
+          "options": [
+            "To argue that life exists on other planets",
+            "To explain how astronomers detect planets and study them, and why they stay cautious",
+            "To describe the history of telescopes",
+            "To advertise a new space telescope"
+          ],
+          "answer": 1,
+          "explanation": "The text describes detection (transit), confirmation, study of atmospheres and caution about conclusions."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The transit method works only when a planet passes in front of its star as seen from the Earth.",
+          "answer": "true",
+          "explanation": "Paragraph 2: the method depends on the planet passing in front of the star."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The Lantern telescope is placed on a mountain, beneath the atmosphere.",
+          "answer": "false",
+          "explanation": "Paragraph 3: it is placed in an orbit far above the atmosphere."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The Lantern team has confirmed that one of its planets has liquid water.",
+          "answer": "not_given",
+          "explanation": "The text says only that the team avoids claims about life; it does not say whether any planet has liquid water."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "What can astronomers estimate by measuring the depth of a dip in brightness? (A few words.)",
+          "answers": [
+            "the size of the planet",
+            "size of the planet",
+            "planet size",
+            "how big the planet is",
+            "the planet's size"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 2: the depth of the dip tells astronomers the size of the planet."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "prompt": "Why is each candidate checked with a second method?",
+          "options": [
+            "The first method is too expensive to repeat",
+            "Planets are never visible to telescopes",
+            "Other things can produce signals that look like a planet",
+            "The Lantern team does not trust its engineers"
+          ],
+          "answer": 2,
+          "explanation": "Paragraph 4: spots, other stars and electronic errors can produce similar signals."
+        },
+        {
+          "type": "order",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Put these stages in the order in which they are described in the text.",
+          "items": [
+            "A telescope records the brightness of a star over a long time",
+            "A regular dip in brightness is noticed",
+            "The candidate is checked with a second method",
+            "The planet is confirmed",
+            "The planet's atmosphere is studied"
+          ],
+          "explanation": "Detection, dip, check, confirmation, then study of the atmosphere."
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "When a planet passes in front of its star, the star's brightness {1} slightly. The {2} of the dip shows the size of the planet, and the time between dips shows its {3}. Because other things can cause similar signals, each candidate must be {4} before it is accepted.",
+          "bank": [
+            "dips",
+            "depth",
+            "orbit",
+            "checked",
+            "rises",
+            "colour"
+          ],
+          "answers": [
+            "dips",
+            "depth",
+            "orbit",
+            "checked"
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-starting-in-astronomy",
+      "title": "Looking up: astronomy for beginners",
+      "kind": "interview",
+      "context": "On a radio programme about hobbies, the presenter Sam asks Fatima Noor, who runs a community observatory, how a beginner can start to explore the night sky.",
+      "speakers": [
+        {
+          "name": "Sam",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Fatima",
+          "voice": "female",
+          "accent": "en-IE"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Sam",
+          "text": "Welcome to Weekend Hobbies. Today it's astronomy for beginners, and with me is Fatima Noor, who runs a community observatory. Fatima, a lot of people think that you need an expensive telescope. Is that true?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Not at all. Honestly, the best first instrument is a pair of binoculars. With them you can see craters on the Moon, the moons of Jupiter and clusters of stars, and they cost a fraction of the price of a telescope."
+        },
+        {
+          "speaker": "Sam",
+          "text": "But you need a dark sky, and I live in a city."
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Yes, light pollution is the biggest enemy. Street lamps and buildings scatter light into the sky, and the fainter stars simply disappear. In a big city you might see only a few dozen stars. Under a really dark country sky you can see thousands."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So where do you start?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Learn the constellations. Pick one that you can recognise easily, like Orion in winter, and use it as a signpost to find the others. And remember, the stars in a constellation aren't really near each other. They only look like a pattern from where we're standing."
+        },
+        {
+          "speaker": "Sam",
+          "text": "What is there to see beyond the stars?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "On a clear, dark night you can see the Milky Way, which is our own galaxy seen from the inside. With binoculars you can find a nebula in Orion, a glowing cloud of gas where new stars are forming. And now and then something dramatic turns up, like a bright comet or an eclipse."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Tell us about eclipses. People get very excited."
+        },
+        {
+          "speaker": "Fatima",
+          "text": "A total solar eclipse is extraordinary. The Moon covers the Sun, the sky goes dark, the temperature drops, and even the birds go quiet. But please protect your eyes. Never look at the Sun directly, even when it's partly covered. Use proper eclipse glasses. A lunar eclipse, on the other hand, is completely safe to watch."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Do amateurs ever discover anything?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "More often than you'd think. Amateurs have found comets and spotted supernovae in other galaxies. Professional observatories can't watch everything all the time, so a person with a modest telescope and a lot of patience can be the first to notice a change."
+        },
+        {
+          "speaker": "Sam",
+          "text": "What advice would you give to somebody who is just starting?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Be patient. Your eyes need about twenty minutes to get used to the dark, so keep your phone away or use a red light. Keep a notebook. And join a local club, because most of the best advice comes from people with years of experience."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Fatima Noor, thank you very much."
+        },
+        {
+          "speaker": "Fatima",
+          "text": "My pleasure."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is the main message of the interview?",
+          "options": [
+            "Beginners can enjoy astronomy with simple equipment, patience and a dark sky",
+            "Only professionals can make useful observations",
+            "Astronomy is too expensive for most people",
+            "Cities are the best places to watch the stars"
+          ],
+          "answer": 0,
+          "explanation": "Fatima recommends binoculars, constellations, patience and clubs."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Fatima says that a beginner must buy an expensive telescope.",
+          "answer": "false",
+          "explanation": "She says the best first instrument is a pair of binoculars."
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "According to Fatima, why can you see fewer stars in a city?",
+          "options": [
+            "Light from lamps and buildings makes the fainter stars invisible",
+            "The air in cities is too cold",
+            "Stars move away from cities",
+            "There are no stars above big cities"
+          ],
+          "answer": 0,
+          "explanation": "Light pollution scatters light into the sky and hides faint stars."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What does Fatima say about the stars in a constellation?",
+          "options": [
+            "They are all the same age",
+            "They are all part of one planet",
+            "They are not really close to each other; they only form a pattern from Earth",
+            "They always stay in the same place on the Earth"
+          ],
+          "answer": 2,
+          "explanation": "She says they only look like a pattern from where we stand."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why does Fatima warn the audience about eclipses?",
+          "options": [
+            "Eclipses happen only at night",
+            "Looking directly at the Sun can damage the eyes, even when it is partly covered",
+            "Lunar eclipses are dangerous",
+            "The temperature drops too low to watch"
+          ],
+          "answer": 1,
+          "explanation": "She says: \"Never look at the Sun directly, even when it's partly covered.\""
+        },
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "How long do your eyes need to get used to the dark, according to Fatima?",
+          "answers": [
+            "twenty minutes",
+            "20 minutes",
+            "about twenty minutes",
+            "about 20 minutes"
+          ],
+          "match": "keywords",
+          "explanation": "She says about twenty minutes."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Fatima has discovered a supernova herself.",
+          "answer": "not_given",
+          "explanation": "She says that amateurs have spotted supernovae, but she does not say that she has."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "inference",
+          "prompt": "Why can amateurs sometimes be the first to notice a change in the sky?",
+          "options": [
+            "Amateurs have better telescopes than professionals",
+            "Professionals are not interested in comets",
+            "Amateurs can see through clouds",
+            "Professional observatories cannot watch everything all the time"
+          ],
+          "answer": 3,
+          "explanation": "Fatima: \"Professional observatories can't watch everything all the time.\""
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "a fraction of the price",
+          "meaning": "much cheaper than something else",
+          "mn": "үнийн багахан хэсэг"
+        },
+        {
+          "phrase": "a signpost",
+          "meaning": "something that shows you where to go or what to look for next",
+          "mn": "чиглүүлэх тэмдэг"
+        },
+        {
+          "phrase": "turns up",
+          "meaning": "appears or happens, often unexpectedly",
+          "mn": "гэнэт гарч ирэх"
+        },
+        {
+          "phrase": "get used to the dark",
+          "meaning": "become able to see in low light after some time",
+          "mn": "харанхуйд дасах"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-how-do-we-know",
+      "type": "article",
+      "prompt": "Write an article for your school science magazine with the title \"How do we know what is on a planet that we have never visited?\" Explain how scientists study a distant planet using at least two methods. Use a clear structure, and try to use reduced relative clauses and long noun phrases.",
+      "promptMn": "«Бидний хэзээ ч очиж үзээгүй гараг дээр юу байгааг яаж мэддэг вэ?» гэсэн гарчигтай, сургуулийнхаа шинжлэх ухааны сэтгүүлд зориулсан нийтлэл бичнэ үү. Алс гаригийг судалдаг дор хаяж хоёр аргыг тайлбарлана. Reduced relative clause болон урт noun phrase хэрэглэхийг хичээгээрэй.",
+      "register": "neutral",
+      "minWords": 220,
+      "maxWords": 300,
+      "points": [
+        "Start with a question or a surprising fact",
+        "Describe at least two methods (for example a telescope, a probe, a lander, a spectrum of light)",
+        "Use at least three reduced relative clauses and two long noun phrases",
+        "Say what the methods cannot tell us",
+        "End with a sentence that looks to the future"
+      ],
+      "phrases": [
+        "Imagine that",
+        "The first method is",
+        "This allows scientists to",
+        "However, it cannot",
+        "In the future,"
+      ],
+      "targetWords": [
+        "probe",
+        "orbit",
+        "observatory",
+        "light-year",
+        "exoplanet",
+        "lander"
+      ],
+      "sample": "How can anybody know what a planet is made of when no human has ever been there? The answer is that scientists use clever methods that work from a distance.\n\nThe first method is to study the light that comes from a planet or passes through its atmosphere. Telescopes in orbit, working far above the blurring effect of the air, can split this light into a spectrum. Each gas absorbs particular colours, so the pattern of missing colours is like a chemical fingerprint. In this way astronomers have found water vapour in the atmospheres of several planets orbiting other stars.\n\nThe second method is to send a probe. A spacecraft travelling to a nearby planet can carry cameras, radar and instruments designed to measure the temperature, the pressure and the chemistry of the surface. If the probe carries a lander, the instruments can even analyse samples of rock or dust and send the results back to Earth. The data collected in this way are far more detailed than anything that a telescope can provide.\n\nHowever, neither method tells us everything. A spectrum cannot show whether a planet has life, and a probe can visit only a small number of places. For these reasons, scientists combine many sources of evidence and try to be careful about their conclusions. In the future, a new generation of telescopes and uncrewed missions may bring us closer to an answer."
+    },
+    "speaking": {
+      "id": "t-space-or-ocean",
+      "type": "compare",
+      "prompt": "Compare exploring outer space with exploring the deep ocean. Say what the two have in common, how they are different, and which one deserves more money in your opinion.",
+      "promptMn": "Сансрыг судлах, далайн гүнийг судлахыг харьцуулна уу. Хоёрын ижил талыг, ялгааг хэлж, аль нь илүү хөрөнгө авах ёстой гэж үзэж байгаагаа тайлбарлана уу.",
+      "points": [
+        "Say what is similar (unknown places, difficult conditions, robots and crews, new discoveries)",
+        "Say what is different (distance, cost, danger, benefits for people on Earth)",
+        "Give your opinion and one reason",
+        "Use at least two reduced relative clauses or long noun phrases"
+      ],
+      "phrases": [
+        "Both of them",
+        "One similarity is that",
+        "In contrast,",
+        "While space is…, the ocean is…",
+        "On balance,"
+      ],
+      "targetWords": [
+        "probe",
+        "crewed",
+        "radiation",
+        "feasible",
+        "finite"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 120,
+      "sample": "Both exploring space and exploring the deep ocean mean going to places that are very hard for people to reach. In each case the conditions are extreme, with huge pressure in the ocean and radiation in space, so robots are often sent first. One similarity is that nearly every new expedition finds something that nobody expected. In contrast, space is much further away and a space mission is far more expensive, while the ocean is right beneath our feet. The deep ocean also has a direct effect on life on Earth, because it controls the climate and holds food and resources that people depend on. On balance, I think that the ocean deserves a larger share of the money, since the funds for science are finite and the practical benefits are more immediate. That said, I wouldn't want to stop space exploration, because it inspires people and gives us a view of our planet from outside."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which is the correct reduction of \"the rover that was damaged by the dust storm\"?",
+        "options": [
+          "the damaging rover by the dust storm",
+          "the rover damaged by the dust storm",
+          "the rover damaging by the dust storm",
+          "the damaged by the dust storm rover"
+        ],
+        "answer": 1,
+        "explanation": "Passive meaning: remove that was; keep the past participle after the noun."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "Images ___ from the Moon show a landscape of craters and fine dust.",
+        "answers": [
+          "sent"
+        ],
+        "options": [
+          "sending",
+          "which sending",
+          "that sends",
+          "sent"
+        ],
+        "explanation": "Images that were sent → images sent (past participle, passive meaning)."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with a reduced relative clause.",
+        "sentence": "Astronomers who work at the observatory have found a new comet.",
+        "keyword": "working",
+        "answers": [
+          "Astronomers working at the observatory have found a new comet."
+        ],
+        "explanation": "who work → working."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "The planets discovering by the telescope are very small.",
+        "answers": [
+          "The planets discovered by the telescope are very small."
+        ],
+        "explanation": "The planets are discovered (passive), so use the past participle."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which noun phrase has the adjectives in the natural order?",
+        "options": [
+          "a small red rocky planet",
+          "a rocky small red planet",
+          "a red rocky small planet",
+          "a rocky red small planet"
+        ],
+        "answer": 0,
+        "explanation": "Size → colour → material → head noun."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The ___ (discover) of a new moon excited the whole team of astronomers.",
+        "answers": [
+          "discovery"
+        ],
+        "explanation": "After the, the noun discovery is needed."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence so that the subject is a noun phrase. Begin with \"The quick\".",
+        "sentence": "The telescope detected the signal quickly, which surprised everyone.",
+        "keyword": "detection",
+        "answers": [
+          "The quick detection of the signal surprised everyone."
+        ],
+        "explanation": "Nominalisation: detected quickly → the quick detection of the signal."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Arrange the words to make a correct sentence.",
+        "answer": "The team is planning a seven-year mission to the outer planets.",
+        "distractors": [
+          "seven-years",
+          "plan"
+        ],
+        "explanation": "A compound adjective before a noun is singular: a seven-year mission."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "Engineers corrected the ___ of the probe so that it would pass close to the moon.",
+        "options": [
+          "payload",
+          "countdown",
+          "trajectory",
+          "debris"
+        ],
+        "answer": 2,
+        "explanation": "Trajectory = the path of a moving object through space."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "Because the funds of the space agency are ___, it cannot pay for every project.",
+        "answers": [
+          "finite",
+          "limited"
+        ],
+        "explanation": "Finite = limited. Pronounced /ˈfaɪnaɪt/."
+      },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "prompt": "Match each word with its meaning.",
+        "pairs": [
+          [
+            "exoplanet",
+            "a planet that orbits a star other than the Sun"
+          ],
+          [
+            "nebula",
+            "a cloud of gas and dust in space"
+          ],
+          [
+            "eclipse",
+            "an event in which one object blocks the light of another"
+          ],
+          [
+            "interstellar",
+            "between the stars"
+          ],
+          [
+            "habitable",
+            "suitable for living in"
+          ]
+        ]
+      },
+      {
+        "type": "summary",
+        "skill": "vocabulary",
+        "prompt": "Complete the text with words from the bank.",
+        "text": "Before the flight, engineers check the {1} of the rocket and its {2} system. After launch, the crew lives in {3}, and at the end of the mission the capsule must survive {4}.",
+        "bank": [
+          "payload",
+          "propulsion",
+          "microgravity",
+          "re-entry",
+          "luminous",
+          "finite"
+        ],
+        "answers": [
+          "payload",
+          "propulsion",
+          "microgravity",
+          "re-entry"
+        ]
+      }
+    ]
+  }
+}

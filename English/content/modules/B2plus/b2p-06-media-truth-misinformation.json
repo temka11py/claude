@@ -1,0 +1,3381 @@
+{
+  "id": "b2p-06",
+  "level": "B2+",
+  "order": 6,
+  "title": "Media, Truth & Misinformation",
+  "topic": "Media",
+  "description": "Evaluate sources and discuss misinformation: understand how false information is made and spread, use the vocabulary of media literacy and fact-checking, report claims at a distance with seem, appear, reportedly, allegedly, is claimed to and so-called, and avoid repetition with ellipsis and substitution (do so, I think so, I hope not, the red one, leaving out repeated words).",
+  "descriptionMn": "Эх сурвалжийг үнэлж, худал мэдээллийн тухай ярилцах: худал мэдээлэл хэрхэн бүтээгдэж, тархдагийг ойлгох, media literacy болон fact-check-ийн үгсийг хэрэглэх, seem, appear, reportedly, allegedly, is claimed to, so-called зэргээр мэдээллийг «холоос» дамжуулж хэлэх, мөн ellipsis ба substitution-аар (do so, I think so, I hope not, the red one) давталтаас зайлсхийх.",
+  "objectives": [
+    {
+      "text": "Explain how false information is created and spread, using precise vocabulary (disinformation, hoax, doctor, propaganda, gullible, disseminate, cherry-pick, corroborate, provenance)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Report a claim without stating that it is true, using distancing language (seem, appear, reportedly, allegedly, is claimed to, so-called, supposed)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Avoid repetition with substitution (do so, so / not, one / ones) and ellipsis (leaving out repeated words), in speech and in writing",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Evaluate sources and discuss the work of fact-checkers with B2+ vocabulary (fact-check, reputable, out of context, gatekeeper, filter bubble, retract, unsubstantiated, impartial)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a podcast interview with a fact-checker and use sceptical stress and intonation (the so-called expert, I think SO, I hope NOT) naturally",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a balanced argumentative essay on media literacy, using hedged language and well-controlled ellipsis",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Distancing language: seem / appear (to), it seems that, reportedly, allegedly, apparently, supposedly, is said / claimed / alleged to (have), so-called, supposed, claim / purport to",
+      "Ellipsis and substitution: do so, auxiliary substitution (I have, she did), so / not after think, hope, believe, suppose, be afraid, if so / if not, one / ones, and leaving out repeated words (after and, but, to)"
+    ],
+    "vocabulary": [
+      "false information and how it is made (disinformation, hoax, fabricate, doctor, propaganda, cherry-pick, out of context, satire)",
+      "how it spreads and who believes it (gullible, disseminate, amplify, conspiracy theory, filter bubble, pundit, tabloid, partisan)",
+      "checking and correcting (corroborate, provenance, fact-check, reputable, vet, rigorous, unsubstantiated, hearsay, retract, debunk)",
+      "the media system (gatekeeper, paywall, newsworthy, spin, impartial, discredit, defamation, content moderation, disclaimer)",
+      "media literacy and society (media literacy, polarise, pre-empt, inoculate)"
+    ],
+    "reading": "A long article about how false information is made and spread, and three questions that a careful reader can ask",
+    "listening": "A podcast interview with the head of a fact-checking service about how claims are checked and why false stories travel faster than corrections",
+    "speaking": "A role-play reporting a rumour to an editor with distancing language, and a discussion about who is responsible for stopping false information",
+    "writing": "An argumentative essay on whether media literacy should be a compulsory school subject",
+    "pronunciation": "Sceptical stress and tone: the -edly adverbs, so-called, and stressed substitutes (I think SO, I hope NOT)"
+  },
+  "grammar": [
+    {
+      "id": "distancing-language",
+      "title": "Distancing language: seem, appear, reportedly, allegedly, so-called",
+      "level": "B2+",
+      "summary": "Distancing language lets you pass on a claim without saying that it is true. We use it when the information comes from someone else, when it has not been checked, or when we doubt it. The main tools are seem / appear (to), adverbs such as reportedly, allegedly, apparently and supposedly, passive reporting verbs (is said / claimed / alleged to), and the modifiers so-called and supposed.",
+      "summaryMn": "Distancing language нь мэдээллийг «үнэн» гэж батлахгүйгээр дамжуулах арга юм. Мэдээлэл өөр хүнээс ирсэн, шалгаагүй, эсвэл эргэлзээтэй үед хэрэглэнэ. Үндсэн хэрэгслүүд: seem / appear (to), reportedly, allegedly, apparently, supposedly гэсэн үйл өгүүлбэрийн дайвар үгс, is said / claimed / alleged to гэх мэт passive бүтэц, мөн so-called, supposed. Монгол хэлэнд ийм утгыг «…гэнэ», «…гэх», «…бололтой» гэж хэлдэг; англи хэлэнд үгсийн сан, бүтцээр илэрхийлнэ.",
+      "structure": [
+        "seem / appear + to-infinitive: The photo seems to show a protest. Past or earlier action: seems / appears to have + past participle: The video appears to have been edited. Also: It seems / appears that + clause, and There seems to be…",
+        "With the person who judges: It seems to me that the story is false (NOT It seems me). Seem and appear are not normally used in continuous tenses: He seems tired (not He is seeming tired).",
+        "Adverbs of reported or unproven information: reportedly, allegedly, apparently, supposedly, purportedly. They usually go before the main verb or after the first auxiliary, or at the start of the sentence: The firm allegedly ignored the warnings. · Reportedly, the files were deleted.",
+        "Passive reporting verbs: is / are said, claimed, alleged, reported, believed, thought, rumoured, understood + to-infinitive. For an earlier event use to have + past participle: The painting is believed to have been stolen in 1990. The impersonal form is It is claimed / reported / said that + clause.",
+        "claim / purport / pretend + to-infinitive: The website claims to be independent. · The leaflet purports to give medical advice (purports = says that it does, but we may doubt it).",
+        "so-called + noun shows that the name may be wrong: the so-called expert. supposed (as an adjective) + noun shows that something is only said to be true: the supposed cure. Do not confuse it with be supposed to (= be expected to, or be said to).",
+        "Choosing the strength: seem and appear express your own cautious impression; reportedly and is said to attribute the claim to others; allegedly is used for accusations that have not been proved; so-called and supposed show that you doubt the claim."
+      ],
+      "usage": [
+        {
+          "use": "Passing on information you have not checked yourself",
+          "example": "The mayor has reportedly resigned, but the council has not confirmed it.",
+          "useMn": "Өөрөө шалгаагүй мэдээллийг дамжуулах"
+        },
+        {
+          "use": "Describing an accusation that has not been proved (news and legal style)",
+          "example": "The company allegedly sold products that it knew were unsafe.",
+          "useMn": "Нотлогдоогүй буруутгалыг хэлэх (мэдээ, хууль)"
+        },
+        {
+          "use": "Giving a careful impression based on limited evidence",
+          "example": "The figures appear to have been changed after the report was approved."
+        },
+        {
+          "use": "Showing that you doubt a title, name or claim",
+          "example": "The so-called miracle cure turned out to be sugar water.",
+          "useMn": "Нэр, цол, мэдэгдэлд эргэлзэж байгаагаа харуулах"
+        },
+        {
+          "use": "Attributing a belief to other people in formal writing",
+          "example": "The lake is said to be bottomless, although nobody has ever measured it."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The post seems to have been written by a bot.",
+          "note": "seems to have + past participle: a cautious guess about something earlier."
+        },
+        {
+          "en": "It appears that the statistics were taken from a different year.",
+          "note": "It appears that + clause: the same idea in another structure."
+        },
+        {
+          "en": "The minister is alleged to have lied about the contract.",
+          "note": "An unproved accusation, in passive form. The writer takes no side."
+        },
+        {
+          "en": "Apparently, the whole story was invented by a student.",
+          "note": "Apparently = I have heard this, but I cannot confirm it. Common in speech."
+        },
+        {
+          "en": "The site claims to be independent, but it is paid for by advertisers.",
+          "note": "claims to be: the writer doubts the claim."
+        },
+        {
+          "en": "Several so-called experts appeared on television that evening.",
+          "note": "so-called suggests that the writer does not accept these people as experts."
+        }
+      ],
+      "contrast": {
+        "with": "plain statement (writer is sure) · distanced statement (writer reports, doubts or leaves the question open)",
+        "pairs": [
+          {
+            "a": "The mayor lied about the figures.",
+            "b": "The mayor is alleged to have lied about the figures.",
+            "why": "The first sentence presents a lie as a fact, which can be a legal risk in news writing. The second reports an accusation and leaves the judgement to the reader or the court.",
+            "whyMn": "Эхний өгүүлбэр худал хэлснийг баримт мэт дэвшүүлж байна. Хоёр дахь нь зөвхөн буруутгалыг дамжуулж, дүгнэлтийг уншигч, шүүхэд үлдээж байна."
+          },
+          {
+            "a": "He is an expert on nutrition.",
+            "b": "He is a so-called expert on nutrition.",
+            "why": "So-called is not neutral: it tells the reader that you doubt that he deserves the title. Do not use it for people you respect.",
+            "whyMn": "So-called нь төвийг сахисан үг биш: цолд нь эргэлзэж байгаагаа илтгэнэ. Хүндэлдэг хүнийхээ тухай хэрэглэж болохгүй."
+          },
+          {
+            "a": "The video seems to show the accident.",
+            "b": "The video purports to show the accident.",
+            "why": "Seems to is a cautious impression. Purports to is stronger: the video says that it shows the accident, and the writer doubts it."
+          },
+          {
+            "a": "You are supposed to check your sources.",
+            "b": "The supposed benefits of the diet were never proved.",
+            "why": "Be supposed to + verb means \"should / is expected to\". Supposed before a noun means \"said to be, though doubtful\". The same word, two different patterns."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "It seems me that the story is false.",
+          "right": "It seems to me that the story is false.",
+          "why": "Seem needs to before the person who has the impression: it seems to me / to us. Compare: It seems that the story is false (no person).",
+          "whyMn": "«Надад санагдаж байна» гэж хэлэхдээ it seems to me гэнэ. To-г мартаж болохгүй."
+        },
+        {
+          "wrong": "The site says to be independent, but it is paid by advertisers.",
+          "right": "The site claims to be independent, but it is paid by advertisers.",
+          "why": "Say cannot be followed by a to-infinitive like this. Use claim to be, or the passive: is said to be.",
+          "whyMn": "Say-ийн дараа «to be» шууд орж болохгүй. Claims to be эсвэл is said to be гэж хэл."
+        },
+        {
+          "wrong": "The company is allegedly to have hidden the data.",
+          "right": "The company is alleged to have hidden the data. / The company allegedly hid the data.",
+          "why": "Allegedly is an adverb, and the passive pattern needs the adjective-like participle alleged. Do not mix the two structures."
+        },
+        {
+          "wrong": "It is claimed that the video is allegedly fake.",
+          "right": "The video is allegedly fake. / It is claimed that the video is fake.",
+          "why": "One distancing device is enough. Two in a row sound clumsy and confuse who is making the claim.",
+          "whyMn": "Нэг л distancing хэрэгсэл хангалттай. Хоёрыг дараалуулбал ойлгомжгүй, ярвигтай болно."
+        },
+        {
+          "wrong": "Dr Amara, our so-called expert in history, has won three national prizes.",
+          "right": "Dr Amara, our leading expert in history, has won three national prizes.",
+          "why": "So-called always suggests that the title is undeserved. It is wrong for someone you want to praise.",
+          "whyMn": "So-called нь цолыг нь эргэлзэж байгааг илтгэдэг тул магтаж буй хүндээ хэрэглэж болохгүй."
+        },
+        {
+          "wrong": "The supposed to be miracle cure was sold online.",
+          "right": "The supposed miracle cure was sold online.",
+          "why": "Before a noun, use supposed (or so-called) without to be. Supposed to be is a verb phrase, not a modifier."
+        },
+        {
+          "wrong": "The report is seeming to be wrong.",
+          "right": "The report seems to be wrong.",
+          "why": "Seem and appear describe impressions and are not used in continuous tenses."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence shows that the writer is NOT sure that the claim is true?",
+          "options": [
+            "The minister received expensive gifts, as the audit proves.",
+            "The minister is said to have received expensive gifts.",
+            "The minister has confirmed that he received expensive gifts.",
+            "The minister, as everybody knows, received expensive gifts."
+          ],
+          "answer": 1,
+          "explanation": "Is said to + infinitive passes on a claim without confirming it."
+        },
+        {
+          "type": "gap",
+          "prompt": "The diet is ___ to cure headaches, but there is no research to support this.",
+          "answers": [
+            "claimed",
+            "said"
+          ],
+          "options": [
+            "proved",
+            "confirmed",
+            "known",
+            "claimed"
+          ],
+          "explanation": "Claimed (or said) fits the idea that no evidence exists. Proved, confirmed and known all say the claim is true."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the best word: \"The company, ___, paid its suppliers late, but the court has not yet decided.\"",
+          "options": [
+            "allegedly",
+            "obviously",
+            "certainly",
+            "undoubtedly"
+          ],
+          "answer": 0,
+          "explanation": "Allegedly is used for accusations that have not been proved."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does the writer suggest by \"so-called\" in this sentence? \"The so-called independent report was paid for by the company.\"",
+          "options": [
+            "The report is famous for being independent",
+            "The report was written very carefully",
+            "The writer doubts that it is independent",
+            "The law calls the report independent"
+          ],
+          "answer": 2,
+          "explanation": "So-called shows doubt about the word that follows."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "It seems me that figures changed.",
+            "The figures are seeming to be changed.",
+            "It seems that the figures were changed.",
+            "The figures seem being changed."
+          ],
+          "answer": 2,
+          "explanation": "It seems that + clause is a correct pattern. Seem is not used in the continuous."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In which sentence does \"supposed\" mean \"said to be, but doubtful\"?",
+          "options": [
+            "The supposed cure had no effect on anyone.",
+            "You are supposed to check the source first.",
+            "The meeting was supposed to start at nine.",
+            "We are not supposed to share the file."
+          ],
+          "answer": 0,
+          "explanation": "Supposed before a noun means \"said to be\". The other three are be supposed to = expected to."
+        },
+        {
+          "type": "error",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "The factory",
+            "is allegedly to have",
+            "dumped waste",
+            "into the river."
+          ],
+          "wrongIndex": 1,
+          "correction": "is alleged to have",
+          "explanation": "With the passive pattern you need alleged (is alleged to have dumped), or use the adverb: allegedly dumped."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The lake is ___ to be bottomless, though nobody has ever measured it.",
+          "answers": [
+            "said",
+            "believed",
+            "thought",
+            "rumoured",
+            "claimed",
+            "reputed"
+          ],
+          "explanation": "A passive reporting verb is needed. Alleged is not natural here because it is used for accusations."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given and passive reporting.",
+          "sentence": "It is claimed that the vitamin prevents colds.",
+          "keyword": "claimed",
+          "answers": [
+            "The vitamin is claimed to prevent colds."
+          ],
+          "explanation": "is claimed + to-infinitive."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given. Begin with \"The author\".",
+          "sentence": "People say that the author wrote the letters herself.",
+          "keyword": "said",
+          "answers": [
+            "The author is said to have written the letters herself."
+          ],
+          "explanation": "Earlier action: is said to have + past participle."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The site says to be independent, but it is paid by advertisers.",
+          "answers": [
+            "The site claims to be independent, but it is paid by advertisers.",
+            "The site purports to be independent, but it is paid by advertisers.",
+            "The site is said to be independent, but it is paid by advertisers."
+          ],
+          "explanation": "Say cannot take a to-infinitive in this pattern. Use claims to be, purports to be or is said to be."
+        },
+        {
+          "type": "gap",
+          "prompt": "The ___ miracle cure turned out to be nothing but sugar water.",
+          "answers": [
+            "so-called",
+            "supposed"
+          ],
+          "explanation": "A modifier that shows doubt before the noun: so-called or supposed."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "ellipsis-and-substitution",
+      "title": "Ellipsis and substitution: do so, I think so, one / ones, leaving words out",
+      "level": "B2+",
+      "summary": "English avoids repeating words that the listener already knows. We either replace them with a short substitute (do so, so, not, one, ones, do / did) or leave them out altogether (ellipsis). Both make speech and writing smoother, but you must keep the meaning clear. Learners often leave out too much or repeat too much.",
+      "summaryMn": "Англи хэл аль хэдийн хэлсэн үгээ давтахаас зайлсхийдэг: богино орлуулагч үг ашиглана (do so, so, not, one, ones, do / did) эсвэл огт орхино (ellipsis). Хоёулаа яриа, бичгийг уян хатан болгоно, гэхдээ утга тодорхой байх ёстой. Монгол хэлэнд өгүүлбэрийн гишүүнийг чөлөөтэй орхидог тул сурагчид англиар хэтэрхий их орхих эсвэл хэтэрхий их давтах хандлагатай.",
+      "structure": [
+        "do so (formal) replaces a verb phrase that has just been mentioned: Anyone who wishes to complain may do so online. Do not say do it so, and do not use do so with be or have.",
+        "Auxiliary substitution: repeat only the auxiliary: Have you checked the source? — Yes, I have. · She said she would verify it, and she did. · I can't confirm the story, but my editor can. For agreement: so do I / so have they / neither do I / nor can she.",
+        "so and not replace a whole that-clause after think, believe, suppose, expect, imagine, hope, seem, appear, be afraid, say: Is it true? — I think so. · I don't think so (more natural than I think not). · I hope not / I'm afraid not (NOT I don't hope so).",
+        "if so / if not = if this is the case / if it is not the case: Is the source reliable? If so, we can publish. If not, we must wait.",
+        "one / ones replace a countable noun that has been mentioned: The longer report is better than the shorter one. · I trust sources that name their authors more than ones that do not. One / ones cannot replace an uncountable noun, and they are not used directly after a possessive (my / her) or after of.",
+        "Ellipsis after and, but, or: the repeated subject, auxiliary or verb may be left out if the meaning is clear: She wrote the article and (she) posted it online. · Some readers trust blogs, others (trust) newspapers.",
+        "Ellipsis after to: keep to when the verb is left out: I wanted to share the post, but I decided not to. · She will correct the story if she is asked to.",
+        "Very informal speech can drop the subject and auxiliary (Seen the report? Sounds true.). Do not do this in writing, and do not drop a word that the listener cannot guess."
+      ],
+      "usage": [
+        {
+          "use": "Giving formal instructions without repeating the verb",
+          "example": "Readers who disagree with the article are welcome to do so in the comments.",
+          "useMn": "Үйл үгийг давтахгүйгээр албан ёсоор зааварлах"
+        },
+        {
+          "use": "Answering a yes / no question in a natural, short way",
+          "example": "\"Is the video real?\" — \"I'm afraid not.\"",
+          "useMn": "Тийм/үгүй асуултад богино, байгалийн хариу өгөх"
+        },
+        {
+          "use": "Comparing two things of the same kind without repeating the noun",
+          "example": "The first report is thorough; the second one is only a summary."
+        },
+        {
+          "use": "Joining two actions with the same subject",
+          "example": "The editor read the draft carefully and sent it back with comments."
+        },
+        {
+          "use": "Agreeing or disagreeing with someone",
+          "example": "\"I don't trust anonymous posts.\" — \"Neither do I.\""
+        }
+      ],
+      "examples": [
+        {
+          "en": "Will the newspaper retract the story? — I hope so.",
+          "note": "so replaces \"that the newspaper will retract the story\"."
+        },
+        {
+          "en": "Will the newspaper retract the story? — I hope not.",
+          "note": "After hope, the negative is hope not."
+        },
+        {
+          "en": "If you spot an error, please report it. If you are unable to do so, ask a colleague to help.",
+          "note": "do so = report it. Formal."
+        },
+        {
+          "en": "I can recognise a doctored image more easily than my brother can.",
+          "note": "Auxiliary only after than: than my brother can (recognise one)."
+        },
+        {
+          "en": "I read both articles. The one in the weekend edition was much better.",
+          "note": "one = article."
+        },
+        {
+          "en": "I didn't want to quote him, but the editor told me to.",
+          "note": "Ellipsis after to: the verb phrase (quote him) is left out, but to stays."
+        }
+      ],
+      "contrast": {
+        "with": "full repetition (heavy, sometimes needed for clarity) · substitution (do so, so, one) · ellipsis (words left out)",
+        "pairs": [
+          {
+            "a": "Do you think the story will be retracted? — I think that the story will be retracted.",
+            "b": "Do you think the story will be retracted? — I think so.",
+            "why": "The second answer is the natural one. So replaces the whole clause; we do not repeat it and we do not add \"that\" or \"it\".",
+            "whyMn": "Хоёр дахь хариу байгалийн хариу. So нь бүх өгүүлбэрийг орлоно; дахин давтаж, that, it нэмэхгүй."
+          },
+          {
+            "a": "Is the source reliable? — I don't think so.",
+            "b": "Is the source reliable? — I think not.",
+            "why": "Both are correct. I don't think so is the normal spoken form. I think not is formal and a little old-fashioned."
+          },
+          {
+            "a": "The old evidence is weaker than the new evidence.",
+            "b": "The old reports are weaker than the new ones.",
+            "why": "Ones replaces a countable plural noun (reports). With uncountable evidence you cannot use one / ones: you repeat the noun or leave it out (…weaker than the new)."
+          },
+          {
+            "a": "She can check the figures and he can check the figures.",
+            "b": "She can check the figures and he can too.",
+            "why": "Ellipsis keeps the auxiliary (can) and drops the repeated verb phrase."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "\"Do you think the claim is true?\" — \"I think that so.\"",
+          "right": "\"Do you think the claim is true?\" — \"I think so.\"",
+          "why": "So stands for the whole that-clause. Do not put that or other words between think and so.",
+          "whyMn": "So нь that-clause-ийг бүхэлд нь орлоно. Think ба so-ийн хооронд that нэмж болохгүй."
+        },
+        {
+          "wrong": "\"Will they correct the story?\" — \"I don't hope so.\"",
+          "right": "\"Will they correct the story?\" — \"I hope not.\"",
+          "why": "Hope and be afraid take not directly (I hope not, I'm afraid not). Do not negate the verb."
+        },
+        {
+          "wrong": "Anyone who wants to complain can do it so.",
+          "right": "Anyone who wants to complain can do so.",
+          "why": "The fixed expression is do so, with no it. Compare the informal pattern: can do it.",
+          "whyMn": "«Do so» гэдэг тогтсон хэллэг тул дунд нь it оруулахгүй."
+        },
+        {
+          "wrong": "The information in the first report is better than the one in the second.",
+          "right": "The information in the first report is better than that in the second. / …than the information in the second.",
+          "why": "Information is uncountable, so one cannot replace it. Use that or repeat the noun."
+        },
+        {
+          "wrong": "\"Did you read the report?\" — \"Yes, read.\"",
+          "right": "\"Did you read the report?\" — \"Yes, I did.\" / \"Yes, I have.\" / \"Yes, I read it.\"",
+          "why": "English short answers need a subject and an auxiliary. In Mongolian the subject can disappear completely; in English it cannot.",
+          "whyMn": "Монгол хэлэнд эзэн болон тусгай үг орхигдож болдог ч англиар богино хариунд ч эзэн + туслах үйл үг (I did / I have) заавал хэрэгтэй."
+        },
+        {
+          "wrong": "I wanted to share the post, but I didn't want.",
+          "right": "I wanted to share the post, but I didn't want to.",
+          "why": "After want, try, hope, expect and need, the word to must stay even when the verb is left out."
+        },
+        {
+          "wrong": "\"I don't believe the story.\" — \"Neither I.\"",
+          "right": "\"I don't believe the story.\" — \"Neither do I.\" / \"Nor do I.\"",
+          "why": "After neither / nor and so, the auxiliary comes before the subject: Neither do I, so do I."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "\"Will the website publish your private messages?\" — \"I hope ___.\" (You do not want this to happen.)",
+          "options": [
+            "so not",
+            "don't so",
+            "it not",
+            "not"
+          ],
+          "answer": 3,
+          "explanation": "After hope the negative substitute is not: I hope not."
+        },
+        {
+          "type": "gap",
+          "prompt": "Readers who disagree with the article are welcome to ___ in the comments section.",
+          "answers": [
+            "do so"
+          ],
+          "options": [
+            "do it so",
+            "do so",
+            "do",
+            "so do"
+          ],
+          "explanation": "The formal substitute for the verb phrase is do so."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which answer is the most natural? \"Do you think the photo has been edited?\"",
+          "options": [
+            "I think that so.",
+            "I think it so.",
+            "I think yes.",
+            "I think so."
+          ],
+          "answer": 3,
+          "explanation": "So replaces the whole that-clause after think."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Complete the sentence: \"I trust local reports more than ___ from national websites.\"",
+          "options": [
+            "one",
+            "ones",
+            "its",
+            "them"
+          ],
+          "answer": 1,
+          "explanation": "Ones replaces the plural countable noun reports."
+        },
+        {
+          "type": "mcq",
+          "prompt": "\"I can't believe a word of the article.\" — \"___.\"",
+          "options": [
+            "Neither I can",
+            "So can I",
+            "Neither can I",
+            "Nor I do"
+          ],
+          "answer": 2,
+          "explanation": "Neither / nor + auxiliary + subject agrees with a negative statement."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence uses ellipsis correctly?",
+          "options": [
+            "She read the report and sent it to her editor.",
+            "She read the report and sent to her editor.",
+            "She read the and sent it to her editor.",
+            "She the report read sent it to her editor."
+          ],
+          "answer": 0,
+          "explanation": "The repeated subject she can be left out after and, but the object it must stay."
+        },
+        {
+          "type": "error",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "\"Will they publish an apology?\"",
+            "\"I don't hope so,\"",
+            "she said."
+          ],
+          "wrongIndex": 1,
+          "correction": "I hope not",
+          "explanation": "Hope takes not directly: I hope not."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "\"Is the source reliable?\" — \"I'm afraid ___.\"",
+          "answers": [
+            "not"
+          ],
+          "explanation": "After be afraid use so or not. Here the answer is negative."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the answer so that it does not repeat the words in the question. Start with \"I\".",
+          "sentence": "\"Is the story true?\" — \"I believe that the story is true.\"",
+          "keyword": "so",
+          "answers": [
+            "I believe so."
+          ],
+          "explanation": "So replaces the whole that-clause."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Anyone who wants to question the figures is free to do it so.",
+          "answers": [
+            "Anyone who wants to question the figures is free to do so."
+          ],
+          "explanation": "The expression is do so."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "I prefer the reports with clear sources to the one without names.",
+          "answers": [
+            "I prefer the reports with clear sources to the ones without names.",
+            "I prefer reports with clear sources to ones without names.",
+            "I prefer the reports with clear sources to those without names."
+          ],
+          "explanation": "The plural noun needs ones (or those)."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the second part to avoid repeating words. Begin with \"She\".",
+          "sentence": "She promised to correct the mistake, and she corrected the mistake the next day.",
+          "keyword": "did",
+          "answers": [
+            "She promised to correct the mistake, and she did the next day.",
+            "She promised to correct the mistake and she did the next day."
+          ],
+          "explanation": "Auxiliary substitution: she did."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "doubt-and-distance-in-speech",
+      "title": "Showing doubt: word stress, so-called and stressed substitutes",
+      "category": "intonation",
+      "explanation": "Distancing words are often said with a particular tune. The adverbs reportedly /rɪˈpɔːtɪdli/, allegedly /əˈledʒɪdli/, supposedly /səˈpəʊzɪdli/ and apparently /əˈpærəntli/ are all stressed on the second syllable, and the endings are weak. So-called has two beats, /ˌsəʊ ˈkɔːld/, and the stress usually falls on called; a slower, lower voice on the next noun shows doubt or sarcasm: the so-called EXpert. When we answer with a substitute, the short word carries the whole message, so it is stressed: I think SO, I hope NOT, I'm afraid NOT. A fall-rise (↘↗) often signals reservations: It's TRUE ↘↗ (… but I am not sure).",
+      "explanationMn": "Эргэлзээтэй үгсийн авиа аялга онцгой байдаг. Reportedly, allegedly, supposedly, apparently нь бүгд хоёр дахь үеэ тодруулж дуудагддаг, төгсгөл нь сул. So-called нь хоёр цохилттой: /ˌsəʊ ˈkɔːld/, ихэвчлэн called дээр өргөлт буюу. Дараагийн нэрийг удаан, намхан хэлбэл эргэлзээ, егөөдөл илэрнэ. Орлуулагч үгээр хариулахад богино үг бүх утгыг агуулдаг тул тодруулж хэлнэ: I think SO, I hope NOT. Fall-rise аялга (↘↗) «гэхдээ би итгэлгүй байна» гэсэн утга өгдөг.",
+      "items": [
+        {
+          "display": "reportedly /rɪˈpɔːtɪdli/",
+          "say": "Reportedly, the files were deleted last week.",
+          "tip": "Stress the second syllable: rePORTedly. The -edly ending is quick and weak: /ɪdli/."
+        },
+        {
+          "display": "allegedly /əˈledʒɪdli/",
+          "say": "The company allegedly ignored the warnings.",
+          "tip": "Stress: aLLEGedly. The g is /dʒ/, as in judge."
+        },
+        {
+          "display": "supposedly /səˈpəʊzɪdli/",
+          "say": "Supposedly, the cure works within a day.",
+          "tip": "Stress: supPOSedly. The first syllable is weak /sə/."
+        },
+        {
+          "display": "apparently /əˈpærəntli/",
+          "say": "Apparently, nobody had checked the figures.",
+          "tip": "Stress: aPParently. Do not say aPARently; the vowel is short /æ/."
+        },
+        {
+          "display": "the SO-called EXpert ↘ /ðə ˌsəʊ ˈkɔːld ˈekspɜːt/",
+          "say": "The so-called expert had never studied the subject.",
+          "tip": "Say so-called a little slower and lower. Stress the noun that follows to show doubt."
+        },
+        {
+          "display": "I think SO / I hope NOT /aɪ ˈθɪŋk ˈsəʊ, aɪ ˈhəʊp ˈnɒt/",
+          "say": "I think so. I hope not. I am afraid not.",
+          "tip": "The substitute carries all the meaning, so it takes the main stress. Think and hope are weaker."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The so-called independent report was, apparently, written by the company itself.",
+          "stress": "The SO-called inDEpendent rePORT was, aPParently, WRITten by the COMpany itSELF.",
+          "tip": "Pause briefly before and after apparently. Fall on itself.",
+          "difficult": [
+            "independent",
+            "apparently",
+            "company"
+          ]
+        },
+        {
+          "text": "The footage is said to have been filmed last year, but nobody has been able to confirm it.",
+          "stress": "The FOOtage is SAID to have been FILMED last YEAR, but NObody has been ABle to conFIRM it.",
+          "tip": "Said to have been = /sed tə əv bɪn/ in fast speech. Rise slightly at year, fall at it.",
+          "difficult": [
+            "footage",
+            "confirm",
+            "nobody"
+          ]
+        },
+        {
+          "text": "Will the paper retract the story? I hope so. And will it apologise? I doubt it.",
+          "stress": "Will the PAper reTRACT the STOry? I hope SO. And will it aPOLogise? I DOUBT it.",
+          "tip": "So is stressed and often lengthened. Doubt it takes a falling tune.",
+          "difficult": [
+            "retract",
+            "apologise"
+          ]
+        },
+        {
+          "text": "Reportedly, the minister has resigned, although the office has not yet confirmed it.",
+          "stress": "rePORTedly, the MINister has reSIGNED, alTHOUGH the OFfice has NOT yet conFIRMED it.",
+          "tip": "A short pause after reportedly. Keep has and has not yet weak and fast.",
+          "difficult": [
+            "reportedly",
+            "resigned",
+            "although"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "is said to have been",
+          "spoken": "/ɪz ˈsed tə əv bɪn/",
+          "note": "To is weak /tə/, have is weak /əv/ and been is /bɪn/. Only said and the participle after been are stressed."
+        },
+        {
+          "written": "I think so.",
+          "spoken": "/aɪ ˈθɪŋk ˈsəʊ/",
+          "note": "In speech so is stressed. Writing I think so with a flat tone sounds uninterested."
+        },
+        {
+          "written": "I do not think so.",
+          "spoken": "/aɪ dəʊnt ˈθɪŋk ˈsəʊ/ ('I don't think so')",
+          "note": "Always contracted in speech: I don't think so."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-06-l1",
+      "title": "The rumour that travelled faster than the truth",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Explain how false information is created and spread, using 12 precise words (disinformation, hoax, fabricate, doctor, propaganda, gullible, corroborate, provenance)",
+        "Tell the difference between misinformation and disinformation",
+        "Understand a long article about false stories and the questions a careful reader can ask",
+        "Use the vocabulary of checking sources in short spoken and written answers"
+      ],
+      "warmup": {
+        "intro": "Think about the last surprising story that you saw online. Did you check it before you believed it, or before you shared it? Try the questions below before the lesson.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which of these describes a story that someone invented in order to trick people?",
+            "options": [
+              "a hoax",
+              "a bulletin",
+              "a headline",
+              "a survey"
+            ],
+            "answer": 0,
+            "explanation": "A hoax is a deliberate trick: a false story that people are meant to believe."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If you \"check the provenance\" of a photograph, you try to find out…",
+            "options": [
+              "how much it cost",
+              "how big the file is",
+              "where it came from and who first published it",
+              "who the photographer will marry"
+            ],
+            "answer": 2,
+            "explanation": "Provenance = the origin of something and the history of who has handled it."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "disinformation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌdɪsɪnfəˈmeɪʃn/",
+          "definition": "false information that is created or spread on purpose to deceive people",
+          "mn": "санаатайгаар худал мэдээлэл бүтээж, тараах явдал",
+          "examples": [
+            "The government set up a unit to counter foreign disinformation campaigns.",
+            "Disinformation is spread deliberately, while misinformation may be shared by mistake."
+          ],
+          "collocations": [
+            "a disinformation campaign",
+            "spread disinformation",
+            "combat disinformation",
+            "online disinformation"
+          ],
+          "synonyms": [
+            "fake news",
+            "propaganda"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'disinformation is dangerous', not 'a disinformation'. The prefix is dis-, not des-. Remember: DIS-information is done on purpose; MIS-information is a mistake.",
+          "note": "Common in news, politics and research. Use it when you want to say that someone intended to deceive.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "debunk",
+          "pos": "verb",
+          "ipa": "/diːˈbʌŋk/",
+          "definition": "to show that a claim, belief or story is false or exaggerated",
+          "mn": "худал, хэтрүүлсэн гэдгийг нь батлан харуулах, няцаах",
+          "examples": [
+            "Scientists quickly debunked the claim that the vitamin cures the flu.",
+            "The documentary sets out to debunk several popular myths about sleep."
+          ],
+          "collocations": [
+            "debunk a myth",
+            "debunk a claim",
+            "debunk a rumour",
+            "easily debunked"
+          ],
+          "synonyms": [
+            "disprove",
+            "expose"
+          ],
+          "antonyms": [
+            "confirm"
+          ],
+          "mistake": "The object is an idea, a claim or a myth, not a person: 'debunk the claim', not 'debunk the man'. The stress is on the second syllable: deBUNK.",
+          "note": "Neutral. Fact-checkers and journalists use it constantly. The noun is debunking.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "fabricate",
+          "pos": "verb",
+          "ipa": "/ˈfæbrɪkeɪt/",
+          "definition": "to invent false information, evidence or a story in order to deceive",
+          "mn": "худал мэдээлэл, нотолгоо зохиох, хуурамчаар бүтээх",
+          "examples": [
+            "The reporter was dismissed after he fabricated quotes from people he had never met.",
+            "Evidence was fabricated to support the accusation."
+          ],
+          "collocations": [
+            "fabricate evidence",
+            "fabricate a story",
+            "fabricated quotes",
+            "a fabricated claim"
+          ],
+          "synonyms": [
+            "invent",
+            "make up"
+          ],
+          "antonyms": [
+            "verify"
+          ],
+          "mistake": "It always has a negative meaning in this sense. Do not use it for honest invention (an author invents or creates a story). Stress is on the first syllable: FABricate.",
+          "note": "Formal. In engineering, fabricate also means to build or make something, for example steel parts, with no negative meaning.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "hoax",
+          "pos": "noun / verb",
+          "ipa": "/həʊks/",
+          "definition": "a trick that makes people believe something false, often to amuse or to cause alarm",
+          "mn": "олон нийтийг хуурах зорилготой хуурамч мэдээ, заль",
+          "examples": [
+            "The report of a dragon in the lake turned out to be a hoax.",
+            "Police believe that the bomb threat was a hoax."
+          ],
+          "collocations": [
+            "an elaborate hoax",
+            "a hoax call",
+            "an internet hoax",
+            "pull off a hoax"
+          ],
+          "synonyms": [
+            "prank",
+            "fake"
+          ],
+          "antonyms": [
+            "the truth"
+          ],
+          "mistake": "A hoax deceives the public or an authority. It is not an ordinary joke between friends. You can also say 'to hoax someone', but the noun is more common.",
+          "note": "Neutral. Often used in news about threats, emails and viral stories.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "doctor",
+          "pos": "verb",
+          "ipa": "/ˈdɒktə/",
+          "definition": "to change a photograph, document or figures dishonestly so that people believe something false",
+          "mn": "зураг, баримт бичиг, тоон мэдээллийг хуурамчаар засварлах",
+          "examples": [
+            "The doctored photograph made the crowd look much bigger than it was.",
+            "The minister denied that the recording had been doctored."
+          ],
+          "collocations": [
+            "doctor a photograph",
+            "doctor the figures",
+            "a doctored video",
+            "doctor evidence"
+          ],
+          "synonyms": [
+            "tamper with",
+            "falsify"
+          ],
+          "antonyms": [],
+          "mistake": "Here doctor is a verb and has nothing to do with medicine. Do not confuse it with 'edit', which is neutral: you can edit a photo honestly, but you doctor it to deceive.",
+          "note": "Neutral to informal. Usually in the past participle: a doctored image.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "propaganda",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌprɒpəˈɡændə/",
+          "definition": "information, often biased or misleading, that is used to promote a political cause or an opinion",
+          "mn": "нэг талыг барьсан, төөрөгдүүлсэн суртал ухуулга",
+          "examples": [
+            "During the war, posters and radio programmes were used as propaganda.",
+            "The article was dismissed as state propaganda."
+          ],
+          "collocations": [
+            "political propaganda",
+            "spread propaganda",
+            "a propaganda campaign",
+            "a propaganda tool"
+          ],
+          "synonyms": [
+            "indoctrination"
+          ],
+          "antonyms": [],
+          "mistake": "It has a negative meaning and is uncountable: 'a lot of propaganda', not 'a propaganda'. For honest promotion use 'publicity' or 'campaign'. The stress is on the third syllable: propaGANda.",
+          "note": "Common in history, politics and media studies. Calling something propaganda is a strong criticism.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "gullible",
+          "pos": "adjective",
+          "ipa": "/ˈɡʌləbl/",
+          "definition": "too ready to believe what people tell you, and so easy to trick",
+          "mn": "хялбар итгэдэг, хуурагдахад амархан",
+          "examples": [
+            "Only a very gullible person would believe that a stranger wants to give him a million pounds.",
+            "Scammers often target gullible people."
+          ],
+          "collocations": [
+            "too gullible",
+            "a gullible reader",
+            "gullible enough to believe",
+            "dangerously gullible"
+          ],
+          "synonyms": [
+            "naive",
+            "credulous"
+          ],
+          "antonyms": [
+            "sceptical",
+            "suspicious"
+          ],
+          "mistake": "It is always negative. It is not a polite word for 'trusting'. The noun is gullibility. The ending is weak: /ˈɡʌləbl/.",
+          "note": "Neutral, but it can offend if you say it about a person. The adjective naive is a little softer.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "disseminate",
+          "pos": "verb",
+          "ipa": "/dɪˈsemɪneɪt/",
+          "definition": "to spread information, ideas or research widely among many people",
+          "mn": "мэдээллийг өргөн тарааж түгээх",
+          "examples": [
+            "The charity uses social media to disseminate health advice.",
+            "False claims can be disseminated around the world in a few minutes."
+          ],
+          "collocations": [
+            "disseminate information",
+            "widely disseminated",
+            "disseminate research findings",
+            "disseminate knowledge"
+          ],
+          "synonyms": [
+            "spread",
+            "circulate"
+          ],
+          "antonyms": [
+            "withhold"
+          ],
+          "mistake": "The stress is on the second syllable: disSEMinate. Do not confuse it with 'discriminate' (to treat people unfairly). The object is information or ideas, not people.",
+          "note": "Formal. In everyday speech, use spread.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "cherry-pick",
+          "pos": "verb",
+          "ipa": "/ˈtʃeri pɪk/",
+          "definition": "to choose only the facts or examples that support your argument and ignore the rest",
+          "mn": "зөвхөн өөрт ашигтай баримтыг сонгож авч, бусдыг нь үл тоомсорлох",
+          "examples": [
+            "The politician cherry-picked the figures that supported his plan.",
+            "It is easy to cherry-pick data to prove almost anything."
+          ],
+          "collocations": [
+            "cherry-pick the evidence",
+            "cherry-picked statistics",
+            "cherry-pick examples",
+            "accused of cherry-picking"
+          ],
+          "synonyms": [
+            "select unfairly"
+          ],
+          "antonyms": [],
+          "mistake": "In arguments it is critical: it means choosing unfairly. In other contexts it can simply mean 'to choose the best', as in 'to cherry-pick the best players', but that is not the meaning in this lesson.",
+          "note": "Neutral to informal. Very common in debates about statistics and news.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "corroborate",
+          "pos": "verb",
+          "ipa": "/kəˈrɒbəreɪt/",
+          "definition": "to give extra evidence that supports a claim, a story or a result",
+          "mn": "өөр нотолгоогоор баталгаажуулах, дэмжих",
+          "examples": [
+            "No other witness could corroborate her story.",
+            "The data from the second laboratory corroborates the first result."
+          ],
+          "collocations": [
+            "corroborate a story",
+            "corroborate the evidence",
+            "independently corroborated",
+            "fully corroborated"
+          ],
+          "synonyms": [
+            "confirm",
+            "back up"
+          ],
+          "antonyms": [
+            "contradict"
+          ],
+          "mistake": "Do not confuse it with 'collaborate' (to work with someone). To corroborate you need a second, independent source, not the same claim repeated.",
+          "note": "Formal. Used in journalism, law and science.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "provenance",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈprɒvənəns/",
+          "definition": "the place where something comes from and the history of who has owned or handled it",
+          "mn": "гарал үүсэл, эх үүсвэр, хаанаас ирсэн түүх",
+          "examples": [
+            "Before publishing the photo, the editor checked its provenance.",
+            "The painting's provenance was unclear, so the museum refused to buy it."
+          ],
+          "collocations": [
+            "the provenance of",
+            "check the provenance",
+            "of unknown provenance",
+            "establish provenance"
+          ],
+          "synonyms": [
+            "origin",
+            "source"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse it with 'province' (a region of a country). The stress is on the first syllable: PROVenance.",
+          "note": "Formal. Used for art, antiques, documents and now for online images and videos.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "tabloid",
+          "pos": "noun / adjective",
+          "ipa": "/ˈtæblɔɪd/",
+          "definition": "a newspaper with small pages and short, dramatic stories, often about celebrities and scandals",
+          "mn": "шар хэвлэл (сенсаац, алдартны дуулиан ихтэй жижиг сонин)",
+          "examples": [
+            "The tabloid ran a front page about the singer's divorce for a whole week.",
+            "Tabloid journalism often prefers drama to detail."
+          ],
+          "collocations": [
+            "a tabloid newspaper",
+            "tabloid headlines",
+            "the tabloid press",
+            "tabloid journalism"
+          ],
+          "synonyms": [
+            "gutter press"
+          ],
+          "antonyms": [
+            "broadsheet"
+          ],
+          "mistake": "A tabloid is also a page size, but in everyday use the word suggests sensational content. It is not automatically 'false'. The opposite in British English is a broadsheet (a serious newspaper).",
+          "note": "Often said with some disapproval. Typical of British English.",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-the-brightwater-hoax",
+        "title": "Who is behind this? How a false story gets its legs",
+        "genre": "article",
+        "source": "Adapted feature article (invented example)",
+        "text": [
+          "Every day, most of us meet far more claims than we could ever check. A headline flashes up on a phone, a friend shares a video, a stranger posts a graph, and within seconds we have formed an opinion. The problem is not new, but its scale is. Researchers now draw a useful distinction between two kinds of false material. Misinformation is false content that is shared by people who believe that it is true. Disinformation is false content that is created or spread deliberately in order to deceive. The difference matters because the second kind is designed: somebody has decided what you should believe, and why.",
+          "Consider an invented but typical case. Last spring a post claimed that the water supply of the town of Brightwater had been poisoned. It came with a photograph, a map and an urgent request to share it at once. Within three hours it had been seen by more than two hundred thousand people, and the local shops had sold out of bottled water. In fact, the post was a hoax. The photograph showed a burst pipe in another country, the map had been doctored to include a reservoir that does not exist, and the whole story had been fabricated by a man who wanted to see how fast a rumour could travel. It took the local newsroom a full day to debunk it, and by then the damage was done.",
+          "Why did so many people believe it? Partly because the post was well designed. Its tone was urgent, it appealed to fear, and it asked readers to act before they thought. Partly because most of us are, on the whole, rather gullible when a story matches what we already fear or hope. And partly because of the way such stories travel: nobody feels responsible for a post that thousands of other people have already shared, so each person passes it on with a clear conscience.",
+          "Propaganda has always worked in much the same way, but today anyone can disseminate it for free. Meanwhile some outlets, including certain tabloid newspapers and websites that live on clicks, choose the most dramatic version of a story, because drama sells. Even honest sources can mislead. A writer can cherry-pick the statistics that support a conclusion and leave out the rest without telling a single lie, and a quotation can be shortened until it means the opposite of what the speaker said.",
+          "So what can a reader do? Media-literacy teachers suggest slowing down and asking three questions. First, who is behind this? Check the provenance of a story: where did it come from, and who published it first? Second, what is the evidence? A claim becomes far more convincing when it is corroborated by independent sources, not merely repeated by many accounts that all trace back to a single post. Third, what is missing? Ask what a one-sided story leaves out, and what the person who is sharing it hopes that you will do.",
+          "None of this means that we should trust nothing. Cynicism is as unhelpful as gullibility: the person who believes that everything is fake is just as easy to manipulate as the person who believes that everything is true. What matters is a habit, not a rule. Before you share a startling story, pause for ten seconds, check where it came from, and look for a second source. Those ten seconds are the cheapest protection that any of us has."
+        ],
+        "glossary": [
+          {
+            "term": "legs (a story gets legs)",
+            "meaning": "if a story \"has legs\", it keeps spreading and stays in the news",
+            "mn": "мэдээ удаан тархах, үргэлжлэх"
+          },
+          {
+            "term": "clear conscience",
+            "meaning": "a feeling that you have done nothing wrong",
+            "mn": "цэвэр ухамсар"
+          },
+          {
+            "term": "cynicism",
+            "meaning": "the belief that people and sources are never honest",
+            "mn": "хэнд ч, юунд ч итгэхгүй хандлага"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To prove that all online news is false",
+              "To explain how false stories spread and how readers can judge what they read",
+              "To describe the history of newspapers",
+              "To advise people to stop using social media"
+            ],
+            "answer": 1,
+            "explanation": "The article describes how false stories are made and spread, then suggests three questions for readers."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "In the article, misinformation and disinformation mean exactly the same thing.",
+            "answer": "false",
+            "explanation": "The writer separates them: misinformation is shared by people who believe it; disinformation is spread on purpose."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The Brightwater post was seen by more than two hundred thousand people within three hours.",
+            "answer": "true",
+            "explanation": "Paragraph 2 gives this figure."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The man who invented the Brightwater post was later punished by the police.",
+            "answer": "not_given",
+            "explanation": "The article says only that he wanted to see how fast a rumour could travel. Nothing is said about a punishment."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "According to paragraph 2, what was wrong with the map in the Brightwater post? (Answer in two or three words.)",
+            "answers": [
+              "doctored",
+              "it had been doctored",
+              "it showed a reservoir that does not exist",
+              "a reservoir that does not exist",
+              "fictional reservoir",
+              "it included a reservoir that does not exist"
+            ],
+            "match": "keywords",
+            "explanation": "The map had been doctored to include a reservoir that does not exist."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, the word \"gullible\" is closest in meaning to…",
+            "options": [
+              "very angry about news",
+              "unable to read quickly",
+              "interested in science",
+              "too ready to believe things"
+            ],
+            "answer": 3,
+            "explanation": "The context: we believe a story when it matches what we fear or hope, so gullible = easy to trick."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "Match each heading with the paragraph (1–6) it best describes.",
+            "pairs": [
+              [
+                "Two kinds of false material",
+                "Paragraph 1"
+              ],
+              [
+                "A rumour that spread within hours",
+                "Paragraph 2"
+              ],
+              [
+                "Why people believed it",
+                "Paragraph 3"
+              ],
+              [
+                "How even honest sources can mislead",
+                "Paragraph 4"
+              ],
+              [
+                "Three questions to ask before you share",
+                "Paragraph 5"
+              ],
+              [
+                "Why doubting everything is also a mistake",
+                "Paragraph 6"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "The Brightwater post was a {1}: the photograph was from another country and the map had been {2}. Readers were quick to believe it because they were {3}, and because nobody felt responsible for passing it on. To protect yourself, check the {4} of a story and look for independent sources that {5} it.",
+            "bank": [
+              "hoax",
+              "doctored",
+              "gullible",
+              "provenance",
+              "corroborate",
+              "tabloid",
+              "propaganda"
+            ],
+            "answers": [
+              "hoax",
+              "doctored",
+              "gullible",
+              "provenance",
+              "corroborate"
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word means \"to invent false evidence in order to deceive\"?",
+          "options": [
+            "corroborate",
+            "fabricate",
+            "disseminate",
+            "debunk"
+          ],
+          "answer": 1,
+          "explanation": "Fabricate = invent false information. Corroborate supports a claim; disseminate spreads information; debunk shows a claim is false."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "It is easy to ___ the statistics so that a small increase looks like a huge one.",
+          "answers": [
+            "cherry-pick"
+          ],
+          "options": [
+            "corroborate",
+            "debunk",
+            "disseminate",
+            "cherry-pick"
+          ],
+          "explanation": "Cherry-pick = choose only the data that supports your argument."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "No second witness was able to ___ his account of the evening.",
+          "answers": [
+            "corroborate"
+          ],
+          "options": [
+            "corroborate",
+            "fabricate",
+            "doctor",
+            "debunk"
+          ],
+          "explanation": "Corroborate = confirm with additional evidence."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses \"disinformation\" correctly?",
+          "options": [
+            "She sent me a disinformation about the train times by mistake.",
+            "The teacher gave us several disinformations.",
+            "The campaign was a deliberate piece of disinformation, written to confuse voters.",
+            "Disinformation is the study of newspapers."
+          ],
+          "answer": 2,
+          "explanation": "Disinformation is uncountable and means deliberately false information."
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "prompt": "Correct the sentence.",
+          "sentence": "The museum asked about the province of the painting before it bought it.",
+          "answers": [
+            "The museum asked about the provenance of the painting before it bought it."
+          ],
+          "explanation": "Province is a region of a country. The word for the origin and history of an object is provenance."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "hoax",
+              "a trick that makes people believe something false"
+            ],
+            [
+              "gullible",
+              "easy to deceive because you believe too much"
+            ],
+            [
+              "tabloid",
+              "a newspaper that prefers dramatic stories"
+            ],
+            [
+              "propaganda",
+              "biased information used to promote a cause"
+            ],
+            [
+              "debunk",
+              "to show that a claim is false"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-06-l2",
+      "title": "Allegedly, reportedly, so-called: keeping your distance",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Report a claim without saying that it is true, using seem, appear, reportedly, allegedly, is said / claimed to and so-called",
+        "Choose the right strength of distance: your own impression, a reported claim, an unproved accusation, open doubt",
+        "Describe bias and unreliable reporting with 9 precise words (retract, unsubstantiated, discredit, spin, partisan, amplify, hearsay, pundit, impartial)",
+        "Report a rumour to an editor in a short role-play"
+      ],
+      "warmup": {
+        "intro": "A newspaper cannot print \"The mayor stole the money\" unless it can prove it. How can it report an accusation safely? Think about it, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence is the safest for a newspaper to print when the accusation has not been proved?",
+            "options": [
+              "The mayor took the money.",
+              "The mayor is a thief.",
+              "The mayor is alleged to have taken the money.",
+              "The mayor obviously took the money."
+            ],
+            "answer": 2,
+            "explanation": "Alleged to is a distancing structure: it reports the accusation without saying that it is true."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a newspaper has to \"retract\" a story, it must…",
+            "options": [
+              "publicly withdraw it because it was wrong",
+              "put it on the front page",
+              "translate it into another language",
+              "send it to a competitor"
+            ],
+            "answer": 0,
+            "explanation": "To retract = to say publicly that something you said or published was false or a mistake."
+          }
+        ]
+      },
+      "grammar": "distancing-language",
+      "vocabulary": [
+        {
+          "word": "retract",
+          "pos": "verb",
+          "ipa": "/rɪˈtrækt/",
+          "definition": "to say publicly that something you said or published earlier is not true or should not have been said",
+          "mn": "өмнө хэлсэн, нийтэлсэн зүйлээ худал гэж зарлан татаж авах",
+          "examples": [
+            "The newspaper was forced to retract the story and apologise.",
+            "He retracted his accusation after he saw the evidence."
+          ],
+          "collocations": [
+            "retract a statement",
+            "retract a claim",
+            "retract an article",
+            "publicly retract"
+          ],
+          "synonyms": [
+            "withdraw",
+            "take back"
+          ],
+          "antonyms": [
+            "stand by",
+            "confirm"
+          ],
+          "mistake": "The noun is retraction: 'issue a retraction'. Stress the second syllable: reTRACT. Do not confuse it with 'react'. Wheels and claws can also retract (pull in), which is a different meaning.",
+          "note": "Formal. Typical of news, science and law. Retracting an article is a serious step for a publication.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "unsubstantiated",
+          "pos": "adjective",
+          "ipa": "/ˌʌnsəbˈstænʃieɪtɪd/",
+          "definition": "not supported by evidence",
+          "mn": "нотолгоогүй, баримтаар батлагдаагүй",
+          "examples": [
+            "The report contained several unsubstantiated claims about the company.",
+            "Unsubstantiated rumours spread quickly online."
+          ],
+          "collocations": [
+            "an unsubstantiated claim",
+            "unsubstantiated rumours",
+            "an unsubstantiated allegation",
+            "remain unsubstantiated"
+          ],
+          "synonyms": [
+            "unfounded",
+            "unproven"
+          ],
+          "antonyms": [
+            "proven",
+            "well-founded"
+          ],
+          "mistake": "Do not confuse it with 'unsubstantial', which means small or weak. The stress is on STAN: unsubSTANtiated.",
+          "note": "Formal. The verb substantiate means to support with evidence: substantiate a claim.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "discredit",
+          "pos": "verb",
+          "ipa": "/dɪsˈkredɪt/",
+          "definition": "to make people stop trusting a person, an idea or a source",
+          "mn": "итгэлийг нь алдуулах, нэр хүндийг нь унагах",
+          "examples": [
+            "The article was meant to discredit the scientist, not to answer her research.",
+            "A single false statistic can discredit an entire report."
+          ],
+          "collocations": [
+            "discredit a witness",
+            "discredit a theory",
+            "deliberately discredit",
+            "thoroughly discredited"
+          ],
+          "synonyms": [
+            "undermine",
+            "damage the reputation of"
+          ],
+          "antonyms": [
+            "support",
+            "vindicate"
+          ],
+          "mistake": "Stress the second syllable: disCREDit. It is not the same as 'disgrace'. The past participle is often an adjective: a discredited theory.",
+          "note": "Formal to neutral. Often used about politicians, theories and sources.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "spin",
+          "pos": "noun (uncountable)",
+          "ipa": "/spɪn/",
+          "definition": "a way of presenting information so that it sounds as favourable as possible, especially in politics",
+          "mn": "мэдээллийг өөрт ашигтайгаар толилуулах арга; улс төрийн эргүүлэг",
+          "examples": [
+            "The minister put a positive spin on the poor results.",
+            "Journalists are trained to see through political spin."
+          ],
+          "collocations": [
+            "put a positive spin on",
+            "political spin",
+            "a spin doctor",
+            "spin the story"
+          ],
+          "synonyms": [
+            "gloss",
+            "slant"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'put a spin ON something' (not 'in'). A 'spin doctor' is a professional who gives events a favourable presentation, not a medical doctor. As a verb, spin a story means to present it in a favourable way.",
+          "note": "Informal to neutral. Very common in news about politics and business.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "partisan",
+          "pos": "adjective",
+          "ipa": "/ˌpɑːtɪˈzæn/",
+          "definition": "strongly supporting one side, and unfair to the other",
+          "mn": "нэг талыг барьсан, намшсан",
+          "examples": [
+            "The channel's coverage is so partisan that viewers know the conclusion in advance.",
+            "A highly partisan crowd cheered every mistake that the visiting team made."
+          ],
+          "collocations": [
+            "partisan media",
+            "a partisan view",
+            "highly partisan",
+            "partisan politics"
+          ],
+          "synonyms": [
+            "one-sided",
+            "biased"
+          ],
+          "antonyms": [
+            "impartial",
+            "neutral"
+          ],
+          "mistake": "It is usually critical. The stress is on the last syllable in this pronunciation: partiSAN. Do not use it for a person who simply belongs to a party without being unfair.",
+          "note": "Neutral to formal. As a noun, a partisan is a strong supporter of a side.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "amplify",
+          "pos": "verb",
+          "ipa": "/ˈæmplɪfaɪ/",
+          "definition": "to make something stronger, louder or more widely heard",
+          "mn": "нэмэгдүүлэх, хүчирхэгжүүлэх, өргөн хүрээнд түгээх",
+          "examples": [
+            "Social media algorithms can amplify extreme opinions.",
+            "Sharing a rumour, even to criticise it, can amplify its reach."
+          ],
+          "collocations": [
+            "amplify a message",
+            "amplify a voice",
+            "amplify fears",
+            "amplify the effect"
+          ],
+          "synonyms": [
+            "magnify",
+            "boost"
+          ],
+          "antonyms": [
+            "dampen",
+            "reduce"
+          ],
+          "mistake": "Stress is on the first syllable: AMplify. The noun is amplification. It can also mean to make a sound louder with equipment, but in news writing it usually means to spread or strengthen an idea.",
+          "note": "Neutral to formal. Frequent in discussions about social media.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "hearsay",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈhɪəseɪ/",
+          "definition": "information that you have heard from other people but cannot prove",
+          "mn": "нотлох боломжгүй цуу яриа, хүнээс сонссон мэдээлэл",
+          "examples": [
+            "The story is based on hearsay, not on documents.",
+            "Hearsay evidence is not accepted in many courts."
+          ],
+          "collocations": [
+            "pure hearsay",
+            "based on hearsay",
+            "hearsay evidence",
+            "mere hearsay"
+          ],
+          "synonyms": [
+            "rumour",
+            "gossip"
+          ],
+          "antonyms": [
+            "firsthand evidence"
+          ],
+          "mistake": "It is uncountable and one word: 'a lot of hearsay', not 'a hearsay' and not 'hear say'. The first syllable is stressed: HEARsay.",
+          "note": "Formal. In law, hearsay is a technical term for evidence that the witness did not see or hear directly.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pundit",
+          "pos": "noun",
+          "ipa": "/ˈpʌndɪt/",
+          "definition": "a person who is often asked for opinions in the media on a subject such as politics or sport",
+          "mn": "хэвлэл мэдээллээр байнга үзэл бодлоо илэрхийлдэг шинжээч, тоймч",
+          "examples": [
+            "Television pundits predicted an easy win, and they were wrong.",
+            "The pundit confidently explained a result that nobody had expected."
+          ],
+          "collocations": [
+            "a political pundit",
+            "a football pundit",
+            "TV pundits",
+            "pundits predict"
+          ],
+          "synonyms": [
+            "commentator",
+            "analyst"
+          ],
+          "antonyms": [],
+          "mistake": "A pundit is not necessarily a scientific expert. The word can sound a little ironic when we doubt the person's judgement.",
+          "note": "Neutral, often slightly ironic. Typical of British and American news language.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "impartial",
+          "pos": "adjective",
+          "ipa": "/ɪmˈpɑːʃl/",
+          "definition": "not supporting any side, and fair to everyone",
+          "mn": "аль нэг талыг баримтлаагүй, шударга",
+          "examples": [
+            "A judge must remain impartial throughout the trial.",
+            "We need an impartial investigation into the claims."
+          ],
+          "collocations": [
+            "an impartial observer",
+            "impartial advice",
+            "strictly impartial",
+            "remain impartial"
+          ],
+          "synonyms": [
+            "neutral",
+            "unbiased",
+            "fair"
+          ],
+          "antonyms": [
+            "biased",
+            "partisan"
+          ],
+          "mistake": "The opposite is not 'unpartial'. Use biased, partisan or one-sided. Note that 'partial' can mean biased, but also 'not complete', so impartial is clearer.",
+          "note": "Formal. The noun is impartiality: it is a key word in broadcasting rules.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "speaking": {
+        "id": "s-reporting-a-rumour",
+        "type": "roleplay",
+        "prompt": "You are a junior reporter at a local newspaper. Your editor asks what you have heard about a rumour that the town council plans to close the main library. You have seen an online post and spoken to one person, but you have no official confirmation. Report what you know without saying that it is true, and answer the editor's questions.",
+        "promptMn": "Та орон нутгийн сонины туслах сэтгүүлч. Редактор танаас захиргаа номын санг хаах гэж байгаа гэсэн цуурхлын талаар асууж байна. Та цахим постыг харсан, нэг хүнтэй ярьсан ч албан ёсны баталгаа байхгүй. Үнэн гэж батлалгүйгээр, distancing language ашиглан мэдээлээд редакторын асуултад хариулна уу.",
+        "points": [
+          "Say where the information comes from (a post, a colleague, a so-called insider)",
+          "Use at least three distancing devices (reportedly, allegedly, appears to, is said to, so-called, apparently)",
+          "Say what is not confirmed and what you will do to check it",
+          "Answer at least two of the editor's questions with so, not or do so (I think so, I hope not, I'll do so today)"
+        ],
+        "phrases": [
+          "Apparently,",
+          "It appears that",
+          "is said to have",
+          "has not been confirmed",
+          "I think so / I don't think so",
+          "I'll do so as soon as I can"
+        ],
+        "targetWords": [
+          "unsubstantiated",
+          "hearsay",
+          "retract",
+          "impartial",
+          "discredit"
+        ],
+        "prepSeconds": 45,
+        "speakSeconds": 120,
+        "sample": "Editor: What have you got on the library story? Reporter: Not much that we can print yet. Apparently, the council is planning to close the main library next spring. The story first appeared in an online post, which reportedly came from a so-called insider at the town hall, but the post does not name anyone. The building is said to need a very expensive new roof, and that may be the reason. Editor: Has the council seen the post? Reporter: I think so. It appears to have been shared by several councillors. Editor: Will they confirm the plan? Reporter: I doubt it. I'm afraid they won't comment before Friday. Editor: Then can we run it tomorrow? Reporter: I don't think so. For now it is hearsay, and if it turns out to be false, we would have to retract it. I'll phone the press office this afternoon and ask for a statement. Editor: Please do so before noon."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The newspaper had to ___ the article after readers pointed out that the main source did not exist.",
+          "options": [
+            "amplify",
+            "discredit",
+            "substantiate",
+            "retract"
+          ],
+          "answer": 3,
+          "explanation": "Retract = publicly withdraw something because it was wrong."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The article is based entirely on ___: nobody has seen a single document.",
+          "answers": [
+            "hearsay"
+          ],
+          "options": [
+            "spin",
+            "hearsay",
+            "a pundit",
+            "impartiality"
+          ],
+          "explanation": "Hearsay = information heard from others, without proof."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A news channel that always supports one party and ignores the other side can be described as…",
+          "options": [
+            "impartial",
+            "reputable",
+            "unsubstantiated",
+            "partisan"
+          ],
+          "answer": 3,
+          "explanation": "Partisan = strongly on one side. Impartial is the opposite."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The company, ___, dumped waste into the river, but no court has decided the case yet.",
+          "answers": [
+            "allegedly"
+          ],
+          "options": [
+            "certainly",
+            "allegedly",
+            "obviously",
+            "proudly"
+          ],
+          "explanation": "Allegedly is used for unproved accusations."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "People believe that the manuscript was written in the twelfth century.",
+          "keyword": "believed",
+          "answers": [
+            "The manuscript is believed to have been written in the twelfth century."
+          ],
+          "explanation": "Passive reporting verb with an earlier event: is believed to have been written."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "It seems me that the so-called expert has not read the report.",
+          "answers": [
+            "It seems to me that the so-called expert has not read the report."
+          ],
+          "explanation": "Seem needs to before the person: It seems to me that…"
+        }
+      ]
+    },
+    {
+      "id": "b2p-06-l3",
+      "title": "Inside the fact-check desk",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a podcast interview about how claims are fact-checked and why corrections travel slowly",
+        "Use 9 precise words for checking and sharing news (fact-check, reputable, out of context, gatekeeper, filter bubble, paywall, satire)",
+        "Use sceptical stress and tone: reportedly, allegedly, so-called, I think SO, I hope NOT",
+        "Take part in a short discussion about who should stop the spread of false information"
+      ],
+      "warmup": {
+        "intro": "Imagine that your job is to decide whether a viral post is true. What would you do first? Think of three steps before you listen, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "The interview is with the head of a fact-checking service. Which question is she most likely to answer?",
+            "options": [
+              "How do you cook for a hundred people?",
+              "How do you train for a marathon?",
+              "How do you find out whether a viral claim is true?",
+              "How do you choose a new phone?"
+            ],
+            "answer": 2,
+            "explanation": "A fact-checker checks whether claims are accurate."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Online content that you can read only if you pay a subscription is \"behind a…\"",
+            "options": [
+              "paywall",
+              "deadline",
+              "headline",
+              "bandwidth"
+            ],
+            "answer": 0,
+            "explanation": "A paywall is a barrier that asks you to pay before you read the content."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "fact-check",
+          "pos": "verb / noun",
+          "ipa": "/ˈfækt tʃek/",
+          "definition": "to check whether a claim or a piece of information is accurate; the process of doing this",
+          "mn": "мэдээллийн үнэн зөвийг шалгах; баримт шалгалт",
+          "examples": [
+            "Journalists fact-checked the speech line by line.",
+            "A quick fact-check showed that the photograph was twelve years old."
+          ],
+          "collocations": [
+            "fact-check a claim",
+            "fact-check a speech",
+            "run a fact-check",
+            "a fact-checking service"
+          ],
+          "synonyms": [
+            "verify",
+            "check"
+          ],
+          "antonyms": [],
+          "mistake": "It is often written with a hyphen as a verb and noun. The person is a fact-checker (one word with a hyphen), and the activity is fact-checking. The stress is on the first word: FACT-check.",
+          "note": "Neutral. In newsrooms, fact-checking can happen before publication (internal) or after a claim goes viral (public).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "conspiracy theory",
+          "pos": "noun phrase",
+          "ipa": "/kənˈspɪrəsi ˌθɪəri/",
+          "definition": "a belief that a secret group is responsible for an event, usually without good evidence",
+          "mn": "нууц бүлэг ард байна гэсэн, нотолгоо сул итгэл; хуйвалдааны онол",
+          "examples": [
+            "One conspiracy theory insists that the town's new bridge was secretly designed to spy on residents.",
+            "Conspiracy theories often spread fastest after a shocking event."
+          ],
+          "collocations": [
+            "spread a conspiracy theory",
+            "a wild conspiracy theory",
+            "believe in a conspiracy theory",
+            "a conspiracy theorist"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A conspiracy is a real secret plan, for example to commit a crime. A conspiracy theory is only a belief that such a plan exists. It is not the same as a scientific theory. Stress: conSPIracy.",
+          "note": "Neutral to negative. Calling something a conspiracy theory suggests that you do not accept it.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "gatekeeper",
+          "pos": "noun",
+          "ipa": "/ˈɡeɪtkiːpə/",
+          "definition": "a person or organisation that controls what information, goods or people can reach a larger group",
+          "mn": "мэдээлэл олон нийтэд хүрэхийг шүүж, хянадаг хүн, байгууллага",
+          "examples": [
+            "Editors used to be the gatekeepers who decided which stories reached the public.",
+            "Social media has removed many of the traditional gatekeepers."
+          ],
+          "collocations": [
+            "a media gatekeeper",
+            "traditional gatekeepers",
+            "act as a gatekeeper",
+            "the gatekeepers of information"
+          ],
+          "synonyms": [
+            "filter"
+          ],
+          "antonyms": [],
+          "mistake": "It is a figurative word here, not a person who guards a real gate. It is neutral: gatekeepers can protect quality or can block fair access.",
+          "note": "Neutral. Common in media studies, business and education (a gatekeeper controls entry to a profession).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "paywall",
+          "pos": "noun",
+          "ipa": "/ˈpeɪwɔːl/",
+          "definition": "a system that stops you reading online content unless you pay",
+          "mn": "онлайн агуулгыг төлбөргүй унших боломжгүй болгосон хаалт",
+          "examples": [
+            "Many quality newspapers now sit behind a paywall, while false stories are free.",
+            "The site introduced a paywall last year and lost half of its readers."
+          ],
+          "collocations": [
+            "behind a paywall",
+            "hit a paywall",
+            "introduce a paywall",
+            "remove the paywall"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'behind a paywall', not 'under' or 'after'. It is one word. A 'free article' is the opposite.",
+          "note": "Neutral. Typical of online news and magazines.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "filter bubble",
+          "pos": "noun phrase",
+          "ipa": "/ˈfɪltə ˌbʌbl/",
+          "definition": "a situation in which a website's algorithm shows you mostly things that agree with your views",
+          "mn": "алгоритм зөвхөн таны үзэлд нийцэх агуулгыг үзүүлдэг бөмбөлөг",
+          "examples": [
+            "Inside a filter bubble you rarely see anybody who disagrees with you.",
+            "Following people from other countries can help you to escape your filter bubble."
+          ],
+          "collocations": [
+            "live in a filter bubble",
+            "burst your filter bubble",
+            "trapped in a filter bubble",
+            "an online filter bubble"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A filter bubble is created mainly by the algorithm; an echo chamber is created mainly by the people you choose to follow. In practice the two ideas overlap.",
+          "note": "Neutral. Used in articles about social media and politics.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "newsworthy",
+          "pos": "adjective",
+          "ipa": "/ˈnjuːzwɜːði/",
+          "definition": "important, unusual or interesting enough to be reported in the news",
+          "mn": "мэдээлэх үнэ цэнэтэй",
+          "examples": [
+            "A local football match is rarely newsworthy unless something extraordinary happens.",
+            "Editors ask whether a story is genuinely newsworthy or just entertaining."
+          ],
+          "collocations": [
+            "a newsworthy story",
+            "a newsworthy event",
+            "barely newsworthy",
+            "not newsworthy enough"
+          ],
+          "synonyms": [
+            "noteworthy"
+          ],
+          "antonyms": [],
+          "mistake": "It is one word, like trustworthy. Do not say 'worthy of news' in this sense. The stress is on the first syllable: NEWSworthy.",
+          "note": "Neutral. Often used by journalists.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "reputable",
+          "pos": "adjective",
+          "ipa": "/ˈrepjətəbl/",
+          "definition": "respected and trusted because of a good reputation",
+          "mn": "нэр хүндтэй, итгэмжлэгдсэн",
+          "examples": [
+            "Always buy medicine from a reputable pharmacy.",
+            "Check whether at least one reputable news organisation has reported the claim."
+          ],
+          "collocations": [
+            "a reputable source",
+            "a reputable company",
+            "a reputable journal",
+            "a reputable organisation"
+          ],
+          "synonyms": [
+            "respected",
+            "trustworthy"
+          ],
+          "antonyms": [
+            "dubious",
+            "disreputable"
+          ],
+          "mistake": "Do not confuse it with 'reputed' (said to be, perhaps wrongly: He is reputed to be rich) or with 'reputation'. The stress is on the first syllable: REPutable.",
+          "note": "Neutral to formal. The adjective is used about people and organisations, rarely about things.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "out of context",
+          "pos": "phrase",
+          "ipa": "/ˌaʊt əv ˈkɒntekst/",
+          "definition": "without the words or events around it that explain its real meaning",
+          "mn": "нөхцөл байдлаас нь салган авсан, утга холбоогүй",
+          "examples": [
+            "The quote was taken out of context to make her sound cruel.",
+            "One sentence out of context can be completely misleading."
+          ],
+          "collocations": [
+            "take something out of context",
+            "quoted out of context",
+            "seen out of context",
+            "out of context"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "in context"
+          ],
+          "mistake": "The usual verbs are 'take / quote something out of context'. Do not say 'outside of the context'. The opposite is in context.",
+          "note": "Neutral. Very common in debates about quotes, photos and statistics.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "satire",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈsætaɪə/",
+          "definition": "humour that criticises politics or society by exaggerating or making fun of them",
+          "mn": "нийгэм, улс төрийг шоолсон хошин шог, егөөдөл",
+          "examples": [
+            "The article was satire, but thousands of people shared it as if it were real.",
+            "Political satire has a long history in newspapers and on the stage."
+          ],
+          "collocations": [
+            "political satire",
+            "a biting satire",
+            "a satire on",
+            "a work of satire"
+          ],
+          "synonyms": [
+            "parody"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: SAtire. The adjective is satirical. Do not confuse the spelling with 'satyr' or the sound with 'satellite'.",
+          "note": "Neutral. Satire sites are one reason why readers must always check the source.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "pronunciation": "doubt-and-distance-in-speech",
+      "listening": {
+        "id": "l-inside-the-fact-check-desk",
+        "title": "The Briefing: how a claim gets checked",
+        "kind": "interview",
+        "context": "On a media podcast, the host Callum talks to Grace Whitlock, head of an independent fact-checking service, about how claims are checked and why false stories spread.",
+        "speakers": [
+          {
+            "name": "Callum",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Grace",
+            "voice": "female",
+            "accent": "en-AU"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Callum",
+            "text": "Hello and welcome to The Briefing. Today we're asking how a claim gets checked before we're told that it's true or false. My guest is Grace Whitlock, who runs Clearview Verify, an independent fact-checking service. Grace, welcome."
+          },
+          {
+            "speaker": "Grace",
+            "text": "Thanks, Callum. It's good to be here."
+          },
+          {
+            "speaker": "Callum",
+            "text": "So what does a fact-check actually involve? I picture somebody with a magnifying glass and a very large cup of tea."
+          },
+          {
+            "speaker": "Grace",
+            "text": "Ha, the tea is accurate. The rest is mostly patient detective work. First we ask what exactly is being claimed, because a lot of viral posts are vague on purpose. Then we trace the claim back to where it started. Who said it first? Where's the original photo or document? And we don't publish a verdict until at least two reputable sources, working independently, back it up."
+          },
+          {
+            "speaker": "Callum",
+            "text": "What kind of thing do you find most often?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "The classic is a quote taken out of context. Last month there was a short clip of a councillor saying, we should close the park. It went round thousands of times. But in the full speech she was repeating her opponent's claim, and then rejecting it. Cut the clip in the right place and it says the opposite of what she meant."
+          },
+          {
+            "speaker": "Callum",
+            "text": "You can't check everything, though. How do you choose?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "No, and we don't try to. We ask whether a claim is genuinely newsworthy. Is it spreading fast? Could it cause harm? Is it about health, or an election? A silly rumour about a celebrity's dog doesn't need us. A false claim about a medicine does."
+          },
+          {
+            "speaker": "Callum",
+            "text": "And some of these posts are jokes, aren't they? Satire?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Yes, and that's a real headache. A satire site publishes something like, council bans Tuesdays, and within an hour a few people are angrily sharing it as news. Satire only works if the reader knows the context. Once it's been copied and pasted, nobody can tell."
+          },
+          {
+            "speaker": "Callum",
+            "text": "What about conspiracy theories? Is it even worth answering them?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "It's difficult. A good conspiracy theory is built so that every piece of evidence against it looks like part of the plot. So you can't win by arguing with a true believer. What we can do is reach the people in the middle, who are simply curious, and show them step by step how we checked."
+          },
+          {
+            "speaker": "Callum",
+            "text": "Why do false stories travel faster than corrections?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Several reasons. A false story is usually more surprising and more emotional, so people share it. A correction is, let's be honest, a bit dull. And then there's the filter bubble. Algorithms show people what they already agree with, so a correction may never reach the people who saw the original. I'd say that's the biggest problem."
+          },
+          {
+            "speaker": "Callum",
+            "text": "Editors used to be the gatekeepers. Is that over?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Largely, yes. Anybody can publish now, which is wonderful in some ways. But there's an irony. Careful reporting often sits behind a paywall, while a false story is free. If you want the best-checked journalism you often have to pay, and many people understandably don't."
+          },
+          {
+            "speaker": "Callum",
+            "text": "So what should a listener do tomorrow morning?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Three things. Pause before you share. Ask who benefits if you believe it. And look for the original source. If you can't find one, treat the claim with caution. And if you spot a mistake in one of our own checks, please tell us. We'd love people to do so."
+          },
+          {
+            "speaker": "Callum",
+            "text": "Grace Whitlock, thank you very much."
+          },
+          {
+            "speaker": "Grace",
+            "text": "Thank you, Callum."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How fact-checkers work and why false stories spread faster than corrections",
+              "How to start a new newspaper",
+              "Why satire should be banned",
+              "How to make money from viral posts"
+            ],
+            "answer": 0,
+            "explanation": "Grace describes the checking process, the kinds of false claims, and the problem of corrections not reaching people."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Grace says that her service tries to check every viral claim.",
+            "answer": "false",
+            "explanation": "She says: \"You can't check everything... we don't try to.\" They choose newsworthy claims."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "How many independent, reputable sources does Clearview Verify need before it publishes a verdict?",
+            "options": [
+              "just one",
+              "at least five",
+              "at least two",
+              "none, if the claim is popular"
+            ],
+            "answer": 2,
+            "explanation": "Grace: \"at least two reputable sources, working independently\"."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "In Grace's example of the clip of the councillor, what had the councillor really done?",
+            "options": [
+              "She had agreed to close the park",
+              "She repeated her opponent's claim before rejecting it",
+              "She had refused to speak at the meeting",
+              "She had apologised for a mistake"
+            ],
+            "answer": 1,
+            "explanation": "The full speech showed her rejecting the claim that she was repeating."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "inference",
+            "prompt": "According to Grace, why is a conspiracy theory hard to argue against?",
+            "options": [
+              "Nobody has ever heard of it",
+              "It is usually written in a foreign language",
+              "Fact-checkers refuse to read it",
+              "Evidence against it is treated as part of the plot"
+            ],
+            "answer": 3,
+            "explanation": "Grace: every piece of evidence against it looks like part of the plot."
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What does Grace say is the biggest problem for corrections? (Two words.)",
+            "answers": [
+              "filter bubble",
+              "the filter bubble",
+              "filter bubbles"
+            ],
+            "explanation": "She says the filter bubble means that a correction may not reach the people who saw the original."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Grace says that careful reporting often sits behind a ___, while false stories are free.",
+            "answers": [
+              "paywall"
+            ],
+            "explanation": "Careful journalism often sits behind a paywall."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Grace thinks that the best advice for listeners is to share a surprising story quickly so that experts can comment.",
+            "answer": "false",
+            "explanation": "Her first piece of advice is the opposite: \"Pause before you share.\""
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "patient detective work",
+            "meaning": "slow, careful work to find the truth, like a detective",
+            "mn": "тэвчээртэй мөрдөн шалгах ажил"
+          },
+          {
+            "phrase": "back it up",
+            "meaning": "give evidence that supports a claim",
+            "mn": "нотолгоогоор дэмжих"
+          },
+          {
+            "phrase": "that's a real headache",
+            "meaning": "that causes a lot of trouble or worry",
+            "mn": "энэ нь маш их толгойн өвчин"
+          },
+          {
+            "phrase": "a true believer",
+            "meaning": "a person who completely believes in an idea and will not change their mind",
+            "mn": "огт эргэлздэггүй, бат итгэлтэй дагагч"
+          },
+          {
+            "phrase": "treat the claim with caution",
+            "meaning": "do not accept the claim until you have checked it",
+            "mn": "мэдэгдэлд болгоомжтой хандах"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-who-should-stop-false-information",
+        "type": "discussion",
+        "prompt": "Discuss this question as if you are talking to a friend: Who should be mainly responsible for stopping the spread of false information online: the social media platforms, governments, newsrooms, or ordinary users?",
+        "promptMn": "Найздаа ярьж буй мэт хэлэлцээрэй: Онлайн худал мэдээллийн тархалтыг зогсоох үндсэн хариуцлагыг хэн үүрэх ёстой вэ: нийгмийн сүлжээний платформ, засгийн газар, мэдээллийн байгууллага эсвэл энгийн хэрэглэгч?",
+        "points": [
+          "Give your opinion and name one party that you think is most responsible",
+          "Give a reason and an example (a hoax, a doctored image, a filter bubble)",
+          "Consider the other side and say what the risk of that approach is",
+          "Use at least two words from the lesson (newsworthy, reputable, gatekeeper, fact-check, out of context)"
+        ],
+        "phrases": [
+          "In my view,",
+          "The main difficulty is that",
+          "On the one hand… on the other hand…",
+          "That said,",
+          "I take your point, but"
+        ],
+        "targetWords": [
+          "gatekeeper",
+          "filter bubble",
+          "fact-check",
+          "reputable",
+          "paywall"
+        ],
+        "prepSeconds": 45,
+        "speakSeconds": 120,
+        "sample": "In my view the platforms carry most of the responsibility, because they decide what millions of people see. A false story can reach a whole country in a few hours, and the algorithm often pushes it because it is surprising. If a company makes money from our attention, it should also pay for fact-checking and clearer labels. That said, I wouldn't give governments the power to decide what is true, because the risk is that they become the new gatekeepers and silence criticism. Ordinary users matter too. We could all pause before we share, and look for a reputable source. But I think it is unfair to expect everybody to be a detective. So, on the one hand, individuals should be more careful; on the other hand, the platforms should change the system that makes false stories so attractive."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The clip was cut so that her words were quoted ___, and they seemed to mean the opposite.",
+          "answers": [
+            "out of context"
+          ],
+          "options": [
+            "in context",
+            "out of context",
+            "under context",
+            "off context"
+          ],
+          "explanation": "The phrase is out of context."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which source would you trust most when you check a surprising claim about health?",
+          "options": [
+            "An anonymous post with many shares",
+            "A friend's message that says \"I heard that…\"",
+            "A site that sells the product",
+            "A reputable medical journal"
+          ],
+          "answer": 3,
+          "explanation": "A reputable source has a good record for accuracy and has no reason to mislead."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The website published a story about banning all clocks, but it was ___ and its readers knew the joke.",
+          "options": [
+            "satire",
+            "a paywall",
+            "a gatekeeper",
+            "provenance"
+          ],
+          "answer": 0,
+          "explanation": "Satire = humour that criticises society by exaggeration."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Inside her ___, Maya sees only opinions that match her own because of the algorithm.",
+          "answers": [
+            "filter bubble"
+          ],
+          "options": [
+            "paywall",
+            "conspiracy theory",
+            "filter bubble",
+            "fact-check"
+          ],
+          "explanation": "A filter bubble = a situation where algorithms show you only what you already agree with."
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "prompt": "Correct the sentence.",
+          "sentence": "The article is under a paywall, so I could not read it.",
+          "answers": [
+            "The article is behind a paywall, so I could not read it."
+          ],
+          "explanation": "We say behind a paywall."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "fact-check",
+              "to check whether a claim is accurate"
+            ],
+            [
+              "gatekeeper",
+              "someone who controls what reaches the public"
+            ],
+            [
+              "newsworthy",
+              "interesting enough to be reported"
+            ],
+            [
+              "conspiracy theory",
+              "a belief in a secret plot, usually without good evidence"
+            ],
+            [
+              "satire",
+              "humour that mocks politics or society"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-06-l4",
+      "title": "Teaching people to think: an essay on media literacy",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Write a balanced argumentative essay about media literacy and misinformation",
+        "Use 9 precise words and 6 real-life phrases for arguing about media (media literacy, polarise, pre-empt, inoculate, rigorous, lend credence to, take with a pinch of salt)",
+        "Avoid repetition in writing with do so, so / not, one / ones and ellipsis, without losing clarity",
+        "Check a draft for over-use of ellipsis and repeated words"
+      ],
+      "warmup": {
+        "intro": "Should schools teach young people how to judge news and online posts? Make a quick list of two reasons for and one reason against. Then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence avoids repetition correctly?",
+            "options": [
+              "Students who wish to question the results are free to do it so.",
+              "Students who wish to question the results are free to do so it.",
+              "Students who wish to question the results are free to do so.",
+              "Students who wish to question the results are free to so do."
+            ],
+            "answer": 2,
+            "explanation": "The formal substitute for the verb phrase is \"do so\"."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a government wants to \"pre-empt\" criticism, it…",
+            "options": [
+              "acts first so that the criticism cannot develop",
+              "ignores the criticism for a year",
+              "agrees with the critics only after the election",
+              "asks a pundit to attack the critics"
+            ],
+            "answer": 0,
+            "explanation": "To pre-empt = to act in advance to prevent something."
+          }
+        ]
+      },
+      "grammar": "ellipsis-and-substitution",
+      "vocabulary": [
+        {
+          "word": "media literacy",
+          "pos": "noun phrase",
+          "ipa": "/ˈmiːdiə ˌlɪtərəsi/",
+          "definition": "the ability to find, understand, judge and create information in the media",
+          "mn": "хэвлэл мэдээллийн мэдээллийг олох, ойлгох, үнэлэх, бүтээх чадвар",
+          "examples": [
+            "Several countries now include media literacy in the school curriculum.",
+            "Media literacy teaches young people to ask who made a message and why."
+          ],
+          "collocations": [
+            "teach media literacy",
+            "improve media literacy",
+            "media literacy skills",
+            "a media literacy programme"
+          ],
+          "synonyms": [
+            "digital literacy"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable. The adjective is media-literate: 'a media-literate citizen'. Do not say 'media literate education'.",
+          "note": "Neutral to academic. Frequent in education policy and in news about misinformation.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "defamation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌdefəˈmeɪʃn/",
+          "definition": "the act of damaging a person's reputation by saying or writing false things about them",
+          "mn": "худал мэдээлэл тараан хүний нэр хүндэд халдах, гүтгэх",
+          "examples": [
+            "The actor sued the magazine for defamation after it printed the false story.",
+            "Defamation laws protect people from false statements that harm their reputation."
+          ],
+          "collocations": [
+            "sue for defamation",
+            "a defamation case",
+            "defamation of character",
+            "defamation law"
+          ],
+          "synonyms": [
+            "slander",
+            "libel"
+          ],
+          "antonyms": [],
+          "mistake": "Defamation is the general word. Libel is defamation in writing; slander is defamation in speech. A true statement is not defamation, even if it is unpleasant. The verb is defame; the stress is on the third syllable: defaMAtion.",
+          "note": "Formal and legal. Journalists use distancing words (allegedly, is said to) partly to avoid defamation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "content moderation",
+          "pos": "noun phrase",
+          "ipa": "/ˈkɒntent ˌmɒdəˈreɪʃn/",
+          "definition": "the checking of what users post online and the removal of harmful or illegal material",
+          "mn": "онлайн дахь агуулгыг шалгаж, хор хөнөөлтэйг нь хасах үйл ажиллагаа",
+          "examples": [
+            "Large platforms employ thousands of people for content moderation.",
+            "Critics say that automated content moderation often removes harmless posts by mistake."
+          ],
+          "collocations": [
+            "automated content moderation",
+            "a content moderation policy",
+            "content moderation rules",
+            "human content moderation"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In this phrase content is a noun with the stress on the first syllable: CONtent. Do not confuse it with the adjective content /kənˈtent/ (happy). The person is a moderator.",
+          "note": "Neutral to professional. Used in discussions of social media rules.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "polarise",
+          "pos": "verb",
+          "ipa": "/ˈpəʊləraɪz/",
+          "definition": "to divide people or opinions into two groups that strongly disagree",
+          "mn": "хүмүүс, үзэл бодлыг хоёр эсрэг туйлд хуваах",
+          "examples": [
+            "Extreme headlines polarise the public and leave little room for compromise.",
+            "Public opinion has become increasingly polarised."
+          ],
+          "collocations": [
+            "polarise opinion",
+            "a polarised debate",
+            "increasingly polarised",
+            "polarise society"
+          ],
+          "synonyms": [
+            "divide"
+          ],
+          "antonyms": [
+            "unite"
+          ],
+          "mistake": "British spelling is -ise (American -ize). The noun is polarisation. Do not confuse it with 'polish'.",
+          "note": "Neutral to formal. Frequent in politics, media and sociology.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pre-empt",
+          "pos": "verb",
+          "ipa": "/priˈempt/",
+          "definition": "to take action first in order to prevent something or make it less effective",
+          "mn": "урьдчилан арга хэмжээ авч сэргийлэх, түрүүлж үйлдэх",
+          "examples": [
+            "The government pre-empted criticism by publishing the full figures.",
+            "A good essay pre-empts the reader's objections."
+          ],
+          "collocations": [
+            "pre-empt criticism",
+            "pre-empt a question",
+            "pre-empt an attack",
+            "in order to pre-empt"
+          ],
+          "synonyms": [
+            "forestall",
+            "anticipate"
+          ],
+          "antonyms": [],
+          "mistake": "It is not just 'predict'. You pre-empt by acting, not only by guessing. American spelling is often preempt. Stress is on the second syllable: pre-EMPT.",
+          "note": "Formal to neutral. Often used in politics, business and argument writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "disclaimer",
+          "pos": "noun",
+          "ipa": "/dɪsˈkleɪmə/",
+          "definition": "a statement that says you are not responsible for something, or that warns readers about a limit",
+          "mn": "хариуцлагаас татгалзсан мэдэгдэл, анхааруулга",
+          "examples": [
+            "The video begins with a disclaimer that the story is fictional.",
+            "The site's disclaimer says that it cannot guarantee the accuracy of the information."
+          ],
+          "collocations": [
+            "a legal disclaimer",
+            "issue a disclaimer",
+            "a disclaimer that",
+            "the usual disclaimer"
+          ],
+          "synonyms": [
+            "warning"
+          ],
+          "antonyms": [],
+          "mistake": "It is not an 'announcement'. The verb is disclaim. The stress is on the second syllable: disCLAIMer.",
+          "note": "Neutral to formal. In speech, people say with the usual disclaimer when they warn that they are not an expert.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "vet",
+          "pos": "verb",
+          "ipa": "/vet/",
+          "definition": "to check someone or something carefully before accepting or approving it",
+          "mn": "батлахын өмнө сайтар шалгах, нягтлан судлах",
+          "examples": [
+            "The newsroom vets every source before a story is published.",
+            "All volunteers are vetted by the police before they work with children."
+          ],
+          "collocations": [
+            "vet a candidate",
+            "carefully vetted",
+            "thoroughly vet",
+            "vet the facts"
+          ],
+          "synonyms": [
+            "screen",
+            "check"
+          ],
+          "antonyms": [],
+          "mistake": "Vet is also a noun meaning an animal doctor. As a verb it is transitive: 'vet something', not 'vet about something'. It is not used for a medical examination of a person.",
+          "note": "Neutral. Very common in British and American English in news and business.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "rigorous",
+          "pos": "adjective",
+          "ipa": "/ˈrɪɡərəs/",
+          "definition": "very careful, thorough and exact",
+          "mn": "маш нягт, нарийвчилсан, чанд журамтай",
+          "examples": [
+            "The study was rigorous: every result was checked by a second team.",
+            "Rigorous fact-checking takes time."
+          ],
+          "collocations": [
+            "rigorous testing",
+            "a rigorous analysis",
+            "rigorous standards",
+            "rigorous checks"
+          ],
+          "synonyms": [
+            "thorough",
+            "strict"
+          ],
+          "antonyms": [
+            "sloppy",
+            "careless"
+          ],
+          "mistake": "Do not confuse it with 'rigid' (not flexible). The stress is on the first syllable: RIGorous. The noun is rigour (British) or rigor (American).",
+          "note": "Formal to academic. Common in science and journalism.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "inoculate",
+          "pos": "verb",
+          "ipa": "/ɪˈnɒkjuleɪt/",
+          "definition": "to protect someone from a disease with a vaccine; in a wider sense, to protect people from harmful ideas",
+          "mn": "дархлаажуулах; (ө.х.) худал мэдээнээс сэргийлэх чадвар олгох",
+          "examples": [
+            "Showing people how manipulation works can inoculate them against it.",
+            "Some teachers try to inoculate students against false stories by letting them create a harmless hoax in class."
+          ],
+          "collocations": [
+            "inoculate against",
+            "inoculate students",
+            "be inoculated against",
+            "inoculate the public"
+          ],
+          "synonyms": [
+            "immunise",
+            "protect"
+          ],
+          "antonyms": [],
+          "mistake": "Say inoculate AGAINST something (not 'from'). The noun is inoculation. The stress is on the second syllable: inOCulate.",
+          "note": "Formal. In misinformation research it is used figuratively: teaching people about manipulation tricks so that they resist them.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "take (something) with a pinch of salt",
+          "meaning": "to not completely believe something, because it may not be true or accurate",
+          "mn": "бүрэн итгэхгүй, эргэлзэж хүлээж авах",
+          "register": "neutral",
+          "whenToUse": "Natural in speech and informal writing, usually as advice about a rumour, a statistic or an advert. In a formal essay, use treat with caution instead.",
+          "example": "Anything you read in an anonymous post should be taken with a pinch of salt."
+        },
+        {
+          "phrase": "read between the lines",
+          "meaning": "to understand a meaning that is not stated directly",
+          "mn": "далд утгыг нь ойлгох",
+          "register": "neutral",
+          "whenToUse": "Use it when the writer or speaker avoids saying something openly: in news, speeches, emails, reports.",
+          "example": "The statement never mentions a resignation, but if you read between the lines, he is leaving."
+        },
+        {
+          "phrase": "on the face of it",
+          "meaning": "judging only by what you see first, although the truth may be different",
+          "mn": "гаднаас нь харахад",
+          "register": "neutral",
+          "whenToUse": "Good in essays and speech when you introduce a first impression that you will then question.",
+          "example": "On the face of it, the figures look impressive, but they cover only one month."
+        },
+        {
+          "phrase": "lend credence to",
+          "meaning": "to make a claim seem more believable",
+          "mn": "мэдэгдлийг итгэмжтэй болгох",
+          "register": "formal",
+          "whenToUse": "Formal writing, especially when someone or something makes a doubtful claim seem more reliable. Not usual in casual talk.",
+          "example": "A famous name on the poster lent credence to a claim that nobody had checked."
+        },
+        {
+          "phrase": "the jury is still out",
+          "meaning": "a decision or an answer has not yet been reached",
+          "mn": "дүгнэлт хараахан гараагүй",
+          "register": "neutral",
+          "whenToUse": "For questions where evidence is mixed. Useful in both speech and essays; it does not literally involve a court.",
+          "example": "Whether warning labels reduce sharing is unclear; the jury is still out."
+        },
+        {
+          "phrase": "go down a rabbit hole",
+          "meaning": "to spend a long time following one topic online, moving from link to link",
+          "mn": "нэг сэдвийн араас онлайнаар төгсгөлгүй гүнзгийрэх",
+          "register": "informal",
+          "whenToUse": "Informal and spoken, often with humour. In formal writing say follow links endlessly or become absorbed in.",
+          "example": "I only wanted to check one date, and an hour later I had gone down a conspiracy rabbit hole."
+        }
+      ],
+      "writing": {
+        "id": "w-media-literacy-essay",
+        "type": "essay_argument",
+        "prompt": "Some people say that media literacy should be a compulsory subject in all secondary schools, because false information is such a serious problem. Others believe that schools have more important subjects to teach. To what extent do you agree with the first view? Write an argumentative essay.",
+        "promptMn": "Зарим хүмүүс худал мэдээлэл ноцтой асуудал тул дунд сургууль бүрт media literacy-г заавал заах хичээл болгох ёстой гэж үздэг. Бусад нь сургуулийн заах илүү чухал хичээл бий гэнэ. Эхний үзэлтэй та хэр зэрэг санал нийлэх вэ? Аргумент бүхий эссэ бичнэ үү.",
+        "register": "formal",
+        "minWords": 250,
+        "maxWords": 330,
+        "points": [
+          "State your position clearly in the introduction",
+          "Give two reasons with an example (a hoax, a doctored image, a filter bubble)",
+          "Answer one objection fairly, using at least one distancing expression (is said to, appears to, so-called, claims to)",
+          "Use at least one case of substitution (do so, so / not, one / ones) and one clear ellipsis to avoid repeating yourself",
+          "Finish with a conclusion that does not just repeat the introduction"
+        ],
+        "phrases": [
+          "It is widely argued that",
+          "On the face of it,",
+          "This view overlooks",
+          "To pre-empt this objection,",
+          "Taking everything into account,"
+        ],
+        "targetWords": [
+          "media literacy",
+          "polarise",
+          "inoculate",
+          "rigorous",
+          "pre-empt",
+          "vet"
+        ],
+        "sample": "Few people would deny that false information is a serious problem, but whether schools should teach media literacy as a compulsory subject is less clear. I believe that they should, provided that the course is carefully designed.\n\nThe strongest argument in favour is that young people already receive most of their news online, where stories spread long before anyone has checked them. A student who has learned to ask who published a claim, and why, is much harder to deceive than one who has not. Research on \"prebunking\" suggests that showing people how manipulation works can inoculate them against it. Moreover, the skills are not limited to politics. The same habits protect a teenager from a fake advert, a doctored photograph or a miracle cure that is claimed to work in a week.\n\nCritics make two main objections. The first is that the lessons will be dull. The second is that teachers cannot remain impartial when examples are politically sensitive. Both worries are reasonable, but neither is decisive. The first can be answered by using real, current examples; the second by training teachers to discuss evidence rather than opinions. A third objection is that students know the internet better than adults and therefore need no lessons. On the face of it, that sounds plausible, but being able to use an app is not the same as being able to judge a source.\n\nWill media literacy solve the problem alone? Probably not. Platforms must improve their content moderation, and newsrooms must vet their sources more rigorously. Even so, education is the one measure that does not depend on anybody else's goodwill. Some students will enjoy the course and others will not, but all of them will leave school better prepared to decide what to believe. For that reason, I strongly agree that schools should teach it, and the sooner they do so, the better."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The magazine paid damages after losing a case of ___ brought by the singer it had falsely accused.",
+          "options": [
+            "content moderation",
+            "media literacy",
+            "a disclaimer",
+            "defamation"
+          ],
+          "answer": 3,
+          "explanation": "Defamation = false statements that damage a person's reputation."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Teachers hope that lessons on manipulation will ___ students against fake news.",
+          "answers": [
+            "inoculate"
+          ],
+          "options": [
+            "polarise",
+            "inoculate",
+            "vet",
+            "pre-empt"
+          ],
+          "explanation": "Inoculate against = protect from harmful ideas in advance."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"I only checked one date and then went down a rabbit hole.\" What happened?",
+          "options": [
+            "He fell into a hole in the garden",
+            "He lost the date",
+            "He found one reliable source",
+            "He spent a long time following one topic online"
+          ],
+          "answer": 3,
+          "explanation": "Go down a rabbit hole = get absorbed in a topic and keep clicking from link to link."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "\"Will the school introduce a media literacy course?\" — \"I hope ___, because students need it.\"",
+          "options": [
+            "it",
+            "so",
+            "so it",
+            "to so"
+          ],
+          "answer": 1,
+          "explanation": "After hope, so replaces the whole that-clause: I hope so."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "I prefer the news from newspapers to the one from social media.",
+          "answers": [
+            "I prefer the news from newspapers to that from social media.",
+            "I prefer the news from newspapers to the news from social media.",
+            "I prefer the news from newspapers to news from social media."
+          ],
+          "explanation": "News is uncountable, so one cannot replace it."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence so that it does not repeat \"check the source\". Begin with \"Anyone\".",
+          "sentence": "Anyone who wants to check the source can check the source on the website.",
+          "keyword": "so",
+          "answers": [
+            "Anyone who wants to check the source can do so on the website."
+          ],
+          "explanation": "Replace the repeated verb phrase with do so."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-how-teenagers-decide",
+      "title": "How do teenagers decide what to believe?",
+      "genre": "report",
+      "source": "Summary of an invented research report",
+      "text": [
+        "The Marlowe Centre for Media Studies, an independent research group, wanted to find out how young people judge the information that they meet online. Between January and March, its researchers surveyed 1,800 students aged fourteen to seventeen in six secondary schools and held longer discussions with 120 of them. Each student was shown ten social media posts: five were accurate and five were false or misleading. For every post, the student had to say whether it was reliable and to explain why.",
+        "On average, students identified seven of the ten posts correctly, which is better than many adults expect. However, the mistakes were not random. A false post was far more likely to be rated as reliable if it had been shared by a friend: the same message, posted by an unknown account, was rated reliable only about half as often. Posts that looked professional, with a logo, a chart or a confident tone, were also trusted more than plain posts, whether or not they were true.",
+        "When the students were asked how they had decided, most mentioned the appearance of a post: whether it looked professional, whether many people had liked it, or whether the photograph seemed real. Very few said that they had looked at who wrote it. Only one student in six had ever searched for the original source of a claim, and several described the number of shares as a kind of proof. One student summed up the attitude of the group: \"If everybody has seen it, somebody must have checked it.\"",
+        "Confidence did not match accuracy. The students who described themselves as very good at spotting false stories scored no better than those who did not. The researchers suggest that overconfidence may make students less likely to check at all. By contrast, students who had taken a school course on evaluating sources scored eight out of ten on average. The advantage, however, was smaller for those who had taken the course more than a year earlier, which suggests that these skills fade without regular practice.",
+        "The authors stress that the study has limits. The students knew that they were being tested, so they may have been more careful than usual. The posts were written for the survey and may not resemble real ones. The schools were not chosen at random, so the results cannot be said to describe all teenagers. For these reasons the report avoids strong conclusions about young people in general.",
+        "It does, however, make three recommendations. Schools should replace one-off lessons with short, regular exercises in checking sources. They should use real, recent examples, since invented ones are easy to dismiss. And teachers should be encouraged to say \"I am not sure; let us check\" in front of the class, which shows students that checking is a normal habit and not a sign of weakness. The authors also call for a longer study that follows the same students over several years."
+      ],
+      "glossary": [
+        {
+          "term": "random",
+          "meaning": "chosen without any plan or pattern",
+          "mn": "санамсаргүй"
+        },
+        {
+          "term": "fade",
+          "meaning": "to become gradually weaker",
+          "mn": "аажим сулрах, бүдгэрэх"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the main finding of the study?",
+          "options": [
+            "Students never believe false posts",
+            "Adults are worse at judging posts than students",
+            "Students often judge posts by how they look or who shared them, not by checking them",
+            "School courses make no difference at all"
+          ],
+          "answer": 2,
+          "explanation": "The report describes judging by appearance and by friends, with little checking."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Half of the ten posts that the students saw were accurate.",
+          "answer": "true",
+          "explanation": "Paragraph 1: five were accurate and five were false or misleading."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Most of the students said that they had searched for the original source of a claim.",
+          "answer": "false",
+          "explanation": "Only one student in six had done so."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "In the survey, girls scored higher than boys.",
+          "answer": "not_given",
+          "explanation": "The report does not compare girls and boys."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "How many of the ten posts did students identify correctly on average? (One word or a number.)",
+          "answers": [
+            "seven",
+            "7"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 2: seven of the ten posts."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "prompt": "Why does the report avoid strong conclusions about all teenagers?",
+          "options": [
+            "The study had limits, for example the schools were not chosen at random",
+            "The students refused to answer many questions",
+            "The researchers lost most of the data",
+            "Teenagers are too different from each other to study"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 5 lists the limits of the study."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "tone",
+          "prompt": "What is the writer's tone in the report?",
+          "options": [
+            "Careful and balanced",
+            "Angry and critical",
+            "Humorous",
+            "Very enthusiastic"
+          ],
+          "answer": 0,
+          "explanation": "The authors stress the limits and avoid strong conclusions."
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Students tended to trust posts that were shared by a {1} or that looked {2}. Few checked the {3} of a claim. Those who had taken a course scored higher, but the advantage was smaller after a year, so the report recommends {4} practice.",
+          "bank": [
+            "friend",
+            "professional",
+            "source",
+            "regular",
+            "teacher",
+            "expensive"
+          ],
+          "answers": [
+            "friend",
+            "professional",
+            "source",
+            "regular"
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-fake-news-week",
+      "title": "Phone-in: Fake News Week at school",
+      "kind": "interview",
+      "context": "On a radio programme, the presenter Daniel talks to Anita Kapoor, a media studies teacher, about a school project in which students invent hoaxes so that they learn to spot real ones.",
+      "speakers": [
+        {
+          "name": "Daniel",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Anita",
+          "voice": "female",
+          "accent": "en-GB"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "text": "Welcome back. This week we're talking about schools and false information, and I'm joined by Anita Kapoor, who teaches media studies at a secondary school. Anita, you've been running something called Fake News Week."
+        },
+        {
+          "speaker": "Anita",
+          "text": "That's right, although it was the students who named it. For one week, each class has to create a hoax, a believable but invented story, and the other classes try to debunk it."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Isn't that a bit dangerous? You're teaching teenagers how to deceive people."
+        },
+        {
+          "speaker": "Anita",
+          "text": "I understand the worry, and I thought about it a lot. But it works rather like a vaccine. You show people a weakened version, so that they recognise the real thing later. And the hoaxes never leave the school. Nothing goes online, and every poster carries a clear disclaimer saying that it's invented."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "What sort of thing do the students come up with?"
+        },
+        {
+          "speaker": "Anita",
+          "text": "Last year one group claimed that the canteen was about to serve insects. They made a poster with a so-called nutrition expert, a quote, even a logo. Within a day, half the school believed it, and so did a couple of teachers."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "And how did the others catch it?"
+        },
+        {
+          "speaker": "Anita",
+          "text": "That's the interesting part. The ones who succeeded searched for the expert's name and found nothing, and then they simply asked the canteen manager. The ones who failed went by the look of the poster. It looked professional, so they assumed it was true."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Does it change how they behave afterwards?"
+        },
+        {
+          "speaker": "Anita",
+          "text": "Early signs say so. We asked students, before and after, how they would decide whether to share a post. Before, most said, if it looks right, or if lots of people have shared it. Afterwards, many said that they'd look for the original source first. But I'd take that with a pinch of salt. It's what they say, not what we've measured them doing."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "So what are the limits of the idea?"
+        },
+        {
+          "speaker": "Anita",
+          "text": "Time, mostly. Teachers are already busy, and many don't feel confident. Some worry that they'll be accused of political bias, so they avoid current news altogether. We've tried to get round that by using invented examples, which are impartial by design."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Would you like to see this as a national programme?"
+        },
+        {
+          "speaker": "Anita",
+          "text": "Honestly, I'd like to see it tested first. The jury's still out on how long the effect lasts. If it works, then yes. If not, we should find out why before we spread it any further."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Anita Kapoor, thank you very much."
+        },
+        {
+          "speaker": "Anita",
+          "text": "Thanks for having me."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is Fake News Week mainly about?",
+          "options": [
+            "Teachers write false stories for the local newspaper",
+            "Students learn to design posters for companies",
+            "Students invent hoaxes so that they can learn to recognise real ones",
+            "Parents compete to find mistakes in the news"
+          ],
+          "answer": 2,
+          "explanation": "Each class creates a hoax and the other classes try to debunk it."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "prompt": "What is Anita's attitude to the early results of the project?",
+          "options": [
+            "Completely convinced",
+            "Hopeful, but careful",
+            "Totally negative",
+            "Uninterested"
+          ],
+          "answer": 1,
+          "explanation": "She says early signs are positive but takes the evidence with a pinch of salt and wants more testing."
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why does Anita compare the project to a vaccine?",
+          "options": [
+            "It protects students from illness at school",
+            "It is paid for by the health service",
+            "It has to be repeated every year",
+            "Students meet a weakened version so that they can recognise the real thing"
+          ],
+          "answer": 3,
+          "explanation": "She says: \"You show people a weakened version, so that they recognise the real thing later.\""
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "The students' hoaxes were published on social media.",
+          "answer": "false",
+          "explanation": "Anita says that nothing goes online."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why did some students fail to spot the canteen hoax?",
+          "options": [
+            "They did not read English well",
+            "They trusted the poster because it looked professional",
+            "They were not given enough time",
+            "They believed everything the canteen manager said"
+          ],
+          "answer": 1,
+          "explanation": "Anita: \"It looked professional, so they assumed it was true.\""
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Some of the teachers who believed the canteen hoax were criticised by the headteacher.",
+          "answer": "not_given",
+          "explanation": "Anita says that a couple of teachers believed it, but nothing is said about criticism."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "inference",
+          "prompt": "Why does Anita say that she takes the students' answers \"with a pinch of salt\"?",
+          "options": [
+            "The students were not honest with the teachers",
+            "The questionnaires were lost",
+            "The results were different in every class",
+            "They show what the students say they would do, not what has been measured"
+          ],
+          "answer": 3,
+          "explanation": "She says: \"It's what they say, not what we've measured them doing.\""
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "a weakened version",
+          "meaning": "a harmless, smaller form of something dangerous",
+          "mn": "сулруулсан хувилбар"
+        },
+        {
+          "phrase": "went by the look of",
+          "meaning": "judged only from appearance",
+          "mn": "гадаад төрхөөр нь дүгнэсэн"
+        },
+        {
+          "phrase": "get round (a problem)",
+          "meaning": "find a way to avoid a difficulty",
+          "mn": "асуудлыг тойрч гарах"
+        },
+        {
+          "phrase": "the jury's still out",
+          "meaning": "a decision has not yet been reached",
+          "mn": "дүгнэлт хараахан гараагүй"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-student-news-report",
+      "type": "report",
+      "prompt": "You have carried out a small survey in your school about how students check the news. Write a short report for the headteacher. Use the results below. Survey of 60 students: 45 get most of their news from social media; 10 usually look for a second source; 8 have used a fact-checking website; 38 admit that they have shared a post without checking it.",
+      "promptMn": "Та сургуулийнхаа сурагчид мэдээг хэрхэн шалгадаг талаар жижиг судалгаа хийсэн. Захирал руу товч тайлан бичнэ үү. 60 сурагчийн судалгаа: 45 нь мэдээгээ голдуу нийгмийн сүлжээнээс авдаг; 10 нь ихэвчлэн хоёр дахь эх сурвалж хайдаг; 8 нь баримт шалгах сайт ашиглаж үзсэн; 38 нь шалгалгүйгээр пост хуваалцаж байсан гэж хүлээн зөвшөөрсөн.",
+      "register": "formal",
+      "minWords": 200,
+      "maxWords": 280,
+      "points": [
+        "Say briefly what the survey was and why you did it",
+        "Describe the main results with figures, and comment on the most important one",
+        "Use at least two distancing expressions where you report what students say or claim",
+        "Make two clear recommendations to the school"
+      ],
+      "phrases": [
+        "The purpose of this report is to",
+        "The survey shows that",
+        "It appears that",
+        "Most of those surveyed",
+        "It is recommended that"
+      ],
+      "targetWords": [
+        "fact-check",
+        "media literacy",
+        "corroborate",
+        "reputable",
+        "vet"
+      ],
+      "sample": "Introduction\nThe purpose of this report is to describe how students at our school check the news and to suggest ways to improve their habits. I asked 60 students from different year groups to complete a short questionnaire.\n\nFindings\nThe survey shows that social media is the main source of news: 45 of the 60 students, or three quarters, get most of their information there. Only 10 usually look for a second source, and just 8 have ever used a fact-checking website. Most worrying of all, 38 students admit that they have shared a post without checking it. Several students claim to be confident about spotting false stories, but this confidence appears to be unrelated to what they actually do.\n\nConclusion and recommendations\nIt seems that students rely on the appearance of a post, and on their friends, rather than on evidence. Two measures are recommended. First, the school should introduce short, regular lessons in media literacy, in which students practise tracing a story to a reputable source. Second, teachers should encourage students to corroborate any surprising claim before they share it, and to use fact-checking sites as a normal habit. These steps are simple, cheap and, in my view, likely to make a real difference."
+    },
+    "speaking": {
+      "id": "t-checking-a-viral-post",
+      "type": "presentation",
+      "prompt": "Give a short presentation to younger students: \"How to check whether a viral post is true\". Give three clear steps and one example of a post that turned out to be false. Speak for about two minutes.",
+      "promptMn": "Бага ангийн сурагчдад «Вирал постын үнэн эсэхийг хэрхэн шалгах вэ» сэдвээр богино илтгэл тавина уу. Гурван тодорхой алхам, үнэн биш болох нь тогтоогдсон нэг жишээ өгнө. Ойролцоогоор хоёр минут ярина.",
+      "points": [
+        "Introduce the topic and say why it matters",
+        "Give three steps in a clear order (First… Next… Finally…)",
+        "Include an example and use at least two distancing expressions (it is said to…, it appeared to…, so-called)",
+        "End with one piece of advice and one question for your audience"
+      ],
+      "phrases": [
+        "Today I want to talk about",
+        "The first thing to do is",
+        "For example,",
+        "What I would suggest is",
+        "Does anybody have any questions?"
+      ],
+      "targetWords": [
+        "provenance",
+        "corroborate",
+        "reputable",
+        "hoax",
+        "out of context"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "Good morning, everybody. Today I'd like to talk about how to check whether a viral post is true, because all of us meet stories like these every day. First, ask who is behind the post. Look at its provenance: who published it first, and is that account reputable? Next, look for a second source. If a claim is true, other reliable sources should be able to corroborate it. If only one account is saying it, be careful. Finally, ask whether anything has been taken out of context. Last year, for example, there was a post that claimed that a river in our region had turned red. It came with a dramatic photograph, and it was shared thousands of times. In fact the picture was from another country, and the so-called scientist in the post did not exist. So my advice is to pause for ten seconds before you share. Does anybody have a story that they were nearly fooled by?"
+    },
+    "questions": [
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The photograph ___ to have been taken in winter, but the trees are in full leaf.",
+        "answers": [
+          "appears",
+          "seems"
+        ],
+        "options": [
+          "appears",
+          "is appearing",
+          "appearing",
+          "appear"
+        ],
+        "explanation": "Appears / seems to have + past participle: a cautious impression about an earlier event. Appear and seem are not used in the continuous."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in the correct order to make a sentence that reports a claim.",
+        "answer": "The video is said to have been filmed in 2010.",
+        "distractors": [
+          "says",
+          "was"
+        ],
+        "explanation": "is said to have been + past participle."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence would a writer use to praise a scientist?",
+        "options": [
+          "Professor Okoye, a so-called scientist in her field, won the prize.",
+          "Professor Okoye, a supposed scientist in her field, won the prize.",
+          "Professor Okoye, a leading scientist in her field, won the prize.",
+          "Professor Okoye, who claims to be a scientist, won the prize."
+        ],
+        "answer": 2,
+        "explanation": "So-called, supposed and claims to all show doubt. Only the first sentence is neutral and respectful."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "People think that the island is haunted.",
+        "keyword": "thought",
+        "answers": [
+          "The island is thought to be haunted."
+        ],
+        "explanation": "Passive reporting: is thought to be."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "\"Do you think the clip was edited?\" — \"I think ___, but I can't be sure.\"",
+        "answers": [
+          "so"
+        ],
+        "options": [
+          "it",
+          "yes",
+          "so",
+          "so it"
+        ],
+        "explanation": "So replaces the whole that-clause after think."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the answer to the question \"Do you want to see the report?\"",
+        "sentence": "Yes, I want.",
+        "answers": [
+          "Yes, I do.",
+          "Yes, I would like to.",
+          "Yes, I'd like to.",
+          "Yes, I want to."
+        ],
+        "explanation": "English short answers need a subject and an auxiliary: Yes, I do. (Or: Yes, I want to.)"
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The first two sources were reliable, but the other ___ were not.",
+        "answers": [
+          "ones"
+        ],
+        "options": [
+          "ones",
+          "one",
+          "ones of",
+          "them"
+        ],
+        "explanation": "Ones replaces the plural countable noun sources."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The statement was based on pure ___, with no document to support it.",
+        "options": [
+          "provenance",
+          "satire",
+          "a disclaimer",
+          "hearsay"
+        ],
+        "answer": 3,
+        "explanation": "Hearsay = information heard from others and not proved."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The newspaper had to ___ its story after the main witness changed his account.",
+        "answers": [
+          "retract",
+          "withdraw"
+        ],
+        "explanation": "Retract (or withdraw) = publicly take back a published statement."
+      },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "prompt": "Match each word with its meaning.",
+        "pairs": [
+          [
+            "debunk",
+            "to show that a claim is false"
+          ],
+          [
+            "impartial",
+            "fair, not supporting any side"
+          ],
+          [
+            "gullible",
+            "too ready to believe what others say"
+          ],
+          [
+            "amplify",
+            "to make something spread or sound stronger"
+          ],
+          [
+            "propaganda",
+            "biased information that promotes a cause"
+          ]
+        ]
+      },
+      {
+        "type": "correct",
+        "skill": "vocabulary",
+        "prompt": "Correct the sentence.",
+        "sentence": "Teachers are inoculating students from fake news.",
+        "answers": [
+          "Teachers are inoculating students against fake news."
+        ],
+        "explanation": "We inoculate people against something."
+      },
+      {
+        "type": "summary",
+        "skill": "vocabulary",
+        "prompt": "Complete the text with words from the bank.",
+        "text": "Before she published the story, the editor decided to {1} the main source carefully. She checked the {2} of the photograph and looked for a second source to {3} the claim.",
+        "bank": [
+          "vet",
+          "provenance",
+          "corroborate",
+          "polarise",
+          "fabricate",
+          "disseminate"
+        ],
+        "answers": [
+          "vet",
+          "provenance",
+          "corroborate"
+        ]
+      }
+    ]
+  }
+}

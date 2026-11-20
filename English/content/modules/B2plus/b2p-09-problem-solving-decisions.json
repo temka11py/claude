@@ -1,0 +1,3560 @@
+{
+  "id": "b2p-09",
+  "level": "B2+",
+  "order": 9,
+  "title": "Problem Solving & Decisions",
+  "topic": "Problem Solving",
+  "description": "Structure arguments and reach decisions: describe problems and solutions with precise vocabulary (troubleshoot, pinpoint, constraint, workable, trade-off, contingency), talk about choices with decision idioms (bite the bullet, back to the drawing board, sit on the fence), express concession and contrast at an advanced level (although, even though, whereas, despite, nevertheless, nonetheless, much as, albeit), and organise an argument with discourse markers (firstly, moreover, on the other hand, that said, to put it differently, in conclusion).",
+  "descriptionMn": "Аргументаа бүтэцлэж, шийдвэрт хүрэх: асуудал ба шийдлийг нарийвчлан тайлбарлах (troubleshoot, pinpoint, constraint, workable, trade-off, contingency), шийдвэрийн идиомоор ярих (bite the bullet, back to the drawing board, sit on the fence), concession болон contrast-ыг ахисан түвшинд илэрхийлэх (although, even though, whereas, despite, nevertheless, nonetheless, much as, albeit), мөн discourse marker-ээр (firstly, moreover, on the other hand, that said, to put it differently, in conclusion) аргументаа зохион байгуулах.",
+  "objectives": [
+    {
+      "text": "Analyse a problem and its solutions with precise vocabulary (troubleshoot, pinpoint, workaround, constraint, workable, trade-off, contingency, pragmatic, impasse, criteria)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Express concession and contrast at an advanced level: although / even though / while / whereas, despite / in spite of + noun or -ing, however / nevertheless / nonetheless, much as, albeit",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Compare options and explain a decision with B2+ vocabulary (deliberate, narrow down, settle on, clear-cut, preferable, justifiable, tentative, arguably)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Understand and use decision idioms in speech (bite the bullet, back to the drawing board, sit on the fence, cut your losses, call the shots, jump the gun, play it by ear)",
+      "skills": [
+        "listening",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Follow an interview about hard business decisions, and use a fall-rise tune and sentence stress to signal contrast and concession in speech",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a balanced argumentative essay, organised with discourse markers (firstly, moreover, on the other hand, that said, to put it differently, in conclusion) and argument vocabulary (contend, refute, premise, tenable, merit)",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Concession and contrast: although / even though / though (+ clause), while / whereas (contrast between two things), despite / in spite of (+ noun, -ing, the fact that), however / nevertheless / nonetheless / even so / that said (between sentences), much as, adjective + as / though (Strange as it may seem), albeit, admittedly, granted",
+      "Discourse markers for argument: adding (firstly, moreover, furthermore, what is more), contrasting (on the other hand, by contrast, that said, then again, be that as it may), rephrasing (to put it differently, in other words, that is to say), giving examples (a case in point), evaluating (arguably, on balance, all things considered) and concluding (in conclusion, to sum up, all in all)"
+    ],
+    "vocabulary": [
+      "analysing problems (troubleshoot, pinpoint, workaround, constraint, workable, trade-off, stumbling block, contingency, pragmatic, impasse, criteria, ramification)",
+      "weighing options (deliberate, narrow down, settle on, clear-cut, preferable, justifiable, tentative, dither, arguably)",
+      "decision idioms (bite the bullet, back to the drawing board, think outside the box, sit on the fence, cut your losses, call the shots, jump the gun, the ball is in your court, play it by ear)",
+      "building an argument (contend, advocate, refute, premise, tenable, merit, sweeping, legitimate, unfounded)"
+    ],
+    "reading": "A long article about solving the right problem: root causes, criteria, constraints and trade-offs, with an invented bus-company case study",
+    "listening": "An interview with a start-up founder about three hard decisions, full of decision idioms",
+    "speaking": "Comparing two ways of solving a problem with concession language, and a group-style discussion that ends in a decision",
+    "writing": "An argumentative essay organised with discourse markers, and a short proposal in the test",
+    "pronunciation": "Intonation for contrast and concession: the fall-rise tune before a main clause (Although it is expensive ↘↗ we will buy it ↘) and stress on contrasting words"
+  },
+  "grammar": [
+    {
+      "id": "concession-and-contrast",
+      "title": "Concession and contrast: although, whereas, despite, nevertheless and more",
+      "level": "B2+",
+      "summary": "Concession means accepting one fact and then saying that something else is still true (Although the plan is risky, we will go ahead). Contrast means showing how two things differ (Some staff prefer home, whereas others prefer the office). At B2+ you choose the right structure for each: although / even though / while + clause; despite / in spite of + noun or -ing; however / nevertheless / nonetheless between sentences; much as, adjective + as and albeit in more formal writing.",
+      "summaryMn": "Concession гэдэг нь нэг баримтыг хүлээн зөвшөөрч, гэхдээ өөр зүйл хэвээр үнэн гэж хэлэх (Although the plan is risky, we will go ahead). Contrast нь хоёр зүйлийн ялгааг харуулна (Some staff prefer home, whereas others prefer the office). B2+ түвшинд бүтцийг зөв сонгоно: although / even though / while + өгүүлбэр; despite / in spite of + нэр үг эсвэл -ing; өгүүлбэр хоорондын however / nevertheless / nonetheless; албан ёсны бичгэнд much as, adjective + as, albeit.",
+      "structure": [
+        "although / even though / though + subject + verb: Although the plan is risky, we will go ahead. Even though is stronger and is used for real facts: Even though he had never managed a team, he got the job. Though is more informal and can also come at the end: It is expensive. I like it, though.",
+        "Use only ONE linker per sentence: Although it was cheap, it broke (not Although it was cheap, but it broke). The clause with your real point is the main clause: Although the plan is cheap, it is risky (the risk is the point).",
+        "while / whereas + clause: contrasts two facts or two groups. Some people want a quick decision, whereas others want more time. While can also introduce a concession: While I see your point, I disagree. Whereas is more formal and more usual in the middle of a sentence.",
+        "despite / in spite of + noun, -ing form or the fact that: Despite the delay, … · In spite of being tired, … · Despite the fact that the plan was risky, … Never despite of, in spite the or a plain clause (Despite it was late).",
+        "however / nevertheless / nonetheless / even so / that said / yet link two sentences or main clauses. Use a full stop or semicolon before them and a comma after: The plan is risky. Nevertheless, we will go ahead. · The plan is risky; however, it is cheap. However can also sit in the middle: The plan, however, is cheap.",
+        "however + adjective / adverb + subject + verb means \"no matter how\": However hard we try, we cannot finish by Friday. Whatever and no matter what work in the same way.",
+        "much as and adjective + as / though (formal, a little literary): Much as I admire her, I cannot support the plan. · Strange as it may seem, the cheapest option failed. · Tired though he was, he finished the report.",
+        "albeit + adjective or short phrase (formal): a successful albeit expensive solution. Admittedly and granted introduce a point you accept before you argue against it: Admittedly, the plan has risks, but they are small."
+      ],
+      "usage": [
+        {
+          "use": "Giving a balanced view before your own opinion",
+          "example": "Although the idea is attractive, I do not think that it is workable.",
+          "useMn": "Өөрийн үзлээ хэлэхээсээ өмнө тэнцвэртэй дүгнэлт өгөх"
+        },
+        {
+          "use": "Comparing two groups, options or periods",
+          "example": "The first option is cheap, whereas the second is more reliable.",
+          "useMn": "Хоёр бүлэг, сонголт, үеийг харьцуулах"
+        },
+        {
+          "use": "Saying that a difficulty did not stop someone",
+          "example": "Despite working under great pressure, the team met the deadline.",
+          "useMn": "Бэрхшээл саад болоогүй гэж хэлэх"
+        },
+        {
+          "use": "Moving from a positive point to a negative one in writing",
+          "example": "The results were encouraging. Nevertheless, further tests are needed."
+        },
+        {
+          "use": "Refusing or disagreeing politely in a meeting",
+          "example": "Much as I would like to help, I cannot approve the extra cost."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Even though the solution was expensive, it solved the problem completely.",
+          "note": "Even though + real fact. The main clause gives the outcome."
+        },
+        {
+          "en": "The old system is slow, whereas the new one responds at once.",
+          "note": "Whereas contrasts two things; a comma comes before it."
+        },
+        {
+          "en": "In spite of having a small budget, the team produced an excellent prototype.",
+          "note": "In spite of + -ing; the subject is the same in both parts."
+        },
+        {
+          "en": "Despite the fact that the plan was risky, the board approved it.",
+          "note": "Despite the fact that + full clause."
+        },
+        {
+          "en": "The results were disappointing; nonetheless, the project will continue.",
+          "note": "Semicolon before the linker, comma after it."
+        },
+        {
+          "en": "Much as I respect his experience, I do not agree with his conclusion.",
+          "note": "Much as = although very much; formal, with an emotion or opinion verb."
+        }
+      ],
+      "contrast": {
+        "with": "but · although · however · despite",
+        "pairs": [
+          {
+            "a": "Although the plan is cheap, it is risky.",
+            "b": "Although the plan is risky, it is cheap.",
+            "why": "The two sentences contain the same facts, but the main clause carries the writer's point. The first sentence warns against the plan; the second recommends it. Put the idea you want the reader to remember in the main clause.",
+            "whyMn": "Хоёр өгүүлбэр ижил баримттай боловч гол санаа нь main clause-д байна. Эхнийх нь төлөвлөгөөг анхааруулж, хоёр дахь нь санал болгож байна. Уншигчийн санаж үлдэх ёстой зүйлийг main clause-д тавь."
+          },
+          {
+            "a": "Despite being very tired, she finished the report.",
+            "b": "Although she was very tired, she finished the report.",
+            "why": "Both are correct. Despite + -ing needs the same subject in both parts; although + clause allows two different subjects (Although the weather was bad, we enjoyed the trip)."
+          },
+          {
+            "a": "Some staff want a four-day week, whereas others prefer a shorter day.",
+            "b": "Although some staff want a four-day week, others prefer a shorter day.",
+            "why": "Whereas simply sets two groups side by side. Although also makes the second part feel like the main point. Choose whereas for neutral comparison and although to argue."
+          },
+          {
+            "a": "It was cheap, but it broke after a week.",
+            "b": "It was cheap; however, it broke after a week.",
+            "why": "But is the neutral, everyday word; however is more formal and needs a semicolon or full stop before it. A comma alone before however is a mistake (a comma splice).",
+            "whyMn": "But нь энгийн, өдөр тутмын үг; however нь илүү албан ёсны бөгөөд өмнө нь цэгтэй таслал эсвэл цэг хэрэгтэй. Зөвхөн таслал тавивал алдаа (comma splice)."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Although it was expensive, but we bought it.",
+          "right": "Although it was expensive, we bought it.",
+          "why": "Use one linker per sentence: although OR but. Mongolian \"хэдий … боловч\" has two parts, so learners translate both.",
+          "whyMn": "Нэг өгүүлбэрт нэг л холбоос хэрэглэнэ: although эсвэл but. Монгол «хэдий … боловч» хоёр хэсэгтэй тул хоёуланг нь орчуулдаг."
+        },
+        {
+          "wrong": "Despite of the rain, we went out.",
+          "right": "Despite the rain, we went out. / In spite of the rain, we went out.",
+          "why": "There is no of after despite. In spite of always has of."
+        },
+        {
+          "wrong": "Despite he was tired, he finished the work.",
+          "right": "Despite being tired, he finished the work. / Although he was tired, he finished the work.",
+          "why": "Despite is followed by a noun or an -ing form, not by a subject and verb. Use although for a clause, or despite the fact that he was tired.",
+          "whyMn": "Despite-ийн дараа нэр үг эсвэл -ing орно, подлежащее + үйл үг биш. Өгүүлбэр бол although эсвэл despite the fact that хэрэглэ."
+        },
+        {
+          "wrong": "The project was cheap, however it was very slow.",
+          "right": "The project was cheap; however, it was very slow.",
+          "why": "However is not a conjunction like but. Two main clauses joined by a comma alone make a comma splice. Use a semicolon or a full stop before however."
+        },
+        {
+          "wrong": "In spite the delay, the launch went well.",
+          "right": "In spite of the delay, the launch went well.",
+          "why": "The phrase is in spite of, with of."
+        },
+        {
+          "wrong": "Even if I was very tired, I stayed until midnight. (I was very tired.)",
+          "right": "Even though I was very tired, I stayed until midnight.",
+          "why": "Even though = a real fact. Even if = an imagined or uncertain situation (Even if I am tired tomorrow, I will go)."
+        },
+        {
+          "wrong": "I was late, whereas I took a taxi.",
+          "right": "I was late, although I took a taxi.",
+          "why": "Whereas contrasts two different things (Tom is tall, whereas his sister is short). It is not a general word for \"although\"."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "___ the heavy rain, the match went ahead.",
+          "options": [
+            "Although",
+            "Despite",
+            "Despite of",
+            "However"
+          ],
+          "answer": 1,
+          "explanation": "Despite + noun phrase."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ the plan was expensive, the board approved it.",
+          "options": [
+            "Despite",
+            "In spite",
+            "However",
+            "Although"
+          ],
+          "answer": 3,
+          "explanation": "Although + subject + verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "The first option is cheap; ___, it is rather slow.",
+          "answers": [
+            "however"
+          ],
+          "options": [
+            "however",
+            "although",
+            "despite",
+            "whereas"
+          ],
+          "explanation": "However joins two sentences: semicolon before, comma after."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Although being exhausted, she finished the report.",
+            "Despite of being exhausted, she finished the report.",
+            "Despite being exhausted, she finished the report.",
+            "In spite being exhausted, she finished the report."
+          ],
+          "answer": 2,
+          "explanation": "Despite + -ing."
+        },
+        {
+          "type": "gap",
+          "prompt": "Some managers favour quick decisions, ___ others prefer careful analysis.",
+          "answers": [
+            "whereas"
+          ],
+          "options": [
+            "despite",
+            "nevertheless",
+            "whereas",
+            "unless"
+          ],
+          "explanation": "Whereas contrasts two groups."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence has the same meaning as \"Although the solution was expensive, it worked\"?",
+          "options": [
+            "The solution was expensive; nevertheless, it worked.",
+            "The solution was expensive; therefore, it worked.",
+            "The solution was expensive; for example, it worked.",
+            "The solution was expensive; otherwise, it worked."
+          ],
+          "answer": 0,
+          "explanation": "Nevertheless = in spite of that."
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "prompt": "Combine the sentences. Begin with Although.",
+          "sentence": "The proposal was cheap. It was rejected.",
+          "answers": [
+            "Although the proposal was cheap, it was rejected",
+            "Although it was cheap, the proposal was rejected"
+          ],
+          "explanation": "Although + clause, main clause."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence, beginning with Despite.",
+          "sentence": "She was very tired, but she finished the report.",
+          "answers": [
+            "Despite being very tired, she finished the report",
+            "Despite feeling very tired, she finished the report",
+            "Despite her tiredness, she finished the report",
+            "Despite her being very tired, she finished the report"
+          ],
+          "explanation": "Despite + -ing or noun."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence, beginning with Much as.",
+          "sentence": "I admire her work, but I cannot support the plan.",
+          "answers": [
+            "Much as I admire her work, I cannot support the plan"
+          ],
+          "explanation": "Much as + clause, main clause (no but)."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "Although the plan was risky, but we approved it.",
+          "answers": [
+            "Although the plan was risky, we approved it",
+            "The plan was risky, but we approved it"
+          ],
+          "explanation": "One linker only."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "In spite the heavy traffic, we arrived on time.",
+          "answers": [
+            "In spite of the heavy traffic, we arrived on time",
+            "Despite the heavy traffic, we arrived on time"
+          ],
+          "explanation": "In spite of; or despite without of."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "discourse-markers-argument",
+      "title": "Discourse markers for argument: firstly, moreover, that said, in conclusion",
+      "level": "B2+",
+      "summary": "Discourse markers are words and phrases that show the reader how your ideas are connected: adding a point (moreover), contrasting (on the other hand), conceding (that said), rephrasing (to put it differently), giving your view (arguably) and concluding (in conclusion). In an argument they act like road signs. Each one has its own meaning, position, punctuation and level of formality, and each must match the logic of your ideas.",
+      "summaryMn": "Discourse marker нь санаануудын холбоог уншигчид харуулдаг үг, хэллэг: нэмэх (moreover), эсэргүүцэх (on the other hand), хүлээн зөвшөөрч дараа нь эсэргүүцэх (that said), өөрөөр хэлэх (to put it differently), өөрийн үзлийг хэлэх (arguably), дүгнэх (in conclusion). Аргументад замын тэмдэг шиг үүрэгтэй. Тус бүр өөрийн утга, байрлал, цэг таслал, албан ёсны түвшинтэй бөгөөд логикт тань таарах ёстой.",
+      "structure": [
+        "Adding and sequencing: firstly, secondly, finally (or first of all, to begin with, lastly) · moreover, furthermore, in addition, what is more (a stronger extra point), not to mention. Keep the pattern consistent: firstly… secondly… finally (not firstly… second…).",
+        "Contrasting and conceding: on the other hand (the second side, often after on the one hand) · by contrast / in contrast (two different things) · that said, having said that, then again (adds a qualification to what you have just said) · admittedly, granted (you accept a point before arguing against it) · be that as it may (formal).",
+        "Result: therefore, consequently, as a result, hence (very formal), for this reason.",
+        "Examples and evidence: for instance, for example, a case in point (an example that proves the general statement), to illustrate, according to…",
+        "Rephrasing: in other words, to put it differently, that is to say, namely (introduces the exact item or items), more precisely.",
+        "Your view and evaluation: arguably (a view that can be defended, but not everyone agrees), it could be argued that, to my mind, to be fair, on balance, all things considered, on the whole.",
+        "Concluding: in conclusion, to conclude, to sum up, all in all, overall. Do not write at the end or as a conclusion.",
+        "Punctuation: a marker at the beginning of a sentence is followed by a comma; a marker in the middle sits between commas (The plan, however, is cheap); before a marker that links two main clauses use a semicolon or a full stop (…; moreover, …).",
+        "Do not overuse them. A marker shows the logic, but it cannot replace logic, and one in every sentence sounds mechanical."
+      ],
+      "usage": [
+        {
+          "use": "Organising an essay or a report into clear steps",
+          "example": "Firstly, the cost is too high. Moreover, the plan is not workable. In conclusion, the proposal should be rejected.",
+          "useMn": "Эссэ, тайланг тодорхой алхмуудад хуваах"
+        },
+        {
+          "use": "Showing the other side of an argument fairly",
+          "example": "The scheme is popular. That said, it has not been tested in a town of this size.",
+          "useMn": "Аргументын нөгөө талыг шударгаар харуулах"
+        },
+        {
+          "use": "Clarifying a difficult idea",
+          "example": "The company has no contingency plan. To put it differently, it has no idea what to do if the supplier fails.",
+          "useMn": "Төвөгтэй санааг тодруулах"
+        },
+        {
+          "use": "Giving a careful opinion",
+          "example": "Arguably, the second option is the better one, although it costs more."
+        },
+        {
+          "use": "Closing an argument",
+          "example": "All things considered, the pilot scheme should go ahead."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The first reason is cost. Moreover, the plan would take two years to complete.",
+          "note": "Moreover adds a stronger or further point; comma after it."
+        },
+        {
+          "en": "Remote work saves commuting time. On the other hand, it can make teamwork harder.",
+          "note": "On the other hand introduces the contrasting side."
+        },
+        {
+          "en": "The results look impressive. That said, the sample was very small.",
+          "note": "That said = however, as a qualification of what you have just said; informal-neutral."
+        },
+        {
+          "en": "Many firms ignore feedback. A case in point is the company that lost half its customers in a year.",
+          "note": "A case in point introduces an example that proves your statement."
+        },
+        {
+          "en": "The company needs a leader, not a manager. To put it differently, it needs someone who inspires people.",
+          "note": "To put it differently = rephrase for clarity."
+        },
+        {
+          "en": "On balance, the benefits of the scheme outweigh the risks.",
+          "note": "On balance gives your overall judgement after weighing both sides."
+        }
+      ],
+      "contrast": {
+        "with": "markers that look similar",
+        "pairs": [
+          {
+            "a": "The first design is cheap. On the other hand, it is not very durable.",
+            "b": "The first design is not expensive. On the contrary, it is remarkably cheap.",
+            "why": "On the other hand adds a second, different point. On the contrary rejects the idea just mentioned and says the opposite is true. Learners often use on the contrary for ordinary contrast.",
+            "whyMn": "On the other hand нь хоёр дахь, өөр талыг нэмнэ. On the contrary нь өмнөх санааг үгүйсгэж эсрэгийг нь хэлнэ. Энгийн contrast-д on the contrary-г буруу хэрэглэдэг."
+          },
+          {
+            "a": "In the end, we chose the cheaper supplier.",
+            "b": "In conclusion, we should choose the cheaper supplier.",
+            "why": "In the end means finally, after a process (it tells a story). In conclusion closes an argument or a text. At the end needs of something: at the end of the meeting."
+          },
+          {
+            "a": "The plan is expensive. Moreover, it is risky.",
+            "b": "The plan is expensive. However, it is not risky.",
+            "why": "Moreover adds another negative point in the same direction; however changes direction. Check whether the next idea agrees or disagrees with the last one before you choose."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "In the other hand, the plan is cheap.",
+          "right": "On the other hand, the plan is cheap.",
+          "why": "The fixed phrase is on the other hand. Mongolian uses a different structure, so the preposition is often wrong.",
+          "whyMn": "Тогтсон хэллэг нь on the other hand. Монгол хэлний бүтэц өөр тул угтвар үгийг ихэвчлэн буруу хэрэглэдэг."
+        },
+        {
+          "wrong": "The new office is cheap. On the contrary, it is too far from the station.",
+          "right": "The new office is cheap. On the other hand, it is too far from the station.",
+          "why": "The second sentence adds a different aspect; it does not deny the first. Use on the other hand, however or that said."
+        },
+        {
+          "wrong": "As a conclusion, I believe the council should act.",
+          "right": "In conclusion, I believe the council should act.",
+          "why": "The marker is in conclusion (or to conclude, to sum up). As a conclusion is not used at the beginning of a sentence."
+        },
+        {
+          "wrong": "At the end, I think that the scheme is a mistake.",
+          "right": "In conclusion, I think that the scheme is a mistake.",
+          "why": "At the end means at the final point of something (at the end of the road). To close an essay use in conclusion."
+        },
+        {
+          "wrong": "Firstly, it is expensive. Second, it is slow.",
+          "right": "Firstly, it is expensive. Secondly, it is slow.",
+          "why": "Keep the same form throughout the series: firstly, secondly, finally."
+        },
+        {
+          "wrong": "The results are good. Moreover, the sample was very small.",
+          "right": "The results are good. That said, the sample was very small.",
+          "why": "The second idea weakens the first, so a contrast marker is needed. Moreover is for ideas that point in the same direction."
+        },
+        {
+          "wrong": "In my opinion, I think that the plan is workable.",
+          "right": "In my opinion, the plan is workable. / I think that the plan is workable.",
+          "why": "In my opinion and I think say the same thing; use only one."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Which marker introduces a contrasting point?",
+          "options": [
+            "Moreover",
+            "In addition",
+            "For this reason",
+            "On the other hand"
+          ],
+          "answer": 3,
+          "explanation": "On the other hand shows a different side."
+        },
+        {
+          "type": "gap",
+          "prompt": "The research is promising. ___, the sample was small, so we should be careful.",
+          "answers": [
+            "That said"
+          ],
+          "options": [
+            "In conclusion",
+            "That said",
+            "Moreover",
+            "For instance"
+          ],
+          "explanation": "That said = a qualification of the previous point."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which marker is the best way to close an essay?",
+          "options": [
+            "At the end",
+            "As a conclusion",
+            "In the end of it",
+            "In conclusion"
+          ],
+          "answer": 3,
+          "explanation": "In conclusion is the standard closing marker."
+        },
+        {
+          "type": "gap",
+          "prompt": "Remote work is cheaper for staff. ___, it can make teamwork harder.",
+          "answers": [
+            "On the other hand"
+          ],
+          "options": [
+            "In the other hand",
+            "On the other hand",
+            "On the contrary",
+            "As a result"
+          ],
+          "explanation": "On the other hand: the fixed phrase."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The company has no contingency plan. ___, it has no idea what to do if something goes wrong.",
+          "options": [
+            "Moreover",
+            "On the contrary",
+            "To put it differently",
+            "All in all"
+          ],
+          "answer": 2,
+          "explanation": "To put it differently = in other words."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is punctuated correctly?",
+          "options": [
+            "The plan is cheap; moreover, it is easy to start.",
+            "The plan is cheap, moreover it is easy to start.",
+            "The plan is cheap moreover, it is easy to start.",
+            "The plan is cheap; moreover it, is easy to start."
+          ],
+          "answer": 0,
+          "explanation": "Semicolon before, comma after."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The scheme is popular. ___, it has never been tested in a town of this size. (a marker meaning \"however\", two words, starts with t)",
+          "answers": [
+            "That said",
+            "Then again"
+          ],
+          "explanation": "That said / then again add a qualification."
+        },
+        {
+          "type": "gap",
+          "prompt": "Many firms ignore customer feedback. A ___ in point is the shop that lost half its customers in a year.",
+          "answers": [
+            "case"
+          ],
+          "explanation": "A case in point = an example that proves the statement."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the keyword. Keep the meaning.",
+          "sentence": "The council has no money; in other words, it cannot afford the project.",
+          "keyword": "differently",
+          "answers": [
+            "The council has no money; to put it differently, it cannot afford the project",
+            "The council has no money. To put it differently, it cannot afford the project",
+            "The council has no money, or to put it differently, it cannot afford the project"
+          ],
+          "explanation": "To put it differently = in other words."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "As a conclusion, the council should reject the plan.",
+          "answers": [
+            "In conclusion, the council should reject the plan"
+          ],
+          "explanation": "In conclusion."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the mistake.",
+          "sentence": "The flat is large. On the contrary, it is very expensive.",
+          "answers": [
+            "The flat is large. On the other hand, it is very expensive",
+            "The flat is large. However, it is very expensive",
+            "The flat is large. That said, it is very expensive"
+          ],
+          "explanation": "On the other hand adds a different aspect."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "concession-intonation",
+      "title": "Contrast in speech: the fall-rise tune and stressed contrasts",
+      "category": "intonation",
+      "explanation": "In speech, concession and contrast are signalled by the tune of your voice as much as by the linking words. A concession clause (Although it is expensive, …) usually ends with a fall-rise or a rising tone, which tells the listener that the main point is still to come; the main clause then ends with a falling tone: Although it's exPENsive ↘↗, we'll BUY it ↘. Discourse markers at the start of a sentence (However, That said, On the other hand) are said in their own tone group, with a small pause (the comma) after them. In contrasts, the two contrasting words receive the strongest stress: some want SPEED, whereas others want QUALity. Words like although, whereas and despite are unstressed and short; the stress falls on the content words around them.",
+      "explanationMn": "Ярианд concession ба contrast-ыг холбоос үгээс гадна аялгуугаар ялгадаг. Concession өгүүлбэр (Although it is expensive, …) ихэвчлэн fall-rise буюу дээш өргөгдөх аялгаар төгсч, гол санаа дараа нь ирэхийг мэдэгдэнэ; main clause нь унах аялгаар төгснө: Although it's exPENsive ↘↗, we'll BUY it ↘. Өгүүлбэр эхэлж байгаа marker-ууд (However, That said, On the other hand) нь тусдаа аялгын бүлэг бөгөөд таслалын дараа богино түр зогсолттой. Харьцуулалтад хоёр эсрэг үг хамгийн хүчтэй өргөлттэй: some want SPEED, whereas others want QUALity. Although, whereas, despite зэрэг үгс сул, богино дуудагддаг.",
+      "items": [
+        {
+          "display": "Although it's exPENsive ↘↗, we'll BUY it ↘ /ɔːlˈðəʊ ɪts ɪkˈspensɪv, wiːl ˈbaɪ ɪt/",
+          "say": "Although it's expensive, we'll buy it.",
+          "tip": "Fall-rise on expensive (more is coming), then a clear fall on buy."
+        },
+        {
+          "display": "HOWever ↘↗, the PLAN has a FLAW ↘ /haʊˈevə/",
+          "say": "However, the plan has a flaw.",
+          "tip": "However is stressed on the second syllable (howEVer) and has its own tune; pause briefly at the comma."
+        },
+        {
+          "display": "That SAID ↘↗, I'm still not conVINCED ↘ /ðət ˈsed/",
+          "say": "That said, I'm still not convinced.",
+          "tip": "That is weak (/ðət/) and said is stressed. Keep the fall-rise on said."
+        },
+        {
+          "display": "On the one HAND ↗ … on the OTHer HAND ↘",
+          "say": "On the one hand it is cheap, but on the other hand it is slow.",
+          "tip": "Rise on the first hand (the thought is unfinished), fall on the second."
+        },
+        {
+          "display": "some want SPEED, whereas others want QUALity /weərˈæz/",
+          "say": "Some want speed, whereas others want quality.",
+          "tip": "The two contrasting words, speed and quality, carry the strongest stress. Whereas is short and unstressed in the first syllable."
+        },
+        {
+          "display": "deSPITE the deLAY /dɪˈspaɪt ðə dɪˈleɪ/",
+          "say": "Despite the delay, the launch went well.",
+          "tip": "Despite is stressed on the second syllable: deSPITE, /dɪ/ is weak."
+        },
+        {
+          "display": "In conCLUsion ↘ /ɪn kənˈkluːʒn/",
+          "say": "In conclusion, the plan should go ahead.",
+          "tip": "A slow, low falling tune shows that you are closing your argument."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "Although the plan is risky, it is probably the only workable option.",
+          "stress": "Although the plan is RISky, it is PROBably the ONly WORKable OPtion.",
+          "tip": "Rise slightly on risky, then fall on option. Say although as /ɔːlˈðəʊ/ and keep the little words quick.",
+          "difficult": [
+            "although",
+            "probably",
+            "workable"
+          ]
+        },
+        {
+          "text": "Some managers want speed, whereas others would rather have certainty.",
+          "stress": "Some MANagers want SPEED, whereAS OTHers would RAther have CERtainty.",
+          "tip": "Contrast speed and certainty. A short pause after speed, then a new start.",
+          "difficult": [
+            "whereas",
+            "certainty",
+            "rather"
+          ]
+        },
+        {
+          "text": "The results are impressive. That said, the sample was very small.",
+          "stress": "The reSULTS are imPRESsive. That SAID, the SAMple was very SMALL.",
+          "tip": "Two tone groups: the full stop is a fall; That said gets a fall-rise, and the last sentence falls on small.",
+          "difficult": [
+            "impressive",
+            "sample"
+          ]
+        },
+        {
+          "text": "All things considered, the benefits arguably outweigh the costs.",
+          "stress": "All THINGS conSIDered, the BENefits ARguably outWEIGH the COSTS.",
+          "tip": "Arguably: stress the first syllable (ARguably). Fall on costs to sound confident.",
+          "difficult": [
+            "considered",
+            "arguably",
+            "outweigh"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "although",
+          "spoken": "/ɔːlˈðəʊ/",
+          "note": "The same sound ends the word though /ðəʊ/. Do not say /ɔːlˈθəʊ/ with a th as in think."
+        },
+        {
+          "written": "That said",
+          "spoken": "/ðət ˈsed/",
+          "note": "In speech That is weak and almost disappears; the strength is on said."
+        },
+        {
+          "written": "whereas",
+          "spoken": "/weərˈæz/",
+          "note": "Stress on the second syllable; written as one word but said in two parts."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-09-l1",
+      "title": "Solving the right problem",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 12 precise words to analyse problems and solutions (troubleshoot, pinpoint, constraint, workable, trade-off, contingency, criteria)",
+        "Follow a long article about structured problem solving and identify the writer's purpose",
+        "Explain a problem, its root cause and a workable solution in a short summary"
+      ],
+      "warmup": {
+        "intro": "Think of a problem that you solved recently, at work, at university or at home. Did you start with the solution, or with the cause? Try the questions before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called \"Solving the right problem\". What will it most probably argue?",
+            "options": [
+              "It is important to understand what the real problem is before choosing a solution",
+              "The fastest solution is always the best",
+              "Problems usually solve themselves if you wait",
+              "Only experts should solve problems"
+            ],
+            "answer": 0,
+            "explanation": "The title suggests that solving the wrong problem is a risk."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which word describes a plan that you prepare in case something goes wrong?",
+            "options": [
+              "a stumbling block",
+              "a criterion",
+              "a contingency plan",
+              "a ramification"
+            ],
+            "answer": 2,
+            "explanation": "A contingency plan = a backup plan."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "troubleshoot",
+          "pos": "verb",
+          "ipa": "/ˈtrʌblʃuːt/",
+          "definition": "to look for the cause of a problem in a system or a machine so that it can be fixed",
+          "mn": "асуудлын шалтгааныг эрж олж засах, согог илрүүлэх",
+          "examples": [
+            "The technician spent an hour troubleshooting the network.",
+            "Before you call the helpline, try to troubleshoot the problem yourself."
+          ],
+          "collocations": [
+            "troubleshoot a problem",
+            "troubleshoot the system",
+            "a troubleshooting guide",
+            "troubleshoot remotely"
+          ],
+          "synonyms": [
+            "diagnose",
+            "fix"
+          ],
+          "antonyms": [],
+          "mistake": "It is one word, not \"trouble shoot\". The noun is troubleshooting, and a person who does it is a troubleshooter.",
+          "note": "Technical and business English; originally from engineering. Neutral register.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "pinpoint",
+          "pos": "verb",
+          "ipa": "/ˈpɪnpɔɪnt/",
+          "definition": "to find or identify exactly what or where something is, especially a cause",
+          "mn": "яг тодорхойлох, юу эсвэл хаана гэдгийг нарийн олж тогтоох",
+          "examples": [
+            "Engineers have pinpointed the fault in the electrical system.",
+            "It is hard to pinpoint the moment when the project began to fail."
+          ],
+          "collocations": [
+            "pinpoint the cause",
+            "pinpoint the location",
+            "pinpoint the problem",
+            "difficult to pinpoint"
+          ],
+          "synonyms": [
+            "identify",
+            "locate"
+          ],
+          "antonyms": [],
+          "mistake": "Pinpoint takes a direct object and no preposition: \"pinpoint the cause\", not \"pinpoint on the cause\".",
+          "note": "Neutral. It is also used as an adjective or noun in pinpoint accuracy and at a pinpoint.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "workaround",
+          "pos": "noun",
+          "ipa": "/ˈwɜːkəraʊnd/",
+          "definition": "a temporary way of avoiding a problem when you cannot solve it properly",
+          "mn": "асуудлыг түр тойрч гарах арга, түр зуурын шийдэл",
+          "examples": [
+            "There is no permanent fix yet, but there is a simple workaround.",
+            "Staff used a workaround to book rooms while the system was down."
+          ],
+          "collocations": [
+            "a temporary workaround",
+            "find a workaround",
+            "a simple workaround",
+            "suggest a workaround"
+          ],
+          "synonyms": [
+            "temporary fix",
+            "stopgap"
+          ],
+          "antonyms": [
+            "permanent solution"
+          ],
+          "mistake": "The noun is one word (a workaround); the verb is two words (to work around a problem).",
+          "note": "Common in IT and business; informal-neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "constraint",
+          "pos": "noun",
+          "ipa": "/kənˈstreɪnt/",
+          "definition": "something that limits what you can do, such as a lack of money, time or space",
+          "mn": "хязгаарлалт, боломжийг хумьдаг нөхцөл (мөнгө, цаг, дүрэм)",
+          "examples": [
+            "The main constraint on the project is time: we have only six weeks.",
+            "Budget constraints forced the team to drop the second phase."
+          ],
+          "collocations": [
+            "budget constraints",
+            "time constraints",
+            "work within constraints",
+            "impose constraints"
+          ],
+          "synonyms": [
+            "limitation",
+            "restriction"
+          ],
+          "antonyms": [
+            "freedom"
+          ],
+          "mistake": "In general statements it is usually plural: \"time constraints\". The verb is constrain: \"be constrained by a small budget\".",
+          "note": "Common in business, engineering and project management.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "workable",
+          "pos": "adjective",
+          "ipa": "/ˈwɜːkəbl/",
+          "definition": "able to be done and to succeed in practice, in the real conditions",
+          "mn": "хэрэгжүүлж болох, практикт ажиллах боломжтой",
+          "examples": [
+            "The first plan looked impressive, but it was not workable with only two members of staff.",
+            "The consultants tested whether the idea was workable in a small office."
+          ],
+          "collocations": [
+            "a workable solution",
+            "a workable plan",
+            "a workable compromise",
+            "not workable"
+          ],
+          "synonyms": [
+            "practical",
+            "viable"
+          ],
+          "antonyms": [
+            "unworkable",
+            "impractical"
+          ],
+          "mistake": "Workable describes plans, systems and solutions, not people. Do not confuse it with working: a working system is one that works now, while a workable plan is one that could work. The opposite is unworkable.",
+          "note": "Neutral; a little more everyday than feasible or viable.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "trade-off",
+          "pos": "noun",
+          "ipa": "/ˈtreɪd ɒf/",
+          "definition": "a situation in which you accept less of one good thing in order to have more of another",
+          "mn": "нэгийг авахын тулд нөгөөгөөс татгалзах шаардлага, солилцоо",
+          "examples": [
+            "There is always a trade-off between speed and quality.",
+            "The trade-off for lower prices is a longer delivery time."
+          ],
+          "collocations": [
+            "a trade-off between",
+            "make a trade-off",
+            "accept a trade-off",
+            "an inevitable trade-off"
+          ],
+          "synonyms": [
+            "compromise",
+            "balance"
+          ],
+          "antonyms": [],
+          "mistake": "Say \"a trade-off between A and B\", not \"a trade-off of A and B\". As a verb it is two words, without a hyphen: \"trade off speed against cost\".",
+          "note": "Neutral; very common in business, economics and design.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "stumbling block",
+          "pos": "noun",
+          "ipa": "/ˈstʌmblɪŋ blɒk/",
+          "definition": "something that prevents progress or success",
+          "mn": "саад, бэрхшээл, урагшлахад тээг болох зүйл",
+          "examples": [
+            "The main stumbling block in the talks was the question of payment.",
+            "Lack of funding proved to be a stumbling block for the whole project."
+          ],
+          "collocations": [
+            "a major stumbling block",
+            "a stumbling block to",
+            "a stumbling block for",
+            "remove a stumbling block"
+          ],
+          "synonyms": [
+            "obstacle",
+            "barrier"
+          ],
+          "antonyms": [],
+          "mistake": "The idiom is \"a stumbling block\", not \"a stumble block\". Use to or for after it: \"a stumbling block to progress\".",
+          "note": "A fixed idiom; neutral and common in news and business.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "contingency",
+          "pos": "noun",
+          "ipa": "/kənˈtɪndʒənsi/",
+          "definition": "a plan or an arrangement for something that might happen, especially a problem",
+          "mn": "гэнэтийн нөхцөл байдалд зориулсан нөөц төлөвлөгөө, хүлээгдэж буй эрсдэл",
+          "examples": [
+            "The company keeps a cash reserve as a contingency.",
+            "We need a contingency plan in case the supplier fails to deliver."
+          ],
+          "collocations": [
+            "a contingency plan",
+            "a contingency fund",
+            "as a contingency",
+            "contingency planning"
+          ],
+          "synonyms": [
+            "backup plan",
+            "fallback"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse contingency with continuity (the state of continuing without a break). The adjective is contingent: \"contingent on the weather\".",
+          "note": "Business and project management; formal-neutral.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pragmatic",
+          "pos": "adjective",
+          "ipa": "/præɡˈmætɪk/",
+          "definition": "dealing with problems in a sensible, realistic way rather than following ideas or theories",
+          "mn": "бодит байдалд тулгуурласан, практик, хэрэгжүүлэхүйц",
+          "examples": [
+            "She took a pragmatic approach and chose the cheapest solution that worked.",
+            "Let us be pragmatic: we cannot do everything with this budget."
+          ],
+          "collocations": [
+            "a pragmatic approach",
+            "a pragmatic solution",
+            "a pragmatic decision",
+            "take a pragmatic view"
+          ],
+          "synonyms": [
+            "practical",
+            "realistic"
+          ],
+          "antonyms": [
+            "idealistic"
+          ],
+          "mistake": "Pragmatic describes people and approaches. For objects say \"practical\": a practical tool, not \"a pragmatic tool\".",
+          "note": "Positive or neutral. The noun is pragmatism.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "impasse",
+          "pos": "noun",
+          "ipa": "/ˈɪmpɑːs/",
+          "definition": "a situation in which no progress is possible because the people involved cannot agree",
+          "mn": "гацсан байдал, талууд санал нийлэхгүй тул урагшлах боломжгүй байдал",
+          "examples": [
+            "The talks reached an impasse over the price.",
+            "Only a new mediator could break the impasse."
+          ],
+          "collocations": [
+            "reach an impasse",
+            "break the impasse",
+            "an impasse in the negotiations",
+            "at an impasse"
+          ],
+          "synonyms": [
+            "stalemate",
+            "deadlock"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable and the final -e is silent. The usual verbs are reach and break: \"reach an impasse\", not \"make an impasse\".",
+          "note": "Formal-neutral; used about negotiations and disputes.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "criteria",
+          "pos": "noun",
+          "ipa": "/kraɪˈtɪəriə/",
+          "definition": "the standards or rules by which you judge or decide something",
+          "mn": "шалгуур, үнэлэх стандарт (олон тоо)",
+          "examples": [
+            "The candidates were judged on three criteria: experience, motivation and fluency.",
+            "Does the proposal meet the criteria for funding?"
+          ],
+          "collocations": [
+            "selection criteria",
+            "meet the criteria",
+            "set criteria",
+            "criteria for"
+          ],
+          "synonyms": [
+            "standards",
+            "benchmarks"
+          ],
+          "antonyms": [],
+          "mistake": "Criteria is plural; the singular is criterion. Say \"these criteria are\", not \"this criteria is\".",
+          "note": "Formal-neutral; common in education, business and research.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "ramification",
+          "pos": "noun",
+          "ipa": "/ˌræmɪfɪˈkeɪʃn/",
+          "definition": "a possible result of an action, especially one that is complicated or not expected",
+          "mn": "үр дагавар, дагалдах нөлөө (нарийн төвөгтэй, урьдчилан санаагүй)",
+          "examples": [
+            "The ramifications of the merger are still unclear.",
+            "Before you decide, think about the legal ramifications."
+          ],
+          "collocations": [
+            "far-reaching ramifications",
+            "legal ramifications",
+            "political ramifications",
+            "the ramifications of"
+          ],
+          "synonyms": [
+            "consequence",
+            "implication"
+          ],
+          "antonyms": [],
+          "mistake": "It is usually plural: \"the ramifications of the decision\". It suggests several complicated effects, not one simple result.",
+          "note": "Formal; common in news, law and business.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "reading": {
+        "id": "r-solving-the-right-problem",
+        "title": "Solving the right problem: why a slower start can mean a faster finish",
+        "genre": "article",
+        "text": [
+          "Faced with a problem, most of us act quickly. A late delivery, a fall in sales, a complaint from a client: the instinct is to find a fix at once and move on. Speed feels like competence. Yet experienced problem-solvers say that the most expensive mistake is not choosing a poor solution; it is solving the wrong problem. Consider the story of Calder Buses, an invented regional company whose morning services were leaving the depot late on most days.",
+          "The managers had an obvious explanation: the fleet was too small. They drew up a plan to buy twelve new buses, at a cost of several million pounds, and were ready to approve it. Then the operations director, Farah Nasser, asked for one week and a small team to troubleshoot the problem first. The team spent that week at the depot with stopwatches and a notebook, recording exactly when each bus left and what had happened before it did.",
+          "The result surprised everyone. The team was able to pinpoint the cause: there was only one fuelling bay, and between six and seven every morning around thirty buses queued for it. Nothing was wrong with the number of buses. The real stumbling block was the queue. Once the cause was clear, the solutions were cheap: fuel half of the fleet at night and open a second pump. Within a month the delays had almost disappeared.",
+          "Calder Buses had followed what many consultants call a structured approach, and its steps are worth remembering. First, define the problem precisely, in one sentence and with numbers if possible. Second, look for the root cause rather than the symptom: keep asking \"why?\" until you reach something you can actually change. Third, before you generate options, agree the criteria by which they will be judged, such as cost, speed, risk and effect on customers. Every option must then be tested against those criteria, not against anyone's preferences.",
+          "Real problems also come with constraints: a limited budget, a fixed deadline, rules, or other people's time. A workable option is one that can succeed within those limits, which is not always the option that looks best on paper. Most good solutions also involve a trade-off. A second pump costs money; fuelling at night changes the working hours of the night staff. Experienced managers do not pretend that such costs do not exist. They name them, and then decide whether they are acceptable.",
+          "Not every plan works at the first attempt, so a pragmatic team prepares for failure. A contingency plan says what will happen if a key step goes wrong: if the second pump breaks, which bays will be used, and who decides? Sometimes the permanent solution cannot be introduced at once, and the team needs a workaround, a temporary method that keeps the service running until the proper fix is ready. At Calder Buses, drivers used a paper rota for two weeks while the new fuelling system was being installed.",
+          "Finally, there is the problem of people. Even a sensible plan can reach an impasse if two departments blame each other, or if each has its own idea of what counts as success. In such cases the criteria agreed at the start become valuable, because they move the discussion away from \"my idea against yours\" towards the question \"which option meets our standards best?\" It is also wise to think about the ramifications of each choice: who will be affected in the short and the long term, and what else might change as a result.",
+          "Calder's story is not really about buses. It is a reminder that a slower start can mean a faster finish. The twelve buses were never bought, and the money that was saved paid for the new pump, and for the stopwatches, many times over."
+        ],
+        "source": "Fluent Path original article",
+        "glossary": [
+          {
+            "term": "depot",
+            "meaning": "a place where vehicles are kept and repaired",
+            "mn": "тээврийн хэрэгслийн парк, гараж"
+          },
+          {
+            "term": "fleet",
+            "meaning": "all the vehicles owned by one company",
+            "mn": "нэг компанийн бүх тээврийн хэрэгсэл"
+          },
+          {
+            "term": "symptom",
+            "meaning": "a sign that something is wrong, not the cause itself",
+            "mn": "шинж тэмдэг (шалтгаан биш)"
+          },
+          {
+            "term": "rota",
+            "meaning": "a list showing who must do a job and when",
+            "mn": "ээлжийн хуваарь"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main point of the article?",
+            "options": [
+              "Companies should always buy more equipment",
+              "Careful analysis of the real cause of a problem usually gives a better, cheaper solution than a quick fix",
+              "Problems cannot be solved without consultants",
+              "Teams should avoid making plans for failure"
+            ],
+            "answer": 1,
+            "explanation": "The Calder Buses story shows that finding the root cause saved millions."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "At first, the managers of Calder Buses believed that the company did not have enough buses.",
+            "answer": "true",
+            "explanation": "Paragraph 2: \"the fleet was too small\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The team's week at the depot showed that the company really needed twelve new buses.",
+            "answer": "false",
+            "explanation": "Paragraph 3: \"Nothing was wrong with the number of buses.\""
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Farah Nasser has worked for Calder Buses for more than ten years.",
+            "answer": "not_given",
+            "explanation": "The article never says how long she has worked there."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "According to the article, the criteria for judging options should be agreed after the options have been generated.",
+            "answer": "false",
+            "explanation": "Paragraph 4: \"before you generate options, agree the criteria\"."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "What temporary method did the drivers use for two weeks?",
+            "answers": [
+              "a paper rota",
+              "paper rota",
+              "a rota on paper",
+              "a paper timetable"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 6: \"drivers used a paper rota for two weeks\"."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Match each paragraph with its subject.",
+            "pairs": [
+              [
+                "Paragraph 2",
+                "the managers' first plan and the decision to investigate"
+              ],
+              [
+                "Paragraph 3",
+                "the discovery of the real cause"
+              ],
+              [
+                "Paragraph 4",
+                "the steps of a structured approach"
+              ],
+              [
+                "Paragraph 6",
+                "preparing for failure and temporary solutions"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Before choosing a solution, a team should find the {1} cause of the problem. It should agree the {2} for judging options, work within the {3} such as budget and time, and accept that most solutions involve a {4}.",
+            "bank": [
+              "root",
+              "criteria",
+              "constraints",
+              "trade-off",
+              "rumour",
+              "rota"
+            ],
+            "answers": [
+              "root",
+              "criteria",
+              "constraints",
+              "trade-off"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "purpose",
+            "prompt": "Why does the writer tell the story of Calder Buses?",
+            "options": [
+              "To advertise a bus company",
+              "To prove that fleets should be smaller",
+              "To explain how fuel is delivered",
+              "To show with an example that solving the right problem can save time and money"
+            ],
+            "answer": 3,
+            "explanation": "The final paragraph says: \"a slower start can mean a faster finish\"."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, \"the real stumbling block\" means",
+            "options": [
+              "the cheapest solution",
+              "the main thing that prevented progress",
+              "the newest bus",
+              "a reason for celebration"
+            ],
+            "answer": 1,
+            "explanation": "A stumbling block is an obstacle."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "prompt": "What does the writer suggest about experienced managers?",
+            "options": [
+              "They avoid every trade-off",
+              "They prefer solutions that look best on paper",
+              "They never need a contingency plan",
+              "They are honest about the costs of a solution and decide whether those costs are acceptable"
+            ],
+            "answer": 3,
+            "explanation": "Paragraph 5: \"They name them, and then decide whether they are acceptable.\""
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to speed in problem solving?",
+            "options": [
+              "Cautious: speed is attractive but can lead to solving the wrong problem",
+              "Enthusiastic: the faster, the better",
+              "Hostile: all quick decisions are wrong",
+              "Indifferent: speed is not mentioned"
+            ],
+            "answer": 0,
+            "explanation": "Paragraph 1: \"Speed feels like competence... the most expensive mistake is... solving the wrong problem.\""
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The engineers managed to ___ the exact cause of the fault.",
+          "answers": [
+            "pinpoint"
+          ],
+          "options": [
+            "workaround",
+            "constrain",
+            "pinpoint",
+            "deliberate"
+          ],
+          "explanation": "Pinpoint = identify exactly."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "constraint",
+              "something that limits what you can do"
+            ],
+            [
+              "workaround",
+              "a temporary way of avoiding a problem"
+            ],
+            [
+              "impasse",
+              "a situation in which no progress is possible"
+            ],
+            [
+              "criteria",
+              "standards used to judge something"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "There is always a ___ between speed and quality: you rarely get both.",
+          "answers": [
+            "trade-off"
+          ],
+          "options": [
+            "contingency",
+            "ramification",
+            "trade-off",
+            "impasse"
+          ],
+          "explanation": "A trade-off = giving up one thing to get another."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "These criteria are very clear.",
+            "This criteria is very clear.",
+            "These criterias are very clear.",
+            "This criterias is very clear."
+          ],
+          "answer": 0,
+          "explanation": "Criteria is plural; the singular is criterion."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A plan that works within the time and money available is",
+          "options": [
+            "verbose",
+            "ambiguous",
+            "colloquial",
+            "workable"
+          ],
+          "answer": 3,
+          "explanation": "Workable = able to succeed in practice."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which is the best description of a pragmatic manager?",
+          "options": [
+            "One who always follows a theory",
+            "One who chooses realistic solutions that work",
+            "One who never makes a decision",
+            "One who changes plans every day"
+          ],
+          "answer": 1,
+          "explanation": "Pragmatic = practical and realistic."
+        }
+      ]
+    },
+    {
+      "id": "b2p-09-l2",
+      "title": "Although it is risky, we will go ahead: concession and contrast",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Use although, even though, while, whereas, despite and in spite of correctly, and link sentences with however, nevertheless and nonetheless",
+        "Use much as, adjective + as and albeit for more formal concession",
+        "Compare two options and explain a choice using B2+ vocabulary (deliberate, narrow down, settle on, clear-cut, preferable)"
+      ],
+      "warmup": {
+        "intro": "When we make a decision, we usually accept some disadvantages. Think of a decision you made in spite of a risk or cost. How would you say it in English? Try the questions first.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence expresses concession (accepting a difficulty, but going ahead)?",
+            "options": [
+              "It was expensive, so we did not buy it.",
+              "We bought it because it was expensive.",
+              "It was expensive, and we bought it yesterday.",
+              "Although it was expensive, we bought it."
+            ],
+            "answer": 3,
+            "explanation": "Although introduces something that does not stop the main action."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which word means \"to reduce the number of possible choices\"?",
+            "options": [
+              "settle in",
+              "narrow down",
+              "dither",
+              "deliberate"
+            ],
+            "answer": 1,
+            "explanation": "Narrow down the options = reduce them."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "deliberate",
+          "pos": "verb",
+          "ipa": "/dɪˈlɪbəreɪt/",
+          "definition": "to think carefully and for a long time about a decision, often by discussing it",
+          "mn": "урт хугацаанд сайтар бодож хэлэлцэх, зөвлөлдөх",
+          "examples": [
+            "The jury deliberated for nine hours before reaching a verdict.",
+            "The committee is still deliberating whether to approve the plan."
+          ],
+          "collocations": [
+            "deliberate on",
+            "deliberate over",
+            "deliberate for hours",
+            "deliberate carefully"
+          ],
+          "synonyms": [
+            "consider",
+            "debate"
+          ],
+          "antonyms": [],
+          "mistake": "The verb ends /-eɪt/, but the adjective (a deliberate act = intentional) ends /-ət/. The noun is deliberation.",
+          "note": "Formal; typical for juries, committees and boards.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "narrow down",
+          "pos": "phrasal verb",
+          "ipa": "/ˌnærəʊ ˈdaʊn/",
+          "definition": "to reduce the number of possibilities or choices",
+          "mn": "сонголтыг цөөлөх, нарийсгаж багасгах",
+          "examples": [
+            "It took weeks to narrow down the options.",
+            "The committee narrowed down the field to two finalists."
+          ],
+          "collocations": [
+            "narrow down the options",
+            "narrow down the list",
+            "narrow down the search",
+            "narrow down to"
+          ],
+          "synonyms": [
+            "reduce",
+            "whittle down"
+          ],
+          "antonyms": [],
+          "mistake": "Say \"narrow down the list to three\", not \"narrow the list to down three\". Narrow down is about choices, not about making something thinner.",
+          "note": "Neutral; very common when choosing between candidates, options or suspects.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "settle on",
+          "pos": "phrasal verb",
+          "ipa": "/ˈsetl ɒn/",
+          "definition": "to choose something after thinking about several possibilities",
+          "mn": "(удаан бодсоны эцэст) сонгож шийдэх, тогтох",
+          "examples": [
+            "After weeks of debate, they settled on a red logo.",
+            "We could not settle on a date, so we postponed the party."
+          ],
+          "collocations": [
+            "settle on a name",
+            "settle on a plan",
+            "finally settle on",
+            "settle on a price"
+          ],
+          "synonyms": [
+            "decide on",
+            "choose"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse settle on (choose) with settle in (get used to a new place) or settle down (become calm or start a stable life).",
+          "note": "Neutral. It suggests a choice that follows some discussion or doubt.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "clear-cut",
+          "pos": "adjective",
+          "ipa": "/ˌklɪəˈkʌt/",
+          "definition": "definite and easy to see or understand, with no doubt",
+          "mn": "тодорхой, эргэлзээгүй, ойлгомжтой",
+          "examples": [
+            "The choice was not clear-cut: each option had real advantages.",
+            "In a clear-cut case, the decision takes five minutes."
+          ],
+          "collocations": [
+            "a clear-cut decision",
+            "a clear-cut answer",
+            "far from clear-cut",
+            "a clear-cut case"
+          ],
+          "synonyms": [
+            "obvious",
+            "straightforward"
+          ],
+          "antonyms": [
+            "debatable",
+            "ambiguous"
+          ],
+          "mistake": "Clear-cut has a hyphen and is mostly used in negative sentences: \"not clear-cut\", \"far from clear-cut\".",
+          "note": "Neutral; common in news, law and business.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "preferable",
+          "pos": "adjective",
+          "ipa": "/ˈprefrəbl/",
+          "definition": "better or more suitable than something else",
+          "mn": "илүү тохиромжтой, илүү дээр",
+          "examples": [
+            "Honesty is always preferable to a comfortable lie.",
+            "A short delay is preferable to a rushed launch."
+          ],
+          "collocations": [
+            "preferable to",
+            "far preferable",
+            "highly preferable",
+            "a preferable option"
+          ],
+          "synonyms": [
+            "better",
+            "more desirable"
+          ],
+          "antonyms": [],
+          "mistake": "Preferable is followed by to, not than: \"preferable to waiting\". Do not say \"more preferable\": the word already has a comparative meaning. Stress: PREFerable.",
+          "note": "Formal-neutral; used in comparisons and recommendations.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "justifiable",
+          "pos": "adjective",
+          "ipa": "/ˈdʒʌstɪfaɪəbl/",
+          "definition": "having a good reason; able to be defended as right",
+          "mn": "үндэслэлтэй, зөвтгөж болохуйц",
+          "examples": [
+            "The extra cost was justifiable because the new system saved so much time.",
+            "Is it justifiable to spend so much money on one project?"
+          ],
+          "collocations": [
+            "a justifiable cost",
+            "morally justifiable",
+            "hardly justifiable",
+            "a justifiable decision"
+          ],
+          "synonyms": [
+            "defensible",
+            "reasonable"
+          ],
+          "antonyms": [
+            "unjustifiable"
+          ],
+          "mistake": "The verb is justify (JUStify); learners often write \"justifyable\". The adjective is justifiable.",
+          "note": "Formal-neutral; the opposite is unjustifiable.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "tentative",
+          "pos": "adjective",
+          "ipa": "/ˈtentətɪv/",
+          "definition": "not final or certain; made without being sure",
+          "mn": "түр зуурын, эцэслээгүй, эргэлзсэн (санал, дүгнэлт)",
+          "examples": [
+            "We reached a tentative agreement, which the board must still approve.",
+            "She made a tentative suggestion and waited for a reaction."
+          ],
+          "collocations": [
+            "a tentative agreement",
+            "a tentative conclusion",
+            "a tentative plan",
+            "tentative steps"
+          ],
+          "synonyms": [
+            "provisional",
+            "uncertain"
+          ],
+          "antonyms": [
+            "definite",
+            "final"
+          ],
+          "mistake": "Spelling: tentative has no double letters. The adverb is tentatively. Do not confuse it with intensive.",
+          "note": "Neutral; common in news, research and business.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "dither",
+          "pos": "verb",
+          "ipa": "/ˈdɪðə/",
+          "definition": "to hesitate and be unable to make a decision, especially about something small",
+          "mn": "шийдвэр гаргаж чадалгүй тээнэгэлзэх, эргэлзэх",
+          "examples": [
+            "Stop dithering and choose a dish: the waiter is waiting.",
+            "He dithered for weeks before accepting the offer."
+          ],
+          "collocations": [
+            "stop dithering",
+            "dither over",
+            "dither about",
+            "no time to dither"
+          ],
+          "synonyms": [
+            "hesitate",
+            "waver"
+          ],
+          "antonyms": [
+            "decide"
+          ],
+          "mistake": "Dither is informal and a little critical. It does not mean \"think carefully\": for that use deliberate.",
+          "note": "Informal, mostly British. It suggests that the person is wasting time.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "arguably",
+          "pos": "adverb",
+          "ipa": "/ˈɑːɡjuəbli/",
+          "definition": "used for an opinion that you believe can be supported by reasons, though other people may disagree",
+          "mn": "маргаан үүсгэж болох ч үндэслэлтэйгээр хэлбэл",
+          "examples": [
+            "Arguably, the second option is the safer one.",
+            "She is arguably the best negotiator in the company."
+          ],
+          "collocations": [
+            "arguably the best",
+            "arguably the most",
+            "arguably the biggest",
+            "is arguably"
+          ],
+          "synonyms": [
+            "possibly",
+            "it could be argued that"
+          ],
+          "antonyms": [],
+          "mistake": "Arguably does not mean \"in a quarrelsome way\". It is a hedge: it is usually placed before a superlative or an adjective, as in \"arguably the best\".",
+          "note": "Neutral to formal; useful for giving an opinion carefully in essays and speech.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "concession-and-contrast",
+      "speaking": {
+        "id": "s-support-queue-options",
+        "type": "compare",
+        "prompt": "A company (invented) has very long waiting times for customer support. There are two options. Option A: hire six more support staff (reliable and friendly, but it is expensive and training takes three months). Option B: introduce an automatic chat system for simple questions (cheaper and available at once, but some customers may find it frustrating). Compare the two options and say which one you prefer. Use at least four concession or contrast structures (although, even though, whereas, despite, however, nevertheless, much as) and at least four words from this lesson.",
+        "promptMn": "Нэг компани (зохиомол)-ийн хэрэглэгчийн дэмжлэгийн хүлээх хугацаа маш урт. Хоёр сонголттой. А: зургаан нэмэлт ажилтан авах (найдвартай, найрсаг боловч үнэтэй, сургалт гурван сар). Б: энгийн асуултад зориулсан автомат чат нэвтрүүлэх (хямд, шууд хариулдаг ч зарим хэрэглэгчийг бухимдуулж болно). Хоёр сонголтыг харьцуул, аль нь илүү вэ гэдгээ хэл. Concession/contrast бүтцээс дор хаяж дөрвийг (although, even though, whereas, despite, however, nevertheless, much as), энэ хичээлийн дор хаяж дөрвөн үг хэрэглэ.",
+        "points": [
+          "The advantages and disadvantages of Option A",
+          "The advantages and disadvantages of Option B",
+          "A contrast between the two (whereas, while)",
+          "A concession (although, much as, despite)",
+          "Your decision and the reasons for it"
+        ],
+        "phrases": [
+          "Although Option A is more expensive, …",
+          "Option A is …, whereas Option B is …",
+          "Despite being cheaper, …",
+          "Much as I like the idea of…, I think that…",
+          "Nevertheless, I would settle on…",
+          "Arguably, the better choice is…"
+        ],
+        "targetWords": [
+          "narrow down",
+          "settle on",
+          "preferable",
+          "justifiable",
+          "arguably",
+          "clear-cut"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "This is not a clear-cut choice, because both options have real merits. Option A is reliable and friendly, whereas Option B is cheaper and available at once. Although hiring six people would solve the problem permanently, it is expensive, and the training would take three months. Despite being cheaper, the automatic chat system has a clear weakness: some customers find it frustrating, and an angry customer is arguably worse than a slow answer. Much as I like the idea of a human touch, I think that the cost is hard to justify at the moment. If I had to narrow down the options, I would settle on a combination. Nevertheless, if I have to choose one, I think that Option B is preferable in the short term, provided that customers can always reach a real person when the system cannot help. In the long run, the company could hire two or three people instead of six."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"We could not settle on a date.\" What does settle on mean here?",
+          "options": [
+            "move to a new house",
+            "cancel",
+            "choose after thinking",
+            "ask permission"
+          ],
+          "answer": 2,
+          "explanation": "Settle on = decide on."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The committee has been ___ for three days, but it has not reached a decision yet.",
+          "answers": [
+            "deliberating"
+          ],
+          "options": [
+            "deliberating",
+            "clear-cut",
+            "tentative",
+            "preferable"
+          ],
+          "explanation": "Deliberate = think and discuss carefully before deciding."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "clear-cut",
+              "definite, with no doubt"
+            ],
+            [
+              "tentative",
+              "not final or certain"
+            ],
+            [
+              "dither",
+              "to hesitate and delay deciding"
+            ],
+            [
+              "preferable",
+              "better than something else"
+            ]
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "The cost is high, but the plan is justified.",
+          "keyword": "although",
+          "answers": [
+            "Although the cost is high, the plan is justified",
+            "Although the cost is high, the plan is justifiable"
+          ],
+          "explanation": "Although + clause, main clause."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A short delay is ___ to a rushed launch.",
+          "answers": [
+            "preferable"
+          ],
+          "options": [
+            "preferable",
+            "arguable",
+            "tentative",
+            "deliberate"
+          ],
+          "explanation": "Preferable to = better than."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Despite of working very hard, she did not finish on time.",
+            "Despite she worked very hard, she did not finish on time.",
+            "Despite working very hard, she did not finish on time.",
+            "Although working very hard, she did not finish on time."
+          ],
+          "answer": 2,
+          "explanation": "Despite + -ing."
+        }
+      ]
+    },
+    {
+      "id": "b2p-09-l3",
+      "title": "Making the call: decision idioms",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Understand and use 9 idioms for decisions and choices (bite the bullet, back to the drawing board, sit on the fence, cut your losses, call the shots)",
+        "Follow an interview about hard business decisions and identify details and attitude",
+        "Use a fall-rise tune for concession and contrast, and take part in a group-style decision discussion"
+      ],
+      "warmup": {
+        "intro": "Idioms are fixed expressions whose meaning is not clear from the separate words. Native speakers use them constantly when they talk about decisions. Think about a decision that went wrong for you. Then try the questions.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "In an interview called \"The Founder's Chair\", what will the guest most probably talk about?",
+            "options": [
+              "How to cook a three-course meal",
+              "Difficult decisions and mistakes she made when starting a business",
+              "Her holidays abroad",
+              "How to learn a language in a month"
+            ],
+            "answer": 1,
+            "explanation": "The title and the description suggest business decisions."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "\"We failed the test, so it is back to the drawing board.\" What does this mean?",
+            "options": [
+              "We will draw a picture",
+              "We have finished the project",
+              "We will ask for more money",
+              "We have to start planning again"
+            ],
+            "answer": 3,
+            "explanation": "Back to the drawing board = start again after failure."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "bite the bullet",
+          "pos": "idiom",
+          "ipa": "/baɪt ðə ˈbʊlɪt/",
+          "definition": "to force yourself to do something unpleasant or difficult that you have been avoiding",
+          "mn": "(зайлсхийж байсан хэцүү зүйлийг) зориг гарган хийх, чангаа барьж шийдэх",
+          "examples": [
+            "I hate going to the dentist, but I had to bite the bullet and book an appointment.",
+            "The company bit the bullet and reduced its staff by a hundred people."
+          ],
+          "collocations": [
+            "have to bite the bullet",
+            "decide to bite the bullet",
+            "time to bite the bullet",
+            "bite the bullet and"
+          ],
+          "synonyms": [
+            "face up to it"
+          ],
+          "antonyms": [
+            "avoid",
+            "put off"
+          ],
+          "mistake": "The idiom is fixed: \"bite the bullet\", not \"bite a bullet\" or \"bite the bullets\".",
+          "note": "Informal-neutral idiom; used in speech, journalism and business writing.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "back to the drawing board",
+          "pos": "idiom",
+          "ipa": "/ˌbæk tə ðə ˈdrɔːɪŋ bɔːd/",
+          "definition": "used when a plan has failed and you have to start again",
+          "mn": "төлөвлөгөө бүтэлгүйтсэн тул эхнээс нь дахин бодох",
+          "examples": [
+            "The prototype failed every test, so it was back to the drawing board.",
+            "If the council rejects our plan, we will be back to the drawing board."
+          ],
+          "collocations": [
+            "go back to the drawing board",
+            "send someone back to the drawing board",
+            "it's back to the drawing board",
+            "back to the drawing board again"
+          ],
+          "synonyms": [
+            "start again",
+            "start from scratch"
+          ],
+          "antonyms": [],
+          "mistake": "Keep the preposition to: \"back to the drawing board\", not \"back at the drawing board\". There is often no verb: \"It's back to the drawing board\".",
+          "note": "Informal idiom; it suggests that a plan has failed, not just that it needs a small change.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "think outside the box",
+          "pos": "idiom",
+          "ipa": "/ˌθɪŋk aʊtˈsaɪd ðə ˈbɒks/",
+          "definition": "to think in a new, creative way, not in the usual way",
+          "mn": "хэвшмэл бус, шинэ аргаар сэтгэх",
+          "examples": [
+            "To solve this, we will have to think outside the box.",
+            "She was hired because she knows how to think outside the box."
+          ],
+          "collocations": [
+            "think outside the box",
+            "encourage staff to think outside the box",
+            "outside-the-box thinking",
+            "an outside-the-box solution"
+          ],
+          "synonyms": [
+            "think creatively"
+          ],
+          "antonyms": [
+            "follow the rules"
+          ],
+          "mistake": "It is a fixed phrase with the article: \"outside the box\", not \"outside of box\". In a formal essay it is a cliché, so write \"think creatively\" instead.",
+          "note": "Informal; overused in business. Fine in speech and presentations.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "sit on the fence",
+          "pos": "idiom",
+          "ipa": "/sɪt ɒn ðə ˈfens/",
+          "definition": "to avoid choosing between two sides in a disagreement or a decision",
+          "mn": "аль ч талыг барьж шийдэхгүй байх, байр сууриа илэрхийлэхгүй байх",
+          "examples": [
+            "You cannot sit on the fence any longer: the vote is tomorrow.",
+            "Many voters are still sitting on the fence a week before the election."
+          ],
+          "collocations": [
+            "sit on the fence",
+            "be sitting on the fence",
+            "a fence-sitter",
+            "stop sitting on the fence"
+          ],
+          "synonyms": [
+            "stay neutral",
+            "avoid commitment"
+          ],
+          "antonyms": [
+            "take sides"
+          ],
+          "mistake": "The usual form is \"sit on the fence\", not \"stay on the fence\" or \"sit on a fence\".",
+          "note": "Informal; often slightly critical, as it suggests lack of courage to decide.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "cut your losses",
+          "pos": "idiom",
+          "ipa": "/ˌkʌt jə ˈlɒsɪz/",
+          "definition": "to stop doing something that is failing, before you lose more money or time",
+          "mn": "алдагдлаа багасгахын тулд бүтэлгүйтэж буй зүйлээ зогсоох",
+          "examples": [
+            "The investors decided to cut their losses and sell the shares.",
+            "It is hard to cut your losses when you have already spent so much."
+          ],
+          "collocations": [
+            "cut your losses",
+            "cut your losses and run",
+            "decide to cut your losses",
+            "time to cut your losses"
+          ],
+          "synonyms": [
+            "give up",
+            "pull out"
+          ],
+          "antonyms": [],
+          "mistake": "The possessive changes with the subject: cut their losses, cut our losses. It is not \"cut the loss\".",
+          "note": "Neutral-informal; business and everyday use.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "call the shots",
+          "pos": "idiom",
+          "ipa": "/ˌkɔːl ðə ˈʃɒts/",
+          "definition": "to be the person who makes the important decisions",
+          "mn": "гол шийдвэр гаргагч байх, захирах эрх мэдэлтэй байх",
+          "examples": [
+            "In this team, the manager calls the shots.",
+            "I do not mind compromising, but I would like to call the shots on the budget."
+          ],
+          "collocations": [
+            "call the shots",
+            "who calls the shots",
+            "the person calling the shots",
+            "call the shots on"
+          ],
+          "synonyms": [
+            "be in charge",
+            "make the decisions"
+          ],
+          "antonyms": [],
+          "mistake": "Use call, not make or say: \"call the shots\", not \"make the shots\".",
+          "note": "Informal; can sound slightly negative, as it focuses on power.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "jump the gun",
+          "pos": "idiom",
+          "ipa": "/ˌdʒʌmp ðə ˈɡʌn/",
+          "definition": "to do something too soon, before the right time or before you have all the facts",
+          "mn": "хэтэрхий эрт, бэлтгэлгүй хөдлөх, хэтэрхий түргэсэх",
+          "examples": [
+            "Let us wait for the test results; we do not want to jump the gun.",
+            "The newspaper jumped the gun and announced the winner before the official count."
+          ],
+          "collocations": [
+            "jump the gun",
+            "accused of jumping the gun",
+            "don't jump the gun",
+            "jump the gun on"
+          ],
+          "synonyms": [
+            "act too soon"
+          ],
+          "antonyms": [
+            "wait"
+          ],
+          "mistake": "Do not say \"jump over the gun\". The idiom comes from athletics: starting a race before the starting gun.",
+          "note": "Informal; fine in speech and journalism.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "the ball is in your court",
+          "pos": "idiom",
+          "ipa": "/ðə ˈbɔːl ɪz ɪn jə ˈkɔːt/",
+          "definition": "it is your turn to act or to make a decision",
+          "mn": "одоо шийдвэр гаргах, хариу өгөх ээлж таных",
+          "examples": [
+            "We have made our offer, so the ball is in your court now.",
+            "I have sent my proposal; the ball is in their court."
+          ],
+          "collocations": [
+            "the ball is in your court",
+            "the ball is in our court",
+            "put the ball in someone's court",
+            "the ball is now in his court"
+          ],
+          "synonyms": [
+            "it is your turn"
+          ],
+          "antonyms": [],
+          "mistake": "The possessive changes: the ball is in my / her / their court. Do not say \"on your court\".",
+          "note": "Informal-neutral; polite and common in emails and negotiations.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "play it by ear",
+          "pos": "idiom",
+          "ipa": "/ˌpleɪ ɪt baɪ ˈɪə/",
+          "definition": "to decide what to do as things happen, without a fixed plan",
+          "mn": "урьдчилан төлөвлөхгүй, нөхцөл байдлаас хамааран шийдэх",
+          "examples": [
+            "We have not booked anything; we will just play it by ear.",
+            "I do not know how the meeting will go, so I will play it by ear."
+          ],
+          "collocations": [
+            "play it by ear",
+            "let's play it by ear",
+            "decide to play it by ear",
+            "play it by ear and see"
+          ],
+          "synonyms": [
+            "improvise"
+          ],
+          "antonyms": [
+            "plan ahead"
+          ],
+          "mistake": "The phrase needs it: \"play it by ear\". Without it (\"play by ear\") it is about music: to play a piece without reading the notes.",
+          "note": "Informal; common in everyday speech.",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "pronunciation": "concession-intonation",
+      "listening": {
+        "id": "l-the-founders-chair",
+        "title": "The Founder's Chair: three decisions that nearly broke us",
+        "kind": "interview",
+        "context": "On a radio programme about business, the host Ravi interviews Lena Voss, who runs an invented meal-kit company called Fernleaf, about the hard decisions she made in the first years.",
+        "speakers": [
+          {
+            "name": "Ravi",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Lena",
+            "voice": "female",
+            "accent": "en-AU"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Ravi",
+            "text": "Welcome to The Founder's Chair, the show where business owners talk about the decisions that nearly broke them. I'm Ravi Kapoor, and today my guest is Lena Voss, who started the meal-kit company Fernleaf six years ago. Lena, welcome."
+          },
+          {
+            "speaker": "Lena",
+            "text": "Thanks, Ravi. Happy to be here, although I'll be honest, I'm still a bit nervous about talking about my mistakes."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "Well, let's start with the biggest one. I read that in your first year you hired ten people before you had a single customer."
+          },
+          {
+            "speaker": "Lena",
+            "text": "I did, yes. I jumped the gun, completely. I'd had one good meeting with a supermarket, and I was so sure it would turn into an order that I hired a whole team. The order never came. So that was an expensive lesson in not counting your customers before you have them."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "What did you do?"
+          },
+          {
+            "speaker": "Lena",
+            "text": "Well, I had to be honest with the team, and then I had to let six of them go. That was the worst week of my working life. But I bit the bullet, because the alternative was closing the company within three months."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "And after that, you had to rethink the whole business."
+          },
+          {
+            "speaker": "Lena",
+            "text": "Exactly. We'd designed everything for supermarkets, so it was back to the drawing board. My co-founder, Idris, said, \"Why don't we stop thinking about shops?\" And that made us think outside the box. We started selling the boxes directly to offices, for team lunches. Nobody in our market was doing that."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "And it worked?"
+          },
+          {
+            "speaker": "Lena",
+            "text": "It did, although it wasn't clear-cut at first. For the first six months we just played it by ear, to be honest. No big plan, just a spreadsheet and a lot of phone calls."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "Was there a point where you disagreed with your co-founder?"
+          },
+          {
+            "speaker": "Lena",
+            "text": "Oh, constantly. Idris was always sitting on the fence about big decisions. He'd say, \"I can see both sides,\" and I'd say, \"Idris, we need an answer by Friday!\" In the end I called the shots on most things, because somebody has to, but I always tried to listen to him first."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "That's honest. What about a decision where you had to cut your losses?"
+          },
+          {
+            "speaker": "Lena",
+            "text": "Yes, the dessert range. We'd spent a lot of money developing it, and it just didn't sell. I kept thinking, one more month, one more campaign. Eventually our adviser said, \"Lena, you have to cut your losses.\" It's hard when you've already invested so much, but she was right. We stopped it, and put the money into the office lunch boxes instead."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "And what would you say to someone facing a similar choice now?"
+          },
+          {
+            "speaker": "Lena",
+            "text": "Don't dither for too long, but don't decide in a panic either. Get the facts, ask people you trust, and be clear about who decides. And once you've sent your answer or made your offer, you can say to the other side, \"The ball is in your court,\" and move on to the next job."
+          },
+          {
+            "speaker": "Ravi",
+            "text": "That's a good place to stop. Lena Voss, thank you very much."
+          },
+          {
+            "speaker": "Lena",
+            "text": "Thank you, Ravi."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How to open a restaurant",
+              "The difficult decisions that a business owner made and what she learned",
+              "Why meal kits are better than shops",
+              "How to hire the best staff"
+            ],
+            "answer": 1,
+            "explanation": "Lena describes hiring too early, changing the business model, disagreements and stopping a failing product."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "prompt": "How does Lena feel about her mistakes?",
+            "options": [
+              "She refuses to discuss them",
+              "She blames her co-founder for all of them",
+              "She believes they were not important",
+              "She talks about them honestly and sees them as lessons"
+            ],
+            "answer": 3,
+            "explanation": "She says \"an expensive lesson\" and speaks frankly about each error."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Why did Lena hire a whole team before she had a customer?",
+            "options": [
+              "She was sure that one meeting with a supermarket would become an order",
+              "She had a large order already",
+              "An adviser told her to",
+              "Her co-founder insisted"
+            ],
+            "answer": 0,
+            "explanation": "\"I'd had one good meeting with a supermarket, and I was so sure it would turn into an order\"."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Lena had to let ___ of the team go.",
+            "answers": [
+              "six",
+              "6"
+            ],
+            "explanation": "\"I had to let six of them go.\""
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What new idea came from thinking outside the box?",
+            "options": [
+              "Opening a restaurant",
+              "Selling only desserts",
+              "Selling the meal boxes directly to offices",
+              "Moving the company abroad"
+            ],
+            "answer": 2,
+            "explanation": "\"We started selling the boxes directly to offices\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "For the first six months, the company followed a detailed business plan.",
+            "answer": "false",
+            "explanation": "\"we just played it by ear... No big plan, just a spreadsheet\"."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What does Lena say about her co-founder Idris?",
+            "options": [
+              "He wanted to make all the decisions himself",
+              "He left the company in the first year",
+              "He found it hard to commit to big decisions",
+              "He disagreed with the idea of office lunches"
+            ],
+            "answer": 2,
+            "explanation": "\"Idris was always sitting on the fence about big decisions.\""
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Why did Lena stop the dessert range?",
+            "options": [
+              "It did not sell, and an adviser told her to cut her losses",
+              "It was too cheap to make",
+              "The supermarkets refused it",
+              "Customers complained about the taste"
+            ],
+            "answer": 0,
+            "explanation": "\"it just didn't sell... our adviser said, 'you have to cut your losses'\"."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Lena's adviser had once worked for a supermarket.",
+            "answer": "not_given",
+            "explanation": "Nothing is said about the adviser's earlier career."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Lena advises people to ask people they ___ for advice.",
+            "answers": [
+              "trust"
+            ],
+            "explanation": "\"ask people you trust\"."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "let someone go",
+            "meaning": "to dismiss an employee, usually because the company cannot afford to keep them",
+            "mn": "ажилтныг халах, чөлөөлөх"
+          },
+          {
+            "phrase": "to be honest",
+            "meaning": "used when you say something frankly",
+            "mn": "үнэнийг хэлэхэд"
+          },
+          {
+            "phrase": "I can see both sides",
+            "meaning": "I understand the arguments of both people in a disagreement",
+            "mn": "Хоёр талын үндэслэлийг аль алиныг нь ойлгож байна"
+          },
+          {
+            "phrase": "somebody has to",
+            "meaning": "used to say that a job or decision is necessary and someone must do it",
+            "mn": "хэн нэгэн заавал хийх ёстой"
+          },
+          {
+            "phrase": "move on to",
+            "meaning": "to stop dealing with one subject and start the next",
+            "mn": "дараагийн ажил руу шилжих"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-youth-centre-decision",
+        "type": "discussion",
+        "prompt": "You are one of three members of a small committee in an invented town, Marlbury. The committee has £10,000 for the town youth centre and must choose one thing: (A) new sports equipment, (B) a part-time youth worker for one year, or (C) urgent repairs to the roof. Speak for about two minutes as if you were leading the discussion: present the three options, give the advantages and disadvantages, concede a point to one of the other options (although, much as, admittedly), use at least three idioms from this lesson and end with a clear decision.",
+        "promptMn": "Та зохиомол Marlbury хотын жижиг хорооны гурван гишүүний нэг. Хороо залуучуудын төвд 10,000 фунтыг зөвхөн нэг зүйлд зарцуулна: (А) спортын шинэ хэрэгсэл, (Б) нэг жилийн хагас цагийн залуучуудын ажилтан, (В) дээврийн яаралтай засвар. Хэлэлцүүлгийг удирдаж буй мэт хоёр минут орчим ярь: гурван сонголтыг танилцуул, давуу ба сул талыг хэл, нэг сонголтод concession (although, much as, admittedly) өг, энэ хичээлийн дор хаяж гурван идиом хэрэглэ, тодорхой шийдвэрээр төгсгө.",
+        "points": [
+          "The three options and the budget",
+          "Advantages and disadvantages of each",
+          "A concession to another option",
+          "An idiom for a risk or a decision (jump the gun, sit on the fence, bite the bullet)",
+          "Your recommendation and the next step (the ball is in your court)"
+        ],
+        "phrases": [
+          "Let us start by looking at the options.",
+          "Much as I would like to…, I think that…",
+          "I do not want to jump the gun, but…",
+          "We cannot sit on the fence any longer.",
+          "I think we should bite the bullet and…",
+          "The ball is in your court now."
+        ],
+        "targetWords": [
+          "bite the bullet",
+          "sit on the fence",
+          "jump the gun",
+          "play it by ear",
+          "cut your losses",
+          "call the shots"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Right, let us start by looking at the options. We have ten thousand pounds, and we can only choose one thing. Option A, the sports equipment, would be popular. Admittedly, the young people would love it, but it would not last more than two or three years. Option B, the youth worker, would help the most in the long run, although one year is not very long, and the money would run out. Option C, the roof, is not exciting, but the building is leaking. I do not want to jump the gun, so I will say that we need a surveyor's report. Still, we cannot sit on the fence any longer, because winter is coming. Much as I like the idea of a youth worker, I think we should bite the bullet and repair the roof first. If the roof fails, we will lose the whole centre. After that we can play it by ear: once the repair is finished, we can ask the council for help with a youth worker. So my recommendation is Option C. The ball is in your court now: do you agree?"
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"The newspaper announced the result before the official count.\" Which idiom describes this?",
+          "options": [
+            "sit on the fence",
+            "play it by ear",
+            "cut your losses",
+            "jump the gun"
+          ],
+          "answer": 3,
+          "explanation": "To act too soon."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "We have sent our offer, so the ball is in your ___ now.",
+          "answers": [
+            "court"
+          ],
+          "options": [
+            "hand",
+            "court",
+            "box",
+            "gun"
+          ],
+          "explanation": "The ball is in your court = it is your turn."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each idiom with its meaning.",
+          "pairs": [
+            [
+              "bite the bullet",
+              "do something difficult that you have been avoiding"
+            ],
+            [
+              "back to the drawing board",
+              "start planning again after a failure"
+            ],
+            [
+              "call the shots",
+              "make the important decisions"
+            ],
+            [
+              "cut your losses",
+              "stop something failing before you lose more"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "We have no timetable; we will just ___ it by ear.",
+          "answers": [
+            "play"
+          ],
+          "options": [
+            "take",
+            "make",
+            "sing",
+            "play"
+          ],
+          "explanation": "Play it by ear = improvise."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses the idiom correctly?",
+          "options": [
+            "Many voters are still sitting on a fence of the election.",
+            "Many voters are still sitting on the fence.",
+            "Many voters are still staying on the fences.",
+            "Many voters are still sit in the fence."
+          ],
+          "answer": 1,
+          "explanation": "Sit on the fence = not choose a side."
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which sentence has the right stress and tune pattern for concession?",
+          "options": [
+            "ALthough it's expensive ↗, we'll buy IT ↘",
+            "Although it's expensive ↘, we'll buy it ↗",
+            "Although it's exPENsive ↘↗, we'll BUY it ↘",
+            "Although IT'S expensive ↗, WE'LL buy it ↘"
+          ],
+          "answer": 2,
+          "explanation": "Fall-rise at the end of the concession clause; fall at the end of the main clause."
+        }
+      ]
+    },
+    {
+      "id": "b2p-09-l4",
+      "title": "Building an argument: essays and discourse markers",
+      "focus": "writing",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 9 words and 6 phrases for argument (contend, refute, premise, tenable, merit, sweeping, legitimate, unfounded)",
+        "Organise an argument with discourse markers for adding, contrasting, rephrasing, evaluating and concluding",
+        "Write a balanced argumentative essay of about 300 words"
+      ],
+      "warmup": {
+        "intro": "A good argumentative essay does not just give opinions: it shows how the ideas are connected. Think about how you would present both sides of a question in writing. Then try the questions.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "writing",
+            "prompt": "Which word group do you expect in the introduction of a balanced argumentative essay?",
+            "options": [
+              "Some people contend that…, whereas others argue that…",
+              "First, mix the flour and the sugar…",
+              "Dear Sir or Madam, I am writing to complain…",
+              "Once upon a time there was a king…"
+            ],
+            "answer": 0,
+            "explanation": "A balanced essay begins by presenting the different views."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which expression introduces an example that proves your point?",
+            "options": [
+              "a case in point",
+              "on balance",
+              "to put it differently",
+              "by contrast"
+            ],
+            "answer": 0,
+            "explanation": "A case in point is an example that illustrates the statement."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "contend",
+          "pos": "verb",
+          "ipa": "/kənˈtend/",
+          "definition": "to argue or claim that something is true",
+          "mn": "батлах, мэтгэх, үнэн гэж нотлон хэлэх",
+          "examples": [
+            "Critics contend that the new tax will hurt small businesses.",
+            "She contends that the decision was made too quickly."
+          ],
+          "collocations": [
+            "contend that",
+            "critics contend",
+            "strongly contend",
+            "contend with (a problem)"
+          ],
+          "synonyms": [
+            "argue",
+            "maintain",
+            "claim"
+          ],
+          "antonyms": [
+            "deny"
+          ],
+          "mistake": "Contend is followed by that, not by about: \"He contends that…\". It is stronger and more formal than say. Contend with means to deal with a difficulty.",
+          "note": "Formal; common in essays, reports and news analysis.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "advocate",
+          "pos": "verb",
+          "ipa": "/ˈædvəkeɪt/",
+          "definition": "to support a plan or an idea publicly",
+          "mn": "(санаа, төлөвлөгөөг) дэмжин сурталчлах, уриалах",
+          "examples": [
+            "The report advocates a much more flexible approach to working hours.",
+            "Several councillors advocate closing the road to cars."
+          ],
+          "collocations": [
+            "advocate a policy",
+            "strongly advocate",
+            "advocate doing something",
+            "advocate for"
+          ],
+          "synonyms": [
+            "support",
+            "champion"
+          ],
+          "antonyms": [
+            "oppose"
+          ],
+          "mistake": "After the verb use a noun or an -ing form: \"advocate using\", not \"advocate to use\". The verb ends /-eɪt/; the noun (an advocate of reform) ends /-ət/.",
+          "note": "Formal; the noun is also common: a strong advocate of free speech.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "refute",
+          "pos": "verb",
+          "ipa": "/rɪˈfjuːt/",
+          "definition": "to prove that a statement or an argument is wrong",
+          "mn": "няцаах, буруу гэдгийг нотлох",
+          "examples": [
+            "The study refutes the claim that shorter weeks reduce output.",
+            "He tried to refute every point in her argument."
+          ],
+          "collocations": [
+            "refute a claim",
+            "refute an argument",
+            "refute the allegation",
+            "hard to refute"
+          ],
+          "synonyms": [
+            "disprove",
+            "rebut"
+          ],
+          "antonyms": [
+            "confirm"
+          ],
+          "mistake": "Refute means to prove wrong with evidence, not just to say \"no\". For a simple denial use deny: \"He denied the claim\".",
+          "note": "Formal; academic and legal writing. The noun is refutation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "premise",
+          "pos": "noun",
+          "ipa": "/ˈpremɪs/",
+          "definition": "an idea or statement that an argument is based on",
+          "mn": "аргументын үндэс болсон санаа, урьдчилсан нөхцөл",
+          "examples": [
+            "The whole plan rests on the premise that demand will keep growing.",
+            "If the premise is false, the conclusion cannot be trusted."
+          ],
+          "collocations": [
+            "a false premise",
+            "the basic premise",
+            "on the premise that",
+            "challenge a premise"
+          ],
+          "synonyms": [
+            "assumption",
+            "starting point"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse premise with premises (plural): \"the company's premises\" means its building and land. They sound the same.",
+          "note": "Formal; used in logic, essays and business analysis.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "tenable",
+          "pos": "adjective",
+          "ipa": "/ˈtenəbl/",
+          "definition": "able to be defended against criticism; reasonable to believe",
+          "mn": "хамгаалж болохуйц, үндэслэлтэй (үзэл, байр суурь)",
+          "examples": [
+            "After the new figures were published, that position was no longer tenable.",
+            "Is it tenable to argue that technology creates no unemployment?"
+          ],
+          "collocations": [
+            "a tenable position",
+            "no longer tenable",
+            "a tenable argument",
+            "hardly tenable"
+          ],
+          "synonyms": [
+            "defensible",
+            "sustainable"
+          ],
+          "antonyms": [
+            "untenable"
+          ],
+          "mistake": "Tenable is used about arguments, positions and theories, not about people or objects. The opposite is untenable.",
+          "note": "Formal; common in essays, politics and law.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "merit",
+          "pos": "noun",
+          "ipa": "/ˈmerɪt/",
+          "definition": "a good quality or advantage that something has",
+          "mn": "давуу тал, сайн чанар, үнэ цэн",
+          "examples": [
+            "Each proposal has its merits, so the committee will weigh them carefully.",
+            "The merits of working from home are clear to most of us."
+          ],
+          "collocations": [
+            "the merits of",
+            "on its merits",
+            "judge on merit",
+            "have merit"
+          ],
+          "synonyms": [
+            "advantage",
+            "strength"
+          ],
+          "antonyms": [
+            "drawback",
+            "flaw"
+          ],
+          "mistake": "We usually say \"the merits and drawbacks of something\". Merit is also a verb (to deserve): \"The idea merits further study\".",
+          "note": "Formal-neutral. \"On merit\" means \"because of quality, not because of connections\".",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "sweeping",
+          "pos": "adjective",
+          "ipa": "/ˈswiːpɪŋ/",
+          "definition": "too general, applying to everything or everyone without exceptions; also very large in effect",
+          "mn": "хэт ерөнхий (дүгнэлт); мөн өргөн цар хүрээтэй (өөрчлөлт)",
+          "examples": [
+            "That is a sweeping statement: not every young person uses social media all day.",
+            "The government announced sweeping changes to the tax system."
+          ],
+          "collocations": [
+            "a sweeping statement",
+            "a sweeping generalisation",
+            "sweeping changes",
+            "sweeping reforms"
+          ],
+          "synonyms": [
+            "too general",
+            "far-reaching"
+          ],
+          "antonyms": [
+            "specific"
+          ],
+          "mistake": "In an essay avoid sweeping statements with all, never and everyone. Write many, often or most instead.",
+          "note": "Neutral; as a criticism of a statement it is negative, but sweeping changes can be neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "legitimate",
+          "pos": "adjective",
+          "ipa": "/lɪˈdʒɪtɪmət/",
+          "definition": "reasonable and acceptable; based on a fair reason",
+          "mn": "үндэслэлтэй, хууль ёсны, зөв (санаа, шалтгаан)",
+          "examples": [
+            "She raised a legitimate concern about the safety of the plan.",
+            "There is a legitimate reason for the delay."
+          ],
+          "collocations": [
+            "a legitimate concern",
+            "a legitimate reason",
+            "a legitimate question",
+            "a legitimate business"
+          ],
+          "synonyms": [
+            "reasonable",
+            "valid"
+          ],
+          "antonyms": [
+            "illegitimate",
+            "unjustified"
+          ],
+          "mistake": "Do not confuse legitimate with legal. Something can be legal but not legitimate (fair, acceptable). The verb legitimise ends /-aɪz/; the adjective ends /-ət/.",
+          "note": "Neutral to formal.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "unfounded",
+          "pos": "adjective",
+          "ipa": "/ʌnˈfaʊndɪd/",
+          "definition": "not based on facts or evidence",
+          "mn": "үндэслэлгүй, баримтгүй",
+          "examples": [
+            "The rumours about the closure proved to be completely unfounded.",
+            "Her fears were not unfounded: the same fault happened again."
+          ],
+          "collocations": [
+            "an unfounded claim",
+            "unfounded fears",
+            "entirely unfounded",
+            "an unfounded allegation"
+          ],
+          "synonyms": [
+            "groundless",
+            "baseless"
+          ],
+          "antonyms": [
+            "well-founded",
+            "justified"
+          ],
+          "mistake": "Unfounded comes from found (to base) in well-founded, not from find. Pronounce it /ʌnˈfaʊndɪd/.",
+          "note": "Neutral to formal; often used about rumours, fears and accusations.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "That said, …",
+          "meaning": "however; used to qualify or limit what you have just said",
+          "mn": "Гэсэн ч, … / Тийм боловч, …",
+          "register": "neutral",
+          "whenToUse": "After a point, to add the other side. Natural in both speech and writing and less formal than nevertheless. Do not use it at the very start of an essay: there is nothing yet to qualify.",
+          "example": "The plan is cheap. That said, it carries real risks."
+        },
+        {
+          "phrase": "To put it differently, …",
+          "meaning": "in other words; used to explain an idea again more clearly",
+          "mn": "Өөрөөр хэлбэл, …",
+          "register": "neutral",
+          "whenToUse": "When your last sentence may be hard to follow, and you can say it in simpler or sharper words. Do not use it to repeat the same words.",
+          "example": "The scheme has no contingency plan. To put it differently, nobody knows what to do if it fails."
+        },
+        {
+          "phrase": "It could be argued that…",
+          "meaning": "a careful way to introduce an opinion that can be supported with reasons",
+          "mn": "… гэж маргаж болно",
+          "register": "academic",
+          "whenToUse": "In essays, to present a view carefully, whether it is yours or an opponent's. Better than \"I think\" in formal writing. Do not use it for plain facts.",
+          "example": "It could be argued that quick action is more important than a perfect plan."
+        },
+        {
+          "phrase": "By the same token, …",
+          "meaning": "in the same way; for the same reason",
+          "mn": "Үүнтэй адил, …",
+          "register": "formal",
+          "whenToUse": "To apply the same reasoning to another case. It adds a parallel idea; it is not a contrast word.",
+          "example": "Quick decisions can save a company. By the same token, they can destroy it."
+        },
+        {
+          "phrase": "On balance, …",
+          "meaning": "after weighing everything; giving your overall judgement",
+          "mn": "Нийтэд нь авч үзвэл, …",
+          "register": "neutral",
+          "whenToUse": "Near the end of an essay or a discussion, after you have looked at both sides. It signals that you are about to give your overall decision.",
+          "example": "On balance, the benefits of the scheme outweigh the costs."
+        },
+        {
+          "phrase": "Be that as it may, …",
+          "meaning": "even if what you have just said is true, …",
+          "mn": "Ямар ч байсан, … (үүнийг хүлээн зөвшөөрсөн ч)",
+          "register": "formal",
+          "whenToUse": "In formal writing and speeches, to accept a point but move on to another. It sounds stiff in casual conversation, where you can say \"Even so\".",
+          "example": "Be that as it may, the board still has to make a decision by Friday."
+        }
+      ],
+      "grammar": "discourse-markers-argument",
+      "writing": {
+        "id": "w-act-fast-or-analyse",
+        "type": "essay_argument",
+        "prompt": "Some people say that when an organisation faces a serious problem, it is better to act quickly and decisively than to spend time analysing it. To what extent do you agree?\n\nWrite an argumentative essay (270–320 words). Give both sides of the argument, say clearly which side you support, and organise your ideas with discourse markers (use at least six different ones, for example firstly, moreover, on the other hand, that said, to put it differently, in conclusion). Use at least two concession structures (although, whereas, despite, nevertheless, much as…) and at least four words or phrases from this lesson.",
+        "promptMn": "Зарим хүн байгууллага ноцтой асуудалтай тулгарахад шинжлэхэд цаг зарцуулахаас түргэн шийдэмгий үйлдэл хийх нь дээр гэж үздэг. Та үүнтэй хэр зэрэг санал нийлэх вэ?\n\n270–320 үгтэй аргументатив эссэ бич. Хоёр талыг тайлбарла, аль талд байгаагаа тодорхой хэл, санаануудаа discourse marker-ээр зохион байгуул (дор хаяж зургаан өөр marker: firstly, moreover, on the other hand, that said, to put it differently, in conclusion гэх мэт). Дор хаяж хоёр concession бүтэц (although, whereas, despite, nevertheless, much as…), энэ хичээлийн дор хаяж дөрвөн үг, хэллэг хэрэглэ.",
+        "register": "academic",
+        "minWords": 270,
+        "maxWords": 320,
+        "points": [
+          "An introduction that states the question and your overall position",
+          "The case for acting quickly (with a concession)",
+          "The case for analysing first (with an example)",
+          "A paragraph that shows the weakness of one side (tenable, sweeping, unfounded)",
+          "A balanced judgement (on balance)",
+          "A conclusion that restates your position in different words"
+        ],
+        "phrases": [
+          "This essay will argue that…",
+          "Firstly, … Moreover, … Finally, …",
+          "Admittedly, … That said, …",
+          "It could be argued that…",
+          "To put it differently, …",
+          "A case in point is…",
+          "On balance, …",
+          "In conclusion, …"
+        ],
+        "targetWords": [
+          "contend",
+          "premise",
+          "tenable",
+          "sweeping",
+          "merit",
+          "refute",
+          "legitimate",
+          "unfounded"
+        ],
+        "sample": "Speed or Analysis? How Organisations Should Respond to Serious Problems\n\nWhen a serious problem appears, many leaders feel pressure to act at once. This essay will argue that, although quick action is sometimes necessary, careful analysis is usually the wiser choice.\n\nFirstly, supporters of fast action contend that delay makes problems worse. Admittedly, there are cases in which this premise is correct: a fire, a data leak or a failing supplier cannot wait for a long study. That said, such emergencies are rare, and most problems develop over months, so there is time to look for the cause.\n\nSecondly, quick decisions often solve the wrong problem. A company that sees falling sales may cut its prices immediately, whereas the real reason could be poor service. To put it differently, a fast answer to the wrong question is simply a faster mistake. A case in point is a firm that buys new equipment to cure delays which are actually caused by a badly planned schedule: the money is spent, but the delays remain.\n\nMoreover, the argument that analysis means paralysis is hardly tenable. A short, structured investigation, perhaps one week long, can pinpoint the cause without stopping the organisation. Despite the pressure to act, leaders who take that week are far less likely to repeat the same mistake.\n\nOn the other hand, it would be a sweeping claim to say that analysis is always better. Too much study can be a way of avoiding a hard decision, and a team that dithers for months may lose its customers. Nevertheless, this is a problem of discipline, not a weakness of analysis itself.\n\nIn conclusion, I largely agree that speed alone is dangerous. On balance, the best approach is to act immediately to limit the damage, and then to analyse the root cause before choosing a lasting solution."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "In an essay, which marker is the best way to add a stronger, further point?",
+          "options": [
+            "That said",
+            "On the other hand",
+            "Moreover",
+            "To put it differently"
+          ],
+          "answer": 2,
+          "explanation": "Moreover adds a further point in the same direction."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The claim that the plan will save money is ___: there is no evidence for it at all.",
+          "answers": [
+            "unfounded"
+          ],
+          "options": [
+            "legitimate",
+            "unfounded",
+            "tenable",
+            "sweeping"
+          ],
+          "explanation": "Unfounded = without evidence."
+        },
+        {
+          "type": "transform",
+          "skill": "vocabulary",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Some people say that quick decisions are better.",
+          "keyword": "contend",
+          "answers": [
+            "Some people contend that quick decisions are better",
+            "Some contend that quick decisions are better"
+          ],
+          "explanation": "Contend that + clause."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "refute",
+              "prove that a statement is wrong"
+            ],
+            [
+              "premise",
+              "an idea on which an argument is based"
+            ],
+            [
+              "merit",
+              "a good quality or advantage"
+            ],
+            [
+              "tenable",
+              "able to be defended against criticism"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the mistake.",
+          "sentence": "At the end, I think that the council should reject the plan.",
+          "answers": [
+            "In conclusion, I think that the council should reject the plan",
+            "To conclude, I think that the council should reject the plan"
+          ],
+          "explanation": "In conclusion for closing an argument."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which statement is a sweeping generalisation?",
+          "options": [
+            "Some politicians have been accused of dishonesty.",
+            "Many voters distrust politicians.",
+            "This politician has been accused of lying.",
+            "All politicians are dishonest."
+          ],
+          "answer": 3,
+          "explanation": "All… is too general: it allows no exceptions."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-tarnmouth-lido",
+      "title": "To close or not to close: the Tarnmouth Lido",
+      "genre": "editorial",
+      "text": [
+        "Few decisions divide a small town like the closure of a public swimming pool. This month the council of Tarnmouth, an invented seaside town of around forty thousand people, will vote on the future of the Lido, an open-air pool built ninety years ago. The facts are not in dispute. The Lido loses about £180,000 a year, and an engineer's report says that the pipes and the changing rooms need repairs costing almost £2 million. Even so, more than thirty thousand visits were recorded last summer, and a petition to save the pool has gathered several thousand names.",
+        "Supporters of closure contend that the numbers speak for themselves. A council with a shrinking budget, they argue, cannot defend spending so much on one facility, however much people love it. Admittedly, the pool is popular in July; however, for five months of the year it is almost empty. Furthermore, the repair bill would have to be paid at the expense of libraries, buses and care for the elderly, which affect many more residents. This is a legitimate point, and it should not be dismissed as cold-hearted.",
+        "Defenders of the Lido answer that a pool is more than a building. Children learn to swim there, retired residents use it for exercise, and the café employs eleven local people. Closing it, they say, would simply move the cost elsewhere: the health service would pay for the inactivity, and families would have to travel to the nearest pool, twenty-five miles away. These ramifications are hard to measure, and the council's own report did not try to measure them. That is a weakness, because the claim that closure will \"save\" £180,000 rests on a premise that nobody has tested.",
+        "Neither side is as strong as it believes. The pro-closure view overlooks the real value of the pool, whereas the campaigners rarely say where the £2 million will come from. Much as I admire their energy, a petition is not a funding plan. Between those two positions there are options that the council has hardly discussed: a smaller, cheaper pool with a modern heating system; a charity that runs the Lido with a small annual grant; or a partnership with the local school and a private gym.",
+        "My own view, on balance, is that the council should not decide this month. Voting now would mean choosing between two weak arguments. Instead, it should give itself six months to establish the exact costs, to ask residents which parts of the Lido matter most, and to test whether outside funding is possible. If, at the end of that period, the sums still do not work, closure may well be the only pragmatic choice, but at least it would be a decision based on evidence. A town can bite the bullet only once; it should make sure that it is biting the right one."
+      ],
+      "source": "Fluent Path original editorial",
+      "glossary": [
+        {
+          "term": "lido",
+          "meaning": "a public open-air swimming pool",
+          "mn": "задгай усан сан"
+        },
+        {
+          "term": "petition",
+          "meaning": "a document signed by many people asking for a change",
+          "mn": "олон хүн гарын үсэг зурсан хүсэлт, өргөдөл"
+        },
+        {
+          "term": "at the expense of",
+          "meaning": "causing damage or loss to something else",
+          "mn": "…-ийн хохиролд, …-ийг хохироож"
+        },
+        {
+          "term": "grant",
+          "meaning": "a sum of money given for a particular purpose",
+          "mn": "тусгай зориулалтаар олгосон тусламжийн мөнгө"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the editorial?",
+          "options": [
+            "The Lido should be closed at once",
+            "The council should delay its vote and collect better information before deciding",
+            "The Lido must be saved at any cost",
+            "A petition is enough to solve the problem"
+          ],
+          "answer": 1,
+          "explanation": "Paragraph 5: \"the council should not decide this month\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The Lido loses about £180,000 a year.",
+          "answer": "true",
+          "explanation": "Paragraph 1."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "According to the writer, the council's report measured the cost of closure to the health service.",
+          "answer": "false",
+          "explanation": "Paragraph 3: \"the council's own report did not try to measure them\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The café at the Lido is owned by the council.",
+          "answer": "not_given",
+          "explanation": "The article says the café employs eleven local people, but not who owns it."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The writer says that the petition shows how the repairs can be paid for.",
+          "answer": "false",
+          "explanation": "Paragraph 4: \"a petition is not a funding plan\"."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "How far away is the nearest alternative pool?",
+          "answers": [
+            "twenty-five miles",
+            "25 miles",
+            "twenty five miles"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 3: \"twenty-five miles away\"."
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Match each paragraph with its subject.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "arguments for closing the pool"
+            ],
+            [
+              "Paragraph 3",
+              "arguments for keeping the pool"
+            ],
+            [
+              "Paragraph 4",
+              "weaknesses of both sides and other options"
+            ],
+            [
+              "Paragraph 5",
+              "the writer's recommendation"
+            ]
+          ]
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Supporters of closure argue that the money would be better spent on services that help more {1}. Defenders answer that closure would simply move the {2} elsewhere. The writer notes that a {3} is not a funding plan, and recommends a {4} of six months before the council decides.",
+          "bank": [
+            "residents",
+            "cost",
+            "petition",
+            "delay",
+            "café",
+            "engineer"
+          ],
+          "answers": [
+            "residents",
+            "cost",
+            "petition",
+            "delay"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 2, \"dismissed\" in \"it should not be dismissed\" means",
+          "options": [
+            "paid in full",
+            "carefully measured",
+            "repeated several times",
+            "rejected without serious thought"
+          ],
+          "answer": 3,
+          "explanation": "To dismiss a point is to reject it quickly."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude towards the campaigners?",
+          "options": [
+            "Respectful of their energy, but critical of their lack of a funding plan",
+            "Hostile to everything they say",
+            "Fully in agreement with them",
+            "Indifferent to their campaign"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 4: \"Much as I admire their energy, a petition is not a funding plan.\""
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "purpose",
+          "prompt": "Why does the writer end with the remark about biting the bullet?",
+          "options": [
+            "To say that the pool should be closed immediately",
+            "To criticise the engineer's report",
+            "To suggest that a difficult decision must also be the right one",
+            "To praise the council's courage"
+          ],
+          "answer": 2,
+          "explanation": "The final sentence: \"it should make sure that it is biting the right one\"."
+        }
+      ]
+    },
+    "listening": {
+      "id": "tl-open-question",
+      "title": "Open Question: should schools teach problem solving?",
+      "kind": "debate",
+      "context": "On a radio discussion programme, the host Maya asks a head teacher and a teacher trainer whether problem solving should be a separate school subject.",
+      "speakers": [
+        {
+          "name": "Maya",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Owen",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Sana",
+          "voice": "female",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Maya",
+          "text": "Welcome back to Open Question. Today we're asking: should schools teach problem solving as a separate subject? With me are Owen Price, a head teacher, and Sana Rahman, who trains teachers. Owen, you're in favour, so let's start with you."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Thanks, Maya. Yes, I am. Firstly, employers keep telling us that young people can pass exams but struggle when there's no clear answer. And secondly, problem solving doesn't happen automatically in maths or science lessons. You have to teach it on purpose, with a method."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Sana, is that persuasive?"
+        },
+        {
+          "speaker": "Sana",
+          "text": "Partly. Although I agree with Owen about the skills, I'm not convinced that a separate subject is the answer. A timetable slot of one hour a week might look good on paper, whereas the real skill is applying ideas in context, in history, in science, in art."
+        },
+        {
+          "speaker": "Owen",
+          "text": "That's a fair point, but, with respect, when something is everyone's job, it often becomes nobody's job. In my school we tried teaching it inside other subjects for three years, and honestly, very little changed."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Hmm. That said, I don't think the idea itself failed. Maybe the teachers just hadn't been trained. Without training, a separate subject would fail in exactly the same way."
+        },
+        {
+          "speaker": "Maya",
+          "text": "So training is the real issue, for both of you."
+        },
+        {
+          "speaker": "Owen",
+          "text": "To a large extent, yes. But I'd add that a separate lesson gives students a shared vocabulary, words like \"root cause\" or \"criteria\", so that they can discuss a problem together."
+        },
+        {
+          "speaker": "Sana",
+          "text": "I'll concede that. Even so, my main worry is time. The timetable is already full, so something would have to go, and nobody wants to say what."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Well, we managed it by shortening the morning registration, and I don't think anybody noticed."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Sana, what would be your compromise?"
+        },
+        {
+          "speaker": "Sana",
+          "text": "Teach the method in a short course in the first year, a few weeks, no more, and then use it in every subject. That way it becomes a habit rather than a lesson."
+        },
+        {
+          "speaker": "Owen",
+          "text": "I could live with that, provided that someone checks that it really happens."
+        },
+        {
+          "speaker": "Maya",
+          "text": "So, on balance, are you closer than you thought?"
+        },
+        {
+          "speaker": "Sana",
+          "text": "I think so. We disagree about the timetable, but we agree about the goal."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Agreed. And that's a better starting point than most debates."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is the discussion mainly about?",
+          "options": [
+            "How to pass exams more easily",
+            "Why teachers need higher salaries",
+            "Whether problem solving should be taught as a separate school subject",
+            "How to design a new school building"
+          ],
+          "answer": 2,
+          "explanation": "The host introduces the question in the first line."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "prompt": "How do the two guests feel at the end?",
+          "options": [
+            "They agree about the goal but disagree about the timetable",
+            "They disagree about everything",
+            "They agree about everything",
+            "They refuse to talk to each other"
+          ],
+          "answer": 0,
+          "explanation": "Sana: \"We disagree about the timetable, but we agree about the goal.\""
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What is Owen's first reason for a separate subject?",
+          "options": [
+            "Exams are too easy",
+            "Teachers have too much free time",
+            "Parents have asked for it",
+            "Employers say that young people struggle when there is no clear answer"
+          ],
+          "answer": 3,
+          "explanation": "\"employers keep telling us that young people can pass exams but struggle when there's no clear answer\"."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What is Sana's main objection to a separate subject?",
+          "options": [
+            "It would be too difficult for students",
+            "The skill is best learned by applying it in different subjects",
+            "It would cost too much money",
+            "Employers do not value it"
+          ],
+          "answer": 1,
+          "explanation": "\"the real skill is applying ideas in context\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Owen's school tried teaching problem solving inside other subjects for three years.",
+          "answer": "true",
+          "explanation": "\"we tried teaching it inside other subjects for three years\"."
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Without ___, a separate subject would fail in exactly the same way, says Sana.",
+          "answers": [
+            "training"
+          ],
+          "explanation": "\"Without training, a separate subject would fail\"."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "How does Owen say that a separate lesson would help students?",
+          "options": [
+            "It would make them quieter in class",
+            "It would replace maths lessons",
+            "It would reduce the time for homework",
+            "It would give them a shared vocabulary for discussing problems"
+          ],
+          "answer": 3,
+          "explanation": "\"a separate lesson gives students a shared vocabulary\"."
+        },
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What is Sana's main worry about adding a new subject?",
+          "answers": [
+            "time",
+            "the timetable",
+            "lack of time",
+            "the timetable is full",
+            "the timetable is already full"
+          ],
+          "match": "keywords",
+          "explanation": "\"my main worry is time. The timetable is already full\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Owen is the head teacher of a school in the north of England.",
+          "answer": "not_given",
+          "explanation": "He is introduced as a head teacher; the location is not mentioned."
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Sana suggests a short course in the first ___.",
+          "answers": [
+            "year",
+            "first year"
+          ],
+          "explanation": "\"Teach the method in a short course in the first year\"."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "on paper",
+          "meaning": "in theory, as a plan, but perhaps not in practice",
+          "mn": "онолын хувьд, цаасан дээр"
+        },
+        {
+          "phrase": "with respect",
+          "meaning": "a polite way to introduce a disagreement",
+          "mn": "хүндэтгэсэн ч (эелдэг үгүйсгэл)"
+        },
+        {
+          "phrase": "to a large extent",
+          "meaning": "mostly; to a great degree",
+          "mn": "ихээхэн хэмжээгээр"
+        },
+        {
+          "phrase": "I could live with that",
+          "meaning": "I can accept that, although it is not my first choice",
+          "mn": "Үүнийг би хүлээж авч чадна"
+        },
+        {
+          "phrase": "I'll concede that",
+          "meaning": "I accept that this point is true",
+          "mn": "Энэ санааг хүлээн зөвшөөрч байна"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-packing-proposal",
+      "type": "proposal",
+      "prompt": "You are a team leader at Brightmoor Components (an invented company). About one parcel in every twelve leaves the packing section with the wrong item inside. The operations director has asked you for a proposal. Two solutions are being considered:\n\nOption A: a barcode-scanning system. Cost: £24,000 once; six weeks to install; expected to reduce errors by about 90 per cent.\nOption B: a second person to check each parcel by hand. Cost: £31,000 a year; can start at once; expected to reduce errors by about 70 per cent.\n\nWrite a proposal (240–280 words) recommending ONE option. State the problem, compare the options (use at least two concession or contrast structures), explain your recommendation, mention one risk and a contingency plan, and organise the text with at least five discourse markers. Use at least three words from this module.",
+      "promptMn": "Та Brightmoor Components (зохиомол компани)-ийн багийн ахлагч. Савлагааны хэсгээс нэг илгээмж тутмын арав гаруйд буруу бараа орж байна. Үйл ажиллагааны захирал танаас санал шаардсан. Хоёр шийдэл байна: А: бар код уншигч систем (24,000 фунт нэг удаа, суулгахад зургаан долоо хоног, алдааг ойролцоогоор 90 хувиар бууруулна). Б: илгээмж бүрийг гараар шалгах нэмэлт хүн (жилд 31,000 фунт, шууд эхэлнэ, алдааг ойролцоогоор 70 хувиар бууруулна). Нэг сонголтыг санал болгосон 240–280 үгтэй санал бич: асуудал, хоёр сонголтын харьцуулалт (дор хаяж хоёр concession/contrast бүтэц), таны зөвлөмж, нэг эрсдэл ба contingency plan. Дор хаяж таван discourse marker, энэ модулийн дор хаяж гурван үг хэрэглэ.",
+      "register": "professional",
+      "minWords": 240,
+      "maxWords": 280,
+      "points": [
+        "A title and one sentence on the purpose of the proposal",
+        "The problem, with the figure of one parcel in twelve",
+        "A comparison of Option A and Option B (contrast and concession)",
+        "Your recommendation and the reasons for it",
+        "A risk and a contingency plan",
+        "A closing sentence that asks for a decision"
+      ],
+      "phrases": [
+        "The purpose of this proposal is to…",
+        "Although Option A takes six weeks to install, …",
+        "Option A is a one-off cost, whereas Option B…",
+        "That said, …",
+        "On balance, I recommend…",
+        "As a contingency, …",
+        "I would be grateful for your decision by…"
+      ],
+      "targetWords": [
+        "workable",
+        "trade-off",
+        "constraint",
+        "contingency",
+        "pragmatic",
+        "criteria",
+        "pinpoint",
+        "workaround"
+      ],
+      "sample": "Proposal: Reducing Packing Errors\n\nPurpose\nThe purpose of this proposal is to recommend a solution to the packing errors in our dispatch section.\n\nProblem\nAt present about one parcel in twelve is sent with the wrong item inside. This causes returns, extra postage and unhappy customers.\n\nOptions\nTwo options are workable. Option A is a barcode-scanning system. It would cost £24,000 once and take six weeks to install, but it is expected to reduce errors by about 90 per cent. Option B is a second person who checks every parcel by hand. It could start at once; however, it would cost £31,000 every year, and it would reduce errors by only about 70 per cent.\n\nRecommendation\nAlthough Option B is faster to introduce, it is more expensive after one year and less effective. Option A, on the other hand, solves the problem more fully, whereas Option B only reduces it. Over three years Option A would cost £24,000, while Option B would cost £93,000, and Option A would also remove the need to recruit and train a new employee. The trade-off is time: we must accept six weeks of delay. On balance, I therefore recommend Option A.\n\nRisk and contingency\nThe main risk is a delay in installation. As a contingency, one temporary worker could check the most valuable parcels by hand until the system is working. That said, this workaround should end as soon as the scanners are in use.\n\nI would be grateful for your decision by the end of the month."
+    },
+    "speaking": {
+      "id": "ts-one-person-or-committee",
+      "type": "debate",
+      "prompt": "Argue for or against the statement: \"Big decisions should be made by one person, not by a committee.\" Give two reasons for your view, make one concession to the other side (although, admittedly, much as), respond to a likely objection, use at least four discourse markers (firstly, moreover, on the other hand, that said, in conclusion) and at least two words or idioms from this module.",
+      "promptMn": "Дараах санааг дэмж эсвэл эсэргүүц: «Том шийдвэрийг хороо биш, нэг хүн гаргах ёстой.» Өөрийн байр суурийн хоёр шалтгаан өг, нөгөө талд нэг concession хий (although, admittedly, much as), ойлгомжтой эсэргүүцэлд хариул, дор хаяж дөрвөн discourse marker (firstly, moreover, on the other hand, that said, in conclusion) болон энэ модулийн дор хаяж хоёр үг эсвэл идиом хэрэглэ.",
+      "points": [
+        "Your position in one clear sentence",
+        "Reason one with an example",
+        "Reason two (moreover)",
+        "A concession to the other side",
+        "A reply to an objection",
+        "A short conclusion"
+      ],
+      "phrases": [
+        "I am firmly in favour of / against the idea that…",
+        "Firstly, … Moreover, …",
+        "Admittedly, … That said, …",
+        "It could be argued that…",
+        "On balance, …",
+        "In conclusion, …"
+      ],
+      "targetWords": [
+        "call the shots",
+        "sit on the fence",
+        "tenable",
+        "merit",
+        "arguably",
+        "pragmatic"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 90,
+      "sample": "I am against the idea that big decisions should be made by one person. Firstly, no single person sees every risk. A committee brings different experience, and that makes mistakes less likely. Moreover, people accept a decision more easily when they have been part of it, so the plan is more likely to work. Admittedly, committees can be slow, and it is arguably frustrating when nobody is willing to call the shots. That said, speed is not worth much if the decision is wrong. Some people will object that a committee often ends up sitting on the fence. It could be argued that this happens when nobody is clearly responsible. The answer is not to remove the committee but to give it a chair, a deadline and clear criteria. The position that one leader alone should decide is hardly tenable in a complex organisation. In conclusion, on balance, a committee with a firm deadline gives better decisions than one person working alone."
+    },
+    "questions": [
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "___ the fact that the forecast was bad, the match went ahead.",
+        "answers": [
+          "Despite"
+        ],
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "Whereas"
+        ],
+        "explanation": "Despite the fact that + clause."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The first design is cheap, ___ the second is more durable. (a word that contrasts two things, starts with w)",
+        "answers": [
+          "whereas",
+          "while"
+        ],
+        "explanation": "Whereas / while contrast two things."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the mistake.",
+        "sentence": "Although the service was slow, but the food was excellent.",
+        "answers": [
+          "Although the service was slow, the food was excellent",
+          "The service was slow, but the food was excellent"
+        ],
+        "explanation": "One linker only."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Begin: Much as",
+        "sentence": "I like the idea, but I cannot support it.",
+        "answers": [
+          "Much as I like the idea, I cannot support it"
+        ],
+        "explanation": "Much as + clause, main clause."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "In spite of the rain, the festival was a success.",
+        "keyword": "although",
+        "answers": [
+          "Although it rained, the festival was a success",
+          "Although it was raining, the festival was a success",
+          "Although there was rain, the festival was a success"
+        ],
+        "explanation": "Although + subject + verb."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "The old system is reliable.",
+          "In the other hand,",
+          "it is very slow."
+        ],
+        "wrongIndex": 1,
+        "correction": "On the other hand,",
+        "explanation": "The fixed phrase is on the other hand."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "A firm that has no ___ plan does not know what to do if its main supplier fails.",
+        "answers": [
+          "contingency"
+        ],
+        "options": [
+          "premise",
+          "criteria",
+          "contingency",
+          "merit"
+        ],
+        "explanation": "A contingency plan = a plan for a possible problem."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "After weeks of discussion, the committee finally ___ on a name for the project.",
+        "answers": [
+          "settled"
+        ],
+        "options": [
+          "settled",
+          "narrowed",
+          "jumped",
+          "bit"
+        ],
+        "explanation": "Settle on = choose after thinking."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "He kept saying \"I can see both sides\" and refused to vote. He was ___.",
+        "options": [
+          "sitting on the fence",
+          "jumping the gun",
+          "calling the shots",
+          "biting the bullet"
+        ],
+        "answer": 0,
+        "explanation": "Sit on the fence = avoid choosing."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in order to make a correct sentence.",
+        "answer": "On balance, the benefits of the scheme outweigh the costs.",
+        "distractors": [
+          "Despite",
+          "whereas"
+        ],
+        "explanation": "On balance introduces an overall judgement."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The proposal rests on the ___ that demand will keep growing. (an idea that an argument is based on)",
+        "answers": [
+          "premise"
+        ],
+        "explanation": "A premise is the basic idea an argument depends on."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which marker is the best way to introduce a qualification of what you have just said?",
+        "options": [
+          "In conclusion",
+          "Firstly",
+          "That said",
+          "For example"
+        ],
+        "answer": 2,
+        "explanation": "That said = however, as a qualification."
+      }
+    ]
+  }
+}
