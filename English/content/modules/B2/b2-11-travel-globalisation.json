@@ -1,0 +1,3340 @@
+{
+  "id": "b2-11",
+  "level": "B2",
+  "order": 11,
+  "title": "Travel & Globalisation",
+  "topic": "Globalisation",
+  "description": "Discuss tourism, globalisation and cultural change: use quantifiers, determiners and advanced comparisons to weigh up the benefits and costs of travel, trade and a shared global culture.",
+  "descriptionMn": "Аялал жуулчлал, даяарчлал (globalisation) болон соёлын өөрчлөлтийн талаар ярилцах: аялал, худалдаа, дэлхийн нийтлэг соёлын давуу болон сул талыг quantifier, determiner болон нарийвчилсан харьцуулалтын бүтцээр үнэлж дүгнэх.",
+  "objectives": [
+    {
+      "text": "Discuss tourism and its effects on local communities with precise vocabulary (overtourism, authentic, preserve, exploit)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use quantifiers and determiners accurately (a great deal of, a number of, fewer / less, each / every, most of the, none of)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Make advanced comparisons (the more… the more…, twice as… as, by far the…, nowhere near as… as)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use B2 vocabulary for globalisation and cultural change (multinational, supply chain, assimilate, erode, thrive)",
+      "skills": [
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Follow a long article about the effects of tourism and an interview about how a city has changed, and stress words ending -tion, -ic and -ian correctly",
+      "skills": [
+        "reading",
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Speak about the benefits and costs of globalisation and write a balanced opinion essay about cultural change",
+      "skills": [
+        "speaking",
+        "writing"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Quantifiers and determiners (few / a few, little / a little, fewer / less, a number of / the number of, each / every / either / neither / none, most of the)",
+      "Advanced comparisons (the more… the more…, modifiers, twice as… as, by far, nowhere near as… as)"
+    ],
+    "vocabulary": [
+      "tourism and its effects on local communities",
+      "globalisation, trade and business",
+      "cultural change, identity and migration",
+      "describing how traditions and cultures change"
+    ],
+    "reading": "A long magazine article about what happens to a small fishing town when mass tourism arrives",
+    "listening": "A radio interview with a sociologist about how a city's neighbourhood has changed because of immigration and global trade",
+    "speaking": "Discuss whether globalisation helps ordinary people; compare two ways of travelling or two cultures",
+    "writing": "An opinion essay: is globalisation destroying local cultures?",
+    "pronunciation": "Word stress in -tion, -ic and -ian words, and stress shift (CULture, CULtural, multiCULtural)"
+  },
+  "grammar": [
+    {
+      "id": "quantifiers-determiners",
+      "title": "Quantifiers and determiners",
+      "level": "B2",
+      "summary": "Quantifiers tell us how much or how many (a great deal of, a number of, several, few, little). Determiners such as each, every, either, neither, another and other tell us which one(s). The right choice depends on whether the noun is countable or uncountable, singular or plural, general or specific, and it often decides whether the verb is singular or plural.",
+      "summaryMn": "Quantifier нь хэр их, хэдэн ширхэг вэ гэдгийг (a great deal of, a number of, several, few, little), determiner (each, every, either, neither, another, other) нь аль нэгийг заана. Зөв сонголт нь нэр үг тоолдог эсэх, ганц эсвэл олон тоо, ерөнхий эсвэл тодорхой эсэхээс хамаарах бөгөөд үйл үг ганц эсвэл олон тооны хэлбэртэй байхыг ихэвчлэн шийддэг.",
+      "structure": [
+        "Countable plural nouns: many, a (large) number of, a great many, several, a couple of, a few (= some), few (= almost none), fewer (than) → many tourists, a number of hotels, fewer visitors",
+        "Uncountable nouns: much, a great deal of, a large amount of, a little (= some), little (= almost none), less (than) → much money, a great deal of noise, less traffic",
+        "Both countable and uncountable: a lot of, lots of, plenty of, enough, most, some, any, no, all → plenty of room, plenty of hotels. In formal writing: a significant number of (countable), a considerable amount of (uncountable), the vast majority of, a small minority of",
+        "few / little (no 'a') have a negative meaning: Few tourists visit in winter (hardly any). a few / a little have a positive meaning: A few tourists visit in winter (some). Very few / very little make the meaning even stronger.",
+        "General or specific: most / all / some / many + noun (in general: Most tourists love the beach). Most of / all of / some of / many of + the / these / my + noun (specific group: Most of the tourists in our hotel were Spanish). Never 'most of tourists'. 'All the' and 'all of the' are both correct; 'all' alone is fine in general statements.",
+        "Singular determiners: every / each + SINGULAR noun + singular verb (Every visitor needs a ticket). each of / either of / neither of + the + plural noun (Each of the rooms has a balcony). both + plural (Both hotels are full). Either / neither: one of two. 'None of the + plural noun' takes a singular or plural verb; the plural is more common in speech: None of the shops are open.",
+        "a number of + plural noun + PLURAL verb (A number of hotels have closed). the number of + plural noun + SINGULAR verb (The number of visitors has doubled). the amount of + uncountable + singular verb (The amount of rubbish has grown).",
+        "another + SINGULAR noun (one more, or a different one): another tourist, another way. other + PLURAL noun: other tourists. others / the others / the other = pronouns: Some tourists love the heat; others prefer the mountains. whole = complete, used with 'the' + singular noun: the whole town; all day = the whole day."
+      ],
+      "usage": [
+        {
+          "use": "Describing amounts precisely in reports and essays",
+          "example": "A significant number of residents say that the town has become too noisy.",
+          "useMn": "Тайлан, эссэд хэмжээг нарийн илэрхийлэх"
+        },
+        {
+          "use": "Showing a positive or negative meaning with few / a few and little / a little",
+          "example": "There is little point in visiting in August: there are very few quiet beaches left. But a few small villages are still peaceful.",
+          "useMn": "few / a few, little / a little-ээр эерэг, сөрөг утга ялгах"
+        },
+        {
+          "use": "Choosing between a general and a specific meaning (most tourists / most of the tourists)",
+          "example": "Most visitors enjoy the old town, but most of the visitors I met this week were disappointed by the prices.",
+          "useMn": "Ерөнхий эсвэл тодорхой утгыг ялгах (most tourists / most of the tourists)"
+        },
+        {
+          "use": "Making the verb agree after each, every, a number of and the number of",
+          "example": "Every shop in the street sells souvenirs, and the number of souvenir shops has grown rapidly.",
+          "useMn": "each, every, a number of, the number of-ийн дараа үйл үгийн тоог зөв таарах"
+        }
+      ],
+      "examples": [
+        {
+          "en": "There are a great many small hotels here, but there isn't much space for new ones.",
+          "note": "a great many + countable plural (many); much + uncountable (space), usually in negatives and questions."
+        },
+        {
+          "en": "Few foreigners speak the local language, so a little effort makes a big difference.",
+          "note": "Few = hardly any (negative). A little = some (positive)."
+        },
+        {
+          "en": "Fewer tourists came this year, and they spent less money.",
+          "note": "fewer + countable (tourists); less + uncountable (money)."
+        },
+        {
+          "en": "Each of the guides has a different style.",
+          "note": "each of + the + plural noun, but the verb is singular: has."
+        },
+        {
+          "en": "The number of flights has risen sharply, and a number of airports are now overcrowded.",
+          "note": "the number of + singular verb; a number of + plural verb."
+        },
+        {
+          "en": "Some travellers book everything in advance; others prefer to decide on the day.",
+          "note": "some … others: two groups of the same kind of people."
+        }
+      ],
+      "contrast": {
+        "with": "few / a few · fewer / less · most / most of the · a number of / the number of",
+        "pairs": [
+          {
+            "a": "Few tourists visit the island in winter.",
+            "b": "A few tourists visit the island in winter.",
+            "why": "Without 'a', few means hardly any: the speaker is disappointed or critical. With 'a', a few means some: the speaker is neutral or pleased.",
+            "whyMn": "'a'-гүй few нь бараг байхгүй гэсэн сөрөг утгатай, 'a few' нь цөөн ч гэсэн байгаа гэсэн эерэг утгатай."
+          },
+          {
+            "a": "There are fewer visitors this year.",
+            "b": "There is less water this year.",
+            "why": "Use fewer with countable nouns you can count (visitors) and less with uncountable nouns (water, money, traffic). In everyday speech many native speakers say 'less visitors', but it is considered incorrect in exams and formal writing.",
+            "whyMn": "Тоолдог нэр үгтэй fewer, тоолдоггүй нэр үгтэй less хэрэглэнэ. Яриандаа 'less people' гэх нь элбэг ч шалгалт, албан бичигт буруу гэж тооцогдоно."
+          },
+          {
+            "a": "Most tourists prefer the coast.",
+            "b": "Most of the tourists in our group prefer the coast.",
+            "why": "Most + noun talks about the whole category in general. Most of the + noun talks about a particular, known group.",
+            "whyMn": "Most + нэр үг ерөнхий ангиллыг, most of the + нэр үг тодорхой нэг бүлгийг хэлнэ."
+          },
+          {
+            "a": "A number of hotels have closed.",
+            "b": "The number of hotels has fallen.",
+            "why": "A number of = several, so the verb is plural. The number of = the total figure, so the verb is singular.",
+            "whyMn": "A number of = хэд хэдэн, тиймээс үйл үг олон тоонд. The number of = нийт тоо, тиймээс үйл үг ганц тоонд."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "There are much tourists in the old town in August.",
+          "right": "There are a lot of / many tourists in the old town in August.",
+          "why": "Much is for uncountable nouns (much traffic). With countable plural nouns use many or a lot of. Mongolian 'их' covers both, so the difference is easy to forget.",
+          "whyMn": "Much нь тоолдоггүй нэр үгтэй (much traffic). Тоолдог олон тооны нэр үгтэй many эсвэл a lot of хэрэглэнэ. Монгол 'их' гэдэг нэг үг тул ялгаа мартагддаг."
+        },
+        {
+          "wrong": "Most of tourists prefer to travel in summer.",
+          "right": "Most tourists prefer to travel in summer. / Most of the tourists prefer to travel in summer.",
+          "why": "Use most + noun for a general statement, or most of the + noun for a specific group. 'Most of' directly before a noun without the / these / my is incorrect.",
+          "whyMn": "Ерөнхий утгаар most + нэр үг, тодорхой бүлэгт most of the + нэр үг. 'Most of' + the/these/my-гүй нэр үг буруу."
+        },
+        {
+          "wrong": "Every tourists must show a passport.",
+          "right": "Every tourist must show a passport.",
+          "why": "Every and each are followed by a SINGULAR noun and a singular verb, even though the meaning is 'all of them'.",
+          "whyMn": "Every, each-ийн дараа ГАНЦ тооны нэр үг, ганц тооны үйл үг ордог, 'бүгд' гэсэн утгатай хэдий ч."
+        },
+        {
+          "wrong": "The number of visitors have doubled in ten years.",
+          "right": "The number of visitors has doubled in ten years.",
+          "why": "The head of the subject is 'number', not 'visitors'. Use a singular verb after 'the number of'. Compare: A number of visitors have complained (plural).",
+          "whyMn": "Өгүүлэгдэхүүний гол үг нь 'number', 'visitors' биш тул the number of-ийн дараа ганц тооны үйл үг орно."
+        },
+        {
+          "wrong": "There is less people on the beach than last year.",
+          "right": "There are fewer people on the beach than last year.",
+          "why": "People is countable plural, so use fewer (and are).",
+          "whyMn": "People нь тоолдог олон тооны нэр үг тул fewer, are хэрэглэнэ."
+        },
+        {
+          "wrong": "We only have a few money left, so let's find a cheap hostel.",
+          "right": "We only have a little money left, so let's find a cheap hostel.",
+          "why": "Money is uncountable: use a little (positive) or little (negative), not a few.",
+          "whyMn": "Money нь тоолдоггүй тул 'a few' биш 'a little' эсвэл 'little' хэрэглэнэ."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "There isn't ___ space for new hotels in the old town.",
+          "options": [
+            "many",
+            "much",
+            "a few",
+            "several"
+          ],
+          "answer": 1,
+          "explanation": "Space is uncountable, so use much (in a negative sentence)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ tourists in the group were over sixty.",
+          "options": [
+            "Most of",
+            "The most",
+            "Most of the",
+            "Most the"
+          ],
+          "answer": 2,
+          "explanation": "A specific group needs most of the + noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Every ___ in the hotel has a view of the sea.",
+          "options": [
+            "rooms",
+            "of the rooms",
+            "the rooms",
+            "room"
+          ],
+          "answer": 3,
+          "explanation": "Every + singular noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The number of cars in the centre ___ risen sharply.",
+          "options": [
+            "has",
+            "have",
+            "are",
+            "were"
+          ],
+          "answer": 0,
+          "explanation": "the number of + singular verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Visitors have spent ___ money in the town this year than last year.",
+          "options": [
+            "fewer",
+            "few",
+            "a little",
+            "less"
+          ],
+          "answer": 3,
+          "explanation": "Money is uncountable: less."
+        },
+        {
+          "type": "gap",
+          "prompt": "Some visitors love the noise of the city; ___ prefer quiet villages.",
+          "answers": [
+            "others"
+          ],
+          "options": [
+            "another",
+            "others",
+            "other",
+            "the other"
+          ],
+          "explanation": "Others is a pronoun meaning 'other people'."
+        },
+        {
+          "type": "mcq",
+          "prompt": "'There are few quiet beaches left.' What does the speaker feel?",
+          "options": [
+            "Pleased that there are some quiet beaches",
+            "Worried that there are hardly any quiet beaches",
+            "Sure that the beaches are crowded in winter",
+            "Surprised by the number of beaches"
+          ],
+          "answer": 1,
+          "explanation": "Few = hardly any, a negative meaning."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "There were ___ people on the train than I expected, so I found a seat easily.",
+          "answers": [
+            "fewer"
+          ],
+          "explanation": "People is countable: fewer."
+        },
+        {
+          "type": "gap",
+          "prompt": "A great ___ of money is spent on advertising every year.",
+          "answers": [
+            "deal"
+          ],
+          "explanation": "a great deal of + uncountable noun."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Most of tourists don't speak the local language.",
+          "answers": [
+            "Most tourists don't speak the local language.",
+            "Most of the tourists don't speak the local language.",
+            "Most tourists do not speak the local language.",
+            "Most of the tourists do not speak the local language."
+          ],
+          "explanation": "Most + noun (general) or most of the + noun (specific)."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Every visitors must buy a ticket.",
+          "answers": [
+            "Every visitor must buy a ticket.",
+            "Each visitor must buy a ticket."
+          ],
+          "explanation": "Every + singular noun."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence so that it means the same.",
+          "sentence": "Several hotels have closed this year.",
+          "keyword": "number",
+          "answers": [
+            "A number of hotels have closed this year."
+          ],
+          "explanation": "A number of + plural noun + plural verb."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence so that it means the same.",
+          "sentence": "There aren't many quiet beaches left, which is a shame.",
+          "keyword": "few",
+          "answers": [
+            "There are few quiet beaches left, which is a shame.",
+            "There are very few quiet beaches left, which is a shame."
+          ],
+          "explanation": "Few = not many (negative)."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "advanced-comparisons",
+      "title": "Advanced comparisons",
+      "level": "B2",
+      "summary": "At B2 you show how big a difference is (far more expensive, slightly cheaper), compare amounts with multiples (twice as many as, three times as much as), link two changes (the more… the more…), say that something is much worse or smaller (nowhere near as good as) and point out the top of a group (by far the best).",
+      "summaryMn": "B2 түвшинд ялгаа хэр том вэ гэдгийг (far more expensive, slightly cheaper), үржүүлэгчээр (twice as many as, three times as much as), хоёр өөрчлөлтийг холбож (the more… the more…), 'хол хүрэхгүй' гэдгийг (nowhere near as good as), бүлгийн хамгийн дээд зэргийг (by far the best) илэрхийлнэ.",
+      "structure": [
+        "the + comparative …, the + comparative …: The more tourists arrive, the higher the prices become. The sooner you book, the cheaper the flight is. (Both parts need 'the'.)",
+        "Big difference: much / far / a lot / considerably / significantly / a great deal + comparative → far more expensive, much quieter, considerably cheaper. Small difference: slightly / a little / a bit / marginally / somewhat + comparative → slightly cheaper. Never 'very' + comparative (not 'very more expensive').",
+        "Multiples: twice / three times / ten times / half + as + adjective / adverb + as; as much / as many + noun + as → Flights are twice as expensive as trains. Hotels cost three times as much as hostels. Also: twice the price of …, three times the size of …",
+        "Negative comparisons: not as / not so … as (a difference); not nearly as / nowhere near as / not half as … as (a very big gap): The new beach is nowhere near as crowded as the old one. Equal or almost equal: just as … as / every bit as … as / almost as … as / nearly as … as: The village is every bit as beautiful as the coast.",
+        "Emphasising the top of a group: by far the + superlative / easily the + superlative / far and away the + superlative / much the + superlative → by far the most popular destination. one of the + superlative + plural noun (among the best): one of the most visited cities. second most / third largest.",
+        "Gradual change: comparative + and + comparative (more and more tourists, cheaper and cheaper), increasingly + adjective (increasingly expensive), the more…, the less…",
+        "Same and different: the same (noun) as, similar to, different from (US: different than), compared with / compared to. Comparatives are followed by than; as…as is followed by as: more expensive THAN, as expensive AS."
+      ],
+      "usage": [
+        {
+          "use": "Linking two changes that happen together (cause and effect)",
+          "example": "The more a place depends on tourism, the more vulnerable it is to a crisis.",
+          "useMn": "Хамт өөрчлөгдөж буй хоёр зүйлийг холбох (шалтгаан, үр дагавар)"
+        },
+        {
+          "use": "Saying exactly how big or small a difference is",
+          "example": "A package holiday is considerably cheaper than booking everything separately, but slightly less flexible.",
+          "useMn": "Ялгаа хэр том, жижиг болохыг нарийн хэлэх"
+        },
+        {
+          "use": "Comparing quantities with twice, three times, half",
+          "example": "The city receives ten times as many visitors as it did in 1990.",
+          "useMn": "Хэмжээг twice, three times, half-ээр харьцуулах"
+        },
+        {
+          "use": "Emphasising the best, the worst or the biggest in a group",
+          "example": "Sofia is by far the most interesting city we visited.",
+          "useMn": "Бүлгийн хамгийн сайн, муу, том зүйлийг онцлох"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The longer I stay abroad, the more I appreciate my own country.",
+          "note": "the + comparative, the + comparative."
+        },
+        {
+          "en": "Train tickets are far cheaper than plane tickets on this route.",
+          "note": "far + comparative: a big difference."
+        },
+        {
+          "en": "Our hotel was twice as expensive as the one next door, and it was nowhere near as comfortable.",
+          "note": "twice as … as and nowhere near as … as in one sentence."
+        },
+        {
+          "en": "Tokyo is by far the most crowded city I have ever visited.",
+          "note": "by far the + superlative (+ present perfect with ever)."
+        },
+        {
+          "en": "Airports are getting busier and busier, and flying is becoming increasingly stressful.",
+          "note": "comparative + and + comparative; increasingly + adjective."
+        },
+        {
+          "en": "Local food is every bit as good as the restaurant food, and it costs half as much.",
+          "note": "every bit as … as (equal); half as much as."
+        }
+      ],
+      "contrast": {
+        "with": "far more / far too · as … as / nearly as · by far / one of the",
+        "pairs": [
+          {
+            "a": "The hotel is far more expensive than I expected.",
+            "b": "The hotel is far too expensive for us.",
+            "why": "far more + adjective compares two things (more expensive than…). far too + adjective says something is excessive and a problem: we can't afford it.",
+            "whyMn": "far more + adj нь хоёр зүйлийг харьцуулна. far too + adj нь хэтэрхий, асуудалтай гэсэн утгатай."
+          },
+          {
+            "a": "The beach is nearly as crowded as it was in August.",
+            "b": "The beach is nowhere near as crowded as it was in August.",
+            "why": "Nearly as … as = almost the same. Nowhere near as … as = much less (a big gap).",
+            "whyMn": "Nearly as … as = бараг ижил. Nowhere near as … as = хол хүрэхгүй, хамаагүй бага."
+          },
+          {
+            "a": "It is by far the biggest port in the country.",
+            "b": "It is one of the biggest ports in the country.",
+            "why": "By far the biggest = number one with a clear lead. One of the biggest = a member of the top group.",
+            "whyMn": "By far the biggest = тодорхой зөрүүтэй нэгдүгээр. One of the biggest = тэргүүлэгчдийн нэг."
+          },
+          {
+            "a": "Prices rise more quickly than wages.",
+            "b": "The more quickly prices rise, the harder it is for families.",
+            "why": "The first sentence compares two things. The second links two changes: as one increases, the other increases too.",
+            "whyMn": "Эхнийх нь хоёр зүйлийг харьцуулна. Хоёр дахь нь нэг нь өсөх тусам нөгөө нь өөрчлөгдөхийг холбоно."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The more tourists come, more prices rise.",
+          "right": "The more tourists come, the more prices rise.",
+          "why": "Both halves need 'the' before the comparative: the more…, the more… Mongolian 'их … тусам их …' has no word like 'the', so it is often forgotten.",
+          "whyMn": "Хоёр хэсэг тус бүр comparative-ийн өмнө 'the' авна. 'Их … тусам их …' гэсэн монгол бүтцэд 'the'-тэй дүйх үг байдаггүй тул мартагддаг."
+        },
+        {
+          "wrong": "This hotel is very more expensive than that one.",
+          "right": "This hotel is much more expensive than that one.",
+          "why": "Very cannot be used before a comparative. Use much, far, a lot or considerably.",
+          "whyMn": "Comparative-ийн өмнө very хэрэглэхгүй. much, far, a lot, considerably хэрэглэнэ."
+        },
+        {
+          "wrong": "Flights are twice more expensive than trains.",
+          "right": "Flights are twice as expensive as trains.",
+          "why": "Multiples use as … as: twice as expensive as, three times as much as.",
+          "whyMn": "Үржүүлэгчтэй үед as … as бүтэц хэрэглэнэ: twice as expensive as."
+        },
+        {
+          "wrong": "The village is more quieter than the town.",
+          "right": "The village is quieter than the town.",
+          "why": "Use either -er or more, never both. Short adjectives take -er (quieter); longer adjectives take more (more peaceful).",
+          "whyMn": "-er эсвэл more-ийн аль нэгийг хэрэглэнэ, хоёуланг нь биш."
+        },
+        {
+          "wrong": "The new airport isn't as big than the old one.",
+          "right": "The new airport isn't as big as the old one.",
+          "why": "as … as, but more … than. Don't mix the two patterns.",
+          "whyMn": "as … as, харин more … than. Хоёр бүтцийг хольж болохгүй."
+        },
+        {
+          "wrong": "Our guide was the most best I have ever had.",
+          "right": "Our guide was by far the best I have ever had.",
+          "why": "Don't put 'most' in front of an adjective that already has a superlative form (best, worst, cheapest). To emphasise, use by far / easily.",
+          "whyMn": "Аль хэдийн superlative хэлбэртэй (best, cheapest) үгийн өмнө 'most' тавихгүй. Онцлохын тулд by far / easily хэрэглэнэ."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "The ___ people travel, the more they understand other cultures.",
+          "options": [
+            "most",
+            "much",
+            "more",
+            "more than"
+          ],
+          "answer": 2,
+          "explanation": "The more … the more …"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Trains are twice as expensive as buses.",
+            "Trains are twice more expensive than buses.",
+            "Trains are twice as expensive than buses.",
+            "Trains are as twice expensive as buses."
+          ],
+          "answer": 0,
+          "explanation": "twice as + adjective + as."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word can NOT be used before a comparative?",
+          "options": [
+            "far",
+            "very",
+            "slightly",
+            "considerably"
+          ],
+          "answer": 1,
+          "explanation": "We say much / far / slightly better, never very better."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The new terminal is ___ as busy as the old one: it is almost empty.",
+          "options": [
+            "nearly",
+            "just",
+            "every bit",
+            "nowhere near"
+          ],
+          "answer": 3,
+          "explanation": "Nowhere near as = much less."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Barcelona is ___ the most popular city on our list; nowhere else got more votes.",
+          "options": [
+            "one of",
+            "far more",
+            "by far",
+            "much as"
+          ],
+          "answer": 2,
+          "explanation": "by far the most + adjective."
+        },
+        {
+          "type": "gap",
+          "prompt": "The hotel is ___ too expensive for a family on a small budget.",
+          "answers": [
+            "far"
+          ],
+          "options": [
+            "very",
+            "more",
+            "so",
+            "far"
+          ],
+          "explanation": "far too + adjective = much more than is acceptable."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means that the two beaches are almost equally crowded?",
+          "options": [
+            "Beach A is every bit as crowded as beach B.",
+            "Beach A isn't nearly as crowded as beach B.",
+            "Beach A is nowhere near as crowded as beach B.",
+            "Beach A is far less crowded than beach B."
+          ],
+          "answer": 0,
+          "explanation": "every bit as … as = just as … as."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The more you practise, ___ better your English becomes.",
+          "answers": [
+            "the"
+          ],
+          "explanation": "Both halves of the structure need 'the'."
+        },
+        {
+          "type": "gap",
+          "prompt": "Rooms in the city centre cost three ___ as much as rooms in the suburbs.",
+          "answers": [
+            "times"
+          ],
+          "explanation": "three times as much as."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Flying is twice more expensive than going by train.",
+          "answers": [
+            "Flying is twice as expensive as going by train.",
+            "Flying is twice as expensive as travelling by train.",
+            "Flying is twice as expensive as taking the train."
+          ],
+          "explanation": "twice as … as."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The new hotel is very more comfortable than the old one.",
+          "answers": [
+            "The new hotel is much more comfortable than the old one.",
+            "The new hotel is far more comfortable than the old one.",
+            "The new hotel is a lot more comfortable than the old one.",
+            "The new hotel is considerably more comfortable than the old one."
+          ],
+          "explanation": "Use much / far / a lot before a comparative."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the words given.",
+          "sentence": "No other restaurant in the town is as good as this one.",
+          "keyword": "far",
+          "answers": [
+            "This is by far the best restaurant in the town.",
+            "It is by far the best restaurant in the town.",
+            "This restaurant is by far the best in the town."
+          ],
+          "explanation": "by far the + superlative."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "The village is much less crowded than it was ten years ago.",
+          "keyword": "nowhere",
+          "answers": [
+            "The village is nowhere near as crowded as it was ten years ago."
+          ],
+          "explanation": "nowhere near as … as = much less."
+        }
+      ],
+      "prerequisites": [
+        "quantifiers-determiners"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-tion-ic-ian",
+      "title": "Word stress in -tion, -ic and -ian words",
+      "category": "word_stress",
+      "explanation": "Many long words about travel and culture end in the same few suffixes, and these suffixes decide where the strongest syllable falls. (1) Words ending in -tion or -sion are stressed on the syllable just before the ending: globaliSAtion, immiGRAtion, TRAdition → traDItion, deciSION. (2) Words ending in -ic, -ical and -ics are stressed on the syllable before the ending: auTHENtic, doMEStic, hisTORic, geoGRAPHical. (3) Words ending in -ian are stressed on the syllable before the ending: MonGOlian, CaNAdian, poliTIcian. (4) Stress shifts when the ending changes: CULture, CULtural, multiCULtural; TOURist, touRIStic; GLObal, globaliSAtion. Say the stressed syllable longer and louder, and weaken all the others to /ə/ or /ɪ/.",
+      "explanationMn": "Аялал, соёлын сэдвийн урт үгс цөөн хэдэн залгавараар төгсдөг бөгөөд залгавар нь хамгийн хүчтэй өргөлттэй үеийг тодорхойлдог. (1) -tion, -sion төгсгөлтэй үгэнд төгсгөлийн өмнөх үе өргөлттэй: globaliSAtion, immiGRAtion, traDItion. (2) -ic, -ical, -ics төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: auTHENtic, doMEStic, hisTORic. (3) -ian төгсгөлтэй үгэнд мөн төгсгөлийн өмнөх үетэд: MonGOlian, CaNAdian, poliTIcian. (4) Залгавар солигдоход өргөлт шилжинэ: CULture, CULtural, multiCULtural; TOURist, touRIStic. Өргөлттэй үеийг урт, чанга дуудаж, бусдыг сулруулж /ə/ эсвэл /ɪ/ болго.",
+      "items": [
+        {
+          "display": "globaliSAtion /ˌɡləʊbəlaɪˈzeɪʃn/",
+          "say": "globalisation",
+          "tip": "Main stress on SA (/zeɪ/). The syllable GLO has a weaker, secondary stress."
+        },
+        {
+          "display": "immiGRAtion /ˌɪmɪˈɡreɪʃn/",
+          "say": "immigration",
+          "tip": "Stress GRA. Don't stress the first syllable."
+        },
+        {
+          "display": "TRAdition → traDItional /trəˈdɪʃn/ → /trəˈdɪʃənl/",
+          "say": "tradition traditional",
+          "tip": "The stress is on DI in both words. The first syllable tra- is weak: /trə/."
+        },
+        {
+          "display": "auTHENtic /ɔːˈθentɪk/",
+          "say": "authentic",
+          "tip": "Stress THEN. The start is a long /ɔː/, and th- is /θ/ with the tongue between the teeth."
+        },
+        {
+          "display": "doMEStic /dəˈmestɪk/",
+          "say": "domestic",
+          "tip": "Stress MES. Say do- quickly as /də/."
+        },
+        {
+          "display": "MonGOlian /mɒŋˈɡəʊliən/ · CaNAdian /kəˈneɪdiən/",
+          "say": "Mongolian Canadian",
+          "tip": "-ian words: stress the syllable before the ending (GO, NA). The ending is weak."
+        },
+        {
+          "display": "TOURist /ˈtʊərɪst/ → touRIStic /ˌtʊəˈrɪstɪk/",
+          "say": "tourist touristic",
+          "tip": "Stress moves from TOUR to RIS when -ic is added."
+        },
+        {
+          "display": "CULture /ˈkʌltʃə/ → CULtural /ˈkʌltʃərəl/ → multiCULtural /ˌmʌltiˈkʌltʃərəl/",
+          "say": "culture cultural multicultural",
+          "tip": "The main stress stays on CUL in all three words; multi- has a lighter, secondary stress."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "Globalisation has changed the economy of every nation.",
+          "stress": "GlobaliSAtion has CHANGED the eCOnomy of EVery NAtion.",
+          "tip": "Stress SA in globalisation and NA in nation (-tion words). Weaken 'has' and 'of'.",
+          "difficult": [
+            "globalisation",
+            "economy",
+            "nation"
+          ]
+        },
+        {
+          "text": "Tourists want an authentic experience, not a touristic copy of the real thing.",
+          "stress": "TOURists want an auTHENtic exPERience, not a touRIStic COpy of the REAL THING.",
+          "tip": "Compare TOURist and touRIStic in the same sentence.",
+          "difficult": [
+            "authentic",
+            "touristic",
+            "experience"
+          ]
+        },
+        {
+          "text": "The Mongolian and Canadian students discussed traditional music.",
+          "stress": "The MonGOlian and CaNAdian STUdents disCUSSED traDItional MUsic.",
+          "tip": "In -ian words, stress GO and NA; in 'traditional', stress DI.",
+          "difficult": [
+            "Mongolian",
+            "Canadian",
+            "traditional"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "a lot of",
+          "spoken": "/ə ˈlɒtə/ ('a lotta')",
+          "note": "In natural speech: There are a lotta tourists. Write 'a lot of' in every kind of writing."
+        },
+        {
+          "written": "a couple of",
+          "spoken": "/ə ˈkʌpl ə/",
+          "note": "'of' is reduced to /ə/: a couple a days. Always write 'a couple of'."
+        },
+        {
+          "written": "plenty of",
+          "spoken": "/ˈplenti ə/",
+          "note": "'of' is weak: plenty a time. Write 'plenty of' in full."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-11-l1",
+      "title": "When the tourists came",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations to discuss tourism and its effects on local communities",
+        "Follow a long magazine article and identify the writer's attitude",
+        "Talk about the advantages and disadvantages of tourism for a place you know"
+      ],
+      "warmup": {
+        "intro": "Think of a place in your country that many tourists visit. Has tourism made life better or worse for the people who live there? What do you think the local people like and dislike?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence best describes a place that suffers from 'too many tourists'?",
+            "options": [
+              "Residents can hardly move through the crowded streets and rents are rising.",
+              "Hotels are empty and shops are closing.",
+              "There are few buses, but the roads are quiet.",
+              "The beaches are clean and nobody goes there."
+            ],
+            "answer": 0,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'The Town That Became a Postcard'. What is it probably about?",
+            "options": [
+              "How to cook fish",
+              "A new type of aeroplane",
+              "How a small town changed when many visitors arrived",
+              "A famous painter"
+            ],
+            "answer": 2,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "A town that 'became a postcard' is a place that has become a tourist attraction."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "tourism",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈtʊərɪzəm/",
+          "definition": "the business of providing holidays, hotels and activities for people who travel for pleasure",
+          "mn": "аялал жуулчлал, жуулчны үйлчилгээний салбар",
+          "examples": [
+            "Tourism is the biggest source of income on the island.",
+            "The government wants to promote tourism in the countryside."
+          ],
+          "collocations": [
+            "the tourism industry",
+            "mass tourism",
+            "promote tourism",
+            "a boom in tourism"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Tourism is uncountable, so don't say 'a tourism' or 'tourisms'. A person who travels is a 'tourist'.",
+          "note": "British English often says /ˈtʊərɪzəm/ or /ˈtɔːrɪzəm/. The adjective 'touristic' sounds a little negative: a 'touristic' place is made for visitors.",
+          "level": "B2",
+          "difficulty": 2
+        },
+        {
+          "word": "ecotourism",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈiːkəʊˌtʊərɪzəm/",
+          "definition": "travel that tries to protect nature and to help local people instead of harming them",
+          "mn": "байгаль орчинд ээлтэй, нутгийн иргэдэд тустай аялал жуулчлал, эко аялал",
+          "examples": [
+            "She works for an ecotourism company that runs small walking trips.",
+            "Ecotourism projects often employ local guides and limit the size of groups."
+          ],
+          "collocations": [
+            "an ecotourism project",
+            "an ecotourism lodge",
+            "promote ecotourism",
+            "responsible ecotourism"
+          ],
+          "synonyms": [
+            "sustainable tourism"
+          ],
+          "antonyms": [
+            "mass tourism"
+          ],
+          "mistake": "Not every nature holiday is ecotourism. To be ecotourism, the trip must protect the environment and benefit local people.",
+          "note": "Also written 'eco-tourism'. Some companies use the word only as advertising, so be careful with it.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "overtourism",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌəʊvəˈtʊərɪzəm/",
+          "definition": "a situation in which too many tourists visit a place and cause problems for the people who live there",
+          "mn": "хэт олон жуулчин ирснээс үүдэх асуудал, жуулчдын хэт их урсгал",
+          "examples": [
+            "Residents say that overtourism has made the old town unbearable in summer.",
+            "Several cities now charge visitors a small fee to fight overtourism."
+          ],
+          "collocations": [
+            "suffer from overtourism",
+            "tackle overtourism",
+            "the problem of overtourism",
+            "overtourism in historic cities"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Overtourism names the whole problem. The adjective 'overcrowded' only describes a place: 'The beach is overcrowded.'",
+          "note": "A fairly new word, very common in news and magazine articles about popular destinations. The stress is on TOUR: /ˌəʊvəˈtʊərɪzəm/.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "itinerary",
+          "pos": "noun",
+          "ipa": "/aɪˈtɪnərəri/",
+          "definition": "a detailed plan of a journey, with the places you will visit and the times you will be there",
+          "mn": "аяллын маршрут, хөтөлбөр, төлөвлөгөө",
+          "examples": [
+            "Our itinerary includes three days in the capital and a train trip to the coast.",
+            "Could you email me the final itinerary before we leave?"
+          ],
+          "collocations": [
+            "plan an itinerary",
+            "a detailed itinerary",
+            "a flexible itinerary",
+            "stick to the itinerary"
+          ],
+          "synonyms": [
+            "travel plan",
+            "schedule"
+          ],
+          "antonyms": [],
+          "mistake": "An itinerary is the plan with places and times, not the road you drive on. For the road, say 'route'.",
+          "note": "Stress the second syllable: iTINerary. The ending -ary is weak: /ərəri/.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "package holiday",
+          "pos": "noun",
+          "ipa": "/ˌpækɪdʒ ˈhɒlədeɪ/",
+          "definition": "a holiday sold at one price that includes the travel, the hotel and sometimes the meals",
+          "mn": "нэгдсэн үнэтэй аялал (тээвэр, байр, заримдаа хоол багтсан)",
+          "examples": [
+            "A package holiday is often cheaper than booking the flight and the hotel separately.",
+            "We went on a package holiday to the coast, and everything was organised for us."
+          ],
+          "collocations": [
+            "book a package holiday",
+            "an all-inclusive package holiday",
+            "a cheap package holiday",
+            "go on a package holiday"
+          ],
+          "synonyms": [
+            "package tour"
+          ],
+          "antonyms": [],
+          "mistake": "In British English we go ON a package holiday and we are ON holiday, not 'in holiday'.",
+          "note": "American English prefers 'vacation package'. Independent travellers sometimes use 'package holiday' with a slightly negative meaning: too organised, too many tourists.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "high season",
+          "pos": "noun",
+          "ipa": "/ˌhaɪ ˈsiːzn/",
+          "definition": "the time of year when most tourists visit a place and prices are highest",
+          "mn": "аялал жуулчлалын оргил улирал, хамгийн их жуулчин ирдэг үе",
+          "examples": [
+            "Hotels are twice as expensive in the high season.",
+            "We always travel in the low season because the beaches are empty."
+          ],
+          "collocations": [
+            "in the high season",
+            "the high season starts",
+            "book early for the high season",
+            "out of season"
+          ],
+          "synonyms": [
+            "peak season"
+          ],
+          "antonyms": [
+            "low season",
+            "off-season"
+          ],
+          "mistake": "Don't say 'top season' or 'big season'. The pair is 'high season' and 'low season'.",
+          "note": "British English uses 'high season' and 'low season'. 'Peak season' is the same idea.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "tourist trap",
+          "pos": "noun",
+          "ipa": "/ˈtʊərɪst træp/",
+          "definition": "a place that attracts many tourists but has high prices and poor quality, and exists mainly to take their money",
+          "mn": "жуулчдын мөнгийг л зорьсон, үнэтэй бөгөөд чанар муутай газар",
+          "examples": [
+            "That restaurant next to the cathedral is a tourist trap: the food is bland and the prices are crazy.",
+            "Avoid the main square. It's a complete tourist trap."
+          ],
+          "collocations": [
+            "a complete tourist trap",
+            "fall into a tourist trap",
+            "avoid tourist traps",
+            "a tourist trap restaurant"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "hidden gem"
+          ],
+          "mistake": "Don't confuse it with 'tourist attraction'. An attraction is a place worth visiting (positive); a trap is a disappointing, expensive place (negative).",
+          "note": "Informal and always critical. Good in conversation and blogs, but too informal for an essay.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "authentic",
+          "pos": "adjective",
+          "ipa": "/ɔːˈθentɪk/",
+          "definition": "real and true to the original culture or tradition; not a copy",
+          "mn": "жинхэнэ, унаган, хуурамч биш",
+          "examples": [
+            "I wanted an authentic meal, not something made only for tourists.",
+            "The market sells authentic hand-woven carpets."
+          ],
+          "collocations": [
+            "an authentic experience",
+            "authentic food",
+            "an authentic atmosphere",
+            "completely authentic"
+          ],
+          "synonyms": [
+            "genuine",
+            "real"
+          ],
+          "antonyms": [
+            "fake",
+            "artificial"
+          ],
+          "mistake": "Pronounce the th as /θ/, with your tongue between your teeth: au-THEN-tic, not au-TEN-tic.",
+          "note": "The noun is 'authenticity'. Travel writers use it all the time, sometimes without much meaning.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "off the beaten track",
+          "pos": "idiom",
+          "ipa": "/ˌɒf ðə ˌbiːtn ˈtræk/",
+          "definition": "far from the places that most tourists usually visit",
+          "mn": "жуулчдын ердийн маршрутаас хол, хүн цөөн очдог газар",
+          "examples": [
+            "We found a lovely little village off the beaten track.",
+            "If you like quiet places off the beaten track, take the mountain road."
+          ],
+          "collocations": [
+            "a place off the beaten track",
+            "go off the beaten track",
+            "an off-the-beaten-track destination",
+            "well off the beaten track"
+          ],
+          "synonyms": [
+            "remote",
+            "undiscovered"
+          ],
+          "antonyms": [
+            "touristy"
+          ],
+          "mistake": "Don't change the idiom: 'off the beaten track', not 'out of the beaten way'. A track is a path.",
+          "note": "American English often says 'off the beaten path'. Before a noun, it takes hyphens: an off-the-beaten-track village.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "preserve",
+          "pos": "verb",
+          "ipa": "/prɪˈzɜːv/",
+          "definition": "to protect something so that it stays in its original or good condition",
+          "mn": "хамгаалж хадгалах, анхны байдлаар нь үлдээх",
+          "examples": [
+            "The town has strict rules to preserve its medieval buildings.",
+            "Local people are working hard to preserve their language."
+          ],
+          "collocations": [
+            "preserve the environment",
+            "preserve a building",
+            "preserve traditions",
+            "well preserved"
+          ],
+          "synonyms": [
+            "protect",
+            "conserve"
+          ],
+          "antonyms": [
+            "destroy"
+          ],
+          "mistake": "Don't confuse 'preserve' with 'reserve'. You preserve a building but you reserve a table.",
+          "note": "Also used for food (to preserve fruit as jam). The noun is 'preservation'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "exploit",
+          "pos": "verb",
+          "ipa": "/ɪkˈsplɔɪt/",
+          "definition": "to use a person or a thing fully, often in an unfair way, to get an advantage or a profit",
+          "mn": "ашиглах (ашиг олохын тулд), мөлжих",
+          "examples": [
+            "Some companies exploit cheap labour in poor countries.",
+            "The hotel exploits the town's history to attract visitors."
+          ],
+          "collocations": [
+            "exploit workers",
+            "exploit natural resources",
+            "exploit an opportunity",
+            "exploit a situation"
+          ],
+          "synonyms": [
+            "take advantage of"
+          ],
+          "antonyms": [],
+          "mistake": "With people it is always negative (exploit workers). With opportunities it is neutral (exploit an opportunity). Don't confuse it with 'explore' (to travel through or study).",
+          "note": "The noun is 'exploitation'. In the plural, 'exploits' is a different noun meaning brave or exciting adventures.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "livelihood",
+          "pos": "noun",
+          "ipa": "/ˈlaɪvlihʊd/",
+          "definition": "the way you earn the money that you need to live",
+          "mn": "амьжиргааны эх үүсвэр, аж амьдрал",
+          "examples": [
+            "For many families, fishing was their only livelihood.",
+            "Tourism has given the villagers a new livelihood."
+          ],
+          "collocations": [
+            "earn a livelihood",
+            "lose your livelihood",
+            "threaten livelihoods",
+            "a source of livelihood"
+          ],
+          "synonyms": [
+            "income",
+            "living"
+          ],
+          "antonyms": [],
+          "mistake": "A livelihood is the whole way of earning a living, not one salary. For one payment, say 'salary' or 'wage'.",
+          "note": "Slightly formal. Common in news about communities, farming, fishing and development. The first syllable is /laɪ/, like 'live' as in 'a live concert'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-town-postcard",
+        "title": "The Town That Became a Postcard",
+        "genre": "article",
+        "source": "Magazine feature. The town, the people and the figures in this text are invented.",
+        "text": [
+          "Twenty years ago, Port Alder was a quiet fishing town of about three thousand people on a rocky coast. Visitors were rare, and the few who came stayed a night or two before moving on. Today, more than four hundred thousand people visit every year, and the whole town has been rebuilt around them. Port Alder is a textbook case of how tourism can transform a place within a single generation.",
+          "The change began when a travel programme called the town 'a hidden gem' and a budget airline opened a route to the nearest airport. Package holidays soon followed. Tour operators discovered that the more hotels they built, the more customers they could sell, and the number of beds in the town has risen from two hundred to over four thousand. A great deal of money has arrived with the visitors. Many families who once depended on fishing now earn their livelihood from guesthouses, restaurants and boat trips, and several told me they are far better off than their parents were.",
+          "But success has a price. During the high season, from July to September, the streets are so crowded that residents sometimes cannot reach the supermarket, and the old harbour is almost impossible to cross. Rents have risen so quickly that few young locals can afford to live in the town where they grew up, because owners prefer to let their flats to tourists, who pay three times as much as a tenant. A number of traditional shops have been replaced by stalls selling cheap souvenirs made thousands of kilometres away. Critics use a new word for what is happening here: overtourism, a situation in which a place receives more visitors than it can comfortably cope with.",
+          "Some residents say that Port Alder is turning into a tourist trap, a town that exists mainly to take money from visitors, with overpriced restaurants and nothing authentic left. 'Tourists come to see a fishing town,' says harbour-master Elena Marsh, 'but there are fewer fishing boats every year. We are exploiting the very thing that attracted people here, and soon there will be nothing left to see.'",
+          "The town council is now trying to find a balance. It has limited the number of cruise ships that can dock each week, introduced a small daily charge for day-trippers and, most importantly, started a scheme to preserve the old harbour and its working boats. Meanwhile, a small group of residents has set up an ecotourism project. Guests stay in family homes, join the fishermen at dawn and walk the cliff paths with a local guide, in groups of no more than eight. The trips cost nearly twice as much as a standard excursion, yet they are fully booked months in advance.",
+          "Not everyone is convinced. Some say the project is too small to make a difference, while others fear that it will simply become another product to sell. What is clear is that travellers have a choice. Those who want a more authentic experience can skip the crowded centre, plan their itinerary around the quieter months and look for places off the beaten track. The more carefully visitors choose, the better the chance that towns like Port Alder will still be worth visiting in twenty years."
+        ],
+        "glossary": [
+          {
+            "term": "textbook case",
+            "meaning": "a perfect example of something",
+            "mn": "жинхэнэ жишээ, сонгодог тохиолдол"
+          },
+          {
+            "term": "day-tripper",
+            "meaning": "a visitor who comes for one day and does not stay the night",
+            "mn": "нэг өдрийн аялагч"
+          },
+          {
+            "term": "harbour-master",
+            "meaning": "the official who is in charge of a port",
+            "mn": "боомтын даамал"
+          },
+          {
+            "term": "dock",
+            "meaning": "(of a ship) to arrive at a port and tie up there",
+            "mn": "боомтод ирж зогсох"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main idea of the article?",
+            "options": [
+              "Port Alder is the most beautiful town on the coast.",
+              "Fishing is no longer possible in Port Alder.",
+              "Tourists should avoid all small towns.",
+              "Tourism has brought money to Port Alder, but also serious problems that people are now trying to manage."
+            ],
+            "answer": 3,
+            "explanation": "The article describes the benefits and the costs of tourism and ends with the attempts to find a balance."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Port Alder now has more than four hundred thousand residents.",
+            "answer": "false",
+            "explanation": "Paragraph 1: about three thousand people live there; four hundred thousand is the number of visitors every year."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The number of beds for tourists in the town has risen to more than four thousand.",
+            "answer": "true",
+            "explanation": "Paragraph 2: 'from two hundred to over four thousand'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The town council plans to build a new airport.",
+            "answer": "not_given",
+            "explanation": "The article mentions an airport only as the place where the budget airline lands."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "What is the largest number of guests allowed in one ecotourism group?",
+            "answers": [
+              "eight",
+              "8",
+              "eight people",
+              "eight guests",
+              "8 people",
+              "no more than eight"
+            ],
+            "explanation": "Paragraph 5: 'in groups of no more than eight'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to the article, why can few young locals afford a home in the town?",
+            "options": [
+              "Wages in the town have fallen.",
+              "Owners prefer to rent their flats to tourists, who pay more.",
+              "The council has stopped all new building.",
+              "Most young people prefer to live in hotels."
+            ],
+            "answer": 1,
+            "explanation": "Paragraph 3: owners let their flats to tourists, 'who pay three times as much as a tenant'."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Tourism has given many families a new {1}, but rents have {2} so quickly that few young locals can afford a home. To reduce crowding, the council has limited the number of {3} ships that can dock each week.",
+            "bank": [
+              "livelihood",
+              "risen",
+              "cruise",
+              "fallen",
+              "fishing"
+            ],
+            "answers": [
+              "livelihood",
+              "risen",
+              "cruise"
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does Elena Marsh mean by 'We are exploiting the very thing that attracted people here'?",
+            "options": [
+              "The fishermen are earning too much money.",
+              "The harbour is being cleaned for the tourists.",
+              "Tourists are being treated unfairly by the town.",
+              "The town is using up what made it special in the first place."
+            ],
+            "answer": 3,
+            "explanation": "The fishing town attracted visitors, but there are fewer fishing boats each year, so the attraction is disappearing."
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 2, the phrase 'a hidden gem' describes a place that is…",
+            "options": [
+              "wonderful but not yet well known",
+              "dangerous and difficult to reach",
+              "very old and expensive",
+              "popular with film directors"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the ecotourism project?",
+            "options": [
+              "Strongly critical",
+              "Interested, but realistic about its limits",
+              "Completely enthusiastic",
+              "Not interested"
+            ],
+            "answer": 1,
+            "explanation": "The writer describes its success but also reports that some people think it is too small or will become another product."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The council wants to ___ the old harbour so that future generations can see it.",
+          "answers": [
+            "preserve"
+          ],
+          "options": [
+            "reserve",
+            "exploit",
+            "preserve",
+            "explore"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "What is a 'tourist trap'?",
+          "options": [
+            "A place visitors enjoy because it is cheap and genuine",
+            "A guide who helps tourists",
+            "A place that mainly takes money from tourists, with high prices and poor quality",
+            "A bus that takes tourists to the airport"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "authentic",
+              "real, not a copy"
+            ],
+            [
+              "livelihood",
+              "the way you earn your living"
+            ],
+            [
+              "itinerary",
+              "a detailed plan of a journey"
+            ],
+            [
+              "overtourism",
+              "too many visitors causing problems"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "We wanted to find a quiet village ___, far from the crowds.",
+          "options": [
+            "in the high season",
+            "on a package holiday",
+            "in a tourist trap",
+            "off the beaten track"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "prompt": "According to the article, ecotourism groups in Port Alder have no more than eight guests.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses 'exploit' in a negative way?",
+          "options": [
+            "Some employers exploit young workers by paying them very little.",
+            "She exploited the sunny weather and spent the day outdoors.",
+            "We should exploit this opportunity to learn something new.",
+            "He exploited his skills to win the competition."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l2",
+      "title": "Few, little, fewer, less: a connected world",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use quantifiers and determiners accurately with countable, uncountable, singular and plural nouns",
+        "Choose the correct verb form after each, every, a number of and the number of",
+        "Use 9 words for trade, business and globalisation",
+        "Give and support an opinion about globalisation with precise quantities"
+      ],
+      "warmup": {
+        "intro": "Look at the label on your clothes, your phone or your breakfast. How many countries were involved in making it? What does that tell you about the world economy?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "There are much factories in the region.",
+              "There are many factories in the region.",
+              "There is many factories in the region.",
+              "There are a lot factories in the region."
+            ],
+            "answer": 1,
+            "skill": "grammar"
+          },
+          {
+            "type": "mcq",
+            "prompt": "A 'multinational' is a company that…",
+            "options": [
+              "sells only in its own country",
+              "is owned by the government",
+              "operates in several countries",
+              "has only one shop"
+            ],
+            "answer": 2,
+            "skill": "vocabulary"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "globalisation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+          "definition": "the process by which businesses, ideas and cultures spread around the world, so that countries become more connected",
+          "mn": "даяарчлал, улс орнуудын эдийн засаг, соёл улам нягт холбогдох үйл явц",
+          "examples": [
+            "Globalisation has made it easy to buy products from the other side of the world.",
+            "Many people believe that globalisation helps rich countries more than poor ones."
+          ],
+          "collocations": [
+            "the effects of globalisation",
+            "economic globalisation",
+            "a critic of globalisation",
+            "accelerate globalisation"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: don't say 'a globalisation'. The adjective is 'global' and the verb is 'globalise'.",
+          "note": "British spelling -isation; American spelling is globalization. The main stress is on the syllable 'SA'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "multinational",
+          "pos": "noun / adjective",
+          "ipa": "/ˌmʌltiˈnæʃnəl/",
+          "definition": "a very large company that does business in many countries",
+          "mn": "үндэстэн дамнасан компани",
+          "examples": [
+            "A multinational can move its factories to wherever labour is cheapest.",
+            "Small local shops find it hard to compete with multinationals."
+          ],
+          "collocations": [
+            "a multinational company",
+            "a multinational corporation",
+            "work for a multinational",
+            "a global multinational"
+          ],
+          "synonyms": [
+            "a global company"
+          ],
+          "antonyms": [],
+          "mistake": "'International' means between countries. A 'multinational' is a company with branches or factories in several countries.",
+          "note": "As a noun it is informal and common in news: 'the big multinationals'. Stress the third syllable: multiNAtional.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "import",
+          "pos": "verb / noun",
+          "ipa": "/ɪmˈpɔːt/ (verb), /ˈɪmpɔːt/ (noun)",
+          "definition": "to bring goods into a country from abroad to sell them; (noun) goods that are brought in from abroad",
+          "mn": "импортлох, гадаадаас оруулж ирэх; импорт",
+          "examples": [
+            "The country imports most of its oil because it has very little of its own.",
+            "Cheap imports have made life difficult for local farmers."
+          ],
+          "collocations": [
+            "import goods",
+            "rely on imports",
+            "a ban on imports",
+            "imports from abroad"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "export"
+          ],
+          "mistake": "The stress changes: the verb is imPORT, the noun is IMport. Learners often stress the verb on the first syllable.",
+          "note": "The preposition is 'from': to import coffee FROM Brazil. Don't say 'import to' for the country that buys.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "export",
+          "pos": "verb / noun",
+          "ipa": "/ɪkˈspɔːt/ (verb), /ˈekspɔːt/ (noun)",
+          "definition": "to sell goods to another country; (noun) goods that are sold abroad",
+          "mn": "экспортлох, гадаад руу гаргах; экспорт",
+          "examples": [
+            "The country exports coffee and tea to more than forty markets.",
+            "Wool is still the island's most important export."
+          ],
+          "collocations": [
+            "export goods",
+            "a major export",
+            "an export market",
+            "a ban on exports"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "import"
+          ],
+          "mistake": "The stress changes: the verb is exPORT, the noun is EXport. Use 'to' for the destination: export wool to Japan.",
+          "note": "Imports and exports are often called together 'trade': a country with more exports than imports has a trade surplus.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "supply chain",
+          "pos": "noun",
+          "ipa": "/səˈplaɪ tʃeɪn/",
+          "definition": "all the companies and steps involved in making a product and delivering it to the customer",
+          "mn": "нийлүүлэлтийн сүлжээ, бүтээгдэхүүн хэрэглэгчид хүрэх бүх шат",
+          "examples": [
+            "A single phone can have a supply chain that crosses ten countries.",
+            "The storm disrupted the supply chain, and the shops ran out of toys."
+          ],
+          "collocations": [
+            "a global supply chain",
+            "disrupt the supply chain",
+            "supply chain problems",
+            "a long supply chain"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Chain' here means a connected series of steps, not a chain of shops. For shops, say 'a chain of supermarkets'.",
+          "note": "Very common in business news since transport delays have often caused shortages.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "tariff",
+          "pos": "noun",
+          "ipa": "/ˈtærɪf/",
+          "definition": "a tax that a government puts on goods that come into the country from abroad",
+          "mn": "гаалийн татвар, импортын татвар",
+          "examples": [
+            "The government put a heavy tariff on imported steel to protect local factories.",
+            "Lower tariffs make foreign goods cheaper for shoppers."
+          ],
+          "collocations": [
+            "impose a tariff",
+            "remove tariffs",
+            "a tariff on steel",
+            "import tariffs"
+          ],
+          "synonyms": [
+            "import duty"
+          ],
+          "antonyms": [],
+          "mistake": "A tariff is only a tax on imports crossing the border. For a general tax, say 'tax'. For a transport price, say 'fare'.",
+          "note": "In a British hotel, 'tariff' can also mean the list of prices, but in news and economics it means a tax on imports.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "free trade",
+          "pos": "noun",
+          "ipa": "/ˌfriː ˈtreɪd/",
+          "definition": "buying and selling goods between countries without limits such as taxes on imports",
+          "mn": "чөлөөт худалдаа",
+          "examples": [
+            "Supporters of free trade say that it lowers prices for everybody.",
+            "The two countries signed a free trade agreement last spring."
+          ],
+          "collocations": [
+            "a free trade agreement",
+            "a free trade zone",
+            "support free trade",
+            "oppose free trade"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "protectionism"
+          ],
+          "mistake": "'Free' means 'without limits' here, not 'costing nothing'. Don't mix it up with 'fair trade'.",
+          "note": "Written as two words, with no hyphen when used as a noun: 'free trade'; before a noun, 'a free-trade deal' is also seen.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "fair trade",
+          "pos": "noun / adjective",
+          "ipa": "/ˌfeə ˈtreɪd/",
+          "definition": "a system in which producers in poorer countries are paid a fair price for what they sell",
+          "mn": "шударга худалдаа (үйлдвэрлэгчид зохистой үнэ авдаг тогтолцоо)",
+          "examples": [
+            "I buy fair trade coffee because the farmers receive a better price.",
+            "Fair trade products usually cost a little more than ordinary ones."
+          ],
+          "collocations": [
+            "fair trade coffee",
+            "a fair trade label",
+            "fair trade products",
+            "buy fair trade"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Free trade = no limits between countries; fair trade = producers get a fair payment. They are different ideas.",
+          "note": "In Britain you will see the official label 'Fairtrade' on coffee, tea, bananas and chocolate.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "interdependent",
+          "pos": "adjective",
+          "ipa": "/ˌɪntədɪˈpendənt/",
+          "definition": "relying on each other; each needing the other",
+          "mn": "харилцан хамааралтай",
+          "examples": [
+            "Modern economies are so interdependent that a crisis in one country can affect many others.",
+            "Farmers and shopkeepers are interdependent: neither can survive without the other."
+          ],
+          "collocations": [
+            "closely interdependent",
+            "increasingly interdependent",
+            "interdependent economies",
+            "mutually interdependent"
+          ],
+          "synonyms": [
+            "interconnected"
+          ],
+          "antonyms": [
+            "independent"
+          ],
+          "mistake": "Don't confuse it with 'independent'. The prefix inter- means 'between': each depends on the other. The noun is 'interdependence'.",
+          "note": "A common word in essays about globalisation: the world is becoming more and more interdependent.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "quantifiers-determiners",
+      "speaking": {
+        "id": "s-globalisation-opinion",
+        "type": "opinion",
+        "prompt": "Does globalisation help ordinary people? Give your opinion and support it with examples. Try to use at least five different quantifiers or determiners (for example a great deal of, a number of, few, fewer, most of the, each, every, others).",
+        "promptMn": "Даяарчлал жирийн хүмүүст тус болдог уу? Санал бодлоо хэлж, жишээгээр нотол. Дор хаяж таван өөр quantifier эсвэл determiner (жишээ нь a great deal of, a number of, few, fewer, most of the, each, every, others) хэрэглэхийг хичээ.",
+        "points": [
+          "Your opinion in one sentence",
+          "A benefit of globalisation for ordinary people (cheaper goods, more choice, jobs)",
+          "A cost (lost jobs, long supply chains, loss of local shops)",
+          "An example from your own country or daily life",
+          "A balanced conclusion"
+        ],
+        "phrases": [
+          "There is no doubt that…",
+          "A great deal of…",
+          "A number of people argue that…",
+          "Most of the products I use…",
+          "Some people benefit, but others…",
+          "On balance, …"
+        ],
+        "targetWords": [
+          "globalisation",
+          "multinational",
+          "import",
+          "export",
+          "supply chain",
+          "interdependent"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "In my view, globalisation has helped most ordinary people, although not all of them. A great deal of what I use every day comes from abroad. My phone was made in several countries, and each part of it travels through a long supply chain. Because of this, goods are much cheaper than they were for my parents, and we have far more choice. A number of multinationals have also opened offices in my country, which has created jobs for young graduates. However, there is a cost. Fewer small local shops survive, and every year a few traditional factories close because they can't compete with cheap imports. Some workers find new jobs quickly, but others are left without any income for months. So the benefits are real, yet they are not shared equally. On balance, I think globalisation is positive, but governments should do much more to help the people who lose out."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A tax that a government puts on goods coming into the country is called a ___.",
+          "options": [
+            "fare",
+            "tariff",
+            "loan",
+            "livelihood"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The country has very little oil of its own, so it ___ most of it from abroad.",
+          "answers": [
+            "imports"
+          ],
+          "options": [
+            "imports",
+            "exports",
+            "preserves",
+            "exploits"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the terms with their meanings.",
+          "pairs": [
+            [
+              "free trade",
+              "trade between countries with no limits such as import taxes"
+            ],
+            [
+              "fair trade",
+              "producers are paid a fair price"
+            ],
+            [
+              "supply chain",
+              "all the steps that bring a product to the customer"
+            ],
+            [
+              "interdependent",
+              "each one needs the other"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Every factory has its own supply chain.",
+            "Every factories has its own supply chain.",
+            "Each of the factories have its own supply chain.",
+            "Every factory have their own supply chain."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The number of multinational companies have grown rapidly.",
+          "answers": [
+            "The number of multinational companies has grown rapidly."
+          ],
+          "explanation": "the number of + singular verb."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Imports have become cheaper, so consumers spend ___ money on local goods than they used to.",
+          "answers": [
+            "less"
+          ],
+          "options": [
+            "fewer",
+            "many",
+            "less",
+            "few"
+          ],
+          "explanation": "Money is uncountable: less."
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l3",
+      "title": "A street with a dozen languages",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed radio interview about how a city neighbourhood has changed",
+        "Use 9 words for migration, identity and cultural change (multicultural, assimilate, indigenous, revive)",
+        "Put the stress on the right syllable in -tion, -ic and -ian words",
+        "Discuss how travel, trade and migration have changed the place where you live"
+      ],
+      "warmup": {
+        "intro": "Think about the street or neighbourhood where you live. What was different there fifteen or twenty years ago? Which changes did you notice first: shops, food, languages, people, buildings?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "A city that has people, food and ideas from all over the world is described as…",
+            "options": [
+              "indigenous",
+              "interdependent",
+              "authentic",
+              "cosmopolitan"
+            ],
+            "answer": 3,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear a sociologist talk about one neighbourhood. What do you think she will mainly discuss?",
+            "options": [
+              "How to build a bridge",
+              "The history of a football club",
+              "How the area changed when people from different countries moved there",
+              "A recipe for bread"
+            ],
+            "answer": 2,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "multicultural",
+          "pos": "adjective",
+          "ipa": "/ˌmʌltiˈkʌltʃərəl/",
+          "definition": "including people from many different cultures and backgrounds",
+          "mn": "олон соёлт, олон үндэстэн хамт амьдардаг",
+          "examples": [
+            "She grew up in a multicultural neighbourhood and has friends from all over the world.",
+            "A multicultural classroom can be a great place to learn about other customs."
+          ],
+          "collocations": [
+            "a multicultural society",
+            "a multicultural city",
+            "a multicultural classroom",
+            "multicultural education"
+          ],
+          "synonyms": [
+            "culturally diverse"
+          ],
+          "antonyms": [],
+          "mistake": "Don't confuse it with 'multinational' (a company that works in many countries). Stress the third syllable: multiCULtural.",
+          "note": "The noun is 'multiculturalism'. Politicians sometimes argue about it, so the word can be controversial.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "cosmopolitan",
+          "pos": "adjective",
+          "ipa": "/ˌkɒzməˈpɒlɪtən/",
+          "definition": "having people and influences from many parts of the world; open to the ideas of other cultures",
+          "mn": "дэлхийн олон орны хүн, нөлөөгөөр баялаг; нээлттэй, олон улсын",
+          "examples": [
+            "It is a lively, cosmopolitan city with restaurants from every continent.",
+            "Her cosmopolitan outlook comes from living in five different countries."
+          ],
+          "collocations": [
+            "a cosmopolitan city",
+            "a cosmopolitan atmosphere",
+            "a cosmopolitan outlook",
+            "a cosmopolitan crowd"
+          ],
+          "synonyms": [
+            "international",
+            "worldly"
+          ],
+          "antonyms": [
+            "provincial",
+            "narrow-minded"
+          ],
+          "mistake": "Stress the fourth syllable: cosmoPOLitan, not COSmopolitan.",
+          "note": "A positive word. It describes places, people or attitudes. It is slightly more formal than 'international'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "immigrant",
+          "pos": "noun",
+          "ipa": "/ˈɪmɪɡrənt/",
+          "definition": "a person who has come to live permanently in a country that is not their own",
+          "mn": "цагаач, өөр улсад байнга суурьшихаар ирсэн хүн",
+          "examples": [
+            "Her grandparents were immigrants who opened a small bakery.",
+            "Many immigrants learn the language quickly because they need it for work."
+          ],
+          "collocations": [
+            "a recent immigrant",
+            "an immigrant community",
+            "first-generation immigrants",
+            "immigrant workers"
+          ],
+          "synonyms": [
+            "newcomer"
+          ],
+          "antonyms": [
+            "emigrant"
+          ],
+          "mistake": "An immigrant comes IN to a country; an emigrant goes OUT of a country. Both words describe the same person from different sides.",
+          "note": "Neutral, but be careful with the tone. 'Migrant' is a wider word for anyone who moves, including for short periods.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "expat",
+          "pos": "noun",
+          "ipa": "/ˈekspæt/",
+          "definition": "a person who lives in a foreign country for a period of time, usually because of work",
+          "mn": "ажил, албаар гадаадад түр амьдарч буй хүн, экспат",
+          "examples": [
+            "Many expats in the city meet every Friday at the same café.",
+            "He has lived as an expat for six years, but he still feels like a visitor."
+          ],
+          "collocations": [
+            "an expat community",
+            "expat life",
+            "an expat teacher",
+            "expat workers"
+          ],
+          "synonyms": [
+            "expatriate"
+          ],
+          "antonyms": [],
+          "mistake": "'Expat' is not used for everybody who lives abroad. It usually describes professionals who plan to return home; people who settle for good are called 'immigrants'.",
+          "note": "Short for 'expatriate'. Informal. Some people find the difference between 'expat' and 'immigrant' unfair, so use it carefully.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "assimilate",
+          "pos": "verb",
+          "ipa": "/əˈsɪməleɪt/",
+          "definition": "to become part of a society by taking on its customs, language and way of life",
+          "mn": "шингэх, нийгэмд уусан нэгдэх, шинэ соёлыг өөриймсөх",
+          "examples": [
+            "Some immigrant families assimilate quickly, while others keep their own traditions.",
+            "It took her several years to assimilate into the local community."
+          ],
+          "collocations": [
+            "assimilate into society",
+            "fail to assimilate",
+            "assimilate quickly",
+            "be expected to assimilate"
+          ],
+          "synonyms": [
+            "fit in",
+            "integrate"
+          ],
+          "antonyms": [],
+          "mistake": "Use 'into' (or 'to') after it: assimilate into a culture, not 'assimilate with a culture'.",
+          "note": "The noun is 'assimilation'. It can suggest that a person loses their own culture, so many experts prefer the word 'integrate'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "indigenous",
+          "pos": "adjective",
+          "ipa": "/ɪnˈdɪdʒənəs/",
+          "definition": "belonging to a place from the earliest times; (indigenous people) the first people to live in a region",
+          "mn": "уугуул, тухайн нутгийн унаган",
+          "examples": [
+            "The museum tells the story of the region's indigenous people.",
+            "Indigenous languages are disappearing in many parts of the world."
+          ],
+          "collocations": [
+            "indigenous people",
+            "indigenous culture",
+            "indigenous languages",
+            "an indigenous community"
+          ],
+          "synonyms": [
+            "native"
+          ],
+          "antonyms": [
+            "foreign",
+            "imported"
+          ],
+          "mistake": "The stress is on the second syllable: inDIGenous. For people, 'indigenous' is the respectful word; 'native people' can sound old-fashioned.",
+          "note": "Also used for plants and animals that naturally belong to a place: 'indigenous trees'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dialect",
+          "pos": "noun",
+          "ipa": "/ˈdaɪəlekt/",
+          "definition": "a form of a language spoken in one region, with its own words and grammar",
+          "mn": "аялга, нутгийн аялга",
+          "examples": [
+            "My grandmother speaks a dialect that outsiders find hard to understand.",
+            "Many dialect words disappear when young people move to the cities."
+          ],
+          "collocations": [
+            "a local dialect",
+            "a regional dialect",
+            "speak in dialect",
+            "dialect words"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "standard language"
+          ],
+          "mistake": "A dialect is not the same as an accent. An accent is only about pronunciation; a dialect also has its own vocabulary and grammar.",
+          "note": "Not an insult. Everyone speaks a dialect of their language, even those who use the 'standard' form.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "revive",
+          "pos": "verb",
+          "ipa": "/rɪˈvaɪv/",
+          "definition": "to bring something back to life, use or popularity after it almost disappeared",
+          "mn": "сэргээх, дахин амилуулах",
+          "examples": [
+            "The school is trying to revive the old folk songs of the region.",
+            "A group of young designers has revived the art of traditional embroidery."
+          ],
+          "collocations": [
+            "revive a tradition",
+            "revive a language",
+            "revive the local economy",
+            "revive interest in something"
+          ],
+          "synonyms": [
+            "bring back",
+            "restore"
+          ],
+          "antonyms": [
+            "abandon"
+          ],
+          "mistake": "Don't confuse 'revive' with 'review' or 'revise'. 'Revive' means to bring back to life. The noun is 'revival'.",
+          "note": "Also used for people: 'The paramedics revived the man who had fainted.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "diaspora",
+          "pos": "noun",
+          "ipa": "/daɪˈæspərə/",
+          "definition": "a large group of people from the same country or culture who live in other parts of the world",
+          "mn": "диаспор, эх орноосоо гадна амьдардаг нэг үндэстний хүмүүс",
+          "examples": [
+            "The country's diaspora sends home large amounts of money every year.",
+            "Members of the diaspora often keep in touch with relatives through video calls."
+          ],
+          "collocations": [
+            "the Irish diaspora",
+            "a large diaspora",
+            "diaspora communities",
+            "members of the diaspora"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Stress the second syllable: diASpora. It is usually used with 'the' and takes a singular verb: 'the diaspora is growing'.",
+          "note": "A fairly formal word, common in news and academic writing about migration.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-elm-quarter",
+        "title": "How a neighbourhood changes",
+        "kind": "interview",
+        "context": "On a radio programme about city life, the presenter Chris talks to the sociologist Dr Fiona Walsh, who has studied one district of the (imaginary) northern city of Redmoor for ten years.",
+        "speakers": [
+          {
+            "name": "Chris",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Fiona",
+            "voice": "female",
+            "accent": "en-IE"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Chris",
+            "text": "Welcome back to City Life. Today we're asking how neighbourhoods change, and who changes them. My guest is Dr Fiona Walsh, a sociologist who has spent ten years studying Elm Quarter, a district in the northern city of Redmoor. Fiona, welcome."
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Thanks, Chris. It's lovely to be here."
+          },
+          {
+            "speaker": "Chris",
+            "text": "So, let's start with the obvious question. What's Elm Quarter like today?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Well, if you walked down Cotton Street on a Saturday, you'd hear at least a dozen languages. There's a Polish bakery next to a Ghanaian restaurant, a Vietnamese noodle bar, and a barber's shop run by a family from Turkey. It's about as multicultural as a neighbourhood gets. And lately it's become rather cosmopolitan too, because young professionals from all over the world are moving in."
+          },
+          {
+            "speaker": "Chris",
+            "text": "I gather it wasn't always like that."
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Not at all. In nineteen ninety, it was mostly a working-class area, and the biggest employer was the textile mill. When the mill closed, a lot of families moved away and rents fell. That's when the first immigrants arrived. They could afford the flats, and they started small shops, because there was nobody else willing to take the empty buildings."
+          },
+          {
+            "speaker": "Chris",
+            "text": "And did the newcomers assimilate? Did they become, you know, like everyone else?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "That's the interesting part. The old idea was that immigrants should assimilate, drop their customs and just blend in. What I found is much more complicated. The children of those first families speak the local Redmoor dialect at school, with the accent and everything, but at home they speak their parents' language. They're completely comfortable in both worlds. So I'd say integration is a better word than assimilation."
+          },
+          {
+            "speaker": "Chris",
+            "text": "What about the people who were already living there? Were they happy about the changes?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Mixed, honestly. A number of older residents felt that the area was changing too fast. One woman told me she'd lost her old pub, which had turned into a coffee shop, and she missed it terribly. But many others say the neighbourhood's livelier than it's ever been, and that they've learnt a great deal from their neighbours."
+          },
+          {
+            "speaker": "Chris",
+            "text": "You also mention a growing expat community. Do they mix with the locals?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Not as much as you'd hope. Most of the expats are on contracts of two or three years, and they tend to socialise with each other. It can become a bit of a bubble. That's not their fault, really. When you know you're leaving soon, it's hard to put down roots."
+          },
+          {
+            "speaker": "Chris",
+            "text": "Is there anything that surprised you during your research?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Yes, the way the diaspora communities stay in touch with home. Families have video calls with relatives abroad every week, they send money back, and they bring ideas back with them. Elm Quarter is connected to dozens of places at once. And here's something nice. Elsewhere in the world, indigenous communities have been working to revive languages that were nearly lost. Something similar happened here on a small scale, when a local school revived the old Redmoor songs. The children now sing them at the summer festival, alongside songs from their parents' countries."
+          },
+          {
+            "speaker": "Chris",
+            "text": "That's lovely. So, what can other cities learn from Elm Quarter?"
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Give people places to meet: markets, schools, sports clubs. The more people mix, the less they fear each other. And don't expect a neighbourhood to stay the same. Change isn't the enemy. Change without conversation is."
+          },
+          {
+            "speaker": "Chris",
+            "text": "Dr Fiona Walsh, thank you very much."
+          },
+          {
+            "speaker": "Fiona",
+            "text": "Thank you, Chris."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "Why the textile industry in Redmoor failed",
+              "How to learn several languages quickly",
+              "The best restaurants in Redmoor",
+              "How one neighbourhood has changed as people from different countries have settled there"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Dr Walsh's overall view of change in Elm Quarter?",
+            "options": [
+              "Completely negative",
+              "She has no opinion",
+              "Mostly positive, but aware of problems",
+              "Completely positive, with no problems"
+            ],
+            "answer": 2,
+            "explanation": "She describes both the benefits and the worries of residents, and ends with advice for other cities."
+          }
+        ],
+        "detail": [
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "For how many years has Dr Walsh studied Elm Quarter?",
+            "answers": [
+              "ten",
+              "10",
+              "ten years",
+              "10 years"
+            ],
+            "explanation": "Chris says she 'has spent ten years studying Elm Quarter'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why did the first immigrants move into the area?",
+            "options": [
+              "The textile mill offered them jobs.",
+              "Rents had fallen after the mill closed.",
+              "The council paid them to come.",
+              "They already had relatives there."
+            ],
+            "answer": 1
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Dr Walsh thinks 'integration' describes the children of the first immigrants better than 'assimilation'.",
+            "answer": "true",
+            "explanation": "'I'd say integration is a better word than assimilation.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What do the children of the first immigrant families do?",
+            "options": [
+              "They speak the local dialect at school and their parents' language at home.",
+              "They have forgotten their parents' language.",
+              "They refuse to speak the local dialect.",
+              "They only speak to other children from their parents' country."
+            ],
+            "answer": 0
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "All of the older residents are unhappy about the changes in the neighbourhood.",
+            "answer": "false",
+            "explanation": "She says opinions are mixed, and many people say the neighbourhood is livelier than ever."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Expats mix with their neighbours more than any other group does.",
+            "answer": "false",
+            "explanation": "She says they tend to socialise with each other, in a bit of a bubble."
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "Dr Walsh says that the more people mix, the less they ___ each other.",
+            "answers": [
+              "fear"
+            ],
+            "explanation": "'The more people mix, the less they fear each other.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does Dr Walsh mean by 'Change isn't the enemy. Change without conversation is'?",
+            "options": [
+              "Change is fine if people talk to each other, but harmful if they don't.",
+              "Neighbourhoods should never change.",
+              "Conversation is the cause of change.",
+              "Cities should stop immigration."
+            ],
+            "answer": 0
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "as multicultural as a neighbourhood gets",
+            "meaning": "as multicultural as it is possible for a neighbourhood to be",
+            "mn": "нэг хороолол болж чадах хамгийн олон соёлтой нь"
+          },
+          {
+            "phrase": "blend in",
+            "meaning": "to look and behave like the people around you so that you are not noticed",
+            "mn": "бусадтай уусан нийлэх, ялгарахгүй байх"
+          },
+          {
+            "phrase": "a bit of a bubble",
+            "meaning": "a closed group that has little contact with the world outside it",
+            "mn": "гадаад ертөнцөөс тусгаарлагдсан хаалттай бүлэг"
+          },
+          {
+            "phrase": "put down roots",
+            "meaning": "to settle in a place and start to feel that you belong there",
+            "mn": "нутагшиж, суурьших"
+          }
+        ]
+      },
+      "pronunciation": "stress-tion-ic-ian",
+      "speaking": {
+        "id": "s-neighbourhood-change",
+        "type": "discussion",
+        "prompt": "How has the place where you live changed in the last twenty years because of travel, trade or migration? Describe two or three changes, explain whether you think they are positive or negative, and say what you think a place should do to keep its own identity.",
+        "promptMn": "Сүүлийн хорин жилд таны амьдардаг газар аялал, худалдаа, цагаачлалын нөлөөгөөр хэрхэн өөрчлөгдсөн бэ? Хоёр, гурван өөрчлөлтийг дүрсэл, эерэг үү, сөрөг үү гэдгийг тайлбарла, мөн нэг газар өөрийн онцлогоо хадгалахын тулд юу хийх ёстой гэж боддогоо хэл.",
+        "points": [
+          "A change you have noticed (shops, food, languages, buildings)",
+          "Who or what caused it (travel, trade, migration, the internet)",
+          "Is it positive, negative, or both?",
+          "An example from a person you know",
+          "What a place can do to keep its identity"
+        ],
+        "phrases": [
+          "The most noticeable change is…",
+          "This is largely due to…",
+          "On the positive side, …",
+          "What worries me is that…",
+          "Personally, I think a place should…"
+        ],
+        "targetWords": [
+          "multicultural",
+          "cosmopolitan",
+          "immigrant",
+          "assimilate",
+          "revive",
+          "dialect"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "The most noticeable change in my city is the food. Twenty years ago, there were very few foreign restaurants, but now you can find Korean, Italian and Indian places on almost every street. This is largely due to travel and to the internet: people see new things abroad and online, and they want to try them at home. On the positive side, the city has become more cosmopolitan, and young people are open to different ideas. What worries me is that some old traditions are being forgotten. My grandmother speaks a dialect that hardly anybody under thirty understands, and a number of traditional craft shops have closed. I think a place should enjoy new influences but also revive its own traditions, for example by teaching the dialect and the old songs in schools. If people feel proud of their roots, they can welcome other cultures without losing their own."
+      },
+      "quiz": [
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "Match to make common phrases.",
+          "pairs": [
+            [
+              "revive",
+              "a dying language"
+            ],
+            [
+              "assimilate",
+              "into the local community"
+            ],
+            [
+              "a cosmopolitan",
+              "city"
+            ],
+            [
+              "indigenous",
+              "people"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The language was almost forgotten, but a group of volunteers hopes to ___ it.",
+          "answers": [
+            "revive"
+          ],
+          "options": [
+            "assimilate",
+            "import",
+            "preserve",
+            "revive"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "What is the difference between a dialect and an accent?",
+          "options": [
+            "A dialect is a different language.",
+            "An accent is only about pronunciation; a dialect also has its own words and grammar.",
+            "There is no difference.",
+            "An accent is used only in writing."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Where is the main stress in 'cosmopolitan'?",
+          "options": [
+            "COS-mo-pol-i-tan",
+            "cos-MO-pol-i-tan",
+            "cos-mo-POL-i-tan",
+            "cos-mo-pol-I-tan"
+          ],
+          "answer": 2,
+          "explanation": "The main stress is on POL: cosmoPOLitan."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "prompt": "Dr Walsh says that a local school revived old Redmoor songs.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Someone who lives abroad for two or three years because of a job, and then plans to go home, is usually called an…",
+          "options": [
+            "indigenous person",
+            "immigrant",
+            "emigrant",
+            "expat"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l4",
+      "title": "Is globalisation destroying local cultures?",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words and phrases to write about cultural change, tradition and mixing of cultures",
+        "Make advanced comparisons with the more… the more…, twice as… as, by far and nowhere near as… as",
+        "Use natural phrases and idioms to give a balanced view in speech and writing",
+        "Write an opinion essay about globalisation and local cultures (220–260 words)"
+      ],
+      "warmup": {
+        "intro": "Think about the food, music and clothes that young people in your country choose today. Which are local, and which come from other countries? Do you think this is a problem?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which phrase introduces a point that you admit is true before you disagree?",
+            "options": [
+              "For instance,",
+              "In conclusion,",
+              "As a result,",
+              "While it is true that…"
+            ],
+            "answer": 3,
+            "skill": "writing",
+            "tag": "register"
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "The more cultures mix, more interesting the food becomes.",
+              "The more cultures mix, the most interesting the food becomes.",
+              "The more cultures mix, the more interesting the food becomes.",
+              "More cultures mix, the more interesting the food becomes."
+            ],
+            "answer": 2,
+            "skill": "grammar"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "erode",
+          "pos": "verb",
+          "ipa": "/ɪˈrəʊd/",
+          "definition": "to reduce or destroy something slowly over a long time",
+          "mn": "аажмаар элэгдүүлэх, сулруулах, нураах",
+          "examples": [
+            "Fast-food chains may erode local food traditions over time.",
+            "Constant criticism can erode a person's confidence."
+          ],
+          "collocations": [
+            "erode trust",
+            "erode confidence",
+            "erode traditions",
+            "erode the coastline"
+          ],
+          "synonyms": [
+            "wear away",
+            "undermine"
+          ],
+          "antonyms": [
+            "strengthen"
+          ],
+          "mistake": "Erode is slow and gradual. For a sudden end, use 'destroy' or 'ruin'.",
+          "note": "The noun is 'erosion' (soil erosion). Used for rocks and coasts as well as for ideas and trust.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "commercialise",
+          "pos": "verb",
+          "ipa": "/kəˈmɜːʃəlaɪz/",
+          "definition": "to run something mainly to make a profit, so that it loses its original character",
+          "mn": "арилжаажуулах, ашиг олох зорилгод захируулах",
+          "examples": [
+            "Many festivals have been commercialised, and now they are mostly about selling things.",
+            "The town has commercialised its history by charging a ticket for every old building."
+          ],
+          "collocations": [
+            "heavily commercialised",
+            "commercialise a festival",
+            "commercialise a tradition",
+            "become commercialised"
+          ],
+          "synonyms": [
+            "market",
+            "sell"
+          ],
+          "antonyms": [],
+          "mistake": "British spelling is -ise (commercialise); American is -ize. The adjective 'commercialised' is usually critical.",
+          "note": "The noun is 'commercialisation'. The word 'commercial' alone is neutral: 'a commercial company'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "homogenise",
+          "pos": "verb",
+          "ipa": "/həˈmɒdʒənaɪz/",
+          "definition": "to make different things become similar or the same",
+          "mn": "нэг хэвийн болгох, ижилсүүлэх",
+          "examples": [
+            "Critics say that global brands homogenise our high streets, so that every city looks the same.",
+            "Social media may homogenise young people's taste in music."
+          ],
+          "collocations": [
+            "homogenise culture",
+            "homogenise taste",
+            "homogenise high streets",
+            "a homogenised world"
+          ],
+          "synonyms": [
+            "standardise"
+          ],
+          "antonyms": [
+            "diversify"
+          ],
+          "mistake": "Stress the second syllable: hoMOgenise. The adjective is 'homogeneous' /ˌhɒməˈdʒiːniəs/, which means 'all the same'.",
+          "note": "Also used in food: 'homogenised milk' has been treated so that the cream does not separate. The noun is 'homogenisation'.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "fusion",
+          "pos": "noun",
+          "ipa": "/ˈfjuːʒn/",
+          "definition": "the mixing of different styles or ideas to create something new",
+          "mn": "өөр өөр хэв маяг, санааг хольж шинийг бүтээх, нэгдэл (фьюжн)",
+          "examples": [
+            "The restaurant serves a fusion of Korean and Mexican cooking.",
+            "Her music is a fusion of folk songs and electronic sounds."
+          ],
+          "collocations": [
+            "fusion food",
+            "fusion cuisine",
+            "a fusion of styles",
+            "jazz fusion"
+          ],
+          "synonyms": [
+            "blend",
+            "mixture"
+          ],
+          "antonyms": [],
+          "mistake": "Pronounce the middle sound as /ʒ/, as in 'television': /ˈfjuːʒn/, not 'fusion' with an /s/.",
+          "note": "Very common in descriptions of food, music and fashion. Before a noun it works as an adjective: a fusion restaurant.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "mass-produced",
+          "pos": "adjective",
+          "ipa": "/ˌmæs prəˈdjuːst/",
+          "definition": "made in very large numbers by machines in a factory, so that every item is the same",
+          "mn": "олноор, цувуулан үйлдвэрлэсэн, масс үйлдвэрлэлийн",
+          "examples": [
+            "Mass-produced furniture is cheap, but it rarely lasts for long.",
+            "Most of the souvenirs in these shops are mass-produced in factories far away."
+          ],
+          "collocations": [
+            "mass-produced goods",
+            "cheap mass-produced clothes",
+            "mass-produced souvenirs",
+            "mass production"
+          ],
+          "synonyms": [
+            "factory-made"
+          ],
+          "antonyms": [
+            "handmade",
+            "bespoke"
+          ],
+          "mistake": "Write it with a hyphen before a noun: mass-produced goods. The noun is 'mass production', without a hyphen.",
+          "note": "Not always negative: mass production made many products cheap enough for ordinary families.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "cross-cultural",
+          "pos": "adjective",
+          "ipa": "/ˌkrɒs ˈkʌltʃərəl/",
+          "definition": "involving or comparing two or more different cultures",
+          "mn": "соёл хоорондын, өөр өөр соёлыг хамарсан",
+          "examples": [
+            "Cross-cultural communication courses help employees to avoid misunderstandings.",
+            "She has a lot of cross-cultural experience because she has worked in six countries."
+          ],
+          "collocations": [
+            "cross-cultural communication",
+            "cross-cultural understanding",
+            "cross-cultural differences",
+            "cross-cultural training"
+          ],
+          "synonyms": [
+            "intercultural"
+          ],
+          "antonyms": [],
+          "mistake": "Don't confuse it with 'multicultural'. A multicultural society has many cultures living together; cross-cultural describes contact or comparison between cultures.",
+          "note": "Common in business and education: cross-cultural teams, cross-cultural studies.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "embrace",
+          "pos": "verb",
+          "ipa": "/ɪmˈbreɪs/",
+          "definition": "to accept a new idea, change or way of life with enthusiasm",
+          "mn": "чин сэтгэлээсээ хүлээн авах, өөриймсөх (мөн: тэвэрэх)",
+          "examples": [
+            "Young people in the city have embraced the new technology very quickly.",
+            "The town embraced tourism, and now it depends on it."
+          ],
+          "collocations": [
+            "embrace change",
+            "embrace a new culture",
+            "embrace an idea",
+            "embrace technology"
+          ],
+          "synonyms": [
+            "welcome",
+            "adopt"
+          ],
+          "antonyms": [
+            "reject",
+            "resist"
+          ],
+          "mistake": "For ideas and changes, there is no preposition after it: 'embrace change', not 'embrace with change'. The same word also means 'to hug'.",
+          "note": "Slightly formal and positive. Common in articles about technology, culture and business.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "thrive",
+          "pos": "verb",
+          "ipa": "/θraɪv/",
+          "definition": "to grow, develop and be very successful",
+          "mn": "цэцэглэн хөгжих, амжилттай өсөх",
+          "examples": [
+            "Local businesses can thrive when visitors spend their money in small shops.",
+            "Traditional crafts have thrived in the town since the tourists started to arrive."
+          ],
+          "collocations": [
+            "thrive on",
+            "a thriving business",
+            "a thriving economy",
+            "continue to thrive"
+          ],
+          "synonyms": [
+            "flourish",
+            "prosper"
+          ],
+          "antonyms": [
+            "struggle",
+            "decline"
+          ],
+          "mistake": "The usual past form is 'thrived' (not 'throve'). Pronounce the first sound as /θ/, with your tongue between your teeth.",
+          "note": "'Thrive on' means to enjoy something difficult: 'She thrives on pressure.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "generation gap",
+          "pos": "noun",
+          "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+          "definition": "the difference in attitudes and understanding between younger and older people",
+          "mn": "үеийн зөрүү, залуу болон настны үзэл бодлын ялгаа",
+          "examples": [
+            "The generation gap is often wider in families that have moved to a new country.",
+            "She can talk to her grandmother for hours, so there is no generation gap in their house."
+          ],
+          "collocations": [
+            "bridge the generation gap",
+            "widen the generation gap",
+            "a huge generation gap",
+            "close the generation gap"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Stress the third syllable: generAtion. Use 'gap between': the gap between parents and children.",
+          "note": "Often used when parents and children disagree about music, technology or traditions.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "It cuts both ways.",
+          "meaning": "There are advantages and disadvantages for both sides; something that helps one thing may also harm another.",
+          "mn": "Хоёр талдаа хоёр иртэй, давуу болон сул талтай.",
+          "register": "neutral",
+          "whenToUse": "After you mention a benefit, to show that the situation is more complicated. Natural in conversation and in less formal writing; not necessary in a very formal report.",
+          "example": "Cheap flights allow more people to travel, but they also damage the environment. It cuts both ways."
+        },
+        {
+          "phrase": "a melting pot",
+          "meaning": "a place where people from many cultures live together and mix.",
+          "mn": "олон соёл хоорондоо холилдсон газар.",
+          "register": "neutral",
+          "whenToUse": "To describe a city or country with many cultures, usually in a positive way. Common in writing and speech.",
+          "example": "The city has always been a melting pot of languages, foods and traditions."
+        },
+        {
+          "phrase": "go hand in hand (with)",
+          "meaning": "to be closely connected and to happen together.",
+          "mn": "хоорондоо салшгүй холбоотой, зэрэгцэн явах.",
+          "register": "neutral",
+          "whenToUse": "In essays and speech, to show that two things normally appear together, for example growth and change.",
+          "example": "Economic growth and cultural change often go hand in hand."
+        },
+        {
+          "phrase": "When in Rome, do as the Romans do.",
+          "meaning": "When you visit a place, you should follow the customs of the people who live there.",
+          "mn": "Очсон газрынхаа ёс заншлыг дага.",
+          "register": "informal",
+          "whenToUse": "A well-known proverb used as friendly advice to travellers. Don't use it in a formal essay except in quotation marks.",
+          "example": "You should cover your shoulders in the temple. When in Rome, do as the Romans do."
+        },
+        {
+          "phrase": "While it is true that…, …",
+          "meaning": "I accept that this is true, but I want to give another view.",
+          "mn": "…гэдэг нь үнэн ч, гэхдээ …",
+          "register": "formal",
+          "whenToUse": "In opinion essays, to show a balanced argument before you give your main point. Not necessary in casual speech.",
+          "example": "While it is true that globalisation has created new jobs, it has also destroyed many traditional ones."
+        },
+        {
+          "phrase": "Not only does … , but it also …",
+          "meaning": "a formal way to add a second, extra point.",
+          "mn": "…ээс гадна …ч бас.",
+          "register": "formal",
+          "whenToUse": "In essays and speeches, for emphasis. After 'Not only' the auxiliary verb comes before the subject (does it, is she). Rare in casual speech.",
+          "example": "Not only does tourism bring money to the town, but it also keeps old crafts alive."
+        }
+      ],
+      "grammar": "advanced-comparisons",
+      "writing": {
+        "id": "w-essay-local-cultures",
+        "type": "essay_opinion",
+        "prompt": "Some people say that globalisation is destroying local cultures and making every place look the same. Others believe that local cultures are strong enough to adapt and even benefit. Write an opinion essay (220–260 words) saying how far you agree with each view. Give reasons and examples, and use at least three advanced comparison structures (the more…, twice as…, by far, nowhere near as…) and at least three words from this lesson.",
+        "promptMn": "Зарим хүн даяарчлал орон нутгийн соёлыг устгаж, бүх газрыг ижил болгож байна гэдэг. Бусад нь орон нутгийн соёл дасан зохицож, бүр ашиг хүртэхүйц хүчтэй гэж үздэг. Хоёр үзэлтэй хэр зэрэг санал нийлэхээ тайлбарласан санал бодлын эссэ (220–260 үг) бич. Шалтгаан, жишээ өгч, дор хаяж гурван нарийвчилсан харьцуулалтын бүтэц (the more…, twice as…, by far, nowhere near as…) болон энэ хичээлийн дор хаяж гурван үг хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 220,
+        "maxWords": 260,
+        "points": [
+          "Introduction: state the question and your position",
+          "Paragraph 2: the argument that globalisation homogenises cultures",
+          "Paragraph 3: the argument that cultures adapt and mix (with an example)",
+          "A realistic comment about small cultures or languages",
+          "Conclusion: restate your opinion"
+        ],
+        "phrases": [
+          "While it is true that…",
+          "It cuts both ways.",
+          "Not only does … but it also …",
+          "The more …, the more …",
+          "By far the most important…",
+          "In conclusion, …"
+        ],
+        "targetWords": [
+          "homogenise",
+          "erode",
+          "embrace",
+          "fusion",
+          "thrive",
+          "commercialise"
+        ],
+        "sample": "Is globalisation destroying local cultures? Many people think it is, but I believe the truth is more complicated.\n\nIt is true that global brands can homogenise our towns. The more multinational companies open shops, the more similar our high streets become, and a great deal of local food, clothing and music is replaced by mass-produced products. Some traditions are also commercialised: festivals that once belonged to the community now exist mainly for visitors. Over time, this may erode the very things that make a place special.\n\nHowever, I would argue that cultures are far stronger than this view suggests. Young people in my country have embraced foreign music and fashion, yet most of them still celebrate traditional holidays with their families. In fact, contact between cultures often produces something new. Fusion restaurants, and bands that mix folk songs with electronic music, are good examples. Not only does this keep old traditions alive, but it also attracts the attention of young people who might otherwise ignore them.\n\nOf course, the danger is real for small communities and languages, which have nowhere near as many resources as large ones. Governments should therefore teach local languages in schools and support craft workers so that they can thrive.\n\nIn conclusion, globalisation is not destroying local cultures by itself. By far the most important factor is how we respond to it: the more we value our own traditions, the better they will survive."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Fast-food chains may ___ local food traditions, so that people slowly forget them.",
+          "options": [
+            "thrive",
+            "erode",
+            "embrace",
+            "revive"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The more tourists visit the town, ___ more expensive it becomes.",
+          "answers": [
+            "the"
+          ],
+          "explanation": "The more …, the more …"
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their definitions.",
+          "pairs": [
+            [
+              "homogenise",
+              "make things similar or the same"
+            ],
+            [
+              "fusion",
+              "a mixture of styles that creates something new"
+            ],
+            [
+              "generation gap",
+              "difference in attitudes between older and younger people"
+            ],
+            [
+              "mass-produced",
+              "made in large numbers in a factory"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The new shopping centre is more bigger than the old one.",
+          "answers": [
+            "The new shopping centre is bigger than the old one."
+          ],
+          "explanation": "Use -er or more, not both."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "A flight costs £200 and a train ticket costs £100. A flight costs ___ as much as a train ticket.",
+          "answers": [
+            "twice"
+          ],
+          "explanation": "twice as much as."
+        },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which sentence is the best, most formal way to add an extra point in an essay?",
+          "options": [
+            "Not only does tourism bring money, but it also keeps old crafts alive.",
+            "Plus, it's cool as well.",
+            "And another thing is that it brings money.",
+            "It brings money, you know, and so on."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-slow-travel",
+      "title": "Fewer Trips, Better Trips",
+      "genre": "opinion",
+      "source": "Opinion article.",
+      "text": [
+        "A decade ago, it was normal to hear someone say that they were 'doing' five European capitals in a week. Cheap flights, low-cost hotels and a whole industry of package tours made it possible. The more affordable travel became, the more places people wanted to tick off a list. Today, however, a growing number of travellers are questioning that approach, and a quieter idea is gaining ground: slow travel.",
+        "Slow travel is not a particular destination or a type of ticket; it is an attitude. Instead of visiting many places briefly, slow travellers choose one region and stay for two weeks or more. They use trains and buses wherever possible, rent a flat rather than a hotel room and shop in local markets. Supporters say that this is by far the best way to understand a place. A weekend in a city lets you see its famous buildings, but it is nowhere near long enough to notice how its people really live.",
+        "There are practical reasons too. A flight produces a great deal more carbon dioxide per passenger than a train journey over the same distance, so travelling slowly is kinder to the planet. Staying longer in one place also tends to spread money more fairly. A visitor who spends ten days in a small town will buy from many more local businesses than someone who stops for a few hours between two famous sights, and fewer of the profits end up with large booking companies.",
+        "Critics point out that slow travel can be a luxury. Not everyone has two free weeks, and for many workers a short city break is the only holiday they can afford. A train journey across a continent can be twice as expensive as a budget flight, which makes the greener option hard to justify for a family on a low income. There is also a risk that a few 'undiscovered' villages will be overwhelmed if every slow traveller chooses the same ones.",
+        "Perhaps the sensible answer lies between the two extremes. Few people will give up flying altogether, but many could take fewer trips and make each one count: stay longer, move around less and spend more time talking to the people who live there. The most memorable journeys are rarely the ones with the longest list of sights. They are the ones in which we feel, even for a short time, that we have been part of somewhere."
+      ],
+      "glossary": [
+        {
+          "term": "tick off",
+          "meaning": "to mark something on a list as finished",
+          "mn": "жагсаалтаас дуусгасныг тэмдэглэх"
+        },
+        {
+          "term": "gain ground",
+          "meaning": "to become more popular or accepted",
+          "mn": "дэмжигчтэй болох, түгэх"
+        },
+        {
+          "term": "justify",
+          "meaning": "to show that something is reasonable or right",
+          "mn": "үндэслэл гаргах, зөвтгөх"
+        },
+        {
+          "term": "overwhelmed",
+          "meaning": "affected by too much of something, so that you cannot cope",
+          "mn": "даараад хэт ачаалалтай болсон"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "Flying should be banned.",
+            "City breaks are always a waste of money.",
+            "Slow travel has benefits and drawbacks, and a sensible choice is fewer, longer trips.",
+            "Only wealthy people can enjoy travelling."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Slow travellers usually stay in one region for two weeks or more.",
+          "answer": "true",
+          "explanation": "Paragraph 2."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer says that a weekend in a city is long enough to see how its people really live.",
+          "answer": "false",
+          "explanation": "Paragraph 2: it is 'nowhere near long enough'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Slow travel is more popular with young people than with older people.",
+          "answer": "not_given",
+          "explanation": "The article never compares age groups."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What do slow travellers rent instead of a hotel room?",
+          "answers": [
+            "a flat",
+            "flat",
+            "an apartment",
+            "apartment"
+          ],
+          "explanation": "Paragraph 2: 'rent a flat rather than a hotel room'."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Slow travellers stay {1} in one region and use trains and buses {2} possible. Because they spend more time in one place, more of their money reaches {3} businesses.",
+          "bank": [
+            "longer",
+            "wherever",
+            "local",
+            "shorter",
+            "foreign"
+          ],
+          "answers": [
+            "longer",
+            "wherever",
+            "local"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "According to the article, why is slow travel a luxury for some people?",
+          "options": [
+            "It requires special tickets.",
+            "Not everyone has the time and money for it.",
+            "It is illegal in many countries.",
+            "It is only possible in the summer."
+          ],
+          "answer": 1,
+          "explanation": "Paragraph 4: not everyone has two free weeks, and trains can cost twice as much as a budget flight."
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 1, 'tick off a list' suggests that people wanted to…",
+          "options": [
+            "buy gifts for friends",
+            "write a travel diary",
+            "complain about hotels",
+            "visit places and count them as done"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to slow travel?",
+          "options": [
+            "Supportive, but realistic about its problems",
+            "Strongly against it",
+            "Not interested in it",
+            "Sure that everybody will soon choose it"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-planning-trip",
+      "title": "Planning a week away",
+      "kind": "conversation",
+      "context": "Two friends, Lena and Omar, are deciding how to book a week's holiday on the (imaginary) island of Santa Maro.",
+      "speakers": [
+        {
+          "name": "Lena",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Omar",
+          "voice": "male",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Lena",
+          "text": "Omar, did you see the price of the Santa Maro package?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "I did. Nine hundred pounds each for a week, with flights and hotel included. That seems like a lot."
+        },
+        {
+          "speaker": "Lena",
+          "text": "It is. I checked, and if we book the flights and an apartment ourselves, it comes to about six hundred and fifty each. That's nowhere near as expensive."
+        },
+        {
+          "speaker": "Omar",
+          "text": "True, but the package includes airport transfers and a couple of guided trips. On our own we'd have to arrange all of that."
+        },
+        {
+          "speaker": "Lena",
+          "text": "Well, honestly, I'd rather not follow a group around. The more people there are on a trip, the less I enjoy it."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Fair enough. What about when to go? August is the high season, isn't it?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "It is, and flights in August are almost twice as expensive as in June. In June there are far fewer tourists, and it's still warm."
+        },
+        {
+          "speaker": "Omar",
+          "text": "June it is, then. Now, where should we stay? The old town sounds lovely, but I read that it's really crowded, a bit of a tourist trap."
+        },
+        {
+          "speaker": "Lena",
+          "text": "A friend of mine went last year, and she said the village of Pela is by far the nicest place on the island. Much quieter, and the food's more authentic."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Sounds perfect. Is there much to do there?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "Not a great deal, apparently. A few small beaches, a market on Saturdays and some good walks. But that's exactly what I want."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Me too. Right, I'll look at the apartments tonight, and you check the bus timetable."
+        },
+        {
+          "speaker": "Lena",
+          "text": "Deal. Oh, and we should book soon. A number of flights are already full."
+        },
+        {
+          "speaker": "Omar",
+          "text": "OK, let's sort it out this weekend."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What are Lena and Omar mainly doing?",
+          "options": [
+            "Complaining about a bad holiday",
+            "Arguing about money",
+            "Planning a trip and comparing their options",
+            "Looking for a new job"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What does Lena prefer?",
+          "options": [
+            "A package holiday with a large group",
+            "Organising the trip herself and avoiding crowds",
+            "A holiday in August",
+            "Staying in the busy old town"
+          ],
+          "answer": 1
+        }
+      ],
+      "detail": [
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "How much does Lena say it costs per person if they book the flights and the apartment themselves?",
+          "answers": [
+            "six hundred and fifty pounds",
+            "650",
+            "£650",
+            "about 650",
+            "650 pounds",
+            "about six hundred and fifty pounds",
+            "six hundred and fifty"
+          ],
+          "explanation": "'It comes to about six hundred and fifty each.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What does the package holiday include, according to Omar?",
+          "options": [
+            "Meals in restaurants",
+            "A free hotel upgrade",
+            "Tickets for the market",
+            "Airport transfers and a few guided trips"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Lena says that flights in August are almost ___ as expensive as in June.",
+          "answers": [
+            "twice"
+          ],
+          "explanation": "'almost twice as expensive as in June'."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why does Lena prefer to travel in June?",
+          "options": [
+            "There are far fewer tourists, and it is still warm.",
+            "It is the high season.",
+            "Her friend went in June.",
+            "The package is cheaper in June."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Lena recommends staying in the village of Pela.",
+          "answer": "true"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Omar has already been to Santa Maro.",
+          "answer": "not_given",
+          "explanation": "He says he 'read' that the old town is crowded; he never says he has been there."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What will Omar do tonight?",
+          "options": [
+            "Look at apartments",
+            "Book the flights",
+            "Check the bus timetable",
+            "Phone Lena's friend"
+          ],
+          "answer": 0
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "Fair enough.",
+          "meaning": "I accept what you said; that is reasonable.",
+          "mn": "Зөв байна, ойлголоо."
+        },
+        {
+          "phrase": "nowhere near as expensive",
+          "meaning": "much cheaper; the gap is very large",
+          "mn": "хол хүрэхгүй үнэтэй, хамаагүй хямд"
+        },
+        {
+          "phrase": "Not a great deal, apparently.",
+          "meaning": "Not much, as far as I have heard.",
+          "mn": "Сонссоноор бол тийм ч их биш."
+        },
+        {
+          "phrase": "sort it out",
+          "meaning": "to deal with something and solve it",
+          "mn": "шийдвэрлэх, зохицуулах"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-letter-council",
+      "type": "letter_formal",
+      "prompt": "You live in a popular seaside town. Write a formal letter (150–180 words) to the town council about the problems caused by visitors in the summer. Describe two or three problems, say how the situation has changed in recent years, and suggest one or two solutions. Use at least two quantifiers or determiners and two advanced comparisons.",
+      "promptMn": "Та жуулчдад алдартай далайн эргийн хотод амьдардаг. Хотын зөвлөлд зуны улиралд жуулчдаас үүдэх асуудлын талаар албан ёсны захидал (150–180 үг) бич. Хоёр, гурван асуудлыг тайлбарла, сүүлийн жилүүдэд нөхцөл хэрхэн өөрчлөгдсөнийг хэл, нэг, хоёр шийдэл санал болго. Дор хаяж хоёр quantifier эсвэл determiner болон хоёр нарийвчилсан харьцуулалт хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 150,
+      "maxWords": 180,
+      "points": [
+        "Say why you are writing",
+        "Describe two or three problems with figures or comparisons",
+        "Say how things have changed in recent years",
+        "Suggest one or two solutions",
+        "End politely"
+      ],
+      "phrases": [
+        "I am writing to express my concern about…",
+        "The number of visitors has…",
+        "The more … the more …",
+        "I would therefore suggest that…",
+        "I look forward to hearing from you.",
+        "Yours faithfully,"
+      ],
+      "targetWords": [
+        "overtourism",
+        "high season",
+        "preserve",
+        "livelihood",
+        "tourist trap"
+      ],
+      "sample": "Dear Sir or Madam,\n\nI am writing to express my concern about the number of visitors to our town in the summer. I have lived here for twenty years, and the situation has become far worse.\n\nThe number of tourists has doubled in a decade, and in the high season the streets are nowhere near as pleasant as they used to be. A great deal of rubbish is left on the beach, and there are fewer parking spaces for residents than ever. The more visitors arrive, the higher the rents become, so few young people can afford to stay here. Meanwhile, a number of family shops have closed because the rent is three times higher than before.\n\nI would therefore suggest that the council limits the number of coaches that enter the centre and introduces a small charge for day visitors. The money could be used to clean the beaches and to preserve the old harbour.\n\nI look forward to hearing from you.\n\nYours faithfully,\nSam Taylor"
+    },
+    "speaking": {
+      "id": "t-compare-travel",
+      "type": "compare",
+      "prompt": "Compare going on a package holiday with planning your own trip. Think about cost, freedom, comfort and the contact you have with local people. Say which you prefer and why.",
+      "promptMn": "Нэгдсэн үнэтэй аялал болон өөрөө төлөвлөсөн аяллыг харьцуул. Зардал, эрх чөлөө, тав тух, нутгийн хүмүүстэй харилцах боломжийг авч үз. Аль нь танд илүү таалагддаг, яагаад гэдгээ хэл.",
+      "points": [
+        "Cost",
+        "Freedom and flexibility",
+        "Comfort and safety",
+        "Contact with local people and culture",
+        "Your preference and reasons"
+      ],
+      "phrases": [
+        "The main difference is that…",
+        "A package holiday is far…, whereas…",
+        "Planning your own trip is nowhere near as…",
+        "The more … the more …",
+        "All things considered, I prefer…"
+      ],
+      "targetWords": [
+        "package holiday",
+        "itinerary",
+        "authentic",
+        "off the beaten track",
+        "high season"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "The main difference between the two is the amount of freedom you have. On a package holiday everything is organised, so it is far less stressful, and it is often considerably cheaper because the company buys flights and hotels in large numbers. However, you follow a fixed itinerary, and you usually travel with a lot of other tourists, so it is nowhere near as flexible as a trip you plan yourself. When you plan your own trip, you can go off the beaten track and eat where local people eat, which gives you a much more authentic experience. The more time you spend among local people, the more you learn. On the other hand, planning takes a great deal of time, and a few things can go wrong. All things considered, I prefer to plan my own trip, but for a short holiday with children, I would probably choose a package."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The city is so ___ that you can hear dozens of languages on a single street.",
+        "options": [
+          "indigenous",
+          "multicultural",
+          "interdependent",
+          "authentic"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "There were ___ people at the museum than we expected, so we didn't have to queue.",
+        "answers": [
+          "fewer"
+        ],
+        "explanation": "People is countable: fewer."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "Most of visitors to the island come in July and August.",
+        "answers": [
+          "Most visitors to the island come in July and August.",
+          "Most of the visitors to the island come in July and August."
+        ],
+        "explanation": "Most + noun (general) or most of the + noun (specific)."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "The number of tourists in the old town ___ doubled in ten years.",
+        "options": [
+          "have",
+          "are",
+          "has",
+          "were"
+        ],
+        "answer": 2,
+        "explanation": "the number of + singular verb."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "Some companies ___ cheap labour in countries where wages are very low.",
+        "options": [
+          "preserve",
+          "revive",
+          "embrace",
+          "exploit"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "Hotel rooms in the high season cost three ___ as much as in winter.",
+        "answers": [
+          "times"
+        ],
+        "options": [
+          "times",
+          "much",
+          "more",
+          "folds"
+        ],
+        "explanation": "three times as much as."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "No other city on our trip was as beautiful as Lisbon.",
+        "keyword": "far",
+        "answers": [
+          "Lisbon was by far the most beautiful city on our trip.",
+          "Lisbon was by far the most beautiful city we visited.",
+          "Lisbon was by far the most beautiful city on the trip.",
+          "Lisbon was by far the most beautiful of all the cities on our trip."
+        ],
+        "explanation": "by far the + superlative."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": [
+          "The more",
+          "we travel,",
+          "more we",
+          "appreciate our homes."
+        ],
+        "wrongIndex": 2,
+        "correction": "the more we",
+        "explanation": "Both halves need 'the': the more we travel, the more we appreciate…"
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "A heavy ___ on imported steel protects local factories, but it makes steel more expensive for buyers.",
+        "options": [
+          "fare",
+          "livelihood",
+          "itinerary",
+          "tariff"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The old language was almost lost, but a new school project has ___ it.",
+        "options": [
+          "assimilated",
+          "eroded",
+          "revived",
+          "commercialised"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The ___ of a typical phone crosses many countries, from the mines to the shops.",
+        "options": [
+          "itinerary",
+          "supply chain",
+          "diaspora",
+          "dialect"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "There is ___ point in buying a guidebook: everything you need is online.",
+        "answers": [
+          "little"
+        ],
+        "options": [
+          "few",
+          "little",
+          "a few",
+          "many"
+        ],
+        "explanation": "little point = hardly any point (a fixed phrase). Few and a few go with plural nouns."
+      }
+    ]
+  }
+}

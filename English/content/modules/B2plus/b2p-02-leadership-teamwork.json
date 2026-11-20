@@ -1,0 +1,3387 @@
+{
+  "id": "b2p-02",
+  "level": "B2+",
+  "order": 2,
+  "title": "Leadership & Teamwork",
+  "topic": "Leadership",
+  "description": "Lead meetings and discuss teamwork: describe leadership styles and team dynamics with precise vocabulary, use needn't have, didn't need to and needn't for unnecessary actions, use be supposed to, be meant to, be to and be due to for expectations, plans and schedules, chair a meeting, and write a professional proposal.",
+  "descriptionMn": "Хурал удирдаж, багаар ажиллах талаар ярих: манлайллын хэв маяг, багийн харилцааг нарийн үгсээр тайлбарлах, needn't have, didn't need to, needn't-ээр шаардлагагүй үйлдлийг, be supposed to, be meant to, be to, be due to-гоор хүлээлт, төлөвлөгөө, хуваарийг илэрхийлэх, хурал даргалах, мэргэжлийн санал (proposal) бичих.",
+  "objectives": [
+    {
+      "text": "Describe leadership styles and their effects with precise vocabulary (micromanage, empower, buy-in, rally, morale)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Use needn't have, didn't need to and needn't accurately to talk about unnecessary actions (We needn't have hurried; You needn't come)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use be supposed to, be meant to, be to and be due to for expectations, plans and schedules (The report was supposed to be ready; The director is due to start in March)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Discuss teamwork and group behaviour with B2+ vocabulary (collaborate, cohesive, silo, pull your weight, camaraderie)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a four-speaker meeting and a radio interview, and use weak forms and natural rhythm in modal expressions",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Chair a short meeting and write a clear, professional proposal with recommendations and next steps",
+      "skills": [
+        "speaking",
+        "writing"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Modal nuances: needn't have + past participle, didn't need to, needn't + base form, and the contrast with mustn't and shouldn't have",
+      "Expectation, plans and schedules: be supposed to, be meant to, be to (formal), be due to, and due to + noun"
+    ],
+    "vocabulary": [
+      "leadership and management style (micromanage, empower, visionary, decisive, foster, mentor)",
+      "teamwork and team dynamics (collaborate, cohesive, silo, pull your weight, camaraderie)",
+      "meetings (consensus, facilitate, tangent, recap, table, reconvene, defer)",
+      "feedback and responsibility (constructive, appraisal, ownership, step up, escalate)"
+    ],
+    "reading": "A long magazine article about what makes a good boss: direction, trust and decisiveness",
+    "listening": "A four-speaker team meeting about moving a launch date, and (in the test) a radio interview about becoming a manager",
+    "speaking": "A story about unnecessary effort or a plan that went differently, and a role-play chairing a short meeting",
+    "writing": "A professional proposal to make weekly team meetings more productive",
+    "pronunciation": "Weak forms in modal expressions: needn't have /əv/, supposed to /səˈpəʊstə/, meant to, due to"
+  },
+  "grammar": [
+    {
+      "id": "neednt-have-didnt-need-to",
+      "title": "needn't have, didn't need to and needn't: unnecessary actions",
+      "level": "B2+",
+      "summary": "Needn't have + past participle means that you did something that turned out to be unnecessary: the action happened. Didn't need to + infinitive says that something was not necessary, and in context it usually means that the action did not happen. Needn't + base form (without have) tells someone that something is not necessary now or later: You needn't wait.",
+      "summaryMn": "Needn't have + V3 нь хийгдсэн боловч шаардлагагүй байсан үйлдлийг заана (үйлдэл болсон). Didn't need to + V нь шаардлагагүй байсныг хэлдэг ба ихэвчлэн үйлдэл хийгдээгүй гэсэн утгатай. Needn't + V (have-гүй) нь одоо эсвэл дараа нь шаардлагагүй гэдгийг хэлнэ: You needn't wait.",
+      "structure": [
+        "needn't have + past participle: the action happened, but it was not necessary: We needn't have hurried; the client arrived an hour late. · You needn't have brought a present.",
+        "didn't need to + infinitive: there was no necessity; usually the action did not happen: I didn't need to attend, so I stayed at my desk. · We didn't need to book; the restaurant was empty. (To show that it did happen, add a clause: I didn't need to book, but I did.)",
+        "needn't + base form (present or future; modal, so no -s and no to): You needn't come to the meeting. · She needn't worry. The meaning is the same as don't need to / don't have to. It is more common in British English and sounds a little formal.",
+        "In everyday speech and in American English, don't need to / don't have to is more common than needn't: You don't have to come.",
+        "needn't is not the same as mustn't: You needn't tell the client = it is up to you. You mustn't tell the client = it is forbidden.",
+        "needn't have is not the same as shouldn't have: You needn't have rushed = it was not necessary (no criticism). You shouldn't have rushed = it was a mistake (mild criticism).",
+        "Need as a main verb takes -s and do-support: He needs to leave. · Does she need to sign? · He doesn't need to leave. Do not write he needs not or he needn't to."
+      ],
+      "usage": [
+        {
+          "use": "Saying that your effort was wasted, now that you know the facts",
+          "example": "I needn't have prepared so many slides; the meeting lasted ten minutes.",
+          "useMn": "Одоо бодит байдал мэдэгдсэн тул хийсэн хөдөлмөр илүүц байсныг хэлэх"
+        },
+        {
+          "use": "Saying that something was not required (and so was not done)",
+          "example": "Staff didn't need to wear a suit, so most wore jeans."
+        },
+        {
+          "use": "Telling someone politely that they are free not to do something",
+          "example": "You needn't reply to this email."
+        },
+        {
+          "use": "Reassuring someone who is worried or apologising too much",
+          "example": "You needn't have apologised; it was an easy mistake to make."
+        },
+        {
+          "use": "Making it clear that something is optional rather than forbidden",
+          "example": "You needn't wear a tie, but you mustn't wear shorts."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We needn't have left so early; the roads were empty.",
+          "note": "We left early; it was unnecessary."
+        },
+        {
+          "en": "She didn't need to ask permission, so she just went ahead.",
+          "note": "No necessity, and she did not ask."
+        },
+        {
+          "en": "You needn't stay for the whole meeting.",
+          "note": "Present or future: you are free to leave."
+        },
+        {
+          "en": "Do I need to sign this, or can it wait?",
+          "note": "Need as a main verb in a question (do-support)."
+        },
+        {
+          "en": "I didn't need to go to the meeting, but I went anyway to support my team.",
+          "note": "A but-clause shows that the action did happen."
+        }
+      ],
+      "contrast": {
+        "with": "needn't have vs didn't need to · needn't vs mustn't · needn't have vs shouldn't have",
+        "pairs": [
+          {
+            "a": "We needn't have booked a table.",
+            "b": "We didn't need to book a table.",
+            "why": "The first sentence says that we booked, and the table was not necessary after all. The second says that booking was not necessary, and we probably did not do it.",
+            "whyMn": "Эхний өгүүлбэр: ширээ захиалсан ч шаардлагагүй байсан. Хоёр дахь нь: захиалах шаардлагагүй байсан, магадгүй захиалаагүй."
+          },
+          {
+            "a": "You needn't tell the client yet.",
+            "b": "You mustn't tell the client yet.",
+            "why": "Needn't = it is not necessary, so you may do it if you want to. Mustn't = it is forbidden."
+          },
+          {
+            "a": "You needn't have rushed.",
+            "b": "You shouldn't have rushed.",
+            "why": "The first sentence is gentle: it was not necessary. The second is critical: it was a mistake to rush."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "We needn't to have booked a table.",
+          "right": "We needn't have booked a table.",
+          "why": "Needn't is a modal verb: there is no to after it. The pattern is needn't + have + past participle.",
+          "whyMn": "Needn't нь modal verb тул дараа нь to орохгүй. Бүтэц: needn't + have + V3."
+        },
+        {
+          "wrong": "I needn't have gone, so I stayed at home.",
+          "right": "I didn't need to go, so I stayed at home.",
+          "why": "Needn't have means that you did go. If you did not go, say didn't need to."
+        },
+        {
+          "wrong": "You mustn't bring a gift; it isn't expected.",
+          "right": "You needn't bring a gift; it isn't expected.",
+          "why": "Mustn't means that something is forbidden. For 'it is not necessary', use needn't or don't have to."
+        },
+        {
+          "wrong": "He doesn't needs to attend the meeting.",
+          "right": "He doesn't need to attend the meeting.",
+          "why": "After doesn't, the verb is in the base form: need, not needs."
+        },
+        {
+          "wrong": "You needn't have apologise.",
+          "right": "You needn't have apologised.",
+          "why": "After needn't have, we use the past participle: apologised."
+        },
+        {
+          "wrong": "He needs not to worry about the deadline.",
+          "right": "He needn't worry about the deadline.",
+          "why": "The negative modal is needn't (no -s, no to). With the main verb, say He doesn't need to worry."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "We hurried to the station, but the train was late. We ___ hurried.",
+          "options": [
+            "didn't need",
+            "needn't have",
+            "needn't to have",
+            "don't need to have"
+          ],
+          "answer": 1,
+          "explanation": "We hurried (it happened) and it was unnecessary: needn't have + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The meeting was optional, so I ___ go. I did a client call instead.",
+          "options": [
+            "needn't have",
+            "mustn't",
+            "hadn't need to",
+            "didn't need to"
+          ],
+          "answer": 3,
+          "explanation": "There was no necessity, and the speaker did not go."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means: 'I called her, and now I know it was unnecessary'?",
+          "options": [
+            "I needn't have called her.",
+            "I didn't need to call her.",
+            "I mustn't have called her.",
+            "I shouldn't call her."
+          ],
+          "answer": 0,
+          "explanation": "Needn't have + past participle: the action happened."
+        },
+        {
+          "type": "mcq",
+          "prompt": "You ___ tell the client yet. It is strictly confidential until Friday.",
+          "options": [
+            "needn't",
+            "needn't have",
+            "mustn't",
+            "didn't need to"
+          ],
+          "answer": 2,
+          "explanation": "Mustn't = forbidden."
+        },
+        {
+          "type": "gap",
+          "prompt": "The deadline has moved to next week, so you ___ come in early tomorrow unless you want to.",
+          "answers": [
+            "needn't"
+          ],
+          "options": [
+            "mustn't",
+            "didn't need",
+            "needn't",
+            "needn't have"
+          ],
+          "explanation": "Needn't + base form: not necessary, now or later."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "He needn't attend the meeting.",
+            "He needn't to attend the meeting.",
+            "He needs not attend the meeting.",
+            "He doesn't needs to attend the meeting."
+          ],
+          "answer": 0,
+          "explanation": "Needn't is a modal verb: base form, no to, no -s."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The client cancelled, so we ___ such a long presentation. (needn't / prepare)",
+          "answers": [
+            "needn't have prepared",
+            "need not have prepared"
+          ],
+          "explanation": "The preparation happened and was unnecessary."
+        },
+        {
+          "type": "gap",
+          "prompt": "I ___ wear a tie, so I wore a polo shirt. (need)",
+          "answers": [
+            "didn't need to",
+            "did not need to"
+          ],
+          "explanation": "No necessity, and the speaker did not wear a tie."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "I needn't have gone, so I stayed at home.",
+          "answers": [
+            "I didn't need to go, so I stayed at home.",
+            "I did not need to go, so I stayed at home."
+          ],
+          "explanation": "If you did not go, use didn't need to."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "You mustn't bring a gift; it isn't expected.",
+          "answers": [
+            "You needn't bring a gift; it isn't expected.",
+            "You don't need to bring a gift; it isn't expected.",
+            "You don't have to bring a gift; it isn't expected."
+          ],
+          "explanation": "Not necessary is needn't, not mustn't."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "It wasn't necessary for you to apologise.",
+          "keyword": "needn't",
+          "answers": [
+            "You needn't have apologised.",
+            "You need not have apologised."
+          ],
+          "explanation": "Needn't have + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "She went to the meeting, but it wasn't necessary.",
+          "keyword": "needn't",
+          "answers": [
+            "She needn't have gone to the meeting.",
+            "She need not have gone to the meeting."
+          ],
+          "explanation": "The action happened and was unnecessary."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "supposed-to-be-to-due-to",
+      "title": "be supposed to, be meant to, be to and be due to: expectations, plans and schedules",
+      "level": "B2+",
+      "summary": "Be supposed to and be meant to talk about what is expected or planned by a rule, a plan or other people; in the past (was supposed to) they often show that the expectation was not met. Be to is a formal way to talk about plans, orders and rules. Be due to + infinitive gives a scheduled time, while due to + noun means \"because of\".",
+      "summaryMn": "Be supposed to, be meant to нь дүрэм, төлөвлөгөө эсвэл бусдын хүлээлтээр юу хийх ёстойг илэрхийлнэ; өнгөрсөн цагт (was supposed to) ихэвчлэн хүлээлт биелээгүйг заана. Be to нь төлөвлөгөө, тушаал, дүрмийн албан ёсны хэлбэр. Be due to + V нь товлосон цагийг, due to + нэр үг нь \"ийм учраас\" гэсэн утгатай.",
+      "structure": [
+        "be supposed to + infinitive (present): a rule, an expectation or a reputation: You're supposed to wear a badge. · The new manager is supposed to be very strict. The expectation may not be followed in reality.",
+        "was / were supposed to + infinitive: something planned or expected that did not happen: I was supposed to send the report yesterday (but I didn't). Formal: was supposed to have + past participle: She was supposed to have arrived at noon.",
+        "Negative: not supposed to = a rule says no: You're not supposed to use your phone in here. The meaning is close to shouldn't or mustn't, but it admits that people may break the rule.",
+        "be meant to + infinitive = be supposed to (very common in British English), and it can also express purpose: The meeting is meant to be informal. · The new system is meant to save time (it may not do so).",
+        "be to + infinitive (formal): arrangements, orders and rules: The CEO is to announce the merger on Monday. · You are to report to Ms Ward at nine. · If we are to succeed, we must act now. Past: was to have + past participle = the plan that did not happen: The project was to have finished in May.",
+        "be due to + infinitive: scheduled or expected time: The train is due to arrive at six. · The new director is due to start in March.",
+        "due to + noun phrase means because of: The delay was due to a technical fault. Do not follow it with a clause with a subject and verb (use because).",
+        "Spoken forms: supposed to is often /səˈpəʊstə/ and due to is often /ˈdʒuːtə/. In writing, always keep the -d: supposed to."
+      ],
+      "usage": [
+        {
+          "use": "Talking about a rule or expected behaviour",
+          "example": "Visitors are supposed to sign in at reception.",
+          "useMn": "Дүрэм, хүлээгдэж буй зан үйлийн тухай ярих"
+        },
+        {
+          "use": "Saying that a plan or promise was not kept",
+          "example": "The software was meant to be ready by June."
+        },
+        {
+          "use": "Reporting a reputation (what people say)",
+          "example": "The new training programme is supposed to be excellent."
+        },
+        {
+          "use": "Announcing formal arrangements and instructions",
+          "example": "The board is to meet on 3 May. All staff are to attend."
+        },
+        {
+          "use": "Giving a scheduled time",
+          "example": "The new CEO is due to start next month."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're supposed to submit the figures by noon, but the system keeps crashing.",
+          "note": "Expectation or deadline; the present may hide a problem."
+        },
+        {
+          "en": "I was supposed to lead the meeting, but I was stuck in traffic.",
+          "note": "Plan that did not happen."
+        },
+        {
+          "en": "The negotiations are to begin at nine tomorrow.",
+          "note": "Formal arrangement: be to + infinitive."
+        },
+        {
+          "en": "The merger was to have taken place in January, but regulators asked for more time.",
+          "note": "was to have + past participle: planned, but it did not happen."
+        },
+        {
+          "en": "The delay was due to a shortage of staff.",
+          "note": "due to + noun phrase = because of."
+        },
+        {
+          "en": "The report is due to be published on Friday.",
+          "note": "be due to + be + past participle: scheduled passive."
+        }
+      ],
+      "contrast": {
+        "with": "supposed to vs have to · be to vs will · due to + noun vs due to + infinitive",
+        "pairs": [
+          {
+            "a": "You have to wear a helmet on site.",
+            "b": "You're supposed to wear a helmet on site.",
+            "why": "Have to describes a real obligation. Be supposed to describes a rule or expectation, and often hints that some people do not follow it.",
+            "whyMn": "Have to бол бодит үүрэг. Be supposed to бол дүрэм, хүлээлт бөгөөд заримдаа зарим хүн дагадаггүй гэсэн санааг агуулна."
+          },
+          {
+            "a": "The director will announce the plan on Monday.",
+            "b": "The director is to announce the plan on Monday.",
+            "why": "Both refer to the future. Be to sounds official and suggests an arrangement or an order. It is typical in news reports and formal notices."
+          },
+          {
+            "a": "The new director is due to start in March.",
+            "b": "The delay was due to the new director's illness.",
+            "why": "Due to + infinitive = scheduled to. Due to + noun = because of. They are different structures with different meanings."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I'm suppose to call her this afternoon.",
+          "right": "I'm supposed to call her this afternoon.",
+          "why": "Keep the -d in writing, even though you hardly hear it in speech: supposed to.",
+          "whyMn": "Ярианд d хэлбэр бараг сонсогдохгүй ч бичгээр supposed to гэж d-тэй бичнэ."
+        },
+        {
+          "wrong": "He was supposed to doing the report.",
+          "right": "He was supposed to do the report.",
+          "why": "Supposed to is followed by the infinitive, not the -ing form."
+        },
+        {
+          "wrong": "The meeting is supposed to starts at ten.",
+          "right": "The meeting is supposed to start at ten.",
+          "why": "After to, the verb has no -s."
+        },
+        {
+          "wrong": "The project was delayed due that the supplier failed.",
+          "right": "The project was delayed because the supplier failed. / The project was delayed due to the supplier's failure.",
+          "why": "Due to is followed by a noun phrase. Use because + clause if there is a subject and verb."
+        },
+        {
+          "wrong": "You are supposed not to park here.",
+          "right": "You're not supposed to park here.",
+          "why": "Put the negative before supposed: not supposed to."
+        },
+        {
+          "wrong": "We are supposed to being quiet in the library.",
+          "right": "We are supposed to be quiet in the library.",
+          "why": "The infinitive after supposed to is the base form: be quiet."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "Employees ___ wear a badge at all times, but many forget.",
+          "options": [
+            "are suppose to",
+            "supposed to",
+            "are supposing to",
+            "are supposed to"
+          ],
+          "answer": 3,
+          "explanation": "Keep the -d in supposed: are supposed to + infinitive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The report ___ finished on Friday, but the data arrived late.",
+          "options": [
+            "is supposed to be",
+            "was supposed to be",
+            "supposed to be",
+            "was suppose to be"
+          ],
+          "answer": 1,
+          "explanation": "A plan in the past that was not kept: was supposed to be."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a plan that did not happen?",
+          "options": [
+            "The project is to finish in May.",
+            "The project will finish in May.",
+            "The project has finished in May.",
+            "The project was to have finished in May."
+          ],
+          "answer": 3,
+          "explanation": "was to have + past participle = a plan that did not take place."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The new director ___ start on 1 March.",
+          "options": [
+            "is due",
+            "is due to",
+            "due to",
+            "is owing to"
+          ],
+          "answer": 1,
+          "explanation": "is due to + infinitive = scheduled time."
+        },
+        {
+          "type": "gap",
+          "prompt": "The delay was ___ a technical fault.",
+          "answers": [
+            "due to"
+          ],
+          "options": [
+            "supposed to",
+            "meant to",
+            "due to",
+            "about to"
+          ],
+          "explanation": "Due to + noun phrase = because of."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does \"The new system is meant to save time\" suggest?",
+          "options": [
+            "That was the intention, but it may not be true in practice",
+            "The system will definitely save time",
+            "The system is scheduled to arrive soon",
+            "The system already saves a lot of time"
+          ],
+          "answer": 0,
+          "explanation": "Meant to often shows the intended purpose."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "I'm sorry I'm late. I ___ meet you at nine. (suppose)",
+          "answers": [
+            "was supposed to"
+          ],
+          "explanation": "A plan in the past that was not kept."
+        },
+        {
+          "type": "gap",
+          "prompt": "The Chief Executive ___ announce the results on Monday. (formal plan: be to)",
+          "answers": [
+            "is to"
+          ],
+          "explanation": "Be to + infinitive: formal arrangement."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The meeting is suppose to starts at ten.",
+          "answers": [
+            "The meeting is supposed to start at ten.",
+            "The meeting is meant to start at ten."
+          ],
+          "explanation": "Supposed to + base form."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The flight was delayed due to the pilot was ill.",
+          "answers": [
+            "The flight was delayed because the pilot was ill.",
+            "The flight was delayed due to the pilot's illness."
+          ],
+          "explanation": "Due to + noun phrase, or because + clause."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "People say that the new manager is very strict.",
+          "keyword": "supposed",
+          "answers": [
+            "The new manager is supposed to be very strict."
+          ],
+          "explanation": "Be supposed to also reports a reputation."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "It was planned that the building would open in June, but it did not.",
+          "keyword": "to",
+          "answers": [
+            "The building was to have opened in June."
+          ],
+          "explanation": "was to have + past participle = a plan that did not happen."
+        }
+      ],
+      "prerequisites": [
+        "neednt-have-didnt-need-to"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "modal-weak-forms",
+      "title": "Weak forms in modal expressions: needn't have, supposed to, due to",
+      "category": "weak_forms",
+      "explanation": "In natural speech, the small words in modal structures are weak. Have in needn't have and shouldn't have becomes /əv/: needn't have /ˈniːdnt əv/. To joins the word before it: supposed to is usually /səˈpəʊstə/ (the d disappears) and meant to is /ˈmentə/. Due to often sounds like /ˈdʒuːtə/ in everyday British English. The stress falls on the first syllable of needn't (NEED-n't) and on the main verb (We needn't have HURried). In writing we never write of for have, and we always keep the -d in supposed.",
+      "explanationMn": "Ярианы англи хэлэнд modal бүтэц дэх жижиг үгс сул хэлбэртэй болдог. Needn't have, shouldn't have дахь have нь /əv/ болно. To нь өмнөх үгтэйгээ залгагдана: supposed to нь ихэвчлэн /səˈpəʊstə/ (d сонсогдохгүй), meant to нь /ˈmentə/. Бичгээр 'of' гэж бичихгүй, supposed-ийн -d-г үргэлж бичнэ.",
+      "items": [
+        {
+          "display": "needn't have /ˈniːdnt əv/",
+          "say": "needn't have",
+          "tip": "Stress NEED. The t is soft and have is weak: 'need-nt-uv'."
+        },
+        {
+          "display": "shouldn't have /ˈʃʊdnt əv/",
+          "say": "shouldn't have",
+          "tip": "Compare it with needn't have: same rhythm, but a different message (criticism)."
+        },
+        {
+          "display": "supposed to /səˈpəʊstə/",
+          "say": "supposed to",
+          "tip": "The d and t join, so you hear one sound: 'suh-POHS-tuh'. Write supposed with -d."
+        },
+        {
+          "display": "meant to /ˈmentə/",
+          "say": "meant to",
+          "tip": "The two t sounds become one: 'MEN-tuh'."
+        },
+        {
+          "display": "due to /ˈdjuː tə/ or /ˈdʒuː tə/",
+          "say": "due to",
+          "tip": "In fast British speech, d + y often becomes /dʒ/: 'JOO-tuh'. Both forms are acceptable."
+        },
+        {
+          "display": "We needn't have hurried /wi ˈniːdnt əv ˈhʌrid/",
+          "say": "We needn't have hurried",
+          "tip": "Stress NEED and HUR. We and have are quick and weak."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "We needn't have rushed; the client didn't arrive until noon.",
+          "stress": "We NEEDn't have RUSHED; the CLIent DIDn't arRIVE until NOON.",
+          "tip": "Needn't have is one block: 'NEED-nt-uv'. Pause briefly at the semicolon.",
+          "difficult": [
+            "needn't have",
+            "arrive"
+          ]
+        },
+        {
+          "text": "I was supposed to chair the meeting, but I was stuck in traffic.",
+          "stress": "I was supPOSED to CHAIR the MEETing, but I was STUCK in TRAFfic.",
+          "tip": "'Was supposed to' is quick: /wəz səˈpəʊstə/. Stress the content words.",
+          "difficult": [
+            "supposed to",
+            "chair"
+          ]
+        },
+        {
+          "text": "The report is due to be published on Friday, as it was meant to be.",
+          "stress": "The rePORT is DUE to be PUBlished on FRIday, as it was MEANT to be.",
+          "tip": "Meant to joins into 'MEN-tuh'. The last be is weak.",
+          "difficult": [
+            "published",
+            "meant to"
+          ]
+        },
+        {
+          "text": "You needn't have apologised, and you shouldn't have been blamed in the first place.",
+          "stress": "You NEEDn't have aPOLogised, and you SHOULDn't have been BLAMED in the FIRST place.",
+          "tip": "Two similar structures with strong stress on NEED and SHOULD to mark the contrast.",
+          "difficult": [
+            "apologised",
+            "shouldn't have"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "needn't have gone",
+          "spoken": "/ˈniːdnt əv ɡɒn/ ('needn't've gone')",
+          "note": "Never write 'needn't of'. Have is weak /əv/ in speech."
+        },
+        {
+          "written": "supposed to",
+          "spoken": "/səˈpəʊstə/ ('suppose-ta')",
+          "note": "Speech hides the d. In writing, always supposed to (not suppose to)."
+        },
+        {
+          "written": "We didn't need to go",
+          "spoken": "/wi ˈdɪdnt ˈniːd tə ˈɡəʊ/",
+          "note": "To is weak /tə/ after need. In writing, never join the words (needta); keep need to."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-02-l1",
+      "title": "What makes a good boss?",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 12 precise words for leadership and management style (micromanage, empower, buy-in, rally, morale)",
+        "Follow a long analytical article and identify the writer's attitude and argument",
+        "Describe and evaluate a leader, with examples"
+      ],
+      "warmup": {
+        "intro": "Think of the best and the worst boss, teacher or team captain you have had. What did each of them do differently? Try the questions below before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which word describes a manager who checks every small detail of other people's work?",
+            "options": [
+              "controlling",
+              "decisive",
+              "visionary",
+              "supportive"
+            ],
+            "answer": 0,
+            "explanation": "This kind of manager is said to micromanage."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article asks what separates good bosses from bad ones. What do you expect it to discuss?",
+            "options": [
+              "Salaries in different industries",
+              "How to apply for a management job",
+              "Behaviours and qualities of leaders, with examples",
+              "The history of companies"
+            ],
+            "answer": 2,
+            "explanation": "The title and the first sentence point to qualities of leaders."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "micromanage",
+          "pos": "verb",
+          "ipa": "/ˈmaɪkrəʊˌmænɪdʒ/",
+          "definition": "to control every small detail of other people's work, instead of trusting them",
+          "mn": "ажилтны жижиг бүх зүйлд хяналт тавьж, итгэлгүй удирдах",
+          "examples": [
+            "She micromanages her team: every email has to be approved before it is sent.",
+            "Leaders who micromanage rarely keep talented people for long."
+          ],
+          "collocations": [
+            "tend to micromanage",
+            "stop micromanaging",
+            "a micromanaging boss",
+            "micromanage a project"
+          ],
+          "synonyms": [
+            "control",
+            "hover over"
+          ],
+          "antonyms": [
+            "delegate",
+            "empower"
+          ],
+          "mistake": "The person is a micromanager and the behaviour is micromanagement. Do not say 'micromanage to someone': micromanage someone or something.",
+          "note": "Always critical. The opposite style is 'hands-off' management.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "empower",
+          "pos": "verb",
+          "ipa": "/ɪmˈpaʊə/",
+          "definition": "to give someone the authority, confidence or freedom to make decisions and take action",
+          "mn": "эрх мэдэл, итгэл олгож шийдвэр гаргах боломж өгөх",
+          "examples": [
+            "Good managers empower their staff to solve problems without asking for permission.",
+            "The course aims to empower young women to start their own businesses."
+          ],
+          "collocations": [
+            "empower someone to do something",
+            "empower employees",
+            "feel empowered",
+            "an empowering experience"
+          ],
+          "synonyms": [
+            "authorise",
+            "enable"
+          ],
+          "antonyms": [
+            "restrict"
+          ],
+          "mistake": "The pattern is empower someone TO do something, not 'empower someone for doing'. The noun is empowerment.",
+          "note": "Positive and common in management, education and social issues.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "buy-in",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈbaɪ ɪn/",
+          "definition": "agreement and active support for a plan from the people who will be affected by it",
+          "mn": "төлөвлөгөөг хэрэгжүүлэх хүмүүсийн дэмжлэг, зөвшөөрөл",
+          "examples": [
+            "The new schedule failed because the managers never got buy-in from their staff.",
+            "To win buy-in, explain why the change is necessary."
+          ],
+          "collocations": [
+            "get buy-in",
+            "win buy-in",
+            "a lack of buy-in",
+            "stakeholder buy-in"
+          ],
+          "synonyms": [
+            "support",
+            "commitment"
+          ],
+          "antonyms": [
+            "resistance"
+          ],
+          "mistake": "It is uncountable: 'we need buy-in', not 'a buy-in' or 'buy-ins'. The verb phrase is 'buy into an idea' (to accept it).",
+          "note": "Informal business English. Typical in sentences about change and projects.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "rally",
+          "pos": "verb",
+          "ipa": "/ˈræli/",
+          "definition": "to bring people together to support a person, an idea or a cause",
+          "mn": "хүмүүсийг нэгтгэж дэмжлэг авах, урамшуулан цуглуулах",
+          "examples": [
+            "The captain rallied the team in the last ten minutes of the match.",
+            "She rallied support for the new policy among junior staff."
+          ],
+          "collocations": [
+            "rally support",
+            "rally behind a leader",
+            "rally round",
+            "rally the troops"
+          ],
+          "synonyms": [
+            "unite",
+            "mobilise"
+          ],
+          "antonyms": [],
+          "mistake": "The usual prepositions are behind (rally behind a leader) and round (rally round someone who is in trouble). Do not confuse it with 'rely'.",
+          "note": "Also a noun: a political rally, or a rally in share prices.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "steer",
+          "pos": "verb",
+          "ipa": "/stɪə/",
+          "definition": "to guide the direction in which a discussion, a team or a project goes",
+          "mn": "чиглүүлэх, удирдаж чиглэл өгөх",
+          "examples": [
+            "A good chair steers the discussion towards a decision without dominating it.",
+            "The new chief executive steered the company through the crisis."
+          ],
+          "collocations": [
+            "steer a discussion",
+            "steer the conversation",
+            "steer clear of",
+            "steer a company"
+          ],
+          "synonyms": [
+            "guide",
+            "direct"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'steer clear of something' (avoid it), not 'steer away of'. Pronounce it /stɪə/, not like 'stair'.",
+          "note": "Used literally for cars and boats, and figuratively for conversations and organisations.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "visionary",
+          "pos": "adjective / noun",
+          "ipa": "/ˈvɪʒənri/",
+          "definition": "having clear, imaginative ideas about what the future could be like",
+          "mn": "ирээдүйн талаар тодорхой, сэтгэлгээтэй алсын хараатай",
+          "examples": [
+            "A visionary leader can describe the future in a way that makes people want to be part of it.",
+            "Critics called her a visionary, but her investors wanted profits sooner."
+          ],
+          "collocations": [
+            "a visionary leader",
+            "a visionary thinker",
+            "visionary ideas",
+            "a true visionary"
+          ],
+          "synonyms": [
+            "far-sighted",
+            "forward-looking"
+          ],
+          "antonyms": [
+            "short-sighted"
+          ],
+          "mistake": "Do not confuse it with 'visual'. Stress the first syllable: VIsionary.",
+          "note": "Positive. As a noun, a visionary is a person with great ideas about the future.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "decisive",
+          "pos": "adjective",
+          "ipa": "/dɪˈsaɪsɪv/",
+          "definition": "able to make decisions quickly and with confidence; also, deciding the final result",
+          "mn": "шийдэмгий; үр дүнг шийдсэн",
+          "examples": [
+            "In a crisis, a decisive manager is worth more than a perfect plan.",
+            "The decisive moment came when the client changed her mind."
+          ],
+          "collocations": [
+            "decisive action",
+            "decisive leadership",
+            "a decisive factor",
+            "play a decisive role"
+          ],
+          "synonyms": [
+            "resolute",
+            "firm"
+          ],
+          "antonyms": [
+            "indecisive"
+          ],
+          "mistake": "Do not say 'She is decided'. A person is decisive; a plan or a day can be decided. The opposite is indecisive.",
+          "note": "Positive about people. About events, it means \"settling the result\" (a decisive victory).",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "charisma",
+          "pos": "noun (uncountable)",
+          "ipa": "/kəˈrɪzmə/",
+          "definition": "a special personal quality that attracts and inspires other people",
+          "mn": "хүмүүсийг татаж, урамшуулдаг онцгой хувийн чанар, сэтгэл татам хүч",
+          "examples": [
+            "He had little experience, but his charisma won over the board.",
+            "Charisma helps a leader get attention, but it cannot replace good judgement."
+          ],
+          "collocations": [
+            "personal charisma",
+            "a leader with charisma",
+            "lack charisma",
+            "charisma and charm"
+          ],
+          "synonyms": [
+            "charm",
+            "magnetism"
+          ],
+          "antonyms": [],
+          "mistake": "Pronounce the ch as /k/: /kəˈrɪzmə/, not /tʃ/. The stress is on the second syllable. The adjective is charismatic.",
+          "note": "It is uncountable: \"a lot of charisma\", not \"a charisma\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "foster",
+          "pos": "verb",
+          "ipa": "/ˈfɒstə/",
+          "definition": "to encourage something good to develop over time",
+          "mn": "ямар нэг сайн зүйл хөгжихөд нь дэм өгөх, бий болгох",
+          "examples": [
+            "Good managers foster a culture in which people feel safe to disagree.",
+            "The programme fosters cooperation between departments."
+          ],
+          "collocations": [
+            "foster cooperation",
+            "foster a culture of",
+            "foster talent",
+            "foster creativity"
+          ],
+          "synonyms": [
+            "encourage",
+            "nurture"
+          ],
+          "antonyms": [
+            "hinder"
+          ],
+          "mistake": "It is followed by a noun (foster trust), not by an infinitive: not 'foster people to trust'.",
+          "note": "Also means to look after another person's child for a time (a foster parent), which is a different use. Formal-neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "mentor",
+          "pos": "noun / verb",
+          "ipa": "/ˈmentɔː/",
+          "definition": "an experienced person who gives advice and support to a less experienced person",
+          "mn": "туршлагатай зөвлөх, залуу хүнд заавар зөвлөгөө өгч дэмждэг хүн",
+          "examples": [
+            "Her mentor taught her how to handle difficult clients.",
+            "He mentors two junior colleagues in his spare time."
+          ],
+          "collocations": [
+            "a trusted mentor",
+            "act as a mentor",
+            "mentor a colleague",
+            "a mentoring scheme"
+          ],
+          "synonyms": [
+            "adviser",
+            "guide"
+          ],
+          "antonyms": [
+            "mentee"
+          ],
+          "mistake": "A mentor is not exactly a boss or a teacher: a mentor gives personal advice and often has no formal authority over you.",
+          "note": "The person who receives the advice is the mentee. The activity is mentoring.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "morale",
+          "pos": "noun (uncountable)",
+          "ipa": "/məˈrɑːl/",
+          "definition": "the level of confidence and enthusiasm in a group of people",
+          "mn": "хамт олны итгэл, урам зориг, сэтгэл санаа",
+          "examples": [
+            "Morale fell sharply after the announcement of job cuts.",
+            "A friendly atmosphere is good for morale."
+          ],
+          "collocations": [
+            "boost morale",
+            "low morale",
+            "morale is high",
+            "damage morale"
+          ],
+          "synonyms": [
+            "team spirit",
+            "confidence"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse morale /məˈrɑːl/ (spirit of a group) with moral /ˈmɒrəl/ (about right and wrong). It is uncountable: 'morale is low'.",
+          "note": "Common with teams, armies, schools and companies.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "lead by example",
+          "pos": "verb phrase",
+          "ipa": "/ˌliːd baɪ ɪɡˈzɑːmpl/",
+          "definition": "to behave in the way you want other people to behave",
+          "mn": "өөрийн үлгэр жишээгээр манлайлах",
+          "examples": [
+            "If you want your team to arrive on time, lead by example.",
+            "The best managers lead by example, working as hard as anyone."
+          ],
+          "collocations": [
+            "lead by example",
+            "set an example",
+            "a leader who leads by example",
+            "follow someone's example"
+          ],
+          "synonyms": [
+            "set an example"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'by example', not 'with example' or 'on example'. The past tense is led by example.",
+          "note": "Positive. Often used in advice for managers and parents.",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-what-makes-a-good-boss",
+        "title": "What makes a good boss?",
+        "genre": "article",
+        "text": [
+          "Ask a room of employees to describe their best and worst managers and the same words appear again and again. The worst bosses micromanage: they check every email, rewrite every report and, however busy they claim to be, somehow find the time to comment on the font. The best, by contrast, seem to make work feel lighter. Researchers have spent decades trying to identify what separates the two, and although no single formula exists, three qualities appear more often than any others: direction, trust and decisiveness.",
+          "The first is direction. A visionary leader can describe where the team is going, and why it matters, in a way that makes people want to come along. This is not the same as charisma, although the two often travel together. Charisma can win over a room in ten minutes; a vision has to survive the Monday after, when the exciting speech is over and the budget has been cut. Leaders who rely on charm alone tend to discover that enthusiasm fades faster than they expected.",
+          "The second quality is trust, which shows itself in a willingness to empower others. Consider the invented case of Dana Okoye, who took over a struggling customer-support team at a regional bank. Instead of approving every refund personally, she gave each adviser the authority to settle problems up to a fixed limit. Complaints were resolved faster and, more surprisingly, morale rose within months. Dana's explanation was simple: 'People work harder on decisions that belong to them.' Nobody can empower a team and micromanage it at the same time; the two approaches are opposites.",
+          "The third quality is the ability to decide. A decisive leader does not have to be right every time, but a team that waits weeks for an answer soon loses energy. Speed, however, has a price. Decisions that are announced without discussion rarely win buy-in, and a plan that nobody believes in is slow to carry out, whatever its merits. The best leaders therefore steer a discussion rather than dominate it: they listen, they ask for objections, and only then do they make the call. Once they have decided, they rally the whole team behind the decision, including those who disagreed.",
+          "Great leaders also lead by example. A manager who demands long hours and sends emails at midnight cannot be surprised when the team is exhausted, while one who leaves on time and takes proper holidays gives everyone else permission to do the same. Many such leaders foster loyalty by acting as mentors: they invest time in developing people, even those who may eventually leave for better jobs. Paradoxically, people who feel developed are often less likely to leave.",
+          "None of this means that leadership is purely a matter of personality. Most of these behaviours can be learned, which is good news for anyone who has been promoted because they were good at their job rather than at managing people. The real test of a leader is not how impressive they seem on the day they arrive, but what their team can do when they are not in the room."
+        ],
+        "source": "Adapted from a magazine feature. Dana Okoye and her bank are invented.",
+        "glossary": [
+          {
+            "term": "adviser",
+            "meaning": "a person whose job is to give advice or help to customers",
+            "mn": "зөвлөх, туслах ажилтан"
+          },
+          {
+            "term": "authority",
+            "meaning": "the official power to make decisions",
+            "mn": "эрх мэдэл"
+          },
+          {
+            "term": "paradoxically",
+            "meaning": "in a way that seems strange, because the result is the opposite of what you expect",
+            "mn": "парадоксоор, гэнэтийн байдлаар"
+          },
+          {
+            "term": "make the call",
+            "meaning": "to make the final decision",
+            "mn": "эцсийн шийдвэр гаргах"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the writer's main argument?",
+            "options": [
+              "Only people with natural charisma can become good leaders",
+              "Good leadership depends on direction, trust and decisiveness, and these can be learned",
+              "Managers should avoid delegating important decisions",
+              "Leaders should always make decisions alone, as quickly as possible"
+            ],
+            "answer": 1,
+            "explanation": "The article names three qualities and ends by saying most behaviours can be learned."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer says that charisma and vision are exactly the same thing.",
+            "answer": "false",
+            "explanation": "Paragraph 2: 'This is not the same as charisma'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "After Dana Okoye changed her team's way of working, complaints were resolved more quickly.",
+            "answer": "true",
+            "explanation": "Paragraph 3."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Dana Okoye later became the chief executive of the bank.",
+            "answer": "not_given",
+            "explanation": "The article does not say what happened to her career."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "According to the writer, what do the best leaders do to a discussion instead of dominating it?",
+            "answers": [
+              "steer it",
+              "steer"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 4: 'steer a discussion rather than dominate it'."
+          },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each quality with the point the writer makes about it.",
+            "pairs": [
+              [
+                "charisma",
+                "wins over a room quickly but cannot replace a lasting vision"
+              ],
+              [
+                "empowering a team",
+                "led to faster solutions and higher morale in the example"
+              ],
+              [
+                "deciding quickly",
+                "can reduce buy-in if there is no discussion"
+              ],
+              [
+                "leading by example",
+                "shows people which behaviour is acceptable"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "A manager who tries to {1} everything shows a lack of trust. Leaders who {2} their staff give them real authority, and this can lift {3} within a few months.",
+            "bank": [
+              "micromanage",
+              "empower",
+              "morale",
+              "rally",
+              "foster",
+              "charisma"
+            ],
+            "answers": [
+              "micromanage",
+              "empower",
+              "morale"
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does the writer suggest by saying 'enthusiasm fades faster than they expected'?",
+            "options": [
+              "Teams should never be enthusiastic",
+              "Charm is more important than planning",
+              "Speeches should be longer",
+              "Leaders who rely only on charm may not keep their team motivated"
+            ],
+            "answer": 3,
+            "explanation": "Paragraph 2 contrasts a ten-minute effect with the Monday after."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the idea that leaders are born, not made?",
+            "options": [
+              "Enthusiastic: it explains why few people lead well",
+              "Sceptical: most of the behaviours can be learned",
+              "Neutral: the writer gives no opinion",
+              "Angry: it is unfair to managers"
+            ],
+            "answer": 1,
+            "explanation": "'Most of these behaviours can be learned.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 4, 'rally the whole team behind the decision' means to…",
+            "options": [
+              "argue with the team about it",
+              "announce it to the press",
+              "change it after the discussion",
+              "bring everyone together to support it"
+            ],
+            "answer": 3,
+            "explanation": "The phrase is followed by 'including those who disagreed'."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A good leader should ___ the team to make decisions, not approve every detail personally.",
+          "answers": [
+            "empower"
+          ],
+          "options": [
+            "empower",
+            "micromanage",
+            "rally",
+            "steer"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "morale",
+              "the level of confidence and enthusiasm in a group"
+            ],
+            [
+              "charisma",
+              "a personal quality that attracts and inspires people"
+            ],
+            [
+              "buy-in",
+              "active support for a plan from those affected"
+            ],
+            [
+              "mentor",
+              "an experienced adviser to a less experienced person"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The manager could not decide anything alone; he was too ___. (opposite of decisive; starts with i)",
+          "answers": [
+            "indecisive"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses \"steer\" correctly?",
+          "options": [
+            "The chair steered clear from the decision.",
+            "The chair steered of the decision.",
+            "The chair steered the discussion towards a decision.",
+            "The chair steered to the discussion a decision."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"She leads by example.\" This means she…",
+          "options": [
+            "gives lots of examples in her speeches",
+            "asks others to lead",
+            "behaves the way she wants others to behave",
+            "follows a famous leader"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word describes a leader with clear, imaginative ideas about the future?",
+          "options": [
+            "visionary",
+            "decisive",
+            "charismatic",
+            "controlling"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2p-02-l2",
+      "title": "We needn't have worried: working in teams",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Distinguish needn't have, didn't need to and needn't, and use them accurately",
+        "Talk about teamwork and group behaviour with 9 B2+ words",
+        "Tell a short story about unnecessary effort or a plan that went differently"
+      ],
+      "warmup": {
+        "intro": "Imagine you worked all evening on a presentation, and the next morning the manager told you that the meeting was cancelled. How would you describe that? Try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence describes work that was done but was not necessary?",
+            "options": [
+              "I mustn't prepare so much.",
+              "I don't need to have prepare so much.",
+              "I needn't to prepare so much.",
+              "I needn't have prepared so much."
+            ],
+            "answer": 3,
+            "explanation": "Needn't have + past participle."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "What does it mean when we say that a team 'works in silos'?",
+            "options": [
+              "The team works at a very high speed",
+              "Each group keeps its work and information to itself",
+              "The team works outdoors",
+              "The team has too many members"
+            ],
+            "answer": 1,
+            "explanation": "A silo is a closed container; in business it means a group that does not share."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "collaborate",
+          "pos": "verb",
+          "ipa": "/kəˈlæbəreɪt/",
+          "definition": "to work together with other people or groups on a shared task",
+          "mn": "хамтран ажиллах, нэг зорилгод хамтдаа ажиллах",
+          "examples": [
+            "Engineers and designers collaborated closely on the new product.",
+            "The two companies agreed to collaborate on research into battery technology."
+          ],
+          "collocations": [
+            "collaborate with someone on something",
+            "collaborate closely",
+            "collaborate across departments",
+            "collaborate effectively"
+          ],
+          "synonyms": [
+            "cooperate",
+            "work together"
+          ],
+          "antonyms": [
+            "compete"
+          ],
+          "mistake": "Say 'collaborate with someone', not 'collaborate to someone'. The noun is collaboration; a person is a collaborator.",
+          "note": "Also means to help an enemy in wartime (collaborate with the occupying forces), which is strongly negative. In business it is positive.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "cohesive",
+          "pos": "adjective",
+          "ipa": "/kəʊˈhiːsɪv/",
+          "definition": "united, so that all the parts or people work well together",
+          "mn": "эв нэгдэлтэй, нэгдмэл, хоорондоо сайн холбогдсон",
+          "examples": [
+            "It took months for the new group to become a cohesive team.",
+            "A cohesive plan has a clear aim and logical steps."
+          ],
+          "collocations": [
+            "a cohesive team",
+            "a cohesive group",
+            "a cohesive argument",
+            "socially cohesive"
+          ],
+          "synonyms": [
+            "united",
+            "unified"
+          ],
+          "antonyms": [
+            "divided",
+            "fragmented"
+          ],
+          "mistake": "The stress is on the second syllable: coHEsive. Do not confuse it with 'adhesive' (sticky). The noun is cohesion.",
+          "note": "Used for teams, communities, arguments and plans.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "dynamics",
+          "pos": "noun (plural)",
+          "ipa": "/daɪˈnæmɪks/",
+          "definition": "the way the people in a group behave towards each other and affect each other",
+          "mn": "бүлгийн гишүүдийн харилцан үйлчлэл, дотоод харилцаа",
+          "examples": [
+            "The arrival of a new manager changed the team dynamics completely.",
+            "Group dynamics can make a meeting productive or painful."
+          ],
+          "collocations": [
+            "team dynamics",
+            "group dynamics",
+            "family dynamics",
+            "change the dynamics"
+          ],
+          "synonyms": [
+            "interaction",
+            "relationships"
+          ],
+          "antonyms": [],
+          "mistake": "In this meaning it takes a plural verb: 'the dynamics are complicated', not 'the dynamics is'. The stress is on the second syllable: dyNAmics.",
+          "note": "In physics, 'dynamics' is the study of forces and movement.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "silo",
+          "pos": "noun",
+          "ipa": "/ˈsaɪləʊ/",
+          "definition": "a department or group that keeps its information and work to itself and does not share with others",
+          "mn": "бусадтайгаа мэдээлэл хуваалцдаггүй, тусгаарлагдсан хэлтэс эсвэл баг",
+          "examples": [
+            "The company's biggest problem was that each department worked in a silo.",
+            "Breaking down silos improved communication between sales and design."
+          ],
+          "collocations": [
+            "work in silos",
+            "break down silos",
+            "a silo mentality",
+            "departmental silos"
+          ],
+          "synonyms": [
+            "isolated unit"
+          ],
+          "antonyms": [],
+          "mistake": "The original meaning is a tall tower for storing grain. In business it is always critical. Say 'work in silos' or 'in a silo', not 'in a silos'.",
+          "note": "The adjective for the attitude is 'siloed' (informal): siloed thinking.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pull your weight",
+          "pos": "idiom",
+          "ipa": "/ˌpʊl jə ˈweɪt/",
+          "definition": "to do your fair share of the work",
+          "mn": "өөрийн үүргээ бүрэн гүйцэтгэх, хувь нэмрээ оруулах",
+          "examples": [
+            "If you want to stay in this team, you have to pull your weight.",
+            "Everyone is expected to pull their weight during the busy season."
+          ],
+          "collocations": [
+            "not pull your weight",
+            "expected to pull their weight",
+            "make sure everyone pulls their weight",
+            "a colleague who does not pull his weight"
+          ],
+          "synonyms": [
+            "do your share"
+          ],
+          "antonyms": [
+            "slack off"
+          ],
+          "mistake": "The possessive changes with the subject: pull your weight, pull his weight, pull their weight. Do not say 'pull a weight'.",
+          "note": "Informal-neutral, very common in talk about teamwork. It is a complaint when it is negative.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "pick up the slack",
+          "pos": "idiom",
+          "ipa": "/ˌpɪk ʌp ðə ˈslæk/",
+          "definition": "to do work that someone else is not doing",
+          "mn": "бусдын хийгээгүй ажлыг нөхөж хийх",
+          "examples": [
+            "When two colleagues left, the rest of us had to pick up the slack.",
+            "She is tired of picking up the slack for people who do not try."
+          ],
+          "collocations": [
+            "have to pick up the slack",
+            "pick up the slack for someone",
+            "expected to pick up the slack",
+            "left to pick up the slack"
+          ],
+          "synonyms": [
+            "cover for someone"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse it with 'cut someone some slack', which means to be less strict with someone. Here slack means work that is left undone.",
+          "note": "Informal-neutral. Often a complaint.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "camaraderie",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌkæməˈrɑːdəri/",
+          "definition": "a feeling of friendship and trust between people who work or spend time together",
+          "mn": "хамт ажиллагсдын нөхөрсөг итгэлцэл, нөхөрлөл",
+          "examples": [
+            "There was a strong sense of camaraderie among the night-shift nurses.",
+            "Shared challenges often create camaraderie."
+          ],
+          "collocations": [
+            "a sense of camaraderie",
+            "strong camaraderie",
+            "team camaraderie",
+            "build camaraderie"
+          ],
+          "synonyms": [
+            "fellowship",
+            "team spirit"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable. The stress is on the third syllable: camaRAderie. Do not spell it 'comradery'.",
+          "note": "Slightly formal. Common in sport, the military and teamwork.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "cross-functional",
+          "pos": "adjective",
+          "ipa": "/ˌkrɒs ˈfʌŋkʃənl/",
+          "definition": "involving people from different departments or with different areas of expertise",
+          "mn": "олон хэлтэс, олон салбарын мэргэжилтнүүдээс бүрдсэн",
+          "examples": [
+            "A cross-functional team of designers, engineers and lawyers worked on the launch.",
+            "Cross-functional projects can be slow to start but they often produce better solutions."
+          ],
+          "collocations": [
+            "a cross-functional team",
+            "cross-functional collaboration",
+            "a cross-functional project",
+            "cross-functional training"
+          ],
+          "synonyms": [
+            "interdepartmental"
+          ],
+          "antonyms": [],
+          "mistake": "Write it with a hyphen. Do not confuse it with 'multifunctional', which describes a thing that has many uses (a multifunctional tool).",
+          "note": "Business English. The opposite idea is working in silos.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "complement",
+          "pos": "verb",
+          "ipa": "/ˈkɒmplɪment/",
+          "definition": "to combine well with something so that each one makes the other better",
+          "mn": "бие биенээ нөхөх, хоорондоо сайн зохицох",
+          "examples": [
+            "Her creativity complements his attention to detail.",
+            "The team works well because their skills complement each other."
+          ],
+          "collocations": [
+            "complement each other",
+            "complement perfectly",
+            "complemented by",
+            "complement a skill"
+          ],
+          "synonyms": [
+            "go well with",
+            "round off"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse complement with compliment (praise). Complement has an e, like complete: it completes something.",
+          "note": "The noun 'a complement' is a thing that completes another. 'Complementary' is the adjective: complementary skills.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "neednt-have-didnt-need-to",
+      "speaking": {
+        "id": "s-needless-effort",
+        "type": "story",
+        "prompt": "Tell a short story (about 90 seconds) about a time when you or a colleague did something that turned out to be unnecessary, or when a plan at work or school did not go as expected. Use at least two of these: needn't have, didn't need to, was supposed to.",
+        "promptMn": "Өөрийн эсвэл хамт ажиллагчийнхаа хийсэн зүйл шаардлагагүй байсан, эсвэл төлөвлөгөө хүссэнээр болоогүй тухай 90 секундийн түүх ярь. needn't have, didn't need to, was supposed to-оос дор хаяж хоёрыг хэрэглэ.",
+        "points": [
+          "The situation and the plan",
+          "What you did, and what you were supposed to do",
+          "The moment you discovered it was unnecessary or different",
+          "How the team reacted",
+          "What you learned"
+        ],
+        "phrases": [
+          "It turned out that…",
+          "I needn't have…",
+          "I was supposed to…",
+          "We didn't need to…, but…",
+          "With hindsight, …",
+          "Ever since then, …"
+        ],
+        "targetWords": [
+          "collaborate",
+          "cohesive",
+          "dynamics",
+          "silo",
+          "pull your weight",
+          "camaraderie"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "Last spring, our department was supposed to hand in a joint report on Friday. Our team leader, Bold, asked each of us to write a long section, so I stayed up until two in the morning on Wednesday finishing mine. On Thursday, however, we learnt that the deadline had been moved to the following week. I needn't have stayed up so late! I was really annoyed. On the other hand, the extra time wasn't wasted, because we used it to make the report more cohesive. Before that, every section had been written in a silo. My colleague Saran didn't need to come to the final meeting, so she took the day off, and I was a little jealous. With hindsight, I should have checked the deadline earlier. Since then, we collaborate much better: we're supposed to send a short update every morning, and nearly everyone does. It has improved the team dynamics, and there's more camaraderie as well."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "We took a taxi, but the meeting started an hour late. We ___ taken a taxi.",
+          "options": [
+            "didn't need to",
+            "mustn't",
+            "needn't to have",
+            "needn't have"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Team members who don't ___ their weight make everyone else's job harder.",
+          "answers": [
+            "pull"
+          ],
+          "options": [
+            "pick",
+            "pull",
+            "take",
+            "bring"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "cohesive",
+              "united and working well together"
+            ],
+            [
+              "silo",
+              "a group that does not share its information"
+            ],
+            [
+              "camaraderie",
+              "friendly trust among people who work together"
+            ],
+            [
+              "complement",
+              "to combine well so that each improves the other"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "We needn't to have rushed; the client was late.",
+          "answers": [
+            "We needn't have rushed; the client was late.",
+            "We need not have rushed; the client was late."
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Two people left the team, so the rest had to ___.",
+          "options": [
+            "pull up the slack",
+            "pick the slack out",
+            "pick up the slack",
+            "pick up with the slack"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "We waited for an hour, but it was not necessary.",
+          "keyword": "needn't",
+          "answers": [
+            "We needn't have waited for an hour.",
+            "We need not have waited for an hour.",
+            "We needn't have waited.",
+            "We need not have waited."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-02-l3",
+      "title": "Running a meeting that works",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a team meeting with four speakers and identify decisions, reasons and next steps",
+        "Use 9 words for meetings and discussion (consensus, facilitate, tangent, recap, table, defer)",
+        "Chair a short meeting in a role-play, using weak forms and natural rhythm"
+      ],
+      "warmup": {
+        "intro": "Have you ever been in a meeting that went on far too long, or that ended without any decision? What went wrong? Try the questions below before you listen.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "What does a person do when they \"chair\" a meeting?",
+            "options": [
+              "Lead it and keep the discussion in order",
+              "Take the minutes",
+              "Sit at the back and listen",
+              "Book the room"
+            ],
+            "answer": 0,
+            "explanation": "The chair (or chairperson) leads the meeting."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "The meeting in this lesson is about the launch date of an app. What problem do you expect to be discussed?",
+            "options": [
+              "Whether the date is realistic, given problems in testing",
+              "How to design the logo",
+              "How much to pay the new staff",
+              "Where to hold the Christmas party"
+            ],
+            "answer": 0,
+            "explanation": "Launch dates and testing often cause conflict in software projects."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "consensus",
+          "pos": "noun",
+          "ipa": "/kənˈsensəs/",
+          "definition": "a general agreement among all the people in a group",
+          "mn": "санал нэгдэл, бүлгийн ерөнхий зөвшилцөл",
+          "examples": [
+            "After two hours, the committee finally reached a consensus.",
+            "There is a growing consensus among experts that the old system should be replaced."
+          ],
+          "collocations": [
+            "reach a consensus",
+            "a general consensus",
+            "build consensus",
+            "a consensus on"
+          ],
+          "synonyms": [
+            "agreement",
+            "unanimity"
+          ],
+          "antonyms": [
+            "disagreement",
+            "division"
+          ],
+          "mistake": "Spelling: consensus, not 'concensus' (it comes from consent, not from census). Consensus means that everyone can accept the decision, not just the majority.",
+          "note": "Formal-neutral. 'Consensus of opinion' is considered redundant by some writers; 'a consensus' is enough.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "facilitate",
+          "pos": "verb",
+          "ipa": "/fəˈsɪlɪteɪt/",
+          "definition": "to make a process easier; also, to lead a meeting or discussion in a neutral way",
+          "mn": "хөнгөвчлөх, дөхөм болгох; хэлэлцүүлгийг төвийг сахин удирдах",
+          "examples": [
+            "A neutral colleague was asked to facilitate the discussion between the two teams.",
+            "The new software has facilitated communication between the offices."
+          ],
+          "collocations": [
+            "facilitate a discussion",
+            "facilitate change",
+            "facilitate learning",
+            "a skilled facilitator"
+          ],
+          "synonyms": [
+            "enable",
+            "help along"
+          ],
+          "antonyms": [
+            "hinder"
+          ],
+          "mistake": "Use it with a noun or -ing form (facilitate communication), not with 'to': not 'facilitate people to talk'. The person is a facilitator.",
+          "note": "Formal-neutral. A facilitator guides a group but does not take sides.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "tangent",
+          "pos": "noun",
+          "ipa": "/ˈtændʒənt/",
+          "definition": "a sudden change of subject in a discussion, away from the main point",
+          "mn": "сэдвээс гэнэт гажиж өөр зүйл ярих байдал",
+          "examples": [
+            "The discussion went off at a tangent and nobody remembered the original question.",
+            "Sorry, I'm going off on a tangent. Let me get back to the point."
+          ],
+          "collocations": [
+            "go off at a tangent",
+            "go off on a tangent",
+            "a brief tangent",
+            "a tangent about"
+          ],
+          "synonyms": [
+            "digression"
+          ],
+          "antonyms": [],
+          "mistake": "In British English the usual phrase is 'at a tangent' and in American English 'on a tangent'; both are understood. Do not say 'in a tangent'.",
+          "note": "Mild criticism in meetings. A chair may say: \"That is a bit of a tangent.\"",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "sidetrack",
+          "pos": "verb",
+          "ipa": "/ˈsaɪdtræk/",
+          "definition": "to take someone's attention away from the main subject or task",
+          "mn": "гол сэдвээс сатаах, анхаарлыг нь өөр зүйлд татах",
+          "examples": [
+            "I don't want to sidetrack the meeting, but can I raise one quick point?",
+            "We got sidetracked by a long discussion about parking."
+          ],
+          "collocations": [
+            "get sidetracked",
+            "easily sidetracked",
+            "sidetrack the discussion",
+            "sidetracked by"
+          ],
+          "synonyms": [
+            "distract",
+            "divert"
+          ],
+          "antonyms": [],
+          "mistake": "It is usually passive: get / be sidetracked by something. Do not say 'sidetracked from'.",
+          "note": "Informal-neutral. Written as one word (sidetrack).",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "recap",
+          "pos": "verb / noun",
+          "ipa": "/ˈriːkæp/",
+          "definition": "to repeat the main points of something to remind people what has been said or decided",
+          "mn": "гол санааг товч давтаж дүгнэх",
+          "examples": [
+            "Before we move on, let me recap what we've decided so far.",
+            "The chair began with a quick recap of last week's meeting."
+          ],
+          "collocations": [
+            "a quick recap",
+            "let me recap",
+            "recap the main points",
+            "to recap"
+          ],
+          "synonyms": [
+            "summarise",
+            "sum up"
+          ],
+          "antonyms": [],
+          "mistake": "Double the p in the -ed and -ing forms: recapped, recapping. 'To recap' is a common way to begin a summary.",
+          "note": "Informal-neutral. Short for 'recapitulate', which is rare and formal.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "table",
+          "pos": "verb",
+          "ipa": "/ˈteɪbl/",
+          "definition": "in British English, to formally put forward a proposal for discussion; in American English, to postpone it",
+          "mn": "(Британид) хэлэлцүүлэхээр албан ёсоор оруулах; (Америкт) хойшлуулах",
+          "examples": [
+            "The union tabled a proposal for a four-day week at Monday's meeting.",
+            "A new motion was tabled by the finance director."
+          ],
+          "collocations": [
+            "table a proposal",
+            "table a motion",
+            "table an amendment",
+            "table a question"
+          ],
+          "synonyms": [
+            "put forward",
+            "propose"
+          ],
+          "antonyms": [
+            "withdraw"
+          ],
+          "mistake": "Careful: in American English 'to table something' usually means the opposite: to delay it. In an international meeting, use 'put forward' or 'postpone' to avoid confusion.",
+          "note": "Formal meetings and politics. A noun use is the table of contents; the verb is different.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "interject",
+          "pos": "verb",
+          "ipa": "/ˌɪntəˈdʒekt/",
+          "definition": "to say something suddenly while someone else is speaking",
+          "mn": "бусдын яриан дунд гэнэт санал, үг хэлэх",
+          "examples": [
+            "'That is not what the report says,' she interjected.",
+            "He kept interjecting with comments until the chair asked him to wait."
+          ],
+          "collocations": [
+            "interject a comment",
+            "interject that",
+            "briefly interject",
+            "politely interject"
+          ],
+          "synonyms": [
+            "cut in",
+            "chip in"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is interjection (also a word such as 'Oh!'). The stress is on the last syllable: interJECT.",
+          "note": "More formal than \"jump in\" or \"cut in\". Often used in written accounts of discussions.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "reconvene",
+          "pos": "verb",
+          "ipa": "/ˌriːkənˈviːn/",
+          "definition": "to meet again after a break or an earlier meeting",
+          "mn": "завсарласны дараа эсвэл өмнөх хурлын дараа дахин цуглах",
+          "examples": [
+            "The committee will reconvene after lunch.",
+            "We'll reconvene on Thursday to review the results."
+          ],
+          "collocations": [
+            "reconvene after",
+            "reconvene next week",
+            "reconvene at ten",
+            "reconvene to discuss"
+          ],
+          "synonyms": [
+            "meet again",
+            "resume"
+          ],
+          "antonyms": [
+            "adjourn"
+          ],
+          "mistake": "Do not say 'reconvene again': re- already means again. The stress is on the third syllable: reconVENE.",
+          "note": "Formal. In everyday speech, people say \"meet again\" or \"get together again\".",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "defer",
+          "pos": "verb",
+          "ipa": "/dɪˈfɜː/",
+          "definition": "to delay something until a later time",
+          "mn": "хойшлуулах, дараа нь шилжүүлэх",
+          "examples": [
+            "The board decided to defer the decision until the figures were confirmed.",
+            "She deferred her place at university for a year."
+          ],
+          "collocations": [
+            "defer a decision",
+            "defer payment",
+            "defer until next week",
+            "defer to someone"
+          ],
+          "synonyms": [
+            "postpone",
+            "put off"
+          ],
+          "antonyms": [
+            "bring forward"
+          ],
+          "mistake": "Defer is followed by a noun or -ing form: defer the decision / defer making a decision, not 'defer to make'. Double the r: deferred, deferring. 'Defer to someone' means to accept their opinion.",
+          "note": "Formal. In everyday speech, people say \"put off\" or \"leave it until later\".",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "pronunciation": "modal-weak-forms",
+      "listening": {
+        "id": "l-project-meeting",
+        "title": "Weekly project meeting: moving the launch date",
+        "kind": "meeting",
+        "context": "In a weekly project meeting, the chair Hannah, the testing lead Olivia, the marketing manager Raj and the developer Tom discuss whether the launch of a new app can go ahead on the planned date.",
+        "speakers": [
+          {
+            "name": "Hannah",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Raj",
+            "voice": "male",
+            "accent": "en-IN"
+          },
+          {
+            "name": "Olivia",
+            "voice": "female",
+            "accent": "en-US"
+          },
+          {
+            "name": "Tom",
+            "voice": "male",
+            "accent": "en-GB"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Hannah",
+            "text": "Right, shall we make a start? Thanks for coming, everyone. Let me recap where we are. The new version of the app is due to launch on the fourteenth, and today I'd like us to settle two things: whether that date is still realistic, and who's going to handle customer support in the first week."
+          },
+          {
+            "speaker": "Raj",
+            "text": "Can I just jump in with a quick question? Is the fourteenth fixed, or is there some flexibility? Only, the testing team were supposed to finish on Friday, and I don't think they have."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Good point, Raj. Olivia, you're closest to the testing. Where are we?"
+          },
+          {
+            "speaker": "Olivia",
+            "text": "Well, we found two serious bugs on Thursday. We needn't have worried about the payment screen, that works perfectly, but the login problem is bigger than we thought. I'd say we need another four days, at least."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Hang on, four days? With respect, I think that's over-cautious. If we'd had proper test data from the start, we'd have found the login bug weeks ago. Which reminds me, I wanted to raise the whole question of how we hand over data between teams..."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Tom, that's an important issue, but I don't want us to get sidetracked, and that's a bit of a tangent. Let's park it for now and put it on next week's agenda. Can we stay with the date?"
+          },
+          {
+            "speaker": "Tom",
+            "text": "Sure, sorry. Fair enough."
+          },
+          {
+            "speaker": "Olivia",
+            "text": "For what it's worth, I'd rather delay by four days than release something that crashes. If the first customers have a bad experience, we'll lose their trust, and that's far more expensive than a short delay."
+          },
+          {
+            "speaker": "Raj",
+            "text": "I agree with that, but there's a catch. The marketing campaign is already booked. Not only would we have to rebook the advertising, we'd also be paying for the slots we can't use."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Okay. So we have two risks pulling in opposite directions. Raj, how much flexibility does marketing have?"
+          },
+          {
+            "speaker": "Raj",
+            "text": "Honestly, I'd have to check, but I think we can move the start of the campaign by up to a week without any penalty. Let me confirm that by this afternoon."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Great. So, can I check where we are? Do we have a consensus on moving the launch to the eighteenth, provided Raj confirms that the campaign can move?"
+          },
+          {
+            "speaker": "Olivia",
+            "text": "Yes, I'm happy with that."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Fine by me, as long as we do hold the line on the date. No more slipping after that."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Agreed. Second item: customer support in the first week. I'm going to defer that until Thursday, because Maria, who runs support, isn't here today and it wouldn't be fair to decide without her. Tom, could you ask her to come to the next meeting?"
+          },
+          {
+            "speaker": "Tom",
+            "text": "Will do. I'll send her the agenda tonight."
+          },
+          {
+            "speaker": "Hannah",
+            "text": "Brilliant. So, to wrap up: the launch moves to the eighteenth, subject to Raj's confirmation; Olivia's team finishes testing by Wednesday; and we reconvene on Thursday at ten. Thanks, everyone."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main decision reached in the meeting?",
+            "options": [
+              "The launch will take place on the fourteenth as planned",
+              "The project will be cancelled",
+              "The launch will move to a later date, if marketing agrees",
+              "The testing team will be replaced"
+            ],
+            "answer": 2
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "How would you describe Hannah's style as chair?",
+            "options": [
+              "Passive: she lets everyone talk freely",
+              "Organised: she keeps the discussion on track and summarises decisions",
+              "Aggressive: she tells people what to think",
+              "Unprepared: she needs help from others"
+            ],
+            "answer": 1,
+            "explanation": "She recaps, parks the tangent, checks for consensus and wraps up."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Raj ask whether the date is fixed?",
+            "options": [
+              "He wants to leave early",
+              "The advertising has been cancelled",
+              "He is worried about the budget",
+              "The testing team were supposed to finish on Friday and have not finished"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Olivia says that the payment screen has a serious bug.",
+            "answer": "false",
+            "explanation": "'We needn't have worried about the payment screen, that works perfectly.'"
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "How many extra days does Olivia think the testing needs, at least?",
+            "answers": [
+              "four",
+              "4",
+              "four days",
+              "4 days"
+            ],
+            "explanation": "'We need another four days, at least.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Hannah stop Tom?",
+            "options": [
+              "He is speaking too loudly",
+              "He is moving to a different subject that is not on the agenda",
+              "He is rude to Olivia",
+              "His idea is wrong"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Raj is certain that the marketing campaign can be moved without any cost.",
+            "answer": "false",
+            "explanation": "'I'd have to check, but I think...' and 'Let me confirm.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What does Olivia prefer?",
+            "options": [
+              "To launch on time and fix problems later",
+              "To cancel the marketing campaign",
+              "To ask the customers to test the app",
+              "To delay the launch rather than release an app that crashes"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "The team will reconvene on ___ at ten.",
+            "answers": [
+              "Thursday"
+            ],
+            "explanation": "'We reconvene on Thursday at ten.'"
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Maria has promised to come to the next meeting.",
+            "answer": "not_given",
+            "explanation": "Tom says he will ask her; her answer is not given."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "jump in",
+            "meaning": "to join the conversation suddenly, to interrupt politely",
+            "mn": "яриан дунд оролцох, эелдгээр завсар оруулах"
+          },
+          {
+            "phrase": "park it",
+            "meaning": "to leave a subject for now and discuss it later",
+            "mn": "тухайн сэдвийг түр орхиж дараа ярих"
+          },
+          {
+            "phrase": "for what it's worth",
+            "meaning": "used before giving your opinion when you are not sure it will help",
+            "mn": "(тус болох эсэхийг мэдэхгүй ч) миний бодлоор"
+          },
+          {
+            "phrase": "hold the line",
+            "meaning": "to refuse to change a decision or a position",
+            "mn": "шийдвэр, байр сууриа хадгалж үлдэх"
+          },
+          {
+            "phrase": "subject to",
+            "meaning": "depending on; only if something else is confirmed",
+            "mn": "…-аас хамаарсан, … батлагдсан тохиолдолд"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-chair-meeting",
+        "type": "roleplay",
+        "prompt": "Role-play: you are chairing a five-minute team meeting about how to reduce the number of long meetings. Speak only the chair's part (the other participants are imaginary). Open the meeting, recap the problem, invite an opinion, handle an interruption and a tangent politely, check for consensus, defer one item, and close with a short summary. Use at least three of the target words.",
+        "promptMn": "Дүрд тоглолт: та багийн богино хурлыг даргалж байна. Сэдэв: урт хурлын тоог цөөлөх. Зөвхөн даргын үгийг хэл (бусад оролцогч төсөөллийн). Хурлыг нээ, асуудлыг товчлон дүгнэ, санал асуу, завсар оруулсан үг болон сэдвээс гажсан яриаг эелдгээр зохицуул, зөвшилцлийг шалга, нэг асуудлыг хойшлуул, товч дүгнэлтээр төгсгө.",
+        "points": [
+          "Open the meeting and state the purpose",
+          "Recap the problem",
+          "Invite opinions and manage an interruption",
+          "Bring a tangent back to the topic",
+          "Check for consensus",
+          "Defer one item, and close with a summary and next steps"
+        ],
+        "phrases": [
+          "Shall we make a start?",
+          "Let me recap…",
+          "Can I just stop you there?",
+          "That's a bit of a tangent. Let's park it for now.",
+          "Do we have a consensus on…?",
+          "I'm going to defer… until…",
+          "To wrap up, …"
+        ],
+        "targetWords": [
+          "recap",
+          "consensus",
+          "tangent",
+          "sidetrack",
+          "defer",
+          "reconvene",
+          "facilitate"
+        ],
+        "prepSeconds": 90,
+        "speakSeconds": 90,
+        "sample": "Good morning, everyone. Shall we make a start? Thanks for coming. The purpose of today's meeting is to decide how we can reduce the number of long meetings. Let me recap the problem: last month we spent twelve hours in meetings, and half of them ran over time. Who would like to start? Sandra, you had an idea. Okay, thank you. Can I just stop you there, Ben? I want to hear Sandra finish. Go ahead, Sandra. That's interesting, but that's a bit of a tangent, and I don't want us to get sidetracked. Let's park it for now. So, do we have a consensus on two things: every meeting will have a written agenda, and no meeting will last longer than forty-five minutes? Great. The third item, whether we should switch to shorter stand-up meetings, is something I'm going to defer until next week, so that we can gather some data first. To wrap up: agenda for every meeting, a forty-five-minute limit, and we reconvene next Tuesday at ten. Thank you, everyone."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The chair suggested that we ___ the decision until the figures were confirmed.",
+          "answers": [
+            "defer"
+          ],
+          "options": [
+            "defer",
+            "reconvene",
+            "recap",
+            "interject"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "consensus",
+              "general agreement in a group"
+            ],
+            [
+              "tangent",
+              "a sudden change to a different subject"
+            ],
+            [
+              "recap",
+              "to repeat the main points"
+            ],
+            [
+              "reconvene",
+              "to meet again"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "In natural speech, what happens to 'have' in 'needn't have gone'?",
+          "options": [
+            "It is stressed and sounds like /hæv/",
+            "It disappears completely",
+            "It is weak and sounds like /əv/",
+            "It sounds like of /ɒv/"
+          ],
+          "answer": 2,
+          "explanation": "Have is a weak form: /əv/. It is never written as of."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "We got ___ by a long discussion about parking. (starts with s)",
+          "answers": [
+            "sidetracked"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "In British English, to \"table\" a proposal means to…",
+          "options": [
+            "postpone it",
+            "reject it",
+            "put it forward for discussion",
+            "vote on it immediately"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "prompt": "In the meeting, Hannah says that Tom's point about test data is not important.",
+          "answer": "false",
+          "explanation": "She says 'that's an important issue' but wants to put it on next week's agenda."
+        }
+      ]
+    },
+    {
+      "id": "b2p-02-l4",
+      "title": "Feedback, responsibility and proposals",
+      "focus": "writing",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 9 words for feedback, responsibility and performance (constructive, appraisal, ownership, step up, escalate)",
+        "Use be supposed to, be meant to, be to and be due to to talk about expectations, plans and schedules",
+        "Write a clear, professional proposal with problem, recommendations, benefits and next steps"
+      ],
+      "warmup": {
+        "intro": "Think about how feedback is given where you work or study. Is it clear, kind, useful? Then think about what people are supposed to do, and what they actually do. Try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence correctly describes a plan that did not happen?",
+            "options": [
+              "The report was supposed to be finished on Friday.",
+              "The report supposed to be finished on Friday.",
+              "The report was suppose to be finished on Friday.",
+              "The report is supposed be finished on Friday."
+            ],
+            "answer": 0,
+            "explanation": "was supposed to + infinitive."
+          },
+          {
+            "type": "mcq",
+            "skill": "writing",
+            "prompt": "What is the purpose of a proposal at work?",
+            "options": [
+              "To describe what happened last year",
+              "To complain about a colleague",
+              "To record the decisions of a meeting",
+              "To suggest a plan and persuade the reader to approve it"
+            ],
+            "answer": 3,
+            "explanation": "A proposal recommends a course of action."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "constructive",
+          "pos": "adjective",
+          "ipa": "/kənˈstrʌktɪv/",
+          "definition": "helpful and intended to improve something",
+          "mn": "бүтээлч, сайжруулахад чиглэсэн, тус дэм болох",
+          "examples": [
+            "Her feedback was honest but constructive: she told me what to change and how.",
+            "Constructive criticism is easier to accept than a simple complaint."
+          ],
+          "collocations": [
+            "constructive criticism",
+            "constructive feedback",
+            "a constructive discussion",
+            "constructive suggestions"
+          ],
+          "synonyms": [
+            "helpful",
+            "positive"
+          ],
+          "antonyms": [
+            "destructive",
+            "unhelpful"
+          ],
+          "mistake": "Do not confuse it with 'construction' (building work). Constructive describes comments and attitudes that help. The opposite is destructive or unhelpful.",
+          "note": "Positive. It is the usual word for good feedback.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "appraisal",
+          "pos": "noun",
+          "ipa": "/əˈpreɪzl/",
+          "definition": "a formal assessment of how well an employee has performed over a period of time; any careful judgement of quality",
+          "mn": "ажилтны гүйцэтгэлийн албан ёсны үнэлгээ; чанарын тандалт",
+          "examples": [
+            "Annual appraisals are held in March, and each employee meets their line manager for an hour.",
+            "The report offers a frank appraisal of the company's strengths and weaknesses."
+          ],
+          "collocations": [
+            "an annual appraisal",
+            "a performance appraisal",
+            "carry out an appraisal",
+            "a frank appraisal"
+          ],
+          "synonyms": [
+            "assessment",
+            "evaluation"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is appraise /əˈpreɪz/. Do not confuse it with 'apprise' (to inform someone).",
+          "note": "In some companies the same event is called a performance review.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "underperform",
+          "pos": "verb",
+          "ipa": "/ˌʌndəpəˈfɔːm/",
+          "definition": "to do worse than expected or than others",
+          "mn": "хүлээгдэж байснаас муу гүйцэтгэл үзүүлэх",
+          "examples": [
+            "The sales team has underperformed for three quarters in a row.",
+            "Students who feel anxious often underperform in exams."
+          ],
+          "collocations": [
+            "consistently underperform",
+            "underperform against targets",
+            "an underperforming team",
+            "underperform expectations"
+          ],
+          "synonyms": [
+            "fall short"
+          ],
+          "antonyms": [
+            "outperform",
+            "excel"
+          ],
+          "mistake": "The noun is underperformance, and a person who does so is an underperformer. Do not write it as two words.",
+          "note": "Business and finance. A company, a team, an employee or an investment can underperform.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "ownership",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈəʊnəʃɪp/",
+          "definition": "the feeling or fact of being responsible for something and for its results; also, being the owner of something",
+          "mn": "үр дүнд хариуцлага хүлээсэн байдал; өмчлөл",
+          "examples": [
+            "Good employees take ownership of their mistakes and fix them.",
+            "When people feel ownership of a project, they work harder to make it succeed."
+          ],
+          "collocations": [
+            "take ownership of",
+            "a sense of ownership",
+            "shared ownership",
+            "sole ownership"
+          ],
+          "synonyms": [
+            "responsibility",
+            "accountability"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'take ownership OF something', not 'ownership for' or 'with'. It is uncountable.",
+          "note": "In management, \"taking ownership\" is a positive quality. The literal meaning is about owning property.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "step up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌstep ˈʌp/",
+          "definition": "to take more responsibility or do more work, especially when it is needed",
+          "mn": "(хэрэгтэй үед) илүү хариуцлага хүлээх, санаачлага гаргах",
+          "examples": [
+            "When the manager fell ill, Maya stepped up and ran the project.",
+            "We need someone to step up and lead this team."
+          ],
+          "collocations": [
+            "step up when needed",
+            "step up to the plate",
+            "step up as a leader",
+            "step up efforts"
+          ],
+          "synonyms": [
+            "take charge"
+          ],
+          "antonyms": [
+            "step down"
+          ],
+          "mistake": "Do not confuse it with 'step down' (to resign from a position). 'Step up' also means to increase something: step up security.",
+          "note": "Informal-neutral. Positive about people who accept more responsibility.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "overstep",
+          "pos": "verb",
+          "ipa": "/ˌəʊvəˈstep/",
+          "definition": "to go beyond what is allowed or acceptable",
+          "mn": "зөвшөөрөгдсөн хязгаараа давах, хэтрүүлэх",
+          "examples": [
+            "He overstepped his authority by signing the contract without approval.",
+            "I hope I'm not overstepping, but may I give you some advice?"
+          ],
+          "collocations": [
+            "overstep the mark",
+            "overstep your authority",
+            "overstep the boundaries",
+            "overstep the line"
+          ],
+          "synonyms": [
+            "exceed",
+            "go too far"
+          ],
+          "antonyms": [],
+          "mistake": "The common idiom is 'overstep the mark' in British English and 'overstep the line' in American English. Double the p: overstepped, overstepping.",
+          "note": "Neutral-formal. People often use it politely before giving advice: \"I hope I'm not overstepping.\"",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "align",
+          "pos": "verb",
+          "ipa": "/əˈlaɪn/",
+          "definition": "to bring things into agreement, so that they work together or support the same aim",
+          "mn": "зорилго, ашиг сонирхлыг нийцүүлэх, уялдуулах",
+          "examples": [
+            "A manager's task is to align the team's goals with the company's strategy.",
+            "Our interests are not aligned: you want speed and I want quality."
+          ],
+          "collocations": [
+            "align with",
+            "be aligned",
+            "align goals",
+            "align interests"
+          ],
+          "synonyms": [
+            "bring into line",
+            "coordinate"
+          ],
+          "antonyms": [
+            "conflict"
+          ],
+          "mistake": "Say 'align with' something. The noun is alignment: in alignment with. Do not confuse it with 'assign'.",
+          "note": "Formal-neutral. Common in business: \"aligned on priorities\".",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "bandwidth",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈbændwɪdθ/",
+          "definition": "informally, the time and mental energy that someone has available to take on more tasks",
+          "mn": "ажил авах цаг хугацаа, тархины чадал (албан бус); дамжуулах хүчин чадал",
+          "examples": [
+            "I would love to help, but I don't have the bandwidth this month.",
+            "The team lacks the bandwidth to take on another project."
+          ],
+          "collocations": [
+            "have the bandwidth",
+            "lack the bandwidth",
+            "limited bandwidth",
+            "free up bandwidth"
+          ],
+          "synonyms": [
+            "capacity",
+            "time and energy"
+          ],
+          "antonyms": [],
+          "mistake": "Its first meaning is technical: the amount of data that a connection can carry. The business use is a metaphor and is informal, so avoid it in formal writing.",
+          "note": "Common in modern workplaces. In formal writing, use \"capacity\" or \"time\".",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "escalate",
+          "pos": "verb",
+          "ipa": "/ˈeskəleɪt/",
+          "definition": "to become more serious; or to pass a problem to someone with more authority",
+          "mn": "хурцдах; асуудлыг дээд шатанд шилжүүлэх",
+          "examples": [
+            "If the customer is still unhappy, escalate the complaint to a senior manager.",
+            "A small disagreement escalated into a serious conflict."
+          ],
+          "collocations": [
+            "escalate a problem",
+            "escalate into",
+            "escalate quickly",
+            "escalate to senior management"
+          ],
+          "synonyms": [
+            "intensify",
+            "refer upwards"
+          ],
+          "antonyms": [
+            "de-escalate",
+            "calm"
+          ],
+          "mistake": "The noun is escalation. Do not confuse it with 'elevate' (to raise). The opposite is de-escalate.",
+          "note": "Used both for conflicts (intransitive) and for passing problems upwards (transitive).",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "Let's take that offline.",
+          "meaning": "Let us discuss this later, outside the meeting, with the people involved",
+          "mn": "Үүнийг хурлаас гадуур тусад нь ярилцъя.",
+          "register": "professional",
+          "whenToUse": "When a topic is too detailed or concerns only a few people. Natural in workplace speech; not used in formal writing. It can sound dismissive if you never follow up.",
+          "example": "That's an important point, but let's take it offline so that we can finish the agenda."
+        },
+        {
+          "phrase": "Can I just jump in here?",
+          "meaning": "Can I speak now, interrupting briefly?",
+          "mn": "Би завсар оруулж хэлж болох уу?",
+          "register": "spoken",
+          "whenToUse": "To interrupt politely in a meeting. Say it with a rising tone and wait for a sign of permission. In a formal meeting: \"May I come in here?\".",
+          "example": "Can I just jump in here? I think we are missing something about the budget."
+        },
+        {
+          "phrase": "Let's park that for now.",
+          "meaning": "Let us leave that topic until later",
+          "mn": "Үүнийг одоохондоо орхиё, дараа нь ярья.",
+          "register": "professional",
+          "whenToUse": "To control a meeting kindly when a topic is off the main track. Say when you will return to it, or the other person may feel ignored.",
+          "example": "Let's park that for now and come back to it after lunch."
+        },
+        {
+          "phrase": "Are we all on the same page?",
+          "meaning": "Do we all understand and agree about what is happening?",
+          "mn": "Бид бүгд ижил ойлголттой байна уу?",
+          "register": "spoken",
+          "whenToUse": "To check understanding before a decision. Friendly, spoken; in a formal email, use \"Could you confirm that you agree?\"",
+          "example": "Before we move on, are we all on the same page about the deadline?"
+        },
+        {
+          "phrase": "Where does that leave us?",
+          "meaning": "What should we do now, given what has been said?",
+          "mn": "Тэгэхээр бид одоо юу хийх вэ?",
+          "register": "spoken",
+          "whenToUse": "To ask for a conclusion or a next step after a long discussion. Can sound sharp if said impatiently.",
+          "example": "So the budget has been cut and the date is fixed. Where does that leave us?"
+        },
+        {
+          "phrase": "I'll run it past the team.",
+          "meaning": "I will ask the team for their opinion before deciding",
+          "mn": "Багтайгаа зөвлөлдөөд шийднэ.",
+          "register": "professional",
+          "whenToUse": "When you cannot give an answer immediately and want to consult first. Natural in speech and emails; it is a polite delay, not a promise.",
+          "example": "I like the idea, but I'll run it past the team before I commit."
+        }
+      ],
+      "grammar": "supposed-to-be-to-due-to",
+      "writing": {
+        "id": "w-meeting-proposal",
+        "type": "proposal",
+        "prompt": "Your manager has asked staff for ideas to make the weekly team meeting more productive and less time-consuming. Write a proposal of 250–300 words. Describe the current problems, make three recommendations, explain the benefits and suggest next steps. Use at least two of these structures: be supposed to / be meant to, be to, be due to, needn't. Use at least four words from this lesson or Lesson 3.",
+        "promptMn": "Менежер баг хамт олноос долоо хоног тутмын хурлыг илүү үр дүнтэй, цаг хэмнэсэн болгох санал асуусан. 250–300 үгтэй санал (proposal) бич: одоогийн асуудал, гурван зөвлөмж, ашиг тус, дараагийн алхмууд. be supposed to / be meant to, be to, be due to, needn't-ээс дор хаяж хоёрыг хэрэглэ.",
+        "register": "professional",
+        "minWords": 250,
+        "maxWords": 300,
+        "points": [
+          "Introduction: the purpose of the proposal",
+          "Current problems (for example no agenda, long meetings, dominant speakers)",
+          "Recommendation 1: agenda and owners",
+          "Recommendation 2: the role of the chair",
+          "Recommendation 3: minutes and action points",
+          "Benefits and next steps (with a date)"
+        ],
+        "phrases": [
+          "The purpose of this proposal is to…",
+          "At present, the meetings are meant to…, but…",
+          "I would suggest the following changes.",
+          "This would help to…",
+          "If the proposal is approved, a trial is due to start on…",
+          "I would be happy to…"
+        ],
+        "targetWords": [
+          "constructive",
+          "ownership",
+          "align",
+          "bandwidth",
+          "escalate",
+          "step up",
+          "defer",
+          "recap"
+        ],
+        "sample": "Proposal: making our weekly meetings more effective\n\nIntroduction\nThe purpose of this proposal is to suggest how we can make our weekly team meetings shorter and more productive. At present, the meetings are meant to last forty-five minutes, but they regularly take more than an hour, and several colleagues feel that their time is wasted.\n\nCurrent problems\nFirst, there is no fixed agenda, so discussions drift off at a tangent. Second, a few people dominate the conversation, while others who have valuable ideas rarely speak. Third, decisions are not recorded, which means that we often repeat the same discussion.\n\nRecommendations\nI would suggest three changes. Firstly, a written agenda should be sent out the day before, and each item is to have a named owner who takes ownership of the outcome. Secondly, the chair should steer the discussion, recap each decision and defer any issue that cannot be settled in the time available. Thirdly, minutes with clear action points should be sent out within a day, so that nobody needs to ask what was agreed.\n\nBenefits\nThese measures would save time, improve morale and make sure that everyone is aligned on priorities. Staff who are not involved in a particular item needn't attend that part of the meeting, which would also reduce the pressure on busy people. None of this would require any extra budget.\n\nNext steps\nIf the proposal is approved, a trial is due to start on 1 March, and we could review the results after six weeks. I would be happy to prepare the agenda template."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The new director due to start in March.",
+            "The new director is due to start in March.",
+            "The new director is due start in March.",
+            "The new director is due to starting in March."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A good manager gives ___ feedback: it is honest, but it helps people to improve.",
+          "answers": [
+            "constructive"
+          ],
+          "options": [
+            "destructive",
+            "underperforming",
+            "aligned",
+            "constructive"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "appraisal",
+              "a formal assessment of an employee's performance"
+            ],
+            [
+              "overstep",
+              "to go beyond what is allowed"
+            ],
+            [
+              "bandwidth",
+              "time and mental energy available for more work (informal)"
+            ],
+            [
+              "escalate",
+              "to pass a problem to a higher authority"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The project was delayed due that the supplier was late.",
+          "answers": [
+            "The project was delayed because the supplier was late.",
+            "The project was delayed due to the supplier's delay.",
+            "The project was delayed due to the supplier being late."
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Are we all on the same page?\" is used to…",
+          "options": [
+            "ask people to read the same document",
+            "check that everyone understands and agrees",
+            "end the meeting",
+            "complain about a colleague"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "It was planned that the CEO would announce the results on Monday, but she did not.",
+          "keyword": "was",
+          "answers": [
+            "The CEO was to have announced the results on Monday.",
+            "The CEO was supposed to announce the results on Monday.",
+            "The CEO was meant to announce the results on Monday.",
+            "The CEO was supposed to have announced the results on Monday.",
+            "The CEO was meant to have announced the results on Monday."
+          ]
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-safe-to-speak",
+      "title": "Safe to speak: why the best teams talk about their mistakes",
+      "genre": "article",
+      "text": [
+        "In the hangar at Corvair Ground Services, an imaginary but realistic aircraft-maintenance company, a young engineer noticed that a panel had been fitted with the wrong screws. Nobody had asked her to check it, and the senior engineer who had signed off the work was standing a few metres away. For a moment she hesitated. Then she spoke. The error was corrected in ten minutes, the aircraft left on time and, remarkably, the senior engineer thanked her in front of the whole shift.",
+        "Researchers who study teams call the atmosphere that made this possible psychological safety: the shared belief that nobody will be punished or humiliated for asking a question, admitting a mistake or disagreeing with a colleague. It is easy to confuse this with being nice, but a psychologically safe team is not one in which everybody agrees or standards are low. On the contrary, such teams often have very high standards, because problems are raised early, while they are still small. The idea was developed by researchers who studied team performance, and it has since been applied in schools, hospitals and technology companies alike.",
+        "The costs of its absence are well documented in many industries. When people fear blame, they hide errors, and a hidden error rarely stays small. It is rather like a crack in a window: easy to repair on the first day, and expensive by the hundredth. Managers in such organisations often believe that their teams are performing well simply because nobody reports any trouble. Silence is mistaken for success. In one well-known study of hospital wards, researchers found that the units with the best working relationships reported more mistakes than the others, not because they made more, but because they were willing to talk about them.",
+        "So how can a leader create safety? Corvair's operations director, an invented but typical figure named Lena Fischer, introduced three habits. First, she opened every monthly meeting by describing one of her own recent mistakes, which made it clear that errors are normal and can be discussed. Second, reviews of incidents were 'blameless': the question was never 'Who did this?' but 'What allowed it to happen?' Third, the most junior person spoke first in discussions, so that their view was not shaped by the opinions of senior colleagues.",
+        "Critics point out that safety can be taken too far. A team that never challenges poor performance is not kind; it is simply avoiding the problem. Lena would agree, and she did not pretend that the balance is easy to find. She was quick to add that her teams were expected to meet very high standards, and that safety was not an alternative to accountability but a condition for it. People can only take responsibility for mistakes, she argued, if they are able to say, without fear, what went wrong."
+      ],
+      "source": "Feature article. Corvair Ground Services and Lena Fischer are invented.",
+      "glossary": [
+        {
+          "term": "hangar",
+          "meaning": "a very large building where aircraft are kept and repaired",
+          "mn": "нисэх онгоцны гараж, засварын байр"
+        },
+        {
+          "term": "psychological safety",
+          "meaning": "the belief that you will not be punished or humiliated for speaking up",
+          "mn": "санал хэлэхэд шийтгэгдэхгүй, доромжлогдохгүй гэсэн бодлын аюулгүй байдал"
+        },
+        {
+          "term": "humiliated",
+          "meaning": "made to feel ashamed or stupid in front of other people",
+          "mn": "ичээгдсэн, доромжлогдсон"
+        },
+        {
+          "term": "blameless",
+          "meaning": "without searching for someone to blame",
+          "mn": "хэн нэгнийг буруутгахгүй"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the writer's main point?",
+          "options": [
+            "Teams with lower standards make fewer mistakes",
+            "Junior employees should make all the decisions",
+            "Teams perform better when people feel able to speak up about problems",
+            "Aircraft engineers rarely make mistakes"
+          ],
+          "answer": 2,
+          "explanation": "The article explains psychological safety and how leaders can create it."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The senior engineer had asked the young engineer to check the panel.",
+          "answer": "false",
+          "explanation": "'Nobody had asked her to check it.'"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "According to the article, a psychologically safe team is one in which everybody always agrees.",
+          "answer": "false",
+          "explanation": "Paragraph 2: 'not one in which everybody agrees or standards are low'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Lena Fischer previously worked in a hospital.",
+          "answer": "not_given",
+          "explanation": "Her earlier career is not mentioned."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What kind of incident reviews did Lena introduce, in which nobody asked 'Who did this?'",
+          "answers": [
+            "blameless",
+            "blameless reviews"
+          ],
+          "explanation": "Paragraph 4: reviews of incidents were 'blameless'."
+        },
+        {
+          "type": "order",
+          "tag": "main_idea",
+          "prompt": "Put the topics of the paragraphs in the order in which they appear in the article.",
+          "items": [
+            "A young engineer speaks up about a mistake",
+            "A definition of psychological safety, and a misunderstanding about it",
+            "What happens when people fear blame",
+            "Three habits that a leader introduced",
+            "A criticism, and the leader's answer to it"
+          ]
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "In psychologically safe teams, problems are raised {1}, while they are still {2}. A leader can help by holding {3} reviews of incidents and by letting the most junior person speak first.",
+          "bank": [
+            "early",
+            "small",
+            "blameless",
+            "senior",
+            "dangerous",
+            "private"
+          ],
+          "answers": [
+            "early",
+            "small",
+            "blameless"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does the writer mean by 'Silence is mistaken for success'?",
+          "options": [
+            "Managers think that no reports of trouble mean that there is no trouble",
+            "Quiet teams always work faster",
+            "Successful teams are usually silent",
+            "Success depends on keeping secrets"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 3: 'because nobody reports any trouble'."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the critics' point in paragraph 5?",
+          "options": [
+            "Accepting: the criticism has some truth, and the leader agrees with it",
+            "Dismissive: the criticism is unfair",
+            "Hostile: safety is a bad idea",
+            "Uninterested: the writer does not comment"
+          ],
+          "answer": 0,
+          "explanation": "'Lena would agree.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In the last paragraph, 'a condition for it' means that safety is…",
+          "options": [
+            "an alternative to accountability",
+            "a result of accountability",
+            "a necessary requirement for accountability",
+            "a punishment for failing"
+          ],
+          "answer": 2,
+          "explanation": "'Not an alternative to accountability but a condition for it.'"
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-first-month-manager",
+      "title": "Workplace Weekly: from specialist to manager",
+      "kind": "interview",
+      "context": "On a radio programme, the presenter Karen interviews Ibrahim Yusuf, who became a team leader three years ago, about what he learnt in his first months as a manager.",
+      "speakers": [
+        {
+          "name": "Karen",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Ibrahim",
+          "voice": "male",
+          "accent": "en-US"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Karen",
+          "text": "This week on Workplace Weekly we're talking about the jump from being a good specialist to being a manager. My guest is Ibrahim Yusuf, who became a team leader at a logistics firm three years ago. Ibrahim, welcome."
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "Thanks, Karen. It's good to be here."
+        },
+        {
+          "speaker": "Karen",
+          "text": "So, what surprised you most in your first month?"
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "Honestly, how little of my day was spent doing the thing I was good at. I was a very good planner, so I assumed I'd be planning. Instead I was in meetings, answering questions and sorting out disagreements. I was supposed to feel like a leader, but mostly I felt like a switchboard."
+        },
+        {
+          "speaker": "Karen",
+          "text": "And what was your biggest mistake?"
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "Trying to do everything myself. When someone on the team struggled with a report, I stayed late and rewrote it. I told myself I was being supportive. Looking back, I needn't have done it, and it did real harm. They never learned, and I became the bottleneck."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Because you were doing their work as well as yours."
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "Exactly. A colleague I trusted said, 'You're not helping them, you're removing their chance to grow.' That hurt, but she was right. So I started to delegate properly. Not only did I hand over tasks, I also handed over the decision about how to do them."
+        },
+        {
+          "speaker": "Karen",
+          "text": "That must have been hard for someone who likes control."
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "It was. For the first few weeks, I wanted to check everything. But I learnt to ask one question instead: 'What do you need from me?' It sounds simple, but it changed the conversation. People started to come with solutions, not just problems."
+        },
+        {
+          "speaker": "Karen",
+          "text": "What about difficult conversations? Feedback, for instance?"
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "I used to avoid them. I'd wait for the annual appraisal, which is far too late. Now I give feedback within a day or two, and I try to be specific. I don't say 'Your presentation was bad.' I say, 'The first three slides were clear; the data on slide four lost me, and here's what I'd change.'"
+        },
+        {
+          "speaker": "Karen",
+          "text": "And if someone keeps underperforming?"
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "First, find out why. Often it's workload or unclear expectations rather than attitude. If nothing changes after a fair period, you have to escalate it, with HR, but it should never be a surprise to the person. They need to hear it from you first."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Last question: what advice would you give someone who's about to become a manager?"
+        },
+        {
+          "speaker": "Ibrahim",
+          "text": "Find a mentor, someone a few years ahead of you, who'll tell you the truth. And remember, your job isn't to be the best at everything on the team. It's to make the team better than the sum of its parts."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Ibrahim Yusuf, thank you."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How to find a job in logistics",
+            "Ibrahim's experience of learning to be a manager",
+            "Why meetings are a waste of time",
+            "The history of team leadership"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Ibrahim talk about his early mistakes?",
+          "options": [
+            "Proudly, as if they were successes",
+            "Angrily, blaming his team",
+            "Humorously, as if they did not matter",
+            "Honestly and with self-criticism"
+          ],
+          "answer": 3,
+          "explanation": "He says \"it did real harm\" and \"she was right\"."
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What surprised Ibrahim most in his first month?",
+          "options": [
+            "He had to work at weekends",
+            "He spent little time doing the work he was good at",
+            "His salary did not rise",
+            "His team did not like him"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What was his biggest mistake?",
+          "options": [
+            "Hiring too many people",
+            "Cancelling the meetings",
+            "Ignoring his own manager",
+            "Doing his team members' work himself"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "A colleague told Ibrahim that rewriting the reports was helping the team to grow.",
+          "answer": "false",
+          "explanation": "She said: 'You're not helping them, you're removing their chance to grow.'"
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What question does Ibrahim now ask his team members?",
+          "answers": [
+            "what do you need from me",
+            "what do you need from me?",
+            "need from me"
+          ],
+          "match": "keywords",
+          "explanation": "'What do you need from me?'"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Ibrahim now waits for the annual appraisal before giving feedback.",
+          "answer": "false",
+          "explanation": "'I used to avoid them... Now I give feedback within a day or two.'"
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Ibrahim says that underperformance is often caused by workload or unclear ___, not by attitude.",
+          "answers": [
+            "expectations"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Ibrahim's company has an official mentoring programme.",
+          "answer": "not_given",
+          "explanation": "He recommends finding a mentor, but he does not say anything about a company programme."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "According to Ibrahim, what is a manager's job?",
+          "options": [
+            "To make the team better than the sum of its parts",
+            "To be the best at everything on the team",
+            "To check all the work personally",
+            "To make all the decisions"
+          ],
+          "answer": 0
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "switchboard",
+          "meaning": "a system or a person that connects calls; here, someone who only passes information between people",
+          "mn": "зөвхөн мэдээлэл дамжуулагч"
+        },
+        {
+          "phrase": "the bottleneck",
+          "meaning": "the part of a process that slows everything else down",
+          "mn": "ажлыг удаашруулдаг саад, нарийн хэсэг"
+        },
+        {
+          "phrase": "hand over",
+          "meaning": "to give responsibility or control to someone else",
+          "mn": "хариуцлага, хяналтыг бусдад шилжүүлэх"
+        },
+        {
+          "phrase": "lost me",
+          "meaning": "became too difficult for me to follow",
+          "mn": "ойлгохоо больсон, оролцоогоо алдсан"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-new-meeting-email",
+      "type": "email_formal",
+      "prompt": "You are a team leader. From next month the weekly team meeting will have a new format. Write an email to your team (200–240 words) that announces the change. In your email:\n- say when the new format is due to start and how long meetings are meant to last\n- explain what people are supposed to prepare\n- say who needn't attend, and when\n- give a reason for the change\n- invite comments and say how to give them.",
+      "register": "professional",
+      "minWords": 200,
+      "maxWords": 240,
+      "points": [
+        "Subject line and a clear opening",
+        "When the new format starts and how long it will last",
+        "What each person is supposed to prepare",
+        "Who needn't attend, and when",
+        "The reason for the change",
+        "How to give feedback; polite ending"
+      ],
+      "phrases": [
+        "I am writing to let you know that…",
+        "The new format is due to start on…",
+        "You are supposed to… / You are to…",
+        "You needn't attend…",
+        "Please let me know if you have any comments by…",
+        "Kind regards,"
+      ],
+      "targetWords": [
+        "agenda",
+        "align",
+        "ownership",
+        "constructive",
+        "consensus",
+        "recap"
+      ],
+      "sample": "Subject: New format for our weekly team meeting\n\nDear all,\n\nI am writing to let you know about a change to our weekly meeting. As the team has grown to twelve people, the current meetings have become too long and are no longer productive.\n\nThe new format is due to start on Monday, 3 March. The meetings are meant to last thirty minutes, and they will be held at ten o'clock in the main meeting room, as before.\n\nFrom now on, everyone is supposed to send me a short written update by five o'clock on the Friday before the meeting. Each update should have no more than three lines: what you have done, what you plan to do, and any problem you need help with. I will use these updates to prepare a clear agenda, and I will send it to you on Monday morning.\n\nPlease note that you needn't attend the whole meeting. If an item does not concern your work, you may join only for the parts that are relevant to you; the agenda will show the timings.\n\nThe aim is to give us more time for decisions and less time for reports. I would very much welcome your comments, especially constructive suggestions about how to improve the format. Please send them to me by Friday, 28 February.\n\nThank you for your cooperation.\n\nKind regards,\nAmira"
+    },
+    "speaking": {
+      "id": "t-team-that-worked",
+      "type": "describe",
+      "prompt": "Describe a team that you have been part of (at work, at school, or in sport) that worked especially well, or especially badly. Explain who was in the team, what the leader did, and what you think made the difference. Give at least one specific example.",
+      "promptMn": "Таны оролцож байсан, онцгой сайн эсвэл онцгой муу ажилласан багийн тухай дүрсэл. Багт хэн байсан, удирдагч юу хийсэн, ялгааг юу бий болгосон гэж бодож байгаа вэ? Дор хаяж нэг тодорхой жишээ хэл.",
+      "points": [
+        "The team and its purpose",
+        "The leader's style",
+        "How people worked together (dynamics, communication, roles)",
+        "A specific example or a turning point",
+        "What you learned"
+      ],
+      "phrases": [
+        "What made the difference was…",
+        "Looking back, I realise that…",
+        "The leader was supposed to…, but…",
+        "There was a real sense of…",
+        "One example that stands out is…"
+      ],
+      "targetWords": [
+        "cohesive",
+        "camaraderie",
+        "dynamics",
+        "empower",
+        "morale",
+        "pull your weight"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "I'd like to describe the volleyball team I played in at university, which worked especially well. There were twelve of us, with very different personalities, but the team was cohesive from the first month. The coach, Mr Dorj, was not a loud person, but he knew how to empower us. For example, instead of telling us who should play where, he asked each player which role suited them, and then he let the team decide. Everybody felt a sense of ownership of the results. We all pulled our weight, and nobody was supposed to be a star. What made the difference, I think, was trust. When we lost a match, nobody blamed one person; we sat down and asked what we needed to change. One example that stands out is the final of our league. We were two sets down, and the morale was low, but the captain simply said, 'We've fixed worse problems than this.' We won the next three sets. Looking back, I realise that the camaraderie we had was more valuable than the trophy."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "She ___ attend the training, because she had done the same course last year, so she worked from home.",
+        "options": [
+          "needn't have",
+          "mustn't",
+          "didn't need to",
+          "needn't to"
+        ],
+        "answer": 2,
+        "explanation": "She did not attend, because it was not necessary."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "I rewrote the whole report, but my manager had already approved it. I ___ rewritten it.",
+        "options": [
+          "didn't need to have",
+          "mustn't have",
+          "needn't have",
+          "hadn't needed"
+        ],
+        "answer": 2,
+        "explanation": "The action happened and was unnecessary: needn't have + past participle."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "You ___ stay late tonight; the deadline has been moved. (need)",
+        "answers": [
+          "needn't",
+          "don't need to",
+          "do not need to",
+          "need not",
+          "don't have to",
+          "do not have to"
+        ],
+        "explanation": "Not necessary, now: needn't or don't need to."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "He was suppose to call me yesterday, but he forgot.",
+        "answers": [
+          "He was supposed to call me yesterday, but he forgot.",
+          "He was meant to call me yesterday, but he forgot."
+        ],
+        "explanation": "Supposed to keeps its -d."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "People say that the new software is very reliable.",
+        "keyword": "supposed",
+        "answers": [
+          "The new software is supposed to be very reliable."
+        ],
+        "explanation": "Be supposed to also reports a reputation."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "The conference is scheduled to open on 5 June.",
+        "keyword": "due",
+        "answers": [
+          "The conference is due to open on 5 June."
+        ],
+        "explanation": "Be due to + infinitive = scheduled."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains the mistake.",
+        "segments": [
+          "The flight",
+          "was delayed",
+          "due to",
+          "the pilot was ill."
+        ],
+        "wrongIndex": 2,
+        "correction": "because",
+        "explanation": "Due to is followed by a noun phrase. Before a clause, use because."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "A manager who reads and corrects every email that her team writes is probably…",
+        "options": [
+          "micromanaging them",
+          "empowering them",
+          "fostering their independence",
+          "rallying them"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "After the announcement of job cuts, ___ in the office fell sharply.",
+        "answers": [
+          "morale"
+        ],
+        "options": [
+          "consensus",
+          "bandwidth",
+          "ownership",
+          "morale"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The committee will ___ after lunch to vote on the proposal.",
+        "options": [
+          "interject",
+          "reconvene",
+          "facilitate",
+          "escalate"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in order to make a correct sentence.",
+        "answer": "The new director is due to start work on the first of March.",
+        "distractors": [
+          "supposed",
+          "owing"
+        ],
+        "explanation": "Be due to + infinitive."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence means that the speaker went to the meeting, although it was not necessary?",
+        "options": [
+          "I mustn't go to the meeting.",
+          "I couldn't go to the meeting.",
+          "I won't need to go to the meeting.",
+          "I needn't have gone to the meeting."
+        ],
+        "answer": 3
+      }
+    ]
+  }
+}

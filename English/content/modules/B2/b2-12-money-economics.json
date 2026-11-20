@@ -1,0 +1,3359 @@
+{
+  "id": "b2-12",
+  "level": "B2",
+  "order": 12,
+  "title": "Money & Economics",
+  "topic": "Economics",
+  "description": "Describe trends, data and economic ideas: use verbs, nouns, adverbs and prepositions of change to describe figures, and cleft sentences to put the most important point first when you talk and write about the economy and consumer habits.",
+  "descriptionMn": "Чиг хандлага, тоон мэдээлэл, эдийн засгийн санааг тайлбарлах: тоон үзүүлэлтийг өөрчлөлтийн үйл үг, нэр үг, adverb, угтвар үгээр дүрслэх, эдийн засаг болон хэрэглээний зуршлын тухай ярихдаа хамгийн чухал зүйлээ онцлохын тулд cleft өгүүлбэр хэрэглэх.",
+  "objectives": [
+    {
+      "text": "Explain basic economic ideas and everyday money matters with precise vocabulary (inflation, recession, interest rate, disposable income)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Describe trends accurately with verbs, nouns, adverbs and prepositions of change (rose by 5 per cent, rose to 12 per cent, a rise of 4 per cent, fell sharply)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use cleft sentences to give emphasis (It was… that…, What… is…, The reason why… is that…)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Talk about consumerism and spending habits with B2 vocabulary (materialistic, status symbol, frugal, splurge)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a long article about inflation and a podcast about why we buy things we do not need, and use sentence stress to show emphasis",
+      "skills": [
+        "reading",
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a short report that describes a trend in a table of data, and speak about economic change",
+      "skills": [
+        "writing",
+        "speaking"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Describing trends: verbs, nouns, adverbs and prepositions of change (rose by / rose to / a rise of / a rise in)",
+      "Cleft sentences for emphasis (It was… that…, What… is…, The reason why… is that…)"
+    ],
+    "vocabulary": [
+      "economics: inflation, recession, interest rate, standard of living",
+      "describing trends and data: soar, plummet, fluctuate, projection",
+      "consumerism and spending habits: status symbol, frugal, throwaway culture"
+    ],
+    "reading": "A long explainer article about why prices rise, what interest rates do and how inflation affects families",
+    "listening": "A podcast interview with a behavioural economist about why people buy things they do not need",
+    "speaking": "Describe the changes in a table of figures; discuss whether consumerism is a problem",
+    "writing": "A report that describes the main trends in a table of household spending",
+    "pronunciation": "Sentence stress for emphasis and contrast, and saying numbers clearly (thirteen / thirty, per cent, decimals)"
+  },
+  "grammar": [
+    {
+      "id": "describing-trends",
+      "title": "Describing trends: verbs, nouns, adverbs and prepositions of change",
+      "level": "B2",
+      "summary": "To describe a trend you need three things: a verb or noun of change (rise, fall, a drop), an adverb or adjective for size and speed (sharply, a gradual decline), and the right preposition for the numbers (by the amount, to the new level, from…to… for start and end). You can say the same thing with a verb (Prices rose sharply) or a noun (There was a sharp rise in prices).",
+      "summaryMn": "Чиг хандлагыг дүрслэхэд гурван зүйл хэрэгтэй: өөрчлөлтийн үйл үг эсвэл нэр үг (rise, fall, a drop), өөрчлөлтийн хэмжээ, хурдыг илэрхийлэх adverb эсвэл тэмдэг нэр (sharply, a gradual decline), тооны өмнөх зөв угтвар үг (by = өөрчлөлтийн хэмжээ, to = шинэ түвшин, from…to… = эхлэл ба төгсгөл). Нэг зүйлийг үйл үгээр (Prices rose sharply) эсвэл нэр үгээр (There was a sharp rise in prices) хэлж болно.",
+      "structure": [
+        "Verbs of increase: rise, increase, grow, climb, go up. Strong: soar, surge, rocket. Verbs of decrease: fall, decrease, decline, drop, go down. Strong: plummet, slump, collapse. No change: remain stable / steady, stay the same, level off, stabilise. Ups and downs: fluctuate. Highest or lowest point: peak, hit a low. Return after a fall: recover, rebound. Irregular forms: rise – rose – risen; fall – fell – fallen.",
+        "Most of these verbs have NO object: Prices rose. Unemployment fell. Never 'The shop rose prices'. RAISE (raise – raised – raised) always needs an object: The bank raised interest rates. Increase and decrease can be used both ways: Prices increased. / The shop increased its prices.",
+        "Noun phrases: There was a + adjective + noun: a sharp rise, a slight fall, a steady increase, a gradual decline, a dramatic drop, a sudden surge, a temporary dip, a slow recovery. Verb + adverb and adjective + noun mean the same: Prices rose sharply. = There was a sharp rise in prices.",
+        "Size: slightly, marginally, moderately, considerably, significantly, substantially, dramatically. Speed: slowly, gradually, steadily, quickly, rapidly, sharply, steeply, suddenly. An adverb comes after the verb (or after the object): Sales fell sharply. Sales fell sharply to 2,000. Use adverbs, not adjectives, with verbs (fell sharply, not fell sharp).",
+        "Prepositions: by = the amount of change (rose BY 4%); to = the new level (rose TO 12%); from … to … = start and end (fell FROM 8% TO 5%); at = a steady level, a peak or a low (stayed AT 5%, peaked AT 9%); of = noun + amount (a rise OF 4%); in = the thing that changes (a rise IN prices, a fall IN sales); between … and … = a range (fluctuated BETWEEN 2% AND 4%).",
+        "Time: in 2020 / in March; between 2018 and 2022; from 2018 to 2022; over the last decade; during the period; since 2015 / for five years (with the present perfect); by 2030 (a future deadline). Tenses: past simple for finished periods (Sales fell in 2022), present perfect for change up to now (Sales have fallen since 2022), future or 'is expected to' for predictions (Sales are expected to recover by next year).",
+        "Fractions and multiples: Prices doubled / trebled (or tripled). Sales halved. a rise of a third, a fall of a quarter, a threefold increase, more than doubled. Say 'per cent' in British English (percent is American). A percentage point is the difference between two percentages: unemployment rose from 4% to 6%, which is a rise of two percentage points (but a rise of 50 per cent)."
+      ],
+      "usage": [
+        {
+          "use": "Describing graphs, charts and tables in a report or an exam",
+          "example": "Spending on housing rose steadily from £650 to £780 between 2014 and 2019, then jumped to £1,050 by 2024.",
+          "useMn": "Графикийг, хүснэгтийг тайланд эсвэл шалгалтад дүрслэх"
+        },
+        {
+          "use": "Reporting economic news and figures in speech",
+          "example": "Inflation has fallen from eight per cent to three per cent over the last year.",
+          "useMn": "Эдийн засгийн мэдээ, тоон үзүүлэлтийг ярианд дамжуулах"
+        },
+        {
+          "use": "Showing how big and how fast a change is",
+          "example": "Prices rose slightly in March, but they soared in the summer.",
+          "useMn": "Өөрчлөлт хэр том, хэр хурдан болохыг харуулах"
+        },
+        {
+          "use": "Talking about the future with forecasts and projections",
+          "example": "Unemployment is expected to level off at around five per cent by next year.",
+          "useMn": "Прогноз, төсөөллөөр ирээдүйн тухай ярих"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The average rent rose by £50 last year, from £700 to £750.",
+          "note": "rose BY the amount; FROM start TO end."
+        },
+        {
+          "en": "Petrol prices rose to a record high of £1.80 a litre.",
+          "note": "rose TO the new level."
+        },
+        {
+          "en": "There was a sharp fall in house prices, a drop of eight per cent in three months.",
+          "note": "a fall IN what changes; a drop OF the amount."
+        },
+        {
+          "en": "Sales fluctuated between 400 and 600 units a week until the summer.",
+          "note": "fluctuate BETWEEN … AND …"
+        },
+        {
+          "en": "Unemployment peaked at nine per cent in March and then fell gradually.",
+          "note": "peaked AT the highest figure."
+        },
+        {
+          "en": "The number of members has doubled since 2020.",
+          "note": "present perfect with since; doubled = rose by 100 per cent."
+        }
+      ],
+      "contrast": {
+        "with": "rise / raise · by / to · slightly / slowly · past simple / present perfect",
+        "pairs": [
+          {
+            "a": "Interest rates rose last month.",
+            "b": "The bank raised interest rates last month.",
+            "why": "Rise has no object: the rates themselves go up. Raise needs an object: someone makes the rates go up.",
+            "whyMn": "Rise-д тусагдахуун байдаггүй, raise-д заавал тусагдахуун хэрэгтэй."
+          },
+          {
+            "a": "Inflation rose by 2 per cent.",
+            "b": "Inflation rose to 2 per cent.",
+            "why": "By gives the size of the change (3% → 5%). To gives the new level (it is now 2%). Check which one you mean.",
+            "whyMn": "By нь өөрчлөлтийн хэмжээ, to нь шинэ түвшинг заана. Аль нь болохыг шалгаарай."
+          },
+          {
+            "a": "Sales fell slightly.",
+            "b": "Sales fell slowly.",
+            "why": "Slightly describes the size of the change (small). Slowly describes the speed (not fast). A fall can be big and slow, or small and quick.",
+            "whyMn": "Slightly нь хэмжээ (бага), slowly нь хурд (удаан)."
+          },
+          {
+            "a": "Prices rose in 2022.",
+            "b": "Prices have risen since 2022.",
+            "why": "Use the past simple for a finished period (in 2022). Use the present perfect for a change that continues up to now (since 2022, for three years).",
+            "whyMn": "Дууссан хугацаанд past simple, одоог хүртэл үргэлжилсэн өөрчлөлтөд present perfect (since, for) хэрэглэнэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Prices raised sharply last year.",
+          "right": "Prices rose sharply last year.",
+          "why": "Raise needs an object. When the prices go up by themselves, the verb is rise (rose).",
+          "whyMn": "Raise-д тусагдахуун хэрэгтэй. Үнэ өөрөө өсөхөд rise (rose) хэрэглэнэ."
+        },
+        {
+          "wrong": "Sales increased to 5 per cent last year.",
+          "right": "Sales increased by 5 per cent last year.",
+          "why": "By = the amount of the change. Use 'to' only for the new level: increased to £5 million.",
+          "whyMn": "Өөрчлөлтийн хэмжээнд by, шинэ түвшинд to хэрэглэнэ."
+        },
+        {
+          "wrong": "There was an increase of the unemployment last month.",
+          "right": "There was an increase in unemployment last month.",
+          "why": "Use in for what changes (an increase in unemployment) and of for the amount (an increase of 2%).",
+          "whyMn": "Юу өөрчлөгдсөнийг in, хэмжээг of-оор хэлнэ."
+        },
+        {
+          "wrong": "Profits fell sharp in the autumn.",
+          "right": "Profits fell sharply in the autumn.",
+          "why": "An adverb (sharply), not an adjective (sharp), describes a verb. The adjective goes with a noun: a sharp fall.",
+          "whyMn": "Үйл үгийг adverb (sharply) тодотгоно. Тэмдэг нэр (sharp) нэр үгтэй хэрэглэгдэнэ: a sharp fall."
+        },
+        {
+          "wrong": "The price fell from £8 until £5.",
+          "right": "The price fell from £8 to £5.",
+          "why": "Use from … to … for the start and end of a change. Until is for time, not for numbers.",
+          "whyMn": "Эхлэл, төгсгөлд from … to …, until нь хугацаанд хэрэглэгдэнэ."
+        },
+        {
+          "wrong": "Inflation is rising since 2021.",
+          "right": "Inflation has been rising since 2021.",
+          "why": "With since and for, use the present perfect, not the present simple or continuous.",
+          "whyMn": "Since, for-той хамт present perfect хэрэглэнэ."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "House prices ___ sharply last year.",
+          "options": [
+            "raised",
+            "rose",
+            "rised",
+            "arose"
+          ],
+          "answer": 1,
+          "explanation": "Rise – rose – risen, with no object."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Unemployment fell ___ 6 per cent to 4 per cent over two years.",
+          "options": [
+            "by",
+            "at",
+            "of",
+            "from"
+          ],
+          "answer": 3,
+          "explanation": "from … to … gives the start and the end."
+        },
+        {
+          "type": "mcq",
+          "prompt": "There was a rise ___ three per cent in the price of coffee.",
+          "options": [
+            "by",
+            "to",
+            "of",
+            "in"
+          ],
+          "answer": 2,
+          "explanation": "a rise OF + amount; a rise IN + the thing that changes."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means the same as 'Sales fell sharply'?",
+          "options": [
+            "There was a sharp fall in sales.",
+            "There was a slight fall in sales.",
+            "Sales fell a little.",
+            "Sales stayed the same."
+          ],
+          "answer": 0,
+          "explanation": "Verb + adverb = adjective + noun."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Inflation was 3 per cent in January and 5 per cent in December. Inflation…",
+          "options": [
+            "rose to two per cent.",
+            "rose by two percentage points.",
+            "fell by two percentage points.",
+            "rose by five per cent."
+          ],
+          "answer": 1,
+          "explanation": "5 − 3 = 2 percentage points; 'rose to 5 per cent' would also be correct."
+        },
+        {
+          "type": "gap",
+          "prompt": "Sales stayed ___ 5,000 units a month all year.",
+          "answers": [
+            "at"
+          ],
+          "options": [
+            "by",
+            "to",
+            "of",
+            "at"
+          ],
+          "explanation": "at = a steady level."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which adverb describes a very small change?",
+          "options": [
+            "marginally",
+            "dramatically",
+            "rapidly",
+            "substantially"
+          ],
+          "answer": 0,
+          "explanation": "Marginally = by a very small amount."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The price of oil fell ___ $60 to $45 a barrel.",
+          "answers": [
+            "from"
+          ],
+          "explanation": "from … to …"
+        },
+        {
+          "type": "gap",
+          "prompt": "There has been a gradual fall ___ the number of people who buy newspapers.",
+          "answers": [
+            "in"
+          ],
+          "explanation": "a fall IN what changes."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Prices raised rapidly last year.",
+          "answers": [
+            "Prices rose rapidly last year.",
+            "Prices rose quickly last year."
+          ],
+          "explanation": "Rise has no object."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Inflation is rising since 2021.",
+          "answers": [
+            "Inflation has been rising since 2021.",
+            "Inflation has risen since 2021."
+          ],
+          "explanation": "present perfect with since."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "There was a sharp rise in prices.",
+          "keyword": "sharply",
+          "answers": [
+            "Prices rose sharply."
+          ],
+          "explanation": "adjective + noun → verb + adverb."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Sales fell by ten per cent.",
+          "keyword": "fall",
+          "answers": [
+            "There was a fall of ten per cent in sales.",
+            "There was a ten per cent fall in sales.",
+            "There was a fall of 10 per cent in sales.",
+            "There was a 10 per cent fall in sales.",
+            "There was a fall of 10% in sales.",
+            "There was a 10% fall in sales."
+          ],
+          "explanation": "a fall OF the amount IN what changes."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "cleft-sentences",
+      "title": "Cleft sentences for emphasis",
+      "level": "B2",
+      "summary": "A cleft sentence splits one idea into two parts so that the most important information comes in focus: It was the price that put me off. What I need is a long holiday. The reason why prices rose is that demand grew. Cleft sentences are very common in speech, presentations and persuasive writing.",
+      "summaryMn": "Cleft өгүүлбэр нь нэг санааг хоёр хэсэг болгон хуваагаад хамгийн чухал мэдээллийг онцолдог: It was the price that put me off. What I need is a long holiday. The reason why prices rose is that demand grew. Яриа, илтгэл, үнэмшүүлэх бичигт маш элбэг хэрэглэгддэг.",
+      "structure": [
+        "It-cleft: It + be + focus + that / who / which … → It was inflation that worried voters most. It was the government who raised taxes. The focus can be a noun, a time, a place or a clause: It was in 2008 that the crisis began. It was when I lost my job that I understood the value of savings. The tense of 'be' usually matches the main verb: was … raised, is … affects.",
+        "Contrast and correction: It wasn't the weather that hurt sales; it was the price. Use an It-cleft to correct a wrong idea or to compare two possible causes.",
+        "What-cleft: What + clause + be + focus → What worries me is the cost of rent. What we need is a clear plan. What happened was that wages fell. With a verb, use do: What the company did was cut prices (or: to cut prices). What I'd like to do is save for a flat.",
+        "Reversed what-cleft: the focus comes first → A clear plan is what we need. Rising rents are what worry young people most.",
+        "The reason (why) … is that …: The reason why prices rose is that demand grew. Not 'is because'. Similar patterns: The place where we met was a café. The person who helped me most was my teacher. The thing that surprised me was the price. All (that) I want is a quiet life. The only thing (that) matters is the result.",
+        "Reason with because: It was because the price was high that I didn't buy it. (It-cleft, with 'because' inside the focus.) The reason I didn't buy it is that the price was high.",
+        "Do not add an extra pronoun or what: What worries me is the price (not 'What worries me it is…'); It was inflation that worried people (not 'It was inflation what worried people'); All I want is a rest (not 'All what I want…')."
+      ],
+      "usage": [
+        {
+          "use": "Putting the most important or new information in focus",
+          "example": "It was the high price of housing that forced many young families to move away.",
+          "useMn": "Хамгийн чухал эсвэл шинэ мэдээллийг онцлох"
+        },
+        {
+          "use": "Correcting a mistaken idea or comparing causes",
+          "example": "It wasn't the weather that ruined the shop's sales; it was the arrival of a huge supermarket.",
+          "useMn": "Буруу ойлголтыг засах, шалтгаануудыг харьцуулах"
+        },
+        {
+          "use": "Introducing your main point in a presentation or a report",
+          "example": "What the figures show is that spending on housing has grown faster than wages.",
+          "useMn": "Илтгэл, тайланд гол санаагаа нэвтрүүлэх"
+        },
+        {
+          "use": "Explaining causes and reasons clearly",
+          "example": "The reason why many families struggle is that housing costs have risen so much.",
+          "useMn": "Шалтгаан, учир шалтгааныг тодорхой тайлбарлах"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It was the cost of living that worried people most in the survey.",
+          "note": "It-cleft: focus on the subject (the cost of living)."
+        },
+        {
+          "en": "It was in the second half of the year that prices began to fall.",
+          "note": "It-cleft with a time phrase as the focus."
+        },
+        {
+          "en": "What surprised the economists was how quickly spending recovered.",
+          "note": "What-cleft: the focus is a clause (how quickly spending recovered)."
+        },
+        {
+          "en": "What the government did was cut taxes on food.",
+          "note": "What-cleft with a verb: do … was (to) cut."
+        },
+        {
+          "en": "The reason why the shop closed is that nobody could afford its prices.",
+          "note": "The reason why … is that …, not 'is because'."
+        },
+        {
+          "en": "Cheap credit is what encourages many people to spend more than they earn.",
+          "note": "Reversed what-cleft: the focus comes first."
+        }
+      ],
+      "contrast": {
+        "with": "ordinary sentence · cleft sentence",
+        "pairs": [
+          {
+            "a": "The price put me off.",
+            "b": "It was the price that put me off.",
+            "why": "Both are correct. The second puts extra emphasis on the price, often because it contrasts with something else (not the quality).",
+            "whyMn": "Хоёулаа зөв. Хоёр дахь нь үнийг онцолж, ихэвчлэн өөр зүйлтэй харьцуулж байна."
+          },
+          {
+            "a": "I need a holiday.",
+            "b": "What I need is a holiday.",
+            "why": "A what-cleft prepares the listener for the important information, which comes at the end.",
+            "whyMn": "What-cleft нь чухал мэдээлэл төгсгөлд ирнэ гэдгийг сонсогчид бэлдэнэ."
+          },
+          {
+            "a": "Prices rose because demand grew.",
+            "b": "The reason why prices rose is that demand grew.",
+            "why": "The cleft version is longer and sounds more formal and deliberate. It is useful in reports and presentations.",
+            "whyMn": "Cleft хувилбар нь урт, илүү албан ёсны, төлөвлөсөн сонсогдоно."
+          },
+          {
+            "a": "The reason for the rise is higher demand.",
+            "b": "The reason why prices rose is that demand grew.",
+            "why": "After 'reason for' use a noun phrase. After 'reason why' use a full clause, then 'is that' + clause.",
+            "whyMn": "'Reason for'-ийн дараа нэр үгийн хэсэг, 'reason why'-ийн дараа бүтэн өгүүлбэр, дараа нь 'is that' + өгүүлбэр."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "It was inflation what worried people most.",
+          "right": "It was inflation that worried people most.",
+          "why": "In an It-cleft use that (or who for people), never 'what'.",
+          "whyMn": "It-cleft-д that (хүнд who) хэрэглэнэ, 'what' хэзээ ч биш."
+        },
+        {
+          "wrong": "The reason why prices rose is because demand grew.",
+          "right": "The reason why prices rose is that demand grew.",
+          "why": "After 'The reason … is' use 'that', not 'because'. 'Reason' and 'because' repeat the same meaning.",
+          "whyMn": "'The reason … is'-ийн дараа 'that' хэрэглэнэ, 'because' биш. 'Reason' ба 'because' нэг утгыг давтана."
+        },
+        {
+          "wrong": "What worries me it is the high price of rent.",
+          "right": "What worries me is the high price of rent.",
+          "why": "Don't add an extra 'it' after the what-clause. The pattern is What … + be + focus.",
+          "whyMn": "What-clause-ийн дараа илүү 'it' нэмэхгүй. Бүтэц: What … + be + онцолсон хэсэг."
+        },
+        {
+          "wrong": "It was because the price was high why I didn't buy it.",
+          "right": "It was because the price was high that I didn't buy it.",
+          "why": "The It-cleft always continues with 'that'. 'Why' is only used after 'the reason'.",
+          "whyMn": "It-cleft үргэлж 'that'-аар үргэлжилнэ. 'Why' нь зөвхөн 'the reason'-ий дараа орно."
+        },
+        {
+          "wrong": "It is the government who raised taxes last year.",
+          "right": "It was the government that raised taxes last year.",
+          "why": "Match the tense of 'be' to the time of the main verb: last year, so 'was'.",
+          "whyMn": "'Be'-ийн цагийг гол үйл үгийн цагтай тааруулна: last year тул 'was'."
+        },
+        {
+          "wrong": "All what I want is a quiet life.",
+          "right": "All I want is a quiet life.",
+          "why": "After 'all' use that or nothing, never 'what'.",
+          "whyMn": "'All'-ийн дараа that эсвэл юу ч оруулахгүй, 'what' хэрэглэхгүй."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "It was the lack of jobs ___ made many people leave the town.",
+          "options": [
+            "what",
+            "why",
+            "that",
+            "how"
+          ],
+          "answer": 2,
+          "explanation": "It-cleft + that."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ I really need is a long holiday.",
+          "options": [
+            "That",
+            "It",
+            "Which",
+            "What"
+          ],
+          "answer": 3,
+          "explanation": "What-cleft: What I need is…"
+        },
+        {
+          "type": "mcq",
+          "prompt": "The reason why prices rose is ___ demand grew faster than supply.",
+          "options": [
+            "because",
+            "that",
+            "why",
+            "what"
+          ],
+          "answer": 1,
+          "explanation": "The reason … is that …"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a correct cleft sentence?",
+          "options": [
+            "What worries me it is the cost of rent.",
+            "What worries me the cost of rent is.",
+            "What worries me is the cost of rent.",
+            "It worries me what the cost of rent."
+          ],
+          "answer": 2,
+          "explanation": "What + clause + be + focus."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence corrects the idea that the weather caused the problem?",
+          "options": [
+            "It wasn't the weather that caused the problem; it was the price.",
+            "The weather caused the problem.",
+            "What was the weather caused the problem.",
+            "The weather what caused the problem was not."
+          ],
+          "answer": 0,
+          "explanation": "An It-cleft is ideal for contrast and correction."
+        },
+        {
+          "type": "gap",
+          "prompt": "What the company did ___ cut its prices by ten per cent.",
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "were",
+            "did",
+            "was",
+            "is being"
+          ],
+          "explanation": "What the company did was (to) cut…"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence has the same meaning as 'Rising rents worry young people most'?",
+          "options": [
+            "It is rising rents who worry young people most.",
+            "The reason why is rising rents worry young people.",
+            "Rising rents is what it worries young people.",
+            "What worries young people most is rising rents."
+          ],
+          "answer": 3,
+          "explanation": "What-cleft with the focus at the end."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "It was in 2008 ___ the financial crisis began.",
+          "answers": [
+            "that"
+          ],
+          "explanation": "It was … that …"
+        },
+        {
+          "type": "gap",
+          "prompt": "All I want ___ a quiet weekend.",
+          "answers": [
+            "is"
+          ],
+          "explanation": "All (that) I want is…"
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "It was inflation what worried voters most.",
+          "answers": [
+            "It was inflation that worried voters most.",
+            "It was inflation which worried voters most."
+          ],
+          "explanation": "that, not what."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The reason why the shop closed is because nobody could afford it.",
+          "answers": [
+            "The reason why the shop closed is that nobody could afford it.",
+            "The reason the shop closed is that nobody could afford it."
+          ],
+          "explanation": "The reason … is that …"
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "The price of housing worries young people most.",
+          "keyword": "What",
+          "answers": [
+            "What worries young people most is the price of housing.",
+            "What worries young people the most is the price of housing."
+          ],
+          "explanation": "What-cleft."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the words given.",
+          "sentence": "Rising prices caused the protests.",
+          "keyword": "It was",
+          "answers": [
+            "It was rising prices that caused the protests.",
+            "It was rising prices which caused the protests."
+          ],
+          "explanation": "It-cleft."
+        }
+      ],
+      "prerequisites": [
+        "describing-trends"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "emphasis-stress-numbers",
+      "title": "Sentence stress for emphasis, and saying numbers clearly",
+      "category": "sentence_stress",
+      "explanation": "In English, the most important word in a sentence gets the strongest stress: longer, louder and higher in pitch. Cleft sentences put the focus word right after 'was' or 'is', so that is where the stress falls: It was the PRICE that put me off. What I NEED is a long HOLIDAY. When you correct or contrast, stress the corrected word: It wasn't the QUALITY; it was the PRICE. Words like 'that', 'who', 'was' and 'is' are weak. Numbers matter a lot in talk about money. The -teen and -ty endings sound alike, so the stress tells them apart: thirTEEN (stress on the second part, and the vowel is long) vs THIRty (stress on the first part). Always stress the number when you say figures: a RISE of FIVE per CENT.",
+      "explanationMn": "Англи хэлэнд өгүүлбэрийн хамгийн чухал үг хамгийн хүчтэй өргөлттэй, урт, чанга, өндөр өнгөтэй дуудагдана. Cleft өгүүлбэр онцлох үгээ 'was' эсвэл 'is'-ийн ард тавьдаг тул өргөлт тэнд очно: It was the PRICE that put me off. What I NEED is a long HOLIDAY. Засах, харьцуулах үед засварласан үгэнд өргөлт өгнө: It wasn't the QUALITY; it was the PRICE. 'That', 'who', 'was', 'is' сул дуудагдана. Мөнгөний яриан дахь тоо чухал. -teen, -ty төгсгөл төстэй сонсогддог тул өргөлтөөр ялгана: thirTEEN (хоёр дахь хэсэгт өргөлт, урт эгшиг) ба THIRty (эхний хэсэгт өргөлт). Тоог хэлэхдээ үргэлж өргөлт өг: a RISE of FIVE per CENT.",
+      "items": [
+        {
+          "display": "It was the PRICE that put me off.",
+          "say": "It was the price that put me off.",
+          "tip": "Stress PRICE. 'It was' and 'that' are quick and weak: /ɪt wəz/ ... /ðət/."
+        },
+        {
+          "display": "It wasn't the QUALITY; it was the PRICE.",
+          "say": "It wasn't the quality; it was the price.",
+          "tip": "In contrasts, stress both items you compare. Your voice rises on QUALITY and then falls on PRICE."
+        },
+        {
+          "display": "What I NEED is a long HOLIDAY.",
+          "say": "What I need is a long holiday.",
+          "tip": "Two stresses: NEED and HOLIDAY. The last stress is the strongest, and the pitch falls."
+        },
+        {
+          "display": "thirTEEN /ˌθɜːˈtiːn/ vs THIRty /ˈθɜːti/",
+          "say": "thirteen thirty",
+          "tip": "-teen has a long /iː/ and a strong stress. -ty is short and weak, and the stress is on the first part."
+        },
+        {
+          "display": "fifTEEN /ˌfɪfˈtiːn/ vs FIFty /ˈfɪfti/",
+          "say": "fifteen fifty",
+          "tip": "The same pattern: 15 and 50 sound different if you stress the right syllable."
+        },
+        {
+          "display": "per CENT /pə ˈsent/",
+          "say": "five per cent",
+          "tip": "Stress CENT. 'Per' is weak: /pə/. Say 'five per cent', not 'five percent' with stress on PER."
+        },
+        {
+          "display": "a RISE of FIVE per CENT",
+          "say": "a rise of five per cent",
+          "tip": "Content words and numbers are stressed; 'a' and 'of' are weak: /ə/ and /əv/."
+        },
+        {
+          "display": "from SIX to EIGHT per cent",
+          "say": "from six to eight per cent",
+          "tip": "Stress both numbers, and make 'from' and 'to' weak: /frəm/ ... /tə/."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "It was the cost of housing that surprised me, not the cost of food.",
+          "stress": "It was the COST of HOUsing that surPRISED me, NOT the COST of FOOD.",
+          "tip": "Stress the contrasting words HOUSING and FOOD. Say 'that' very quickly.",
+          "difficult": [
+            "housing",
+            "surprised",
+            "cost"
+          ]
+        },
+        {
+          "text": "What the figures show is that a basic meal rose from thirteen to thirty pounds.",
+          "stress": "What the FIGures SHOW is that a BAsic MEAL ROSE from thirTEEN to THIRty POUNDS.",
+          "tip": "Say thirTEEN and THIRty clearly so that 13 and 30 don't sound the same. Stress both numbers.",
+          "difficult": [
+            "thirteen",
+            "thirty",
+            "figures"
+          ]
+        },
+        {
+          "text": "The reason why prices rose is that demand grew faster than supply.",
+          "stress": "The REAson why PRICes ROSE is that deMAND GREW FASter than supPLY.",
+          "tip": "Stress the content words; 'why', 'is', 'that' and 'than' are weak.",
+          "difficult": [
+            "reason",
+            "demand",
+            "supply"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "2.35 million",
+          "spoken": "two point three five million",
+          "note": "In speech the decimal point is 'point', and the digits after it are said one by one: three five, not thirty-five."
+        },
+        {
+          "written": "2005 / 2024",
+          "spoken": "two thousand and five / twenty twenty-four",
+          "note": "Years from 2010 on are said in two parts (twenty ten, twenty twenty-four). 2005 is 'two thousand and five' in British English."
+        },
+        {
+          "written": "5%",
+          "spoken": "five per cent",
+          "note": "In British English write 'per cent' (or 5%). 'Percent' is the American spelling."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-12-l1",
+      "title": "Why does everything cost more?",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations to explain basic economic ideas",
+        "Follow a long explainer article and identify cause, effect and the writer's attitude",
+        "Explain in your own words how rising prices affect ordinary families"
+      ],
+      "warmup": {
+        "intro": "Think about something you buy regularly, such as bread, a bus ticket or a coffee. Is it more expensive than five years ago? How much more? Who do you think decides how much prices go up?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence describes inflation?",
+            "options": [
+              "A shop lowers its prices for one week.",
+              "A person earns more money in a new job.",
+              "The price of most things slowly rises over time.",
+              "A bank closes in a small town."
+            ],
+            "answer": 2,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'Why Does Everything Cost More?'. What will it probably explain?",
+            "options": [
+              "The causes and effects of rising prices",
+              "How to open a bank account",
+              "The history of money",
+              "How to become an economist"
+            ],
+            "answer": 0,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "The title is a question about rising prices, so the article will explain why they rise."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "economy",
+          "pos": "noun",
+          "ipa": "/ɪˈkɒnəmi/",
+          "definition": "the system of money, trade and industry in a country or region",
+          "mn": "эдийн засаг",
+          "examples": [
+            "Tourism is a vital part of the island's economy.",
+            "The economy grew slowly last year, and many companies stopped hiring."
+          ],
+          "collocations": [
+            "a strong / weak economy",
+            "boost the economy",
+            "the global economy",
+            "the economy slows down"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't mix up 'economy', 'economics' (the study of the economy), 'economic' (about the economy: economic growth) and 'economical' (cheap to use: an economical car). The stress is on the second syllable: eCOnomy.",
+          "note": "Also means a cheap class of travel: economy class.",
+          "level": "B2",
+          "difficulty": 2
+        },
+        {
+          "word": "inflation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɪnˈfleɪʃn/",
+          "definition": "a general rise in prices over time, so that the same money buys less",
+          "mn": "инфляц, үнийн ерөнхий өсөлт",
+          "examples": [
+            "Inflation fell to three per cent, down from eight per cent a year earlier.",
+            "High inflation makes it hard for families to plan their budgets."
+          ],
+          "collocations": [
+            "the rate of inflation",
+            "rising / falling inflation",
+            "bring down inflation",
+            "inflation figures"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "deflation"
+          ],
+          "mistake": "Inflation describes prices in general, not one product. For one item, say 'the price of bread has gone up'. It is uncountable: not 'an inflation'.",
+          "note": "Stress the second syllable: inFLAtion. Inflation of two per cent means that prices rose by two per cent over a year.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "recession",
+          "pos": "noun",
+          "ipa": "/rɪˈseʃn/",
+          "definition": "a period when a country's economy gets smaller, so that businesses sell less and more people lose their jobs",
+          "mn": "эдийн засгийн уналт, хямрал",
+          "examples": [
+            "Many shops closed during the long recession.",
+            "Experts fear that the country is heading for a recession."
+          ],
+          "collocations": [
+            "go into a recession",
+            "a deep recession",
+            "come out of a recession",
+            "a global recession"
+          ],
+          "synonyms": [
+            "downturn",
+            "slump"
+          ],
+          "antonyms": [
+            "boom",
+            "recovery"
+          ],
+          "mistake": "A recession is not the same as a depression, which is a much longer and more serious fall in the economy.",
+          "note": "A recession is often defined as at least two periods of three months in a row in which the economy shrinks.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "unemployment",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+          "definition": "the situation in which people want to work but cannot find a job; or the number of such people",
+          "mn": "ажилгүйдэл",
+          "examples": [
+            "Youth unemployment is a serious problem in many regions.",
+            "Unemployment fell to four per cent last year."
+          ],
+          "collocations": [
+            "high / low unemployment",
+            "youth unemployment",
+            "the unemployment rate",
+            "unemployment benefit"
+          ],
+          "synonyms": [
+            "joblessness"
+          ],
+          "antonyms": [
+            "full employment"
+          ],
+          "mistake": "It is uncountable: not 'unemployments'. For people, use the adjective 'unemployed': 'He has been unemployed for a year.'",
+          "note": "In British English, money paid to people without a job is 'unemployment benefit'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "interest rate",
+          "pos": "noun",
+          "ipa": "/ˈɪntrəst reɪt/",
+          "definition": "the percentage that you pay when you borrow money, or receive when you save it",
+          "mn": "хүүгийн түвшин, зээлийн хүү",
+          "examples": [
+            "The central bank raised the interest rate to five per cent.",
+            "A low interest rate makes borrowing cheaper."
+          ],
+          "collocations": [
+            "raise / cut the interest rate",
+            "a high / low interest rate",
+            "interest rates rise / fall",
+            "a fixed interest rate"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Interest' on money is uncountable: 'you pay interest', not 'interests'. The word is usually said with three syllables: /ˈɪntrəst/ or /ˈɪntərəst/.",
+          "note": "Central banks change interest rates to slow down or speed up the economy.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "mortgage",
+          "pos": "noun",
+          "ipa": "/ˈmɔːɡɪdʒ/",
+          "definition": "a loan from a bank to buy a house or flat, which you pay back over many years",
+          "mn": "орон сууцны зээл, ипотек",
+          "examples": [
+            "They took out a twenty-five-year mortgage to buy their first flat.",
+            "Higher interest rates mean higher mortgage payments."
+          ],
+          "collocations": [
+            "take out a mortgage",
+            "pay off the mortgage",
+            "monthly mortgage payments",
+            "a fixed-rate mortgage"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The first t is silent: say /ˈmɔːɡɪdʒ/ ('MOR-gij'), not 'mort-gage'.",
+          "note": "You take out a mortgage and you pay it off. Don't use 'take' alone for a mortgage.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "wage",
+          "pos": "noun",
+          "ipa": "/weɪdʒ/",
+          "definition": "money paid regularly to a worker, often by the hour or the week",
+          "mn": "цалин (цагаар, долоо хоногоор тооцдог)",
+          "examples": [
+            "Workers are demanding a higher wage.",
+            "The minimum wage rose again this spring."
+          ],
+          "collocations": [
+            "the minimum wage",
+            "a living wage",
+            "a wage rise",
+            "weekly wages"
+          ],
+          "synonyms": [
+            "pay"
+          ],
+          "antonyms": [],
+          "mistake": "Wage and salary are different. A wage is usually paid by the hour or week; a salary is a fixed amount per month or year, often for office work.",
+          "note": "In general statements the plural is common: 'Wages are rising.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "disposable income",
+          "pos": "noun",
+          "ipa": "/dɪˌspəʊzəbl ˈɪnkʌm/",
+          "definition": "the money that people have to spend or save after they have paid tax",
+          "mn": "татвар төлсний дараа зарцуулах боломжтой орлого",
+          "examples": [
+            "Rising prices have reduced families' disposable income.",
+            "People with a high disposable income spend more on holidays."
+          ],
+          "collocations": [
+            "reduce disposable income",
+            "average disposable income",
+            "a low disposable income",
+            "increase disposable income"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Here 'disposable' means 'available to spend'. In other contexts it means 'made to be thrown away after use' (disposable cups).",
+          "note": "In everyday talk, people also use it for the money left after paying the main bills.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "standard of living",
+          "pos": "noun",
+          "ipa": "/ˌstændəd əv ˈlɪvɪŋ/",
+          "definition": "how comfortable and wealthy the lives of people in a country or group are",
+          "mn": "амьдралын түвшин",
+          "examples": [
+            "The standard of living has risen steadily in the region.",
+            "A higher wage does not always mean a better standard of living."
+          ],
+          "collocations": [
+            "a high / low standard of living",
+            "raise the standard of living",
+            "improve the standard of living",
+            "the standard of living falls"
+          ],
+          "synonyms": [
+            "living standards"
+          ],
+          "antonyms": [],
+          "mistake": "Don't confuse it with 'cost of living'. The cost of living is how much people pay for things; the standard of living is how well they live.",
+          "note": "Often used in the plural for comparing groups: 'living standards'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "supply and demand",
+          "pos": "noun",
+          "ipa": "/səˌplaɪ ənd dɪˈmɑːnd/",
+          "definition": "the relationship between how much of something is available and how much people want it, which affects its price",
+          "mn": "нийлүүлэлт ба эрэлт",
+          "examples": [
+            "The price of fruit follows the law of supply and demand.",
+            "When demand is high and supply is low, prices rise."
+          ],
+          "collocations": [
+            "the law of supply and demand",
+            "supply and demand for housing",
+            "demand exceeds supply",
+            "meet demand"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is a fixed phrase and the order never changes: 'supply and demand', not 'demand and supply'. It is uncountable and takes no article.",
+          "note": "Stress the first word of each part: supply and deMAND.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "boom",
+          "pos": "noun / verb",
+          "ipa": "/buːm/",
+          "definition": "a period of fast growth in business or in the economy",
+          "mn": "эдийн засгийн огцом өсөлт, цэцэглэлт",
+          "examples": [
+            "The country is experiencing a boom in construction.",
+            "Business has been booming since the new factory opened."
+          ],
+          "collocations": [
+            "an economic boom",
+            "a boom in tourism",
+            "boom and bust",
+            "a housing boom"
+          ],
+          "synonyms": [
+            "growth"
+          ],
+          "antonyms": [
+            "slump",
+            "recession"
+          ],
+          "mistake": "Boom is also a loud noise, but in economics it means rapid growth. The verb is used in the continuous form: 'Business is booming.'",
+          "note": "'Boom and bust' describes an economy that grows very fast and then collapses, again and again.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "austerity",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɔːˈsterəti/",
+          "definition": "a government policy of cutting public spending, and sometimes raising taxes, to control debt",
+          "mn": "хэмнэлтийн бодлого, төсвийн зардлыг танах бодлого",
+          "examples": [
+            "Austerity measures included cutting funding for public services.",
+            "Critics say that austerity hurt the poorest families most."
+          ],
+          "collocations": [
+            "austerity measures",
+            "a period of austerity",
+            "austerity policies",
+            "impose austerity"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Stress the second syllable: ausTERity. It describes a policy, not a person. For people, use 'strict' or 'frugal'.",
+          "note": "Formal, and a common word in political and economic news.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-why-everything-costs-more",
+        "title": "Why Does Everything Cost More?",
+        "genre": "article",
+        "source": "Explainer article. The country, the people and all the figures in this text are invented.",
+        "text": [
+          "In the imaginary country of Norland, a basket of basic groceries cost 100 crowns in 2020. By the end of 2024, the same basket cost 120 crowns. That is not a disaster for the economy, but ask any shopper in Norland and you will hear the same complaint: everything costs more. Economists call this inflation, a general rise in prices over time. A little inflation is normal, and most governments aim for about two per cent a year. The trouble starts when prices rise much faster than people's incomes.",
+          "What made Norland's inflation climb from two per cent in 2021 to six per cent in 2022 and eight per cent in 2023? The simplest explanation is supply and demand. After a short recession, during which many businesses closed, the economy recovered quickly. There was a boom in spending as people returned to restaurants, shops and travel. But factories could not produce enough goods, and shipping became more expensive, so demand grew faster than supply. When that happens, sellers can raise their prices, and they do.",
+          "The central bank tried to cool the economy by raising the interest rate, the price of borrowing money, from one per cent to five per cent in two years. This made saving more attractive and borrowing less attractive, and it slowed down spending. But it also hit families with a mortgage, a loan for buying a home. A typical household's monthly payment rose from 800 to 1,100 crowns, an increase of more than a third.",
+          "Wages tell a more complicated story. Average wages rose by about four per cent a year, which sounds generous until you compare it with inflation. In 2022 and 2023, prices rose faster than wages, so workers could buy less than before. Their disposable income, the money left to spend after tax, was worth less, and for the first time in a decade the standard of living in Norland fell. In 2024, with inflation down to three per cent, wages finally began to rise faster than prices.",
+          "The government also had to make difficult choices. To control its own debts, it introduced austerity: cuts in public spending on things such as road repairs and support for local councils. Critics said that austerity hurt the poorest families, while supporters argued that it kept the country's finances safe. Unemployment, meanwhile, fell back to about four per cent, which is one reason why some economists believe that the economy was never in real danger.",
+          "By 2024, inflation had dropped to three per cent. But that does not mean that prices have returned to where they were; they are simply rising more slowly. This is the hardest lesson of inflation. Prices rarely fall back, so the damage to household budgets can last long after the headlines improve. Every economic policy has winners and losers, and good economics is largely about weighing up who pays the price."
+        ],
+        "glossary": [
+          {
+            "term": "central bank",
+            "meaning": "the national bank that controls a country's money and interest rates",
+            "mn": "төв банк"
+          },
+          {
+            "term": "cool the economy",
+            "meaning": "to slow down spending and price rises",
+            "mn": "эдийн засгийг хөргөх (өсөлтийг удаашруулах)"
+          },
+          {
+            "term": "public spending",
+            "meaning": "money that a government spends on services such as schools and roads",
+            "mn": "төсвийн зардал"
+          },
+          {
+            "term": "headlines",
+            "meaning": "the titles of news stories",
+            "mn": "мэдээний гарчиг"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To advise readers how to save money",
+              "To criticise the government of Norland",
+              "To describe the history of the Norland crown",
+              "To explain why prices rose in Norland and how different groups were affected"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Inflation in Norland was highest in 2023.",
+            "answer": "true",
+            "explanation": "Paragraph 2: two per cent in 2021, six per cent in 2022, eight per cent in 2023; then three per cent in 2024."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Wages rose faster than prices in 2022 and 2023.",
+            "answer": "false",
+            "explanation": "Paragraph 4: in those years prices rose faster than wages."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The central bank of Norland plans to lower the interest rate next year.",
+            "answer": "not_given",
+            "explanation": "The article does not talk about future interest rates."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "To what level did the central bank raise the interest rate?",
+            "answers": [
+              "five per cent",
+              "5 per cent",
+              "5%",
+              "five",
+              "5",
+              "five percent",
+              "5 percent"
+            ],
+            "explanation": "Paragraph 3: 'from one per cent to five per cent'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why did demand grow faster than supply?",
+            "options": [
+              "Wages fell and people had to spend less.",
+              "The economy recovered quickly, but factories could not produce enough and shipping became more expensive.",
+              "The government banned some imports.",
+              "Shops closed earlier than usual."
+            ],
+            "answer": 1
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Prices rose because demand grew faster than {1}. The central bank raised the {2} rate, which made monthly {3} payments higher for many families.",
+            "bank": [
+              "supply",
+              "interest",
+              "mortgage",
+              "wage",
+              "austerity"
+            ],
+            "answers": [
+              "supply",
+              "interest",
+              "mortgage"
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does the writer say that wage rises of four per cent 'sound generous until you compare them with inflation'?",
+            "options": [
+              "Four per cent is a very small number.",
+              "Wages never rose in Norland.",
+              "In 2022 and 2023 prices rose faster than wages, so people could buy less.",
+              "Inflation was always below two per cent."
+            ],
+            "answer": 2
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 5, 'austerity' means…",
+            "options": [
+              "cuts in public spending",
+              "a rise in wages",
+              "free public services",
+              "a fall in unemployment"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to austerity?",
+            "options": [
+              "Strongly in favour",
+              "Neutral: both views are reported",
+              "Strongly against",
+              "Not interested"
+            ],
+            "answer": 1,
+            "explanation": "The writer reports what critics and supporters say without choosing a side."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The central bank decided to raise the ___ rate to slow down spending.",
+          "answers": [
+            "interest"
+          ],
+          "options": [
+            "interest",
+            "wage",
+            "mortgage",
+            "recession"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "What is 'disposable income'?",
+          "options": [
+            "Money that you earn from a second job",
+            "Money that the government gives to families",
+            "Money in a bank that you cannot use",
+            "The money you have left to spend or save after paying tax"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the economic terms with their meanings.",
+          "pairs": [
+            [
+              "recession",
+              "a period when the economy gets smaller"
+            ],
+            [
+              "boom",
+              "a period of fast economic growth"
+            ],
+            [
+              "mortgage",
+              "a loan to buy a home"
+            ],
+            [
+              "austerity",
+              "cuts in government spending"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "tag": "collocation",
+          "prompt": "When ___ is higher than supply, prices usually rise.",
+          "options": [
+            "wage",
+            "austerity",
+            "demand",
+            "mortgage"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "prompt": "According to the article, a typical Norland household's mortgage payment rose by more than a third.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is about the standard of living, not the cost of living?",
+          "options": [
+            "Rents have doubled in ten years.",
+            "People in the region now have better housing, healthcare and education than their grandparents.",
+            "A litre of milk costs more than last year.",
+            "Petrol is expensive this month."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-12-l2",
+      "title": "Rose by, rose to, a rise of",
+      "focus": "grammar",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Describe changes in figures with verbs, nouns, adverbs and the correct prepositions",
+        "Choose between by, to, from … to …, at, of and in when you give numbers",
+        "Use 9 verbs and nouns for different kinds of change (soar, plummet, fluctuate, level off, peak)",
+        "Describe the main changes in a table of figures"
+      ],
+      "warmup": {
+        "intro": "Imagine a line on a graph: it goes up steeply, stays flat for a while, and then goes down slowly. How would you describe it in a sentence? Try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which verb needs an object?",
+            "options": [
+              "raise",
+              "rise",
+              "fall",
+              "soar"
+            ],
+            "answer": 0,
+            "skill": "grammar"
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which phrase means 'to rise very quickly'?",
+            "options": [
+              "to level off",
+              "to dip",
+              "to fluctuate",
+              "to soar"
+            ],
+            "answer": 3,
+            "skill": "vocabulary"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "soar",
+          "pos": "verb",
+          "ipa": "/sɔː/",
+          "definition": "to rise very quickly to a high level",
+          "mn": "огцом өсөх, асар хурдан өндөрт хүрэх",
+          "examples": [
+            "Demand for electric cars has soared in the last five years.",
+            "Prices soared when the supply of wheat ran short."
+          ],
+          "collocations": [
+            "soar to a record high",
+            "soaring prices",
+            "profits soar",
+            "soar by forty per cent"
+          ],
+          "synonyms": [
+            "rocket",
+            "shoot up"
+          ],
+          "antonyms": [
+            "plummet"
+          ],
+          "mistake": "Soar never has an object and doesn't need 'up': 'Prices soared', not 'Prices soared up' or 'The shop soared prices'.",
+          "note": "Stronger than 'rise'. It is also used for birds and aircraft flying high.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "plummet",
+          "pos": "verb",
+          "ipa": "/ˈplʌmɪt/",
+          "definition": "to fall very quickly by a large amount",
+          "mn": "огцом унах, эрс буурах",
+          "examples": [
+            "Share prices plummeted when the company announced huge losses.",
+            "Sales plummeted by sixty per cent in the winter."
+          ],
+          "collocations": [
+            "plummet to",
+            "plummet by",
+            "plummeting prices",
+            "plummet in value"
+          ],
+          "synonyms": [
+            "plunge",
+            "collapse"
+          ],
+          "antonyms": [
+            "soar"
+          ],
+          "mistake": "Plummet already means 'fall sharply', so don't add 'sharply' or 'down'. Spell it with -mm-: plummet.",
+          "note": "A strong word for news reports and presentations. For a small fall, use 'dip' or 'decline'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "surge",
+          "pos": "verb / noun",
+          "ipa": "/sɜːdʒ/",
+          "definition": "to increase suddenly and strongly; (noun) a sudden big increase",
+          "mn": "огцом нэмэгдэх, давалгаа шиг өсөх; огцом өсөлт",
+          "examples": [
+            "Online sales surged during the holiday season.",
+            "There has been a surge in demand for second-hand clothes."
+          ],
+          "collocations": [
+            "a surge in demand",
+            "a surge in sales",
+            "surge by ten per cent",
+            "a sudden surge"
+          ],
+          "synonyms": [
+            "jump",
+            "leap"
+          ],
+          "antonyms": [
+            "slump"
+          ],
+          "mistake": "Use 'in' for the thing that increases: 'a surge in demand', not 'a surge of demand' or 'a surge for demand'.",
+          "note": "Also used for crowds and electricity: a surge of people, a power surge.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "fluctuate",
+          "pos": "verb",
+          "ipa": "/ˈflʌktʃueɪt/",
+          "definition": "to keep changing, going up and down, often in a way that is hard to predict",
+          "mn": "хэлбэлзэх, дээш доош савлах",
+          "examples": [
+            "The price of oil fluctuates from week to week.",
+            "Her income fluctuates, so she finds it hard to plan ahead."
+          ],
+          "collocations": [
+            "fluctuate between … and …",
+            "fluctuate widely",
+            "fluctuating prices",
+            "fluctuate around"
+          ],
+          "synonyms": [
+            "vary"
+          ],
+          "antonyms": [
+            "stabilise"
+          ],
+          "mistake": "Use 'between … and …' or 'around' with fluctuate, not 'from … to …' (that shows one change from a start to an end).",
+          "note": "The noun is 'fluctuation': 'seasonal fluctuations in demand'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "level off",
+          "pos": "phrasal verb",
+          "ipa": "/ˌlevl ˈɒf/",
+          "definition": "to stop rising or falling and stay at about the same level",
+          "mn": "өсөх, буурахаа болих, тогтворжих",
+          "examples": [
+            "Experts expect sales to level off at about two thousand a month.",
+            "After a fast start, the number of visitors has levelled off this year."
+          ],
+          "collocations": [
+            "level off at",
+            "begin to level off",
+            "level off in March",
+            "prices level off"
+          ],
+          "synonyms": [
+            "level out",
+            "flatten out"
+          ],
+          "antonyms": [
+            "fluctuate"
+          ],
+          "mistake": "Use 'at' for the level: 'levelled off at 5 per cent'. British spelling has a double l (levelled); American has one (leveled).",
+          "note": "The noun is 'a levelling-off'. It usually follows a rise or a fall.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "peak",
+          "pos": "verb / noun",
+          "ipa": "/piːk/",
+          "definition": "to reach the highest point; (noun) the highest point",
+          "mn": "оргилд хүрэх; оргил цэг",
+          "examples": [
+            "Sales peaked in December and fell sharply in January.",
+            "Unemployment reached a peak of nine per cent in the spring."
+          ],
+          "collocations": [
+            "peak at",
+            "reach a peak",
+            "peak in (a month)",
+            "a peak of"
+          ],
+          "synonyms": [
+            "reach a high",
+            "culminate"
+          ],
+          "antonyms": [
+            "hit a low"
+          ],
+          "mistake": "Don't mix up 'peak' with 'peek' (to look quickly) or 'pique'. As a verb, peak has no object and needs no 'up'.",
+          "note": "Use 'at' with the figure: 'peaked at nine per cent'. After the peak, you often say 'then fell'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "rebound",
+          "pos": "verb / noun",
+          "ipa": "/rɪˈbaʊnd/ (verb), /ˈriːbaʊnd/ (noun)",
+          "definition": "to rise again after a fall",
+          "mn": "дахин сэргэх, унасны дараа дахин өсөх",
+          "examples": [
+            "The economy rebounded strongly after the recession.",
+            "Share prices rebounded the next day."
+          ],
+          "collocations": [
+            "rebound strongly",
+            "rebound sharply",
+            "rebound from a low",
+            "an economic rebound"
+          ],
+          "synonyms": [
+            "recover",
+            "bounce back"
+          ],
+          "antonyms": [
+            "slump"
+          ],
+          "mistake": "The verb is stressed on the second syllable (reBOUND); the noun on the first (REbound).",
+          "note": "'Rebound' suggests a quick recovery. 'Recover' can be slow.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dip",
+          "pos": "noun / verb",
+          "ipa": "/dɪp/",
+          "definition": "a small and usually short fall in prices, sales or numbers",
+          "mn": "бага зэргийн, түр зуурын буурал",
+          "examples": [
+            "There was a slight dip in sales in February, but they recovered in March.",
+            "Temperatures dipped below zero overnight."
+          ],
+          "collocations": [
+            "a slight dip",
+            "a dip in sales",
+            "dip below",
+            "a temporary dip"
+          ],
+          "synonyms": [
+            "small drop"
+          ],
+          "antonyms": [
+            "peak"
+          ],
+          "mistake": "A dip is small and temporary. For a large or lasting fall use 'drop', 'decline' or 'plunge'.",
+          "note": "Also means a short swim: 'a quick dip in the sea'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "stabilise",
+          "pos": "verb",
+          "ipa": "/ˈsteɪbəlaɪz/",
+          "definition": "to become steady and stop changing or getting worse",
+          "mn": "тогтворжих, тогтвортой болгох",
+          "examples": [
+            "The exchange rate stabilised after the central bank stepped in.",
+            "Prices have stabilised at about the same level for three months."
+          ],
+          "collocations": [
+            "stabilise at",
+            "stabilise the economy",
+            "begin to stabilise",
+            "the situation stabilised"
+          ],
+          "synonyms": [
+            "steady",
+            "settle"
+          ],
+          "antonyms": [
+            "fluctuate"
+          ],
+          "mistake": "British spelling: stabilise (American: stabilize). The adjective is 'stable' and the noun is 'stability'.",
+          "note": "It can be used with an object (The bank stabilised prices) or without one (Prices stabilised).",
+          "level": "B2+",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "describing-trends",
+      "speaking": {
+        "id": "s-describe-table",
+        "type": "describe",
+        "prompt": "Describe the changes in this table. It shows the average amount that a household in the (invented) town of Brenton spent on takeaway food each week. 2019: £14. 2020: £11. 2021: £22. 2022: £31. 2023: £31. 2024: £28. Say what happened, give the main figures and suggest a reason for the trend.",
+        "promptMn": "Энэ хүснэгтийн өөрчлөлтийг дүрсэл. Хүснэгтэд (зохиомол) Брэнтон хотын нэг өрхийн долоо хоног тутам хүргэлтийн хоолонд зарцуулдаг дундаж мөнгийг үзүүлжээ. 2019: £14. 2020: £11. 2021: £22. 2022: £31. 2023: £31. 2024: £28. Юу болсныг хэл, гол тоонуудыг нэрлэж, чиг хандлагын шалтгааныг санал болго.",
+        "points": [
+          "Say what the table shows and the time period",
+          "Describe the main changes with verbs, adverbs and prepositions",
+          "Mention the peak or the lowest point",
+          "Give an overall summary (Overall, …)",
+          "Suggest a reason or make a prediction"
+        ],
+        "phrases": [
+          "The table shows how much…",
+          "In 2019, spending stood at…",
+          "It dipped slightly to… before surging to…",
+          "It levelled off at… / It peaked at…",
+          "Overall, spending has…"
+        ],
+        "targetWords": [
+          "dip",
+          "surge",
+          "level off",
+          "peak",
+          "stabilise"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "The table shows how much the average household in Brenton spent on takeaway food each week between 2019 and 2024. In 2019 spending stood at fourteen pounds. It dipped slightly to eleven pounds in 2020, but then it surged, doubling to twenty-two pounds in 2021 and climbing to thirty-one pounds in 2022. In 2023 the figure levelled off at thirty-one pounds, and in 2024 it fell by three pounds to twenty-eight pounds. Overall, spending has doubled over the period, although it peaked in 2022 and 2023. The main reason is probably the rise of delivery apps, which make ordering food easier, and I expect the figure to stabilise at around thirty pounds."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Share prices ___ when the company announced huge losses: they fell by half in a single day.",
+          "options": [
+            "plummeted",
+            "peaked",
+            "levelled off",
+            "rebounded"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Unemployment ___ at nine per cent in March and then began to fall.",
+          "answers": [
+            "peaked"
+          ],
+          "options": [
+            "dipped",
+            "peaked",
+            "surged",
+            "fluctuated"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the verbs with their meanings.",
+          "pairs": [
+            [
+              "soar",
+              "rise very quickly"
+            ],
+            [
+              "fluctuate",
+              "keep going up and down"
+            ],
+            [
+              "level off",
+              "stop changing and stay steady"
+            ],
+            [
+              "rebound",
+              "rise again after a fall"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Sales raised by £5 million.",
+            "Sales rose of £5 million.",
+            "Sales rose in £5 million.",
+            "Sales rose by £5 million."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The number of customers fluctuated from 200 to 300 a day.",
+          "answers": [
+            "The number of customers fluctuated between 200 and 300 a day."
+          ],
+          "explanation": "fluctuate between … and …"
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "There was a slight ___ in sales in February, but they recovered in March.",
+          "answers": [
+            "dip"
+          ],
+          "options": [
+            "dip",
+            "boom",
+            "surge",
+            "recession"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-12-l3",
+      "title": "Why do we buy things we don't need?",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed podcast interview about shopping habits and consumerism",
+        "Use 9 words and phrases for spending, brands and consumer culture (status symbol, frugal, splurge, throwaway culture)",
+        "Use sentence stress to show emphasis and say numbers clearly",
+        "Discuss whether consumerism is a problem for individuals and for society"
+      ],
+      "warmup": {
+        "intro": "Think about the last time you bought something you did not really need. What was it? Why did you buy it? How did you feel afterwards?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Someone who carefully avoids wasting money is…",
+            "options": [
+              "materialistic",
+              "wasteful",
+              "frugal",
+              "generous"
+            ],
+            "answer": 2,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "You are going to listen to an economist talking about shopping. What is he likely to explain?",
+            "options": [
+              "How to repair a car",
+              "Why people buy things they do not need",
+              "Which phones are cheapest",
+              "How banks work"
+            ],
+            "answer": 1,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "retail therapy",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈriːteɪl ˌθerəpi/",
+          "definition": "shopping that you do to make yourself feel happier, not because you need anything",
+          "mn": "сэтгэл сэргээхийн тулд хийдэг дэлгүүр хэсэлт, худалдан авалт",
+          "examples": [
+            "After a stressful week at work, she went in for a little retail therapy and bought some new shoes.",
+            "A coffee and a new book is my idea of retail therapy."
+          ],
+          "collocations": [
+            "a bit of retail therapy",
+            "need some retail therapy",
+            "go in for retail therapy",
+            "an afternoon of retail therapy"
+          ],
+          "synonyms": [
+            "comfort shopping"
+          ],
+          "antonyms": [],
+          "mistake": "It is a joke, not a medical word, so don't say 'retail therapist'. It is uncountable: 'a bit of retail therapy', not 'a retail therapy'.",
+          "note": "Informal and humorous. Stress the first word: RETail THERapy. Retail means selling goods to the public in shops.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "materialistic",
+          "pos": "adjective",
+          "ipa": "/məˌtɪəriəˈlɪstɪk/",
+          "definition": "caring too much about money and possessions",
+          "mn": "эд хөрөнгө, мөнгөнд хэт ач холбогдол өгдөг, материалист",
+          "examples": [
+            "She was brought up not to be materialistic: she never cared about designer labels.",
+            "Some people say that modern society has become too materialistic."
+          ],
+          "collocations": [
+            "a materialistic society",
+            "a materialistic person",
+            "a materialistic attitude",
+            "rather materialistic"
+          ],
+          "synonyms": [
+            "money-minded"
+          ],
+          "antonyms": [
+            "spiritual",
+            "unworldly"
+          ],
+          "mistake": "Don't confuse it with 'material' (cloth, or the substance something is made from). The noun is 'materialism'.",
+          "note": "Always critical. The stress is on the fourth syllable: materiaLIStic.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "status symbol",
+          "pos": "noun",
+          "ipa": "/ˈsteɪtəs ˌsɪmbl/",
+          "definition": "something you own that shows that you are rich, successful or important",
+          "mn": "нийгмийн байр суурь, баялгийг илтгэдэг эд зүйл",
+          "examples": [
+            "For many people, a big car is a status symbol.",
+            "In some schools, the latest phone is a status symbol among teenagers."
+          ],
+          "collocations": [
+            "a status symbol",
+            "see something as a status symbol",
+            "become a status symbol",
+            "a luxury status symbol"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "'Status' means your position in society (/ˈsteɪtəs/ in British English). Don't confuse it with 'state' (a country or a condition).",
+          "note": "Used about cars, watches, phones, bags and houses. It is usually a mild criticism of people who buy things to impress others.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "throwaway culture",
+          "pos": "noun",
+          "ipa": "/ˈθrəʊəweɪ ˌkʌltʃə/",
+          "definition": "a way of life in which people buy cheap things and throw them away instead of repairing them",
+          "mn": "хаядаг соёл, засахын оронд хаядаг хэрэглээ",
+          "examples": [
+            "Cheap electronics have created a throwaway culture: people replace a phone instead of repairing it.",
+            "We need to move away from a throwaway culture and start repairing things again."
+          ],
+          "collocations": [
+            "a throwaway culture",
+            "a throwaway society",
+            "throwaway fashion",
+            "fight throwaway culture"
+          ],
+          "synonyms": [
+            "disposable culture"
+          ],
+          "antonyms": [],
+          "mistake": "As an adjective it is one word: 'throwaway'. The verb is two words: 'to throw away'. Don't write 'throw-away culture' or 'throw away culture'.",
+          "note": "American English also uses 'disposable culture'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "brand loyalty",
+          "pos": "noun",
+          "ipa": "/ˈbrænd ˌlɔɪəlti/",
+          "definition": "the habit of always buying the same brand because you trust it",
+          "mn": "нэг брэндэд үнэнч байх, тогтмол сонгох байдал",
+          "examples": [
+            "Strong brand loyalty means that customers keep buying even when rivals are cheaper.",
+            "Many young people show little brand loyalty and switch to whatever is cheapest."
+          ],
+          "collocations": [
+            "build brand loyalty",
+            "strong brand loyalty",
+            "show brand loyalty",
+            "customer loyalty"
+          ],
+          "synonyms": [
+            "customer loyalty"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'loyal to a brand' (not 'loyal for'). Check the spelling: l-o-y-a-l-t-y.",
+          "note": "A business term. Companies try to build it with discounts, clubs and good service.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "frugal",
+          "pos": "adjective",
+          "ipa": "/ˈfruːɡl/",
+          "definition": "careful about spending money and not wasting things",
+          "mn": "хэмнэлттэй, мөнгөө төлөвлөж зарцуулдаг",
+          "examples": [
+            "My grandparents were very frugal: they reused everything.",
+            "Being frugal helped her to save enough money for a deposit on a flat."
+          ],
+          "collocations": [
+            "a frugal lifestyle",
+            "frugal habits",
+            "frugal with money",
+            "a frugal meal"
+          ],
+          "synonyms": [
+            "thrifty",
+            "economical"
+          ],
+          "antonyms": [
+            "extravagant",
+            "wasteful"
+          ],
+          "mistake": "Frugal is positive. Don't confuse it with 'mean' or 'stingy', which mean unwilling to spend money, even when you should.",
+          "note": "A 'frugal meal' is a small, simple and cheap meal.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "splurge",
+          "pos": "verb / noun",
+          "ipa": "/splɜːdʒ/",
+          "definition": "to spend a lot of money on something, usually something you do not need",
+          "mn": "мөнгөө үрэн таран зарцуулах, хэтрүүлэн зарах",
+          "examples": [
+            "I never buy expensive shoes, but I splurged on a pair for my sister's wedding.",
+            "We decided to splurge on a really nice hotel for our anniversary."
+          ],
+          "collocations": [
+            "splurge on something",
+            "a splurge on clothes",
+            "have a splurge",
+            "a shopping splurge"
+          ],
+          "synonyms": [
+            "spend freely",
+            "treat yourself"
+          ],
+          "antonyms": [
+            "save"
+          ],
+          "mistake": "Use 'on' after splurge: 'splurge on a meal', not 'splurge for a meal'.",
+          "note": "Informal. Often said with a smile, because it is about a treat that you enjoy.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "planned obsolescence",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌplænd ˌɒbsəˈlesns/",
+          "definition": "making products so that they stop working, or look out of date, after a short time, so that people buy new ones",
+          "mn": "бүтээгдэхүүнийг зориуд богино настай болгох бодлого",
+          "examples": [
+            "Many people believe in planned obsolescence: phones seem to slow down just when a new model arrives.",
+            "New repair laws might reduce planned obsolescence."
+          ],
+          "collocations": [
+            "accuse a company of planned obsolescence",
+            "fight planned obsolescence",
+            "built-in obsolescence",
+            "a case of planned obsolescence"
+          ],
+          "synonyms": [
+            "built-in obsolescence"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable: not 'a planned obsolescence'. Stress: obsoLEScence.",
+          "note": "It is often hard to prove that a company has done this on purpose, so the phrase is usually an accusation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "must-have",
+          "pos": "noun / adjective",
+          "ipa": "/ˈmʌst hæv/",
+          "definition": "something that many people feel they have to buy because it is fashionable",
+          "mn": "заавал авах ёстой гэж үздэг моодны эд зүйл",
+          "examples": [
+            "This winter's must-have is a long, padded coat.",
+            "Every year there is a new must-have toy that children beg their parents to buy."
+          ],
+          "collocations": [
+            "this season's must-have",
+            "a must-have gadget",
+            "the must-have item",
+            "a must-have accessory"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The noun 'a must-have' has a hyphen. The verb phrase 'must have' is two words and is something different: 'He must have left.'",
+          "note": "Informal. Used in advertising and fashion magazines.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "listening": {
+        "id": "l-why-we-buy",
+        "title": "The Money Talk: why do we buy things we don't need?",
+        "kind": "podcast",
+        "context": "On a podcast called The Money Talk, the host Jo talks to the behavioural economist Dr Marcus Bell about why people buy things they do not need.",
+        "speakers": [
+          {
+            "name": "Jo",
+            "voice": "female",
+            "accent": "en-AU"
+          },
+          {
+            "name": "Marcus",
+            "voice": "male",
+            "accent": "en-US"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Jo",
+            "text": "Hello and welcome to The Money Talk. Today we're asking a question we've probably all asked ourselves at the till: why do we keep buying things we don't need? My guest is the behavioural economist Dr Marcus Bell. Marcus, welcome."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Thanks, Jo. Great to be here."
+          },
+          {
+            "speaker": "Jo",
+            "text": "Let me start with a confession. Last month I bought a coffee machine. I already had one."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Ha! You're in good company. And here's what most people don't realise: shopping is often about how we feel, not about what we need. Consumerism works because buying something gives you a little lift, a bit of excitement, even if it only lasts an hour."
+          },
+          {
+            "speaker": "Jo",
+            "text": "So advertising plays on that?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Absolutely. Marketers know that people don't really buy a phone, they buy a status symbol. They buy the feeling of being successful. And when a new model comes out every year and magazines tell you it's the must-have of the season, that feeling gets stronger."
+          },
+          {
+            "speaker": "Jo",
+            "text": "A lot of people say that their phone starts to slow down just when a new one comes out. Is that planned obsolescence?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "It's an old suspicion, and honestly, it's very hard to prove. What I can say is that many products are designed to be difficult to repair, with glued batteries and so on, and that has a similar effect. We've ended up in a throwaway culture, where it's often cheaper to replace something than to fix it."
+          },
+          {
+            "speaker": "Jo",
+            "text": "And yet some people are incredibly frugal. Is that just personality?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Partly, but the environment matters too. Studies suggest that people who are very materialistic tend to be less satisfied with their lives, even though they own more. And the people who say they're happiest are often the ones who spend their money on experiences rather than things."
+          },
+          {
+            "speaker": "Jo",
+            "text": "Do you ever splurge yourself?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Of course! I'm an economist, not a monk. I splurge on books and good coffee. The trick is to do it on purpose, not on impulse."
+          },
+          {
+            "speaker": "Jo",
+            "text": "What about brand loyalty? Can companies still count on it?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "They try to. Brand loyalty is gold for a company, because loyal customers buy again without comparing prices. But younger shoppers show a lot less of it. They compare, they read reviews, and they switch quickly."
+          },
+          {
+            "speaker": "Jo",
+            "text": "Can you give our listeners some practical tips?"
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Three, and they're simple. First, wait twenty-four hours before you buy anything that isn't essential. Second, unsubscribe from marketing emails: the less you see, the less you want. And third, before you buy, ask yourself, will I still be using this in six months?"
+          },
+          {
+            "speaker": "Jo",
+            "text": "Great advice. Dr Marcus Bell, thank you so much."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "My pleasure, Jo."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the podcast mainly about?",
+            "options": [
+              "How to find the cheapest phone",
+              "How companies repair products",
+              "Why people buy things they do not need and how to shop more wisely",
+              "The history of advertising"
+            ],
+            "answer": 2
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Marcus's view of planned obsolescence?",
+            "options": [
+              "He finds it hard to prove, but says that products that are hard to repair have a similar effect.",
+              "He is sure that all companies do it.",
+              "He thinks it is impossible.",
+              "He has never heard of it."
+            ],
+            "answer": 0,
+            "explanation": "'It's very hard to prove … but many products are designed to be difficult to repair.'"
+          }
+        ],
+        "detail": [
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Jo bought a second coffee machine last month.",
+            "answer": "true",
+            "explanation": "'I bought a coffee machine. I already had one.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to Marcus, what do people really buy when they buy a phone?",
+            "options": [
+              "A cheaper way to call friends",
+              "A long guarantee",
+              "A free gift",
+              "A feeling of being successful"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "How long does Marcus suggest waiting before buying something that is not essential?",
+            "answers": [
+              "twenty-four hours",
+              "24 hours",
+              "a day",
+              "one day",
+              "twenty four hours",
+              "24"
+            ],
+            "explanation": "'wait twenty-four hours before you buy anything that isn't essential'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Marcus says that younger shoppers show strong brand loyalty.",
+            "answer": "false",
+            "explanation": "'Younger shoppers show a lot less of it.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What does Marcus say he sometimes splurges on?",
+            "options": [
+              "Holidays and clothes",
+              "Books and good coffee",
+              "Phones and computers",
+              "Cars and watches"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "Marcus advises listeners to unsubscribe from ___ emails.",
+            "answers": [
+              "marketing"
+            ],
+            "explanation": "'unsubscribe from marketing emails'."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does Marcus mean by 'I'm an economist, not a monk'?",
+            "options": [
+              "He does not enjoy spending money.",
+              "He is not interested in economics.",
+              "He gives away all his money.",
+              "He does not live a life without any spending or pleasure."
+            ],
+            "answer": 3
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "consumerism",
+            "meaning": "a culture in which buying and owning things is seen as very important",
+            "mn": "хэрэглээний үзэл, ихээр худалдан авахыг өргөмжилдөг соёл"
+          },
+          {
+            "phrase": "You're in good company.",
+            "meaning": "Many other people do the same thing, so you shouldn't feel bad.",
+            "mn": "Чамтай адилхан хүн олон байна, санаа зовох хэрэггүй."
+          },
+          {
+            "phrase": "a little lift",
+            "meaning": "a small feeling of happiness or energy",
+            "mn": "жаахан сэтгэл сэргэлт, урам"
+          },
+          {
+            "phrase": "on purpose, not on impulse",
+            "meaning": "after thinking about it, not suddenly without thinking",
+            "mn": "зориуд бодож хийсэн, гэнэт сэтгэл ханьсан биш"
+          },
+          {
+            "phrase": "count on",
+            "meaning": "to depend on something or someone to happen or help",
+            "mn": "найдах, итгэх"
+          }
+        ]
+      },
+      "pronunciation": "emphasis-stress-numbers",
+      "speaking": {
+        "id": "s-consumerism-discussion",
+        "type": "discussion",
+        "prompt": "Is consumerism a problem for individuals and for society? Give your opinion, consider the other side, and say what ordinary people can do to buy less and waste less.",
+        "promptMn": "Хэрэглээний үзэл хувь хүнд болон нийгэмд асуудал мөн үү? Санал бодлоо хэлж, эсрэг талын үзлийг авч үзээд, жирийн хүмүүс бага худалдан авч, бага хог хаяхын тулд юу хийж болох талаар ярь.",
+        "points": [
+          "Your main opinion",
+          "How consumerism affects people (money, happiness, status)",
+          "How it affects society and the planet (throwaway culture, waste)",
+          "The other side: shopping gives jobs and pleasure",
+          "Practical advice for buying less and wasting less"
+        ],
+        "phrases": [
+          "What worries me most is…",
+          "What I find surprising is that…",
+          "There's no doubt that…",
+          "On the other hand, …",
+          "One thing people can do is…"
+        ],
+        "targetWords": [
+          "retail therapy",
+          "materialistic",
+          "status symbol",
+          "throwaway culture",
+          "frugal",
+          "splurge"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "I think consumerism is a problem, but not a simple one. What worries me most is that many people buy things to impress others. A new phone or a designer bag becomes a status symbol, and people spend money they don't really have. Studies suggest that materialistic people are often less happy, which is surprising when you think how much they own. There's also a cost for society: cheap products lead to a throwaway culture, where we replace things instead of repairing them, and the waste ends up in landfill. On the other hand, shopping creates jobs and gives people pleasure, and nobody wants to live a joyless life. One thing people can do is wait twenty-four hours before buying something non-essential. It's also fine to splurge sometimes, as long as it's on purpose and not on impulse. Being frugal most of the time makes those treats feel more special."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "For many teenagers, a particular brand of trainers is a ___: it shows other people that they are fashionable.",
+          "options": [
+            "status symbol",
+            "throwaway culture",
+            "brand loyalty",
+            "disposable income"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "I don't often spend much, but I decided to ___ on a really good pair of boots.",
+          "answers": [
+            "splurge"
+          ],
+          "options": [
+            "soar",
+            "stabilise",
+            "fluctuate",
+            "splurge"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the consumer words with their meanings.",
+          "pairs": [
+            [
+              "frugal",
+              "careful about spending money"
+            ],
+            [
+              "materialistic",
+              "caring too much about possessions"
+            ],
+            [
+              "must-have",
+              "a fashionable item many people feel they must buy"
+            ],
+            [
+              "planned obsolescence",
+              "products designed to stop working after a short time"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which sentence has the correct stress to show a contrast: it was the price, not the quality?",
+          "options": [
+            "It was the QUALITY that put me off.",
+            "It was the price that PUT me off.",
+            "It was the PRICE that put me off.",
+            "IT was the price that put me off."
+          ],
+          "answer": 2,
+          "explanation": "Stress the word that you want to emphasise: PRICE."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "prompt": "Marcus suggests asking yourself whether you will still be using an item in six months.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word means 'spending a lot of money on a treat'?",
+          "options": [
+            "to stabilise",
+            "to splurge",
+            "to surge",
+            "to save"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-12-l4",
+      "title": "Writing a report on a trend",
+      "focus": "writing",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for data, statistics and economic change (trend, proportion, projection, significant, marginal)",
+        "Use cleft sentences (It was… that…, What… is…, The reason why… is that…) to emphasise the main point",
+        "Use natural phrases to structure a report and to explain figures to other people",
+        "Write a short report (180–220 words) that describes the trends in a table of data"
+      ],
+      "warmup": {
+        "intro": "Think about how your own spending has changed in the last ten years. Which things take a bigger part of your money now? Which take a smaller part? Why?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is the best opening for a report?",
+            "options": [
+              "Hi everyone! Let me tell you about the numbers.",
+              "I think spending is really interesting.",
+              "Look at this table, it's crazy.",
+              "This report describes the main changes in household spending between 2014 and 2024."
+            ],
+            "answer": 3,
+            "skill": "writing",
+            "tag": "register"
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is a cleft sentence?",
+            "options": [
+              "What surprised us was the size of the rise.",
+              "Spending rose last year.",
+              "Households spend more on housing than before.",
+              "Housing costs are high."
+            ],
+            "answer": 0,
+            "skill": "grammar"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "trend",
+          "pos": "noun",
+          "ipa": "/trend/",
+          "definition": "a general direction in which something is changing or developing",
+          "mn": "чиг хандлага",
+          "examples": [
+            "The report shows a clear trend towards online shopping.",
+            "Spending on eating out has followed an upward trend for years."
+          ],
+          "collocations": [
+            "a growing trend",
+            "an upward / downward trend",
+            "reverse a trend",
+            "follow a trend"
+          ],
+          "synonyms": [
+            "tendency",
+            "pattern"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'a trend towards' something, not 'a trend of'. A 'trend' is about a group or a period of time, not one person's habit.",
+          "note": "Also means 'fashion': a new trend in music.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "statistics",
+          "pos": "noun (plural)",
+          "ipa": "/stəˈtɪstɪks/",
+          "definition": "numbers that are collected and used to show facts about something",
+          "mn": "статистик, тоон мэдээлэл",
+          "examples": [
+            "Official statistics show that the number of cars has doubled.",
+            "The statistics are surprising: only a fifth of households save regularly."
+          ],
+          "collocations": [
+            "official statistics",
+            "according to the statistics",
+            "unemployment statistics",
+            "crime statistics"
+          ],
+          "synonyms": [
+            "figures",
+            "data"
+          ],
+          "antonyms": [],
+          "mistake": "When it means numbers, statistics takes a plural verb: 'The statistics show…'. One number is 'a statistic'. Stress: staTIStics.",
+          "note": "'Statistics' as a school subject takes a singular verb: 'Statistics is hard.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "proportion",
+          "pos": "noun",
+          "ipa": "/prəˈpɔːʃn/",
+          "definition": "a part or share of a whole, compared with the total",
+          "mn": "эзлэх хувь, харьцаа",
+          "examples": [
+            "A growing proportion of income goes on rent.",
+            "The proportion of people who live alone has risen."
+          ],
+          "collocations": [
+            "a large / small proportion of",
+            "the proportion of … to …",
+            "a high proportion",
+            "out of proportion"
+          ],
+          "synonyms": [
+            "share",
+            "percentage"
+          ],
+          "antonyms": [],
+          "mistake": "A proportion can be a fraction (a third) or a percentage. Use 'proportion of': 'the proportion of young people', not 'the proportion from young people'.",
+          "note": "After 'the proportion of' the verb is singular; after 'a large proportion of + plural noun' it is plural: 'A large proportion of households save nothing.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "projection",
+          "pos": "noun",
+          "ipa": "/prəˈdʒekʃn/",
+          "definition": "an estimate of what will happen in the future, based on the facts we have now",
+          "mn": "ирээдүйн тооцоолол, төсөөлөл",
+          "examples": [
+            "The projection suggests that prices will rise by two per cent next year.",
+            "According to the council's projections, the city's population will keep growing."
+          ],
+          "collocations": [
+            "a projection for",
+            "sales projections",
+            "population projections",
+            "make a projection"
+          ],
+          "synonyms": [
+            "forecast",
+            "estimate"
+          ],
+          "antonyms": [],
+          "mistake": "A projection is based on current data and a trend; don't use it for a wish or a plan. It is also the word for a picture shown on a screen.",
+          "note": "Often used in the plural in reports: 'The projections show…'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "decline",
+          "pos": "verb / noun",
+          "ipa": "/dɪˈklaɪn/",
+          "definition": "to become smaller, weaker or less over time; (noun) a gradual fall",
+          "mn": "буурах, доройтох; бууралт",
+          "examples": [
+            "The number of people buying newspapers has declined for years.",
+            "There has been a steady decline in the use of cash."
+          ],
+          "collocations": [
+            "a sharp decline",
+            "a decline in sales",
+            "in decline",
+            "decline steadily"
+          ],
+          "synonyms": [
+            "fall",
+            "decrease"
+          ],
+          "antonyms": [
+            "rise",
+            "grow"
+          ],
+          "mistake": "Use 'a decline in' the thing that falls: 'a decline in sales'. Don't confuse it with 'decline an invitation' (refuse politely).",
+          "note": "More formal and usually more gradual than 'fall' or 'drop'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "significant",
+          "pos": "adjective",
+          "ipa": "/sɪɡˈnɪfɪkənt/",
+          "definition": "large or important enough to be noticed or to have an effect",
+          "mn": "мэдэгдэхүйц, чухал, их хэмжээний",
+          "examples": [
+            "There was a significant rise in house prices last year.",
+            "The difference between the two groups was small and not significant."
+          ],
+          "collocations": [
+            "a significant increase",
+            "a significant difference",
+            "a significant number of",
+            "statistically significant"
+          ],
+          "synonyms": [
+            "considerable",
+            "notable"
+          ],
+          "antonyms": [
+            "marginal",
+            "insignificant"
+          ],
+          "mistake": "Significant describes size or importance. Stress the second syllable: sigNIficant. The adverb is 'significantly': 'rose significantly'.",
+          "note": "In statistics, 'statistically significant' means that a result is unlikely to be only chance.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "marginal",
+          "pos": "adjective",
+          "ipa": "/ˈmɑːdʒɪnl/",
+          "definition": "very small and not important",
+          "mn": "өчүүхэн, мэдэгдэхгүй бага",
+          "examples": [
+            "The change was marginal: prices rose by only 0.2 per cent.",
+            "There was a marginal improvement in sales last month."
+          ],
+          "collocations": [
+            "a marginal increase",
+            "a marginal difference",
+            "marginal gains",
+            "marginally higher"
+          ],
+          "synonyms": [
+            "slight",
+            "small"
+          ],
+          "antonyms": [
+            "significant",
+            "substantial"
+          ],
+          "mistake": "Don't confuse 'marginal' with 'margin' (the empty space at the edge of a page, or the amount by which someone wins). The adverb 'marginally' is common: 'marginally higher'.",
+          "note": "Formal. Very useful in reports for tiny changes.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "downturn",
+          "pos": "noun",
+          "ipa": "/ˈdaʊntɜːn/",
+          "definition": "a period when the economy or a business becomes weaker",
+          "mn": "эдийн засгийн уналт, доошлох үе",
+          "examples": [
+            "The country is suffering from an economic downturn.",
+            "Many small shops closed during the downturn."
+          ],
+          "collocations": [
+            "an economic downturn",
+            "a sharp downturn",
+            "a downturn in sales",
+            "during a downturn"
+          ],
+          "synonyms": [
+            "slump",
+            "decline"
+          ],
+          "antonyms": [
+            "upturn",
+            "recovery"
+          ],
+          "mistake": "It is one word, 'downturn', not 'down turn'. Use 'a downturn in' the thing that gets weaker: 'a downturn in tourism'.",
+          "note": "Less severe than a recession. Stress the first syllable: DOWNturn.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "upturn",
+          "pos": "noun",
+          "ipa": "/ˈʌptɜːn/",
+          "definition": "an improvement in business or the economy, especially after a bad period",
+          "mn": "сэргэлт, дээшлэх хандлага",
+          "examples": [
+            "Shop owners hope for an upturn in sales after the new year.",
+            "There are signs of an upturn in the housing market."
+          ],
+          "collocations": [
+            "an upturn in the economy",
+            "a sharp upturn",
+            "an upturn in sales",
+            "a slight upturn"
+          ],
+          "synonyms": [
+            "recovery",
+            "improvement"
+          ],
+          "antonyms": [
+            "downturn"
+          ],
+          "mistake": "Use 'an upturn in' the thing that improves: 'an upturn in exports', not 'an upturn of exports'.",
+          "note": "Stress the first syllable: UPturn. It describes a change of direction from bad to good.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "Overall, …",
+          "meaning": "a word to give the general or main point, after looking at all the details",
+          "mn": "Ерөнхийд нь авч үзвэл, …",
+          "register": "neutral",
+          "whenToUse": "At the start or end of a report or description of data, to give the general picture before or after the details. Natural in speech and writing.",
+          "example": "Overall, spending on essentials has risen while savings have fallen."
+        },
+        {
+          "phrase": "As the table shows, …",
+          "meaning": "a way to refer to the data you are describing",
+          "mn": "Хүснэгтээс харахад, …",
+          "register": "formal",
+          "whenToUse": "In reports and exam answers. Also: 'As can be seen from the table, …', 'The chart indicates that …'. Too formal for casual speech.",
+          "example": "As the table shows, the cost of housing rose faster than any other category."
+        },
+        {
+          "phrase": "It is worth noting that…",
+          "meaning": "I want to point out something that is interesting or important",
+          "mn": "…гэдгийг тэмдэглэх нь зүйтэй.",
+          "register": "formal",
+          "whenToUse": "In reports and presentations, to draw attention to a figure that might surprise the reader. In speech you can say 'It's worth pointing out that…'.",
+          "example": "It is worth noting that transport was the only category in which spending fell."
+        },
+        {
+          "phrase": "To put it in perspective, …",
+          "meaning": "to compare something so that its real size or importance is easier to understand",
+          "mn": "Харьцуулж хэлбэл, …",
+          "register": "neutral",
+          "whenToUse": "In speech and writing, when a number sounds very big or very small and you want to give it meaning.",
+          "example": "To put it in perspective, the rise in rent is equal to a month's food bill."
+        },
+        {
+          "phrase": "The figures speak for themselves.",
+          "meaning": "The numbers show the truth so clearly that no explanation is needed.",
+          "mn": "Тоо өөрөө үнэнийг хэлж байна.",
+          "register": "neutral",
+          "whenToUse": "In presentations and debates, after you have shown strong evidence. Don't use it if the figures are unclear or you have not shown them.",
+          "example": "Sales have doubled in two years. The figures speak for themselves."
+        },
+        {
+          "phrase": "tighten your belt",
+          "meaning": "to spend less money because you have less to spend",
+          "mn": "хэмнэх, зардлаа танах",
+          "register": "informal",
+          "whenToUse": "In conversation and news stories about families or governments that must spend less. Not for formal reports, where you can say 'reduce spending'.",
+          "example": "When prices rose so quickly, many families had to tighten their belts."
+        }
+      ],
+      "grammar": "cleft-sentences",
+      "writing": {
+        "id": "w-report-spending",
+        "type": "report",
+        "prompt": "The table shows the average monthly spending of households in the (invented) town of Hartley, in pounds. Housing: 2014 £650, 2019 £780, 2024 £1,050. Food: £320, £340, £410. Transport: £280, £310, £250. Entertainment and streaming: £60, £95, £140. Savings: £210, £190, £120. Write a report for the town council (180–220 words) that describes the main trends and makes at least one comparison. Use trend language (verbs, adverbs and prepositions of change) and at least two cleft sentences.",
+        "promptMn": "Хүснэгтэд Хартли (зохиомол) хотын өрхүүдийн сарын дундаж зардлыг фунтээр үзүүлжээ. Орон сууц: 2014 онд £650, 2019 онд £780, 2024 онд £1,050. Хоол: £320, £340, £410. Тээвэр: £280, £310, £250. Зугаа цэнгэл, стриминг: £60, £95, £140. Хуримтлал: £210, £190, £120. Хотын зөвлөлд зориулж гол чиг хандлагыг дүрсэлсэн, дор хаяж нэг харьцуулалт хийсэн тайлан (180–220 үг) бич. Өөрчлөлтийн үйл үг, adverb, угтвар үгс болон дор хаяж хоёр cleft өгүүлбэр хэрэглээрэй.",
+        "register": "formal",
+        "minWords": 180,
+        "maxWords": 220,
+        "points": [
+          "Introduction: say what the report describes",
+          "Overall summary of the main trend",
+          "Describe the biggest change in detail (with figures)",
+          "Describe the other categories and make a comparison",
+          "A short conclusion or a worry about the future"
+        ],
+        "phrases": [
+          "This report describes…",
+          "Overall, …",
+          "As the table shows, …",
+          "What stands out most is…",
+          "It is worth noting that…",
+          "It was … that …"
+        ],
+        "targetWords": [
+          "trend",
+          "significant",
+          "marginal",
+          "decline",
+          "proportion",
+          "projection"
+        ],
+        "sample": "Report: Changes in household spending in Hartley, 2014-2024\n\nThis report describes how the average household in Hartley divided its monthly spending between five categories in 2014, 2019 and 2024.\n\nOverall, spending on essentials has risen while savings have declined. What stands out most is the cost of housing. It rose steadily from £650 in 2014 to £780 in 2019, and then jumped to £1,050 in 2024, an increase of more than 60 per cent over the decade. Food followed a similar but less dramatic pattern: there was a marginal rise of £20 between 2014 and 2019, followed by a more significant rise of £70 over the next five years.\n\nTransport is the only category in which spending fell. After a slight rise to £310 in 2019, it dropped to £250 in 2024, which is below the 2014 figure. Entertainment and streaming more than doubled, from £60 to £140.\n\nMost worrying is the decline in savings. They fell from £210 to £190 and then to £120, a drop of £90 over the period. It is worth noting that this is the lowest level of saving in the three years shown. It is the rising cost of housing that explains much of this change. If this trend continues, many families may soon be unable to save anything at all."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The change was ___: prices rose by only 0.2 per cent.",
+          "options": [
+            "significant",
+            "sharp",
+            "marginal",
+            "dramatic"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "After two years of falling prices, experts see an ___ in the housing market.",
+          "answers": [
+            "upturn"
+          ],
+          "options": [
+            "downturn",
+            "upturn",
+            "decline",
+            "trend"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "trend",
+              "the general direction of a change"
+            ],
+            [
+              "projection",
+              "an estimate of what will happen"
+            ],
+            [
+              "proportion",
+              "a part of a whole"
+            ],
+            [
+              "decline",
+              "a gradual fall"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The reason why sales fell is because the prices were too high.",
+          "answers": [
+            "The reason why sales fell is that the prices were too high.",
+            "The reason why sales fell is that prices were too high.",
+            "The reason sales fell is that the prices were too high.",
+            "The reason sales fell is that prices were too high."
+          ],
+          "explanation": "The reason … is that …"
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence puts the strongest emphasis on the cost of housing?",
+          "options": [
+            "Housing costs a lot.",
+            "It was the cost of housing that caused most of the problem.",
+            "The cost of housing is high.",
+            "The cost of housing caused most of the problem."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "The decline in savings worries the council most.",
+          "keyword": "What",
+          "answers": [
+            "What worries the council most is the decline in savings.",
+            "What worries the council the most is the decline in savings."
+          ],
+          "explanation": "What-cleft."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-second-hand-boom",
+      "title": "The Second-Hand Boom",
+      "genre": "article",
+      "source": "Magazine article. The country, the survey, the analyst and all the figures in this text are invented.",
+      "text": [
+        "Ten years ago, buying second-hand clothes meant a trip to a charity shop or a cold market stall, and most people did it only if they had no choice. Today, in the imaginary country of Eastvale, it is big business, and the old charity shops now make up only a small part of the market. According to one national survey, the share of clothes bought second-hand rose from 6 per cent in 2015 to 22 per cent in 2024.",
+        "The growth was not steady. Between 2015 and 2018, the share crept up slowly, from 6 to 9 per cent. It was after 2019 that the market took off: it surged to 15 per cent in 2021 and kept climbing until it reached 22 per cent in 2024. Over the same period, sales at the large high-street clothing chains dipped for the first time in a decade.",
+        "Economists point to several reasons. The first is price. When inflation squeezed household budgets, people began to look for bargains. What surprises many analysts, however, is that price is not the whole story. When the survey asked shoppers for their main reason, 44 per cent said price, 38 per cent said that they wanted to reduce waste, and the remaining 18 per cent said that they enjoyed finding something unusual.",
+        "Younger shoppers are leading the change. Among 18-to-25-year-olds, 35 per cent of clothes are now bought second-hand, nearly three times the figure for people over fifty, which is 12 per cent. Online resale apps have made the process easy: a jacket can be photographed, listed and sold within minutes, and many young people see their wardrobes as a kind of savings account.",
+        "Not everyone is celebrating. Some retailers say that the trend threatens jobs in clothing factories, while others point out that easy resale may encourage people to buy even more, since they know that they can sell things later. 'It isn't the second-hand market that is the problem,' says the analyst Dr Helen Brandt. 'It is the habit of buying too much in the first place.'",
+        "Forecasting is risky, but one projection suggests that the share could reach 30 per cent by 2030. What is already clear is that owning something brand new is no longer the status symbol it once was. For many young people, finding a bargain has become the thing to be proud of. Whether the boom continues will depend on prices, on fashion and on how long the habit of reselling lasts."
+      ],
+      "glossary": [
+        {
+          "term": "take off",
+          "meaning": "to start to grow or succeed very quickly",
+          "mn": "огцом өсч эхлэх, хөөрөх"
+        },
+        {
+          "term": "squeeze",
+          "meaning": "to put pressure on something so that it becomes smaller or tighter",
+          "mn": "шахах, нарийсгах"
+        },
+        {
+          "term": "resale",
+          "meaning": "the selling of something that you have already used",
+          "mn": "дахин борлуулалт"
+        },
+        {
+          "term": "high-street",
+          "meaning": "in the main shopping street of a town",
+          "mn": "хотын гол худалдааны гудамжны"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main idea of the article?",
+          "options": [
+            "Second-hand clothes are cheaper than new clothes in every shop.",
+            "Second-hand clothes have become much more popular, for several reasons, though not everyone welcomes this.",
+            "Young people no longer care about fashion.",
+            "Clothing factories are producing more than ever."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Between 2015 and 2018, the share of second-hand clothes grew slowly.",
+          "answer": "true",
+          "explanation": "Paragraph 2: 'crept up slowly, from 6 to 9 per cent'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The most common reason that shoppers gave for buying second-hand clothes was reducing waste.",
+          "answer": "false",
+          "explanation": "Paragraph 3: price was the main reason for 44 per cent; waste was 38 per cent."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Second-hand shopping is more popular with women than with men.",
+          "answer": "not_given",
+          "explanation": "The article does not compare men and women."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What percentage of clothes bought by 18-to-25-year-olds is second-hand?",
+          "answers": [
+            "35 per cent",
+            "35",
+            "35%",
+            "thirty-five per cent",
+            "thirty-five",
+            "35 percent"
+          ],
+          "explanation": "Paragraph 4."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "The share of second-hand clothes {1} slowly until 2018 and then {2} to 15 per cent in 2021. By 2024 it had {3} 22 per cent.",
+          "bank": [
+            "grew",
+            "surged",
+            "reached",
+            "dipped",
+            "fell"
+          ],
+          "answers": [
+            "grew",
+            "surged",
+            "reached"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why are some retailers worried?",
+          "options": [
+            "They think that second-hand clothes are of poor quality.",
+            "They think that young people have too little money.",
+            "They think that the trend may threaten jobs in clothing factories.",
+            "They think that shops will have to close on Sundays."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 2, 'the market took off' means that the market…",
+          "options": [
+            "began to grow very fast",
+            "suddenly closed",
+            "moved to a new place",
+            "became more expensive"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Dr Brandt mean by 'It is the habit of buying too much in the first place'?",
+          "options": [
+            "Buying second-hand clothes is bad for the economy.",
+            "People should never sell their clothes.",
+            "Clothes in shops are too expensive.",
+            "The real problem is that people buy more than they need, not that used clothes are sold."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the second-hand boom?",
+          "options": [
+            "Informative and balanced",
+            "Strongly critical",
+            "Enthusiastic about every aspect",
+            "Worried and angry"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-eastvale-economy-news",
+      "title": "Evening news: the economy",
+      "kind": "news",
+      "context": "On an evening news programme, the presenter Tom and the economics reporter Nina Patel discuss the latest figures from the imaginary country of Eastvale.",
+      "speakers": [
+        {
+          "name": "Tom",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Nina",
+          "voice": "female",
+          "accent": "en-US"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Tom",
+          "text": "Good evening. In tonight's business news: inflation has fallen again, unemployment is unchanged, and the central bank has decided to keep interest rates where they are. Our economics reporter, Nina Patel, has the details."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Thanks, Tom. Official figures out this morning show that inflation in Eastvale fell to three point one per cent in April, down from four point two per cent in March. That's the lowest figure for almost two years. Falling food prices were the main reason: they rose by only one point five per cent over the year."
+        },
+        {
+          "speaker": "Tom",
+          "text": "And what about jobs?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Unemployment stayed at five point three per cent for the third month in a row, so there's no sign that the job market is weakening. Wages are rising by about four per cent a year, which means that, for the first time in nearly two years, wages are growing faster than prices."
+        },
+        {
+          "speaker": "Tom",
+          "text": "So will the central bank cut interest rates?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Not yet. The bank met this afternoon and decided to leave the rate at four and a half per cent. In a statement, the governor said that the bank wanted to be sure that inflation would stay down before it made any change. Most economists I've spoken to expect a cut in the autumn, perhaps by a quarter of a percentage point."
+        },
+        {
+          "speaker": "Tom",
+          "text": "What does all this mean for people with a mortgage?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Well, about a third of households in Eastvale have a mortgage, and many of them will be relieved. But there's a warning too. House prices rose by two point four per cent over the year, which means that buying a first home is still very difficult for young people."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Nina Patel, thank you."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Thanks, Tom."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the report mainly about?",
+          "options": [
+            "A new tax on houses",
+            "A strike by bank workers",
+            "How to save money",
+            "The latest figures for inflation, jobs and interest rates"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "What is the overall message of the report?",
+          "options": [
+            "The economy is in deep trouble.",
+            "Wages are falling fast.",
+            "The economy is improving, but housing is still a problem for young buyers.",
+            "Interest rates are going to rise next month."
+          ],
+          "answer": 2
+        }
+      ],
+      "detail": [
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What was the rate of inflation in April?",
+          "answers": [
+            "three point one per cent",
+            "3.1 per cent",
+            "3.1%",
+            "3.1",
+            "three point one",
+            "three point one percent",
+            "3.1 percent"
+          ],
+          "explanation": "'fell to three point one per cent in April'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Inflation in March was higher than inflation in April.",
+          "answer": "true",
+          "explanation": "It was four point two per cent in March."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What was the main reason for the fall in inflation?",
+          "options": [
+            "Cheaper housing",
+            "Falling food prices",
+            "Higher wages",
+            "Lower taxes"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Unemployment fell in April.",
+          "answer": "false",
+          "explanation": "It stayed at five point three per cent."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Wages are now growing ___ than prices.",
+          "answers": [
+            "faster"
+          ],
+          "explanation": "'wages are growing faster than prices'."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What did the central bank decide?",
+          "options": [
+            "To cut the rate to four per cent",
+            "To raise the rate to five per cent",
+            "To leave the rate at four and a half per cent",
+            "To stop publishing figures"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "When do most economists expect a cut in interest rates?",
+          "options": [
+            "In the autumn",
+            "Next week",
+            "In the spring",
+            "Never"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The governor said that the bank would raise interest rates next year.",
+          "answer": "not_given",
+          "explanation": "The governor only said that the bank wanted to be sure that inflation would stay down before making any change."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "in a row",
+          "meaning": "one after another without a break",
+          "mn": "дараалан, тасралтгүй"
+        },
+        {
+          "phrase": "the job market",
+          "meaning": "the general situation of jobs and people who want to work",
+          "mn": "хөдөлмөрийн зах зээл"
+        },
+        {
+          "phrase": "be relieved",
+          "meaning": "to feel happy because a worry has gone",
+          "mn": "санаа амрах, тайвширах"
+        },
+        {
+          "phrase": "a quarter of a percentage point",
+          "meaning": "0.25 per cent, a small change in a percentage",
+          "mn": "хувийн дөрөвний нэг пункт"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-essay-advertising",
+      "type": "essay_opinion",
+      "prompt": "Some people say that advertising makes us buy things we do not need. To what extent do you agree? Write an opinion essay (200–240 words). Give reasons and examples, and use at least two cleft sentences and at least two words from this module (for example consumerism, status symbol, throwaway culture, frugal).",
+      "promptMn": "Зарим хүн сурталчилгаа биднийг хэрэггүй зүйл худалдан авахад хүргэдэг гэж үздэг. Та үүнтэй хэр зэрэг санал нийлэх вэ? Санал бодлын эссэ (200–240 үг) бич. Шалтгаан, жишээ өгч, дор хаяж хоёр cleft өгүүлбэр болон энэ модулийн дор хаяж хоёр үг (жишээ нь consumerism, status symbol, throwaway culture, frugal) хэрэглээрэй.",
+      "register": "formal",
+      "minWords": 200,
+      "maxWords": 240,
+      "points": [
+        "Introduction: state your position",
+        "Reasons why advertising influences spending (with an example)",
+        "Other factors that also affect what we buy",
+        "How people can resist",
+        "Conclusion"
+      ],
+      "phrases": [
+        "To a large extent, I agree that…",
+        "What advertisers sell is…",
+        "It is not only … that …",
+        "The reason why … is that …",
+        "In conclusion, …"
+      ],
+      "targetWords": [
+        "consumerism",
+        "status symbol",
+        "throwaway culture",
+        "must-have",
+        "frugal"
+      ],
+      "sample": "I agree to a large extent that advertising makes us buy things we do not need, although it is not the only cause.\n\nIt is true that advertisers are very skilled at creating needs. What they sell is rarely just a product; it is a feeling such as success, beauty or belonging. A new phone becomes a status symbol, and a new coat becomes this season's must-have. As a result, many people replace things long before the old ones stop working, which encourages a throwaway culture.\n\nHowever, advertising is not the only influence. It is also our friends and families that affect what we buy, and online shopping has made spending so easy that people often buy on impulse. The reason why spending has risen so much is that it has become convenient, not simply that adverts are persuasive. The power of advertising, in other words, is real but limited.\n\nNevertheless, there are ways to resist. People can wait for a day before buying anything that is not essential, or they can unsubscribe from marketing emails. What matters most is to ask a simple question: do I really need this?\n\nIn conclusion, advertising certainly encourages consumerism, but individuals can make wiser decisions if they stop to think before they spend."
+    },
+    "speaking": {
+      "id": "t-present-streaming",
+      "type": "presentation",
+      "prompt": "Give a short presentation about this table. It shows the average number of paid streaming subscriptions per household in the (invented) town of Lowmere. 2018: 1.2. 2020: 2.1. 2022: 3.4. 2023: 3.4. 2024: 3.0. Describe the trend, suggest two possible reasons for it and say what you think will happen next.",
+      "promptMn": "Энэ хүснэгтийн талаар богино илтгэл тавь. Хүснэгтэд Лоумир (зохиомол) хотын нэг өрхийн төлбөртэй стриминг үйлчилгээний дундаж тоог үзүүлжээ. 2018: 1.2. 2020: 2.1. 2022: 3.4. 2023: 3.4. 2024: 3.0. Чиг хандлагыг дүрсэл, үүний хоёр боломжит шалтгааныг санал болго, цаашид юу болно гэж бодож байгаагаа хэл.",
+      "points": [
+        "Introduce the table and the period",
+        "Describe the main changes with figures",
+        "Mention the peak and the most recent change",
+        "Give two possible reasons",
+        "Say what you think will happen next"
+      ],
+      "phrases": [
+        "I'd like to talk about…",
+        "What is interesting is that…",
+        "There are two possible reasons.",
+        "It was … that probably …",
+        "I expect the figure to…"
+      ],
+      "targetWords": [
+        "surge",
+        "peak",
+        "level off",
+        "stabilise",
+        "tighten your belt"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "I'd like to talk about the number of paid streaming subscriptions per household in Lowmere between 2018 and 2024. In 2018 the average household had one point two subscriptions. This rose to two point one in 2020 and then surged to three point four by 2022. In 2023 the figure levelled off at three point four, and in 2024 it fell slightly to three point zero. What is interesting is that the fall began just after the peak. There are two possible reasons. Firstly, streaming companies raised their prices, so families may have had to tighten their belts. Secondly, many people probably realised that they were paying for services they hardly used. It was most likely the cost of living that made people cancel the extra ones. I expect the figure to stabilise at around three, because streaming has become part of everyday life."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "The price of a loaf of bread ___ by ten pence last year.",
+        "options": [
+          "raised",
+          "arose",
+          "rised",
+          "rose"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The price of a barrel of oil rose ___ $50 to $70 in six months.",
+        "answers": [
+          "from"
+        ],
+        "options": [
+          "by",
+          "at",
+          "from",
+          "of"
+        ],
+        "explanation": "from … to … gives the start and the end of a change."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "The company's profits fell dramatic last year.",
+        "answers": [
+          "The company's profits fell dramatically last year."
+        ],
+        "explanation": "An adverb describes a verb."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "There was a sudden fall in sales.",
+        "keyword": "suddenly",
+        "answers": [
+          "Sales fell suddenly.",
+          "Sales suddenly fell."
+        ],
+        "explanation": "adjective + noun → verb + adverb."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "___ surprised me was how quickly prices recovered.",
+        "options": [
+          "That",
+          "What",
+          "It",
+          "Which"
+        ],
+        "answer": 1,
+        "explanation": "What-cleft: What surprised me was…"
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "It was in March what the shop closed.",
+        "answers": [
+          "It was in March that the shop closed."
+        ],
+        "explanation": "It-cleft + that."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "Rising rents worry young people most.",
+        "keyword": "What",
+        "answers": [
+          "What worries young people most is rising rents.",
+          "What worries young people the most is rising rents."
+        ],
+        "explanation": "What-cleft."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "When a country's economy gets smaller for several months in a row, we say that it is in a ___.",
+        "options": [
+          "boom",
+          "recession",
+          "surge",
+          "upturn"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The number of customers ___ between 200 and 300 a day, so it is hard to predict.",
+        "options": [
+          "plummets",
+          "stabilises",
+          "fluctuates",
+          "soars"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "There was only a ___ improvement in sales: they rose by just 0.1 per cent.",
+        "options": [
+          "significant",
+          "dramatic",
+          "sharp",
+          "marginal"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": [
+          "The price of coffee",
+          "rose from £2",
+          "until £3",
+          "last year."
+        ],
+        "wrongIndex": 2,
+        "correction": "to £3",
+        "explanation": "Use from … to … for the start and the end of a change."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "When prices rise quickly, many families have to ___ their belts.",
+        "answers": [
+          "tighten"
+        ],
+        "options": [
+          "lift",
+          "tighten",
+          "break",
+          "cut"
+        ]
+      }
+    ]
+  }
+}
