@@ -1,0 +1,3420 @@
+{
+  "id": "b2p-05",
+  "level": "B2+",
+  "order": 5,
+  "title": "Mind & Behaviour",
+  "topic": "Psychology",
+  "description": "Discuss decisions, biases and behaviour: understand how heuristics and cognitive biases shape our choices, talk about regret and turning points with mixed conditionals (If I had taken that job, I would be living abroad now), and use conditionals without if (Had I known…, Should you need…, Were it not for…, provided that, but for, otherwise) in speech and in writing.",
+  "descriptionMn": "Шийдвэр, хандлага, зан төлөвийн тухай ярилцах: heuristic болон cognitive bias бидний сонголтод хэрхэн нөлөөлдгийг ойлгох, харамсал ба эргэлтийн цэгийн тухай mixed conditional-аар (If I had taken that job, I would be living abroad now) хэлэх, мөн if-гүй нөхцөл өгүүлбэрийг (Had I known…, Should you need…, Were it not for…, provided that, but for, otherwise) ярианд болон бичгээр хэрэглэх.",
+  "objectives": [
+    {
+      "text": "Explain how people really make decisions, using precise vocabulary (heuristic, cognitive bias, confirmation bias, anchoring, loss aversion, gut feeling)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Use mixed conditionals to link a past cause with a present result, or a present state with a past result (If I had listened, I would be happier now; If she were less impulsive, she would not have bought it)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Form conditionals without if: inversion (Had I known…, Should you need…, Were it not for…) and linking words (provided that, but for, otherwise, or else)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Talk about decisions, regret and choice with B2+ vocabulary (agonise over, opportunity cost, weigh up, second-guess, rationalise, in retrospect, nudge, incentive)",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a podcast interview about social influence and habits, and use contractions (would have → would've) and conditional intonation naturally",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Write a balanced analytical report on a flawed decision, using hedged language and conditionals without if",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Mixed conditionals: past condition → present result (If I had studied law, I would be a lawyer now) and present state → past result (If he were more careful, he would not have made that mistake)",
+      "Conditionals without if: inversion (Had I known…, Were it not for…, Should you need…) and other linkers (provided / providing that, as long as, supposing, but for, otherwise, or else)"
+    ],
+    "vocabulary": [
+      "how we decide (heuristic, intuition, gut feeling, snap judgement, rule of thumb, irrational)",
+      "cognitive biases (cognitive bias, confirmation bias, anchoring, loss aversion, overconfidence, susceptible)",
+      "decisions and regret (agonise over, opportunity cost, weigh up, indecisive, second-guess, rationalise, in retrospect, nudge, incentive)",
+      "social influence and habit (conformity, groupthink, bandwagon, instinct, subconscious, cognitive dissonance, reinforce, habitual, ingrained)",
+      "thinking about thinking (counterintuitive, skew, prone, attribute, blind spot, objectivity, oversimplify, predisposed, self-serving)"
+    ],
+    "reading": "A long analytical article about heuristics, cognitive biases and why intelligent people still make poor decisions",
+    "listening": "A podcast interview with a psychologist about social influence, groupthink and the power of habit",
+    "speaking": "Describing a decision and its consequences with mixed conditionals, and a group-style discussion about whether we can trust our instincts",
+    "writing": "An analytical report on a flawed decision, with a recommendation",
+    "pronunciation": "Conditionals in speech: would have / would've, weak forms, and the rise-fall tune of if-sentences"
+  },
+  "grammar": [
+    {
+      "id": "mixed-conditionals",
+      "title": "Mixed conditionals: when the past meets the present",
+      "level": "B2+",
+      "summary": "A mixed conditional joins two different times in one sentence. The most common pattern links a past action to a present result (If I had taken that job, I would be living abroad now). The second links a present or permanent state to a past result (If she were less impulsive, she would not have bought it). We use them to talk about regret, turning points and the real causes of situations.",
+      "summaryMn": "Mixed conditional нь нэг өгүүлбэрт хоёр өөр цагийг холбоно. Хамгийн түгээмэл нь өнгөрсөн үйлдлийг одоогийн үр дүнтэй холбодог (If I had taken that job, I would be living abroad now). Хоёр дахь нь одоогийн эсвэл тогтвортой байдлыг өнгөрсөн үр дүнтэй холбодог (If she were less impulsive, she would not have bought it). Харамсал, эргэлтийн цэг, нөхцөл байдлын жинхэнэ шалтгааныг хэлэхэд хэрэглэнэ.",
+      "structure": [
+        "Past condition → present result: If + past perfect, would / could / might + base verb. If I had studied medicine, I would be a doctor now. · If they had saved more, they could afford a house today.",
+        "Present or permanent state → past result: If + past simple, would / could / might + have + past participle. If she were more careful, she would not have made that mistake. · If I were not so impulsive, I would not have spent all my savings last year.",
+        "Time words help the listener: now, today, these days, still, at the moment (present result); last year, yesterday, back then, at the time (past condition or result).",
+        "Use could or might when the result is a possibility, not a certainty: If he had accepted the offer, he might still be working there.",
+        "With the verb be, the formal form is were for every person: If I were taller… In relaxed speech, was is common for I / he / she / it.",
+        "Never put would in the if-clause: If I had known (not If I would have known). In speech we contract: If I'd known, I'd be… · If she weren't so proud, she'd have asked for help.",
+        "Related fixed pattern: If it hadn't been for her advice, I wouldn't be where I am today. (Without her advice in the past, no present success.)"
+      ],
+      "usage": [
+        {
+          "use": "Saying how a past decision still affects the present",
+          "example": "If I had listened to my gut, I would not be in this situation now.",
+          "useMn": "Өнгөрсөн шийдвэр одоог хэрхэн өөрчилж байгааг хэлэх"
+        },
+        {
+          "use": "Explaining a past event by a permanent feature of someone's character",
+          "example": "If he were not so stubborn, he would have apologised on the day.",
+          "useMn": "Хүний тогтвортой зан чанараар өнгөрсөн явдлыг тайлбарлах"
+        },
+        {
+          "use": "Talking about regret or a turning point",
+          "example": "If we had moved to the coast in 2015, we would probably be much happier today."
+        },
+        {
+          "use": "Giving credit or blame for the present situation",
+          "example": "If it hadn't been for my mentor, I wouldn't have this job now."
+        },
+        {
+          "use": "Analysing a failed decision in a report or a review",
+          "example": "If the board were more open to criticism, it might have noticed the problem earlier."
+        }
+      ],
+      "examples": [
+        {
+          "en": "If I had taken the job in Lisbon, I would be speaking Portuguese by now.",
+          "note": "Past perfect in the if-clause, would + base verb: a past choice, a present result."
+        },
+        {
+          "en": "If she weren't so overconfident, she wouldn't have ignored the warning.",
+          "note": "Past simple (weren't) describes her permanent character; would not have + past participle is the past result."
+        },
+        {
+          "en": "If we hadn't checked the figures twice, we could be facing a huge fine today.",
+          "note": "Could shows a possible present result."
+        },
+        {
+          "en": "If he were a more patient man, he might not have quit after one month.",
+          "note": "Might not have quit: a possible past result."
+        },
+        {
+          "en": "If I had known how tired I would feel, I would have stayed at home.",
+          "note": "This one is a normal third conditional: both parts are in the past. Compare it with the mixed ones above."
+        },
+        {
+          "en": "If my parents hadn't encouraged me, I wouldn't be so curious about people today.",
+          "note": "Present state (\"so curious\") explained by a past cause."
+        }
+      ],
+      "contrast": {
+        "with": "third conditional (past + past) · second conditional (present + present) · mixed (two different times)",
+        "pairs": [
+          {
+            "a": "If I had left earlier, I would have caught the train.",
+            "b": "If I had left earlier, I would be at the meeting now.",
+            "why": "The first is a pure third conditional: the result is also in the past. In the second, the result is true now, so we use would + base verb. Check the time of the RESULT, not only the time of the condition.",
+            "whyMn": "Эхнийх нь цэвэр third conditional: үр дүн нь бас өнгөрсөнд. Хоёр дахь нь үр дүн одоо үнэн тул would + үйл үгийн анхны хэлбэр. Нөхцөлийн биш, ҮР ДҮНГИЙН цагийг шалга."
+          },
+          {
+            "a": "If she were more decisive, she would get the promotion.",
+            "b": "If she were more decisive, she would have got the promotion.",
+            "why": "The first is a second conditional (unreal present: she is not decisive, and the promotion is still to come). The second is mixed: her character is the permanent cause, and the result belongs to the past (she did not get it). In American English: would have gotten."
+          },
+          {
+            "a": "If I had more self-control, I would not have eaten the whole cake.",
+            "b": "If I had had more self-control, I would not have eaten the whole cake.",
+            "why": "Both are possible. The first treats \"having self-control\" as a general fact about me; the second is about that one moment. Use the mixed form when the condition is a lasting quality."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "If I would have studied harder, I would be a doctor now.",
+          "right": "If I had studied harder, I would be a doctor now.",
+          "why": "Would is not used in the if-clause. Use the past perfect (had studied) for an unreal past condition. Learners often copy the second half of the sentence into the first.",
+          "whyMn": "If-clause дотор would хэрэглэхгүй. Өнгөрсөнд бодит бус нөхцөлд past perfect (had studied) хэрэглэнэ. Монгол хэлний «-вал/-бол» нөхцөл цаг заадаггүй тул if-clause дахь цагийг тусад нь санах хэрэгтэй."
+        },
+        {
+          "wrong": "If I hadn't met her, I wouldn't have been happy now.",
+          "right": "If I hadn't met her, I wouldn't be happy now.",
+          "why": "The result is about now, so use would + base verb. Would have been points to the past and clashes with \"now\"."
+        },
+        {
+          "wrong": "If she is more careful, she wouldn't have made that mistake yesterday.",
+          "right": "If she were more careful, she wouldn't have made that mistake yesterday.",
+          "why": "An unreal present state needs the past simple (were), not the present simple (is). Present simple after if belongs to real, possible situations."
+        },
+        {
+          "wrong": "If I hadn't moved abroad, I wouldn't meet my wife.",
+          "right": "If I hadn't moved abroad, I wouldn't have met my wife.",
+          "why": "The meeting happened in the past, so the result is also past: would not have + past participle. Check whether the result is true now or then."
+        },
+        {
+          "wrong": "If he had been honest, we trust him now.",
+          "right": "If he had been honest, we would trust him now.",
+          "why": "The main clause of every conditional needs a modal: would, could or might. A plain present simple here changes the meaning to a fact."
+        },
+        {
+          "wrong": "If I was more patient, I wouldn't lose my temper last week.",
+          "right": "If I were more patient, I wouldn't have lost my temper last week.",
+          "why": "The past result needs would not have + past participle. (Was is acceptable in informal speech instead of were; the real problem here is \"wouldn't lose\".)",
+          "whyMn": "Өнгөрсөн үр дүн нь would not have + үйл үгийн 3-р хэлбэр шаарддаг."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "If I had listened to my gut feeling, I ___ in this mess now.",
+          "options": [
+            "wouldn't have been",
+            "wouldn't be",
+            "wouldn't being",
+            "hadn't been"
+          ],
+          "answer": 1,
+          "explanation": "Past condition (had listened) with a result that is true now: would + base verb."
+        },
+        {
+          "type": "mcq",
+          "prompt": "If she ___ so competitive, she wouldn't have argued with the referee yesterday.",
+          "options": [
+            "hadn't been",
+            "isn't",
+            "wouldn't be",
+            "weren't"
+          ],
+          "answer": 3,
+          "explanation": "Permanent state in the present: past simple (were), then would not have + past participle for the past result."
+        },
+        {
+          "type": "gap",
+          "prompt": "If we ___ the budget properly last year, we wouldn't be in debt today.",
+          "answers": [
+            "had planned"
+          ],
+          "options": [
+            "had planned",
+            "planned",
+            "would have planned",
+            "would plan"
+          ],
+          "explanation": "Past perfect for the unreal past condition."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a mixed conditional (past condition, present result)?",
+          "options": [
+            "If he took the medicine, he would feel better.",
+            "If he had taken the medicine, he would have felt better.",
+            "If he had taken the medicine, he would feel better now.",
+            "If he takes the medicine, he will feel better."
+          ],
+          "answer": 2,
+          "explanation": "Past perfect + would + base verb, with now."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "If I wouldn't have skipped breakfast, I wouldn't be so hungry now.",
+            "If I didn't skip breakfast, I wouldn't be so hungry now.",
+            "If I hadn't skipped breakfast, I wouldn't be so hungry now.",
+            "If I hadn't skipped breakfast, I wouldn't have been so hungry now."
+          ],
+          "answer": 2,
+          "explanation": "No would in the if-clause; the result is now, so would + base verb."
+        },
+        {
+          "type": "gap",
+          "prompt": "If Maya were more decisive, she ___ the job offer last week.",
+          "answers": [
+            "would have accepted"
+          ],
+          "options": [
+            "would have accepted",
+            "would accept",
+            "had accepted",
+            "will have accepted"
+          ],
+          "explanation": "Present character (were), past result (would have + past participle)."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "If I ___ (not / read) that article last year, I would still believe everything my gut tells me.",
+          "answers": [
+            "hadn't read",
+            "had not read"
+          ],
+          "explanation": "Past perfect negative for the past condition; \"still\" and \"would\" show the present result."
+        },
+        {
+          "type": "gap",
+          "prompt": "If she weren't so overconfident, she ___ (not / lose) all her savings last year.",
+          "answers": [
+            "wouldn't have lost",
+            "would not have lost"
+          ],
+          "explanation": "Present character, past result: would not have + past participle."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "If I would have taken the other job, I would be earning more now.",
+          "answers": [
+            "If I had taken the other job, I would be earning more now."
+          ],
+          "explanation": "Replace would have taken with had taken."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "If we weren't so stubborn, we wouldn't lose the contract last month.",
+          "answers": [
+            "If we weren't so stubborn, we wouldn't have lost the contract last month."
+          ],
+          "explanation": "A past result needs would not have + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence as a mixed conditional beginning with the word given.",
+          "sentence": "I didn't take my mentor's advice, so I'm not in a better position now.",
+          "keyword": "If",
+          "answers": [
+            "If I had taken my mentor's advice, I would be in a better position now."
+          ],
+          "explanation": "Past perfect for what did not happen; would + base verb for the present result."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "conditionals-without-if",
+      "title": "Conditionals without if: inversion, provided that, but for, otherwise",
+      "level": "B2+",
+      "summary": "In formal speech and writing we can leave out if. We invert the subject and the auxiliary verb: Had I known… (= If I had known…), Were it not for… (= If it were not for…), Should you need… (= If you should need…). We can also use other linking words and phrases: provided / providing that, as long as, supposing, but for, otherwise and or else.",
+      "summaryMn": "Албан ёсны яриа, бичгийн хэлэнд if-ийг орхиж болно. Эзэн ба туслах үйл үг байраа солино: Had I known… (= If I had known…), Were it not for… (= If it were not for…), Should you need… (= If you should need…). Мөн provided / providing that, as long as, supposing, but for, otherwise, or else зэрэг холбоос ашиглана.",
+      "structure": [
+        "Had + subject + past participle (= if + past perfect): Had I known the risks, I would have refused. Negative: Had I not known… (not Hadn't I known in careful writing).",
+        "Were + subject (+ to + base verb) (= if + past simple): Were I in your position, I would wait. · Were the company to fail, thousands of jobs would be lost.",
+        "Were it not for + noun (= if it were not for) and Had it not been for + noun (= if it hadn't been for): Were it not for her patience, the team would have collapsed. · Had it not been for the early warning, many people would have been hurt.",
+        "Should + subject + base verb (= if + present, with a small chance): Should you need any help, please call me. The main clause is often an imperative or a will / can sentence. Formal; very common in emails and notices.",
+        "But for + noun / -ing phrase = without: But for the delay, we would have arrived on time. (But for + full clause is wrong.)",
+        "Provided / providing (that), as long as, on condition that + present simple for the future: You may borrow it provided that you return it on Monday. Supposing / suppose (that) + past or past perfect for unreal ideas: Supposing you had made a different choice, where would you be now?",
+        "Otherwise and or else mean \"if not\": Check the figures; otherwise you may make a costly error. · Pay now, or else you will lose your place. (Or else is informal and can sound like a threat.)",
+        "Do not use if and inversion together, and do not use would in the inverted clause: Had I known (not If had I known, not Had I would know)."
+      ],
+      "usage": [
+        {
+          "use": "Sounding formal and polished in writing, emails and reports",
+          "example": "Should you require further information, please do not hesitate to contact us.",
+          "useMn": "Албан бичиг, и-мэйл, тайланд албан ёсны өнгө өгөх"
+        },
+        {
+          "use": "Expressing regret in a literary, dramatic way",
+          "example": "Had I trusted my instincts, none of this would have happened.",
+          "useMn": "Харамслыг өргөлттэй, уран яруу илэрхийлэх"
+        },
+        {
+          "use": "Crediting someone or something for an outcome",
+          "example": "Were it not for the volunteers, the event would never have taken place."
+        },
+        {
+          "use": "Setting a condition or a limit on permission",
+          "example": "You may use the data, provided that you do not share it outside the team."
+        },
+        {
+          "use": "Warning what will happen if something is not done",
+          "example": "Back up your files today; otherwise you could lose everything."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Had the committee consulted the staff, it would have seen the problem coming.",
+          "note": "Had + subject + past participle = if the committee had consulted."
+        },
+        {
+          "en": "Were I to accept the offer, I would have to move to another country.",
+          "note": "Were I to + base verb: a formal, slightly distant \"if I accepted\"."
+        },
+        {
+          "en": "Should the results be negative, we will repeat the test.",
+          "note": "Should + subject + base verb: a possible but not certain situation."
+        },
+        {
+          "en": "Were it not for his stubbornness, he would be a great manager.",
+          "note": "Were it not for + noun = if it weren't for."
+        },
+        {
+          "en": "But for the quick decision of one nurse, the patient would have died.",
+          "note": "But for + noun phrase = if it hadn't been for."
+        },
+        {
+          "en": "You can stay out late, as long as you let me know where you are.",
+          "note": "As long as + present simple for a condition in the future."
+        }
+      ],
+      "contrast": {
+        "with": "normal if-sentences · should vs if + present · otherwise vs unless",
+        "pairs": [
+          {
+            "a": "If I had known the truth, I would have said something.",
+            "b": "Had I known the truth, I would have said something.",
+            "why": "The meaning is identical. The second is more formal and more dramatic, and it is normal in writing and speeches. In everyday speech, the first is more natural.",
+            "whyMn": "Утга яг ижил. Хоёр дахь нь албан ёсны, өргөлттэй, бичгийн хэлэнд түгээмэл. Өдөр тутмын ярианд эхнийх нь илүү байгалийн."
+          },
+          {
+            "a": "If you need help, ring the bell.",
+            "b": "Should you need help, ring the bell.",
+            "why": "Should makes the situation sound less likely and more polite or formal. Both are correct; the second suits signs, emails and instructions."
+          },
+          {
+            "a": "Unless you hurry, you will miss the bus.",
+            "b": "Hurry up; otherwise you will miss the bus.",
+            "why": "Unless = if … not, inside one sentence. Otherwise starts a new clause and means \"if you do not\". Do not combine unless with a negative verb: Unless you hurry (not Unless you don't hurry)."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Had I would known about the problem, I would have helped.",
+          "right": "Had I known about the problem, I would have helped.",
+          "why": "The inverted clause replaces if + past perfect, so it contains only had + subject + past participle. No would here.",
+          "whyMn": "Inversion нь if + past perfect-ийг орлодог тул зөвхөн had + subject + үйл үгийн 3-р хэлбэр л орно. Would орохгүй."
+        },
+        {
+          "wrong": "If had I known about the problem, I would have helped.",
+          "right": "Had I known about the problem, I would have helped.",
+          "why": "The inversion itself replaces if. Do not use both."
+        },
+        {
+          "wrong": "Should you will need further information, contact us.",
+          "right": "Should you need further information, contact us.",
+          "why": "Should is already the modal, so the main verb is in the base form (need)."
+        },
+        {
+          "wrong": "Hadn't I known the price, I would have said no.",
+          "right": "Had I not known the price, I would have said no.",
+          "why": "In inversion, the negative word not follows the subject: Had I not known. The contraction hadn't at the start of the sentence sounds wrong in careful English."
+        },
+        {
+          "wrong": "But for the train was late, we would have arrived early.",
+          "right": "But for the train's delay, we would have arrived early.",
+          "why": "But for is followed by a noun phrase, not by a full clause. For a clause, use Had the train not been late."
+        },
+        {
+          "wrong": "You can come provided that you will bring a friend.",
+          "right": "You can come provided that you bring a friend.",
+          "why": "After provided that, as long as and on condition that, we use the present simple for the future, as after if."
+        },
+        {
+          "wrong": "Unless you don't hurry, you will miss the bus.",
+          "right": "Unless you hurry, you will miss the bus.",
+          "why": "Unless already means if … not. A second negative reverses the meaning.",
+          "whyMn": "Unless нь өөрөө if … not гэсэн утгатай тул дахин сөрөг үйл үг нэмбэл утга эсрэгээр болно."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "___ I known about the risk, I would have chosen differently.",
+          "options": [
+            "Have",
+            "If had",
+            "Would",
+            "Had"
+          ],
+          "answer": 3,
+          "explanation": "Had + subject + past participle replaces if I had known."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ you need any further information, please contact our office.",
+          "options": [
+            "Would",
+            "Should",
+            "Do",
+            "Will"
+          ],
+          "answer": 1,
+          "explanation": "Should + subject + base verb: a formal \"if you need\"."
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ it not for her advice, I would still be working in a job I hated.",
+          "options": [
+            "Was",
+            "Had",
+            "Would",
+            "Were"
+          ],
+          "answer": 3,
+          "explanation": "Were it not for + noun = if it weren't for."
+        },
+        {
+          "type": "gap",
+          "prompt": "You can borrow my notes, ___ you give them back by Friday.",
+          "answers": [
+            "provided"
+          ],
+          "options": [
+            "unless",
+            "provided",
+            "otherwise",
+            "despite"
+          ],
+          "explanation": "Provided (that) + present simple sets a condition."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Had I would realise how tired I was, I would have cancelled the meeting.",
+            "If had I realised how tired I was, I would have cancelled the meeting.",
+            "Had I realised how tired I was, I would have cancelled the meeting.",
+            "Hadn't I realised how tired I was, I would have cancelled the meeting."
+          ],
+          "answer": 2,
+          "explanation": "Inversion without would and without if."
+        },
+        {
+          "type": "gap",
+          "prompt": "Take a coat with you; ___, you will get cold.",
+          "answers": [
+            "otherwise"
+          ],
+          "options": [
+            "otherwise",
+            "unless",
+            "provided",
+            "supposing"
+          ],
+          "explanation": "Otherwise = if you do not."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "Rewrite with inversion. \"If you need any help, just ask.\" → \"___ you need any help, just ask.\"",
+          "answers": [
+            "Should"
+          ],
+          "explanation": "Should + subject + base verb."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence beginning with the word given.",
+          "sentence": "If I had known how stressful the job was, I would never have accepted it.",
+          "keyword": "Had",
+          "answers": [
+            "Had I known how stressful the job was, I would never have accepted it."
+          ],
+          "explanation": "Had + subject + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence beginning with the word given.",
+          "sentence": "If it weren't for her calm voice, the passengers would panic.",
+          "keyword": "Were",
+          "answers": [
+            "Were it not for her calm voice, the passengers would panic."
+          ],
+          "explanation": "Were it not for + noun."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Had I would known the price, I would have said no.",
+          "answers": [
+            "Had I known the price, I would have said no."
+          ],
+          "explanation": "No would in the inverted clause."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "You may use the car, provided that you will drive carefully.",
+          "answers": [
+            "You may use the car, provided that you drive carefully.",
+            "You may use the car, provided you drive carefully.",
+            "You may use the car, providing that you drive carefully.",
+            "You may use the car, providing you drive carefully."
+          ],
+          "explanation": "Present simple after provided that."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "If you hadn't helped us, we would have failed.",
+          "keyword": "But for",
+          "answers": [
+            "But for your help, we would have failed."
+          ],
+          "explanation": "But for + noun phrase."
+        }
+      ],
+      "prerequisites": [
+        "mixed-conditionals"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "conditionals-in-speech",
+      "title": "Conditionals in speech: would've, weak forms and the rise-fall tune",
+      "category": "contractions",
+      "explanation": "In natural speech conditionals are heavily reduced. Would have becomes /ˈwʊdəv/ (written would've), could have becomes /ˈkʊdəv/, and wouldn't have is /ˈwʊdntəv/. The word have is weak /əv/ and it is NOT the word \"of\" (never write would of). Also notice that 'd can mean had or would, and only the grammar tells you which: If I'd known (had), I'd call (would). The melody matters too: the if-clause usually ends with a rising or level tone to show that more is coming, and the main clause ends with a falling tone: If I had LISTENED ↗, I wouldn't be here NOW ↘. When a clause begins with inversion (Had I known…, Were it not for…, Should you need…), the first word is clear and strong, because it carries the meaning of if.",
+      "explanationMn": "Ярианд нөхцөл өгүүлбэрийн хэлбэрүүд маш их товчлогддог. Would have нь /ˈwʊdəv/ (бичгээр would've), wouldn't have нь /ˈwʊdntəv/ болдог. Have сул /əv/ дуудагддаг бөгөөд «of» биш (would of гэж бичиж болохгүй). 'd нь had ч, would ч байж болно; дүрмээр нь ялгана. If-clause-ийн төгсгөлд аялга дээшлэх буюу тэгшхэн байж, гол өгүүлбэр доош унана: If I had LISTENED ↗, I wouldn't be here NOW ↘. Inversion-тэй өгүүлбэрт (Had I known…, Were it not for…) эхний үг тод, хүчтэй дуудагдана.",
+      "items": [
+        {
+          "display": "If I'd KNOWN ↗, I'd've CALLED ↘ /aɪd ˈnəʊn, aɪdəv ˈkɔːld/",
+          "say": "If I'd known, I'd have called you.",
+          "tip": "'d is just /d/ after I, and 've is /əv/. Stress the two verbs: KNOWN and CALLED."
+        },
+        {
+          "display": "I wouldn't have SAID that /aɪ ˈwʊdntəv ˈsed ðæt/",
+          "say": "I wouldn't have said that.",
+          "tip": "Wouldn't have = /ˈwʊdntəv/ in one rhythm group. The t is often almost silent. Never say or write \"would of\"."
+        },
+        {
+          "display": "HAD I known /hæd aɪ ˈnəʊn/",
+          "say": "Had I known, I would have acted differently.",
+          "tip": "In inversion, had is strong /hæd/, not reduced to /əd/, because it signals the condition."
+        },
+        {
+          "display": "WERE it not for her /wɜː ɪt ˈnɒt fə hɜː/",
+          "say": "Were it not for her advice, I would be lost.",
+          "tip": "Were is clear /wɜː/ in this pattern. For is weak /fə/. Stress NOT and the noun."
+        },
+        {
+          "display": "SHOULD you need /ʃʊd ju ˈniːd/",
+          "say": "Should you need any help, just ask.",
+          "tip": "In fast speech should you can join to /ʃʊdʒu/. Keep the main stress on NEED."
+        },
+        {
+          "display": "If I had more TIME ↗, I'd read more ↘ /ɪf aɪ həd mɔː ˈtaɪm, aɪd ˈriːd ˈmɔː/",
+          "say": "If I had more time, I'd read more.",
+          "tip": "Rise (or stay level) at the end of the if-clause; fall at the end of the main clause."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "If I'd listened to my gut, I'd have saved myself a lot of trouble.",
+          "stress": "If I'd LISTened to my GUT, I'd have SAVED myself a LOT of TROUble.",
+          "tip": "Reduce 'd have to /dəv/: 'I'd have saved' flows as one unit. Rise on gut, fall on trouble.",
+          "difficult": [
+            "listened",
+            "I'd have",
+            "trouble"
+          ]
+        },
+        {
+          "text": "If she weren't so proud, she wouldn't have lost so many friends.",
+          "stress": "If she WEREN'T so PROUD, she WOULDn't have LOST so MAny FRIENDS.",
+          "tip": "Weren't /wɜːnt/ is stressed; wouldn't have /ˈwʊdntəv/ is one smooth chunk.",
+          "difficult": [
+            "weren't",
+            "wouldn't have",
+            "friends"
+          ]
+        },
+        {
+          "text": "Had we checked the data earlier, we could have avoided the whole problem.",
+          "stress": "HAD we CHECKED the DAta EARlier, we COULD have aVOIded the WHOLE PROBlem.",
+          "tip": "Could have = /ˈkʊdəv/. A tiny pause after earlier marks the end of the if-clause.",
+          "difficult": [
+            "data",
+            "avoided",
+            "could have"
+          ]
+        },
+        {
+          "text": "Should you change your mind, provided that it is before Friday, just let us know.",
+          "stress": "SHOULD you CHANGE your MIND, proVIDed that it is beFORE FRIday, just LET us KNOW.",
+          "tip": "Two linkers in one sentence; keep each part in its own rhythm group and fall on know.",
+          "difficult": [
+            "provided",
+            "Friday"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "would have",
+          "spoken": "/ˈwʊdəv/ ('would've')",
+          "note": "Very common in speech and informal writing. Never write 'would of': the sound is /əv/ from have."
+        },
+        {
+          "written": "could have been",
+          "spoken": "/ˈkʊdəv bɪn/ ('could've been')",
+          "note": "Been is usually weak /bɪn/ in this phrase, and have is only /əv/."
+        },
+        {
+          "written": "If I had known",
+          "spoken": "/ɪf aɪd ˈnəʊn/ ('If I'd known')",
+          "note": "Here 'd = had. In the main clause, 'd = would: I'd have called. Only the grammar tells you which one it is."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-05-l1",
+      "title": "Why clever people make poor decisions",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 12 precise words for how we decide and where thinking goes wrong (heuristic, cognitive bias, confirmation bias, anchoring, loss aversion, gut feeling)",
+        "Follow a long analytical article and identify the writer's purpose and attitude",
+        "Explain, with an example, how a bias can affect a decision"
+      ],
+      "warmup": {
+        "intro": "Think of a big decision you made recently: a course, a job, a purchase. Did you list the pros and cons carefully, or did you mostly follow a feeling? Try the questions below before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called \"Why clever people make poor decisions\". What will it most probably argue?",
+            "options": [
+              "Intelligence does not fully protect us from predictable thinking errors",
+              "Only people with low intelligence make bad decisions",
+              "Everyone should always follow their feelings",
+              "Decisions are completely random"
+            ],
+            "answer": 0,
+            "explanation": "The title suggests that clever people also make poor decisions, so intelligence is not a shield."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which expression describes a strong feeling that something is right or wrong, without clear reasons?",
+            "options": [
+              "a deadline",
+              "a statistic",
+              "a gut feeling",
+              "a budget"
+            ],
+            "answer": 2,
+            "explanation": "A gut feeling comes from inside and is hard to explain."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "heuristic",
+          "pos": "noun",
+          "ipa": "/hjʊˈrɪstɪk/",
+          "definition": "a mental shortcut or simple rule that helps you decide quickly",
+          "mn": "эвристик, шийдвэрийг хурдан гаргахад туслах сэтгэхүйн товч зам, энгийн дүрэм",
+          "examples": [
+            "A simple heuristic such as \"choose the restaurant that is full of local people\" often works well.",
+            "Heuristics save time, but they can also produce systematic errors."
+          ],
+          "collocations": [
+            "a simple heuristic",
+            "use a heuristic",
+            "rely on heuristics",
+            "a mental heuristic"
+          ],
+          "synonyms": [
+            "mental shortcut",
+            "rule of thumb"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: heuRIStic. It is a noun in psychology, but it can also be an adjective (a heuristic method). Do not confuse it with \"heroic\".",
+          "note": "Academic or technical, but common in articles about decision-making, computing and business.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "cognitive bias",
+          "pos": "noun phrase",
+          "ipa": "/ˌkɒɡnətɪv ˈbaɪəs/",
+          "definition": "a regular pattern of faulty thinking that affects our judgement without our noticing",
+          "mn": "танин мэдэхүйн гажуудал, сэтгэхүйн системтэй алдаа",
+          "examples": [
+            "Recruiters are trained to recognise the cognitive biases that can affect how they judge applicants.",
+            "It is hard to fight a cognitive bias that you do not know you have."
+          ],
+          "collocations": [
+            "a common cognitive bias",
+            "be affected by cognitive bias",
+            "overcome a cognitive bias",
+            "research on cognitive biases"
+          ],
+          "synonyms": [
+            "thinking error"
+          ],
+          "antonyms": [
+            "objectivity"
+          ],
+          "mistake": "Stress the first syllable of cognitive: COGnitive. A cognitive bias is a thinking pattern, not simply prejudice against a group of people.",
+          "note": "Technical term. The plural is cognitive biases.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "confirmation bias",
+          "pos": "noun phrase",
+          "ipa": "/ˌkɒnfəˈmeɪʃn ˌbaɪəs/",
+          "definition": "the tendency to notice and believe information that supports what you already think",
+          "mn": "баталгаажуулах гажуудал (өөрийн итгэлийг дэмжих мэдээллийг л анзаарах хандлага)",
+          "examples": [
+            "Confirmation bias explains why two people can read the same article and each feel proved right.",
+            "Scientists use blind tests to protect their results from confirmation bias."
+          ],
+          "collocations": [
+            "suffer from confirmation bias",
+            "guard against confirmation bias",
+            "be guilty of confirmation bias",
+            "fall victim to confirmation bias"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not write 'conformation bias': conformation means shape or structure. The word comes from confirm.",
+          "note": "It is uncountable when it names the general effect, and you can use it in everyday talk as well as in science.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "anchoring",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈæŋkərɪŋ/",
+          "definition": "the tendency to rely too heavily on the first piece of information you receive when you make a judgement",
+          "mn": "тулгуурлах хэвшмэл байдал (анхны мэдээлэлд хэт найдах)",
+          "examples": [
+            "Anchoring is why a shop puts a high \"original price\" beside the sale price.",
+            "The estate agent used anchoring: he named a very high figure first so that later offers sounded reasonable."
+          ],
+          "collocations": [
+            "the anchoring effect",
+            "anchoring bias",
+            "anchoring in negotiations",
+            "use anchoring"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The first number is called the anchor, and people are 'anchored' to it. Do not confuse it with a news anchor (a presenter) or a ship's anchor.",
+          "note": "Common in economics, psychology and negotiation training.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "loss aversion",
+          "pos": "noun phrase",
+          "ipa": "/ˈlɒs əˌvɜːʃn/",
+          "definition": "the tendency to feel the pain of losing something more strongly than the pleasure of gaining the same thing",
+          "mn": "алдагдлаас айх хандлага (алдах нь олохоос илүү хүчтэй мэдрэгдэх)",
+          "examples": [
+            "Because of loss aversion, many investors sell their winning shares too early and keep their losing ones too long.",
+            "Free-trial offers work partly through loss aversion: giving something up feels worse than never having had it."
+          ],
+          "collocations": [
+            "be driven by loss aversion",
+            "explain loss aversion",
+            "show loss aversion",
+            "the principle of loss aversion"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Aversion is followed by 'to': an aversion to risk, not 'aversion from'. The adjective is averse (to): risk-averse.",
+          "note": "Technical; used in economics and psychology. Describe it as a common tendency, not as a law that applies to everyone.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "irrational",
+          "pos": "adjective",
+          "ipa": "/ɪˈræʃənl/",
+          "definition": "not based on clear thought or good reasons; not logical",
+          "mn": "үндэслэлгүй, логикгүй, оновчгүй",
+          "examples": [
+            "It is irrational to fear flying more than driving, yet many people do.",
+            "Economists once assumed that consumers were rational; now they study when and why we behave in irrational ways."
+          ],
+          "collocations": [
+            "an irrational fear",
+            "irrational behaviour",
+            "completely irrational",
+            "perfectly understandable but irrational"
+          ],
+          "synonyms": [
+            "illogical",
+            "unreasonable"
+          ],
+          "antonyms": [
+            "rational",
+            "logical"
+          ],
+          "mistake": "Stress the second syllable: irRAtional. Irrational is about logic, not about being mad or dangerous. The opposite is rational; do not invent 'unrational'.",
+          "note": "Mildly critical. In mathematics, an irrational number is one that cannot be written as a simple fraction.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "overconfidence",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌəʊvəˈkɒnfɪdəns/",
+          "definition": "the belief that your own abilities or judgements are better or more accurate than they really are",
+          "mn": "хэт өөртөө итгэх байдал",
+          "examples": [
+            "Overconfidence led the team to ignore the safety checks.",
+            "Surveys show that most drivers rate themselves as above average, a classic sign of overconfidence."
+          ],
+          "collocations": [
+            "dangerous overconfidence",
+            "a sign of overconfidence",
+            "overconfidence in your own ability",
+            "suffer from overconfidence"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "humility",
+            "self-doubt"
+          ],
+          "mistake": "Use 'overconfidence in your ability', not 'overconfidence of your ability'. The adjective is overconfident.",
+          "note": "Common in business and psychology. It describes a mistake in judgement, not just a proud personality.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "susceptible",
+          "pos": "adjective",
+          "ipa": "/səˈseptəbl/",
+          "definition": "easily influenced or affected by something, usually something bad",
+          "mn": "амархан нөлөөлөгдөх, өртөмтгий",
+          "examples": [
+            "Tired and hungry people are more susceptible to persuasion.",
+            "Some patients are particularly susceptible to infection."
+          ],
+          "collocations": [
+            "susceptible to flattery",
+            "highly susceptible",
+            "susceptible to suggestion",
+            "susceptible to pressure"
+          ],
+          "synonyms": [
+            "vulnerable",
+            "prone"
+          ],
+          "antonyms": [
+            "immune",
+            "resistant"
+          ],
+          "mistake": "The preposition is 'to': susceptible to, not 'susceptible of' or 'susceptible for'. The stress is on the second syllable: susCEPtible.",
+          "note": "Usually about harmful influences (disease, flattery, pressure). 'Impressionable' is similar, but mainly for young people.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "gut feeling",
+          "pos": "noun",
+          "ipa": "/ˈɡʌt ˌfiːlɪŋ/",
+          "definition": "a strong feeling that something is true or wrong, which you cannot fully explain with reasons",
+          "mn": "дотоод мэдрэмж, зөн совингоор мэдрэх мэдрэмж",
+          "examples": [
+            "My gut feeling told me that the deal was too good to be true.",
+            "Do you go with your gut feeling, or do you prefer to make a list of pros and cons?"
+          ],
+          "collocations": [
+            "have a gut feeling",
+            "trust your gut feeling",
+            "a gut feeling about",
+            "go on a gut feeling"
+          ],
+          "synonyms": [
+            "hunch",
+            "instinct"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'a gut feeling about something'. Do not translate word for word as 'stomach feeling'. The related idiom is 'go with your gut'.",
+          "note": "Informal to neutral. Common in speech and in magazine writing; use intuition in more formal writing.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "snap judgement",
+          "pos": "noun",
+          "ipa": "/ˌsnæp ˈdʒʌdʒmənt/",
+          "definition": "a quick opinion or decision formed without careful thought",
+          "mn": "хурдан дүгнэлт, нэг харснаар гаргасан дүгнэлт",
+          "examples": [
+            "It is easy to make a snap judgement about a person from a single photograph.",
+            "The editor warned the staff against snap judgements while the facts were still unclear."
+          ],
+          "collocations": [
+            "make a snap judgement",
+            "form a snap judgement",
+            "avoid snap judgements",
+            "a snap decision"
+          ],
+          "synonyms": [
+            "quick decision",
+            "hasty decision"
+          ],
+          "antonyms": [
+            "considered opinion"
+          ],
+          "mistake": "The fixed phrase is 'snap judgement' or 'snap decision', not 'fast judgement'. Here snap means sudden.",
+          "note": "British spelling: judgement. American English usually writes judgment.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "intuition",
+          "pos": "noun",
+          "ipa": "/ˌɪntjuˈɪʃn/",
+          "definition": "the ability to understand or know something quickly, without conscious reasoning",
+          "mn": "зөн билэг, ухамсартай бодолгүйгээр шууд ойлгох чадвар",
+          "examples": [
+            "A doctor's intuition, built up over thirty years, may notice what the test results miss.",
+            "She had no proof, but her intuition told her that something was wrong."
+          ],
+          "collocations": [
+            "trust your intuition",
+            "follow your intuition",
+            "a good intuition",
+            "rely on intuition"
+          ],
+          "synonyms": [
+            "instinct",
+            "hunch"
+          ],
+          "antonyms": [
+            "reasoning",
+            "logic"
+          ],
+          "mistake": "In general use it is uncountable: 'intuition is useful', not 'an intuitions'. The adjective is intuitive. Stress: intuITion.",
+          "note": "Neutral and a little more formal than gut feeling. Intuition can grow from experience, as the article shows.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "rule of thumb",
+          "pos": "noun",
+          "ipa": "/ˌruːl əv ˈθʌm/",
+          "definition": "a simple, practical rule based on experience rather than exact calculation",
+          "mn": "туршлагад тулгуурласан энгийн дүрэм, ойролцоо хэмжүүр",
+          "examples": [
+            "As a rule of thumb, never spend more than a third of your income on rent.",
+            "This figure is only a rule of thumb, not an exact measurement."
+          ],
+          "collocations": [
+            "as a rule of thumb",
+            "a useful rule of thumb",
+            "a good rule of thumb",
+            "a rough rule of thumb"
+          ],
+          "synonyms": [
+            "guideline",
+            "heuristic"
+          ],
+          "antonyms": [],
+          "mistake": "Do not use it for official laws or regulations; it is an informal guide. The fixed phrase begins 'as a rule of thumb', not 'by rule of thumb' in everyday English.",
+          "note": "Neutral; very common in business, finance and advice.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-clever-people-poor-decisions",
+        "title": "Why clever people make poor decisions",
+        "genre": "article",
+        "text": [
+          "Most of us like to believe that we make important decisions the way a careful accountant would: list the facts, weigh them up, and choose the best option. Psychologists have spent decades showing that this picture is flattering but wrong. Much of the time we rely on mental shortcuts, known as heuristics, which let us decide quickly when we have little time or information. Usually these shortcuts serve us well. Occasionally they lead us badly astray, and the errors they produce follow patterns so predictable that they have a name: cognitive biases. Such errors are not 'irrational' in the everyday sense of mad or random; they are systematic, which is exactly why they are worth studying.",
+          "Take intuition first. Consider Marta Kovač, an invented fire commander, who once ordered her crew out of a burning kitchen seconds before the floor collapsed. Asked why, she said she had a gut feeling that something was wrong. Only later did she realise that the fire was too quiet and the room too hot. Her snap judgement was not magic; it was the product of twenty years of experience, stored below the level of conscious thought. Expert intuition of this kind can be remarkably reliable in a familiar, stable environment where feedback is quick. The trouble starts when we use the same confidence in situations we have never met before, such as hiring a stranger or buying a house.",
+          "One of the best-documented biases is confirmation bias: the tendency to notice and remember evidence that supports what we already believe, and to ignore or explain away evidence that does not. A voter who is convinced that a policy will fail reads every bad headline about it carefully and skims the good ones. A manager who has decided that a new employee is lazy treats every pause as proof. The bias is not dishonesty. The person genuinely does not see the evidence he is skipping, which is what makes the mistake so hard to correct.",
+          "Another is anchoring. In many experiments, people who are first shown a random number then give higher estimates of a car's price, a city's population or a stranger's age if that number was high, even though they know it is irrelevant. Salespeople seem to understand this instinctively: the first price named in a negotiation tends to pull the final price towards it. A third pattern is loss aversion. For most people the pain of losing £100 is stronger than the pleasure of winning £100, which helps to explain why many refuse a bet with equal chances of gaining and losing the same amount, and why some investors hold on to a failing share for years rather than accept the loss.",
+          "It would be comforting to think that intelligent people are protected. The evidence suggests otherwise. Some researchers argue that clever people are, if anything, better at building persuasive arguments for what they already believe, and surveys repeatedly find that most of us rate our own judgement as better than average, which cannot be true for everybody. This overconfidence is a particular danger for experts. Education can make us more skilful at defending a decision that we reached for other reasons, and so more susceptible to our own bias, not less.",
+          "Nothing will remove these tendencies completely, but a few habits reduce their cost. Slow down on decisions that are big, expensive or hard to reverse, and trust your gut only where you have real experience and quick feedback. Deliberately look for evidence against your favourite option, and decide in advance what would change your mind. Where possible, ask someone with no stake in the outcome. A simple rule of thumb written down before the pressure begins is often worth more than a clever argument made in the middle of it. The aim is not to become a perfectly rational machine, which nobody is, but to know when we are most likely to be wrong."
+        ],
+        "source": "Adapted from a magazine feature. Marta Kovač and the incident are invented; the biases are described as general tendencies found in many studies.",
+        "glossary": [
+          {
+            "term": "astray",
+            "meaning": "away from the right path or the correct result",
+            "mn": "буруу замд, замаасаа гажсан"
+          },
+          {
+            "term": "explain away",
+            "meaning": "to give reasons why something is not important or does not count",
+            "mn": "ач холбогдолгүй гэж тайлбарлан няцаах"
+          },
+          {
+            "term": "have a stake in",
+            "meaning": "to have something to gain or lose from the result",
+            "mn": "үр дүнд нь ашиг сонирхолтой байх"
+          },
+          {
+            "term": "skim",
+            "meaning": "to read quickly without paying attention to the details",
+            "mn": "хурдан гүйлгэн унших"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main point of the article?",
+            "options": [
+              "Intuition is always better than logical analysis",
+              "Our decisions are shaped by predictable mental shortcuts and biases, so even intelligent people need habits that check them",
+              "Intelligent people never make important mistakes",
+              "Psychologists cannot explain how people decide"
+            ],
+            "answer": 1,
+            "explanation": "The article describes shortcuts, three biases, the limits of intelligence and some protective habits."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "At the time of the fire, the commander could explain exactly why she gave the order to leave.",
+            "answer": "false",
+            "explanation": "Paragraph 2: 'Asked why, she said she had a gut feeling'; she understood the signs 'only later'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer says that expert intuition works best in familiar situations where feedback is quick.",
+            "answer": "true",
+            "explanation": "Paragraph 2."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer describes confirmation bias as a form of deliberate dishonesty.",
+            "answer": "false",
+            "explanation": "Paragraph 3: 'The bias is not dishonesty.'"
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The article claims that anchoring affects experts less than beginners.",
+            "answer": "not_given",
+            "explanation": "The article says nothing about the difference between experts and beginners for anchoring."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "According to surveys mentioned in the article, most people rate what as better than average?",
+            "answers": [
+              "their own judgement",
+              "own judgement",
+              "judgement",
+              "their judgement",
+              "their own judgment",
+              "judgment"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 5: 'most of us rate our own judgement as better than average'."
+          },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each bias with the example in the article.",
+            "pairs": [
+              [
+                "confirmation bias",
+                "reading bad headlines carefully but skimming the good ones"
+              ],
+              [
+                "anchoring",
+                "a random high number pushing up estimates of a price"
+              ],
+              [
+                "loss aversion",
+                "holding on to a failing share for years"
+              ],
+              [
+                "overconfidence",
+                "most people rating their own judgement above average"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Heuristics are mental {1} that let us decide quickly. Expert {2} can be reliable in familiar situations, but biases such as {3} make us favour evidence that supports what we already think.",
+            "bank": [
+              "shortcuts",
+              "intuition",
+              "confirmation bias",
+              "anchoring",
+              "budgets",
+              "deadlines"
+            ],
+            "answers": [
+              "shortcuts",
+              "intuition",
+              "confirmation bias"
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the writer tell the story of the fire commander?",
+            "options": [
+              "To prove that intuition is never reliable",
+              "To explain how fires start",
+              "To argue that firefighters make better decisions than managers",
+              "To show that a gut feeling can rest on years of real experience"
+            ],
+            "answer": 3,
+            "explanation": "The writer says 'Her snap judgement was not magic; it was the product of twenty years of experience'."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to gut feelings?",
+            "options": [
+              "They are always dangerous",
+              "They are valuable in some conditions but should not be trusted everywhere",
+              "They are better than any analysis",
+              "They have no connection with experience"
+            ],
+            "answer": 1,
+            "explanation": "'Trust your gut only where you have real experience and quick feedback.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, 'explain away' evidence means to…",
+            "options": [
+              "search for it more carefully",
+              "share it with other people",
+              "forget it completely by accident",
+              "give reasons why it does not matter"
+            ],
+            "answer": 3,
+            "explanation": "People ignore or explain away evidence that does not support their belief."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Many investors sell their winning shares too early because of ___: a loss feels worse than a gain feels good.",
+          "answers": [
+            "loss aversion"
+          ],
+          "options": [
+            "loss aversion",
+            "anchoring",
+            "intuition",
+            "overconfidence"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "heuristic",
+              "a mental shortcut that helps you decide quickly"
+            ],
+            [
+              "snap judgement",
+              "a quick opinion formed without careful thought"
+            ],
+            [
+              "rule of thumb",
+              "a simple practical guide based on experience"
+            ],
+            [
+              "susceptible",
+              "easily influenced, usually in a bad way"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The negotiator named a very high price first, so that every later figure seemed small. This is called ___. (starts with a)",
+          "answers": [
+            "anchoring"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word describes the belief that your judgement is better than it really is?",
+          "options": [
+            "intuition",
+            "anchoring",
+            "overconfidence",
+            "scarcity"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses \"susceptible\" correctly?",
+          "options": [
+            "Children are often susceptible of advertising.",
+            "Children are often susceptible for advertising.",
+            "Children are often susceptible to advertising.",
+            "Children are often susceptible advertising."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Confirmation bias\" is the tendency to…",
+          "options": [
+            "notice mainly the evidence that supports what we already believe",
+            "change our opinion after every new fact",
+            "trust the first number we hear",
+            "avoid risk at all costs"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2p-05-l2",
+      "title": "If I had chosen differently: decisions and regret",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Use mixed conditionals to link a past choice with a present result, and a present quality with a past result",
+        "Talk about decisions and regret with 9 precise words (agonise over, opportunity cost, weigh up, in retrospect, second-guess)",
+        "Describe a decision and its consequences in a 90-second talk"
+      ],
+      "warmup": {
+        "intro": "Think about a decision from the past that still affects your life today. Maybe you chose one school, one city or one friend, and not another. Try the questions below before the lesson.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence links a past choice to a result that is true now?",
+            "options": [
+              "If I choose medicine, I will work in a hospital.",
+              "If I chose medicine, I would work in a hospital.",
+              "If I had chosen medicine, I would have worked in a hospital.",
+              "If I had chosen medicine, I would be working in a hospital now."
+            ],
+            "answer": 3,
+            "explanation": "Past perfect in the if-clause (the past choice) + would + base verb (the present result)."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If you \"agonise over\" a decision, you…",
+            "options": [
+              "make it very quickly",
+              "worry about it for a long time",
+              "let someone else decide it",
+              "announce it to everyone"
+            ],
+            "answer": 1,
+            "explanation": "Agonise over = spend a long time worrying about a difficult choice."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "agonise over",
+          "pos": "phrasal verb",
+          "ipa": "/ˈæɡənaɪz ˈəʊvə/",
+          "definition": "to spend a long time worrying about a difficult decision",
+          "mn": "шийдвэр дээр удаан зовох, тээнэгэлзэн тарчлах",
+          "examples": [
+            "I agonised over the decision for weeks before I turned down the job.",
+            "There is no need to agonise over every small purchase."
+          ],
+          "collocations": [
+            "agonise over a decision",
+            "agonise over what to do",
+            "agonise over the choice",
+            "agonise for weeks"
+          ],
+          "synonyms": [
+            "fret about",
+            "struggle with"
+          ],
+          "antonyms": [],
+          "mistake": "The preposition is 'over' or 'about': agonise over a decision. Do not confuse the verb with the noun agony. British spelling: agonise (American: agonize).",
+          "note": "A little dramatic, but common in everyday speech and in magazine writing. It suggests that the worry is not really helping.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "opportunity cost",
+          "pos": "noun phrase",
+          "ipa": "/ˌɒpəˈtjuːnəti ˌkɒst/",
+          "definition": "the value of the best alternative that you give up when you make a choice",
+          "mn": "алдсан боломжийн өртөг (нэгийг сонгохдоо хаясан хамгийн сайн хувилбарын үнэ цэнэ)",
+          "examples": [
+            "The opportunity cost of an evening at the cinema is the work that you could have finished.",
+            "Studying full-time has a high opportunity cost, because you give up a salary for three years."
+          ],
+          "collocations": [
+            "a high opportunity cost",
+            "the opportunity cost of",
+            "a hidden opportunity cost",
+            "count the opportunity cost"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is not the price you pay. It measures what you give up, so say 'the opportunity cost OF something'. It is usually singular.",
+          "note": "A term from economics that is very useful in everyday talk about choices of time and money.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "weigh up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌweɪ ˈʌp/",
+          "definition": "to think carefully about the good and bad points of something before you decide",
+          "mn": "давуу ба сул талыг нь тунгаан бодож үнэлэх",
+          "examples": [
+            "You need to weigh up the risks before you invest your savings.",
+            "She weighed up her options for a week and then accepted the offer."
+          ],
+          "collocations": [
+            "weigh up the pros and cons",
+            "weigh up the options",
+            "weigh up the risks",
+            "weigh up the evidence"
+          ],
+          "synonyms": [
+            "assess",
+            "consider"
+          ],
+          "antonyms": [],
+          "mistake": "The pronunciation of weigh is /weɪ/ (the gh is silent). It is separable: weigh up the options or weigh the options up. Do not confuse it with 'weigh on' (to worry someone).",
+          "note": "Mainly British English. American English often says simply 'weigh the options'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "indecisive",
+          "pos": "adjective",
+          "ipa": "/ˌɪndɪˈsaɪsɪv/",
+          "definition": "unable to make decisions quickly or with confidence",
+          "mn": "шийдэмгий бус, шийдвэр гаргаж чаддаггүй",
+          "examples": [
+            "His indecisive leadership left the team unsure what to do.",
+            "I am so indecisive in restaurants that I usually order whatever my friend orders."
+          ],
+          "collocations": [
+            "an indecisive leader",
+            "seem indecisive",
+            "weak and indecisive",
+            "an indecisive result"
+          ],
+          "synonyms": [
+            "hesitant",
+            "undecided"
+          ],
+          "antonyms": [
+            "decisive",
+            "determined"
+          ],
+          "mistake": "The word is indecisive, not 'undecisive'. The noun is indecision. The stress is on the third syllable: indeCIsive.",
+          "note": "Usually a criticism when it describes a leader or a person at work.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "second-guess",
+          "pos": "verb",
+          "ipa": "/ˌsekənd ˈɡes/",
+          "definition": "to doubt or criticise a decision after it has been made, often with hindsight",
+          "mn": "гаргасан шийдвэрээ дахин эргэлзэх, цаанаас нь шүүмжлэх",
+          "examples": [
+            "Stop second-guessing yourself; you made the best choice with the information you had.",
+            "It is easy to second-guess the referee when you watch the match in slow motion."
+          ],
+          "collocations": [
+            "second-guess yourself",
+            "second-guess a decision",
+            "constantly second-guess",
+            "second-guess the experts"
+          ],
+          "synonyms": [
+            "doubt",
+            "question"
+          ],
+          "antonyms": [],
+          "mistake": "It does not mean 'to guess twice'. It means to question a decision that has already been made. The -ing form (second-guessing) is common.",
+          "note": "Neutral to informal. Often used in the phrase second-guess yourself.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "rationalise",
+          "pos": "verb",
+          "ipa": "/ˈræʃənəlaɪz/",
+          "definition": "to find reasons that make a decision or behaviour seem sensible, often after you did it for another reason",
+          "mn": "үйлдлээ зөвтгөх үндэслэл олох, ухаалаг мэт тайлбарлах",
+          "examples": [
+            "He rationalised his expensive purchase by telling himself that it would save money in the long run.",
+            "We often rationalise a decision after we have already made it with our gut."
+          ],
+          "collocations": [
+            "rationalise a decision",
+            "rationalise your behaviour",
+            "rationalise away",
+            "try to rationalise"
+          ],
+          "synonyms": [
+            "justify",
+            "make excuses for"
+          ],
+          "antonyms": [],
+          "mistake": "British spelling: rationalise; American: rationalize. In psychology it is usually negative (making excuses). In business, 'rationalise' can mean to reorganise to save money.",
+          "note": "Be careful: it does not simply mean to make something rational or logical.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "in retrospect",
+          "pos": "adverbial phrase",
+          "ipa": "/ɪn ˈretrəspekt/",
+          "definition": "when you think about a past event now, with knowledge you did not have then",
+          "mn": "эргээд харахад, өнгөрснийг эргэн бодоход",
+          "examples": [
+            "In retrospect, we should have asked for a second opinion.",
+            "In retrospect, the warning signs were obvious, but nobody noticed them at the time."
+          ],
+          "collocations": [
+            "in retrospect",
+            "obvious in retrospect",
+            "clear in retrospect",
+            "in retrospect, a mistake"
+          ],
+          "synonyms": [
+            "with hindsight",
+            "looking back"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'in retrospect', not 'in the retrospect' or 'on retrospect'. It is followed by a comma at the start of a sentence. The stress is on the first syllable: in RETrospect.",
+          "note": "More formal than looking back. A polite way of admitting a mistake.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "nudge",
+          "pos": "verb / noun",
+          "ipa": "/nʌdʒ/",
+          "definition": "to encourage someone gently to make a particular choice, without forcing them; a small push of this kind",
+          "mn": "зөөлнөөр чиглүүлэх, түлхэх; бага зэргийн түлхэц",
+          "examples": [
+            "Putting fruit at eye level nudges children towards healthier snacks.",
+            "Many people need only a small nudge to start saving."
+          ],
+          "collocations": [
+            "nudge someone towards",
+            "nudge someone into doing",
+            "a gentle nudge",
+            "give someone a nudge"
+          ],
+          "synonyms": [
+            "encourage",
+            "prompt"
+          ],
+          "antonyms": [
+            "force",
+            "order"
+          ],
+          "mistake": "Say 'nudge someone towards a choice' or 'nudge someone into doing something'. A nudge is gentle: it does not force anyone.",
+          "note": "Also used in economics ('nudge theory'): changing how choices are presented so that people choose better options freely.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "incentive",
+          "pos": "noun",
+          "ipa": "/ɪnˈsentɪv/",
+          "definition": "something that encourages you to do something, such as a reward or a benefit",
+          "mn": "түлхэц, урамшуулал, сэдэл",
+          "examples": [
+            "Cheap train tickets are an incentive to leave the car at home.",
+            "If the incentives are wrong, people will find a way to cheat the system."
+          ],
+          "collocations": [
+            "a financial incentive",
+            "provide an incentive",
+            "tax incentives",
+            "an incentive to work harder"
+          ],
+          "synonyms": [
+            "motivation",
+            "reward"
+          ],
+          "antonyms": [
+            "disincentive",
+            "deterrent"
+          ],
+          "mistake": "Say 'an incentive to do something'. Do not confuse it with motive: a motive is a person's reason for doing something; an incentive is something offered from outside.",
+          "note": "Neutral; common in business, economics and policy.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "mixed-conditionals",
+      "speaking": {
+        "id": "s-decision-that-changed-my-life",
+        "type": "describe",
+        "prompt": "Describe a decision you made (or avoided making) in the past that still affects your life today. Say what the choices were, what you chose and why, and how your life might be different now if you had chosen otherwise. Use at least three mixed conditionals.",
+        "promptMn": "Өнгөрсөнд гаргасан (эсвэл гаргаагүй) бөгөөд одоо ч амьдралд чинь нөлөөлж буй шийдвэрээ тайлбарла. Ямар сонголтууд байсан, юуг сонгосон, яагаад, хэрэв өөрөөр сонгосон бол одоо амьдрал чинь хэр өөр байх байсныг ярь. Дор хаяж гурван mixed conditional хэрэглэ.",
+        "points": [
+          "The situation and the difficult choice you faced",
+          "How you weighed up the options (and what the opportunity cost was)",
+          "What you decided",
+          "How your life would be different now if you had chosen otherwise",
+          "Whether you have any regrets, and how you see it in retrospect"
+        ],
+        "phrases": [
+          "If I had…, I would be…",
+          "If I were more…, I would have…",
+          "I often second-guess myself about…",
+          "In retrospect, …",
+          "The opportunity cost was…",
+          "Had I known…"
+        ],
+        "targetWords": [
+          "agonise over",
+          "opportunity cost",
+          "weigh up",
+          "in retrospect",
+          "second-guess",
+          "incentive"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "A few years ago I had to make a very difficult choice. I was offered a place at a university in another city, but my family needed me at home. I agonised over it and weighed up the options for weeks. The scholarship was a strong incentive to go, but the opportunity cost was being far from my parents. In the end I stayed and studied locally. In retrospect I do not regret it, although I sometimes second-guess myself. If I had gone abroad, I would be speaking another language fluently by now, and I might be working for an international company. On the other hand, if I had left, I wouldn't have met my closest friends, and I wouldn't be so close to my family today. If I were a more adventurous person, I would have taken the risk, but I am not, and I think the decision suits my character. Had I known how much I would learn at home, I wouldn't have worried so much."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "If I ___ the offer last year, I would be living in Berlin now.",
+          "options": [
+            "accepted",
+            "would have accepted",
+            "would accept",
+            "had accepted"
+          ],
+          "answer": 3,
+          "explanation": "Past perfect for the past condition; would + base verb for the present result."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Taking a year off to travel has a high ___: the salary and the experience you would have gained at work.",
+          "answers": [
+            "opportunity cost"
+          ],
+          "options": [
+            "incentive",
+            "opportunity cost",
+            "nudge",
+            "cognitive bias"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "agonise over",
+              "to worry for a long time about a difficult decision"
+            ],
+            [
+              "rationalise",
+              "to find sensible-sounding reasons for something you did for another reason"
+            ],
+            [
+              "second-guess",
+              "to question a decision after it has been made"
+            ],
+            [
+              "nudge",
+              "to encourage someone gently towards a choice"
+            ]
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence as a mixed conditional beginning with the word given.",
+          "sentence": "He didn't weigh up the risks, so he is in trouble now.",
+          "keyword": "If",
+          "answers": [
+            "If he had weighed up the risks, he wouldn't be in trouble now.",
+            "If he had weighed up the risks, he would not be in trouble now."
+          ],
+          "explanation": "Past perfect for the missing action; would not + base verb for the present result."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "If the company ___ (offer) better incentives last year, more of its staff would still be working here.",
+          "answers": [
+            "had offered"
+          ],
+          "explanation": "Past perfect in the if-clause; would still be working is the present result."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "In the retrospect, I should have asked for advice.",
+            "On retrospect, I should have asked for advice.",
+            "In retrospect, I should have asked for advice.",
+            "At retrospect, I should have asked for advice."
+          ],
+          "answer": 2,
+          "explanation": "The fixed phrase is in retrospect."
+        }
+      ]
+    },
+    {
+      "id": "b2p-05-l3",
+      "title": "Why we follow the crowd",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a podcast interview about social influence, groupthink and habits",
+        "Use 9 precise words for social influence and habit (groupthink, bandwagon, instinct, subconscious, cognitive dissonance, ingrained)",
+        "Say would've, could've and wouldn't have naturally, with the rise-fall tune of conditional sentences",
+        "Take part in a short discussion about whether we can trust our instincts"
+      ],
+      "warmup": {
+        "intro": "Have you ever chosen a restaurant because it was busy, or bought something because everyone seemed to own it? Think about why we copy other people, then try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "The podcast is about why we follow the crowd. Which of these is the most likely topic?",
+            "options": [
+              "How other people influence our choices, often without our noticing",
+              "How to become a famous speaker",
+              "How to remember long lists",
+              "How to save money on holidays"
+            ],
+            "answer": 0,
+            "explanation": "The title suggests social influence on behaviour."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If something \"reinforces\" a habit, it makes the habit…",
+            "options": [
+              "stronger",
+              "weaker",
+              "illegal",
+              "older"
+            ],
+            "answer": 0,
+            "explanation": "Reinforce = make stronger."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "groupthink",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈɡruːpθɪŋk/",
+          "definition": "a way of thinking in which members of a group agree so strongly that they stop questioning bad ideas",
+          "mn": "бүлгийн сэтгэлгээний хавх (бүгд нэг санаанд нийлж, эргэлзэхээ болих байдал)",
+          "examples": [
+            "Groupthink can lead a committee to approve a plan that every member privately doubts.",
+            "To avoid groupthink, the manager asked one colleague to argue against the proposal."
+          ],
+          "collocations": [
+            "fall into groupthink",
+            "avoid groupthink",
+            "a victim of groupthink",
+            "a culture of groupthink"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable and negative: 'groupthink is dangerous', not 'a groupthink'. Do not use it as another word for teamwork.",
+          "note": "Common in business, politics and psychology. The stress is on the first syllable.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "bandwagon",
+          "pos": "noun",
+          "ipa": "/ˈbændwæɡən/",
+          "definition": "a popular activity or cause that more and more people join because it is fashionable or successful",
+          "mn": "олон дагасан моод, хөдөлгөөн (jump on the bandwagon = олон дагасан зүйлд нэгдэх)",
+          "examples": [
+            "Once the app became popular, every company jumped on the bandwagon and launched its own version.",
+            "The bandwagon effect makes people more likely to adopt an opinion that seems to be winning."
+          ],
+          "collocations": [
+            "jump on the bandwagon",
+            "the bandwagon effect",
+            "climb on the bandwagon",
+            "a political bandwagon"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The idiom is jump ON the bandwagon, not 'jump in' or 'jump to'. It often sounds critical: people join because it is popular, not because they believe in it.",
+          "note": "Neutral to informal. Often used in news and business writing.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "herd mentality",
+          "pos": "noun phrase",
+          "ipa": "/ˌhɜːd menˈtæləti/",
+          "definition": "the tendency of people to follow what a large group does without thinking for themselves",
+          "mn": "сүргийн сэтгэлгээ (бусдыг бодож шийдэлгүй дагах хандлага)",
+          "examples": [
+            "Herd mentality can cause panic buying: people see empty shelves and rush to buy too.",
+            "Investors showed a clear herd mentality, selling their shares simply because everyone else was selling."
+          ],
+          "collocations": [
+            "a herd mentality",
+            "show a herd mentality",
+            "fall prey to herd mentality",
+            "the herd mentality of the market"
+          ],
+          "synonyms": [
+            "herd instinct",
+            "mob mentality"
+          ],
+          "antonyms": [
+            "independent thinking"
+          ],
+          "mistake": "In general statements it takes no article: 'herd mentality is common', but 'a herd mentality' is also possible. The stress is on the first and third syllables: HERD menTAlity.",
+          "note": "A herd is a group of animals, so the phrase is critical. 'Mob mentality' is stronger and suggests violence.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "instinct",
+          "pos": "noun",
+          "ipa": "/ˈɪnstɪŋkt/",
+          "definition": "a natural way of reacting or behaving that you do not have to learn or think about",
+          "mn": "зөн совин, төрөлхийн ухамсаргүй хандлага",
+          "examples": [
+            "Her first instinct was to run, but she forced herself to stay calm.",
+            "Parents often follow their instincts when a child is ill."
+          ],
+          "collocations": [
+            "a survival instinct",
+            "trust your instincts",
+            "my first instinct",
+            "by instinct"
+          ],
+          "synonyms": [
+            "gut feeling",
+            "impulse"
+          ],
+          "antonyms": [
+            "reason",
+            "logic"
+          ],
+          "mistake": "Say 'by instinct' or 'on instinct', not 'with instinct'. Instinct is usually inborn; intuition can grow from experience.",
+          "note": "Neutral. The adjective is instinctive.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "subconscious",
+          "pos": "adjective / noun",
+          "ipa": "/ˌsʌbˈkɒnʃəs/",
+          "definition": "happening in your mind without you being aware of it; the part of your mind that you are not aware of",
+          "mn": "далд ухамсар, ухамсрын гадна болох",
+          "examples": [
+            "Many of our preferences are formed at a subconscious level.",
+            "Her fear of water came from a childhood accident buried deep in her subconscious."
+          ],
+          "collocations": [
+            "at a subconscious level",
+            "a subconscious influence",
+            "the subconscious mind",
+            "buried in the subconscious"
+          ],
+          "synonyms": [
+            "unconscious",
+            "hidden"
+          ],
+          "antonyms": [
+            "conscious",
+            "deliberate"
+          ],
+          "mistake": "Do not confuse it with 'unconscious' meaning not awake: after the fall he was unconscious (not 'subconscious').",
+          "note": "In scientific writing, some psychologists prefer 'unconscious' or 'implicit'. In everyday English, subconscious is very common.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "cognitive dissonance",
+          "pos": "noun phrase",
+          "ipa": "/ˌkɒɡnətɪv ˈdɪsənəns/",
+          "definition": "the uncomfortable feeling of holding two conflicting beliefs, or of acting against your beliefs",
+          "mn": "танин мэдэхүйн зөрчил (итгэл ба үйлдэл зөрчилдөхөд төрөх тааламжгүй байдал)",
+          "examples": [
+            "Smokers who know the health risks may feel cognitive dissonance, so they tell themselves that the danger is exaggerated.",
+            "A buyer who regrets an expensive purchase may reduce cognitive dissonance by convincing himself that it was worth the price."
+          ],
+          "collocations": [
+            "experience cognitive dissonance",
+            "reduce cognitive dissonance",
+            "cause cognitive dissonance",
+            "a state of cognitive dissonance"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress in dissonance is on the first syllable: DISsonance. It is uncountable here; it does not mean a simple disagreement between two people.",
+          "note": "Technical, but widely used in everyday talk about justifying our own behaviour.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "reinforce",
+          "pos": "verb",
+          "ipa": "/ˌriːɪnˈfɔːs/",
+          "definition": "to make a feeling, a habit or an idea stronger",
+          "mn": "бататгах, хүчжүүлэх",
+          "examples": [
+            "Every compliment reinforces the behaviour that earned it.",
+            "The news report reinforced his belief that the city was unsafe."
+          ],
+          "collocations": [
+            "reinforce a stereotype",
+            "reinforce a message",
+            "reinforce a habit",
+            "reinforce positive behaviour"
+          ],
+          "synonyms": [
+            "strengthen",
+            "confirm"
+          ],
+          "antonyms": [
+            "weaken",
+            "undermine"
+          ],
+          "mistake": "Do not confuse it with 'enforce' (to make people obey a rule). The stress is on the last syllable: reinFORCE.",
+          "note": "In construction, reinforced concrete has steel inside it. The same idea: making something stronger.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "habitual",
+          "pos": "adjective",
+          "ipa": "/həˈbɪtʃuəl/",
+          "definition": "done regularly or as a habit, often without thinking",
+          "mn": "хэвшсэн, байнга давтагддаг",
+          "examples": [
+            "Checking your phone every few minutes can become a habitual action.",
+            "He is a habitual latecomer who apologises every morning."
+          ],
+          "collocations": [
+            "habitual behaviour",
+            "a habitual liar",
+            "habitual use",
+            "a habitual offender"
+          ],
+          "synonyms": [
+            "regular",
+            "customary"
+          ],
+          "antonyms": [
+            "occasional",
+            "rare"
+          ],
+          "mistake": "Habitual is not the same as 'usual': it suggests a repeated habit, often a bad one (a habitual liar). Do not confuse it with 'be used to'.",
+          "note": "Neutral to formal. Often negative.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "ingrained",
+          "pos": "adjective",
+          "ipa": "/ɪnˈɡreɪnd/",
+          "definition": "of a habit or belief: fixed so firmly that it is very difficult to change",
+          "mn": "гүнзий шингэсэн, өөрчлөхөд хэцүү (дадал, итгэл)",
+          "examples": [
+            "Old prejudices are deeply ingrained in some communities.",
+            "Her habit of checking the door three times was so ingrained that she did it without noticing."
+          ],
+          "collocations": [
+            "deeply ingrained",
+            "an ingrained habit",
+            "ingrained in the culture",
+            "firmly ingrained"
+          ],
+          "synonyms": [
+            "deep-rooted",
+            "entrenched"
+          ],
+          "antonyms": [
+            "superficial"
+          ],
+          "mistake": "Say 'ingrained in' a person or a culture. It is an adjective: do not say 'an ingraining habit'. The stress is on the second syllable: inGRAINED.",
+          "note": "The related verb ingrain is rare; you will mostly meet the adjective. A variant spelling is engrained.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "pronunciation": "conditionals-in-speech",
+      "listening": {
+        "id": "l-why-we-follow-the-crowd",
+        "title": "Inside Behaviour: why we follow the crowd",
+        "kind": "podcast",
+        "context": "On a podcast about human behaviour, the host Ben talks to the social psychologist Dr Siobhan Kearney about why we copy other people, how groups make poor decisions and how habits work.",
+        "speakers": [
+          {
+            "name": "Ben",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Siobhan",
+            "voice": "female",
+            "accent": "en-IE"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Ben",
+            "text": "Hello and welcome to Inside Behaviour. I'm Ben Hartley, and today we're asking why we follow the crowd, even when we think of ourselves as independent thinkers. With me is Dr Siobhan Kearney, a social psychologist. Siobhan, thanks for joining us."
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Thanks, Ben. It's lovely to be here."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Let's start with a confession. I like to think I'm pretty independent, but last week I chose a restaurant just because there was a queue outside. Is that a thing?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Ha, it's absolutely a thing. We call it the bandwagon effect, and some people talk about a herd mentality. The more people who are doing something, the more attractive it seems. And a queue says, other people have already checked this place for you, which is often a sensible shortcut. The trouble starts when nobody has actually checked anything and everyone is just following everyone else."
+          },
+          {
+            "speaker": "Ben",
+            "text": "And that's linked to conformity, isn't it?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "It is. Conformity just means changing what you say or do to match a group. In classic experiments decades ago, volunteers were asked to judge the length of some lines, which was an easy task. When the other people in the room, who were secretly working with the researchers, gave an obviously wrong answer, a surprising number of volunteers went along with it at least once."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Even though they could see the right answer with their own eyes?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Yes. Many said afterwards that they just didn't want to stand out. And I think there's an instinct underneath it. We're a social species, and for most of human history being pushed out of the group was dangerous, so the pull to belong feels very natural."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Does the same thing happen at work?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Constantly. The extreme version is groupthink. A team becomes so keen on agreement that nobody dares to raise a doubt. Everyone assumes that silence means consent, so a flawed plan gets approved without anyone really challenging it. You hear the same sentence after almost every failure: had one person spoken up, the whole project might have gone differently."
+          },
+          {
+            "speaker": "Ben",
+            "text": "So how do you protect against it?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Practical things. Ask people to write down their opinions before the discussion starts, give someone the job of arguing against the plan, and, if you're the leader, speak last. Otherwise your view just becomes the anchor for everyone else's."
+          },
+          {
+            "speaker": "Ben",
+            "text": "I wanted to ask about something different, too. Why do we justify things that we know are bad for us? I know people who say, I know smoking's bad, but my grandfather smoked until he was ninety."
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "That's cognitive dissonance. When what we do clashes with what we believe, we feel uncomfortable, and we usually reduce that discomfort not by changing the behaviour but by changing the story we tell ourselves. A lot of this happens at a subconscious level. We don't notice ourselves doing it."
+          },
+          {
+            "speaker": "Ben",
+            "text": "And habits? Is that the same mechanism?"
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Partly. A habitual action is one we do almost automatically, in response to a cue, like reaching for the phone when we feel bored. Each time we get a small reward, the behaviour is reinforced, until it's deeply ingrained. Willpower rarely beats an ingrained habit, which is why changing your surroundings tends to work better."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Give us something practical for tomorrow morning."
+          },
+          {
+            "speaker": "Siobhan",
+            "text": "Make an if-then plan. Not, I'll exercise more, but, if it's seven o'clock, I put my trainers on. Researchers find that people who plan like that follow through more often. And be kind to yourself. Should you slip, just start again the next day."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Brilliant advice. Dr Siobhan Kearney, thank you very much."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the podcast episode mainly about?",
+            "options": [
+              "How to win an argument at work",
+              "Why most people dislike restaurants with queues",
+              "How other people and habits influence what we do, often without our realising",
+              "How to become a research psychologist"
+            ],
+            "answer": 2,
+            "explanation": "Bandwagon effect, conformity, groupthink, dissonance and habits are all forms of influence."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Dr Kearney's attitude to following the crowd?",
+            "options": [
+              "It is always a sign of weakness",
+              "It can be a sensible shortcut, but it becomes risky when nobody checks anything",
+              "It is completely harmless",
+              "It only happens to young people"
+            ],
+            "answer": 1,
+            "explanation": "'which is often a sensible shortcut. The trouble starts when nobody has actually checked anything'."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Dr Kearney say that a queue outside a restaurant can be a sensible shortcut?",
+            "options": [
+              "It proves that the food is cheap",
+              "It shows that the staff are friendly",
+              "It means the restaurant has just opened",
+              "It suggests that other people have already checked the place"
+            ],
+            "answer": 3,
+            "explanation": "'other people have already checked this place for you'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "In the experiments with lines, every volunteer gave the wrong answer every time.",
+            "answer": "false",
+            "explanation": "She says 'a surprising number' of volunteers went along at least once, not all of them every time."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to Dr Kearney, why did many volunteers go along with the group?",
+            "options": [
+              "They could not see the lines clearly",
+              "They did not want to stand out",
+              "They were paid to agree",
+              "They wanted to finish the test quickly"
+            ],
+            "answer": 1,
+            "explanation": "'they just didn't want to stand out'."
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "If you are the leader of a meeting, you should ___ last, says Dr Kearney.",
+            "answers": [
+              "speak"
+            ],
+            "explanation": "'if you're the leader, speak last'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "How do people usually reduce the discomfort of cognitive dissonance?",
+            "options": [
+              "By changing their behaviour at once",
+              "By asking friends for advice",
+              "By ignoring the whole subject",
+              "By changing the story they tell themselves about their behaviour"
+            ],
+            "answer": 3,
+            "explanation": "'not by changing the behaviour but by changing the story we tell ourselves'."
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "Willpower rarely beats an ___ habit, according to Dr Kearney.",
+            "answers": [
+              "ingrained"
+            ],
+            "explanation": "'Willpower rarely beats an ingrained habit'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Dr Kearney carried out the experiments with the lines herself.",
+            "answer": "not_given",
+            "explanation": "She describes 'classic experiments decades ago' but does not say who did them."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "Complete the example plan that Dr Kearney gives: \"If it's ___ o'clock, I put my trainers on.\"",
+            "answers": [
+              "seven",
+              "7"
+            ],
+            "explanation": "'if it's seven o'clock, I put my trainers on'."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "go along with",
+            "meaning": "to accept or agree with what others say or do",
+            "mn": "бусдын хэлсэн, хийснийг дагаж зөвшөөрөх"
+          },
+          {
+            "phrase": "stand out",
+            "meaning": "to be noticeably different from the people around you",
+            "mn": "бусдаас ялгарах, онцгойрох"
+          },
+          {
+            "phrase": "speak up",
+            "meaning": "to say what you think, especially when it is difficult",
+            "mn": "санаагаа нээлттэй хэлэх, дуугарах"
+          },
+          {
+            "phrase": "follow through",
+            "meaning": "to continue an action until it is completed",
+            "mn": "эхэлснээ дуустал хийх"
+          },
+          {
+            "phrase": "slip",
+            "meaning": "to make a small mistake or go back to an old habit for a short time",
+            "mn": "түр хугацаанд алдаж, хуучин дадал руугаа буцах"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-trust-your-instincts",
+        "type": "discussion",
+        "prompt": "Discuss this question as if you were talking with a colleague: \"Should we trust our instincts when we make important decisions?\" Give your opinion, respond to the other side, and give at least one example. Use at least two words from this lesson.",
+        "promptMn": "\"Чухал шийдвэр гаргахдаа зөн совиндоо найдах ёстой юу?\" гэсэн асуултыг хамт олныхоо хүнтэй ярилцаж байгаа мэт хэлэлц. Байр сууриа илэрхийл, нөгөө талын санааг тусга, дор хаяж нэг жишээ хэл. Энэ хичээлийн дор хаяж хоёр үг хэрэглэ.",
+        "points": [
+          "Your opinion in one clear sentence",
+          "An example where instinct helped or failed",
+          "The other side of the argument (a bias or social pressure)",
+          "A condition: when instinct is reliable and when it is not",
+          "A practical suggestion for big decisions"
+        ],
+        "phrases": [
+          "It depends on…",
+          "I'd say that…, provided that…",
+          "On the other hand, …",
+          "If I had trusted my instincts, …",
+          "To be fair, …",
+          "The risk is that…"
+        ],
+        "targetWords": [
+          "instinct",
+          "subconscious",
+          "groupthink",
+          "bandwagon",
+          "ingrained",
+          "reinforce"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "I'd say it depends. In an area I know well, my first instinct is usually worth listening to, because it's built on years of experience that I'm not even aware of; much of that knowledge sits at a subconscious level. A good example is a friend who is a nurse. She can tell that a patient is getting worse before the numbers change. On the other hand, to be fair, instincts can be badly wrong when the situation is new. I once jumped on the bandwagon and bought shares in a company everyone was talking about, because it simply felt right. Had I looked at the figures, I wouldn't have lost so much money. The risk is that a decision which feels natural may just be a habit that has been reinforced over time. So my view is that we should trust our instincts, provided that we then test them: write down the reasons, ask someone who disagrees, and sleep on it before any big commitment."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A team that approves a flawed plan because nobody dares to disagree is suffering from…",
+          "options": [
+            "groupthink",
+            "instinct",
+            "incentive",
+            "anchoring"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Every time she was praised, the habit was ___, until it became part of her daily routine.",
+          "answers": [
+            "reinforced"
+          ],
+          "options": [
+            "enforced",
+            "rationalised",
+            "reinforced",
+            "nudged"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "ingrained",
+              "fixed so firmly that it is hard to change"
+            ],
+            [
+              "subconscious",
+              "happening in the mind without awareness"
+            ],
+            [
+              "habitual",
+              "done regularly, often without thinking"
+            ],
+            [
+              "instinct",
+              "a natural way of reacting that you do not have to learn"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "When the sale went viral, every shop jumped on the ___ and started offering the same discount. (starts with b)",
+          "answers": [
+            "bandwagon"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses \"subconscious\" correctly?",
+          "options": [
+            "After the accident he was subconscious for two hours.",
+            "She made a subconscious cup of tea for everyone.",
+            "Many of our preferences are formed at a subconscious level.",
+            "The test was subconscious difficult."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "How is \"would have\" usually pronounced in fast speech?",
+          "options": [
+            "/ˈwʊdəv/, like 'would've'",
+            "/ˈwʊd ɒv/, with a strong 'of'",
+            "/ˈwʊdnt/, like 'wouldn't'",
+            "/ˈwʊd hæv/, with a strong 'have'"
+          ],
+          "answer": 0,
+          "explanation": "Have is weak /əv/. We never write 'would of'."
+        }
+      ]
+    },
+    {
+      "id": "b2p-05-l4",
+      "title": "Analysing a decision: writing a report",
+      "focus": "writing",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 9 precise words to analyse thinking and judgement (counterintuitive, skew, prone, attribute, blind spot, objectivity)",
+        "Use conditionals without if (Had the board…, Were it not for…, Should you wish…, provided that, but for, otherwise) in formal writing",
+        "Write an analytical report on a flawed decision, with a recommendation"
+      ],
+      "warmup": {
+        "intro": "When a project fails, people often look for someone to blame. A better question is: what exactly went wrong in the way the decision was made? Try the questions below before the lesson.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence means the same as \"If I had known, I would have acted differently\"?",
+            "options": [
+              "Had I would know, I would have acted differently.",
+              "If had I known, I would have acted differently.",
+              "Have I known, I would have acted differently.",
+              "Had I known, I would have acted differently."
+            ],
+            "answer": 3,
+            "explanation": "Inversion: Had + subject + past participle, without if and without would."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a result is \"counterintuitive\", it is…",
+            "options": [
+              "impossible to measure",
+              "the opposite of what you would expect",
+              "exactly what everyone predicted",
+              "based on very old data"
+            ],
+            "answer": 1,
+            "explanation": "Counter- means against; intuition is what feels natural."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "counterintuitive",
+          "pos": "adjective",
+          "ipa": "/ˌkaʊntəɪnˈtjuːɪtɪv/",
+          "definition": "the opposite of what you would expect or what seems natural",
+          "mn": "зөн совингийн эсрэг, хүлээлтээс өөр, санамсарт нийцэхгүй",
+          "examples": [
+            "It sounds counterintuitive, but people who set fewer goals sometimes achieve more.",
+            "One counterintuitive result of the trial was that customers were happier when they were offered fewer choices."
+          ],
+          "collocations": [
+            "seem counterintuitive",
+            "a counterintuitive result",
+            "counterintuitive but true",
+            "rather counterintuitive"
+          ],
+          "synonyms": [
+            "surprising",
+            "unexpected"
+          ],
+          "antonyms": [
+            "obvious",
+            "predictable"
+          ],
+          "mistake": "Counterintuitive does not mean 'illogical'. The result may be perfectly logical once it is explained; it just surprises our first impression. Write it as one word (counter-intuitive is also seen).",
+          "note": "Common in articles about science, economics and psychology.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "skew",
+          "pos": "verb",
+          "ipa": "/skjuː/",
+          "definition": "to change or influence something so that it gives a wrong or unfair picture",
+          "mn": "гуйвуулах, гажуулах (үр дүн, дүгнэлтийг)",
+          "examples": [
+            "A few extreme scores can skew the average.",
+            "The way a question is phrased can skew the answers people give."
+          ],
+          "collocations": [
+            "skew the results",
+            "skew the data",
+            "skewed towards",
+            "a skewed view"
+          ],
+          "synonyms": [
+            "distort",
+            "bias"
+          ],
+          "antonyms": [],
+          "mistake": "It is usually followed by results, data, figures or opinion: skew the results. Use the adjective skewed (a skewed sample), and 'towards' for the direction.",
+          "note": "Neutral to formal; very common in statistics and journalism.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "prone",
+          "pos": "adjective",
+          "ipa": "/prəʊn/",
+          "definition": "likely to do something bad or to suffer from something",
+          "mn": "муу зүйлд өртөмтгий, … хандлагатай",
+          "examples": [
+            "Tired people are prone to making careless mistakes.",
+            "This coastal region is prone to flooding."
+          ],
+          "collocations": [
+            "prone to error",
+            "accident-prone",
+            "prone to anxiety",
+            "prone to making mistakes"
+          ],
+          "synonyms": [
+            "liable",
+            "inclined"
+          ],
+          "antonyms": [
+            "immune"
+          ],
+          "mistake": "After prone to we use a noun or an -ing form: prone to errors, prone to making errors, not 'prone to make'.",
+          "note": "Almost always about negative things. For positive tendencies, use likely to or inclined to.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "attribute",
+          "pos": "verb",
+          "ipa": "/əˈtrɪbjuːt/",
+          "definition": "to say that something is caused by something or someone, or that someone made it",
+          "mn": "…-д хамааруулах, шалтгааныг нь … гэж үзэх",
+          "examples": [
+            "People often attribute their successes to skill and their failures to bad luck.",
+            "The collapse of the project was attributed to a lack of oversight."
+          ],
+          "collocations": [
+            "attribute X to Y",
+            "be attributed to",
+            "attribute success to",
+            "wrongly attributed"
+          ],
+          "synonyms": [
+            "put down to",
+            "credit"
+          ],
+          "antonyms": [],
+          "mistake": "Use attribute something TO something, not 'for' or 'with'. The verb is stressed on the second syllable (atTRIBute); the noun is ATtribute /ˈætrɪbjuːt/ (a quality).",
+          "note": "Also used for authorship: a quotation attributed to a famous writer means people say that he or she said it.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "blind spot",
+          "pos": "noun",
+          "ipa": "/ˈblaɪnd spɒt/",
+          "definition": "a subject or area that you do not see or understand clearly, often because of your own assumptions",
+          "mn": "өөрийн анзаардаггүй сул тал, сохор цэг",
+          "examples": [
+            "Everyone has a blind spot when it comes to their own mistakes.",
+            "Her blind spot as a manager was that she never noticed who was left out of the discussion."
+          ],
+          "collocations": [
+            "have a blind spot",
+            "a blind spot about",
+            "a major blind spot",
+            "a blind spot for"
+          ],
+          "synonyms": [
+            "weakness"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'a blind spot about / for something', not 'a blind point'. In driving it means the area that the mirrors do not show.",
+          "note": "Neutral; often used in management and psychology.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "objectivity",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌɒbdʒekˈtɪvəti/",
+          "definition": "the ability to consider the facts without being influenced by personal feelings or opinions",
+          "mn": "бодитой, нэг талыг барьдаггүй байдал, объектив байдал",
+          "examples": [
+            "A judge must keep her objectivity even in a very emotional case.",
+            "It is hard to keep your objectivity when your own money is at stake."
+          ],
+          "collocations": [
+            "maintain objectivity",
+            "lose objectivity",
+            "journalistic objectivity",
+            "a lack of objectivity"
+          ],
+          "synonyms": [
+            "impartiality",
+            "neutrality"
+          ],
+          "antonyms": [
+            "bias",
+            "subjectivity"
+          ],
+          "mistake": "The adjective is objective. The stress is on the third syllable: objecTIVity. Do not confuse objective (neutral) with an objective (a goal).",
+          "note": "Formal to neutral. Common in journalism, law and science.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "oversimplify",
+          "pos": "verb",
+          "ipa": "/ˌəʊvəˈsɪmplɪfaɪ/",
+          "definition": "to explain something in such a simple way that it becomes misleading or wrong",
+          "mn": "хэт хялбарчилж гуйвуулах",
+          "examples": [
+            "It oversimplifies the problem to say that people are either rational or emotional.",
+            "Headlines tend to oversimplify complex research findings."
+          ],
+          "collocations": [
+            "oversimplify the issue",
+            "grossly oversimplify",
+            "risk oversimplifying",
+            "an oversimplified view"
+          ],
+          "synonyms": [
+            "generalise"
+          ],
+          "antonyms": [],
+          "mistake": "Simplify is neutral or positive (simplify the form), while oversimplify is a criticism. The noun is oversimplification.",
+          "note": "A common word in critical or academic writing: \"This is an oversimplification.\"",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "predisposed",
+          "pos": "adjective",
+          "ipa": "/ˌpriːdɪˈspəʊzd/",
+          "definition": "more likely to behave in a certain way or to have a certain condition because of your background, character or genes",
+          "mn": "…-д урьдаас хандлагатай, угаасаа өртөмтгий",
+          "examples": [
+            "Some people may be genetically predisposed to anxiety, although life events matter too.",
+            "Readers who are predisposed to distrust the media will find reasons to dismiss the article."
+          ],
+          "collocations": [
+            "be predisposed to",
+            "genetically predisposed",
+            "predisposed towards",
+            "a predisposition to"
+          ],
+          "synonyms": [
+            "inclined",
+            "prone"
+          ],
+          "antonyms": [],
+          "mistake": "The preposition is to or towards, not 'for'. The stress is on the third syllable: predisPOSED. It talks about likelihood, not certainty.",
+          "note": "Formal. The noun is predisposition.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "self-serving",
+          "pos": "adjective",
+          "ipa": "/ˌself ˈsɜːvɪŋ/",
+          "definition": "caring only about your own advantage, or arranged so that it benefits you",
+          "mn": "өөрийн ашиг сонирхолд үйлчилсэн, хувийн ашиг хонжоо хөөсөн",
+          "examples": [
+            "The report is self-serving: it was written by the company whose product it praises.",
+            "A self-serving bias leads us to take credit for our successes and to blame others for our failures."
+          ],
+          "collocations": [
+            "a self-serving explanation",
+            "self-serving bias",
+            "self-serving motives",
+            "sound self-serving"
+          ],
+          "synonyms": [
+            "selfish",
+            "opportunistic"
+          ],
+          "antonyms": [
+            "selfless",
+            "impartial"
+          ],
+          "mistake": "Do not confuse it with 'self-service' (a shop where customers serve themselves). Keep the hyphen.",
+          "note": "'Self-serving bias' is a psychological term for our habit of explaining events in a way that protects our self-image.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "I'm torn between… and…",
+          "meaning": "I cannot decide because both options seem equally good, or equally bad",
+          "mn": "Би … ба …-ын хооронд сонголтоо хийж чадахгүй байна",
+          "register": "spoken",
+          "whenToUse": "In conversation, when you honestly cannot decide. Not used in a formal report, where you would write 'The options are finely balanced'.",
+          "example": "I'm torn between taking the job in Leeds and staying near my family."
+        },
+        {
+          "phrase": "sleep on it",
+          "meaning": "to wait until the next day before you make a decision",
+          "mn": "шийдвэрээ маргааш болтол хойшлуулж бодох",
+          "register": "informal",
+          "whenToUse": "When someone asks you to decide now but you want more time. Friendly and relaxed; it can also be a polite way to avoid saying yes straight away.",
+          "example": "Can I sleep on it and give you an answer tomorrow?"
+        },
+        {
+          "phrase": "play devil's advocate",
+          "meaning": "to argue against an idea, not because you disagree, but to test it",
+          "mn": "санаагүй ч зориуд эсрэг тал нь болж маргах, санааг шалгах",
+          "register": "spoken",
+          "whenToUse": "In meetings and discussions, to test a plan. Say it before you start arguing, so that nobody thinks you are attacking them. It is a useful way to avoid groupthink.",
+          "example": "Let me play devil's advocate for a minute: what if the customers simply don't want it?"
+        },
+        {
+          "phrase": "Go with your gut.",
+          "meaning": "follow your instinct rather than careful analysis",
+          "mn": "зөн совиндоо найд",
+          "register": "informal",
+          "whenToUse": "When giving friendly advice about a personal choice. Not suitable in a report; there you would write that a decision was \"based on intuition\".",
+          "example": "I had all the facts in front of me, but in the end I just went with my gut."
+        },
+        {
+          "phrase": "It stands to reason that…",
+          "meaning": "it is logical to conclude that…",
+          "mn": "…гэдэг нь логикоор тодорхой",
+          "register": "neutral",
+          "whenToUse": "When you introduce a conclusion that most people would accept as obvious. Do not use it for a surprising claim; it signals that the point is easy to see.",
+          "example": "It stands to reason that people who are tired will make more mistakes."
+        },
+        {
+          "phrase": "With the benefit of hindsight, …",
+          "meaning": "knowing now what we did not know at the time, …",
+          "mn": "Одоо мэдэж байгаагаараа харахад, …",
+          "register": "formal",
+          "whenToUse": "In reports and reviews, to say what should have been done differently, without blaming the people who decided at the time. In casual speech, say \"looking back\".",
+          "example": "With the benefit of hindsight, the board should have waited for six months of sales data."
+        }
+      ],
+      "grammar": "conditionals-without-if",
+      "writing": {
+        "id": "w-decision-report",
+        "type": "report",
+        "prompt": "You work for the retailer Hollis & Pryce, an invented furniture company. Last year the board opened three new stores. Northgate is profitable, but Riverside has lost £210,000 and Eastfield £180,000.\n\nThe board approved all three after a pilot store attracted 4,000 visitors in its opening week, which was a public holiday with a large discount. Sales growth was forecast at 40 per cent; the actual figure is 6 per cent. In the meeting minutes, nobody questioned the forecast, and the chief executive spoke first.\n\nWrite a report (250–300 words) for the board. Explain what went wrong, referring to two biases, and recommend changes. Use at least two conditionals without if (for example Had the board…, Were it not for…, Should the board wish…, provided that), one mixed conditional, and at least four words from this lesson.",
+        "promptMn": "Hollis & Pryce (зохиомол тавилгын компани) өнгөрсөн жил гурван шинэ дэлгүүр нээсэн: Northgate ашигтай, харин Riverside £210,000, Eastfield £180,000 алдагдалтай. Захирлуудын зөвлөлд зориулсан 250–300 үгтэй тайлан бич: юу буруу болсныг хоёр bias-тай холбон тайлбарла, өөрчлөлтийг санал болго. If-гүй нөхцөл өгүүлбэрээс (Had the board…, Were it not for…, Should the board wish…, provided that) дор хаяж хоёрыг, нэг mixed conditional болон энэ хичээлийн дор хаяж дөрвөн үгийг хэрэглэ.",
+        "register": "professional",
+        "minWords": 250,
+        "maxWords": 300,
+        "points": [
+          "Purpose of the report",
+          "Background with the key figures",
+          "Analysis: two biases (for example anchoring on the pilot week and groupthink in the meeting)",
+          "What would have been different (a conditional without if)",
+          "Three practical recommendations",
+          "A closing sentence with a mixed conditional"
+        ],
+        "phrases": [
+          "The aim of this report is to…",
+          "Two factors appear to have contributed to…",
+          "Had the board…, it would have…",
+          "Were it not for…",
+          "Should the board wish to…",
+          "I would therefore recommend that…",
+          "Provided that these steps are followed, …"
+        ],
+        "targetWords": [
+          "skew",
+          "blind spot",
+          "objectivity",
+          "oversimplify",
+          "attribute",
+          "prone",
+          "self-serving",
+          "predisposed"
+        ],
+        "sample": "Purpose\nThis report examines why two of the three stores opened last year have made losses, and recommends changes to the way the board takes expansion decisions.\n\nBackground\nThe board approved all three openings after a pilot store attracted 4,000 visitors in its first week. Sales growth was forecast at 40 per cent, but the actual figure is only 6 per cent. Riverside and Eastfield have lost £210,000 and £180,000 respectively; only Northgate is profitable.\n\nAnalysis\nTwo biases appear to have played a part. First, the forecast was anchored on the pilot store's opening week, which coincided with a public holiday and a large discount, so that figure was bound to skew the board's expectations. Second, the minutes suggest groupthink: nobody questioned the forecast, and the chief executive spoke first. It would be an oversimplification to attribute the losses to the economy alone. Had the board asked for figures from an ordinary week, it would have seen a much weaker picture. Were it not for Northgate's excellent location, the whole expansion would now be in loss.\n\nRecommendations\nI would therefore recommend three changes. First, forecasts should use at least six months of data. Second, a named member should argue against every major proposal. Third, the chief executive should speak last. Provided that these steps are followed, the risk of a similar error should fall considerably. Should the board wish to see the evidence, I can provide the full figures.\n\nIf the board had used such a process last year, the company would not be facing losses of nearly £400,000 today."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "___ the board asked for more data, it would have rejected the plan.",
+          "options": [
+            "Have",
+            "If had",
+            "Would",
+            "Had"
+          ],
+          "answer": 3,
+          "explanation": "Had + subject + past participle = if the board had asked."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Beginners are especially ___ to overconfidence after one or two early successes.",
+          "answers": [
+            "prone"
+          ],
+          "options": [
+            "immune",
+            "prone",
+            "reluctant",
+            "indifferent"
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "If it hadn't been for the warning, the team would have lost everything.",
+          "keyword": "But for",
+          "answers": [
+            "But for the warning, the team would have lost everything."
+          ],
+          "explanation": "But for + noun phrase."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "skew",
+              "to give a wrong or unfair picture of results"
+            ],
+            [
+              "objectivity",
+              "the ability to judge without personal feelings"
+            ],
+            [
+              "self-serving",
+              "arranged so that it benefits you"
+            ],
+            [
+              "oversimplify",
+              "to explain something so simply that it becomes misleading"
+            ]
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Should you will need more information, please contact the office.",
+          "answers": [
+            "Should you need more information, please contact the office."
+          ],
+          "explanation": "Should + subject + base verb."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses \"attribute\" correctly?",
+          "options": [
+            "Many people attribute their failures for bad luck.",
+            "Many people attribute bad luck to their failures with.",
+            "Many people attribute their failures to bad luck.",
+            "Many people attribute with their failures to bad luck."
+          ],
+          "answer": 2,
+          "explanation": "attribute X to Y."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "r-sunk-cost-trap",
+      "title": "The sunk-cost trap",
+      "genre": "article",
+      "text": [
+        "Imagine that you have paid £60 for a theatre ticket. On the evening of the performance you have a streaming cold, it is raining, and a friend who saw the play says that it is rather dull. Do you go? Many people do, because they have already paid. Yet the money has gone either way. Economists call it a sunk cost: money, time or effort that has already been spent and cannot be recovered. The only sensible question is what the best use of this evening would be, and the price of the ticket does not help to answer it.",
+        "The same pattern appears on a much larger scale. Consider the Aldermere Tram, an invented project that is nevertheless typical of many real ones. It was approved with a budget of £80 million. By its sixth year the cost had doubled, and an independent report warned that the line would never attract more than a fifth of the passengers that had been predicted. Yet the council voted to continue, and one councillor summed up the mood: 'We cannot abandon it after spending so much.' The tram finally opened at a cost of £230 million. Had the council treated the first £160 million as gone, it might have spent the remainder on buses that people actually wanted to use.",
+        "Why do intelligent people behave like this? Researchers suggest several reasons, which probably work together. One is loss aversion: stopping a project turns a vague hope into a certain loss, and that feels worse than carrying on. Another is the wish to avoid admitting a mistake. A decision-maker who cancels a failing project may be blamed for the failure, while one who keeps it alive can always say that success is just around the corner. A third is a feeling of waste: stopping seems to make all the previous effort pointless. Psychologists describe the result as an escalation of commitment, in which the more we have invested, the harder it becomes to stop.",
+        "Not every case of persistence is a mistake. Some projects do look hopeless in the middle and succeed in the end, and giving up too early has its own cost. The useful test is not whether you have spent a great deal, but whether you would choose the project if you were starting today with no history. If the honest answer is no, then the past spending is a reason to feel disappointed, not a reason to continue.",
+        "Fortunately there are practical defences. Organisations can set stop rules at the beginning: if costs exceed the budget by twenty per cent, work pauses for an outside review. They can separate the people who launch a project from those who decide whether it should continue, so that nobody has to defend a personal investment. Above all, they can reward people who end failing projects early, instead of treating cancellation as a confession. Individuals can do something similar by asking a friend the simplest question of all: 'If this were new, would you start it?'"
+      ],
+      "source": "Adapted from a magazine feature. The Aldermere Tram and the council are invented.",
+      "glossary": [
+        {
+          "term": "sunk cost",
+          "meaning": "money or effort that has already been spent and cannot be recovered",
+          "mn": "буцааж авч болохгүй, аль хэдийн зарцуулсан зардал"
+        },
+        {
+          "term": "escalation of commitment",
+          "meaning": "the tendency to invest more in a failing plan because of what has already been invested",
+          "mn": "өмнөх хөрөнгө оруулалтаас болж улам их хөрөнгө оруулах хандлага"
+        },
+        {
+          "term": "stop rule",
+          "meaning": "a rule, made in advance, saying when a project must be paused or ended",
+          "mn": "төслийг зогсоох нөхцөлийг урьдчилан тогтоосон дүрэм"
+        },
+        {
+          "term": "confession",
+          "meaning": "a statement admitting that you have done something wrong",
+          "mn": "буруугаа хүлээсэн мэдэгдэл"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "People often continue with failing plans because of what they have already spent, and there are ways to avoid this",
+            "Public transport projects should never be started",
+            "Theatre tickets are poor value for money",
+            "Councils always make better decisions than companies"
+          ],
+          "answer": 0,
+          "explanation": "The article explains the sunk-cost trap, its causes and some defences."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer says that the price of the theatre ticket is a good reason to go to the play.",
+          "answer": "false",
+          "explanation": "Paragraph 1: 'the price of the ticket does not help to answer it'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The Aldermere Tram finally cost less than three times its original budget.",
+          "answer": "true",
+          "explanation": "Original budget £80 million; final cost £230 million, which is less than £240 million (three times)."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "An independent report supported the council's decision to continue with the tram.",
+          "answer": "false",
+          "explanation": "Paragraph 2: the report warned that the line would not attract enough passengers; the council continued anyway."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The article says that most councillors voted against stopping the project.",
+          "answer": "not_given",
+          "explanation": "The article says only that the council voted to continue; it gives no numbers."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "According to paragraph 5, what should organisations set at the beginning of a project to decide when it must pause?",
+          "answers": [
+            "stop rules",
+            "stop rule",
+            "a stop rule",
+            "rules to stop"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 5: 'Organisations can set stop rules at the beginning'."
+        },
+        {
+          "type": "match",
+          "tag": "detail",
+          "prompt": "Match each reason for the sunk-cost trap with its description.",
+          "pairs": [
+            [
+              "loss aversion",
+              "stopping makes a loss certain, and that feels worse"
+            ],
+            [
+              "fear of blame",
+              "cancelling a failing project may be seen as a personal failure"
+            ],
+            [
+              "feeling of waste",
+              "stopping seems to make all the past effort pointless"
+            ],
+            [
+              "escalation of commitment",
+              "the more we have invested, the harder it is to stop"
+            ]
+          ]
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "A {1} cost is money that has already been spent and cannot be recovered, so it should not affect future decisions. A useful test is to ask whether you would {2} the project if you were starting {3}.",
+          "bank": [
+            "sunk",
+            "choose",
+            "today",
+            "hidden",
+            "cancel",
+            "yesterday"
+          ],
+          "answers": [
+            "sunk",
+            "choose",
+            "today"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer say that 'not every case of persistence is a mistake'?",
+          "options": [
+            "Because some projects look hopeless in the middle and still succeed",
+            "Because councils never stop projects",
+            "Because all projects should be cancelled early",
+            "Because persistence is a sign of intelligence"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 4: some projects succeed in the end, and giving up too early has its own cost."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to cancelling failing projects?",
+          "options": [
+            "It is always a mistake",
+            "It is only acceptable for small projects",
+            "It should be seen as a sensible decision, not as a confession of failure",
+            "It should be left to politicians"
+          ],
+          "answer": 2,
+          "explanation": "'reward people who end failing projects early, instead of treating cancellation as a confession'."
+        }
+      ]
+    },
+    "listening": {
+      "id": "l-app-launch-review",
+      "title": "Reviewing a failed app launch",
+      "kind": "meeting",
+      "context": "Three colleagues at a small software company meet to review why the launch of their new app, Pathway, went badly, and to decide what to do next.",
+      "speakers": [
+        {
+          "name": "Priya",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Marcus",
+          "voice": "male",
+          "accent": "en-US"
+        },
+        {
+          "name": "Jo",
+          "voice": "female",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Priya",
+          "text": "Right, thanks, everyone, for making time. As you know, this is the review of the Pathway launch. Nobody's here to point fingers. I just want to understand what happened so that we don't repeat it."
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Fair enough. I'll start, because a lot of it was my call. We set the launch date back in January, before we'd even finished the design, and after that every discussion was anchored on that date."
+        },
+        {
+          "speaker": "Jo",
+          "text": "I'd add that we were all far too optimistic. Had anybody asked how long testing would really take, I think we'd have admitted that we needed six weeks, not two."
+        },
+        {
+          "speaker": "Priya",
+          "text": "And what did we actually do in those two weeks?"
+        },
+        {
+          "speaker": "Marcus",
+          "text": "We tested it on ourselves, basically. Everybody on the team found it easy to use, which seems obvious now, because we built it. If we'd asked a few outsiders, we'd have found the sign-up problem straight away."
+        },
+        {
+          "speaker": "Jo",
+          "text": "Right. Forty per cent of new users gave up on the registration page. That's the number that hurts, because we're paying for every single download."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Was anyone worried at the time? I don't remember a single objection in the meeting."
+        },
+        {
+          "speaker": "Jo",
+          "text": "Honestly, I was worried, but everyone sounded so confident that I kept quiet. Looking back, I should have spoken up. Were it not for that silence, we might have delayed."
+        },
+        {
+          "speaker": "Marcus",
+          "text": "I think that's how groupthink works, isn't it? Nobody wants to be the one who slows everything down."
+        },
+        {
+          "speaker": "Priya",
+          "text": "OK. So what do we do now? Marcus, you've got a proposal."
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Yes. We rebuild the sign-up page with five real users watching, and we only relaunch when at least eight out of ten can register without any help. Provided that the tests go well, we could be back in the app stores by early March."
+        },
+        {
+          "speaker": "Jo",
+          "text": "And should the tests show more problems, we simply move the date again. No more fixed deadlines before the research is done."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I like that. I'll also ask someone from outside the team to review the results, to keep some objectivity. Otherwise we'll just tell ourselves that everything's fine."
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Agreed. And if we hadn't sent that early email to investors with a date in it, we wouldn't be under so much pressure now."
+        },
+        {
+          "speaker": "Priya",
+          "text": "That's a fair point, and I'll speak to them this week."
+        },
+        {
+          "speaker": "Jo",
+          "text": "One last thing. We should remember what worked. The design was good, and the support team dealt with the complaints brilliantly."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Absolutely. Thanks, both. Let's meet again on Monday with the test plan."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the meeting mainly about?",
+          "options": [
+            "How to hire new staff",
+            "Why the launch went badly and what to do next",
+            "Which new features to build",
+            "How to advertise the app to investors"
+          ],
+          "answer": 1,
+          "explanation": "Priya opens the meeting as a review of the launch; the rest explains causes and plans."
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "How would you describe the tone of the meeting?",
+          "options": [
+            "Angry and full of blame",
+            "Bored and uninterested",
+            "Humorous and relaxed about the problem",
+            "Honest and constructive"
+          ],
+          "answer": 3,
+          "explanation": "Priya says 'Nobody's here to point fingers', and the speakers admit their own mistakes."
+        }
+      ],
+      "detail": [
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The launch date was fixed before the design was finished.",
+          "answer": "true",
+          "explanation": "Marcus: 'before we'd even finished the design'."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "How many weeks does Jo think testing would really have needed?",
+          "answers": [
+            "six",
+            "6"
+          ],
+          "explanation": "'we needed six weeks, not two'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Before the launch, the app was tested mainly by real customers.",
+          "answer": "false",
+          "explanation": "Marcus: 'We tested it on ourselves, basically.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What happened to forty per cent of new users?",
+          "options": [
+            "They asked for a refund",
+            "They gave up on the registration page",
+            "They wrote a complaint to the support team",
+            "They deleted the app after a week"
+          ],
+          "answer": 1,
+          "explanation": "Jo: 'Forty per cent of new users gave up on the registration page.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why did Jo say nothing at the original meeting?",
+          "options": [
+            "She was not worried at all",
+            "She had not been invited",
+            "She did not understand the plan",
+            "Everyone else sounded so confident"
+          ],
+          "answer": 3,
+          "explanation": "'everyone sounded so confident that I kept quiet'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "They will relaunch only when at least ___ out of ten test users can register without help.",
+          "answers": [
+            "eight",
+            "8"
+          ],
+          "explanation": "'at least eight out of ten can register without any help'."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What does Priya plan to do to keep some objectivity?",
+          "options": [
+            "Ask someone from outside the team to review the results",
+            "Cancel the project completely",
+            "Repeat the test with the same five users",
+            "Speak to the investors first"
+          ],
+          "answer": 0,
+          "explanation": "'I'll also ask someone from outside the team to review the results'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The support team will be given a bonus for handling the complaints.",
+          "answer": "not_given",
+          "explanation": "Jo praises the support team, but no bonus is mentioned."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "point fingers",
+          "meaning": "to blame someone",
+          "mn": "буруутгах, хуруугаа чиглүүлэх"
+        },
+        {
+          "phrase": "it was my call",
+          "meaning": "I made the decision",
+          "mn": "шийдвэр миний гаргасан байсан"
+        },
+        {
+          "phrase": "speak up",
+          "meaning": "to say what you think, especially when it is difficult",
+          "mn": "санаагаа нээлттэй хэлэх"
+        },
+        {
+          "phrase": "slow everything down",
+          "meaning": "to make a process take longer",
+          "mn": "бүх зүйлийг удаашруулах"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-nudging",
+      "type": "essay_argument",
+      "prompt": "Governments and companies increasingly try to 'nudge' people towards better choices. For example, employees may be enrolled in a pension scheme automatically unless they choose to leave it. Some people think that this is a helpful way to improve decisions; others think it is a form of manipulation.\n\nWrite an essay of 250–300 words. Discuss both views and give your own opinion. Use at least two conditionals without if (for example Were employees to…, Had governments…, provided that, otherwise), one mixed conditional, and at least four words from this module.",
+      "promptMn": "Засгийн газар, компаниуд хүмүүсийг илүү сайн сонголт руу «nudge» хийх (зөөлнөөр чиглүүлэх) оролдлого улам түгээмэл болж байна. Жишээ нь ажилтнуудыг тэтгэврийн схемд автоматаар бүртгэж, хүсвэл гарахыг зөвшөөрдөг. Зарим нь үүнийг шийдвэрийг сайжруулах тустай арга гэж үздэг, зарим нь заль мэх гэж үздэг. Хоёр байр суурийг хэлэлцэж, өөрийн санал бодлыг өгсөн 250–300 үгтэй эсээ бич. If-гүй нөхцөл өгүүлбэрээс дор хаяж хоёр, нэг mixed conditional болон энэ модулийн дор хаяж дөрвөн үг хэрэглэ.",
+      "register": "academic",
+      "minWords": 250,
+      "maxWords": 300,
+      "points": [
+        "Introduction with a clear position",
+        "Arguments in favour of nudging (for example it improves outcomes without taking away choice)",
+        "Arguments against (for example it can be manipulative and it assumes that officials know best)",
+        "A condition under which nudging is acceptable",
+        "Conclusion"
+      ],
+      "phrases": [
+        "It is often argued that…",
+        "Were employees to…, …",
+        "Provided that…, …",
+        "Had governments…, …",
+        "Otherwise, …",
+        "On balance, I believe that…"
+      ],
+      "targetWords": [
+        "nudge",
+        "incentive",
+        "bias",
+        "self-serving",
+        "objectivity",
+        "susceptible",
+        "habitual",
+        "ingrained"
+      ],
+      "sample": "It is often argued that governments should nudge citizens towards better choices. While I accept that nudging can be misused, I believe that, on balance, it is a useful tool, provided that it is transparent.\n\nSupporters have a strong case. Most of us are prone to inertia, and we rarely change a default option. Studies suggest that when employees are enrolled in a pension scheme automatically, far more of them end up saving for retirement than when they must sign up themselves. Nobody is forced: anyone can leave the scheme. Were employees to receive only a leaflet and a deadline, many would simply never get round to it.\n\nCritics, however, raise a fair objection. A nudge works partly on our subconscious habits, so we may be susceptible to it without knowing. Officials are also not free from bias, and a nudge can be self-serving if the organisation that designs it benefits from the result. Had the public been told how a default was chosen, trust might be higher today.\n\nThe key, therefore, is openness. A good rule of thumb is to ask whether the designer would be comfortable explaining the nudge in public. A nudge should be explained, easy to refuse, and tested for its effects; otherwise, it becomes a quiet form of manipulation. If governments had been honest about this from the beginning, many of today's doubts would not exist.\n\nIn conclusion, nudging is neither a miracle nor a conspiracy. It is a way of shaping choices that is acceptable when it respects freedom and honesty, and unacceptable when it hides its purpose."
+    },
+    "speaking": {
+      "id": "ts-advising-a-friend",
+      "type": "roleplay",
+      "prompt": "Roleplay: your friend Sam has been offered two jobs: a well-paid but stressful job at a bank, and a lower-paid job at a charity that he finds more meaningful. He is torn between them and asks for your advice. Speak for 90 seconds as the adviser. Give advice, play devil's advocate once, and use at least two conditionals (one mixed or without if).",
+      "promptMn": "Дүрд тоглох: Найз Sam хоёр ажлын санал авсан: цалин сайтай ч стресстэй банкны ажил, цалин багатай ч илүү утга учиртай буяны байгууллагын ажил. Тэр хоёрын хооронд сонголтоо хийж чадахгүй байгаа бөгөөд чамаас зөвлөгөө авч байна. Зөвлөгч болж 90 секунд ярь: зөвлөгөө өг, нэг удаа devil's advocate болж зөрж ярь, дор хаяж хоёр conditional (нэг нь mixed эсвэл if-гүй) хэрэглэ.",
+      "points": [
+        "Show that you understand his difficult choice",
+        "Ask about what he would give up with each job (money, stress, meaning)",
+        "Play devil's advocate once",
+        "Give your advice with a condition (provided that…)",
+        "Suggest a way to decide (for example sleep on it, talk to people who work there)"
+      ],
+      "phrases": [
+        "I can see why you're torn.",
+        "Let me play devil's advocate for a moment.",
+        "If I were you, I would…",
+        "Were I in your position, …",
+        "Provided that…, …",
+        "Why not sleep on it?"
+      ],
+      "targetWords": [
+        "agonise over",
+        "opportunity cost",
+        "weigh up",
+        "in retrospect",
+        "incentive",
+        "second-guess"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "I can see why you're torn, Sam. I know you've been agonising over it. The opportunity cost is clear on both sides: with the bank you give up meaning, and with the charity you give up money. Let me play devil's advocate for a moment. Is it really only about meaning? If you took the charity job, you might feel proud, but would you still feel that way if you struggled to pay your rent? On the other hand, if you hadn't hated your last job so much, you wouldn't be thinking about this so seriously now, so I think stress matters a lot to you. If I were you, I would weigh up what you can really afford, and I would talk to someone who already works at each place. Provided that you can live comfortably on the charity salary, I'd go for it. Should you decide to try the bank, put a time limit on it, say two years. And please don't second-guess yourself afterwards. Why not sleep on it and tell me tomorrow?"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "If she ___ so impulsive, she wouldn't have spent the whole bonus in a single day.",
+        "options": [
+          "hadn't been",
+          "isn't",
+          "weren't",
+          "wouldn't be"
+        ],
+        "answer": 2,
+        "explanation": "Permanent present quality (were), past result (would not have spent)."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "___ the evidence been clearer, the jury would have reached a verdict sooner.",
+        "answers": [
+          "Had"
+        ],
+        "options": [
+          "Have",
+          "Would",
+          "Had",
+          "If"
+        ],
+        "explanation": "Had + subject + past participle = if the evidence had been clearer."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "If he hadn't been so overconfident, he wouldn't lose his savings last year.",
+        "answers": [
+          "If he hadn't been so overconfident, he wouldn't have lost his savings last year."
+        ],
+        "explanation": "The result happened in the past: would not have + past participle."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence beginning with the words given.",
+        "sentence": "If it hadn't been for the volunteers, the festival would never have happened.",
+        "keyword": "Had",
+        "answers": [
+          "Had it not been for the volunteers, the festival would never have happened."
+        ],
+        "explanation": "Had it not been for + noun."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence beginning with the word given.",
+        "sentence": "If you should need a receipt, please ask at the desk.",
+        "keyword": "Should",
+        "answers": [
+          "Should you need a receipt, please ask at the desk."
+        ],
+        "explanation": "Should + subject + base verb."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains the mistake.",
+        "segments": [
+          "If I had accepted",
+          "the offer in Dubai,",
+          "I would have lived",
+          "there now."
+        ],
+        "wrongIndex": 2,
+        "correction": "I would be living there now",
+        "explanation": "The result is about now, so we need would + base verb: I would be living there now."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The manager rejected the idea at once, without looking at any data. This is an example of a…",
+        "options": [
+          "snap judgement",
+          "rule of thumb",
+          "opportunity cost",
+          "nudge"
+        ],
+        "answer": 0,
+        "explanation": "A snap judgement is a quick opinion formed without careful thought."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The survey was ___ because most of the people who replied were already customers.",
+        "answers": [
+          "skewed"
+        ],
+        "options": [
+          "rationalised",
+          "reinforced",
+          "attributed",
+          "skewed"
+        ],
+        "explanation": "A skewed sample gives a distorted picture."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "You may park here, provided that you will leave before eight.",
+          "You may park here, provided that you leave before eight.",
+          "You may park here, unless you don't leave before eight.",
+          "You may park here, provided you to leave before eight."
+        ],
+        "answer": 1,
+        "explanation": "Provided that + present simple for the future."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in the correct order.",
+        "answer": "Were it not for her advice, I would still be unemployed.",
+        "alternatives": [
+          "I would still be unemployed were it not for her advice."
+        ],
+        "distractors": [
+          "was",
+          "had"
+        ],
+        "explanation": "Were it not for + noun, then the main clause."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "We must not ___ the problem: there are several causes, not just one. (starts with o)",
+        "answers": [
+          "oversimplify"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "A man who knows that exercise is healthy but never exercises may feel…",
+        "options": [
+          "loss aversion",
+          "groupthink",
+          "a bandwagon effect",
+          "cognitive dissonance"
+        ],
+        "answer": 3,
+        "explanation": "Cognitive dissonance is the discomfort of acting against your own beliefs."
+      }
+    ]
+  }
+}

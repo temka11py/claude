@@ -1,0 +1,3537 @@
+{
+  "id": "b2p-03",
+  "level": "B2+",
+  "order": 3,
+  "title": "Innovation & Future Technology",
+  "topic": "Innovation",
+  "description": "Discuss innovation and future scenarios: explain how new ideas become real products, talk about what people expected the future to look like, and make careful predictions. Use future-in-the-past structures (was going to, was about to, would, was to, was due to) and ways of saying that something is close (be about to, be on the verge of, be set to, be poised to) in speech and in analytical writing.",
+  "descriptionMn": "Инноваци ба ирээдүйн хувилбаруудын тухай ярих: шинэ санаа хэрхэн бодит бүтээгдэхүүн болдгийг тайлбарлах, ирээдүй ямар байна гэж хүмүүс хүлээж байсныг ярих, болгоомжтой таамаг дэвшүүлэх. Ирээдүй-өнгөрсөн цагийн бүтэц (was going to, was about to, would, was to, was due to) болон ойрхон болох зүйлийг илэрхийлэх хэллэгийг (be about to, be on the verge of, be set to, be poised to) ярианд болон шинжилгээний бичигт хэрэглэх.",
+  "objectives": [
+    {
+      "text": "Explain how ideas become products, using precise vocabulary (incremental, viable, hurdle, nurture, stifle, paradigm shift)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Talk about plans, expectations and events that were still in the future at a past moment (was going to, was about to, would, was to, was due to)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Say that something is very close or very likely, in speech and in formal writing (be about to, be on the verge of, be set to, be poised to, be projected to)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Discuss future technology and its risks with B2+ vocabulary (displace, upskill, envisage, plausible, dystopian, oversight, unforeseen)",
+      "skills": [
+        "vocabulary",
+        "listening"
+      ]
+    },
+    {
+      "text": "Follow a podcast discussion about artificial intelligence and work, and stress words correctly in technology word families (innovate, innovation, innovative)",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Deliver a story and a short debate speech about technology, and write an argumentative essay about how far technology should be trusted",
+      "skills": [
+        "speaking",
+        "writing"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Future in the past: was / were going to, was / were about to, would, was / were to, was / were due to, was to have + past participle, would have + past participle",
+      "Being close to the future and formal predictions: be about to, be on the verge / brink of, be set to, be poised to, be bound to, be projected / forecast / predicted to, future perfect"
+    ],
+    "vocabulary": [
+      "innovation and progress (incremental, groundbreaking, trailblazer, viable, hurdle, ingenuity, nurture, stifle, complacent, paradigm shift)",
+      "future technology (wearable, implant, biometric, drone, quantum, state-of-the-art, harness, interface, proprietary)",
+      "predicting and debating the future (displace, upskill, anticipate, foresee, envisage, plausible, speculate, dystopian, oversight)",
+      "risk, adoption and change (adoption, early adopter, sceptic, dilemma, frontier, unforeseen, outpace, spin-off, backfire)"
+    ],
+    "reading": "A long analytical article about why innovation is usually slow and incremental, and what helps or blocks it",
+    "listening": "A podcast discussion with a technology researcher about artificial intelligence, jobs and the future",
+    "speaking": "A story about a plan that did not go as expected, and a short debate speech on whether technology should be slowed down for safety",
+    "writing": "An argumentative essay on whether societies should adopt new technologies quickly or cautiously",
+    "pronunciation": "Word stress in technology word families, and spoken forms such as was gonna and supposed to"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "future-in-the-past",
+      "title": "Future in the past: was going to, was about to, would, was to, was due to",
+      "level": "B2+",
+      "summary": "We use future-in-the-past structures when we look back at a moment in the past and talk about something that was still in the future at that moment: plans, expectations, predictions and events that were about to happen. The main forms are was / were going to, was / were about to, would, was / were to and was / were due to. Some of them show that the plan did not happen.",
+      "summaryMn": "Өнгөрсөн нэг агшинд эргэж харж, тэр үед хараахан ирээдүйд байсан зүйлийн тухай (төлөвлөгөө, хүлээлт, таамаг, болохын даваан дээр байсан үйл явдал) ярихдаа ирээдүй-өнгөрсөн цагийн бүтэц хэрэглэнэ. Гол хэлбэрүүд: was / were going to, was / were about to, would, was / were to, was / were due to. Зарим нь төлөвлөгөө биелээгүйг харуулдаг.",
+      "structure": [
+        "was / were going to + base verb: a plan or intention in the past, or a prediction made from evidence at that time. Very often followed by but when the plan did not happen: We were going to launch in May, but a supplier let us down. · It was going to be a long night.",
+        "was / were about to + base verb: something was on the point of happening, a few seconds or minutes away. Often followed by when: I was about to press send when the screen froze. It does not take a later time expression (not: about to leave next week).",
+        "would + base verb: the future seen from a past point, in reported speech and in storytelling: She knew the device would change her life. · He promised he would call. · In 1998 she founded a small firm that would employ four thousand people.",
+        "was / were to + base verb: formal or literary. Destiny: He was to become the most famous inventor of his generation. Arrangement or order: The prototype was to be tested on Monday.",
+        "was / were due to / supposed to / meant to + base verb: scheduled, expected or required: The launch was due to take place on Friday. · It was supposed to be a quick update. · Supposed to and meant to often hint that things did not go as planned.",
+        "Unfulfilled plans in a formal style: was / were to have + past participle, or had been going to + base verb: The satellite was to have been launched in March. · I had been going to ask you, but I forgot.",
+        "Future perfect from a past point: would have + past participle: She knew that by Friday the team would have finished testing.",
+        "Backshift: after a past reporting verb (said, knew, expected, hoped, promised), will becomes would, is going to becomes was going to, and can becomes could: He said the app would be free. When the statement is still in the future now, will is also possible: She told us the app will be free from June."
+      ],
+      "usage": [
+        {
+          "use": "A plan or intention in the past, especially one that was changed or cancelled",
+          "example": "We were going to build the prototype in-house, but it was cheaper to outsource it.",
+          "useMn": "Өнгөрсөн дахь төлөвлөгөө, ялангуяа өөрчлөгдсөн, цуцлагдсан төлөвлөгөө"
+        },
+        {
+          "use": "The moment just before an event, often interrupted by another event",
+          "example": "The engineer was about to switch on the machine when the lights went out.",
+          "useMn": "Үйл явдал болохын өмнөх агшин, ихэнхдээ өөр үйл явдлаар таслагддаг"
+        },
+        {
+          "use": "Reported expectations and predictions in narrative or reported speech",
+          "example": "Analysts predicted that smartphones would replace laptops for most people."
+        },
+        {
+          "use": "Destiny, history and scheduled events in a formal or literary style",
+          "example": "The small workshop was to become one of the largest robot makers in the world."
+        },
+        {
+          "use": "A scheduled event or a plan that was not fulfilled, in formal writing",
+          "example": "The trial was due to start in June, but approval was delayed."
+        },
+        {
+          "use": "Looking back from a later time with the phrase Little did … know",
+          "example": "Little did the students know that their class project would turn into a company."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We were going to announce the new model in spring, but the battery tests took longer than expected.",
+          "note": "was / were going to + base verb; but shows the plan changed."
+        },
+        {
+          "en": "She was about to submit the patent application when she noticed a mistake in the drawings.",
+          "note": "was about to + base verb, interrupted by a past event."
+        },
+        {
+          "en": "At the time, nobody believed that a telephone would ever fit in a pocket.",
+          "note": "would = future from a past point of view."
+        },
+        {
+          "en": "The young researcher was to spend the next thirty years on a single problem.",
+          "note": "was to = destiny, formal or literary."
+        },
+        {
+          "en": "The device was due to go on sale on the first of October.",
+          "note": "was due to = it was scheduled."
+        },
+        {
+          "en": "The space probe was to have reached Mars in 2014, but a software fault ended the mission early.",
+          "note": "was to have + past participle = the plan did not happen. (Invented example.)"
+        }
+      ],
+      "contrast": {
+        "with": "was going to vs was about to · would vs was going to · was to vs was going to",
+        "pairs": [
+          {
+            "a": "I was about to call him when he walked in.",
+            "b": "I was going to call him later, but I forgot.",
+            "why": "Was about to means the action was a moment away. Was going to is about a plan, so it can be used with later, this evening or the next day, which about to cannot.",
+            "whyMn": "Was about to нь үйлдэл дөнгөж эхлэх гэж байсныг заана. Was going to нь төлөвлөгөө тул later, this evening, the next day зэрэгтэй хэрэглэж болно; about to-той болохгүй."
+          },
+          {
+            "a": "She told us that the app would be free.",
+            "b": "She told us that the app will be free from June.",
+            "why": "After a past reporting verb the normal choice is would. Will is possible when the statement is still true and still in the future at the time of speaking."
+          },
+          {
+            "a": "The launch was going to take place in May.",
+            "b": "The launch was to take place in May.",
+            "why": "Both express the plan. Was to is more formal and sounds like an official arrangement; was going to is more neutral and more natural in speech."
+          },
+          {
+            "a": "He was going to become a pilot, but he failed the eye test.",
+            "b": "He joined the air force in 1990 and would become a pilot five years later.",
+            "why": "Was going to + but shows a plan that did not happen. In a story, would simply describes what later happened. Do not use would for an unfulfilled plan."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "He said he will announce the results the following week.",
+          "right": "He said he would announce the results the following week.",
+          "why": "After said, told, knew and similar past verbs, tenses move back: will becomes would. Mongolian verbs do not change like this, so it needs practice.",
+          "whyMn": "said, told, knew зэрэг өнгөрсөн цагийн үйл үгийн дараа цаг нэг шатаар ухарна: will → would. Монгол хэлэнд ийм хувирал байхгүй тул дадлага хэрэгтэй."
+        },
+        {
+          "wrong": "I was about to leave next week, but my flight was cancelled.",
+          "right": "I was going to leave the following week, but my flight was cancelled.",
+          "why": "Was about to means the action was only moments away, so it cannot be used with a distant time. Use was going to or was due to."
+        },
+        {
+          "wrong": "We would buy a new laptop last Friday, but the shop was closed.",
+          "right": "We were going to buy a new laptop last Friday, but the shop was closed.",
+          "why": "Would does not show an unfulfilled plan. Use was / were going to (or was / were to have + past participle in formal writing).",
+          "whyMn": "Would нь биелээгүй төлөвлөгөөг илэрхийлдэггүй. Was / were going to хэрэглэ."
+        },
+        {
+          "wrong": "I was going to called her, but I forgot.",
+          "right": "I was going to call her, but I forgot.",
+          "why": "After going to, about to, due to and supposed to the verb is always in the base form."
+        },
+        {
+          "wrong": "As a child, she was becoming a famous inventor one day.",
+          "right": "As a child, she was to become a famous inventor one day. / As a child, she would become a famous inventor one day.",
+          "why": "To describe what was destined to happen later in a story, use was to + base verb or would + base verb. The past continuous (was becoming) describes a process in progress."
+        },
+        {
+          "wrong": "She said she can help us the next day.",
+          "right": "She said she could help us the next day.",
+          "why": "Backshift also changes can to could after a past reporting verb. The time expression the next day shows that we are looking from the past.",
+          "whyMn": "Өнгөрсөн цагийн үйл үгийн дараа can нь could болж ухарна. The next day гэсэн хугацаа нь өнгөрсөн агшнаас харж буйг илтгэнэ."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Looking back from the past, the future event is expressed with would + base verb.",
+          "prompt": "In 2015 the engineers were convinced that the new battery ___ the market within five years.",
+          "options": [
+            "would dominate",
+            "will dominate",
+            "is dominating",
+            "dominated"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Was about to + base verb: the action was a moment away when another event interrupted it.",
+          "prompt": "I ___ send the report when my manager rang and asked for it.",
+          "options": [
+            "would",
+            "was about to",
+            "am about to",
+            "have been about to"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Was going to + but = an unfulfilled plan. The other sentences describe what happened or what was later true.",
+          "prompt": "Which sentence describes a plan that did NOT happen?",
+          "options": [
+            "In 2009 she founded the lab in Cardiff that would employ two hundred people.",
+            "The director said that the lab would be open to visitors every Friday.",
+            "We were going to open a lab in Cardiff, but we could not find a suitable site.",
+            "The lab was to become the largest of its kind in Wales."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Was to + base verb expresses destiny seen from a later point (formal or literary).",
+          "prompt": "He studied physics at night, never imagining that one day he ___ the head of a national space agency.",
+          "options": [
+            "is to become",
+            "was becoming",
+            "has to become",
+            "was to become"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "It was scheduled in the past, so was due to + base verb. The conference is no longer in May.",
+          "prompt": "The conference ___ take place in May, but it was postponed until September.",
+          "answers": [
+            "was due to"
+          ],
+          "options": [
+            "was due to",
+            "is due to",
+            "has been due to",
+            "will be due to"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Would + base verb: the future from a past point of view (reported prediction).",
+          "prompt": "Nobody predicted that a small workshop in Leeds ___ one day employ thousands of people.",
+          "answers": [
+            "would"
+          ],
+          "options": [
+            "will",
+            "would",
+            "is",
+            "has"
+          ]
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Promised is past, so will be becomes would be.",
+          "prompt": "The CEO promised that the new model ___ ready by June. (be)",
+          "answers": [
+            "would be"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Was about to + base verb = on the point of leaving.",
+          "prompt": "I was just ___ to leave the office when the alarm went off.",
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "The following week shows a past viewpoint, so will becomes would.",
+          "prompt": "Correct the sentence.",
+          "sentence": "The spokesperson said that the company will announce its results the following week.",
+          "answers": [
+            "The spokesperson said that the company would announce its results the following week."
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "Was about to cannot be used with a later time such as the next day.",
+          "prompt": "Correct the sentence.",
+          "sentence": "I was about to leave the next day, but my flight was cancelled.",
+          "answers": [
+            "I was going to leave the next day, but my flight was cancelled.",
+            "I was due to leave the next day, but my flight was cancelled.",
+            "I was supposed to leave the next day, but my flight was cancelled.",
+            "I was leaving the next day, but my flight was cancelled."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Planned to = was going to, and but shows that the plan failed.",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "The company planned to release the phone in March, but it did not.",
+          "keyword": "going",
+          "answers": [
+            "The company was going to release the phone in March, but it did not.",
+            "The company was going to release the phone in March, but it didn't.",
+            "The company was going to release the phone in March but did not."
+          ]
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "alternatives": [],
+          "distractors": [
+            "will"
+          ],
+          "explanation": "Little + did + subject + base verb; would for the future seen from the past.",
+          "prompt": "Put the words in order to make a sentence.",
+          "answer": "Little did they know that the project would change everything."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "about-to-verge-predictions",
+      "title": "Being close to the future: be about to, be on the verge of, be set to, be poised to",
+      "level": "B2+",
+      "summary": "To say that something will happen very soon, we use be about to + verb or be on the verge of + noun / -ing. In news, reports and academic writing we also use be set to, be poised to, be bound to, be likely to and passive forms such as be predicted / forecast / projected to. These phrases show how close, how certain and how important a future event is.",
+      "summaryMn": "Ямар нэг зүйл удахгүй болно гэж хэлэхдээ be about to + үйл үг, эсвэл be on the verge of + нэр үг / -ing хэлбэр хэрэглэнэ. Мэдээ, тайлан, эрдэм шинжилгээний бичигт be set to, be poised to, be bound to, be likely to, мөн be predicted / forecast / projected to зэрэг хэлбэрийг хэрэглэдэг. Эдгээр хэллэг ирээдүйн үйл явдал хэр ойрхон, хэр баттай, хэр чухал болохыг харуулна.",
+      "structure": [
+        "be about to + base verb: immediate future, seconds or minutes away. It does not combine with a distant time: The doctor is about to announce the results. · Not: The company is about to launch next month.",
+        "I'm not about to + base verb means I refuse to: I'm not about to hand over my data to a company I don't trust.",
+        "be on the verge of + noun / -ing: very close to something important, often a change, a breakthrough or a problem. The time can be weeks or years. · The lab is on the verge of a breakthrough. · The firm was on the verge of going bankrupt.",
+        "Similar phrases: on the brink of (usually danger or collapse: on the brink of war), on the threshold of (the start of a new era: on the threshold of a new age), on the point of (formal, close to about to). All are followed by a noun or -ing.",
+        "be set to + base verb: scheduled or expected to happen, very common in headlines: Prices are set to rise. · The new tunnel is set to open in 2030.",
+        "be poised to + base verb: completely ready and waiting to make a big move: The company is poised to dominate the market. · Poised for + noun: poised for growth.",
+        "be bound to / be certain to / be sure to + base verb: it will almost certainly happen: Something is bound to go wrong. be likely / unlikely to + base verb: probability.",
+        "be expected / predicted / forecast / projected / thought to + base verb: formal prediction, usually with a source or a number: Demand is projected to double by 2040. · It is predicted that costs will fall. For a past or completed event use the perfect infinitive: The system is expected to have been installed by June.",
+        "Future perfect and future continuous in formal predictions: By 2040, most cars will have become electric. · This time next year, the hospital will be using robotic assistants."
+      ],
+      "usage": [
+        {
+          "use": "Saying that an event is only seconds or minutes away",
+          "example": "Ladies and gentlemen, the keynote speaker is about to begin.",
+          "useMn": "Үйл явдал хэдхэн секунд, минутын дараа болно гэж хэлэх"
+        },
+        {
+          "use": "Saying that a big change or breakthrough is close",
+          "example": "Researchers say they are on the verge of developing a vaccine that lasts for years.",
+          "useMn": "Том өөрчлөлт, нээлт ойрхон байгааг хэлэх"
+        },
+        {
+          "use": "Reporting a scheduled or likely event in a headline or news report",
+          "example": "Electric buses are set to replace diesel ones in the city by next year."
+        },
+        {
+          "use": "Saying that a person or company is ready for a major success",
+          "example": "After years of development, the start-up is poised to enter the European market."
+        },
+        {
+          "use": "Making a careful, formal prediction with a source or a figure",
+          "example": "Global demand for batteries is forecast to triple within a decade."
+        },
+        {
+          "use": "Refusing to do something",
+          "example": "I'm not about to trust an app that asks for all my contacts."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The rocket is about to lift off, and the engineers have gone quiet.",
+          "note": "be about to + base verb: seconds away."
+        },
+        {
+          "en": "Medicine is on the verge of a revolution in the treatment of diabetes.",
+          "note": "on the verge of + noun."
+        },
+        {
+          "en": "The company was on the verge of collapsing when a new investor stepped in.",
+          "note": "on the verge of + -ing, past form."
+        },
+        {
+          "en": "Ocean temperatures are set to reach record levels this summer.",
+          "note": "be set to + base verb, news style."
+        },
+        {
+          "en": "The firm is poised to become the largest supplier of solar panels in the region.",
+          "note": "be poised to: ready for a big move."
+        },
+        {
+          "en": "By the end of the century, average sea levels are projected to have risen enough to threaten many coastal cities.",
+          "note": "perfect infinitive after projected: the rise will be complete by then."
+        }
+      ],
+      "contrast": {
+        "with": "be about to vs be on the verge of · be set to vs be bound to · be expected to vs be likely to",
+        "pairs": [
+          {
+            "a": "The professor is about to announce the winner.",
+            "b": "The professor is on the verge of announcing a major discovery.",
+            "why": "About to is only moments away and is followed by a verb. On the verge of is bigger and more dramatic, can cover a longer period, and is followed by a noun or -ing form.",
+            "whyMn": "About to нь хэдхэн мөчийн дараа болох зүйлд, дараа нь үйл үг орно. On the verge of нь илүү том, драматик, урт хугацаанд хамаарч болох бөгөөд нэр үг эсвэл -ing орно."
+          },
+          {
+            "a": "Fuel prices are set to rise next week.",
+            "b": "Fuel prices are bound to rise sooner or later.",
+            "why": "Set to means scheduled or expected on the basis of information. Bound to means that, in the speaker's view, it is almost certain, but there is no date."
+          },
+          {
+            "a": "The new law is expected to come into force in January.",
+            "b": "The new law is likely to cause confusion.",
+            "why": "Expected to refers to what officials, experts or sources think will happen. Likely to expresses the speaker's own estimate of probability."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The company is about to launch the product next month.",
+          "right": "The company is set to launch the product next month. / The company is due to launch the product next month.",
+          "why": "About to means the action is only moments away. For a time that is weeks or months ahead use is set to, is due to or is planning to.",
+          "whyMn": "About to нь хэдхэн мөчийн дараа болох зүйлд хэрэглэнэ. Долоо хоног, сарын дараа бол is set to, is due to хэрэглэ."
+        },
+        {
+          "wrong": "Scientists are on the verge to discover a new planet.",
+          "right": "Scientists are on the verge of discovering a new planet.",
+          "why": "Verge is followed by of, and then a noun or -ing form, never by to + verb.",
+          "whyMn": "Verge-ийн дараа of орж, түүний дараа нэр үг эсвэл -ing хэлбэр орно; to + үйл үг хэрэглэхгүй."
+        },
+        {
+          "wrong": "The team is about to discovering a cure.",
+          "right": "The team is about to discover a cure.",
+          "why": "Be about to is followed by the base form of the verb."
+        },
+        {
+          "wrong": "Experts are predicted that costs will fall by half.",
+          "right": "It is predicted that costs will fall by half. / Costs are predicted to fall by half.",
+          "why": "Predict, forecast and project have two passive patterns: It is predicted that + clause, or subject + is predicted to + verb. The people who make the prediction cannot be the subject of the passive."
+        },
+        {
+          "wrong": "The start-up is poised for to dominate the market.",
+          "right": "The start-up is poised to dominate the market. / The start-up is poised for rapid growth.",
+          "why": "Poised to takes a verb. Poised for takes a noun. Never use for to together."
+        },
+        {
+          "wrong": "The factory is on the point to close.",
+          "right": "The factory is on the point of closing.",
+          "why": "On the point of, like on the verge of and on the brink of, is followed by of + noun or -ing form, never by to + verb."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "About to + base verb for an event only moments away.",
+          "prompt": "Hurry up! The film ___ start and we are still in the queue.",
+          "options": [
+            "is on the verge of",
+            "is bound to",
+            "is about to",
+            "is projected to"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "On the verge of + -ing.",
+          "prompt": "Scientists say they are on the verge ___ a treatment that could stop the disease.",
+          "options": [
+            "to discover",
+            "of discover",
+            "for discovering",
+            "of discovering"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Be set to is typical in headlines (with is / are omitted).",
+          "prompt": "Which sentence is natural for a news headline?",
+          "options": [
+            "Interest rates set to fall again",
+            "Interest rates are about to falling again next year",
+            "Interest rates on the verge to fall",
+            "Interest rates are predicted that fall"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Be poised to + base verb = ready and waiting to make a big move.",
+          "prompt": "The firm is ___ to launch the first fully recyclable phone, according to industry sources.",
+          "answers": [
+            "poised"
+          ],
+          "options": [
+            "verged",
+            "poised",
+            "bounded",
+            "brink"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Be forecast to + base verb.",
+          "prompt": "Demand for home robots is forecast ___ in the next ten years.",
+          "answers": [
+            "to double"
+          ],
+          "options": [
+            "doubling",
+            "that double",
+            "to double",
+            "of doubling"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Future perfect continuous gives a formal prediction about a period that will be complete.",
+          "prompt": "By the time the new bridge opens, the old ferry ___ for over fifty years.",
+          "answers": [
+            "will have been running"
+          ],
+          "options": [
+            "is about to run",
+            "was to run",
+            "would run",
+            "will have been running"
+          ]
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Past of be about to: was about to.",
+          "prompt": "The mayor ___ about to announce the winner when the lights went out. (be, past)",
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "On the verge / brink / point of + -ing.",
+          "prompt": "The two companies are on the ___ of signing a merger agreement.",
+          "answers": [
+            "verge",
+            "brink",
+            "point"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "On the verge of + -ing.",
+          "prompt": "Correct the sentence.",
+          "sentence": "The team is on the verge to find a cure for the disease.",
+          "answers": [
+            "The team is on the verge of finding a cure for the disease."
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "The analysts make the prediction, so use the active verb; or use a passive with the market or it as subject.",
+          "prompt": "Correct the sentence.",
+          "sentence": "Analysts are predicted that the market will grow by a third.",
+          "answers": [
+            "Analysts predict that the market will grow by a third.",
+            "It is predicted that the market will grow by a third.",
+            "The market is predicted to grow by a third."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Be set to + base verb.",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "Experts expect the new bridge to open in 2031.",
+          "keyword": "set",
+          "answers": [
+            "The new bridge is set to open in 2031.",
+            "The new bridge is expected to open in 2031."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "On the verge of + noun.",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "The researchers are very close to a breakthrough in battery design.",
+          "keyword": "verge",
+          "answers": [
+            "The researchers are on the verge of a breakthrough in battery design."
+          ]
+        }
+      ],
+      "prerequisites": [
+        "future-in-the-past"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "technology-word-stress",
+      "title": "Word stress in technology word families, and spoken future-in-the-past forms",
+      "category": "word_stress",
+      "explanation": "Many long technology words belong to word families, and the main stress often moves when the ending changes. In words ending in -ion the main stress falls on the syllable before the ending: innoVAtion, anticiPAtion, preDICtion. In words ending in -ic or -ical the stress is on the syllable before the ending: biomETric, technoLOGical. Words ending in -ity have stress on the syllable before: ingeNUity. Two-syllable words that are both a noun and a verb often move the stress: the noun IMplant, but the verb imPLANT. In natural speech, was going to is often said was gonna /wəz ˈɡʌnə/, and was supposed to is said /wəz səˈpəʊstə/, so listen for these in conversations.",
+      "explanationMn": "Технологийн олон урт үг нэг үгийн гэр бүлд хамаардаг бөгөөд дагавар өөрчлөгдөхөд гол өргөлт нүүдэг. -ion төгсгөлтэй үгэнд өргөлт дагаврын өмнөх үед ордог: innoVAtion, anticiPAtion, preDICtion. -ic, -ical төгсгөлтэй үгэнд мөн өмнөх үед: bioMETric, technoLOGical. -ity төгсгөлтэй үгэнд өмнөх үед: ingeNUity. Нэр үг ба үйл үг хоёулаа болох хоёр үетэй үгэнд өргөлт нүүдэг: IMplant (нэр үг), imPLANT (үйл үг). Яриан дотор was going to нь was gonna, was supposed to нь /wəz səˈpəʊstə/ болдог.",
+      "items": [
+        {
+          "display": "INnovate – innoVAtion – INnovative /ˈɪnəveɪt – ˌɪnəˈveɪʃn – ˈɪnəveɪtɪv/",
+          "say": "innovate, innovation, innovative",
+          "tip": "The noun puts the main stress on VA, the syllable before -ion. The verb and the adjective keep the stress on the first syllable."
+        },
+        {
+          "display": "techNOlogy – technoLOGical – TECHnical /tekˈnɒlədʒi – ˌteknəˈlɒdʒɪkl – ˈteknɪkl/",
+          "say": "technology, technological, technical",
+          "tip": "Technology and technological share NO / LOG as the stressed syllable before the ending. Technical is shorter, with stress on the first syllable."
+        },
+        {
+          "display": "preDICT – preDICtion – preDICtable /prɪˈdɪkt – prɪˈdɪkʃn – prɪˈdɪktəbl/",
+          "say": "predict, prediction, predictable",
+          "tip": "The stress stays on DIC in the whole family. The first syllable is weak: /prɪ/."
+        },
+        {
+          "display": "anTICipate – anticiPAtion /ænˈtɪsɪpeɪt – ænˌtɪsɪˈpeɪʃn/",
+          "say": "anticipate, anticipation",
+          "tip": "In the verb, the stress is on TIC. In the noun it moves to PA, before -ion."
+        },
+        {
+          "display": "bioMETric /ˌbaɪəʊˈmetrɪk/",
+          "say": "biometric",
+          "tip": "Words ending in -ic put the main stress on the syllable before the ending: MET. BI has a weaker secondary stress."
+        },
+        {
+          "display": "ingeNUity /ˌɪndʒəˈnjuːəti/",
+          "say": "ingenuity",
+          "tip": "Stress the syllable before -ity: NU. The word has five syllables, so say it slowly at first."
+        },
+        {
+          "display": "a brain IMplant (noun) – to imPLANT a chip (verb) /ˈɪmplɑːnt – ɪmˈplɑːnt/",
+          "say": "a brain implant, to implant a chip",
+          "tip": "Noun first syllable, verb second syllable. The same pattern appears in INcrease (noun) and inCREASE (verb)."
+        },
+        {
+          "display": "foreSEE – unforeSEEN /fɔːˈsiː – ˌʌnfɔːˈsiːn/",
+          "say": "foresee, unforeseen",
+          "tip": "The stress stays on SEE. Adding un- does not change the main stress; the first syllable gets a light secondary stress."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The innovation was seen as a technological breakthrough, but its adoption was slow.",
+          "stress": "The innoVAtion was SEEN as a technoLOGical BREAKthrough, but its aDOPtion was SLOW.",
+          "tip": "Stress the content words. Keep was, as and but quick and weak.",
+          "difficult": [
+            "innovation",
+            "technological",
+            "adoption"
+          ]
+        },
+        {
+          "text": "We were going to launch in May, but nobody anticipated the delay.",
+          "stress": "We were GOing to LAUNCH in MAY, but NObody anTICipated the deLAY.",
+          "tip": "In natural speech going to can become gonna. Pause briefly after May.",
+          "difficult": [
+            "anticipated",
+            "delay"
+          ]
+        },
+        {
+          "text": "The firm is poised to transform the industry, according to its predictions.",
+          "stress": "The FIRM is POISED to transFORM the INdustry, acCORDing to its preDICtions.",
+          "tip": "Poised /pɔɪzd/ has a diphthong /ɔɪ/. To is weak: /tə/.",
+          "difficult": [
+            "poised",
+            "transform",
+            "predictions"
+          ]
+        },
+        {
+          "text": "I was supposed to call her, but I was about to leave when the meeting started.",
+          "stress": "I was supPOSED to CALL her, but I was aBOUT to LEAVE when the MEETing STARted.",
+          "tip": "Supposed to is said /səˈpəʊstə/. About to is said /əˈbaʊt tə/, with a weak to.",
+          "difficult": [
+            "supposed to",
+            "about to"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "was going to",
+          "spoken": "was gonna /wəz ˈɡʌnə/",
+          "note": "Informal speech only. Do not write gonna in essays or reports."
+        },
+        {
+          "written": "were going to",
+          "spoken": "were gonna /wə ˈɡʌnə/",
+          "note": "Informal speech. The vowel in were is weak."
+        },
+        {
+          "written": "supposed to",
+          "spoken": "supposta /səˈpəʊstə/",
+          "note": "The d is absorbed into the t of to. Do not write it that way."
+        },
+        {
+          "written": "was about to",
+          "spoken": "was about ta /wəz əˈbaʊt tə/",
+          "note": "The to is weak, and the t is often very light."
+        },
+        {
+          "written": "would have",
+          "spoken": "would've /ˈwʊdəv/",
+          "note": "Write would have or would've, never would of."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-03-l1",
+      "title": "The myth of the eureka moment",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use twelve precise words to describe how ideas become products (incremental, viable, hurdle, nurture, stifle, paradigm shift)",
+        "Follow the argument of a long analytical article and answer detail, inference and attitude questions",
+        "Explain what helps or blocks innovation in an organisation"
+      ],
+      "warmup": {
+        "intro": "Think of an invention that changed daily life: the electric light, the smartphone, the internet. Did it appear suddenly, or step by step? Try the questions below before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "Incremental = happening in small steps.",
+            "prompt": "A change that happens in many small steps over a long time is described as ___.",
+            "options": [
+              "incremental",
+              "complacent",
+              "proprietary",
+              "unforeseen"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "A myth is a widely held idea that is false or oversimplified.",
+            "prompt": "The article is called \"The Myth of the Eureka Moment\". What does myth probably mean here?",
+            "options": [
+              "an ancient story about gods",
+              "a popular belief that is not really true",
+              "a secret method of working",
+              "a scientific law"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "If the sudden eureka moment is a myth, the real process must be slower and more collective.",
+            "prompt": "What do you expect the writer to argue?",
+            "options": [
+              "Only geniuses can invent useful things",
+              "Inventions should never be tested",
+              "Great ideas usually develop slowly, with the help of many people",
+              "New products always succeed"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "incremental",
+          "pos": "adjective",
+          "ipa": "/ˌɪŋkrəˈmentl/",
+          "definition": "happening in a series of small steps rather than all at once",
+          "mn": "аажмаар, багахан багаар нэмэгдэх; ахиц ахицаар",
+          "examples": [
+            "Most progress in engineering is incremental, not revolutionary.",
+            "The firm made incremental improvements to its battery over ten years."
+          ],
+          "collocations": [
+            "incremental change",
+            "incremental improvement",
+            "incremental gains",
+            "an incremental approach"
+          ],
+          "synonyms": [
+            "gradual",
+            "step-by-step"
+          ],
+          "antonyms": [
+            "radical",
+            "sudden"
+          ],
+          "mistake": "The adjective is incremental, not 'increment': say incremental changes, not 'increment changes'.",
+          "note": "Often contrasted with radical or revolutionary change. Neutral to formal; common in business and science.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "groundbreaking",
+          "pos": "adjective",
+          "ipa": "/ˈɡraʊndbreɪkɪŋ/",
+          "definition": "completely new and very different from anything done before",
+          "mn": "шинэ эрин нээсэн, шинэ хөгжлийн замыг нээсэн, хувьсгалт",
+          "examples": [
+            "Her groundbreaking research changed the way doctors treat the disease.",
+            "The film was praised for its groundbreaking special effects."
+          ],
+          "collocations": [
+            "groundbreaking research",
+            "groundbreaking work",
+            "a groundbreaking discovery",
+            "groundbreaking technology"
+          ],
+          "synonyms": [
+            "pioneering",
+            "revolutionary"
+          ],
+          "antonyms": [],
+          "mistake": "Do not use it for anything merely new or good. Groundbreaking means a real change of direction, not just a nice improvement.",
+          "note": "Positive, and often overused in press releases. The spelling ground-breaking with a hyphen is also correct.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "trailblazer",
+          "pos": "noun",
+          "ipa": "/ˈtreɪlbleɪzə(r)/",
+          "definition": "a person or organisation that does something new, which others then follow",
+          "mn": "анхдагч, шинэ зам тавьсан хүн эсвэл байгууллага",
+          "examples": [
+            "She was a trailblazer for women in engineering.",
+            "Small start-ups are often the trailblazers, and the large firms copy them later."
+          ],
+          "collocations": [
+            "a trailblazer in",
+            "a trailblazer for",
+            "a trailblazing idea",
+            "industry trailblazers"
+          ],
+          "synonyms": [
+            "pioneer"
+          ],
+          "antonyms": [],
+          "mistake": "A trailblazer is a person or an organisation, not an object. For an invention, say 'a trailblazing invention' or 'a groundbreaking invention'.",
+          "note": "Neutral and very common in journalism and profiles. The adjective is trailblazing.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "spark",
+          "pos": "verb",
+          "ipa": "/spɑːk/",
+          "definition": "to cause something to start, especially an idea, a discussion or a strong reaction",
+          "mn": "өдөөх, түлхэц өгөх, үүсгэх",
+          "examples": [
+            "The discovery sparked a wave of new research across Europe.",
+            "A chance conversation on a train sparked the idea for the app."
+          ],
+          "collocations": [
+            "spark debate",
+            "spark interest",
+            "spark a revolution",
+            "spark off"
+          ],
+          "synonyms": [
+            "trigger",
+            "prompt"
+          ],
+          "antonyms": [],
+          "mistake": "Spark is followed by what starts, usually something big: spark debate, spark interest. Do not confuse it with sparkle, which means to shine.",
+          "note": "Also a noun: a spark of genius, a spark of hope. Neutral; very common in news writing.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "viable",
+          "pos": "adjective",
+          "ipa": "/ˈvaɪəbl/",
+          "definition": "able to work successfully; practical and likely to succeed",
+          "mn": "боломжтой, ажиллаж чадах, амжилттай болох магадлалтай",
+          "examples": [
+            "The prototype was impressive, but it was never commercially viable.",
+            "Is there a viable alternative to petrol engines?"
+          ],
+          "collocations": [
+            "commercially viable",
+            "economically viable",
+            "a viable option",
+            "a viable alternative"
+          ],
+          "synonyms": [
+            "workable",
+            "feasible"
+          ],
+          "antonyms": [
+            "unworkable"
+          ],
+          "mistake": "Do not confuse viable with visible. A viable plan can succeed; a visible sign can be seen. The noun is viability.",
+          "note": "Used for plans, businesses, products and solutions. Formal-neutral.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "hurdle",
+          "pos": "noun",
+          "ipa": "/ˈhɜːdl/",
+          "definition": "a problem or difficulty that you must deal with before you can achieve something",
+          "mn": "давах ёстой саад бэрхшээл, хүндрэл",
+          "examples": [
+            "The biggest hurdle for the new drug was getting regulatory approval.",
+            "Once the start-up had cleared the funding hurdle, growth was rapid."
+          ],
+          "collocations": [
+            "overcome a hurdle",
+            "clear a hurdle",
+            "a major hurdle",
+            "a regulatory hurdle"
+          ],
+          "synonyms": [
+            "obstacle",
+            "barrier"
+          ],
+          "antonyms": [],
+          "mistake": "The usual verbs are overcome or clear a hurdle, not 'win a hurdle' or 'solve a hurdle'.",
+          "note": "Comes from athletics, where runners jump over hurdles. Neutral; very common in business writing.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "ingenuity",
+          "pos": "noun",
+          "ipa": "/ˌɪndʒəˈnjuːəti/",
+          "definition": "skill and cleverness in finding new ways to solve problems",
+          "mn": "овсгоо самбаа, шийдэл олох авхаалж, зохион бүтээх ухаан",
+          "examples": [
+            "Human ingenuity has solved problems that once seemed impossible.",
+            "The engineers showed great ingenuity in repairing the machine with spare parts."
+          ],
+          "collocations": [
+            "human ingenuity",
+            "show ingenuity",
+            "require ingenuity",
+            "engineering ingenuity"
+          ],
+          "synonyms": [
+            "inventiveness",
+            "resourcefulness"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse ingenuity (cleverness) with the adjective 'ingenuous', which means innocent and honest. The adjective that matches ingenuity is ingenious.",
+          "note": "Neutral to formal; admiring in tone.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "nurture",
+          "pos": "verb",
+          "ipa": "/ˈnɜːtʃə(r)/",
+          "definition": "to care for and encourage something or someone so that they grow and develop well",
+          "mn": "арчлан хөгжүүлэх, хөхиүлэн дэмжиж өсгөх",
+          "examples": [
+            "Good managers nurture talent by giving young staff real responsibility.",
+            "The programme aims to nurture innovation in rural areas."
+          ],
+          "collocations": [
+            "nurture talent",
+            "nurture creativity",
+            "nurture a relationship",
+            "carefully nurtured"
+          ],
+          "synonyms": [
+            "foster",
+            "cultivate"
+          ],
+          "antonyms": [
+            "stifle",
+            "neglect"
+          ],
+          "mistake": "Do not confuse nurture /ˈnɜːtʃə/ with nature /ˈneɪtʃə/. The two words look similar but sound different. 'Nature or nurture?' asks whether qualities are inborn or come from upbringing.",
+          "note": "Also a noun (the nurture of young talent). Neutral to formal; warm in tone, so common in education, business and parenting.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "stifle",
+          "pos": "verb",
+          "ipa": "/ˈstaɪfl/",
+          "definition": "to prevent something from developing or being expressed",
+          "mn": "боомилох, саатуулах, хөгжихөд нь саад болох, дарах",
+          "examples": [
+            "Rigid rules can stifle creativity in even the most talented teams.",
+            "Too much red tape stifled the small firm's growth."
+          ],
+          "collocations": [
+            "stifle innovation",
+            "stifle creativity",
+            "stifle competition",
+            "stifle a yawn"
+          ],
+          "synonyms": [
+            "suppress",
+            "hold back"
+          ],
+          "antonyms": [
+            "nurture",
+            "encourage"
+          ],
+          "mistake": "Stifle is followed by a noun, not by to + verb: 'stifle innovation', not 'stifle people to innovate'.",
+          "note": "Also used for feelings you try not to show: stifle a laugh, stifle a yawn.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "complacent",
+          "pos": "adjective",
+          "ipa": "/kəmˈpleɪsnt/",
+          "definition": "too satisfied with the present situation, so that you stop trying to improve or ignore risks",
+          "mn": "өөртөө хэт сэтгэл ханасан, хайнга, аюулыг үл тоомсорлосон",
+          "examples": [
+            "Market leaders can become complacent and stop listening to their customers.",
+            "We cannot afford to be complacent about cyber security."
+          ],
+          "collocations": [
+            "become complacent",
+            "grow complacent",
+            "complacent about",
+            "a complacent attitude"
+          ],
+          "synonyms": [
+            "self-satisfied"
+          ],
+          "antonyms": [],
+          "mistake": "Complacent is negative. Do not use it to mean 'calm' or 'happy'. A person who is content is satisfied in a good way; a complacent person is satisfied in a dangerous way.",
+          "note": "The noun is complacency. Common in business, politics and health.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "paradigm shift",
+          "pos": "noun",
+          "ipa": "/ˈpærədaɪm ʃɪft/",
+          "definition": "a fundamental change in the usual way of thinking about or doing something",
+          "mn": "үндсэн парадигмын өөрчлөлт, сэтгэлгээ ба хандлагын суурь шилжилт",
+          "examples": [
+            "The arrival of the smartphone was a paradigm shift in how people access information.",
+            "Some economists believe that renewable energy represents a paradigm shift, not just a trend."
+          ],
+          "collocations": [
+            "a paradigm shift in",
+            "a paradigm shift towards",
+            "represent a paradigm shift",
+            "trigger a paradigm shift"
+          ],
+          "synonyms": [
+            "radical change",
+            "sea change"
+          ],
+          "antonyms": [],
+          "mistake": "The g in paradigm is silent: /ˈpærədaɪm/, not 'para-dig-m'.",
+          "note": "Academic and journalistic. Overused, so keep it for changes that really alter the basic way of thinking, not for any new trend.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pilot",
+          "pos": "verb",
+          "ipa": "/ˈpaɪlət/",
+          "definition": "to test a new idea, product or system in a small area or on a small group before using it widely",
+          "mn": "өргөн хэрэглээнд нэвтрүүлэхийн өмнө жижиг хүрээнд туршиж үзэх",
+          "examples": [
+            "The council will pilot a driverless bus service in the city centre this year.",
+            "The pilot scheme was so successful that it was extended to ten more schools."
+          ],
+          "collocations": [
+            "pilot a scheme",
+            "a pilot project",
+            "run a pilot",
+            "a pilot study"
+          ],
+          "synonyms": [
+            "trial",
+            "test out"
+          ],
+          "antonyms": [],
+          "mistake": "Do not say 'make a pilot' for a test. Say 'run a pilot' or 'pilot a scheme'. The noun pilot also means the person who flies a plane.",
+          "note": "As a noun or adjective, pilot comes before another noun: a pilot scheme, a pilot study. Neutral; common in government and business.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [],
+      "reading": {
+        "id": "r-eureka-myth",
+        "title": "The Myth of the Eureka Moment",
+        "genre": "article",
+        "source": "Analysis, magazine feature (invented company used as an illustration)",
+        "text": [
+          "We love stories about sudden genius: the inventor who wakes up with the answer, the apple that falls on a scientist's head, the garage where a world-changing company is born. Such stories are memorable, but they give a misleading picture of how innovation really works. Historians of technology have long argued that the \"eureka moment\" is usually a tale told afterwards, once the long, untidy process behind it has been forgotten.",
+          "Most real progress is incremental. A battery lasts a little longer, a screen becomes slightly thinner, a software update removes a few irritating errors. No single step is dramatic, yet over twenty years the accumulated changes can transform an entire industry. Even products that we regard as groundbreaking tend to be combinations of earlier ideas. The smartphone, for instance, brought together components that already existed: a touchscreen, a camera, a small processor and a mobile network. The ingenuity lay in combining them, and in making the result simple enough for ordinary people to use.",
+          "Consider Halden Cycles, an imaginary firm that wants to sell a folding electric bike. The idea itself is the easy part. Before anything reaches the shops, the team must build a prototype, test it, find out what fails, and test it again. Their first design is too heavy; the second overheats; the third is light and reliable but too expensive to be commercially viable. Each hurdle teaches them something, and each answer raises a fresh question. After two years they pilot the bike in one city, lending fifty machines to commuters. The feedback is humbling: customers love the folding frame but hate the charging cable. Only after the charger has been redesigned, four years after the first sketch, does the bike go on sale.",
+          "What helps organisations to work in this way? Studies of innovative companies suggest that those which nurture new ideas share certain habits. They tolerate failure as long as people learn from it. They give small teams time to experiment, and they listen to customers and junior staff as carefully as to senior managers. By contrast, a culture of blame stifles creativity: if people are punished for every mistake, they quickly learn to propose only safe, predictable projects.",
+          "Success itself can be a danger. Market leaders sometimes grow complacent, protecting yesterday's profits instead of preparing for tomorrow's customers. History offers many examples of confident firms that dismissed a cheaper, simpler product from a newcomer, only to watch it improve year after year until it threatened their core business. Occasionally the change is so deep that it amounts to a paradigm shift: the old way of doing things is not merely improved but replaced.",
+          "None of this means that bold leaps never happen, or that trailblazers do not matter. A single discovery can spark a whole field of research, and some individuals do change the direction of their industry. But even they depend on teachers, colleagues, rivals and earlier failures. The lone genius is a comforting figure because he makes progress seem a matter of talent alone. The truth is less romantic and more useful. If innovation is mostly patient, collective and incremental, then societies can encourage it deliberately: by funding basic research, by protecting time for experiments, and by accepting that most attempts will fail."
+        ],
+        "glossary": [
+          {
+            "term": "eureka moment",
+            "meaning": "a sudden moment when someone finds the answer to a problem",
+            "mn": "гэнэт хариултыг олсон агшин (\"эврика\")"
+          },
+          {
+            "term": "untidy",
+            "meaning": "not neat; confused and without clear order",
+            "mn": "эмх замбараагүй, цэгцгүй"
+          },
+          {
+            "term": "accumulated",
+            "meaning": "gradually collected or added together over time",
+            "mn": "аажмаар хуримтлагдсан"
+          },
+          {
+            "term": "humbling",
+            "meaning": "making you realise you are less important or successful than you thought",
+            "mn": "даруу болгосон, нүд нээсэн (өөрийгөө хэт өндөр үнэлж байснаа ойлгуулсан)"
+          },
+          {
+            "term": "tolerate",
+            "meaning": "to accept something unpleasant without trying to stop it",
+            "mn": "тэсэн хүлээх, зөвшөөрөх"
+          },
+          {
+            "term": "core business",
+            "meaning": "the main activity from which a company makes most of its money",
+            "mn": "компанийн гол үйл ажиллагаа"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "explanation": "The whole article argues against the eureka-moment story and in favour of incremental, collective progress.",
+            "prompt": "What is the writer's main argument?",
+            "options": [
+              "Great inventors always work alone in their garages.",
+              "Companies should avoid testing new products on customers.",
+              "Technology moves too fast for societies to follow.",
+              "Innovation is usually a slow, shared process rather than a sudden flash of genius."
+            ],
+            "answer": 3
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "Paragraph 2: it \"brought together components that already existed\".",
+            "prompt": "The writer says that the smartphone used no components that existed before it.",
+            "answer": "false"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "Paragraph 3: \"Their first design is too heavy\".",
+            "prompt": "The first design of the imaginary bike was too heavy.",
+            "answer": "true"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "The pilot took place \"in one city\".",
+            "prompt": "Halden Cycles tested its bike in several different cities.",
+            "answer": "false"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "The article says when the bike went on sale, but gives no information about profit.",
+            "prompt": "Halden Cycles made a large profit in its first year of sales.",
+            "answer": "not_given"
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "\"customers love the folding frame but hate the charging cable\".",
+            "prompt": "What did customers in the pilot scheme dislike about the bike?",
+            "answers": [
+              "the charging cable",
+              "charging cable",
+              "the cable",
+              "the charger",
+              "charger",
+              "cable"
+            ]
+          },
+          {
+            "type": "order",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "This follows the sequence in paragraph 3.",
+            "prompt": "Put the stages in the story of Halden Cycles in the correct order.",
+            "items": [
+              "The first design turns out to be too heavy.",
+              "The second design overheats.",
+              "The third design is reliable but too expensive.",
+              "Fifty bikes are lent to commuters in one city.",
+              "The charger is redesigned and the bike goes on sale."
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Most progress comes in {1} steps, not in a single flash of genius. A culture of blame can {2} creativity, and successful firms may grow {3} and ignore newcomers.",
+            "bank": [
+              "incremental",
+              "stifle",
+              "complacent",
+              "viable",
+              "nurture"
+            ],
+            "answers": [
+              "incremental",
+              "stifle",
+              "complacent"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "explanation": "The product \"improve[s] year after year until it threatened their core business\", so the firm made an error of judgement.",
+            "prompt": "What does the writer suggest about firms that dismiss a cheaper, simpler product from a newcomer?",
+            "options": [
+              "They may underestimate how much the product will improve.",
+              "They always protect their profits successfully.",
+              "They are usually punished by regulators.",
+              "They invent better products than the newcomer."
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "explanation": "\"comforting figure\" shows understanding of its appeal; \"misleading picture\" shows criticism.",
+            "prompt": "What is the writer's attitude to the story of the lone genius?",
+            "options": [
+              "It is cruel and should be banned.",
+              "It is attractive and comforting, but it gives a false picture.",
+              "It is accurate and should be taught in schools.",
+              "It is boring and not worth discussing."
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "explanation": "The team expected praise but learned about a serious flaw.",
+            "prompt": "In paragraph 3, the writer calls the pilot feedback \"humbling\". What does this suggest?",
+            "options": [
+              "The customers were rude to the team.",
+              "The bike was very cheap to make.",
+              "The team learned that their design was not as good as they had believed.",
+              "The company won an important prize."
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Stifle = prevent from developing. Nurture and spark would give the opposite meaning.",
+          "prompt": "A culture of blame tends to ___ creativity, because staff avoid taking risks.",
+          "answers": [
+            "stifle"
+          ],
+          "options": [
+            "nurture",
+            "pilot",
+            "spark",
+            "stifle"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Viable = able to work successfully.",
+          "prompt": "Which word best describes a plan that could really work in practice and make money?",
+          "options": [
+            "viable",
+            "complacent",
+            "incremental",
+            "humbling"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "trailblazer",
+              "a person who does something new that others later follow"
+            ],
+            [
+              "hurdle",
+              "a problem that must be overcome before you can succeed"
+            ],
+            [
+              "ingenuity",
+              "cleverness in finding new ways to solve problems"
+            ],
+            [
+              "paradigm shift",
+              "a basic change in the way people think about something"
+            ],
+            [
+              "groundbreaking",
+              "completely new and very different from anything before"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Pilot (verb) = test on a small scale first.",
+          "prompt": "The council will ___ the scheme in two districts before introducing it across the whole city. (starts with p)",
+          "answers": [
+            "pilot"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Complacent = too satisfied, so you stop making an effort.",
+          "prompt": "Which sentence uses complacent correctly?",
+          "options": [
+            "She felt complacent when she met her old friend at the airport.",
+            "The champions grew complacent after three easy wins and stopped training hard.",
+            "The engineers were complacent, so they worked day and night to improve the design.",
+            "He gave a complacent smile because he had lost everything."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "explanation": "The usual collocation is overcome or clear a hurdle.",
+          "prompt": "Correct the vocabulary mistake.",
+          "sentence": "The company succeeded in winning every hurdle on the way to the market.",
+          "answers": [
+            "The company succeeded in overcoming every hurdle on the way to the market.",
+            "The company succeeded in clearing every hurdle on the way to the market."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-03-l2",
+      "title": "Futures that never arrived",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Describe plans and expectations that were still in the future at a past moment (was going to, was about to, would, was to, was due to)",
+        "Show that a plan did not happen, and choose between informal and formal forms",
+        "Use nine words about future technology (wearable, implant, biometric, quantum, harness, interface)"
+      ],
+      "warmup": {
+        "intro": "Many writers in the twentieth century predicted that by now we would all be travelling in flying cars. Why do predictions about technology so often go wrong? Look at how we talk about plans and predictions from the past.",
+        "questions": [
+          {
+            "type": "gap",
+            "skill": "grammar",
+            "explanation": "Later shows a plan, so was going to (plus but = the plan failed). Was about to cannot be used with later.",
+            "prompt": "I ___ call you later, but my battery died.",
+            "answers": [
+              "was going to"
+            ],
+            "options": [
+              "was about to",
+              "would",
+              "was going to",
+              "am going to"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "explanation": "After a past verb (believed), will becomes would, followed by the base verb.",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "In the 1960s, many people believed that computers will soon do all routine work.",
+              "In the 1960s, many people believed that computers are soon doing all routine work.",
+              "In the 1960s, many people believed that computers would soon to do all routine work.",
+              "In the 1960s, many people believed that computers would soon do all routine work."
+            ],
+            "answer": 3
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "explanation": "Was to have + past participle often shows an unfulfilled plan.",
+            "prompt": "What does \"The satellite was to have been launched in March\" suggest?",
+            "options": [
+              "The launch did not take place in March.",
+              "The launch will take place in March.",
+              "The launch took place exactly in March.",
+              "Nobody planned the launch."
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "wearable",
+          "pos": "noun",
+          "ipa": "/ˈweərəbl/",
+          "definition": "a small electronic device that you wear on your body, such as a smartwatch",
+          "mn": "биед зүүдэг ухаалаг төхөөрөмж (ухаалаг цаг гэх мэт)",
+          "examples": [
+            "Wearables can now track your heart rate, your sleep and your stress levels.",
+            "She wears a fitness wearable on her wrist all day."
+          ],
+          "collocations": [
+            "wearable technology",
+            "a wearable device",
+            "a fitness wearable",
+            "wearable tech"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "As a noun it is countable and usually plural: wearables. Do not say 'wearing devices' or 'wear technology'.",
+          "note": "It can also be an adjective (wearable technology). Neutral; common in technology news.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "implant",
+          "pos": "noun",
+          "ipa": "/ˈɪmplɑːnt/",
+          "definition": "a device or piece of tissue that a surgeon puts inside the body",
+          "mn": "биед мэс заслаар суулгадаг төхөөрөмж, суулгац",
+          "examples": [
+            "Some people with hearing loss now use a cochlear implant.",
+            "Researchers are testing a brain implant that might help paralysed patients to communicate."
+          ],
+          "collocations": [
+            "a brain implant",
+            "a dental implant",
+            "a cochlear implant",
+            "surgically implanted"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress moves: the noun is IMplant /ˈɪmplɑːnt/, the verb is imPLANT /ɪmˈplɑːnt/. Mongolian speakers often stress both the same way.",
+          "note": "Also a verb (to implant a chip). Neutral; often used in medical and ethical debates.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "biometric",
+          "pos": "adjective",
+          "ipa": "/ˌbaɪəʊˈmetrɪk/",
+          "definition": "using unique features of the body, such as fingerprints or the face, to identify a person",
+          "mn": "биометрик, биеийн өвөрмөц шинжээр хүнийг таних",
+          "examples": [
+            "Biometric passports contain a chip with the holder's photo and fingerprints.",
+            "Staff enter the laboratory using biometric scanners."
+          ],
+          "collocations": [
+            "biometric data",
+            "biometric identification",
+            "biometric authentication",
+            "a biometric scanner"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Biometric is an adjective: 'biometric data'. The plural noun biometrics is used for the science or the technology itself.",
+          "note": "Formal-neutral. Often appears in discussions of privacy and security.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "drone",
+          "pos": "noun",
+          "ipa": "/drəʊn/",
+          "definition": "a small aircraft with no pilot inside, controlled from the ground",
+          "mn": "нисгэгчгүй нисдэг төхөөрөмж, дрон",
+          "examples": [
+            "Farmers use drones to check crops over large areas of land.",
+            "A delivery drone dropped the parcel in the garden."
+          ],
+          "collocations": [
+            "a delivery drone",
+            "a camera drone",
+            "fly a drone",
+            "drone footage"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say /drəʊn/, rhyming with phone, not /drɒn/.",
+          "note": "Also means a low continuous humming sound, and a male bee. Neutral.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "quantum",
+          "pos": "adjective",
+          "ipa": "/ˈkwɒntəm/",
+          "definition": "connected with the behaviour of the very smallest particles of matter and energy",
+          "mn": "квант, хамгийн жижиг бөөмсийн физиктэй холбоотой",
+          "examples": [
+            "Quantum computers may one day solve problems that ordinary machines cannot.",
+            "The laboratory is experimenting with quantum sensors to measure tiny changes in gravity."
+          ],
+          "collocations": [
+            "quantum computing",
+            "quantum physics",
+            "quantum mechanics",
+            "a quantum leap"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A quantum leap is a very large and sudden step forward, not a tiny one, even though a quantum is a tiny amount in physics.",
+          "note": "Used as an adjective before a noun. Technical, but common in news about science and computing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "state-of-the-art",
+          "pos": "adjective",
+          "ipa": "/ˌsteɪt əv ði ˈɑːt/",
+          "definition": "using the newest and most advanced methods or technology",
+          "mn": "орчин үеийн хамгийн дэвшилтэт, хамгийн сүүлийн үеийн",
+          "examples": [
+            "The hospital has just opened a state-of-the-art cancer unit.",
+            "Their studio is equipped with state-of-the-art recording equipment."
+          ],
+          "collocations": [
+            "state-of-the-art technology",
+            "state-of-the-art equipment",
+            "a state-of-the-art facility",
+            "state-of-the-art design"
+          ],
+          "synonyms": [
+            "cutting-edge",
+            "advanced"
+          ],
+          "antonyms": [
+            "outdated"
+          ],
+          "mistake": "Before a noun it has hyphens: a state-of-the-art lab. After a verb, hyphens are less common: the lab is state of the art.",
+          "note": "Common in advertising and reports. Because it is used so often, it can sound like a cliché.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "harness",
+          "pos": "verb",
+          "ipa": "/ˈhɑːnɪs/",
+          "definition": "to control and use something, such as a natural force or a technology, for a particular purpose",
+          "mn": "ашиглах, байгалийн хүч эсвэл технологийг хяналтандаа авч ашиглах",
+          "examples": [
+            "Engineers are looking for ways to harness the energy of ocean waves.",
+            "Schools should harness new technology instead of banning it."
+          ],
+          "collocations": [
+            "harness the power of",
+            "harness energy",
+            "harness technology",
+            "harness the potential of"
+          ],
+          "synonyms": [
+            "exploit",
+            "make use of"
+          ],
+          "antonyms": [],
+          "mistake": "Harness takes a direct object: 'harness the wind', not 'harness from the wind'.",
+          "note": "Also a noun: a safety harness. Formal-neutral; typical in science and business writing.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "interface",
+          "pos": "noun",
+          "ipa": "/ˈɪntəfeɪs/",
+          "definition": "the way a person communicates with a computer or device, such as a screen with buttons and menus",
+          "mn": "хэрэглэгчийн төхөөрөмжтэй харилцах хэсэг, интерфэйс",
+          "examples": [
+            "The app has a clean, simple interface that older users find easy.",
+            "Voice interfaces allow people to control devices without touching them."
+          ],
+          "collocations": [
+            "a user interface",
+            "a voice interface",
+            "a touch interface",
+            "an interface between"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse interface with interference, which means an unwanted disturbance. The stress is on the first syllable: INterface.",
+          "note": "It also means the point where two systems or groups meet: the interface between science and industry. Neutral.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "proprietary",
+          "pos": "adjective",
+          "ipa": "/prəˈpraɪətri/",
+          "definition": "owned and controlled by one company, so that others cannot freely use or copy it",
+          "mn": "өмчлөгчийн өмчийн эрхээр хамгаалагдсан, хаалттай (нээлттэй эх сурвалжийн эсрэг)",
+          "examples": [
+            "The software uses a proprietary format, so other programs cannot open the files.",
+            "Many firms guard their proprietary technology closely."
+          ],
+          "collocations": [
+            "proprietary software",
+            "proprietary technology",
+            "proprietary information",
+            "a proprietary format"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "open-source"
+          ],
+          "mistake": "Proprietary is an adjective: 'proprietary software'. Do not confuse it with property or proper.",
+          "note": "Formal. In technology it is often contrasted with open-source, which anyone can use and change.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [],
+      "grammar": "future-in-the-past",
+      "speaking": {
+        "id": "s-plan-went-wrong",
+        "type": "story",
+        "prompt": "Tell the story of a plan that did not turn out as you expected: a trip, a project, a purchase or a technology idea. Say what you were going to do, what you were about to do when things changed, what you expected would happen, and what really happened. Give the story a clear ending.",
+        "promptMn": "Төсөөлснөөр болоогүй нэг төлөвлөгөөний түүхийг ярь: аялал, төсөл, худалдан авалт эсвэл технологийн санаа. Чи юу хийх гэж байсан, өөрчлөлт гарах үед юу хийх гэж байсан, юу болно гэж хүлээж байсан, яг үнэндээ юу болсныг хэл. Түүхээ тодорхой төгсгөлтэй болго.",
+        "points": [
+          "Set the scene and say what you were going to do",
+          "Say what you expected would happen",
+          "Say what you were about to do when something changed",
+          "Explain what really happened and why",
+          "Say what you learned"
+        ],
+        "phrases": [
+          "I was going to…, but…",
+          "I was about to… when…",
+          "Everyone said that… would…",
+          "It was supposed to…",
+          "Little did I know that…",
+          "In the end, …"
+        ],
+        "targetWords": [
+          "was going to",
+          "was about to",
+          "would",
+          "was due to",
+          "supposed to",
+          "unforeseen"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "A few years ago I was going to build a small app that would help students find study partners. I was so sure it would be popular. A friend who works in software told me the interface would be the easy part, and I believed him. I'd saved enough money to pay a freelancer, and the first version was due to be ready in March. In the end it wasn't ready until June. I was just about to give up when a classmate tried it and said she'd use it every day. So I changed my plan. Instead of aiming at the whole country, I was going to test it at one university first. Little did I know that this small pilot would teach me more than a whole business course. The app never became famous, but it was used by about two hundred students that year, and I learned that good ideas need patience, feedback and a lot of rewriting."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "A wearable is a small device you wear, such as a smartwatch. An implant is put inside the body.",
+          "prompt": "Which device is worn on the body and can track your heart rate and sleep?",
+          "options": [
+            "an implant",
+            "a wearable",
+            "a drone",
+            "an interface"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Biometric = using the unique features of the body to identify a person.",
+          "prompt": "Airports increasingly use ___ scanners that identify passengers by their faces or fingerprints.",
+          "answers": [
+            "biometric"
+          ],
+          "options": [
+            "proprietary",
+            "quantum",
+            "biometric",
+            "state-of-the-art"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "harness",
+              "to control and use a force or technology for a purpose"
+            ],
+            [
+              "interface",
+              "the screen or controls that a person uses to operate a device"
+            ],
+            [
+              "proprietary",
+              "owned and controlled by one company"
+            ],
+            [
+              "implant",
+              "a device put inside the body by a surgeon"
+            ],
+            [
+              "drone",
+              "a small aircraft with no pilot inside"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Were going to + base verb + but = a plan that did not happen.",
+          "prompt": "We ___ release the app in March, but the review process took much longer than we thought.",
+          "answers": [
+            "were going to"
+          ],
+          "options": [
+            "would",
+            "are about to",
+            "will",
+            "were going to"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "Promised is past, and 2014 is seen from a past point, so will becomes would.",
+          "prompt": "Correct the sentence.",
+          "sentence": "In 2012 the designers promised that the new interface will be simpler by 2014.",
+          "answers": [
+            "In 2012 the designers promised that the new interface would be simpler by 2014."
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Harness the energy of = control and use it.",
+          "prompt": "Engineers are trying to ___ the energy of the tides to produce electricity.",
+          "options": [
+            "harness",
+            "implant",
+            "interface",
+            "displace"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2p-03-l3",
+      "title": "Will machines take our jobs?",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a long podcast discussion about artificial intelligence and work, and identify opinions and examples",
+        "Use nine words for predicting and debating the future (displace, upskill, envisage, plausible, speculate, dystopian, oversight)",
+        "Stress words correctly in technology word families and recognise spoken forms such as was gonna",
+        "Give a short debate speech with concession and rebuttal"
+      ],
+      "warmup": {
+        "intro": "Predictions about artificial intelligence range from wonderful to terrifying. Before you listen, think about which of these worries you take seriously: job losses, unfair decisions by machines, loss of privacy, or machines becoming too powerful.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "Plausible = seeming reasonable and possible.",
+            "prompt": "A prediction that sounds believable and possible is called ___.",
+            "options": [
+              "dystopian",
+              "plausible",
+              "proprietary",
+              "incremental"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "Displace = to force out and take the place of.",
+            "prompt": "In a discussion about technology and work, the phrase \"to displace workers\" means ___.",
+            "options": [
+              "to move workers to a new office",
+              "to give workers new training",
+              "to take the place of workers so that they lose their jobs",
+              "to pay workers more money"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "displace",
+          "pos": "verb",
+          "ipa": "/dɪsˈpleɪs/",
+          "definition": "to take the place of someone or something, so that they have to leave or stop being used",
+          "mn": "орон дээр нь орох, түлхэн гаргах; ажлаас нь хасагдахад хүргэх",
+          "examples": [
+            "Some analysts believe that automation will displace millions of routine jobs.",
+            "The new method has displaced older ways of printing."
+          ],
+          "collocations": [
+            "displace workers",
+            "displace jobs",
+            "be displaced by",
+            "displaced people"
+          ],
+          "synonyms": [
+            "replace",
+            "supplant"
+          ],
+          "antonyms": [],
+          "mistake": "Displace is not the same as dismiss. A worker is displaced by a machine or a trend, but dismissed (fired) by an employer.",
+          "note": "Formal-neutral. The noun is displacement. Displaced people can also mean refugees.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "upskill",
+          "pos": "verb",
+          "ipa": "/ʌpˈskɪl/",
+          "definition": "to teach workers new skills, or to learn new skills yourself, so that you can do a changing job",
+          "mn": "ажиллагсдад шинэ ур чадвар олгох, өөрийн ур чадварыг дээшлүүлэх",
+          "examples": [
+            "Employers will need to upskill their staff as software changes the way they work.",
+            "Many adults upskill in the evenings, after work."
+          ],
+          "collocations": [
+            "upskill staff",
+            "upskill workers",
+            "upskill yourself",
+            "an upskilling programme"
+          ],
+          "synonyms": [
+            "retrain",
+            "train"
+          ],
+          "antonyms": [],
+          "mistake": "Upskill is a verb. The noun is upskilling: 'an upskilling programme', not 'an upskill programme'.",
+          "note": "Business and education vocabulary, now common in news. Related word: reskill, to learn skills for a completely different job.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "anticipate",
+          "pos": "verb",
+          "ipa": "/ænˈtɪsɪpeɪt/",
+          "definition": "to expect that something will happen and be ready for it",
+          "mn": "урьдчилан таамаглах, урьдчилан бэлтгэх, хүлээж байх",
+          "examples": [
+            "Good designers anticipate problems before users notice them.",
+            "Nobody anticipated how quickly the app would spread."
+          ],
+          "collocations": [
+            "anticipate a problem",
+            "anticipate demand",
+            "anticipate needs",
+            "as anticipated"
+          ],
+          "synonyms": [
+            "expect",
+            "predict"
+          ],
+          "antonyms": [],
+          "mistake": "Anticipate does not simply mean 'look forward to'. It means to expect and prepare. Do not say 'I anticipate to see you'; say 'I look forward to seeing you'.",
+          "note": "More formal than expect. Anticipate is not followed by to + verb: anticipate problems, or anticipate (that) …",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "foresee",
+          "pos": "verb",
+          "ipa": "/fɔːˈsiː/",
+          "definition": "to know or expect, before it happens, that something will happen",
+          "mn": "урьдчилан харах, ирээдүйд болох зүйлийг мэдэх",
+          "examples": [
+            "Few experts could foresee the speed of the change.",
+            "I don't foresee any major problems with the launch."
+          ],
+          "collocations": [
+            "foresee problems",
+            "foresee difficulties",
+            "impossible to foresee",
+            "the foreseeable future"
+          ],
+          "synonyms": [
+            "predict",
+            "anticipate"
+          ],
+          "antonyms": [],
+          "mistake": "The past forms are foresaw and foreseen, not 'foreseed'. The usual fixed phrase is 'in the foreseeable future'.",
+          "note": "Formal-neutral. Often used in the negative: nobody could have foreseen it.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "envisage",
+          "pos": "verb",
+          "ipa": "/ɪnˈvɪzɪdʒ/",
+          "definition": "to imagine that something is possible or likely in the future",
+          "mn": "ирээдүйд болох боломжтой гэж төсөөлөх, зургаар харах",
+          "examples": [
+            "Few people envisaged that mobile phones would replace cameras.",
+            "The plan envisages a fully electric bus fleet by the end of the next decade."
+          ],
+          "collocations": [
+            "envisage a future",
+            "envisage a world",
+            "as originally envisaged",
+            "envisage + -ing"
+          ],
+          "synonyms": [
+            "imagine",
+            "foresee"
+          ],
+          "antonyms": [],
+          "mistake": "After envisage we use a noun, an -ing form or a that-clause, not to + verb: 'We envisage opening a branch', not 'We envisage to open a branch'.",
+          "note": "British English. American English prefers envision. Formal-neutral.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "plausible",
+          "pos": "adjective",
+          "ipa": "/ˈplɔːzəbl/",
+          "definition": "seeming reasonable and possible to believe",
+          "mn": "үнэмшилтэй, итгэмээр, боломжтой мэт",
+          "examples": [
+            "It is plausible that cars will drive themselves in most cities within twenty years.",
+            "Her explanation sounded plausible, but the data did not support it."
+          ],
+          "collocations": [
+            "a plausible explanation",
+            "a plausible scenario",
+            "a plausible excuse",
+            "perfectly plausible"
+          ],
+          "synonyms": [
+            "believable",
+            "credible"
+          ],
+          "antonyms": [
+            "implausible",
+            "far-fetched"
+          ],
+          "mistake": "Plausible means it seems believable, not that it is true. A plausible excuse can still be a lie.",
+          "note": "Neutral to formal. The negative form is implausible.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "speculate",
+          "pos": "verb",
+          "ipa": "/ˈspekjuleɪt/",
+          "definition": "to form an opinion or make a guess when you do not have all the facts",
+          "mn": "бүрэн баримтгүй байж таамаглах, таамаг дэвшүүлэх",
+          "examples": [
+            "Analysts speculate that the company will announce a new device in the autumn.",
+            "It is pointless to speculate about what the technology will look like in fifty years."
+          ],
+          "collocations": [
+            "speculate about",
+            "speculate that",
+            "wildly speculate",
+            "it is pointless to speculate"
+          ],
+          "synonyms": [
+            "guess",
+            "theorise"
+          ],
+          "antonyms": [],
+          "mistake": "Say speculate about or speculate on a topic, not 'speculate for'. The noun is speculation.",
+          "note": "In finance, to speculate also means to buy risky investments hoping to profit quickly.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dystopian",
+          "pos": "adjective",
+          "ipa": "/dɪsˈtəʊpiən/",
+          "definition": "describing an imagined society in which life is very bad, often because of technology or a harsh government",
+          "mn": "антиутопи, ирээдүй нь аймшигтай, технологи эсвэл дарангуйллаар хянагдсан нийгмийн",
+          "examples": [
+            "Many films present a dystopian future in which machines control humans.",
+            "Critics describe the constant tracking of citizens as dystopian."
+          ],
+          "collocations": [
+            "a dystopian future",
+            "a dystopian novel",
+            "a dystopian vision",
+            "dystopian society"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "utopian"
+          ],
+          "mistake": "Do not use dystopian for something that is merely unpleasant. It suggests a frightening society that is controlled or damaged. The noun is dystopia.",
+          "note": "Common in discussions of books, films and technology. The opposite is utopian.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "oversight",
+          "pos": "noun",
+          "ipa": "/ˈəʊvəsaɪt/",
+          "definition": "careful supervision of an activity to make sure it is done correctly; also, a mistake of not noticing something",
+          "mn": "хяналт, хянан шалгалт; мөн анзааралгүй орхигдуулсан алдаа",
+          "examples": [
+            "Artificial intelligence used in hospitals needs independent human oversight.",
+            "Leaving the date off the contract was an oversight."
+          ],
+          "collocations": [
+            "human oversight",
+            "regulatory oversight",
+            "independent oversight",
+            "an oversight committee"
+          ],
+          "synonyms": [
+            "supervision",
+            "monitoring"
+          ],
+          "antonyms": [],
+          "mistake": "Oversight has two almost opposite meanings: careful supervision, and a mistake made by not noticing. The context shows which meaning is used.",
+          "note": "Formal. The meaning supervision is typical in policy and technology debates; the meaning mistake is typical in business and everyday English.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [],
+      "pronunciation": "technology-word-stress",
+      "listening": {
+        "id": "l-ai-and-work",
+        "title": "Will artificial intelligence take our jobs?",
+        "kind": "podcast",
+        "context": "On the podcast Future Tense, the presenter Marcus talks to Dr Leila Hartmann, a researcher who studies how automation changes work.",
+        "speakers": [
+          {
+            "name": "Marcus",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Leila",
+            "voice": "female",
+            "accent": "en-IE"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Marcus",
+            "text": "Welcome back to Future Tense, the podcast about where technology is taking us. Today I'm joined by Dr Leila Hartmann, who studies how automation changes work. Leila, thanks for coming in."
+          },
+          {
+            "speaker": "Leila",
+            "text": "Thanks for having me, Marcus."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Let's start with the big fear. Will artificial intelligence displace millions of workers?"
+          },
+          {
+            "speaker": "Leila",
+            "text": "Well, I'd be careful with the word millions, because nobody can really foresee the numbers. What I can say is that some tasks will be automated and others won't. Ten years ago, plenty of experts were predicting that lorry drivers would be gone by now. And that hasn't happened. The technology works in demonstrations, but real roads are messy."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "So the predictions were too dramatic?"
+          },
+          {
+            "speaker": "Leila",
+            "text": "Often, yes. People tend to overestimate what will happen in two years, and underestimate what will happen in twenty. And they forget that new jobs appear. I mean, nobody anticipated that social media manager would be a career, for example."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Fair enough. But surely some jobs are more at risk than others?"
+          },
+          {
+            "speaker": "Leila",
+            "text": "Oh, sure. Routine, repetitive tasks, like entering data or checking simple documents, are the most exposed. Jobs that need judgement, creativity or physical care, like nursing, are much harder to automate. But even in the exposed jobs, what usually changes is the job itself, not whether it exists. A lawyer who uses software to search thousands of documents is still a lawyer."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Which brings us to skills. A lot of employers are talking about upskilling their staff."
+          },
+          {
+            "speaker": "Leila",
+            "text": "Yes, and I think that's the right instinct, but it only works if it's real. I've seen companies that were going to retrain everyone and ended up running a single one-hour online course. That's not upskilling, that's a box-ticking exercise. Proper training takes time and money, and workers need to be given hours for it, not just told to do it in the evenings."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Let me ask you to speculate a little. What does the workplace look like in, say, twenty years?"
+          },
+          {
+            "speaker": "Leila",
+            "text": "I'm reluctant to speculate too wildly, but I can envisage a world where most people work alongside an AI assistant, a bit like we work with spreadsheets today. The more plausible scenario isn't mass unemployment, it's uneven change: some regions and some groups gain a lot, and others get left behind."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "A lot of films show a dystopian version, with machines in control."
+          },
+          {
+            "speaker": "Leila",
+            "text": "They do, and I enjoy those films, but they distract us from the real risks, which are much more boring. A hospital buys a system that makes biased decisions, and nobody checks it. That's a problem of oversight, not of robots taking over."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "So what should governments do?"
+          },
+          {
+            "speaker": "Leila",
+            "text": "Three things, really. Require independent checks on systems that affect people's lives. Fund retraining properly. And collect good data on what's actually happening, so that policy is based on evidence rather than on fear or hype."
+          },
+          {
+            "speaker": "Marcus",
+            "text": "Dr Leila Hartmann, thank you."
+          },
+          {
+            "speaker": "Leila",
+            "text": "My pleasure."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the podcast mainly about?",
+            "options": [
+              "How to build a successful technology company",
+              "Why films about robots are dangerous",
+              "How to learn a new language at work",
+              "How artificial intelligence may change work, and what should be done about it"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "explanation": "She warns against the word millions, and says old predictions \"were too dramatic\" but also that tasks will change.",
+            "prompt": "What is Leila's general attitude to predictions about AI and jobs?",
+            "options": [
+              "Cautious: change is real, but predictions are often exaggerated.",
+              "Optimistic: nothing will change for most workers.",
+              "Alarmed: most jobs will disappear within ten years.",
+              "Uninterested: she thinks the subject is boring."
+            ],
+            "answer": 0
+          }
+        ],
+        "detail": [
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"Nobody can really foresee the numbers.\"",
+            "prompt": "Leila thinks it is easy to forecast how many workers will be displaced.",
+            "answer": "false"
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Why have lorry drivers not disappeared, according to Leila?",
+            "options": [
+              "Governments have banned driverless lorries.",
+              "The technology works in demonstrations, but real roads are messy.",
+              "Lorry drivers refused to learn new skills.",
+              "Companies decided that lorries were too expensive."
+            ],
+            "answer": 1
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"Underestimate what will happen in twenty [years].\"",
+            "prompt": "Leila says that people tend to underestimate long-term change.",
+            "answer": "true"
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"Routine, repetitive tasks, like entering data\".",
+            "prompt": "Which kind of tasks does Leila say are the most exposed to automation?",
+            "answers": [
+              "routine, repetitive tasks",
+              "routine and repetitive tasks",
+              "routine tasks",
+              "repetitive tasks",
+              "routine repetitive tasks"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"…ended up running a single one-hour online course.\"",
+            "prompt": "What is Leila's criticism of some company training schemes?",
+            "options": [
+              "They are too expensive for small firms.",
+              "They train people for jobs that no longer exist.",
+              "They give workers only a short online course instead of real training.",
+              "They are only offered to senior managers."
+            ],
+            "answer": 2
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Leila can envisage a world where most people work alongside an AI ___.",
+            "answers": [
+              "assistant"
+            ]
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "She gives the hospital as a hypothetical example only.",
+            "prompt": "Leila has worked in a hospital that bought a faulty AI system.",
+            "answer": "not_given"
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"…policy is based on evidence rather than on fear or hype.\"",
+            "prompt": "According to Leila, what should government policy be based on?",
+            "options": [
+              "The fears of the public",
+              "The wishes of technology companies",
+              "The predictions in popular films",
+              "Good evidence about what is really happening"
+            ],
+            "answer": 3
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "Fair enough.",
+            "meaning": "I accept your point.",
+            "mn": "Зөв шүү, ойлголоо."
+          },
+          {
+            "phrase": "messy",
+            "meaning": "complicated and not following clear rules (here: roads full of unpredictable situations)",
+            "mn": "эмх замбараагүй, төвөгтэй"
+          },
+          {
+            "phrase": "a box-ticking exercise",
+            "meaning": "something done only to show that a rule has been followed, without real effect",
+            "mn": "зөвхөн дүрэм биелүүлсэн дүр үзүүлэх албан ёсны үйлдэл"
+          },
+          {
+            "phrase": "left behind",
+            "meaning": "not sharing in progress or success that others enjoy",
+            "mn": "хөгжлөөс хоцорсон, ард нь үлдсэн"
+          },
+          {
+            "phrase": "I mean, …",
+            "meaning": "a filler used to explain or correct what you have just said",
+            "mn": "гэхдээ, тэгэхээр... (тайлбар нэмэх холбоо үг)"
+          },
+          {
+            "phrase": "hype",
+            "meaning": "exaggerated advertising or excitement about something new",
+            "mn": "хэт өргөссөн сурталчилгаа, шуугиан"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-slow-down-ai",
+        "type": "debate",
+        "prompt": "Debate speech. Motion: \"The development of artificial intelligence should be slowed down until safety rules are in place.\" Speak for or against the motion for about two minutes. Make two main arguments, concede one point made by the other side, and then rebut it.",
+        "promptMn": "Мэтгэлцээний үг. Санал: \"Аюулгүй байдлын дүрэм бий болтол хиймэл оюун ухааны хөгжлийг удаашруулах ёстой.\" Саналыг дэмжиж эсвэл эсэргүүцэж хоёр минут орчим ярь. Хоёр гол аргумент дэвшүүл, нөгөө талын нэг санааг хүлээн зөвшөөр, дараа нь үгүйсгэ.",
+        "points": [
+          "Open with a clear position",
+          "Argument 1 with an example",
+          "Argument 2 with an example",
+          "Concede a point from the other side and rebut it",
+          "Finish with a firm conclusion"
+        ],
+        "phrases": [
+          "I'd like to begin by saying…",
+          "One of the main reasons is that…",
+          "It is true that…, but…",
+          "I take the point that…, however…",
+          "Speculation is not evidence.",
+          "In conclusion, …"
+        ],
+        "targetWords": [
+          "oversight",
+          "displace",
+          "plausible",
+          "speculate",
+          "anticipate",
+          "dystopian",
+          "upskill"
+        ],
+        "prepSeconds": 90,
+        "speakSeconds": 120,
+        "sample": "I'd like to begin by saying that I'm against slowing down the development of artificial intelligence. One of the main reasons is that the technology is already helping people. Doctors use it to spot diseases earlier, and teachers use it to give students extra practice. If we slowed it down, those benefits would arrive later, and real patients would pay the price. Secondly, a slowdown would not work. Research would simply move to countries with fewer rules, and we would lose any influence over how it is used. It is true that some workers may be displaced, and I take the point that safety matters. However, the answer is not to stop. It is better to build independent oversight while the technology develops, and to upskill workers now, rather than speculate about disasters that may never happen. A dystopian future is possible, but it is not the most plausible one, and good rules can make it even less likely. In conclusion, we should regulate carefully, not freeze progress."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Envisage = imagine as possible or likely in the future.",
+          "prompt": "Which word means \"to imagine something as a possibility in the future\"?",
+          "options": [
+            "envisage",
+            "displace",
+            "upskill",
+            "speculate"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Speculate about = guess without enough facts. The preposition about points to speculate.",
+          "prompt": "I do not want to ___ about what the world will look like in fifty years; it is impossible to know.",
+          "answers": [
+            "speculate"
+          ],
+          "options": [
+            "anticipate",
+            "speculate",
+            "envisage",
+            "displace"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "explanation": "In words ending in -ion, the main stress falls on the syllable before the ending: innoVAtion.",
+          "prompt": "Where does the main stress fall in the word innovation?",
+          "options": [
+            "INnovation",
+            "inNOvation",
+            "innoVAtion",
+            "innovaTION"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "displace",
+              "to take the place of someone so they lose their position"
+            ],
+            [
+              "upskill",
+              "to teach or learn new skills for a changing job"
+            ],
+            [
+              "plausible",
+              "seeming reasonable and believable"
+            ],
+            [
+              "dystopian",
+              "describing an imagined society where life is very bad"
+            ],
+            [
+              "oversight",
+              "careful supervision to make sure something is done properly"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "In the other sentences oversight means supervision. Only the missing signature is a mistake.",
+          "prompt": "In which sentence does oversight mean \"a mistake made by not noticing something\"?",
+          "options": [
+            "The committee provides oversight of all new medicines.",
+            "Strong oversight can help to prevent fraud.",
+            "The charity needs independent oversight of its spending.",
+            "The missing signature was an oversight, and we apologise for the delay."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "explanation": "Anticipate is not followed by to + verb. Use a noun or an -ing form (or choose expect to see).",
+          "prompt": "Correct the sentence.",
+          "sentence": "Analysts anticipate to see rapid growth in drone deliveries.",
+          "answers": [
+            "Analysts anticipate rapid growth in drone deliveries.",
+            "Analysts anticipate seeing rapid growth in drone deliveries.",
+            "Analysts expect to see rapid growth in drone deliveries."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-03-l4",
+      "title": "At the frontier: argue for caution or for speed",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Write an argumentative essay with a clear position, concession and a balanced conclusion",
+        "Say that something is close or likely in formal writing (be about to, be on the verge of, be set to, be poised to, be projected to)",
+        "Use nine words and six phrases for talking about risk, adoption and change"
+      ],
+      "warmup": {
+        "intro": "Some people queue overnight for every new gadget; others wait for years before they trust a new technology. Which type are you, and what are the advantages of each approach? Try the questions, then look at the vocabulary.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "An early adopter tries a new technology first.",
+            "prompt": "A person who starts using a new technology before most other people is called an ___.",
+            "options": [
+              "early adopter",
+              "unforeseen user",
+              "outdated sceptic",
+              "incremental pilot"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "gap",
+            "skill": "grammar",
+            "explanation": "On the verge of + -ing form (or noun).",
+            "prompt": "Researchers say they are on the verge ___ a vaccine that protects against several diseases at once.",
+            "answers": [
+              "of developing"
+            ],
+            "options": [
+              "to develop",
+              "of developing",
+              "for developing",
+              "at develop"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "adoption",
+          "pos": "noun",
+          "ipa": "/əˈdɒpʃn/",
+          "definition": "the act of starting to use something new, especially a technology, method or policy",
+          "mn": "шинэ технологи, арга, бодлогыг хэрэглээнд нэвтрүүлэх, хүлээн авах",
+          "examples": [
+            "The adoption of electronic payments has been slower in rural areas.",
+            "Wider adoption of the technology depends on lower prices."
+          ],
+          "collocations": [
+            "widespread adoption",
+            "rapid adoption",
+            "the adoption of",
+            "an adoption rate"
+          ],
+          "synonyms": [
+            "uptake",
+            "introduction"
+          ],
+          "antonyms": [],
+          "mistake": "The noun of adopt is adoption, not 'adoptation'. Adoption of a child is a different meaning.",
+          "note": "Formal-neutral. Typical in reports about technology, policy and business.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "early adopter",
+          "pos": "noun",
+          "ipa": "/ˌɜːli əˈdɒptə(r)/",
+          "definition": "a person who starts using a new product or technology before most other people do",
+          "mn": "шинэ бүтээгдэхүүн, технологийг бусдаас түрүүлж хэрэглэж эхэлсэн хүн",
+          "examples": [
+            "Early adopters often pay high prices for products that still have faults.",
+            "He is a typical early adopter: he queues overnight for every new phone."
+          ],
+          "collocations": [
+            "a typical early adopter",
+            "tech early adopters",
+            "early adopters of",
+            "attract early adopters"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not say 'first user' or 'early user'. The fixed term is early adopter (the noun adoption is related).",
+          "note": "Common in marketing and technology writing. Neutral. The usual opposites are mainstream users and, less politely, laggards.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "sceptic",
+          "pos": "noun",
+          "ipa": "/ˈskeptɪk/",
+          "definition": "a person who doubts claims or ideas that most people accept, and asks for proof",
+          "mn": "эргэлзэгч, нотлох баримт шаарддаг, батлагдаагүй зүйлд итгэдэггүй хүн",
+          "examples": [
+            "Even the sceptics admitted that the trial results were impressive.",
+            "I'm a bit of a sceptic when it comes to promises about fully self-driving cars."
+          ],
+          "collocations": [
+            "a sceptic about",
+            "a technology sceptic",
+            "a climate sceptic",
+            "remain sceptical"
+          ],
+          "synonyms": [
+            "doubter"
+          ],
+          "antonyms": [],
+          "mistake": "A sceptic is not the same as a cynic. A sceptic wants evidence; a cynic assumes the worst. The /sk/ sound is hard: /ˈskeptɪk/, not /ˈseptɪk/.",
+          "note": "British spelling: sceptic, sceptical. American spelling: skeptic, skeptical.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dilemma",
+          "pos": "noun",
+          "ipa": "/dɪˈlemə/",
+          "definition": "a difficult situation in which you must choose between two possibilities that are both unattractive",
+          "mn": "хоёр сонголтын аль нь ч таагүй, сонгоход хэцүү байдал",
+          "examples": [
+            "Doctors face a dilemma when a new treatment is promising but unproven.",
+            "The company was in a dilemma: release the product early, or delay it and lose customers."
+          ],
+          "collocations": [
+            "face a dilemma",
+            "be in a dilemma",
+            "a moral dilemma",
+            "pose a dilemma"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A dilemma is a hard choice, not just any problem. Do not say 'solve a dilemma'; say 'resolve' or 'face' a dilemma. The second pronunciation /daɪˈlemə/ is also correct.",
+          "note": "Neutral to formal. There is no common adjective, so say a real dilemma or a difficult choice.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "frontier",
+          "pos": "noun",
+          "ipa": "/ˈfrʌntɪə(r)/",
+          "definition": "the limit of what is known, or the area in which new discoveries are being made; also, a border between countries",
+          "mn": "мэдлэгийн хязгаар, шинэ нээлтийн шинэ салбар; мөн улс хоорондын хил",
+          "examples": [
+            "Space tourism is the next frontier for private companies.",
+            "Researchers are pushing back the frontiers of medicine."
+          ],
+          "collocations": [
+            "the frontiers of science",
+            "push back the frontiers",
+            "a new frontier",
+            "at the frontier of"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Say 'at the frontier of science', not 'in the frontier'. The word is stressed on the first syllable: /ˈfrʌntɪə/.",
+          "note": "In the sense of a border between two countries, frontier is formal; border is the everyday word. The figurative sense is common in science and business.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "unforeseen",
+          "pos": "adjective",
+          "ipa": "/ˌʌnfɔːˈsiːn/",
+          "definition": "not expected or predicted before it happened",
+          "mn": "урьдчилан тооцоолоогүй, санаанд оромгүй",
+          "examples": [
+            "The project was delayed because of unforeseen technical problems.",
+            "New technologies often have unforeseen side effects."
+          ],
+          "collocations": [
+            "unforeseen circumstances",
+            "unforeseen consequences",
+            "unforeseen delays",
+            "an unforeseen problem"
+          ],
+          "synonyms": [
+            "unexpected",
+            "unanticipated"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse unforeseen (not predicted) with unseen (not seen). The main stress stays on SEEN.",
+          "note": "Formal-neutral. Very common in contracts and announcements: due to unforeseen circumstances.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "outpace",
+          "pos": "verb",
+          "ipa": "/ˌaʊtˈpeɪs/",
+          "definition": "to move or develop faster than someone or something else",
+          "mn": "бусдаас хурдан урагшлах, түрүүлж давах, хурдацаараа илүү байх",
+          "examples": [
+            "Technology is outpacing the laws that were designed to control it.",
+            "Demand for batteries has outpaced supply for years."
+          ],
+          "collocations": [
+            "outpace demand",
+            "outpace competitors",
+            "outpace growth",
+            "be outpaced by"
+          ],
+          "synonyms": [
+            "outstrip",
+            "overtake"
+          ],
+          "antonyms": [],
+          "mistake": "Outpace takes a direct object: 'outpace the law', not 'outpace than the law' or 'outpace to the law'.",
+          "note": "Formal-neutral. Outstrip is a close synonym in business writing.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "spin-off",
+          "pos": "noun",
+          "ipa": "/ˈspɪn ɒf/",
+          "definition": "a useful product or benefit that comes from a project that was made for a different purpose; also a new company created from a larger one",
+          "mn": "өөр зорилгоор хийсэн төслөөс гарсан ашигтай дагалдах бүтээгдэхүүн; томоос салбарласан компани",
+          "examples": [
+            "Many everyday products began as spin-offs from space research.",
+            "The university created a spin-off company to sell the technology."
+          ],
+          "collocations": [
+            "a spin-off company",
+            "a commercial spin-off",
+            "a spin-off from",
+            "a spin-off product"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The noun has a hyphen (a spin-off); the verb is two words without a hyphen (to spin off).",
+          "note": "Also used for a TV programme made from a successful series. Neutral.",
+          "level": "B2+",
+          "difficulty": 3
+        },
+        {
+          "word": "backfire",
+          "pos": "verb",
+          "ipa": "/ˌbækˈfaɪə(r)/",
+          "definition": "to have the opposite result from the one that was intended",
+          "mn": "санаснаас эсрэг үр дагавар авчрах, буруу эргэх",
+          "examples": [
+            "The plan to ban the app backfired and made it even more popular.",
+            "Rushing the launch backfired when the software crashed on the first day."
+          ],
+          "collocations": [
+            "backfire on someone",
+            "the plan backfired",
+            "a policy could backfire",
+            "it may well backfire"
+          ],
+          "synonyms": [
+            "rebound",
+            "go wrong"
+          ],
+          "antonyms": [],
+          "mistake": "Backfire has no object. Say 'The plan backfired', not 'The plan backfired us'. With a person we use backfire on: 'It backfired on the company'.",
+          "note": "Also the noise a car engine makes. Neutral; common in news and business writing.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "pave the way for",
+          "meaning": "to make something possible or easier in the future",
+          "mn": "ирээдүйд ямар нэг зүйл бий болоход зам тавьж өгөх, нөхцөл бүрдүүлэх",
+          "register": "neutral",
+          "whenToUse": "When you want to say that one event or discovery made later progress possible. Natural in speech and writing; pave the way for + noun or -ing.",
+          "example": "The pilot study paved the way for a national programme."
+        },
+        {
+          "phrase": "back to the drawing board",
+          "meaning": "we must start planning again because the first attempt failed",
+          "mn": "бүтэлгүйтсэний дараа дахин шинээр төлөвлөж эхлэх",
+          "register": "informal",
+          "whenToUse": "After a plan or design has failed. Common in speech and informal writing; not usual in a formal report.",
+          "example": "The prototype overheated, so it was back to the drawing board."
+        },
+        {
+          "phrase": "ahead of its time",
+          "meaning": "so modern or advanced that people were not ready for it",
+          "mn": "цаг үеэсээ түрүүлсэн, тухайн үедээ хэт дэвшилтэт",
+          "register": "neutral",
+          "whenToUse": "When a product or idea was good but failed because the world was not ready. Also ahead of your time (for a person).",
+          "example": "The design was ahead of its time, and almost nobody bought it."
+        },
+        {
+          "phrase": "it's early days",
+          "meaning": "it is too soon to know how things will turn out",
+          "mn": "үр дүнг мэдэхэд хэтэрхий эрт байна",
+          "register": "spoken",
+          "whenToUse": "When a trial or project has only just started. Mostly British, spoken. Often followed by yet: It's early days yet.",
+          "example": "The first results look promising, but it's early days."
+        },
+        {
+          "phrase": "only time will tell",
+          "meaning": "we cannot know the result until later",
+          "mn": "цаг хугацаа харуулна, одоо мэдэх аргагүй",
+          "register": "neutral",
+          "whenToUse": "When the future is uncertain and speculation would not help. Natural in speech and in essays; often ends a paragraph.",
+          "example": "Will the technology change how we live? Only time will tell."
+        },
+        {
+          "phrase": "a game-changer",
+          "meaning": "something that completely changes how a situation or industry works",
+          "mn": "нөхцөл байдлыг бүхэлд нь өөрчилдөг зүйл",
+          "register": "informal",
+          "whenToUse": "In speech, news and marketing for a big change. Slightly overused, so do not use it for everyday improvements.",
+          "example": "Cheap solar power could be a real game-changer for rural areas."
+        }
+      ],
+      "grammar": "about-to-verge-predictions",
+      "writing": {
+        "id": "w-adopt-technology",
+        "type": "essay_argument",
+        "prompt": "Write an argumentative essay (250-300 words) in response to this question: \"Should societies adopt new technologies quickly, or cautiously?\" State your position, give arguments on both sides, answer the strongest opposing argument and finish with a balanced conclusion. Use at least five words from this lesson and at least two structures from the grammar section (be on the verge of, be set to, be poised to, be projected to, be about to).",
+        "promptMn": "Дараах асуултад хариулсан аргументат эссэ (250-300 үг) бич: \"Нийгэм шинэ технологийг хурдан хүлээн авах уу, болгоомжтой хүлээн авах уу?\" Байр сууриа тодорхой хэл, хоёр талын аргумент өг, хамгийн хүчтэй эсрэг аргументад хариул, тэнцвэртэй дүгнэлтээр төгсгө. Энэ хичээлийн дор хаяж таван үг, дүрмийн хэсгээс дор хаяж хоёр бүтэц хэрэглэ.",
+        "register": "academic",
+        "minWords": 250,
+        "maxWords": 300,
+        "points": [
+          "Introduction: state the question and your position",
+          "Argument for adopting quickly (benefits, competition)",
+          "Argument for caution (risk, unforeseen consequences)",
+          "Concession and rebuttal of the strongest opposing point",
+          "Conclusion with a balanced recommendation"
+        ],
+        "phrases": [
+          "In my view, …",
+          "The case for … is strong. However, …",
+          "It is true that …, but …",
+          "Sceptics are right to …",
+          "The sensible solution is to …",
+          "In conclusion, …"
+        ],
+        "targetWords": [
+          "adoption",
+          "early adopter",
+          "sceptic",
+          "dilemma",
+          "frontier",
+          "unforeseen",
+          "outpace",
+          "backfire"
+        ],
+        "sample": "New technologies arrive faster than ever, and every society must decide how quickly to embrace them. In my view, a cautious but active approach is wiser than either rushing ahead or refusing to change.\n\nThe case for speed is strong. Countries with a high proportion of early adopters often gain an advantage: they attract investment, train skilled workers and set the standards that others follow. Medicine is on the verge of treatments that were unthinkable a generation ago, and delay could cost lives. Moreover, many everyday products began as spin-offs from earlier research, so progress in one field often benefits others. New systems also improve through use, because real-world feedback reveals flaws that laboratories cannot.\n\nHowever, speed carries risks that are easy to underestimate. Widespread adoption without proper testing can backfire: a payment system that excludes older citizens, or software that makes biased decisions, can harm thousands of people before anyone notices. Technology also tends to outpace the law, so harmful practices may continue simply because no rule yet forbids them. Sceptics are therefore right to ask for evidence, even if they are sometimes accused of standing in the way of progress.\n\nThe sensible solution is to pilot new technologies on a small scale, publish the results and keep independent oversight in place as they spread. This approach faces a dilemma, since slow regulation may allow competitors to move first. Yet the cost of occasionally being second is far smaller than the cost of a serious, unforeseen failure.\n\nIn conclusion, societies should not be afraid of the frontier, but they should cross it carefully. Speed matters; trust matters more, and trust is built by evidence."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "A sceptic is someone who doubts and asks for proof.",
+          "prompt": "Even the ___, who had doubted the technology for years, admitted that the results were impressive.",
+          "answers": [
+            "sceptics"
+          ],
+          "options": [
+            "early adopters",
+            "spin-offs",
+            "sceptics",
+            "frontiers"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "The plan backfired = it produced the opposite effect.",
+          "prompt": "Which verb means \"to have the opposite result from the one that was intended\"?",
+          "options": [
+            "outpace",
+            "pave",
+            "envisage",
+            "backfire"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "adoption",
+              "the act of starting to use something new"
+            ],
+            [
+              "dilemma",
+              "a difficult choice between two unattractive options"
+            ],
+            [
+              "frontier",
+              "the limit of what is known, where new discoveries are made"
+            ],
+            [
+              "unforeseen",
+              "not expected or predicted"
+            ],
+            [
+              "spin-off",
+              "a useful product that comes from a project with another purpose"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "On the verge of + noun or -ing form.",
+          "prompt": "The two firms are on the verge ___ a merger that could create the largest supplier in the region.",
+          "answers": [
+            "of"
+          ],
+          "options": [
+            "of",
+            "to",
+            "for",
+            "at"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "explanation": "Outpace takes a direct object; no than.",
+          "prompt": "Correct the sentence.",
+          "sentence": "Technology is outpacing than the laws that are meant to control it.",
+          "answers": [
+            "Technology is outpacing the laws that are meant to control it.",
+            "Technology is outpacing the laws that are intended to control it."
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Only time will tell = the result will become clear only in the future.",
+          "prompt": "What does \"Will the technology change how we live? Only time will tell.\" mean?",
+          "options": [
+            "The technology has already changed our lives.",
+            "We cannot know the answer yet.",
+            "Time is the most important factor in technology.",
+            "The answer is very obvious."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-future-schedule",
+      "title": "Why the Future Rarely Arrives on Schedule",
+      "genre": "article",
+      "source": "Opinion column, technology supplement",
+      "text": [
+        "Every generation has its own picture of the future. In the middle of the twentieth century, popular magazines and exhibitions often promised that by the year 2000 families would commute in personal aircraft, eat meals in pill form and take their holidays on the Moon. None of this happened. Yet it would be a mistake to laugh at those forecasters. Many of them were serious engineers, and some of their predictions were remarkably accurate, including video calls, online shopping and portable computers.",
+        "Why, then, do forecasts so often miss? One reason is that people extend the present in a straight line. If cars had become faster every decade, surely they would soon become flying machines? What this overlooks is that technologies meet limits, and that the limits are often not technical but social. A flying car may be physically possible, but it would need air-traffic control for millions of drivers, new insurance rules and a great deal of public trust. Each of these hurdles moves far more slowly than a laboratory.",
+        "A second reason is that forecasters concentrate on the machine rather than on its use. The designers of early mobile phones were focused on voice calls; few anticipated that the most important features would be sending short written messages, sharing photographs and finding a street. Uses of this kind emerge only after millions of people have experimented with a new tool, which is why the most significant effects of a technology are usually unforeseen.",
+        "Timing is a third problem. A prediction can be right about the direction and wrong about the date. Virtual-reality headsets, for example, were once expected to be in every home within a few years. The idea was plausible, and decades later versions of the technology are widely available, but the journey took far longer than enthusiasts had promised. Early excitement, known as hype, raises expectations beyond what the first products can deliver. Disappointment follows, and the technology is declared a failure, only to return quietly when it has become cheaper and more practical.",
+        "None of this suggests that forecasting is pointless. Careful analysts distinguish between what is possible, what is plausible and what is probable, and they give ranges rather than single dates. They also ask who would have to change their behaviour for a prediction to come true. A device that requires nobody to change their habits can spread quickly; one that demands new habits, new laws or new infrastructure will usually be slower than its inventors hope.",
+        "The sensible reader of predictions, then, is neither a believer nor a cynic. When a company announces that a revolution is just about to begin, it is worth asking three questions: what exactly will be different, who will pay for it, and what will people have to give up? If the answers are vague, the revolution may well be postponed once again."
+      ],
+      "glossary": [
+        {
+          "term": "commute",
+          "meaning": "to travel regularly between home and work",
+          "mn": "ажил руугаа өдөр тутам явах"
+        },
+        {
+          "term": "overlook",
+          "meaning": "to fail to notice or consider something",
+          "mn": "анзаарахгүй өнгөрөх, үл тоох"
+        },
+        {
+          "term": "enthusiast",
+          "meaning": "a person who is very interested in a subject or activity",
+          "mn": "урам зоригтой сонирхогч"
+        },
+        {
+          "term": "cynic",
+          "meaning": "a person who believes that people and ideas are never as good as they are said to be",
+          "mn": "бүхнийг мууд тооцдог хардагч"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "explanation": "The article gives three reasons for failure and ends by explaining how to read predictions sensibly.",
+          "prompt": "What is the main point of the writer's argument?",
+          "options": [
+            "Forecasters in the twentieth century were not serious engineers.",
+            "Virtual reality is a technology that failed completely.",
+            "Technology forecasts often fail because of how people think about change, but they are still worth making carefully.",
+            "Companies should stop announcing new technologies."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "Paragraph 1 lists video calls, online shopping and portable computers.",
+          "prompt": "Some predictions made in the middle of the twentieth century turned out to be accurate.",
+          "answer": "true"
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "\"It would be a mistake to laugh at those forecasters.\"",
+          "prompt": "The writer believes that the forecasters of the twentieth century were foolish.",
+          "answer": "false"
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "The writer discusses social limits but says nothing about bans.",
+          "prompt": "Governments have banned personal aircraft in most countries.",
+          "answer": "not_given"
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "\"the limits are often not technical but social\".",
+          "prompt": "According to the writer, what kind of limits are often more important than technical ones?",
+          "answers": [
+            "social",
+            "social limits",
+            "social ones"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Match each paragraph with its main idea.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "Forecasters extend the present in a straight line"
+            ],
+            [
+              "Paragraph 3",
+              "Forecasters focus on the machine, not on how it will be used"
+            ],
+            [
+              "Paragraph 4",
+              "A prediction may be right about the direction but wrong about the date"
+            ],
+            [
+              "Paragraph 5",
+              "Careful analysts give ranges and ask who has to change their behaviour"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "explanation": "\"Early excitement, known as hype, raises expectations beyond what the first products can deliver.\"",
+          "prompt": "In paragraph 4, what does the word \"hype\" refer to?",
+          "options": [
+            "the cost of a new technology",
+            "a government rule about new technology",
+            "the first version of a product",
+            "exaggerated excitement about a new technology"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "explanation": "Paragraph 5: it \"can spread quickly\" while devices that demand new habits are usually slower.",
+          "prompt": "What can be inferred about a device that requires nobody to change their habits?",
+          "options": [
+            "It is likely to spread more quickly than a device that requires new habits.",
+            "It will become cheaper than other devices.",
+            "It will be forgotten after a short time.",
+            "It is probably less useful than other devices."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "purpose",
+          "explanation": "The paragraph recommends three questions to ask when a company announces a revolution.",
+          "prompt": "What is the writer's purpose in the last paragraph?",
+          "options": [
+            "To announce a new revolution in technology",
+            "To suggest questions that a reader can use to judge announcements",
+            "To criticise all technology companies",
+            "To explain how virtual reality works"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Forecasts often fail because people assume {1} change, ignore the way a machine will actually be {2}, and misjudge the {3} of its arrival.",
+          "bank": [
+            "steady",
+            "used",
+            "timing",
+            "cheap",
+            "banned"
+          ],
+          "answers": [
+            "steady",
+            "used",
+            "timing"
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-smart-glasses",
+      "title": "The glasses that were late",
+      "kind": "interview",
+      "context": "On a radio programme about start-ups, the presenter Priya talks to Daniel Okafor, the founder of an invented company that makes smart glasses for cyclists, about a delayed launch.",
+      "speakers": [
+        {
+          "name": "Priya",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Daniel",
+          "voice": "male",
+          "accent": "en-US"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Priya",
+          "text": "Welcome to Making It, the programme about people who turn ideas into products. My guest today is Daniel Okafor, the founder of a small company that makes smart glasses for cyclists. Daniel, welcome."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Thanks, Priya. Good to be here."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Now, I read that your first model was supposed to go on sale two years ago. What happened?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Ah, yes. Well, we were going to launch in the spring. We'd built a working prototype, we had the investors lined up, and we were about to place the first big order with the factory when our testers told us the display was almost impossible to read in bright sunlight."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Which is a bit of a problem for cycling glasses."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Exactly. It was the one thing nobody had foreseen, because we'd tested everything indoors. So it was back to the drawing board. We had to redesign the lens, and that took nine months."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Did you ever think about giving up?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Honestly, yes, around month six. We'd run out of money, and my co-founder was due to start a new job. But then a small cycling club offered to test the new lens for free, and their feedback was brilliant. It reminded us why we'd started."
+        },
+        {
+          "speaker": "Priya",
+          "text": "And the glasses are on sale now. Did the delay turn out to be a good thing?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "I'd say so, yes. If we'd launched on time, we'd have sold maybe a few hundred pairs, and half of them would have come back. The delay gave us a better product, and a better reputation."
+        },
+        {
+          "speaker": "Priya",
+          "text": "What would you tell other founders?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Two things. Firstly, test in the real world as early as you can, not just in the lab. And secondly, tell your customers the truth about delays. People are far more forgiving than you'd expect, as long as you're honest."
+        },
+        {
+          "speaker": "Priya",
+          "text": "And what's next? Are you on the verge of launching anything new?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Well, we're about to start trials of a version for runners, but I'm not going to promise a date this time!"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Very wise. Daniel Okafor, thank you."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Thank you."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How to cycle safely in bright sunlight",
+            "Why investors prefer hardware to software",
+            "A start-up whose launch was delayed, and what the founder learned",
+            "How to choose a factory for a new product"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "explanation": "\"The delay gave us a better product, and a better reputation.\"",
+          "prompt": "How does Daniel feel about the delay now?",
+          "options": [
+            "He deeply regrets it and would change everything.",
+            "He is angry with the testers.",
+            "He thinks the delay was not important.",
+            "It turned out to be useful, because the product improved."
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why did the original launch plan fail?",
+          "options": [
+            "Testers found that the display could not be read in bright sunlight.",
+            "The factory refused the order.",
+            "The investors withdrew their money.",
+            "The glasses were too heavy for cyclists."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"…redesign the lens, and that took nine months.\"",
+          "prompt": "How long did it take to redesign the lens?",
+          "answers": [
+            "nine months",
+            "9 months",
+            "nine"
+          ]
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"We'd tested everything indoors.\"",
+          "prompt": "The team had tested the glasses outdoors before the problem appeared.",
+          "answer": "false"
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"Honestly, yes, around month six.\"",
+          "prompt": "Daniel thought about giving up at one stage.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What encouraged the team to continue?",
+          "options": [
+            "A large company offered to buy the start-up.",
+            "A cycling club offered to test the new lens for free.",
+            "The government gave them a grant.",
+            "Their co-founder returned to the company."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Daniel advises founders to test in the ___ world as early as they can.",
+          "answers": [
+            "real"
+          ]
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"I'm not going to promise a date this time!\"",
+          "prompt": "Daniel has announced a launch date for the version for runners.",
+          "answer": "false"
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "He talks about the reputation and quality, not about profit.",
+          "prompt": "Daniel earned a large profit in the first year of sales.",
+          "answer": "not_given"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "lined up",
+          "meaning": "arranged and ready",
+          "mn": "бэлтгэж, зохион байгуулсан"
+        },
+        {
+          "phrase": "back to the drawing board",
+          "meaning": "having to start planning again after a failure",
+          "mn": "бүтэлгүйтсэний дараа дахин эхнээс төлөвлөх"
+        },
+        {
+          "phrase": "run out of money",
+          "meaning": "to have no money left",
+          "mn": "мөнгө дуусах"
+        },
+        {
+          "phrase": "as long as",
+          "meaning": "on condition that",
+          "mn": "... байх тохиолдолд, ... л бол"
+        },
+        {
+          "phrase": "turn out to be",
+          "meaning": "to prove to be something, in the end",
+          "mn": "эцэст нь ... болж хувирах"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-report-scheduling",
+      "type": "report",
+      "prompt": "Your company, Norvale Freight (an invented logistics firm), is about to test an automated scheduling system called RouteWise in one depot. Write a short report (200-250 words) for the management team. Describe the expected benefits, explain two risks, and recommend what the company should do next. Use at least four words from this module and at least two structures such as be set to, be expected to, be on the verge of or be poised to.",
+      "promptMn": "Таны компани Norvale Freight (зохиомол ачаа тээврийн фирм) RouteWise гэх автомат хуваарийн системийг нэг агуулахад туршихаар болж байна. Удирдлагын багт зориулсан богино тайлан (200-250 үг) бич. Хүлээгдэж буй ашиг тусыг тайлбарла, хоёр эрсдэлийг тайлбарла, цаашид юу хийхийг зөвлө. Энэ модулийн дор хаяж дөрвөн үг болон be set to, be expected to, be on the verge of, be poised to зэрэг бүтцээс дор хаяж хоёрыг хэрэглэ.",
+      "register": "professional",
+      "minWords": 200,
+      "maxWords": 250,
+      "points": [
+        "Introduction: purpose of the report",
+        "Benefits (with a source for any figure)",
+        "Two risks",
+        "Recommendations: pilot, oversight, training"
+      ],
+      "phrases": [
+        "This report assesses…",
+        "The system is expected to…",
+        "There is a risk that…",
+        "We recommend that…",
+        "It would be advisable to…"
+      ],
+      "targetWords": [
+        "pilot",
+        "oversight",
+        "upskill",
+        "displace",
+        "backfire",
+        "proprietary"
+      ],
+      "sample": "Introduction\nThis report assesses whether Norvale Freight should introduce RouteWise, an automated scheduling system that is set to be tested in our northern depot next month, and recommends how to proceed.\n\nBenefits\nThe software is expected to reduce empty journeys and cut fuel costs. The supplier projects savings of about ten per cent in the first year, although this figure comes from the supplier and has not been independently checked. Dispatchers would spend less time on routine planning and more time solving problems for customers.\n\nRisks\nFirst, the system relies on accurate data, so errors in our records could lead to poor decisions. Second, drivers may fear that software will control their working patterns; if the introduction is badly handled, the scheme could backfire and damage morale. In addition, the supplier's technology is proprietary, so we would depend on one company for updates.\n\nRecommendations\nWe recommend a six-month pilot in one depot, with independent oversight of the results. Staff should be consulted before the pilot begins and offered training, so that dispatchers can upskill rather than feel displaced. If the pilot meets its targets, the company will be well placed to extend the system to all depots. If not, it will be back to the drawing board, but at a small cost."
+    },
+    "speaking": {
+      "id": "t-technology-decade",
+      "type": "presentation",
+      "prompt": "Give a short presentation (about two minutes): \"A technology that is poised to change everyday life in the next ten years.\" Describe the technology, explain who will benefit, mention one risk or unforeseen consequence, and say whether you are optimistic or cautious.",
+      "promptMn": "Хоёр минут орчим богино илтгэл тавь: \"Ойрын арван жилд өдөр тутмын амьдралыг өөрчлөхөд бэлэн болсон технологи\". Технологиа тайлбарла, хэн ашигтай болохыг тайлбарла, нэг эрсдэл эсвэл урьдчилан тооцоолоогүй үр дагаврыг дурд, өөдрөг үү, болгоомжтой юу гэдгээ хэл.",
+      "points": [
+        "Introduce the technology and why you chose it",
+        "Explain who will benefit and how",
+        "Mention one risk or unforeseen consequence",
+        "Give your overall view"
+      ],
+      "phrases": [
+        "I would like to talk about…",
+        "is poised to…",
+        "is expected to…",
+        "One potential drawback is…",
+        "Overall, I am… about…"
+      ],
+      "targetWords": [
+        "poised",
+        "set to",
+        "adoption",
+        "unforeseen",
+        "oversight",
+        "plausible"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "I'd like to talk about electronic health records that use artificial intelligence to help doctors. The idea is simple: a system reads a patient's history and suggests possible diagnoses, so that doctors spend less time on paperwork and more time with patients. In my view this technology is poised to change healthcare within ten years, because hospitals everywhere are short of staff and under pressure to cut waiting times. Patients should benefit most, since mistakes would be spotted earlier. Elderly people living in remote areas could also be helped by remote check-ups. However, there is a risk. If the system learns from incomplete data, it may make unfair decisions, and doctors could trust it too much. That is why independent oversight is essential. Overall, I'm cautiously optimistic: the adoption of this technology is plausible and desirable, as long as it is tested carefully."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "explanation": "Was / were about to + verb = on the point of doing it; the interruption stopped it.",
+        "prompt": "We were about to sign the contract when the buyer withdrew. What does this tell us?",
+        "options": [
+          "We signed the contract after the buyer left.",
+          "We had decided not to sign.",
+          "We almost signed the contract, but did not.",
+          "We will sign the contract soon."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "explanation": "A prediction seen from the past: would + base verb.",
+        "prompt": "She was sure that her design ___ the competition, and she was right.",
+        "answers": [
+          "would win"
+        ],
+        "options": [
+          "will win",
+          "is winning",
+          "has won",
+          "would win"
+        ]
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "explanation": "After said, is going to becomes was going to (or will becomes would).",
+        "prompt": "Correct the sentence.",
+        "sentence": "They said that the new app is going to be free the following month.",
+        "answers": [
+          "They said that the new app was going to be free the following month.",
+          "They said that the new app would be free the following month."
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "Nurture = care for and encourage something so that it develops.",
+        "prompt": "The government wants to ___ innovation by offering tax advantages to start-ups.",
+        "options": [
+          "nurture",
+          "stifle",
+          "outpace",
+          "displace"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "explanation": "Passive of predict: is predicted to + verb, or It is predicted that + clause.",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "Analysts predict that global demand for drones will triple by 2035.",
+        "keyword": "predicted",
+        "answers": [
+          "Global demand for drones is predicted to triple by 2035.",
+          "It is predicted that global demand for drones will triple by 2035."
+        ]
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "explanation": "Be set to + base verb = scheduled or expected to happen.",
+        "prompt": "The start-up is ___ to launch in three countries next spring, according to its chief executive.",
+        "answers": [
+          "set"
+        ],
+        "options": [
+          "verge",
+          "set",
+          "brink",
+          "point"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "A dilemma is a difficult choice between two unattractive options.",
+        "prompt": "The company is in a ___: it can release the product now with a few faults, or wait and risk losing customers to a rival.",
+        "options": [
+          "frontier",
+          "spin-off",
+          "dilemma",
+          "hype"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "explanation": "On the verge of + -ing form (or noun).",
+        "prompt": "Tap the part of the sentence that contains the mistake.",
+        "segments": [
+          "The scientists",
+          "were on the verge",
+          "to announce",
+          "a breakthrough in battery design."
+        ],
+        "wrongIndex": 2,
+        "correction": "of announcing"
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "explanation": "foresee, foresaw, foreseen.",
+        "prompt": "Nobody could have ___ how quickly the technology would spread. (foresee)",
+        "answers": [
+          "foreseen"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "Unforeseen = not predicted, so unexpected.",
+        "prompt": "Which word is closest in meaning to \"unforeseen\"?",
+        "options": [
+          "unseen",
+          "unwanted",
+          "unfinished",
+          "unexpected"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "words",
+        "skill": "vocabulary",
+        "distractors": [
+          "backfire"
+        ],
+        "explanation": "Backfire is intransitive: the plan backfired.",
+        "prompt": "Put the words in order to make a sentence.",
+        "answer": "The plan was supposed to save money, but it backfired."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "explanation": "Was / were to have + past participle = a plan that was not carried out.",
+        "prompt": "Which sentence correctly expresses a plan that did NOT happen?",
+        "options": [
+          "The factory was to have opened last year, but funding ran out.",
+          "The factory is to have opened last year, but funding ran out.",
+          "The factory was to having opened last year, but funding ran out.",
+          "The factory to have opened last year, but funding ran out."
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

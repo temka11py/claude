@@ -1,0 +1,3522 @@
+{
+  "id": "b2p-04",
+  "level": "B2+",
+  "order": 4,
+  "title": "Global Issues & Development",
+  "topic": "Global Issues",
+  "description": "Discuss global challenges diplomatically: talk and write about development, inequality and aid with precise vocabulary, soften and qualify what you say with hedging language (it appears that, tend to, somewhat, arguably, to some extent), and turn verbs and adjectives into noun phrases (nominalisation) to write in a compact, academic style.",
+  "descriptionMn": "Дэлхийн сорилтуудын талаар дипломат маягаар ярих: хөгжил, тэгш бус байдал, тусламжийн тухай нарийн үгсийн сангаар ярьж бичих, hedging хэллэгээр (it appears that, tend to, somewhat, arguably, to some extent) хэлсэн зүйлээ зөөлрүүлж нарийсгах, үйл үг, тэмдэг нэрийг нэр үгийн хэллэг болгон (nominalisation) товч, эрдэм шинжилгээний хэв маягаар бичих.",
+  "objectives": [
+    {
+      "text": "Discuss development and aid with precise vocabulary (alleviate, humanitarian, grassroots, recipient, corruption, pledge)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Qualify and soften statements with hedging language (it appears that, tend to, somewhat, arguably, to some extent, it could be argued that)",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Turn verbs and adjectives into noun phrases to write in a compact, academic style (a rise in prices, the failure of the scheme, growing inequality)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Talk about inequality and international cooperation with B2+ vocabulary (disparity, marginalised, redistribute, equity, multilateral, treaty, stagnate)",
+      "skills": [
+        "vocabulary",
+        "listening"
+      ]
+    },
+    {
+      "text": "Follow a discussion about global cooperation and use fall-rise intonation to sound tentative and polite",
+      "skills": [
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Disagree diplomatically in a role-play, and write an analytical report that weighs benefits against costs",
+      "skills": [
+        "speaking",
+        "writing"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Hedging and softening: seem / appear, tend to, modals, adverbs (arguably, somewhat, relatively), limiters (to some extent, in most cases), impersonal structures (it could be argued that…), polite disagreement",
+      "Nominalisation: verb to noun (decide to decision), adjective to noun (unequal to inequality), noun phrases with prepositions (an increase in, a lack of, the solution to), causation verbs (lead to, result in)"
+    ],
+    "vocabulary": [
+      "aid and development (aid, donor, humanitarian, alleviate, eradicate, sanitation, grassroots, recipient, self-sufficient, corruption, pledge, grant)",
+      "inequality and fairness (disparity, affluent, deprivation, marginalised, disadvantaged, redistribute, equity, inclusive, per capita)",
+      "international cooperation and migration (refugee, asylum, summit, treaty, multilateral, sanction, diplomacy, urbanisation, stagnate)",
+      "analysing global problems (exacerbate, contentious, outweigh, tangible, pressing, systemic, catalyst, burden, caveat)"
+    ],
+    "reading": "A long analytical article about whether foreign aid works, and what makes the difference between successful and unsuccessful projects",
+    "listening": "A panel discussion about why international cooperation on global problems is so difficult",
+    "speaking": "A hedged opinion on global aid, and a diplomatic role-play in which you disagree politely and reach a compromise",
+    "writing": "An analytical report that compares two ways of spending a charity budget and recommends one",
+    "pronunciation": "Tentative intonation: fall-rise tones, pauses and stress when softening a statement or disagreeing politely"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "hedging-softening",
+      "title": "Hedging and softening: it appears that, tend to, somewhat, arguably, to some extent",
+      "level": "B2+",
+      "summary": "Hedging means making a statement less absolute so that it is accurate, cautious or polite. In academic writing, hedges stop us from claiming more than the evidence shows. In discussion and diplomacy, softening phrases make disagreement and criticism easier to accept. The main tools are verbs (seem, appear, tend, suggest), modal verbs (may, might, could, would), adverbs (arguably, somewhat, relatively), limiters (to some extent, in most cases) and impersonal structures (it could be argued that).",
+      "summaryMn": "Hedging гэдэг нь мэдэгдлийг үнэмлэхгүй болгож, нарийвчлалтай, болгоомжтой эсвэл эелдэг болгох арга юм. Эрдэм шинжилгээний бичигт нотолгооноос илүү зүйл баталж болохгүй тул hedge хэрэглэнэ. Яриа, дипломатад зөөлрүүлэх хэллэг нь санал нийлэхгүй байдлыг, шүүмжлэлийг хүлээн авахад хялбар болгодог. Гол хэрэгсэл: үйл үг (seem, appear, tend, suggest), туслах үйл үг (may, might, could, would), дайвар үг (arguably, somewhat, relatively), хязгаарлагч (to some extent, in most cases), хүн нэр заадаггүй бүтэц (it could be argued that).",
+      "structure": [
+        "seem / appear + to + verb, or it seems / appears that + clause: The programme appears to have reduced child hunger. · It appears that the funding was not spent as planned. · There seems to be a link between schooling and income. (Not: The programme appears that it works.)",
+        "tend to + base verb: describes a general tendency, not a rule: Wealthier countries tend to give less than they promise. · Prices tend to rise after a crisis.",
+        "Verbs of weak claim instead of strong claim: suggest, indicate, imply, point to (instead of prove, show, demonstrate, confirm): The data suggest that aid has a small effect. · The results do not prove that the policy failed.",
+        "Modal verbs: may, might, could (possibility), would (tentative): This may be a result of weak oversight. · It would seem that the plan has been delayed. · That might be a little optimistic.",
+        "Adverbs of probability and degree: arguably, presumably, apparently, possibly, probably, somewhat, rather, relatively, fairly, slightly, largely, broadly, roughly. Arguably, this is the most important reform in thirty years. · The gap is somewhat wider than it was in 2010. Place them before the verb, before an adjective or at the start of the sentence.",
+        "Limiters: to some extent / to a certain degree / in part / up to a point / in most cases / on the whole / for the most part / by and large: To some extent, the criticism is fair. (The preposition is to, not in.)",
+        "Impersonal structures: It could be argued that… · It is often claimed that… · It is widely believed that… · One might say that… These avoid I and make the opinion sound less personal.",
+        "Softening disagreement and criticism: I am not sure I entirely agree. · I see it slightly differently. · That is perhaps a little optimistic. · With respect, I think the figures are somewhat misleading. Understatement (not entirely convincing, not quite right) is softer than a direct negative.",
+        "Do not stack hedges: It may possibly perhaps suggest… sounds weak and unclear. One hedge per claim is usually enough, two at most."
+      ],
+      "usage": [
+        {
+          "use": "Making a claim in academic writing that matches the strength of the evidence",
+          "example": "The evidence suggests that schooling may reduce long-term poverty, although other factors are also involved.",
+          "useMn": "Нотолгооны хүчинд тохирсон мэдэгдэл хийх (эрдэм шинжилгээний бичиг)"
+        },
+        {
+          "use": "Describing a general tendency without claiming it is always true",
+          "example": "Young people tend to leave regions where the economy has stagnated.",
+          "useMn": "Бүх тохиолдолд биш, ерөнхий хандлагыг илэрхийлэх"
+        },
+        {
+          "use": "Giving an opinion that can be defended but is not certain",
+          "example": "Arguably, local ownership matters more than the size of the budget."
+        },
+        {
+          "use": "Disagreeing or criticising politely in discussion or negotiation",
+          "example": "I see your point, but I am not sure the figures tell the whole story.",
+          "useMn": "Хэлэлцүүлэг, хэлэлцээрт эелдгээр үл зөвшөөрөх"
+        },
+        {
+          "use": "Reducing the force of a description or a request",
+          "example": "The results were somewhat disappointing. · I was wondering whether we could postpone the vote."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The new irrigation scheme appears to have increased harvests in the northern districts.",
+          "note": "appear + to + perfect infinitive: cautious about a past result."
+        },
+        {
+          "en": "It would seem that most of the money never reached the villages.",
+          "note": "would seem is more tentative than seems."
+        },
+        {
+          "en": "Large aid projects tend to be less successful when local people are not consulted.",
+          "note": "tend to + base verb: a tendency, not a rule."
+        },
+        {
+          "en": "To a certain extent, the government is right to be cautious.",
+          "note": "Limiter at the start; the preposition is to."
+        },
+        {
+          "en": "The gap between rich and poor is arguably the defining issue of our time.",
+          "note": "arguably = a case can be made, but it is not certain."
+        },
+        {
+          "en": "With respect, I think that figure is somewhat out of date.",
+          "note": "With respect softens the disagreement, somewhat softens the criticism."
+        }
+      ],
+      "contrast": {
+        "with": "strong claim vs hedged claim · I think vs it could be argued · direct and softened disagreement",
+        "pairs": [
+          {
+            "a": "The study proves that foreign aid reduces poverty.",
+            "b": "The study suggests that foreign aid may help to reduce poverty.",
+            "why": "The first claim is absolute and almost always too strong for social science. The second matches the evidence: suggests and may show that the result is probable, not certain.",
+            "whyMn": "Эхний мэдэгдэл үнэмлэхгүй бөгөөд нийгмийн шинжлэх ухаанд ихэвчлэн хэт хүчтэй байдаг. Хоёр дахь нь нотолгоонд тохирсон: suggests, may нь үр дүн магадлалтай болохыг харуулна."
+          },
+          {
+            "a": "I think the plan is too expensive.",
+            "b": "It could be argued that the plan is too expensive.",
+            "why": "Both give an opinion. The second sounds more formal and more objective because it does not use I. In an academic essay, use the second kind."
+          },
+          {
+            "a": "You are wrong about the budget.",
+            "b": "I am not sure that is entirely accurate; the budget seems to be slightly larger.",
+            "why": "Direct disagreement can damage a relationship. The softened version shows respect and leaves room for discussion.",
+            "whyMn": "Шууд үл зөвшөөрөх нь харилцааг муутгаж болно. Зөөлрүүлсэн хувилбар нь хүндэтгэлийг харуулж, хэлэлцэх боломж үлдээнэ."
+          },
+          {
+            "a": "Poor countries are corrupt.",
+            "b": "Corruption appears to be a serious problem in some low-income countries.",
+            "why": "The first sentence is a harmful generalisation. The second limits the claim (some countries), shows caution (appears) and is more accurate."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "All aid money is wasted.",
+          "right": "A significant share of aid money appears to be wasted.",
+          "why": "Words such as all, always, never and everyone make claims that are almost never true. Use some, many, most, tend to or appear to.",
+          "whyMn": "All, always, never, everyone гэх мэт үгс бараг үргэлж үнэнд нийцдэггүй. Some, many, most, tend to, appear to хэрэглэ."
+        },
+        {
+          "wrong": "In some extent, the policy has worked.",
+          "right": "To some extent, the policy has worked.",
+          "why": "The fixed phrase is to some extent / to a certain extent / to some degree. Mongolian speakers often choose in, but English uses to.",
+          "whyMn": "Тогтсон хэллэг нь to some extent / to a certain extent. Монгол хэлтэй хүмүүс заримдаа in гэж хэлдэг, гэхдээ англиар to хэрэглэнэ."
+        },
+        {
+          "wrong": "The programme appears that it is not working.",
+          "right": "It appears that the programme is not working. / The programme appears not to be working.",
+          "why": "Appear takes either a that-clause with it as subject, or to + infinitive with the real subject. It cannot take a that-clause with the real subject."
+        },
+        {
+          "wrong": "Rich countries tend giving less than they promise.",
+          "right": "Rich countries tend to give less than they promise.",
+          "why": "Tend is followed by to + base verb, never by an -ing form."
+        },
+        {
+          "wrong": "The results prove that inequality is the only cause of conflict.",
+          "right": "The results suggest that inequality may be one cause of conflict.",
+          "why": "Prove, only and the cause are too strong. In academic writing use suggest, may and one of the causes."
+        },
+        {
+          "wrong": "It may possibly perhaps be a little bit probably true.",
+          "right": "It may be partly true.",
+          "why": "Stacking hedges makes the writing weak and confusing. Choose one clear hedge.",
+          "whyMn": "Хэд хэдэн hedge дараалуулах нь бичлэгийг сул, ойлгомжгүй болгодог. Нэг тод hedge сонго."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Appears to have + past participle avoids a firm claim.",
+          "prompt": "Which sentence is the most cautious?",
+          "options": [
+            "The programme appears to have improved school attendance.",
+            "The programme has improved school attendance.",
+            "The programme definitely improved school attendance.",
+            "The programme proves that attendance improves."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "It would appear / seem that is a tentative formula. The other verbs are strong claims.",
+          "prompt": "It would ___ that most of the money has been wasted, although the audit is not yet complete.",
+          "options": [
+            "demonstrate",
+            "appear",
+            "prove",
+            "confirm"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "To some extent limits the claim to part of the truth.",
+          "prompt": "Which phrase means \"partly, but not completely\"?",
+          "options": [
+            "without any doubt",
+            "in every respect",
+            "to some extent",
+            "to no extent"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Arguably = a case can be made, but it is not certain. The others sound absolute.",
+          "prompt": "The law has been widely criticised, but, ___, it is the most important reform in thirty years.",
+          "answers": [
+            "arguably"
+          ],
+          "options": [
+            "definitely",
+            "inevitably",
+            "certainly",
+            "arguably"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "Somewhat = to a limited degree. The other adverbs are extreme.",
+          "prompt": "The gap between the two regions is ___ wider than it was ten years ago.",
+          "answers": [
+            "somewhat"
+          ],
+          "options": [
+            "somewhat",
+            "entirely",
+            "absolutely",
+            "completely"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Understatement and I see it differently soften the disagreement.",
+          "prompt": "You want to disagree politely with a colleague in a meeting. Which sentence is the most suitable?",
+          "options": [
+            "That is simply wrong.",
+            "I am not sure I entirely agree; I see it slightly differently.",
+            "You do not understand the problem.",
+            "I disagree. Next point."
+          ],
+          "answer": 1
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "There appears to be…",
+          "prompt": "There appears ___ be a link between girls' education and lower child mortality.",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "To some extent / to some degree.",
+          "prompt": "To some ___, the criticism of the scheme is fair.",
+          "answers": [
+            "extent",
+            "degree"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "The fixed phrase is to some extent.",
+          "prompt": "Correct the sentence.",
+          "sentence": "In some extent, the policy has been successful.",
+          "answers": [
+            "To some extent, the policy has been successful."
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "Tend to + base verb.",
+          "prompt": "Correct the sentence.",
+          "sentence": "Rich countries tend giving less than they promise.",
+          "answers": [
+            "Rich countries tend to give less than they promise."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Appear + to have + past participle.",
+          "prompt": "Rewrite the sentence more cautiously, using the word given.",
+          "sentence": "The programme has probably reduced poverty in the region.",
+          "keyword": "appears",
+          "answers": [
+            "The programme appears to have reduced poverty in the region.",
+            "It appears that the programme has reduced poverty in the region."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Impersonal hedge: it could be argued that + clause.",
+          "prompt": "Rewrite the sentence using the words given.",
+          "sentence": "Perhaps the plan is too expensive.",
+          "keyword": "argued",
+          "answers": [
+            "It could be argued that the plan is too expensive.",
+            "It may be argued that the plan is too expensive.",
+            "It can be argued that the plan is too expensive."
+          ]
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "nominalisation-academic-style",
+      "title": "Nominalisation: turning verbs and adjectives into noun phrases",
+      "level": "B2+",
+      "summary": "Nominalisation means changing a verb, an adjective or a whole clause into a noun phrase: decide becomes decision, unequal becomes inequality, and prices rose becomes a rise in prices. Academic and professional writing uses nominalisation to be compact and abstract, to link ideas in long sentences and to put the important information in the subject position. Used without care, it can make writing heavy and hard to read.",
+      "summaryMn": "Nominalisation гэдэг нь үйл үг, тэмдэг нэр, эсвэл бүхэл өгүүлбэрийг нэр үгийн хэллэг болгон хувиргах явдал юм: decide → decision, unequal → inequality, prices rose → a rise in prices. Эрдэм шинжилгээний болон мэргэжлийн бичиг үүнийг товч, хийсвэр болгох, урт өгүүлбэрийн санааг холбох, чухал мэдээллийг эзний байранд гаргахад хэрэглэдэг. Болгоомжгүй хэрэглэвэл бичлэг хүнд, ойлгоход хэцүү болно.",
+      "structure": [
+        "Verb to noun: decide → decision, develop → development, fail → failure, refuse → refusal, perform → performance, expand → expansion, reduce → reduction, increase (v) → an increase, grow → growth, rise → a rise.",
+        "Adjective to noun: unequal → inequality, poor → poverty, weak → weakness, important → importance, dependent → dependence, scarce → scarcity, efficient → efficiency, vulnerable → vulnerability.",
+        "Clause to noun phrase: Prices rose sharply, which worried the government. → The sharp rise in prices worried the government. · Because aid fell, many schools closed. → The fall in aid led to the closure of many schools.",
+        "Prepositions after nominalised nouns are fixed: an increase / a rise / a fall / a reduction IN something; a lack OF; a demand FOR; a solution TO; the cause OF; an effect / impact ON; the decision / attempt / ability TO + verb; the failure OF the scheme.",
+        "Causation verbs link noun phrases: lead to, result in, give rise to, contribute to, cause, bring about, account for: The expansion of cities has contributed to a shortage of housing.",
+        "Possessive and of-structures show the doer or the receiver: the government's decision to cut aid (the government decided); the distribution of wealth (wealth is distributed).",
+        "Balance: a text full of nominalisation sounds heavy. Keep some verbs, avoid long chains of nouns (the implementation of the reduction of the provision), and use an active verb when you need to say who did something."
+      ],
+      "usage": [
+        {
+          "use": "Making a sentence more compact by replacing a clause with a noun phrase",
+          "example": "The rapid growth of cities has put pressure on housing and transport.",
+          "useMn": "Заалтыг нэр үгийн хэллэгээр сольж өгүүлбэрийг товч болгох"
+        },
+        {
+          "use": "Making abstract points and generalisations in academic writing",
+          "example": "Inequality between regions affects access to healthcare and education."
+        },
+        {
+          "use": "Linking cause and effect in a formal way",
+          "example": "The decline in rainfall resulted in a fall in crop yields."
+        },
+        {
+          "use": "Putting old information at the start and new information at the end of a sentence",
+          "example": "The government cut aid. This decision led to the closure of rural clinics.",
+          "useMn": "Хуучин мэдээллийг эхэнд, шинэ мэдээллийг төгсгөлд тавих (өмнөх өгүүлбэрийг нэр үгээр давтан авах)"
+        },
+        {
+          "use": "Sounding objective and impersonal in reports and essays",
+          "example": "There has been a marked improvement in access to clean water."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The failure of the scheme was due to a lack of local involvement.",
+          "note": "failure (fail), lack of (lacking). Compare: The scheme failed because local people were not involved."
+        },
+        {
+          "en": "A sharp rise in food prices has increased the burden on poorer households.",
+          "note": "rise in + noun; the clause prices rose sharply becomes a noun phrase."
+        },
+        {
+          "en": "Growing inequality between urban and rural areas is a pressing concern.",
+          "note": "inequality from unequal; growing as adjective before the noun."
+        },
+        {
+          "en": "The decision to withdraw funding surprised many observers.",
+          "note": "decision + to + verb."
+        },
+        {
+          "en": "Rapid urbanisation has contributed to the expansion of informal settlements.",
+          "note": "contributed to links two noun phrases."
+        },
+        {
+          "en": "There is widespread agreement on the need for reform.",
+          "note": "agreement on, need for; fixed prepositions."
+        }
+      ],
+      "contrast": {
+        "with": "verb clause vs noun phrase · spoken style vs written style",
+        "pairs": [
+          {
+            "a": "Because the economy grew quickly, more people found jobs.",
+            "b": "Rapid economic growth created more jobs.",
+            "why": "The noun phrase Rapid economic growth replaces the whole first clause. The sentence is shorter and more formal, but the doer (the economy) is no longer visible.",
+            "whyMn": "Rapid economic growth нэр үгийн хэллэг нь эхний бүхэл заалтыг орлоно. Өгүүлбэр богиноссон, албан ёсны болсон ч үйлдэгч (the economy) харагдахгүй болно."
+          },
+          {
+            "a": "People are migrating to cities, and this is putting pressure on housing.",
+            "b": "Migration to cities is putting pressure on housing.",
+            "why": "The first version is natural in speech. The second is typical of reports and essays because the noun migration works as the subject."
+          },
+          {
+            "a": "The government decided to cut the budget, and nobody expected it.",
+            "b": "The government's decision to cut the budget was unexpected.",
+            "why": "In the nominalised version the adjective unexpected comments on the decision. The meaning is the same, but the focus has moved to the decision itself."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The develop of rural areas is slow.",
+          "right": "The development of rural areas is slow.",
+          "why": "After the you need a noun, not the verb form. Learn the noun ending: -ment, -ion, -ure, -al, -ance.",
+          "whyMn": "The-ийн дараа үйл үг биш нэр үг байх ёстой. Нэр үгийн дагавар: -ment, -ion, -ure, -al, -ance."
+        },
+        {
+          "wrong": "There was a big increasing in the number of refugees.",
+          "right": "There was a big increase in the number of refugees.",
+          "why": "The noun is increase (stress on IN). The -ing form is a gerund and is not used with a big or the here."
+        },
+        {
+          "wrong": "The solution of this problem requires cooperation.",
+          "right": "The solution to this problem requires cooperation.",
+          "why": "Solution takes to (the solution to a problem), not of. Learn the preposition together with the noun.",
+          "whyMn": "Solution-ий дараа to орно (the solution to a problem), of биш. Нэр үгийг угтвар үгтэй нь хамт цээжил."
+        },
+        {
+          "wrong": "Inequal between the regions is growing.",
+          "right": "Inequality between the regions is growing.",
+          "why": "The noun from unequal is inequality. Do not leave the adjective form or invent a noun ending."
+        },
+        {
+          "wrong": "The government announced the implementation of the facilitation of the reduction of aid.",
+          "right": "The government announced that it would reduce aid.",
+          "why": "Long chains of nominalisations are heavy and unclear. When you can say who does what with a simple verb, use it."
+        },
+        {
+          "wrong": "A reduction of poverty was happened in the last decade.",
+          "right": "There was a reduction in poverty in the last decade. / Poverty fell in the last decade.",
+          "why": "A reduction in poverty is already a noun phrase, so the verb that follows must be normal (there was, took place). Do not use the passive of happen."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "decide, decision, decisive (adjective).",
+          "prompt": "What is the noun form of the verb decide?",
+          "options": [
+            "deciding",
+            "decisive",
+            "decision",
+            "decidement"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "The clause Because prices increased becomes the noun phrase The increase in prices.",
+          "prompt": "Which sentence is a nominalised version of \"Because prices increased, many families could not buy enough food\"?",
+          "options": [
+            "Prices increased, so many families could not buy enough food.",
+            "Many families, because prices increased, could not buy enough food.",
+            "Prices which increased made many families to not buy enough food.",
+            "The increase in prices left many families unable to buy enough food."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "An increase / a rise / a fall IN something.",
+          "prompt": "There has been a sharp increase ___ child mortality in the region.",
+          "options": [
+            "in",
+            "of",
+            "to",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "After the government's we need a noun: decision + to + verb.",
+          "prompt": "The government's ___ to cut aid surprised many donors. (decide)",
+          "answers": [
+            "decision"
+          ],
+          "options": [
+            "deciding",
+            "decision",
+            "decided",
+            "decisive"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "The noun from unequal is inequality.",
+          "prompt": "Growing ___ between rural and urban areas is a pressing concern. (unequal)",
+          "answers": [
+            "inequality"
+          ],
+          "options": [
+            "unequal",
+            "inequal",
+            "inequality",
+            "unequally"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "explanation": "Nominalisation (the expansion of cities) and a formal verb phrase (has led to) are typical of academic style.",
+          "prompt": "Which sentence is the most formal and academic?",
+          "options": [
+            "Cities have got bigger, so there is not enough cheap housing.",
+            "Because cities are expanding, they lack affordable housing, which is bad.",
+            "Cities are growing like crazy and there are no cheap homes.",
+            "The expansion of cities has led to a shortage of affordable housing."
+          ],
+          "answer": 3
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "reduce, reduction.",
+          "prompt": "The ___ (reduce) in poverty was slower than the government had hoped.",
+          "answers": [
+            "reduction"
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "fail, failure.",
+          "prompt": "The main ___ (fail) of the scheme was a lack of local involvement.",
+          "answers": [
+            "failure"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "Solution to a problem.",
+          "prompt": "Correct the sentence.",
+          "sentence": "The solution of this problem requires international cooperation.",
+          "answers": [
+            "The solution to this problem requires international cooperation."
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "The noun is increase.",
+          "prompt": "Correct the sentence.",
+          "sentence": "There was a big increasing in the number of refugees.",
+          "answers": [
+            "There was a big increase in the number of refugees."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "The clause becomes a noun phrase: the sharp rise in prices.",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "Prices rose sharply, which worried the government.",
+          "keyword": "rise",
+          "answers": [
+            "The sharp rise in prices worried the government.",
+            "A sharp rise in prices worried the government."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Decided becomes the decision of the aid agencies + to withdraw.",
+          "prompt": "Rewrite the sentence using the word given.",
+          "sentence": "The aid agencies decided to withdraw. This surprised everyone.",
+          "keyword": "decision",
+          "answers": [
+            "The decision of the aid agencies to withdraw surprised everyone.",
+            "The aid agencies' decision to withdraw surprised everyone."
+          ]
+        }
+      ],
+      "prerequisites": [
+        "hedging-softening"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "tentative-intonation",
+      "title": "Sounding tentative and polite: fall-rise intonation and stress on softeners",
+      "category": "intonation",
+      "explanation": "When we hedge or disagree politely, the voice often tells the listener that we are not being absolute. The fall-rise tone (the voice falls on the stressed syllable and then rises) shows reservation or \"but...\": I see your POINT (↘↗), but... A final falling tone sounds certain and firm: It is DEFinitely wrong (↘). Short pauses before a hedge give you time to choose your words and make the statement sound careful: It seems... to me... that the cost is rising. Hedging words such as arguably, somewhat and to some extent are usually not stressed strongly, but the key word that follows them is. Long words in this topic follow stress patterns: -ity and -ion words put the main stress on the syllable before the ending (inequality, redistribution), while words such as development, humanitarian and diplomacy have patterns that are worth learning one by one.",
+      "explanationMn": "Hedging хийх эсвэл эелдгээр үл зөвшөөрөхөд хоолойн аялга нь бид үнэмлэхгүй гэдгийг сонсогчид мэдүүлдэг. Fall-rise аялга (өргөлттэй үе дээр доош, дараа нь дээш) нь эргэлзээ, \"гэвч...\" гэдгийг харуулна: I see your POINT (↘↗), but... Төгсгөлд доош унах аялга нь баттай, тодорхой сонсогдоно: It is DEFinitely wrong (↘). Hedge-ийн өмнөх богино түр зогсолт нь үгээ сонгох завсар өгч, мэдэгдлийг болгоомжтой болгоно. Arguably, somewhat, to some extent гэх мэт үгс хүчтэй өргөлтгүй, харин дараагийн гол үг өргөлттэй байна.",
+      "items": [
+        {
+          "display": "I see your POINT ↘↗, but… /aɪ siː jɔː ˈpɔɪnt bət/",
+          "say": "I see your point, but I am not sure it is quite that simple.",
+          "tip": "The voice falls on POINT and rises on the last syllable before the pause. This fall-rise tells the listener that a \"but\" is coming."
+        },
+        {
+          "display": "ARguably /ˈɑːɡjuəbli/",
+          "say": "Arguably, this is the most important reform.",
+          "tip": "Stress the first syllable. Say arguably quickly and lightly, then pause, then say the main idea clearly."
+        },
+        {
+          "display": "It SEEMS to ME ↘↗ that… /ɪt ˈsiːmz tə ˈmiː/",
+          "say": "It seems to me that the cost is rising.",
+          "tip": "To is weak: /tə/. The fall-rise on ME shows that this is a personal, careful view."
+        },
+        {
+          "display": "to some exTENT /tə səm ɪkˈstent/",
+          "say": "To some extent, the criticism is fair.",
+          "tip": "The stress is on TENT. To and some are weak: /tə səm/."
+        },
+        {
+          "display": "inequality /ˌɪnɪˈkwɒləti/",
+          "say": "inequality",
+          "tip": "Main stress on KWOL, the syllable before -ity. Compare equality /iˈkwɒləti/."
+        },
+        {
+          "display": "humanitarian /hjuːˌmænɪˈteəriən/",
+          "say": "humanitarian",
+          "tip": "Main stress on TAIR. The first part hu-MAN-i- has a secondary stress on MAN."
+        },
+        {
+          "display": "diPLOmacy – diploMAtic – DIPlomat /dɪˈpləʊməsi – ˌdɪpləˈmætɪk – ˈdɪpləmæt/",
+          "say": "diplomacy, diplomatic, diplomat",
+          "tip": "The stress moves as the ending changes: -ic puts it on MAT, -y on PLO, and diplomat has it on the first syllable."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "I see your point, but I am not sure the figures tell the whole story.",
+          "stress": "I see your POINT, but I am not SURE the FIGures tell the WHOLE STOry.",
+          "tip": "Fall-rise on point, then a very short pause before but. Keep I am not sure light and quick.",
+          "difficult": [
+            "figures",
+            "whole story"
+          ]
+        },
+        {
+          "text": "To some extent, development tends to reduce inequality, although it is somewhat uneven.",
+          "stress": "To some exTENT, deVELopment TENDS to reDUCE ineQUALity, although it is SOMEwhat uNEven.",
+          "tip": "Pause after extent. Stress VEL, DUCE, QUAL and NEV.",
+          "difficult": [
+            "development",
+            "inequality",
+            "somewhat"
+          ]
+        },
+        {
+          "text": "It would appear that the pledge was only partly honoured, which is disappointing.",
+          "stress": "It would apPEAR that the PLEDGE was ONly PARTly HONoured, which is disapPOINTing.",
+          "tip": "Say it would appear quickly with weak would /wəd/. Honoured: /ˈɒnəd/, the h is silent.",
+          "difficult": [
+            "pledge",
+            "honoured",
+            "disappointing"
+          ]
+        },
+        {
+          "text": "With respect, I think that is a little optimistic, given the evidence.",
+          "stress": "With resPECT, I THINK that is a LITtle OPtimistic, given the EVidence.",
+          "tip": "A short pause after With respect. Rise slightly on optimistic if you want to invite a reply.",
+          "difficult": [
+            "respect",
+            "optimistic",
+            "evidence"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "I am not sure",
+          "spoken": "I'm not sure /aɪm nɒt ˈʃɔː/",
+          "note": "Contract in speech. Writing I am not sure in formal text is fine."
+        },
+        {
+          "written": "it appears that",
+          "spoken": "it appears that /ɪt əˈpɪəz ðət/",
+          "note": "The word that is weak /ðət/, but the stress on PEARS carries the hedge."
+        },
+        {
+          "written": "to a certain extent",
+          "spoken": "to a certain extent /tuː ə ˈsɜːtn ɪkˈstent/",
+          "note": "To a is quick and the stress falls on SER and TENT."
+        },
+        {
+          "written": "would you mind",
+          "spoken": "would you mind /wʊdʒə ˈmaɪnd/",
+          "note": "Would you often sounds like wudja in a polite request."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2p-04-l1",
+      "title": "Does aid work?",
+      "focus": "vocabulary",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use twelve precise words to discuss aid and development (aid, donor, humanitarian, alleviate, eradicate, grassroots, recipient)",
+        "Follow the argument of a long, balanced article and answer detail, inference and attitude questions",
+        "Explain why some development projects succeed and others fail"
+      ],
+      "warmup": {
+        "intro": "Rich countries and charities give billions of pounds in aid every year. Does that money really help poor countries to develop? Think about what you already know, then try the questions before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "Humanitarian aid is help given to reduce suffering in a crisis.",
+            "prompt": "Food, tents and medicine sent after an earthquake are examples of ___ aid.",
+            "options": [
+              "humanitarian",
+              "grassroots",
+              "systemic",
+              "affluent"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "A question title usually leads to a balanced analysis, not to a simple yes or no.",
+            "prompt": "The article is called \"Does aid work?\" What will the writer probably do?",
+            "options": [
+              "Prove that aid always works",
+              "Look at arguments for and against aid, and explain what makes projects succeed",
+              "Explain how to apply for a job in an aid agency",
+              "Describe the history of one country"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "Alleviate = reduce; eradicate = remove completely.",
+            "prompt": "A word that means \"to make a problem less severe, without ending it completely\" is ___.",
+            "options": [
+              "eradicate",
+              "pledge",
+              "alleviate",
+              "grant"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "aid",
+          "pos": "noun",
+          "ipa": "/eɪd/",
+          "definition": "money, food or other help that is given to people or countries in need",
+          "mn": "тусламж, хөрөнгө, хүнс зэргээр хэрэгтэй хүмүүс, улсад үзүүлэх тусламж",
+          "examples": [
+            "Several governments have increased their aid to the regions affected by drought.",
+            "In some small countries, foreign aid makes up a large part of the national budget."
+          ],
+          "collocations": [
+            "foreign aid",
+            "humanitarian aid",
+            "development aid",
+            "an aid agency"
+          ],
+          "synonyms": [
+            "assistance",
+            "relief"
+          ],
+          "antonyms": [],
+          "mistake": "In this meaning aid is uncountable: 'some aid', 'a lot of aid', not 'an aid' or 'aids'. (The plural aids means devices that help, as in hearing aids; AIDS is a disease.)",
+          "note": "Neutral. Aid is for large-scale help from governments and organisations; for personal help, use help or assistance.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "donor",
+          "pos": "noun",
+          "ipa": "/ˈdəʊnə(r)/",
+          "definition": "a person, organisation or country that gives money or goods to help others",
+          "mn": "хандивлагч (хүн, байгууллага, улс), донор",
+          "examples": [
+            "The largest donors promised extra funds at the summit.",
+            "A private donor paid for the school's new library."
+          ],
+          "collocations": [
+            "a major donor",
+            "a donor country",
+            "donor fatigue",
+            "a blood donor"
+          ],
+          "synonyms": [
+            "benefactor",
+            "contributor"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is donor, not 'donator'. Say /ˈdəʊnə/, with the stress on the first syllable.",
+          "note": "Neutral. Also used for people who give blood or organs. Donor fatigue means that people become tired of being asked to give.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "humanitarian",
+          "pos": "adjective",
+          "ipa": "/hjuːˌmænɪˈteəriən/",
+          "definition": "connected with reducing suffering and improving people's lives, especially in a crisis",
+          "mn": "хүмүүнлэгийн, хүний зовлон шаналлыг багасгахтай холбоотой",
+          "examples": [
+            "The earthquake caused a humanitarian crisis, with thousands of people in need of food and shelter.",
+            "Humanitarian workers were allowed to enter the region on Tuesday."
+          ],
+          "collocations": [
+            "humanitarian aid",
+            "a humanitarian crisis",
+            "humanitarian relief",
+            "a humanitarian organisation"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse humanitarian (adjective) with humanity (all people) or humane (kind, not cruel). Say 'humanitarian aid', not 'humanity aid'.",
+          "note": "Formal-neutral. Common in news and reports. A humanitarian can also be a noun for a person who works to improve people's lives.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "alleviate",
+          "pos": "verb",
+          "ipa": "/əˈliːvieɪt/",
+          "definition": "to make something bad, such as pain or a problem, less severe",
+          "mn": "хөнгөвчлөх, багасгах (зовлон, асуудлыг)",
+          "examples": [
+            "Emergency food supplies helped to alleviate hunger in the region.",
+            "The new clinic will alleviate pressure on the district hospital."
+          ],
+          "collocations": [
+            "alleviate poverty",
+            "alleviate suffering",
+            "alleviate pressure",
+            "alleviate the problem"
+          ],
+          "synonyms": [
+            "ease",
+            "relieve",
+            "reduce"
+          ],
+          "antonyms": [
+            "aggravate",
+            "worsen"
+          ],
+          "mistake": "Alleviate does not mean to end a problem completely; it only makes it less serious. For complete removal use eradicate.",
+          "note": "Formal. Typical in reports about health, poverty and stress.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "eradicate",
+          "pos": "verb",
+          "ipa": "/ɪˈrædɪkeɪt/",
+          "definition": "to destroy or remove something completely, especially a disease or a social problem",
+          "mn": "бүрмөсөн устгах, арилгах",
+          "examples": [
+            "Smallpox is the only human disease that has been completely eradicated.",
+            "Few experts believe that extreme poverty can be eradicated within a single generation."
+          ],
+          "collocations": [
+            "eradicate a disease",
+            "eradicate poverty",
+            "eradicate hunger",
+            "eradicate corruption"
+          ],
+          "synonyms": [
+            "eliminate",
+            "wipe out"
+          ],
+          "antonyms": [],
+          "mistake": "Eradicate is very strong: do not say 'eradicate the problem a little'. For a partial improvement use reduce or alleviate.",
+          "note": "Formal. The noun is eradication.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "sanitation",
+          "pos": "noun",
+          "ipa": "/ˌsænɪˈteɪʃn/",
+          "definition": "the systems that keep places clean and healthy, such as clean water and the safe removal of waste",
+          "mn": "ариун цэврийн байгууламж ба тогтолцоо, ахуйн ариун цэвэр",
+          "examples": [
+            "Poor sanitation is a major cause of disease in crowded settlements.",
+            "The charity is building toilets and improving sanitation in schools."
+          ],
+          "collocations": [
+            "access to sanitation",
+            "water and sanitation",
+            "poor sanitation",
+            "a sanitation system"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse sanitation with sanity (a healthy mind). The related adjective is sanitary, as in sanitary conditions.",
+          "note": "Uncountable. Neutral to formal; very common in development reports.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "grassroots",
+          "pos": "noun / adjective",
+          "ipa": "/ˈɡrɑːsruːts/",
+          "definition": "ordinary people in a community or an organisation, not its leaders; at the local level",
+          "mn": "энгийн иргэд, нутгийн түвшний, доороос санаачилсан",
+          "examples": [
+            "The campaign began at grassroots level, in village meetings.",
+            "Grassroots groups often understand local needs better than large agencies do."
+          ],
+          "collocations": [
+            "a grassroots movement",
+            "grassroots level",
+            "a grassroots campaign",
+            "a grassroots organisation"
+          ],
+          "synonyms": [
+            "local",
+            "community-based"
+          ],
+          "antonyms": [],
+          "mistake": "It is one word in this meaning: grassroots, not 'grass roots' or 'grass root'. As a noun it is plural or collective: the grassroots are…",
+          "note": "Neutral. Often used in politics and development to describe change that starts with ordinary people.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "recipient",
+          "pos": "noun",
+          "ipa": "/rɪˈsɪpiənt/",
+          "definition": "a person, organisation or country that receives something, such as aid, a grant or a prize",
+          "mn": "хүлээн авагч (тусламж, грант, шагнал авагч хүн, байгууллага, улс)",
+          "examples": [
+            "The country is one of the largest recipients of foreign aid in the region.",
+            "Recipients of the grant must submit a short report each year."
+          ],
+          "collocations": [
+            "an aid recipient",
+            "a recipient country",
+            "the recipient of",
+            "the intended recipient"
+          ],
+          "synonyms": [
+            "beneficiary"
+          ],
+          "antonyms": [
+            "donor"
+          ],
+          "mistake": "Do not use receiver for this meaning. A receiver is a device (a radio receiver) or a person who catches the ball. The pattern is 'the recipient OF an award', not 'the recipient from'.",
+          "note": "Formal-neutral. The opposite of donor in a development context. The stress is on the second syllable: reCIPient.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "self-sufficient",
+          "pos": "adjective",
+          "ipa": "/ˌself səˈfɪʃnt/",
+          "definition": "able to provide everything you need without help from other people or countries",
+          "mn": "гаднын тусламжгүйгээр өөрийгөө бүрэн хангаж чаддаг",
+          "examples": [
+            "The village hopes to become self-sufficient in food within five years.",
+            "No modern economy is completely self-sufficient."
+          ],
+          "collocations": [
+            "self-sufficient in food",
+            "self-sufficient in energy",
+            "become self-sufficient",
+            "self-sufficiency"
+          ],
+          "synonyms": [
+            "independent"
+          ],
+          "antonyms": [],
+          "mistake": "Use self-sufficient IN something: 'self-sufficient in energy', not 'self-sufficient of energy'. The noun is self-sufficiency.",
+          "note": "Neutral. Used for people, communities and countries.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "corruption",
+          "pos": "noun",
+          "ipa": "/kəˈrʌpʃn/",
+          "definition": "dishonest or illegal behaviour by people with power, especially when they take money in return for favours",
+          "mn": "авлига, албан тушаал буруугаар ашиглах",
+          "examples": [
+            "Corruption makes it harder for aid to reach the people who need it.",
+            "The minister resigned after a corruption scandal."
+          ],
+          "collocations": [
+            "tackle corruption",
+            "widespread corruption",
+            "a corruption scandal",
+            "corruption charges"
+          ],
+          "synonyms": [
+            "bribery",
+            "dishonesty"
+          ],
+          "antonyms": [],
+          "mistake": "In this meaning corruption is uncountable: 'corruption is a problem', not 'corruptions'. The adjective is corrupt: a corrupt official.",
+          "note": "Formal-neutral. Be careful about generalisations; avoid saying that a whole country is corrupt.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "pledge",
+          "pos": "noun / verb",
+          "ipa": "/pledʒ/",
+          "definition": "a serious promise, especially to give money or to take action",
+          "mn": "амлалт, амлах (ялангуяа мөнгө өгөх, арга хэмжээ авах тухай)",
+          "examples": [
+            "Donor countries made a pledge to double their funding for schools.",
+            "Several governments have pledged large sums of money to the relief effort."
+          ],
+          "collocations": [
+            "make a pledge",
+            "keep a pledge",
+            "pledge support",
+            "a pledge to"
+          ],
+          "synonyms": [
+            "promise",
+            "commitment"
+          ],
+          "antonyms": [],
+          "mistake": "As a verb it is followed by to + verb or a noun: 'pledged to reduce emissions', not 'pledged reducing'.",
+          "note": "Formal-neutral; common in politics, charity and international relations. A pledge is stronger and more public than an ordinary promise.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "grant",
+          "pos": "noun",
+          "ipa": "/ɡrɑːnt/",
+          "definition": "money given by a government or organisation for a particular purpose, which does not have to be paid back",
+          "mn": "тодорхой зорилгоор өгдөг, буцаан төлөх шаардлагагүй санхүүжилт, грант",
+          "examples": [
+            "The village received a grant to build a new clinic.",
+            "Unlike a loan, a grant does not have to be repaid."
+          ],
+          "collocations": [
+            "apply for a grant",
+            "receive a grant",
+            "a research grant",
+            "grant funding"
+          ],
+          "synonyms": [
+            "subsidy",
+            "award"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse a grant (not repaid) with a loan (repaid). As a verb, grant means to give officially: 'grant permission'.",
+          "note": "Neutral. Grants are common in education, research and development work.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "phrases": [],
+      "reading": {
+        "id": "r-does-aid-work",
+        "title": "Does Aid Work?",
+        "genre": "article",
+        "source": "Analysis, current affairs magazine (invented places and organisations used as illustrations)",
+        "text": [
+          "Few subjects divide opinion as sharply as foreign aid. Supporters point to the many millions of people who, over recent decades, have gained access to vaccines, schools and clean water partly thanks to money from wealthier countries. Critics reply that aid is a small fraction of what is needed, and that it sometimes does more harm than good. The truth, as so often, appears to lie somewhere between the two positions.",
+          "It helps to distinguish two kinds of aid. Humanitarian aid, such as food, tents and medicine sent after an earthquake or during a famine, aims to save lives quickly, and it is widely regarded as the less controversial kind. Development aid is different. Its purpose is not simply to alleviate a crisis but to help a country change its own situation over many years, for example by building schools, roads or sanitation systems. Here the results are harder to measure, and the arguments are fiercer.",
+          "One common criticism is that aid creates dependency. If a donor pays teachers' salaries for ten years, what happens when the money stops? Another is corruption: in places where officials are poorly paid and oversight is weak, a share of the money may end up in the wrong pockets. A third is that donors tend to fund what is fashionable in their own capitals rather than what local people most need. Some studies suggest that aid which must be spent on goods from the donor country is considerably less efficient, although the evidence is far from conclusive.",
+          "Consider the imaginary district of Marenga, where a well-known charity once installed forty water pumps. Within five years, most had broken, because nobody in the villages had been trained, or paid, to repair them. A neighbouring project run by a small grassroots group took a different approach. It asked each village to form a committee, to contribute a small monthly fee and to choose a local mechanic. Fewer pumps were built, but almost all of them were still working a decade later. The lesson, arguably, is that ownership matters more than money.",
+          "That lesson fits a wider shift in thinking. Instead of treating people as passive recipients, many agencies now aim to give them real control, helping communities, and especially women, to take decisions and to earn their own income. The goal is a self-sufficient community that no longer needs outside help. Progress is, of course, slow, and it would be naive to claim that every such project succeeds.",
+          "Meanwhile, donor governments sometimes make generous pledges at international meetings and then deliver less than they promised. Economists generally agree that quantity is only part of the story: how aid is spent, who decides, and whether the recipient government can be held to account seem to matter at least as much as the amount. Aid, in short, is neither a cure nor a curse. It is a tool, and like any tool, its value depends largely on how skilfully it is used."
+        ],
+        "glossary": [
+          {
+            "term": "famine",
+            "meaning": "a situation in which many people have too little food and some die of hunger",
+            "mn": "өлсгөлөн"
+          },
+          {
+            "term": "dependency",
+            "meaning": "a situation in which a person or country cannot manage without outside help",
+            "mn": "хараат байдал"
+          },
+          {
+            "term": "conclusive",
+            "meaning": "proving something completely, so that there is no doubt",
+            "mn": "эргэлзээгүй нотолсон, тодорхой"
+          },
+          {
+            "term": "held to account",
+            "meaning": "made to explain and accept responsibility for what you have done",
+            "mn": "хариуцлага хүлээлгэх"
+          },
+          {
+            "term": "naive",
+            "meaning": "believing that things are simpler or better than they really are",
+            "mn": "гэнэн, мэдрэмжгүй"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "explanation": "The last paragraph says that aid is \"a tool\", and its value \"depends largely on how skilfully it is used\".",
+            "prompt": "What is the writer's main message?",
+            "options": [
+              "Aid has never worked and should be stopped.",
+              "Humanitarian aid is more harmful than development aid.",
+              "Rich countries give too little to charities.",
+              "Aid can help, but its success depends on how it is designed and used."
+            ],
+            "answer": 3
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "Paragraph 2: \"it is widely regarded as the less controversial kind\".",
+            "prompt": "Humanitarian aid is generally seen as less controversial than development aid.",
+            "answer": "true"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "\"Within five years, most had broken.\"",
+            "prompt": "Most of the water pumps installed by the charity in Marenga were still working after ten years.",
+            "answer": "false"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "\"Fewer pumps were built.\"",
+            "prompt": "The grassroots group built more pumps than the charity did.",
+            "answer": "false"
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "The article does not say who funded the charity.",
+            "prompt": "The charity in Marenga was paid for by the government of a neighbouring country.",
+            "answer": "not_given"
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "explanation": "\"It asked each village to form a committee\".",
+            "prompt": "What did the grassroots group ask each village to form?",
+            "answers": [
+              "a committee",
+              "committee",
+              "a village committee",
+              "village committee"
+            ]
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Match each paragraph with its main idea.",
+            "pairs": [
+              [
+                "Paragraph 2",
+                "Two different kinds of aid with different aims"
+              ],
+              [
+                "Paragraph 3",
+                "Three common criticisms of aid"
+              ],
+              [
+                "Paragraph 4",
+                "A comparison of two water projects"
+              ],
+              [
+                "Paragraph 6",
+                "Broken promises, and a balanced conclusion about aid"
+              ]
+            ]
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Humanitarian aid can {1} suffering in a crisis. Development aid is often criticised for creating {2} and for losing money to {3}.",
+            "bank": [
+              "alleviate",
+              "dependency",
+              "corruption",
+              "sanitation",
+              "grassroots"
+            ],
+            "answers": [
+              "alleviate",
+              "dependency",
+              "corruption"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "explanation": "The contrast is between what is fashionable for donors and what \"local people most need\".",
+            "prompt": "What does the writer suggest about donors who fund \"what is fashionable in their own capitals\"?",
+            "options": [
+              "They may pay too little attention to what local people need.",
+              "They always give more money than other donors.",
+              "They prefer small projects to large ones.",
+              "They are trying to reduce corruption."
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "explanation": "\"Neither a cure nor a curse.\"",
+            "prompt": "What is the writer's attitude to aid?",
+            "options": [
+              "Enthusiastic: aid is the best way to end poverty.",
+              "Balanced: aid is a useful tool, but not a simple solution.",
+              "Hostile: aid causes more problems than it solves.",
+              "Indifferent: the writer does not think aid matters."
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "explanation": "Arguably is a hedge: a case can be made, but there are other views.",
+            "prompt": "In paragraph 4, the writer says \"The lesson, arguably, is that ownership matters more than money.\" What does arguably show?",
+            "options": [
+              "The writer is angry about the claim.",
+              "The writer has no opinion about the claim.",
+              "The writer thinks the claim can be defended, but does not present it as certain.",
+              "The writer is quoting an expert."
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Alleviate = make less severe. Eradicate would mean ending it completely.",
+          "prompt": "Emergency supplies helped to ___ hunger in the region, but they could not end it completely.",
+          "answers": [
+            "alleviate"
+          ],
+          "options": [
+            "eradicate",
+            "pledge",
+            "grant",
+            "alleviate"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "A grant is given and not repaid; a loan must be repaid.",
+          "prompt": "Which word describes money that does NOT have to be paid back?",
+          "options": [
+            "grant",
+            "loan",
+            "pledge",
+            "debt"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "sanitation",
+              "clean water and safe removal of waste"
+            ],
+            [
+              "grassroots",
+              "ordinary people at the local level"
+            ],
+            [
+              "self-sufficient",
+              "able to provide for yourself without outside help"
+            ],
+            [
+              "corruption",
+              "dishonest behaviour by people with power"
+            ],
+            [
+              "pledge",
+              "a serious public promise to give money or take action"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Self-sufficient in + noun.",
+          "prompt": "The village aims to become self-sufficient ___ food within five years. (one word)",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "A recipient is a noun: the recipient of something.",
+          "prompt": "Which sentence uses recipient correctly?",
+          "options": [
+            "The charity recipient two million pounds from donors last year.",
+            "The country is one of the largest recipients of aid in the region.",
+            "She is the recipient from a large research grant.",
+            "The recipient aid arrived late in the district."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "explanation": "Corruption is uncountable, so it has no plural and takes a singular verb.",
+          "prompt": "Correct the vocabulary mistake.",
+          "sentence": "Corruptions makes it harder for aid to reach people in need.",
+          "answers": [
+            "Corruption makes it harder for aid to reach people in need."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-04-l2",
+      "title": "The gap between rich and poor: speaking with care",
+      "focus": "grammar",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Qualify claims and soften statements with hedging language (it appears that, tend to, somewhat, arguably, to some extent)",
+        "Disagree and criticise politely in discussion",
+        "Use nine words for talking about inequality and fairness (disparity, affluent, deprivation, marginalised, redistribute, equity)"
+      ],
+      "warmup": {
+        "intro": "Compare these two sentences: \"Rich countries are selfish.\" and \"Rich countries tend to give less than they promise.\" Which is easier to defend, and which one is easier to discuss calmly? Try the questions, then study the language of careful claims.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "explanation": "Tend to describes a general tendency, not an absolute rule.",
+            "prompt": "Which sentence is easier to defend in a discussion?",
+            "options": [
+              "Wealthy countries never keep their promises.",
+              "Wealthy countries are selfish.",
+              "Wealthy countries tend to give less than they promise.",
+              "All wealthy people ignore poverty."
+            ],
+            "answer": 2
+          },
+          {
+            "type": "gap",
+            "skill": "grammar",
+            "explanation": "Somewhat = to a limited degree.",
+            "prompt": "The results are ___ disappointing, although some regions have improved.",
+            "answers": [
+              "somewhat"
+            ],
+            "options": [
+              "entirely",
+              "totally",
+              "completely",
+              "somewhat"
+            ]
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "explanation": "To some extent = partly, not fully.",
+            "prompt": "What does \"to some extent\" mean in the sentence \"To some extent, the criticism is fair\"?",
+            "options": [
+              "The criticism is partly fair.",
+              "The criticism is completely fair.",
+              "The criticism is unfair.",
+              "Nobody has made any criticism."
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "disparity",
+          "pos": "noun",
+          "ipa": "/dɪˈspærəti/",
+          "definition": "a noticeable difference between things that should be equal or similar",
+          "mn": "ялгаа, тэгш бус байдал (тэнцүү байх ёстой зүйлсийн хоорондох)",
+          "examples": [
+            "There is a huge disparity in life expectancy between the richest and poorest districts.",
+            "Pay disparities between men and women remain a concern in many professions."
+          ],
+          "collocations": [
+            "a disparity between",
+            "a wide disparity",
+            "regional disparities",
+            "income disparity"
+          ],
+          "synonyms": [
+            "gap",
+            "inequality"
+          ],
+          "antonyms": [],
+          "mistake": "Disparity is a countable noun: a disparity, disparities. Do not confuse it with disparate, an adjective meaning 'very different'.",
+          "note": "Formal. Common in reports and news about inequality.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "affluent",
+          "pos": "adjective",
+          "ipa": "/ˈæfluənt/",
+          "definition": "having a lot of money; wealthy",
+          "mn": "чинээлэг, баян хөрөнгөтэй",
+          "examples": [
+            "Affluent families in the city can afford private tutors for their children.",
+            "Health outcomes tend to be better in more affluent neighbourhoods."
+          ],
+          "collocations": [
+            "an affluent area",
+            "an affluent society",
+            "an affluent family",
+            "increasingly affluent"
+          ],
+          "synonyms": [
+            "wealthy",
+            "well-off",
+            "prosperous"
+          ],
+          "antonyms": [
+            "poor",
+            "deprived"
+          ],
+          "mistake": "Affluent describes people or places, not an amount of money. Say 'an affluent family', not 'an affluent salary'. The noun is affluence.",
+          "note": "Formal-neutral. It sounds more polite and neutral than rich in reports.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "deprivation",
+          "pos": "noun",
+          "ipa": "/ˌdeprɪˈveɪʃn/",
+          "definition": "a lack of the basic things that people need, such as food, shelter or education",
+          "mn": "хомсдол, ядуурал, суурь хэрэгцээгээ хангаж чадахгүй байдал",
+          "examples": [
+            "Children who grow up in conditions of severe deprivation may struggle at school.",
+            "The report ranks the districts according to levels of deprivation."
+          ],
+          "collocations": [
+            "severe deprivation",
+            "social deprivation",
+            "areas of deprivation",
+            "sleep deprivation"
+          ],
+          "synonyms": [
+            "hardship",
+            "poverty"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is deprive someone OF something: 'deprived of education', not 'deprived from education'.",
+          "note": "Formal. Uncountable in most uses. Sleep deprivation is the lack of sleep.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "marginalised",
+          "pos": "adjective",
+          "ipa": "/ˈmɑːdʒɪnəlaɪzd/",
+          "definition": "treated as unimportant and kept away from the centre of society",
+          "mn": "нийгмийн захад түлхэгдсэн, үл тоогдсон",
+          "examples": [
+            "Marginalised communities are often the last to receive public services.",
+            "Many older workers felt marginalised by the new technology."
+          ],
+          "collocations": [
+            "marginalised groups",
+            "marginalised communities",
+            "feel marginalised",
+            "politically marginalised"
+          ],
+          "synonyms": [
+            "excluded",
+            "sidelined"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is marginalise (British spelling -ise; American -ize). Say 'a marginalised group' or 'to be marginalised', not 'marginal group' (marginal means small or minor).",
+          "note": "Formal-neutral. The noun is marginalisation.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "disadvantaged",
+          "pos": "adjective",
+          "ipa": "/ˌdɪsədˈvɑːntɪdʒd/",
+          "definition": "having fewer opportunities or less money than most other people",
+          "mn": "боломж, мөнгө багатай, нийгмийн таагүй байдалд байгаа",
+          "examples": [
+            "The programme provides free meals to disadvantaged children.",
+            "Students from disadvantaged backgrounds are less likely to go to university."
+          ],
+          "collocations": [
+            "disadvantaged backgrounds",
+            "disadvantaged groups",
+            "disadvantaged families",
+            "socially disadvantaged"
+          ],
+          "synonyms": [
+            "underprivileged"
+          ],
+          "antonyms": [
+            "privileged"
+          ],
+          "mistake": "Use the adjective disadvantaged, not 'disadvantage': 'disadvantaged groups', not 'disadvantage groups'.",
+          "note": "Formal-neutral and polite. More respectful than poor in reports and speeches.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "redistribute",
+          "pos": "verb",
+          "ipa": "/ˌriːdɪˈstrɪbjuːt/",
+          "definition": "to share money, land or power in a different way so that it is more equal",
+          "mn": "орлого, газар, эрх мэдлийг дахин хуваарилах",
+          "examples": [
+            "Some economists argue that governments should redistribute wealth through taxes.",
+            "The land reform redistributed farms to families who had worked on them for generations."
+          ],
+          "collocations": [
+            "redistribute wealth",
+            "redistribute income",
+            "redistribute resources",
+            "redistribution of land"
+          ],
+          "synonyms": [
+            "reallocate"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the third syllable: redisTRIBute. The noun is redistribution, with the stress on BU.",
+          "note": "Formal. Often used in debates about taxes and fairness.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "equity",
+          "pos": "noun",
+          "ipa": "/ˈekwəti/",
+          "definition": "fairness in the way people are treated, according to their needs",
+          "mn": "шударга байдал, хэрэгцээнд нь тулгуурласан шударга хандлага",
+          "examples": [
+            "Health equity means that everyone has a fair chance of being healthy, not that everyone receives the same treatment.",
+            "The report argues that equity, and not just equality, should guide education policy."
+          ],
+          "collocations": [
+            "social equity",
+            "gender equity",
+            "health equity",
+            "equity and equality"
+          ],
+          "synonyms": [
+            "fairness"
+          ],
+          "antonyms": [],
+          "mistake": "Equity is not the same as equality. Equality means the same for everyone; equity means fair according to need. In finance, equity also means shares in a company.",
+          "note": "Formal. A key word in discussions of social policy.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "inclusive",
+          "pos": "adjective",
+          "ipa": "/ɪnˈkluːsɪv/",
+          "definition": "including everyone and not leaving any group out",
+          "mn": "бүх хүнийг хамарсан, хэнийг ч орхигдуулаагүй",
+          "examples": [
+            "The city aims to build a more inclusive society in which disabled people can take part fully.",
+            "Inclusive growth benefits poorer households as well as the wealthy."
+          ],
+          "collocations": [
+            "an inclusive society",
+            "inclusive growth",
+            "inclusive education",
+            "an inclusive policy"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "exclusive"
+          ],
+          "mistake": "Inclusive is the adjective; inclusion is the noun. In prices, 'inclusive of tax' means that tax is included.",
+          "note": "Neutral to formal. Common in education, business and politics.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "per capita",
+          "pos": "adjective / adverb",
+          "ipa": "/pə ˈkæpɪtə/",
+          "definition": "for each person; per head of the population",
+          "mn": "нэг хүнд ногдох",
+          "examples": [
+            "Income per capita is much lower in the rural north than in the capital.",
+            "The country has a high carbon footprint per capita."
+          ],
+          "collocations": [
+            "per capita income",
+            "per capita spending",
+            "per capita consumption",
+            "GDP per capita"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It does not change: 'per capita income', not 'per capitas'. Do not add person: 'income per capita person' is wrong.",
+          "note": "Formal and statistical; used in reports. The stress is on the first syllable of capita: /ˈkæpɪtə/.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [],
+      "grammar": "hedging-softening",
+      "speaking": {
+        "id": "s-aid-opinion",
+        "type": "opinion",
+        "prompt": "Give your opinion: \"Wealthy countries have a moral duty to give much more aid to poorer countries.\" Speak for about ninety seconds. Make your position clear, but use hedging and softening language: at least four different hedges, and one polite acknowledgement of the other side.",
+        "promptMn": "Санал бодлоо хэл: \"Баян улсууд ядуу улсуудад хамаагүй их тусламж өгөх ёс суртахууны үүрэгтэй.\" Ойролцоогоор ерэн секунд ярь. Байр сууриа тодорхой хэл, гэхдээ hedging болон зөөлрүүлэх хэллэг хэрэглэ: дор хаяж дөрвөн өөр hedge, мөн нөгөө талын байр суурийг эелдгээр хүлээн зөвшөөр.",
+        "points": [
+          "State your position clearly but carefully",
+          "Give a reason with a general tendency (tend to)",
+          "Give an example, with a cautious claim (appears to, may)",
+          "Acknowledge a point from the other side (to some extent)",
+          "Conclude with a balanced view"
+        ],
+        "phrases": [
+          "It seems to me that…",
+          "Arguably, …",
+          "To some extent, …",
+          "Wealthy countries tend to…",
+          "It could be argued that…",
+          "I'm not sure I'd go as far as to say…"
+        ],
+        "targetWords": [
+          "disparity",
+          "affluent",
+          "deprivation",
+          "marginalised",
+          "redistribute",
+          "equity"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "It seems to me that wealthy countries do have some responsibility to help poorer ones, although I wouldn't call it a simple moral duty. Arguably, the disparity between the richest and poorest countries is so large that it cannot be ignored. Affluent countries also tend to benefit from global trade, so it seems fair that they should contribute to the development of others. To some extent, I can see the opposite argument: it could be argued that aid is not always well spent, and that governments have a duty to their own citizens first. That is a reasonable point. However, the evidence suggests that well-designed aid, for example for schools and clean water, can make a real difference to deprivation. So I would say the answer is not simply more aid, but better aid. In short, I think wealthy countries ought to give more, as long as the money is used wisely and local communities are involved."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "A disparity is an unfair or noticeable gap.",
+          "prompt": "Which word means \"a noticeable difference between things that should be equal\"?",
+          "options": [
+            "equity",
+            "disparity",
+            "deprivation",
+            "affluence"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Disadvantaged backgrounds = with fewer opportunities. Affluent backgrounds would give the opposite meaning.",
+          "prompt": "Children from ___ backgrounds are less likely to go to university.",
+          "answers": [
+            "disadvantaged"
+          ],
+          "options": [
+            "affluent",
+            "inclusive",
+            "disadvantaged",
+            "redistributed"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "affluent",
+              "wealthy"
+            ],
+            [
+              "marginalised",
+              "treated as unimportant and kept at the edge of society"
+            ],
+            [
+              "redistribute",
+              "to share wealth or power in a different, fairer way"
+            ],
+            [
+              "equity",
+              "fairness according to people's needs"
+            ],
+            [
+              "per capita",
+              "for each person"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "explanation": "It would seem that is a cautious formula.",
+          "prompt": "It would ___ that most of the money never reached the villages.",
+          "answers": [
+            "seem"
+          ],
+          "options": [
+            "prove",
+            "demonstrate",
+            "show",
+            "seem"
+          ]
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "Tend to + base verb.",
+          "prompt": "Correct the sentence.",
+          "sentence": "Poor sanitation tends causing illness in crowded areas.",
+          "answers": [
+            "Poor sanitation tends to cause illness in crowded areas."
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "explanation": "Appear + to have + past participle.",
+          "prompt": "Rewrite the sentence so that it is more cautious, using the word given.",
+          "sentence": "The new policy has reduced inequality.",
+          "keyword": "appears",
+          "answers": [
+            "The new policy appears to have reduced inequality.",
+            "It appears that the new policy has reduced inequality."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-04-l3",
+      "title": "Why is global cooperation so hard?",
+      "focus": "listening",
+      "difficulty": 7,
+      "minutes": 40,
+      "objectives": [
+        "Follow a discussion between three speakers and identify hedged opinions and examples",
+        "Use nine words for international cooperation and migration (refugee, asylum, summit, treaty, multilateral, sanction, diplomacy)",
+        "Use fall-rise intonation and stress to sound tentative and polite",
+        "Disagree diplomatically in a role-play and propose a compromise"
+      ],
+      "warmup": {
+        "intro": "Climate change, pandemics, migration and trade do not stop at national borders, yet countries often struggle to cooperate. Before you listen, think: why do you think it is so hard for governments to agree?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "A treaty is a formal agreement between states. A summit is a meeting.",
+            "prompt": "A formal written agreement between countries is called a ___.",
+            "options": [
+              "treaty",
+              "summit",
+              "sanction",
+              "asylum"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "A summit = an important meeting between leaders.",
+            "prompt": "A meeting of the leaders of several countries is called a ___.",
+            "options": [
+              "treaty",
+              "summit",
+              "refugee",
+              "grant"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "refugee",
+          "pos": "noun",
+          "ipa": "/ˌrefjuˈdʒiː/",
+          "definition": "a person who has been forced to leave their country because of war, violence or fear of persecution",
+          "mn": "дайн, хүчирхийлэл, хавчлагаас болж эх орноосоо дүрвэсэн хүн",
+          "examples": [
+            "The neighbouring country now hosts hundreds of thousands of refugees.",
+            "Many refugee families live in camps for years."
+          ],
+          "collocations": [
+            "a refugee camp",
+            "a refugee crisis",
+            "refugee status",
+            "host refugees"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the last syllable: refuGEE. A refugee is not the same as a migrant, who chooses to move, or an asylum seeker, who has applied for protection.",
+          "note": "Neutral. In news and official texts, these terms are used carefully because they have different legal meanings.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "asylum",
+          "pos": "noun",
+          "ipa": "/əˈsaɪləm/",
+          "definition": "protection given by a country to people who have left their own country because they are in danger",
+          "mn": "аюулаас зайлж дүрвэсэн хүнд улс орон олгодог хамгаалалт, орогнол",
+          "examples": [
+            "She applied for asylum after fleeing the conflict.",
+            "The country has tightened its rules on asylum."
+          ],
+          "collocations": [
+            "seek asylum",
+            "apply for asylum",
+            "grant asylum",
+            "an asylum seeker"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: aSYlum /əˈsaɪləm/. The old meaning, a hospital for mentally ill people, is outdated and offensive.",
+          "note": "Formal. Political asylum is protection for people in danger because of their political views.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "summit",
+          "pos": "noun",
+          "ipa": "/ˈsʌmɪt/",
+          "definition": "an important meeting between the leaders of several countries",
+          "mn": "улсын удирдагчдын дээд хэмжээний уулзалт",
+          "examples": [
+            "World leaders met at a two-day summit to discuss food security.",
+            "The summit ended with a joint statement but few concrete commitments."
+          ],
+          "collocations": [
+            "attend a summit",
+            "host a summit",
+            "a climate summit",
+            "a summit meeting"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not say 'peak' for this meaning. A summit meeting is a meeting; the peak of a mountain is also called its summit.",
+          "note": "Neutral. Common in news. The summit of a mountain is the highest point.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "treaty",
+          "pos": "noun",
+          "ipa": "/ˈtriːti/",
+          "definition": "a formal written agreement between countries",
+          "mn": "улс хоорондын албан ёсны гэрээ",
+          "examples": [
+            "The two countries signed a treaty to share river water fairly.",
+            "The treaty came into force after twenty states had approved it."
+          ],
+          "collocations": [
+            "sign a treaty",
+            "ratify a treaty",
+            "a peace treaty",
+            "under the terms of the treaty"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not use treaty for a contract between companies or people; use contract or agreement. It is not related to treat.",
+          "note": "Formal. A treaty is ratified when each country formally approves it.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "multilateral",
+          "pos": "adjective",
+          "ipa": "/ˌmʌltiˈlætərəl/",
+          "definition": "involving three or more countries or groups",
+          "mn": "гурваас дээш улс, талууд оролцсон, олон талт",
+          "examples": [
+            "Multilateral talks are often slower than negotiations between two countries.",
+            "The agency is funded by multilateral donors, not by a single government."
+          ],
+          "collocations": [
+            "a multilateral agreement",
+            "multilateral talks",
+            "a multilateral organisation",
+            "multilateral action"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "bilateral",
+            "unilateral"
+          ],
+          "mistake": "Do not confuse multilateral with bilateral (two sides) and unilateral (one side acting alone).",
+          "note": "Formal. Typical in politics, trade and international organisations.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "sanction",
+          "pos": "noun",
+          "ipa": "/ˈsæŋkʃn/",
+          "definition": "an official penalty, usually economic, used to make a country obey international rules",
+          "mn": "олон улсын дүрэм зөрчсөн улсад ногдуулдаг хориг арга хэмжээ, санкц",
+          "examples": [
+            "The council imposed sanctions on the military government until it restores civilian rule.",
+            "Critics argue that sanctions often hurt ordinary people more than their leaders."
+          ],
+          "collocations": [
+            "impose sanctions",
+            "lift sanctions",
+            "economic sanctions",
+            "sanctions against"
+          ],
+          "synonyms": [
+            "penalty",
+            "embargo"
+          ],
+          "antonyms": [],
+          "mistake": "In this meaning the noun is almost always plural: 'impose sanctions'. As a verb, sanction means to officially approve, which is almost the opposite meaning.",
+          "note": "Formal. Be careful: the verb sanction means to allow or approve, as in sanction the use of force.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "diplomacy",
+          "pos": "noun",
+          "ipa": "/dɪˈpləʊməsi/",
+          "definition": "the activity of managing relations between countries through discussion rather than force; also, skill in dealing with people tactfully",
+          "mn": "улс хоорондын харилцааг хэлэлцээрээр зохицуулах үйл ажиллагаа, дипломати; мөн хүнтэй зөв харьцах чадвар",
+          "examples": [
+            "The crisis was resolved through quiet diplomacy rather than threats.",
+            "It took patient diplomacy to persuade the two sides to sit down together."
+          ],
+          "collocations": [
+            "quiet diplomacy",
+            "shuttle diplomacy",
+            "public diplomacy",
+            "diplomatic efforts"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Stress moves: diPLOmacy, diploMAtic, DIPlomat. The person is a diplomat, the adjective is diplomatic.",
+          "note": "Neutral to formal. In everyday English, diplomacy can also mean tact: She handled the argument with great diplomacy.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "urbanisation",
+          "pos": "noun",
+          "ipa": "/ˌɜːbənaɪˈzeɪʃn/",
+          "definition": "the movement of people from the countryside to cities, and the growth of cities",
+          "mn": "хөдөөнөөс хот руу шилжих хөдөлгөөн, хотын өргөжилт, хотжилт",
+          "examples": [
+            "Rapid urbanisation has put pressure on housing and transport in many developing countries.",
+            "Urbanisation often improves access to schools but also leads to overcrowded settlements."
+          ],
+          "collocations": [
+            "rapid urbanisation",
+            "uncontrolled urbanisation",
+            "the pace of urbanisation",
+            "urbanisation and migration"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "British spelling is -isation, American is -ization. Do not use it for a simple description of life in a city; it means a process of growth.",
+          "note": "Formal. The related adjective is urban, the verb is urbanise.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "stagnate",
+          "pos": "verb",
+          "ipa": "/stæɡˈneɪt/",
+          "definition": "to stop growing, developing or improving",
+          "mn": "зогсонги байдалд орох, өсөлт, хөгжил зогсох",
+          "examples": [
+            "Wages have stagnated for a decade while prices have risen.",
+            "If the economy stagnates, young people may leave to look for work elsewhere."
+          ],
+          "collocations": [
+            "wages stagnate",
+            "the economy stagnates",
+            "a stagnating economy",
+            "stagnation"
+          ],
+          "synonyms": [
+            "stand still"
+          ],
+          "antonyms": [
+            "thrive",
+            "boom"
+          ],
+          "mistake": "Stagnate has no object: 'the economy stagnated', not 'the government stagnated the economy'. The stress is on the second syllable: stagNATE.",
+          "note": "Negative in tone. The noun is stagnation.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [],
+      "pronunciation": "tentative-intonation",
+      "listening": {
+        "id": "l-global-cooperation",
+        "title": "Why is international cooperation so difficult?",
+        "kind": "podcast",
+        "context": "On the podcast Wide Angle, the presenter Hana talks to the development economist Dr Samuel Osei and to Rania Haddad, who manages emergency programmes for an invented relief charity, Open Hand.",
+        "speakers": [
+          {
+            "name": "Hana",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Samuel",
+            "voice": "male",
+            "accent": "en-US"
+          },
+          {
+            "name": "Rania",
+            "voice": "female",
+            "accent": "en-AU"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Hana",
+            "text": "Hello and welcome to Wide Angle. Climate, disease, migration: today's biggest problems don't respect borders, yet countries find it very hard to work together. With me are Dr Samuel Osei, a development economist, and Rania Haddad, who manages emergency programmes for the relief charity Open Hand. Welcome to you both."
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Thanks, Hana."
+          },
+          {
+            "speaker": "Rania",
+            "text": "Happy to be here."
+          },
+          {
+            "speaker": "Hana",
+            "text": "Samuel, let's start with you. Another summit has just ended with a long list of promises. Should we be impressed?"
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Well, I'd say it's a mixed picture. Summits do seem to matter, to some extent, because they create a public record of what governments have promised. But a treaty is only as strong as its enforcement, and in practice enforcement tends to be weak. So, arguably, the real work happens afterwards, in quieter, less glamorous negotiations."
+          },
+          {
+            "speaker": "Hana",
+            "text": "Rania, you see the results of those promises on the ground."
+          },
+          {
+            "speaker": "Rania",
+            "text": "I do, and I'd probably put it a bit more bluntly. Governments pledge money in the spring, and by the autumn we're often only about halfway there. Last year our programme for refugee families near the border was, I think, around forty per cent short of what had been promised. Now, I'm not saying anyone is acting in bad faith. Budgets change, elections happen. But families can't wait for diplomacy to catch up."
+          },
+          {
+            "speaker": "Hana",
+            "text": "Is the problem the funding, or the way countries work together?"
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Both, but it seems to me that cooperation is the deeper problem. Multilateral bodies depend on their member states, and each state has its own domestic pressures. One government might want sanctions, another prefers quiet diplomacy, and a third is worried about its own economy. It's not that people are unreasonable. Their interests simply don't line up."
+          },
+          {
+            "speaker": "Rania",
+            "text": "And asylum is a good example. Every country agrees, in principle, that people fleeing danger should be protected. But few agree about who should take responsibility for how many. Countries closest to the conflict, which are often poorer ones, end up hosting the largest share."
+          },
+          {
+            "speaker": "Hana",
+            "text": "What about the idea that development itself will reduce these pressures?"
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Up to a point. Rapid urbanisation, for instance, can bring jobs and services, but it can also create huge informal settlements without clean water. And if an economy stagnates for years, young people tend to look elsewhere. So in the long run, development probably does reduce forced migration, although I wouldn't want to promise that it works in every case."
+          },
+          {
+            "speaker": "Rania",
+            "text": "I'd add that it only works when people at the local level are involved. I've seen well-funded projects fail because nobody asked the community what it needed."
+          },
+          {
+            "speaker": "Hana",
+            "text": "So what should an ordinary listener take from all this? Is there any reason for hope?"
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Cautious hope, yes. Cooperation is slow, and it often looks like failure in the short term. But several problems that once seemed impossible have been reduced through patient, joint effort."
+          },
+          {
+            "speaker": "Rania",
+            "text": "I'd say the most hopeful sign is people. Donations tend to go up whenever the public can see the human story behind a crisis."
+          },
+          {
+            "speaker": "Hana",
+            "text": "Samuel, Rania, thank you both."
+          },
+          {
+            "speaker": "Samuel",
+            "text": "Thank you."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the discussion mainly about?",
+            "options": [
+              "How to become a development economist",
+              "Why refugees should not be allowed to enter other countries",
+              "Why it is difficult for countries to cooperate on global problems, and whether there is hope",
+              "How charities spend money on advertising"
+            ],
+            "answer": 2
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "explanation": "Samuel says \"Cautious hope, yes\", and Rania points to hopeful signs.",
+            "prompt": "What is the speakers' overall attitude?",
+            "options": [
+              "Very optimistic: summits will solve all problems soon.",
+              "Completely pessimistic: cooperation never works.",
+              "Indifferent: they think global problems are exaggerated.",
+              "Cautiously hopeful: progress is slow but possible."
+            ],
+            "answer": 3
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Samuel, why do summits matter to some extent?",
+            "options": [
+              "They create a public record of what governments have promised.",
+              "They always lead to strict enforcement.",
+              "They replace the need for treaties.",
+              "They make charities unnecessary."
+            ],
+            "answer": 0
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"Enforcement tends to be weak.\"",
+            "prompt": "Samuel says that treaties are usually enforced very strongly.",
+            "answer": "false"
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"around forty per cent short of what had been promised\".",
+            "prompt": "How far short of the promised funding was Rania's programme last year?",
+            "answers": [
+              "about forty per cent",
+              "around forty per cent",
+              "forty per cent",
+              "40 per cent",
+              "40%",
+              "40 percent",
+              "forty percent"
+            ]
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "\"I'm not saying anyone is acting in bad faith.\"",
+            "prompt": "Rania accuses governments of acting in bad faith.",
+            "answer": "false"
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What does Samuel think is the deeper problem?",
+            "options": [
+              "A shortage of charities",
+              "The difficulty of getting countries to cooperate",
+              "The size of the refugee camps",
+              "The cost of holding summits"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Rania, which countries usually host the largest share of people fleeing danger?",
+            "options": [
+              "The wealthiest countries in the world",
+              "Countries with the largest armies",
+              "Countries closest to the conflict, which are often poorer",
+              "Countries that host the summits"
+            ],
+            "answer": 2
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Samuel says that urbanisation can bring jobs but can also create settlements without clean ___.",
+            "answers": [
+              "water"
+            ]
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "explanation": "Samuel is introduced as a development economist, but his work history is not discussed.",
+            "prompt": "Samuel has worked for an international organisation.",
+            "answer": "not_given"
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "it's a mixed picture",
+            "meaning": "there are both good and bad aspects",
+            "mn": "сайн ба муу талууд хоёулаа бий"
+          },
+          {
+            "phrase": "to some extent",
+            "meaning": "partly, but not completely",
+            "mn": "тодорхой хэмжээгээр, хэсэгчлэн"
+          },
+          {
+            "phrase": "put it more bluntly",
+            "meaning": "say it in a more direct, less polite way",
+            "mn": "илүү шулуухан хэлэх"
+          },
+          {
+            "phrase": "in bad faith",
+            "meaning": "with dishonest intentions",
+            "mn": "шударга бус санаатай"
+          },
+          {
+            "phrase": "their interests don't line up",
+            "meaning": "what each side wants is different",
+            "mn": "ашиг сонирхол нь давхцахгүй байх"
+          },
+          {
+            "phrase": "up to a point",
+            "meaning": "partly, but with limits",
+            "mn": "тодорхой хэмжээнд хүртэл"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-river-water-roleplay",
+        "type": "roleplay",
+        "prompt": "Role-play: you are the delegate of an invented country, Veldoria, at a regional meeting about sharing river water with your neighbour, Marenga. The Marenga delegate proposes that each country takes exactly half of the water every year, even in a dry year. Your country depends more on the river. Disagree politely, explain your concern, ask a question and propose a compromise. Speak as yourself and imagine the other delegate's replies.",
+        "promptMn": "Дүрд тоглох: чи зохиомол Велдория улсын төлөөлөгч бөгөөд хөрш Маренга улстай голын усыг хуваах тухай бүс нутгийн уулзалтад оролцож байна. Маренгагийн төлөөлөгч хуурай жилд ч гэсэн жил бүр усны яг хагасыг авахыг санал болгов. Танай улс голоос илүү хамааралтай. Эелдгээр үл зөвшөөр, санаа зовнилоо тайлбарла, асуулт асуу, буулт санал болго. Нөгөө төлөөлөгчийн хариултыг төсөөлөн ярь.",
+        "points": [
+          "Thank the other delegate and acknowledge the proposal",
+          "Disagree politely, using a softener",
+          "Explain your country's concern (use a hedge)",
+          "Ask a question to understand their position",
+          "Propose a compromise (e.g. shares that depend on rainfall)"
+        ],
+        "phrases": [
+          "Thank you for setting out your position.",
+          "I take your point, but…",
+          "With respect, I am not sure that…",
+          "It seems to us that…",
+          "Would it be possible to…?",
+          "Perhaps we could find a middle ground."
+        ],
+        "targetWords": [
+          "treaty",
+          "multilateral",
+          "diplomacy",
+          "stagnate",
+          "disparity",
+          "equity"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Thank you for setting out your position, and for the spirit in which you have made this proposal. I take your point that an equal share looks fair, and to some extent I agree. However, with respect, I am not sure that it would work in a dry year. It seems to us that Veldoria depends on the river rather more than Marenga does, because most of our farmland has no other source of water. If we receive only half in a drought, our harvests could stagnate, and that might create serious hardship. Could I ask how Marenga would manage in such a year? I wonder whether there might be a middle ground. Perhaps we could agree on an equal share in normal years, and a shared, temporary reduction in dry years, so that neither country carries the whole burden. That arrangement would, I think, be fairer, and it could become the basis for a lasting treaty between us. I hope that is something we can discuss."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "A refugee flees danger. A donor gives money.",
+          "prompt": "Which word means \"a person forced to leave their country because of war or persecution\"?",
+          "options": [
+            "donor",
+            "delegate",
+            "tenant",
+            "refugee"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Stagnate = stop growing.",
+          "prompt": "Wages have ___ for a decade, so families feel poorer every year.",
+          "answers": [
+            "stagnated"
+          ],
+          "options": [
+            "stagnated",
+            "redistributed",
+            "eradicated",
+            "pledged"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "multilateral",
+              "involving three or more countries or groups"
+            ],
+            [
+              "sanction",
+              "an official penalty used to make a country obey international rules"
+            ],
+            [
+              "diplomacy",
+              "managing relations between countries through discussion"
+            ],
+            [
+              "urbanisation",
+              "the movement of people from the countryside to cities"
+            ],
+            [
+              "asylum",
+              "protection given to people who are in danger in their own country"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "speaking",
+          "explanation": "I take your point, but… acknowledges the other view before disagreeing.",
+          "prompt": "Which phrase would you use to disagree politely in a meeting?",
+          "options": [
+            "That is absolutely ridiculous.",
+            "I take your point, but I am not sure it would work in practice.",
+            "You are completely wrong.",
+            "I refuse to listen to this."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "explanation": "The fall-rise shows reservation and invites the listener to expect a \"but\".",
+          "prompt": "Which intonation pattern usually signals \"I agree partly, but…\"?",
+          "options": [
+            "a steady high tone throughout",
+            "a sharp fall at the end",
+            "a fall-rise on the stressed syllable",
+            "no change in tone at all"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "correct",
+          "skill": "vocabulary",
+          "explanation": "Stagnate is intransitive and is not used in the passive.",
+          "prompt": "Correct the sentence.",
+          "sentence": "The economy has been stagnated for ten years.",
+          "answers": [
+            "The economy has stagnated for ten years."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2p-04-l4",
+      "title": "Weighing the options: writing an analytical report",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Write an analytical report that compares two options, weighs benefits against costs and makes a recommendation",
+        "Write in a compact, academic style using nominalisation and hedging together",
+        "Use nine words and six phrases for analysing global problems and disagreeing diplomatically"
+      ],
+      "warmup": {
+        "intro": "A charity has a limited budget and must choose between sending emergency food now and building water supplies that will help for years. There is no perfect answer: each choice has a cost. Try the questions, then study the vocabulary you need to analyse a problem like this.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "explanation": "A caveat is a limit or warning attached to a statement.",
+            "prompt": "A warning or condition that you should consider before accepting a claim or result is called a ___.",
+            "options": [
+              "catalyst",
+              "burden",
+              "consensus",
+              "caveat"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "gap",
+            "skill": "grammar",
+            "explanation": "After the we need a noun: failure.",
+            "prompt": "The ___ of the scheme was caused by a lack of local involvement. (fail)",
+            "answers": [
+              "failure"
+            ],
+            "options": [
+              "failure",
+              "fail",
+              "failing",
+              "failed"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "exacerbate",
+          "pos": "verb",
+          "ipa": "/ɪɡˈzæsəbeɪt/",
+          "definition": "to make a bad situation, a problem or a feeling worse",
+          "mn": "аль хэдийн муу байгаа байдлыг улам дордуулах, хурцатгах",
+          "examples": [
+            "Drought has exacerbated food shortages in the region.",
+            "Cutting aid could exacerbate existing inequalities."
+          ],
+          "collocations": [
+            "exacerbate a problem",
+            "exacerbate tension",
+            "exacerbate inequality",
+            "exacerbate the situation"
+          ],
+          "synonyms": [
+            "worsen",
+            "aggravate"
+          ],
+          "antonyms": [
+            "alleviate",
+            "improve"
+          ],
+          "mistake": "Exacerbate is used only with bad things. Do not say 'exacerbate the benefits'. The stress is on the second syllable: exAcerbate.",
+          "note": "Formal. Typical in reports, news and academic writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "contentious",
+          "pos": "adjective",
+          "ipa": "/kənˈtenʃəs/",
+          "definition": "likely to cause disagreement or argument between people",
+          "mn": "маргаан, зөрчил үүсгэх магадлалтай, хэл ам дагуулсан",
+          "examples": [
+            "Immigration is one of the most contentious issues in the election campaign.",
+            "The proposal to raise taxes proved highly contentious."
+          ],
+          "collocations": [
+            "a contentious issue",
+            "a contentious topic",
+            "a contentious debate",
+            "highly contentious"
+          ],
+          "synonyms": [
+            "controversial",
+            "disputed"
+          ],
+          "antonyms": [],
+          "mistake": "Contentious describes issues, decisions and debates, not people. For a person who likes arguing, say argumentative. The stress is on the second syllable: conTENtious.",
+          "note": "Formal. Common in news and reports. The noun is contention (a point of contention).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "outweigh",
+          "pos": "verb",
+          "ipa": "/ˌaʊtˈweɪ/",
+          "definition": "to be greater or more important than something else",
+          "mn": "ач холбогдлоороо давах, илүү байх",
+          "examples": [
+            "In this case, the benefits of the project clearly outweigh the costs.",
+            "Critics argue that the risks outweigh any possible gains."
+          ],
+          "collocations": [
+            "outweigh the benefits",
+            "outweigh the costs",
+            "outweigh the risks",
+            "far outweigh"
+          ],
+          "synonyms": [
+            "exceed",
+            "override"
+          ],
+          "antonyms": [],
+          "mistake": "Outweigh takes a direct object and no preposition: 'the benefits outweigh the risks', not 'outweigh than' or 'outweigh to'.",
+          "note": "Formal. Typical of evaluative writing: the advantages outweigh the disadvantages.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "tangible",
+          "pos": "adjective",
+          "ipa": "/ˈtændʒəbl/",
+          "definition": "clear and real enough to be seen, felt or measured",
+          "mn": "бодитой, мэдрэгдэхүйц, хэмжиж болохуйц",
+          "examples": [
+            "After two years the project had produced tangible results: twenty new classrooms and a working clinic.",
+            "It is hard to show tangible benefits from policies that take decades to work."
+          ],
+          "collocations": [
+            "tangible results",
+            "tangible benefits",
+            "tangible evidence",
+            "tangible progress"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "intangible"
+          ],
+          "mistake": "Tangible is used mostly with abstract nouns such as results, benefits and evidence. Do not use it for ordinary objects, as in 'a tangible table'.",
+          "note": "Formal-neutral. The opposite, intangible, is used for things such as reputation or trust.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pressing",
+          "pos": "adjective",
+          "ipa": "/ˈpresɪŋ/",
+          "definition": "urgent; needing attention immediately",
+          "mn": "яаралтай, нэн тэргүүнд шийдвэрлэх шаардлагатай",
+          "examples": [
+            "Access to clean water remains one of the most pressing problems in the region.",
+            "There are more pressing matters to discuss than the budget."
+          ],
+          "collocations": [
+            "a pressing issue",
+            "a pressing need",
+            "a pressing problem",
+            "a pressing concern"
+          ],
+          "synonyms": [
+            "urgent"
+          ],
+          "antonyms": [],
+          "mistake": "Pressing describes an issue or a need, not a person. Do not say 'a pressing person'; say 'a person in a hurry'.",
+          "note": "Neutral to formal. Often used in reports in the superlative: the most pressing issue.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "systemic",
+          "pos": "adjective",
+          "ipa": "/sɪˈstemɪk/",
+          "definition": "affecting the whole of a system or society, not just one part of it",
+          "mn": "тогтолцооны, нийт тогтолцоонд нөлөөлдөг",
+          "examples": [
+            "The report found systemic problems in the way aid was distributed.",
+            "Poverty is a systemic issue, not simply the result of individual choices."
+          ],
+          "collocations": [
+            "systemic change",
+            "systemic failure",
+            "a systemic problem",
+            "systemic inequality"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse systemic with systematic. Systematic means done in an organised, methodical way; systemic means affecting the whole system.",
+          "note": "Formal. Common in reports on health, finance and society. The stress is on the second syllable: sysTEMic.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "catalyst",
+          "pos": "noun",
+          "ipa": "/ˈkætəlɪst/",
+          "definition": "a person or event that causes an important change or development",
+          "mn": "чухал өөрчлөлт, хөгжлийг үүсгэгч хүн эсвэл үйл явдал, түлхэц",
+          "examples": [
+            "The earthquake acted as a catalyst for reform of the building rules.",
+            "Technology can be a catalyst for development, but it is not a solution in itself."
+          ],
+          "collocations": [
+            "a catalyst for change",
+            "act as a catalyst",
+            "serve as a catalyst",
+            "a catalyst for reform"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The preposition is for: 'a catalyst for change', not 'a catalyst of change'.",
+          "note": "Formal-neutral. In chemistry, a catalyst is a substance that speeds up a reaction without being changed.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "burden",
+          "pos": "noun",
+          "ipa": "/ˈbɜːdn/",
+          "definition": "a heavy responsibility, duty or cost that is difficult to bear",
+          "mn": "дарамт, ачаа (хариуцлага, зардал)",
+          "examples": [
+            "Debt repayments are a heavy burden for poorer countries.",
+            "Households with several children carry most of the burden of rising food prices."
+          ],
+          "collocations": [
+            "a heavy burden",
+            "bear the burden",
+            "place a burden on",
+            "the burden of debt"
+          ],
+          "synonyms": [
+            "load",
+            "weight"
+          ],
+          "antonyms": [],
+          "mistake": "Say bear or carry a burden, not 'hold' or 'pull' a burden. The preposition is on: a burden on families.",
+          "note": "Neutral to formal. Also a verb: to burden someone with something.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "caveat",
+          "pos": "noun",
+          "ipa": "/ˈkæviæt/",
+          "definition": "a warning or condition that must be considered before accepting a statement, an agreement or a result",
+          "mn": "анхааруулга, нөхцөл, хязгаарлалт (мэдэгдэл, үр дүнг хүлээн авахаас өмнө анхаарах зүйл)",
+          "examples": [
+            "The report's authors add an important caveat: the survey covered only city households.",
+            "There is one caveat: these results come from a small sample."
+          ],
+          "collocations": [
+            "an important caveat",
+            "add a caveat",
+            "with one caveat",
+            "a caveat about"
+          ],
+          "synonyms": [
+            "reservation",
+            "qualification"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'with one caveat' or 'with some caveats', not 'with caveat'. A caveat is a warning about limits, not a complaint or an objection.",
+          "note": "Formal. Typical in academic and professional writing, and a useful way of hedging: Subject to one caveat, …",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "with all due respect",
+          "meaning": "a polite way to introduce a disagreement",
+          "mn": "хүндэтгэлтэйгээр хэлэхэд, эелдгээр үл зөвшөөрөх үеийн хэллэг",
+          "register": "formal",
+          "whenToUse": "Before a polite disagreement in a meeting or negotiation. It can also sound sarcastic if your tone is sharp, so keep a calm voice.",
+          "example": "With all due respect, I think those figures are somewhat out of date."
+        },
+        {
+          "phrase": "I take your point, but",
+          "meaning": "I accept that what you say is reasonable, but I still disagree",
+          "mn": "таны санааг ойлголоо, гэхдээ...",
+          "register": "neutral",
+          "whenToUse": "In discussions, to show you have listened before disagreeing. Natural in speech and in informal writing.",
+          "example": "I take your point, but the evidence from other districts looks rather different."
+        },
+        {
+          "phrase": "there's no quick fix",
+          "meaning": "the problem cannot be solved easily or fast",
+          "mn": "шуурхай, хялбар шийдэл гэж байхгүй",
+          "register": "neutral",
+          "whenToUse": "When the problem is complex and people expect an easy solution. Common in speech and in opinion articles.",
+          "example": "Corruption is a deep-rooted problem, and there's no quick fix."
+        },
+        {
+          "phrase": "a drop in the ocean",
+          "meaning": "a very small amount compared with what is needed",
+          "mn": "далайд дусал, хэрэгцээтэй харьцуулахад маш бага хэмжээ",
+          "register": "neutral",
+          "whenToUse": "To say that an effort or sum is too small to make a big difference. Not formal enough for a strict academic essay; use a negligible fraction instead.",
+          "example": "The donation was welcome, but it was only a drop in the ocean."
+        },
+        {
+          "phrase": "it's a mixed picture",
+          "meaning": "there are both positive and negative aspects",
+          "mn": "сайн ба муу талууд хоёулаа бий",
+          "register": "neutral",
+          "whenToUse": "When results are not clearly good or bad. Natural in speech, interviews and reports.",
+          "example": "On health, the situation is improving, but on education it's a mixed picture."
+        },
+        {
+          "phrase": "bear in mind that",
+          "meaning": "remember and consider this fact",
+          "mn": "энэ баримтыг санаж, тооцоолоорой",
+          "register": "neutral",
+          "whenToUse": "To introduce a fact that the listener or reader should not forget. Natural in speech and writing; a little more formal than remember.",
+          "example": "Bear in mind that these figures come from a small survey."
+        }
+      ],
+      "grammar": "nominalisation-academic-style",
+      "writing": {
+        "id": "w-charity-report",
+        "type": "report",
+        "prompt": "The trustees of the Clearwater Trust (an invented charity) must decide how to spend next year's budget in Marenga, a district hit by drought. Option A: emergency food deliveries. Option B: drilling boreholes and training local technicians to repair them. Write a report for the trustees (250-300 words) that compares the two options, weighs benefits against costs and recommends one course of action. Use hedging language, and at least four nominalisations (for example the failure of, the delivery of, a lack of).",
+        "promptMn": "Clearwater Trust (зохиомол буяны байгууллага)-ын удирдах зөвлөл ган гачигт нэрвэгдсэн Маренга дүүрэгт ирэх жилийн төсвөө хэрхэн зарцуулахаа шийдэх ёстой. А сонголт: яаралтай хүнсний тусламж. Б сонголт: гүний худаг өрөмдөж, орон нутгийн техникчдийг засвар хийхээр сургах. Зөвлөлд зориулсан тайлан (250-300 үг) бич: хоёр сонголтыг харьцуул, ашиг ба зардлыг жигнэ, нэг арга хэмжээг зөвлө. Hedging хэллэг болон дор хаяж дөрвөн nominalisation хэрэглэ.",
+        "register": "professional",
+        "minWords": 250,
+        "maxWords": 300,
+        "points": [
+          "Introduction: purpose of the report and the two options",
+          "Option A: benefits and limits",
+          "Option B: benefits and limits",
+          "Assessment: the trade-off and what outweighs what",
+          "Recommendation with a review period"
+        ],
+        "phrases": [
+          "This report compares…",
+          "It appears that…",
+          "Evidence suggests that…",
+          "To some extent, …",
+          "On balance, …",
+          "We recommend that…"
+        ],
+        "targetWords": [
+          "outweigh",
+          "tangible",
+          "caveat",
+          "exacerbate",
+          "pressing",
+          "burden",
+          "systemic"
+        ],
+        "sample": "Introduction\nThis report compares two ways of using next year's budget in the drought-affected district of Marenga: emergency food deliveries (Option A) and the drilling of boreholes with training for local technicians (Option B). It recommends a combination of the two, with the emphasis on Option B.\n\nOption A: emergency food\nThe need for food is the most pressing issue for many families, and the delivery of supplies would bring tangible and immediate relief. However, it appears that food aid does little to reduce the underlying problem. Without a lasting source of water, the next drought is likely to exacerbate hunger again, and the Trust would face the same burden of repeated appeals.\n\nOption B: boreholes and training\nThe construction of boreholes is more expensive in the first year, and results would probably take longer to appear. Nevertheless, evidence from similar projects suggests that communities which maintain their own water supply tend to be more resilient, although one caveat is that most of this evidence comes from other districts. The training of technicians is essential, because the failure of earlier schemes was largely due to a lack of repair skills. To some extent, the success of this option also depends on the cooperation of local leaders.\n\nAssessment\nThere is a clear trade-off between speed and sustainability. On balance, the long-term benefits of Option B seem to outweigh its higher initial cost.\n\nRecommendation\nWe recommend that the Trust spend about three quarters of the budget on Option B and keep the remainder as an emergency food reserve. This would allow the Trust to respond to the present crisis without ignoring its causes. A review after twelve months would help to show whether the approach is working."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Exacerbate = make worse. Alleviate = make less severe.",
+          "prompt": "Which verb means \"to make a bad situation worse\"?",
+          "options": [
+            "alleviate",
+            "exacerbate",
+            "outweigh",
+            "pledge"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "explanation": "Contentious = likely to cause disagreement.",
+          "prompt": "Immigration is one of the most ___ issues in the election campaign, and people hold very strong, opposing views.",
+          "answers": [
+            "contentious"
+          ],
+          "options": [
+            "tangible",
+            "systemic",
+            "contentious",
+            "inclusive"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "systemic",
+              "affecting the whole system, not just one part"
+            ],
+            [
+              "catalyst",
+              "an event or person that causes an important change"
+            ],
+            [
+              "outweigh",
+              "to be greater or more important than something"
+            ],
+            [
+              "tangible",
+              "clear and real enough to be seen or measured"
+            ],
+            [
+              "caveat",
+              "a warning or condition to consider before accepting a claim"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Systematic means organised and methodical; systemic means affecting the whole system.",
+          "prompt": "Which word means \"affecting the whole of a system or society, not just one part of it\"?",
+          "options": [
+            "systematic",
+            "tangible",
+            "pressing",
+            "systemic"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "explanation": "Outweigh takes a direct object without a preposition.",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The benefits clearly outweigh the costs.",
+            "The benefits clearly outweigh than the costs.",
+            "The benefits clearly outweigh to the costs.",
+            "The benefits clearly outweigh of the costs."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "explanation": "The noun from expand is expansion.",
+          "prompt": "Correct the sentence.",
+          "sentence": "The expand of the city has put pressure on housing.",
+          "answers": [
+            "The expansion of the city has put pressure on housing."
+          ]
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-measuring-inequality",
+      "title": "Measuring Inequality: What Averages Hide",
+      "genre": "academic",
+      "source": "Explainer for a social science course (invented country used as an illustration)",
+      "text": [
+        "When a government announces that average income has risen by five per cent, the news sounds encouraging. Yet an average is a single number, and a single number can hide almost everything that matters about how a society is organised. Consider an imaginary country, Karavia, where average income has grown steadily for twenty years. If the rise has gone almost entirely to the wealthiest tenth of households, the typical family may have seen little or no improvement in its standard of living.",
+        "Economists therefore look at the distribution of income, not only its average. One measure, the median, is the income of the person in the middle of the distribution, and it is often a better guide to ordinary experience. Another, the Gini coefficient, summarises the whole distribution in one figure between zero, where everyone has the same income, and one, where a single person has everything. Neither measure is perfect, and neither tells us whether a given level of inequality is acceptable, which is a question of values rather than of statistics.",
+        "Income is only part of the picture. Inequality of opportunity, meaning unequal access to good schools, healthcare and secure jobs, appears to matter at least as much, because it determines whether a child born into a poor family can ever move up the income ladder. In Karavia, for example, children in the poorest region are far less likely to finish secondary school than those in the capital, and the disparity has widened over time. Such patterns tend to reinforce themselves: low education leads to low income, which in turn limits the education of the next generation.",
+        "What, if anything, are the consequences? Some researchers argue that very high inequality may weaken trust between citizens, increase political polarisation and slow long-term growth. Others reply that the evidence is mixed, and that moderate inequality can reward effort and encourage investment. A careful reader should note that most of these studies find correlation, not proof of cause, because societies with high inequality also differ from other societies in many other ways. A further difficulty is that people's perceptions often differ from the statistics: surveys in many countries suggest that citizens tend to underestimate the wealth of the richest households.",
+        "Measurement also depends on what is counted. Official figures often ignore unpaid work, informal income and assets such as property, all of which can change the picture considerably. Two countries with the same recorded income inequality may therefore differ widely in how secure and comfortable life feels to their citizens.",
+        "Policy responses are likewise debated. Progressive taxation, investment in early education and support for regions that lag behind are among the most frequently proposed measures. Each has costs, and each works better in some circumstances than in others. What seems clear is that a country which tracks only its average income is likely to misunderstand its own situation. The first step towards addressing inequality is, quite simply, to measure it properly."
+      ],
+      "glossary": [
+        {
+          "term": "median",
+          "meaning": "the middle value when all values are put in order",
+          "mn": "медиан, дундаж байрлал дахь утга"
+        },
+        {
+          "term": "polarisation",
+          "meaning": "a division of opinion into two extreme groups",
+          "mn": "туйлшрал, хоёр туйлд хуваагдах байдал"
+        },
+        {
+          "term": "correlation",
+          "meaning": "a connection between two things that happen together",
+          "mn": "хамаарал, корреляци"
+        },
+        {
+          "term": "progressive taxation",
+          "meaning": "a tax system in which people with higher incomes pay a higher percentage",
+          "mn": "прогрессив татвар, орлого өндөр байх тусам хувь нэмэгддэг татвар"
+        },
+        {
+          "term": "lag behind",
+          "meaning": "to develop more slowly than others",
+          "mn": "хоцрох, бусдаасаа ухрах"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "explanation": "The article starts with the problem of averages and ends by saying that the first step is to measure inequality properly.",
+          "prompt": "What is the main point of the writer's explanation?",
+          "options": [
+            "Inequality is always harmful and must be reduced to zero.",
+            "Averages can hide important features of inequality, so it should be measured carefully and in more than one way.",
+            "The Gini coefficient is a perfect measure of fairness.",
+            "Poor countries should copy the policies of wealthy countries."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "Paragraph 2 defines the median in these words.",
+          "prompt": "The median is the income of the person in the middle of the distribution.",
+          "answer": "true"
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "Zero means everyone has the same income; one means that a single person has everything.",
+          "prompt": "A Gini coefficient of zero means that one person has all the income.",
+          "answer": "false"
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "The article does not describe Karavia's tax system.",
+          "prompt": "Karavia introduced a progressive tax system during the past ten years.",
+          "answer": "not_given"
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "explanation": "\"a question of values rather than of statistics\".",
+          "prompt": "According to the writer, what kind of question is it whether a level of inequality is acceptable? (one or two words)",
+          "answers": [
+            "values",
+            "a question of values",
+            "of values",
+            "a matter of values"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Match each paragraph with its main idea.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "Two measures that look at the whole distribution of income"
+            ],
+            [
+              "Paragraph 3",
+              "Unequal opportunity can continue from one generation to the next"
+            ],
+            [
+              "Paragraph 4",
+              "Possible consequences, and why the evidence is hard to interpret"
+            ],
+            [
+              "Paragraph 5",
+              "What official figures may leave out"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "explanation": "The example that follows shows a cycle: low education, low income, low education again.",
+          "prompt": "In paragraph 3, what does \"Such patterns tend to reinforce themselves\" mean?",
+          "options": [
+            "Inequality disappears without government action.",
+            "Poor regions always become rich regions.",
+            "Inequality of this kind often continues and becomes stronger over time.",
+            "Education has no effect on income."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "explanation": "The writer explains that societies with high inequality \"differ from other societies in many other ways\".",
+          "prompt": "Why does the writer say that most studies \"find correlation, not proof of cause\"?",
+          "options": [
+            "Because the studies are all too old to be trusted.",
+            "Because inequality has no consequences at all.",
+            "Because only the Gini coefficient is reliable.",
+            "Because societies with high inequality also differ in other ways, which may explain the results."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "purpose",
+          "explanation": "It lists measures, says that they work differently, and ends with the need to measure properly.",
+          "prompt": "What is the purpose of the final paragraph?",
+          "options": [
+            "To summarise the policy debate and to stress the importance of measuring inequality properly",
+            "To recommend a single policy as the best one",
+            "To criticise governments that collect statistics",
+            "To describe the history of taxation"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "An average can {1} how unequally income is shared. Economists therefore also use the {2} and the Gini coefficient, and they look at inequality of {3}.",
+          "bank": [
+            "hide",
+            "median",
+            "opportunity",
+            "burden",
+            "stagnate"
+          ],
+          "answers": [
+            "hide",
+            "median",
+            "opportunity"
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-solar-lamps",
+      "title": "An independent evaluation of a solar lamp scheme",
+      "kind": "interview",
+      "context": "On a radio programme, the presenter Tom talks to Dr Amina Yusuf, who led an independent evaluation of an invented charity project, Sunbridge, which gave solar lamps to families in the district of Tanvala.",
+      "speakers": [
+        {
+          "name": "Tom",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Amina",
+          "voice": "female",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Tom",
+          "text": "Today we're looking at an evaluation of Sunbridge, a charity that has given solar lamps to families in the district of Tanvala, where many homes have no electricity. With me is Dr Amina Yusuf, who led the independent evaluation. Amina, welcome."
+        },
+        {
+          "speaker": "Amina",
+          "text": "Thank you, Tom."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Let's start with the headline. Did the lamps work?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "It appears that they did, to a large extent. Around nine in ten families were still using their lamps after two years, which is higher than we expected. And children in those homes seem to study for about an hour longer each evening."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That sounds like a tangible benefit."
+        },
+        {
+          "speaker": "Amina",
+          "text": "It is, though I'd be careful about drawing big conclusions. We know that children studied for longer. We can't yet say that exam results improved, because the schools haven't released that data."
+        },
+        {
+          "speaker": "Tom",
+          "text": "What about the families? Did they save money?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "Quite a lot, actually. Families used to spend a noticeable part of their monthly income on kerosene for lighting. A lamp cost about the same as three months of kerosene, so it paid for itself fairly quickly. Some families used the savings to pay school fees."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Were there any problems?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "Yes, two main ones. First, batteries. After about eighteen months, a number of lamps began to lose power, and there was nowhere nearby to buy replacements. Second, the poorest households were somewhat harder to reach, because they live furthest from the distribution points. So, arguably, the scheme helped the better-off first."
+        },
+        {
+          "speaker": "Tom",
+          "text": "So what has Sunbridge done about it?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "They've trained a local repair technician in each village, and they've started selling spare batteries at the village shop. And they're now delivering lamps directly to the most remote homes, which costs more, but seems the fairer approach."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Would you say the project is a model for others?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "I'd say it's promising rather than proven. The lessons look transferable, but every district is different, so I wouldn't want to claim that it would work everywhere."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Dr Amina Yusuf, thank you."
+        },
+        {
+          "speaker": "Amina",
+          "text": "My pleasure."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How to design a solar lamp",
+            "The results of an independent evaluation of a charity project",
+            "Why governments should build power stations",
+            "How to apply for a job at a charity"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "explanation": "\"Promising rather than proven.\"",
+          "prompt": "What is Amina's overall view of the scheme?",
+          "options": [
+            "It is a complete failure.",
+            "It is a perfect model that every district should copy at once.",
+            "It is promising, but not yet proven to work everywhere.",
+            "It is too early to say anything at all."
+          ],
+          "answer": 2
+        }
+      ],
+      "detail": [
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"Around nine in ten families were still using their lamps after two years.\"",
+          "prompt": "Roughly what proportion of families were still using their lamps after two years?",
+          "answers": [
+            "nine in ten",
+            "about nine in ten",
+            "around nine in ten",
+            "9 in 10",
+            "ninety per cent",
+            "90 per cent",
+            "90%",
+            "ninety percent"
+          ]
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"Children in those homes seem to study for about an hour longer.\"",
+          "prompt": "Amina says that children in the homes with lamps seem to study for longer.",
+          "answer": "true"
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"We can't yet say that exam results improved.\"",
+          "prompt": "Amina says that exam results in the district have improved.",
+          "answer": "false"
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Why can Amina not say whether exam results improved?",
+          "options": [
+            "The lamps were not used for studying.",
+            "The children refused to take the exams.",
+            "The evaluation ended too early.",
+            "The schools have not released that data."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What was the first problem that the evaluation found?",
+          "options": [
+            "Lamps lost power after about eighteen months, and replacement batteries were hard to find.",
+            "The lamps were too expensive to buy.",
+            "Families sold their lamps to neighbours.",
+            "The lamps produced dangerous smoke."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "\"The poorest households were somewhat harder to reach.\"",
+          "prompt": "The poorest households were harder to reach with the lamps.",
+          "answer": "true"
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Sunbridge has trained a local repair ___ in each village.",
+          "answers": [
+            "technician"
+          ]
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "explanation": "The interview does not mention plans for other countries.",
+          "prompt": "Sunbridge plans to start similar projects in other countries.",
+          "answer": "not_given"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "to a large extent",
+          "meaning": "mostly, but not completely",
+          "mn": "их хэмжээгээр, голдуу"
+        },
+        {
+          "phrase": "paid for itself",
+          "meaning": "saved enough money to cover its own cost",
+          "mn": "өөрөө өөрийгөө нөхсөн, зардлаа эргүүлсэн"
+        },
+        {
+          "phrase": "the better-off",
+          "meaning": "people who have more money than others",
+          "mn": "илүү чинээлэг хүмүүс"
+        },
+        {
+          "phrase": "a model for others",
+          "meaning": "an example that others can copy",
+          "mn": "бусдад үлгэр жишээ болох загвар"
+        },
+        {
+          "phrase": "promising rather than proven",
+          "meaning": "it looks good, but there is not yet enough evidence",
+          "mn": "ирээдүйтэй ч хараахан батлагдаагүй"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-growth-vs-redistribution",
+      "type": "essay_argument",
+      "prompt": "Some people believe that economic growth is the best way to reduce poverty. Others argue that governments must also redistribute wealth. Discuss both views and give your own opinion. Write 250-300 words. Use cautious language (hedging), at least four nominalisations and at least four words from this module.",
+      "promptMn": "Зарим хүн эдийн засгийн өсөлт ядуурлыг бууруулах хамгийн сайн арга гэж үздэг. Бусад нь засгийн газар баялгийг дахин хуваарилах ёстой гэж үздэг. Хоёр үзлийг хэлэлцэж, өөрийн саналыг өг. 250-300 үг бич. Болгоомжтой хэллэг (hedging), дор хаяж дөрвөн nominalisation, энэ модулийн дор хаяж дөрвөн үг хэрэглэ.",
+      "register": "academic",
+      "minWords": 250,
+      "maxWords": 300,
+      "points": [
+        "Introduction: the question and your position",
+        "Arguments for growth",
+        "Arguments for redistribution",
+        "The two approaches together, with a cautious qualification",
+        "Conclusion"
+      ],
+      "phrases": [
+        "It could be argued that…",
+        "It appears that…",
+        "To some extent, …",
+        "On the other hand, …",
+        "Growth is arguably…",
+        "In conclusion, …"
+      ],
+      "targetWords": [
+        "redistribute",
+        "inclusive",
+        "marginalised",
+        "disparity",
+        "stagnate",
+        "exacerbate",
+        "burden"
+      ],
+      "sample": "Few questions in development divide economists as sharply as whether growth alone can end poverty, or whether governments must also redistribute wealth. In my view, growth is necessary but, on its own, probably insufficient.\n\nThe case for growth is strong. Rapid economic expansion creates jobs, raises wages and gives governments more revenue for schools and clinics. Many countries that have grown steadily for several decades have seen a marked reduction in extreme poverty, and it would be difficult to explain this without growth. Redistribution, on the other hand, can only share what already exists; if an economy stagnates, there is less to share.\n\nHowever, growth does not benefit everyone equally. It appears that, in some countries, the gains of expansion have gone mainly to the wealthiest households, while the poorest have seen little change. Where this happens, growing inequality may weaken social trust and leave marginalised groups behind. Redistribution through taxes, grants and public services can therefore make growth more inclusive, and investment in education tends to give disadvantaged children a chance to benefit from it.\n\nTo some extent, the two approaches are not rivals. A country can encourage investment while also providing a basic level of support, and the difficulty lies in finding the right balance. Excessive taxation might reduce the incentive to invest, whereas a complete lack of redistribution could exacerbate disparity and unrest.\n\nIn conclusion, growth is arguably the engine of poverty reduction, but redistribution is the steering. Without both, the journey is unlikely to reach those who most need it."
+    },
+    "speaking": {
+      "id": "t-cash-or-clinic",
+      "type": "compare",
+      "prompt": "Compare two ways of helping a poor rural community: giving direct cash payments to families, or building a new clinic and school. Which approach do you think is likely to be more effective, and why? Use hedging language, give at least one advantage and one drawback for each, and reach a balanced conclusion. Speak for about two minutes.",
+      "promptMn": "Ядуу хөдөөгийн нийгэмлэгт тусалж болох хоёр аргыг харьцуул: айл өрхүүдэд шууд бэлэн мөнгө өгөх, эсвэл шинэ эмнэлэг, сургууль барих. Аль нь илүү үр дүнтэй байх бол, яагаад? Hedging хэллэг хэрэглэ, хоёр аргын тус бүрийн нэг давуу тал, нэг сул талыг хэл, тэнцвэртэй дүгнэлт хий. Хоёр минут орчим ярь.",
+      "points": [
+        "Describe the two approaches",
+        "Advantages and drawbacks of cash payments",
+        "Advantages and drawbacks of a clinic and school",
+        "Your balanced conclusion"
+      ],
+      "phrases": [
+        "On the one hand…, on the other hand…",
+        "It seems that…",
+        "Arguably, …",
+        "To some extent, …",
+        "tend to",
+        "On balance, …"
+      ],
+      "targetWords": [
+        "tangible",
+        "burden",
+        "caveat",
+        "outweigh",
+        "inclusive",
+        "disadvantaged"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "I'd like to compare direct cash payments with a new clinic and school. On the one hand, cash payments give families freedom: people tend to know their own needs best, and the money can reach them quickly, with little administration. There is some evidence that families use cash sensibly, although it is hard to be sure in every case. On the other hand, a payment is a one-off; once the money is spent, the problem may return, and it does nothing about the lack of services. A clinic and a school, by contrast, offer tangible, long-term benefits, such as healthier children and better skills. However, they take years to build, they depend on trained staff, and it appears that many such projects fail when nobody can pay for repairs. So there is a trade-off between speed and permanence. To some extent, the best answer may be a combination: cash to deal with immediate hardship, and investment in services so that the benefits last. On balance, I think the long-term benefits probably outweigh the short-term ones, as long as the community is involved."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "explanation": "Suggest is a weak claim verb; the others sound certain.",
+        "prompt": "Which word could replace \"proves\" to make this sentence more cautious? \"The survey proves that parents prefer free schools.\"",
+        "options": [
+          "confirms",
+          "suggests",
+          "demonstrates",
+          "guarantees"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "explanation": "Plural subject + tend to + base verb.",
+        "prompt": "Wealthy nations ___ to prefer bilateral deals, although multilateral agreements may be more effective.",
+        "answers": [
+          "tend"
+        ],
+        "options": [
+          "tends",
+          "tending",
+          "tend",
+          "to tend"
+        ]
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "explanation": "Appear takes it + that-clause or subject + to-infinitive.",
+        "prompt": "Correct the sentence.",
+        "sentence": "The new tax appears that it is unpopular.",
+        "answers": [
+          "It appears that the new tax is unpopular.",
+          "The new tax appears to be unpopular."
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "A treaty is a formal agreement between countries.",
+        "prompt": "The two countries signed a ___ that sets out rules for sharing the river.",
+        "options": [
+          "sanction",
+          "summit",
+          "grant",
+          "treaty"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "explanation": "The clause becomes the noun phrase rapid growth in the economy.",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "The economy grew rapidly, which created many jobs.",
+        "keyword": "growth",
+        "answers": [
+          "Rapid growth in the economy created many jobs.",
+          "Rapid economic growth created many jobs.",
+          "The rapid growth of the economy created many jobs."
+        ]
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "explanation": "After a significant we need a noun: improvement.",
+        "prompt": "There has been a significant ___ in the number of children attending school. (improve)",
+        "answers": [
+          "improvement"
+        ],
+        "options": [
+          "improvement",
+          "improving",
+          "improve",
+          "improved"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "Systemic = affecting the whole system.",
+        "prompt": "The report found that the problems are not isolated but ___: they affect the whole system.",
+        "options": [
+          "tangible",
+          "systemic",
+          "pressing",
+          "affluent"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "error",
+        "skill": "vocabulary",
+        "explanation": "Outweigh takes a direct object, without a preposition.",
+        "prompt": "Tap the part of the sentence that contains the mistake.",
+        "segments": [
+          "The benefits of the scheme",
+          "far outweigh to",
+          "the costs, according to",
+          "the independent review."
+        ],
+        "wrongIndex": 1,
+        "correction": "far outweigh"
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "explanation": "Refugees = people forced to leave their country because of war.",
+        "prompt": "Millions of people have fled the war and are now living as ___ in neighbouring countries. (starts with r)",
+        "answers": [
+          "refugees"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "explanation": "Marginalised groups are pushed to the edge of society.",
+        "prompt": "Which expression is closest in meaning to \"marginalised\"?",
+        "options": [
+          "very wealthy and powerful",
+          "extremely popular",
+          "treated as unimportant and left out of society",
+          "unusually well educated"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "distractors": [
+          "in"
+        ],
+        "explanation": "The fixed phrase is to some extent.",
+        "prompt": "Put the words in order to make a sentence.",
+        "answer": "To some extent, the criticism of the programme is justified."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "explanation": "Tend to + base verb describes a general tendency.",
+        "prompt": "Rewrite the sentence using the word given.",
+        "sentence": "Young people usually leave regions where the economy has stagnated.",
+        "keyword": "tend",
+        "answers": [
+          "Young people tend to leave regions where the economy has stagnated."
+        ]
+      }
+    ]
+  }
+}
