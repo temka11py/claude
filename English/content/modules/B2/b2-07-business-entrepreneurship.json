@@ -1,0 +1,1758 @@
+{
+  "id": "b2-07",
+  "level": "B2",
+  "order": 7,
+  "title": "Business & Entrepreneurship",
+  "topic": "Business",
+  "description": "Discuss start-ups, meetings and business decisions: use reporting verbs with the right patterns (suggest + -ing, advise + object + to-infinitive, admit that...) and report statements, questions and requests accurately in speech and in business writing.",
+  "descriptionMn": "Шинэ бизнес (start-up), хурал, бизнесийн шийдвэрүүдийн талаар ярилцах: мэдээлэх үйл үгсийг зөв бүтэцтэй (suggest + -ing, advise + объект + to-infinitive, admit that...) хэрэглэж, хэлсэн үг, асуулт, хүсэлтийг ярианд болон бизнесийн бичгээр үнэн зөв дамжуулах.",
+  "objectives": [
+    { "text": "Choose the right reporting verb and use its pattern correctly (suggest + -ing / that, advise + object + to-infinitive, refuse + to-infinitive, accuse someone of + -ing)", "skills": ["grammar", "speaking"] },
+    { "text": "Report statements, questions and requests with correct backshift, word order and time expressions", "skills": ["grammar", "writing"] },
+    { "text": "Use B2 vocabulary for start-ups and finance (entrepreneur, venture capital, revenue, cash flow, break even, scale up)", "skills": ["vocabulary", "reading"] },
+    { "text": "Use vocabulary for meetings, negotiation and company performance (agenda, concession, deadlock, turnover, merger)", "skills": ["vocabulary", "speaking"] },
+    { "text": "Follow an article about how start-ups grow and a negotiation between a founder and a supplier, and use correct stress in business words", "skills": ["reading", "listening", "pronunciation"] },
+    { "text": "Take part in a negotiation role-play and write a clear business report that reports what was said at a meeting", "skills": ["speaking", "writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Reporting verbs and their patterns: that-clause, to-infinitive, object + to-infinitive, -ing form, verb + preposition + -ing",
+      "Reported speech in business: backshift, reported questions and requests, time expressions, meeting minutes"
+    ],
+    "vocabulary": ["start-ups, funding and money", "meetings and teamwork", "negotiation and agreement", "company performance and change"],
+    "reading": "A long magazine article about how a start-up grows from an idea to a business with customers",
+    "listening": "A negotiation between a start-up founder and a supplier",
+    "speaking": "Report a conversation; take part in a negotiation role-play",
+    "writing": "A report to a manager summarising a meeting with a supplier, using reporting verbs",
+    "pronunciation": "Word stress in business words: noun / verb pairs, compound nouns and -eer / -eur words"
+  },
+  "grammar": [
+    {
+      "id": "reporting-verb-patterns",
+      "title": "Reporting verbs and their patterns",
+      "level": "B2",
+      "summary": "Reporting verbs such as suggest, advise, admit, refuse, claim and accuse tell us what someone said and also how they said it. Every reporting verb has its own pattern, so you need to learn the verb together with what comes after it: that-clause (admit that…), to-infinitive (refuse to…), object + to-infinitive (advise her to…), -ing form (suggest meeting) or preposition + -ing (apologise for being late).",
+      "summaryMn": "Suggest, advise, admit, refuse, claim, accuse зэрэг мэдээлэх үйл үгс хүний хэлсэн зүйлийг, мөн хэрхэн хэлсэнийг харуулдаг. Үйл үг бүр өөрийн гэсэн бүтэцтэй тул үйл үгийг ард нь орох хэлбэртэй нь хамт цээжлэх хэрэгтэй: that-clause (admit that…), to-infinitive (refuse to…), объект + to-infinitive (advise her to…), -ing хэлбэр (suggest meeting), урьдах үг + -ing (apologise for being late). Монголоор бүгд '-гэж хэлсэн' гэсэн ганц хэлбэр байдаг тул бүтцийг андуурах нь элбэг.",
+      "structure": [
+        "verb + (that) clause: admit, claim, explain, mention, point out, announce, complain, insist, argue, deny → She explained that the delivery would be late.",
+        "verb + to-infinitive: agree, offer, promise, refuse, threaten, demand → The supplier refused to lower the price.",
+        "verb + object + to-infinitive: advise, ask, tell, order, remind, warn, invite, persuade, encourage → My manager advised me to wait.",
+        "verb + -ing: admit, deny, suggest, recommend, propose → He suggested meeting on Friday. · She denied taking the money.",
+        "verb + preposition + -ing: apologise for, insist on, complain about, object to → He apologised for being late.",
+        "verb + object + preposition + -ing: accuse someone of, blame someone for, congratulate someone on, thank someone for, warn someone against → They accused him of leaking the figures.",
+        "suggest, recommend, propose and insist can also take that + subject + base verb (or should + base verb) → She suggested that we postpone the launch. (suggest + object + to-infinitive does NOT exist: not 'suggested us to postpone').",
+        "say + that (no object) / tell + object + that → She said that the price was fair. · She told us that the price was fair."
+      ],
+      "usage": [
+        { "use": "Summarising meetings and conversations without repeating the exact words", "example": "The client complained that the delivery was late and asked us to send a replacement.", "useMn": "Хурал, ярианы агуулгыг үгчлэн давтахгүйгээр товчлон дамжуулах" },
+        { "use": "Showing the speaker's attitude or purpose with the choice of verb", "example": "The CEO claimed that sales were rising, but the figures say otherwise.", "useMn": "Үйл үгийн сонголтоор ярьсан хүний хандлага, зорилгыг харуулах" },
+        { "use": "Reporting advice, promises, refusals and offers", "example": "Our supplier promised to deliver by Monday, but he refused to give a discount.", "useMn": "Зөвлөгөө, амлалт, татгалзал, санал дамжуулах" },
+        { "use": "Business emails and reports", "example": "The committee recommended that the company open a second office.", "useMn": "Бизнесийн имэйл, тайланд" }
+      ],
+      "examples": [
+        { "en": "She admitted that she had not read the contract.", "note": "admit + that-clause." },
+        { "en": "The investors agreed to provide more funding.", "note": "agree + to-infinitive." },
+        { "en": "Her mentor advised her to focus on one market first.", "note": "advise + object + to-infinitive." },
+        { "en": "He suggested hiring a part-time designer.", "note": "suggest + -ing (no object, no to-infinitive)." },
+        { "en": "The board accused the manager of hiding the losses.", "note": "accuse + object + of + -ing." }
+      ],
+      "contrast": {
+        "with": "say vs tell · suggest vs advise · claim vs state",
+        "pairs": [
+          {
+            "a": "She said that the price was too high.",
+            "b": "She told us that the price was too high.",
+            "why": "Tell always needs an object (told us / told him). Say does not take an object directly: say that… or say to someone that…",
+            "whyMn": "Tell үргэлж объекттой (told us). Say объектгүй: say that… эсвэл say to someone that…"
+          },
+          {
+            "a": "He suggested going by train.",
+            "b": "He advised us to go by train.",
+            "why": "Suggest is followed by -ing or a that-clause, with no object and no to-infinitive. Advise needs an object and then a to-infinitive.",
+            "whyMn": "Suggest-ийн дараа -ing эсвэл that-clause орно, объект ба to-infinitive орохгүй. Advise объект + to-infinitive авна."
+          },
+          {
+            "a": "The CEO stated that profits had risen.",
+            "b": "The CEO claimed that profits had risen.",
+            "why": "State is neutral. Claim suggests that the speaker may not be telling the truth, or that nobody has checked.",
+            "whyMn": "State — төвийг сахисан. Claim — ярьсан хүн үнэн хэлж байгаа эсэх нь эргэлзээтэй гэсэн утга өгнө."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "He suggested me to apply for the job.",
+          "right": "He suggested that I apply for the job. / He advised me to apply for the job.",
+          "why": "Suggest cannot be followed by object + to-infinitive. Use suggest + that-clause or -ing, or change the verb to advise.",
+          "whyMn": "Suggest-ийн дараа объект + to-infinitive орж болохгүй. Suggest that… / suggest -ing ашиглах эсвэл advise-аар солих."
+        },
+        {
+          "wrong": "She explained me the plan.",
+          "right": "She explained the plan to me.",
+          "why": "Explain does not take a person directly. Say explain something to someone.",
+          "whyMn": "Explain-ийн дараа хүн шууд орохгүй: explain something to someone. Монголоор 'надад тайлбарласан' гэдэг тул объектыг шууд тавьдаг."
+        },
+        { "wrong": "They said me that the shop was closed.", "right": "They told me that the shop was closed.", "why": "Say has no object. With a person, use tell: told me that…", "whyMn": "Say-ийн дараа хүн шууд орохгүй. Хүнтэй бол tell: told me that…" },
+        {
+          "wrong": "He admitted to steal the money.",
+          "right": "He admitted stealing the money.",
+          "why": "Admit is followed by -ing (or that-clause), not a to-infinitive. 'Admitted to stealing' is also possible, but 'to steal' is not.",
+          "whyMn": "Admit-ийн дараа -ing (эсвэл that-clause) орно, to-infinitive биш."
+        },
+        { "wrong": "She apologised me for the delay.", "right": "She apologised for the delay. / She apologised to me for the delay.", "why": "Apologise needs 'for' before the reason and 'to' before the person.", "whyMn": "Apologise: шалтгааны өмнө 'for', хүний өмнө 'to'." },
+        {
+          "wrong": "The supplier refused giving a discount.",
+          "right": "The supplier refused to give a discount.",
+          "why": "Refuse, agree, promise and offer are followed by a to-infinitive, not -ing.",
+          "whyMn": "Refuse, agree, promise, offer-ийн дараа to-infinitive орно, -ing биш."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "The supplier ___ to reduce the price, so we looked for another company.", "options": ["suggested", "refused", "admitted", "advised"], "answer": 1, "explanation": "refuse + to-infinitive." },
+        { "type": "mcq", "prompt": "My manager ___ me to apply for the team leader job.", "options": ["suggested", "said", "advised", "explained"], "answer": 2, "explanation": "advise + object + to-infinitive." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "He suggested me to leave early.",
+            "He suggested to leave me early.",
+            "He suggested me leaving early.",
+            "He suggested that I leave early."
+          ],
+          "answer": 3,
+          "explanation": "suggest + that-clause (or -ing). Not suggest + object + to-infinitive."
+        },
+        { "type": "mcq", "prompt": "The customer ___ that the parcel had arrived on time, but we have no record of it.", "options": ["claimed", "reminded", "persuaded", "warned"], "answer": 0, "explanation": "Claim shows that the speaker's statement may not be true." },
+        { "type": "mcq", "prompt": "She ___ for being late to the meeting.", "options": ["admitted", "apologised", "insisted", "suggested"], "answer": 1, "explanation": "apologise for + -ing." },
+        { "type": "gap", "prompt": "The manager accused the intern ___ leaking the figures.", "answers": ["of"], "options": ["of", "for", "about"], "explanation": "accuse someone of + -ing." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "She promised ___ (send) the report by Friday.", "answers": ["to send"], "explanation": "promise + to-infinitive." },
+        { "type": "gap", "prompt": "They congratulated her ___ winning the contract.", "answers": ["on"], "explanation": "congratulate someone on + -ing." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She explained me the plan.", "answers": ["She explained the plan to me."], "explanation": "explain something to someone." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "They said me that the shop was closed.",
+          "answers": [
+            "They told me that the shop was closed.",
+            "They said that the shop was closed.",
+            "They said to me that the shop was closed."
+          ],
+          "explanation": "tell + object; say has no object."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'You should talk to a lawyer,' my friend said to me.",
+          "keyword": "advised",
+          "answers": ["My friend advised me to talk to a lawyer."],
+          "explanation": "advise + object + to-infinitive."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'I didn't copy the design,' he said.",
+          "keyword": "denied",
+          "answers": ["He denied copying the design.", "He denied that he had copied the design."],
+          "explanation": "deny + -ing or that-clause."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'Let's postpone the launch,' said Ana.",
+          "keyword": "suggested",
+          "answers": [
+            "Ana suggested postponing the launch.",
+            "Ana suggested that we postpone the launch.",
+            "Ana suggested that we should postpone the launch."
+          ],
+          "explanation": "suggest + -ing or that-clause."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "reported-speech-business",
+      "title": "Reported speech in business: backshift, questions and requests",
+      "level": "B2",
+      "summary": "When we report what someone said, we usually move the verb one step back in time (backshift), change pronouns and time words, and use statement word order in reported questions. Requests and instructions are reported with ask / tell + object + to-infinitive. These rules are used all the time to report meetings, calls and negotiations in speech, emails and minutes.",
+      "summaryMn": "Хүний хэлсэн үгийг дамжуулахдаа үйл үгийг ихэвчлэн нэг шат өнгөрсөн цаг руу шилжүүлж (backshift), төлөөний үг, цагийн үгсийг өөрчилж, дам асуултад өгүүлбэрийн энгийн дарааллыг хэрэглэнэ. Хүсэлт, зааврыг ask / tell + объект + to-infinitive-ээр дамжуулна. Эдгээр дүрмийг хурал, дуудлага, хэлэлцээрийн тухай ярихад, имэйл, тэмдэглэлд байнга хэрэглэнэ.",
+      "structure": [
+        "Backshift: present simple → past simple; present continuous → past continuous; present perfect / past simple → past perfect; will → would; can → could; may → might; must / have to → had to.",
+        "'We will deliver on Friday.' → She said that they would deliver on Friday.",
+        "Pronouns and time words change: I → he / she; here → there; now → then / at that time; today → that day; tomorrow → the next day / the following day; yesterday → the day before; next week → the following week; last week → the week before.",
+        "Yes/no questions: ask + if / whether + subject + verb, with no do / does / did → 'Do you accept cards?' → He asked if we accepted cards.",
+        "Wh- questions: ask + wh-word + subject + verb → 'When can you deliver?' → She asked when we could deliver. (no question mark in reported questions)",
+        "Requests and instructions: ask / tell + object + (not) to-infinitive → 'Please send the invoice.' → She asked me to send the invoice. · 'Don't be late.' → He told us not to be late.",
+        "No backshift is needed when the reporting verb is in the present (She says that…) or when the information is still true (He told me that the company is based in Leeds). would, could, should, might and ought to do not change."
+      ],
+      "usage": [
+        { "use": "Reporting a meeting or a phone call to someone who was not there", "example": "The client said that they were unhappy with the delay and wanted a refund.", "useMn": "Тэнд байгаагүй хүнд хурал, утасны яриаг дамжуулах" },
+        { "use": "Writing meeting minutes and formal reports", "example": "The chair reported that the budget had been approved. Members were asked to send their comments by Friday.", "useMn": "Хурлын тэмдэглэл, албан ёсны тайлан бичих" },
+        { "use": "Asking about an earlier conversation or checking information", "example": "Did she ask whether we could change the date?", "useMn": "Өмнөх яриаг лавлах, мэдээллийг шалгах" },
+        { "use": "Telling a story about what people said", "example": "He told me he would call me the next day, but he never did.", "useMn": "Хүмүүсийн хэлсэн тухай түүх ярих" }
+      ],
+      "examples": [
+        { "en": "The supplier said that he was working on the order.", "note": "'I'm working on the order' → past continuous." },
+        { "en": "She asked me whether I had signed the contract.", "note": "'Have you signed…?' → past perfect, with whether and normal word order." },
+        { "en": "He asked where the meeting room was.", "note": "Not 'where was the meeting room'." },
+        { "en": "The director told us not to discuss the figures with anyone.", "note": "Negative instruction: tell + object + not + to-infinitive." },
+        { "en": "They said they would contact us the following week.", "note": "will → would; next week → the following week." }
+      ],
+      "contrast": {
+        "with": "direct speech vs reported speech · reporting verb in present vs past",
+        "pairs": [
+          {
+            "a": "'Can we meet today?' she asked.",
+            "b": "She asked whether we could meet that day.",
+            "why": "Reported questions use statement word order (we could meet), no question mark, and a time word that fits the new situation (that day).",
+            "whyMn": "Дам асуулт өгүүлбэрийн энгийн дарааллаар (we could meet), асуултын тэмдэггүй, шинэ нөхцөлд тохирсон цагийн үгтэй (that day)."
+          },
+          {
+            "a": "She says that the contract is ready.",
+            "b": "She said that the contract was ready.",
+            "why": "When the reporting verb is in the present, the tense does not change. When it is in the past, we usually backshift (is → was).",
+            "whyMn": "Мэдээлэх үйл үг одоо цагт бол цаг өөрчлөгдөхгүй. Өнгөрсөн цагт бол ихэвчлэн нэг шат өнгөрсөн рүү шилжинэ (is → was)."
+          },
+          {
+            "a": "'Don't sign anything,' she said to me.",
+            "b": "She told me not to sign anything.",
+            "why": "Commands and requests become object + (not) to-infinitive: told me not to sign. We do not use 'don't' in the reported form.",
+            "whyMn": "Тушаал, хүсэлт нь объект + (not) to-infinitive болно. Дам хэлбэрт 'don't' хэрэглэхгүй."
+          }
+        ]
+      },
+      "mistakes": [
+        { "wrong": "He asked me where did I work.", "right": "He asked me where I worked.", "why": "In a reported question we use statement word order, with no auxiliary 'did'.", "whyMn": "Дам асуултад өгүүлбэрийн энгийн дараалал (I worked), туслах үйл үг 'did' хэрэглэхгүй." },
+        { "wrong": "She asked if could she see the contract.", "right": "She asked if she could see the contract.", "why": "After if / whether the subject comes before the modal verb.", "whyMn": "If / whether-ийн дараа өгүүлбэрийн эзэн модал үгийн өмнө ордог." },
+        { "wrong": "She said she will call me the next day.", "right": "She said she would call me the next day.", "why": "When the reporting verb is in the past, 'will' becomes 'would'.", "whyMn": "Мэдээлэх үйл үг өнгөрсөн цагт бол 'will' нь 'would' болно." },
+        { "wrong": "I asked him don't be late.", "right": "I asked him not to be late.", "why": "Use ask + object + not + to-infinitive for a negative request.", "whyMn": "Сөрөг хүсэлтийг ask + объект + not + to-infinitive-ээр илэрхийлнэ." },
+        {
+          "wrong": "He said that he would come tomorrow. (reporting on a later day)",
+          "right": "He said that he would come the next day.",
+          "why": "If the report is made on a different day from the original statement, 'tomorrow' changes to 'the next day' or 'the following day'.",
+          "whyMn": "Хэлсэн өдрөөс өөр өдөр дамжуулж байгаа бол 'tomorrow' нь 'the next day' болно."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "'We will deliver on Friday,' the supplier said. → The supplier said that they ___ on Friday.", "options": ["are delivering", "will deliver", "delivered", "would deliver"], "answer": 3, "explanation": "will → would." },
+        {
+          "type": "mcq",
+          "prompt": "'Do you accept credit cards?' he asked. → He asked ___.",
+          "options": [
+            "if we accepted credit cards",
+            "did we accept credit cards",
+            "if did we accept credit cards",
+            "that we accepted credit cards"
+          ],
+          "answer": 0,
+          "explanation": "if + statement word order, backshift."
+        },
+        { "type": "mcq", "prompt": "'Where is the meeting?' she asked. → She asked me where ___.", "options": ["was the meeting", "the meeting was", "did the meeting be", "the meeting were"], "answer": 1, "explanation": "Statement word order, backshift is → was." },
+        {
+          "type": "mcq",
+          "prompt": "'Please send me the invoice,' she said to me. → She asked me ___.",
+          "options": ["that I send her the invoice", "send her the invoice", "to send her the invoice", "sending her the invoice"],
+          "answer": 2,
+          "explanation": "ask + object + to-infinitive."
+        },
+        { "type": "mcq", "prompt": "Which time expression is normally used in reported speech for 'tomorrow'?", "options": ["last day", "yesterday", "the day before", "the next day"], "answer": 3, "explanation": "tomorrow → the next day / the following day." },
+        { "type": "gap", "prompt": "'I'm meeting the investors today.' → (reported a week later) He said he was meeting the investors ___.", "answers": ["that day"], "options": ["that day", "today", "this day"], "explanation": "today → that day." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "'I can't attend the meeting.' → She said she ___ attend the meeting.", "answers": ["couldn't", "could not", "wasn't able to", "was not able to"], "explanation": "can't → couldn't." },
+        { "type": "gap", "prompt": "'What time does the factory open?' → He asked what time the factory ___.", "answers": ["opened"], "explanation": "Present simple → past simple." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "He asked me where did I work.", "answers": ["He asked me where I worked."], "explanation": "Statement word order in reported questions." },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "She asked if could she see the contract.", "answers": ["She asked if she could see the contract.", "She asked whether she could see the contract."], "explanation": "if + subject + modal." },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'Are you ready to sign?' the lawyer asked me.",
+          "keyword": "whether",
+          "answers": ["The lawyer asked me whether I was ready to sign."],
+          "explanation": "whether + statement word order, are → was."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'Don't tell the press,' the director said to us.",
+          "keyword": "not",
+          "answers": ["The director told us not to tell the press.", "The director asked us not to tell the press."],
+          "explanation": "tell / ask + object + not + to-infinitive."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'I'll phone you next week,' she said.",
+          "keyword": "following",
+          "answers": [
+            "She said she would phone me the following week.",
+            "She said that she would phone me the following week.",
+            "She said she'd phone me the following week."
+          ],
+          "explanation": "will → would; next week → the following week."
+        }
+      ],
+      "prerequisites": ["reporting-verb-patterns"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "business-word-stress",
+      "title": "Word stress in business words",
+      "category": "word_stress",
+      "explanation": "Business English has many words where the stress tells you the part of speech and meaning. (1) Many two-syllable words are nouns when stressed on the first syllable and verbs when stressed on the second: an INcrease in profits, but profits inCREASE; an EXport, but to exPORT goods; a CONtract, but to conTRACT a disease. (2) Compound nouns such as business plan, cash flow and market share are usually stressed on the first part: BUSiness plan, CASH flow, MARket share. (3) Words ending in -eer, -eur and -ee are stressed on the last syllable: entrepreNEUR, volunTEER, employEE. Wrong stress can change the word into a different one or make it hard to understand.",
+      "explanationMn": "Бизнесийн англи хэлний олон үгэнд өргөлт үгийн ямар үгсийн аймагт орох, ямар утгатай болохыг заадаг. (1) Хоёр үетэй олон үг эхний үетэд өргөлттэй бол нэр үг, хоёр дахь үетэд өргөлттэй бол үйл үг болдог: an INcrease, to inCREASE; an EXport, to exPORT; a CONtract, to conTRACT. (2) business plan, cash flow, market share зэрэг нийлмэл нэр үгэнд өргөлт ихэвчлэн эхний хэсэгт: BUSiness plan, CASH flow, MARket share. (3) -eer, -eur, -ee төгсгөлтэй үгэнд өргөлт сүүлийн үетэд: entrepreNEUR, volunTEER, employEE. Өргөлт буруу бол үг өөр үг болж хувирах, ойлгомжгүй болох магадлалтай.",
+      "items": [
+        { "display": "INcrease (noun) /ˈɪnkriːs/ · inCREASE (verb) /ɪnˈkriːs/", "say": "an increase in sales. Sales increase.", "tip": "Noun: strong first syllable. Verb: strong second syllable. The same pattern works for decrease." },
+        { "display": "EXport (noun) /ˈekspɔːt/ · exPORT (verb) /ɪkˈspɔːt/", "say": "an export. to export", "tip": "Compare import / imPORT, record / reCORD, and permit / perMIT." },
+        { "display": "CONtract (noun) /ˈkɒntrækt/ · conTRACT (verb) /kənˈtrækt/", "say": "a contract. to contract", "tip": "In business you mostly meet the noun: CONtract. The first vowel changes from /ɒ/ to the weak /ə/ in the verb." },
+        { "display": "BUSiness plan · CASH flow · MARket share", "say": "business plan. cash flow. market share.", "tip": "In compound nouns the first word is stronger. Say the second word quietly and quickly." },
+        { "display": "CUStomer base · PROfit margin", "say": "customer base. profit margin.", "tip": "Again, put the main stress on the first part of the compound noun." },
+        { "display": "entrepreNEUR /ˌɒntrəprəˈnɜː/", "say": "entrepreneur", "tip": "Stress the last syllable, NEUR. Five syllables: on-tre-pre-NEUR." },
+        { "display": "volunTEER /ˌvɒlənˈtɪə/ · employEE /ɪmˌplɔɪˈiː/", "say": "volunteer. employee.", "tip": "Words ending in -eer and -ee have the main stress on the ending." }
+      ],
+      "shadowing": [
+        {
+          "text": "The entrepreneur wrote a business plan before she signed the contract.",
+          "stress": "The entrepreNEUR wrote a BUSiness plan before she SIGNED the CONtract.",
+          "tip": "Stress NEUR, BUS and CON. 'Plan' is weaker than 'business'.",
+          "difficult": ["entrepreneur", "business plan", "contract"]
+        },
+        {
+          "text": "Our exports increase every year, but profits haven't kept pace.",
+          "stress": "Our EXports inCREASE every YEAR, but PROfits haven't kept PACE.",
+          "tip": "Exports is a noun (EX-); increase is a verb here (-CREASE).",
+          "difficult": ["exports", "increase", "profits"]
+        },
+        {
+          "text": "Cash flow is the volunteers' biggest problem, not market share.",
+          "stress": "CASH flow is the volunTEERS' biggest PROblem, not MARket share.",
+          "tip": "In both compound nouns the first part is stressed.",
+          "difficult": ["cash flow", "volunteers'", "market share"]
+        }
+      ],
+      "spokenForms": [
+        { "written": "want to", "spoken": "/ˈwɒnə/ ('wanna')", "note": "Informal speech only: I wanna talk about the budget. Write 'want to' in emails and reports." },
+        { "written": "going to", "spoken": "/ˈɡʌnə/ ('gonna')", "note": "Informal speech. In reported speech and formal writing use 'going to' or 'will' / 'would'." },
+        { "written": "have to", "spoken": "/ˈhæftə/ ('hafta')", "note": "Fast speech: We hafta finish by Friday. Write 'have to'." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-07-l1",
+      "title": "From napkin sketch to real business",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for start-ups, funding and company finances",
+        "Follow the argument of a long magazine article about how a young company grows and identify the speaker's attitude",
+        "Talk about a business idea and the money it needs"
+      ],
+      "warmup": {
+        "intro": "Imagine you want to start your own business. What would you sell, and where would the money come from: your savings, a bank, or other people who believe in your idea?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence best describes a person who starts and runs a new business?",
+            "options": [
+              "She is a talented employee who never takes risks.",
+              "She is an entrepreneur who creates a company from her own idea.",
+              "She is a customer who buys a lot of products.",
+              "She is a manager who works for a large bank."
+            ],
+            "answer": 1,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'From Napkin Sketch to Real Business'. What is it probably about?",
+            "options": [
+              "How to cook for a large group",
+              "How to choose a university course",
+              "How a small idea can grow into a company",
+              "How to find cheap flights"
+            ],
+            "answer": 2,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "A 'napkin sketch' is a quick first idea; the title suggests that the idea becomes a real business."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "start-up",
+          "pos": "noun",
+          "ipa": "/ˈstɑːt ʌp/",
+          "definition": "a new company, especially one that is built around a new idea and hopes to grow quickly",
+          "mn": "шинээр байгуулагдсан, шинэлэг санаан дээр суурилсан, хурдан өсөхийг зорьдог компани (стартап)",
+          "examples": ["She left her job to work for a start-up that makes smart bicycle locks.", "Many start-ups fail in their first two years because they run out of money."],
+          "collocations": ["a tech start-up", "launch a start-up", "start-up founder", "a start-up company"],
+          "synonyms": ["new venture"],
+          "antonyms": ["established company"],
+          "mistake": "Write 'start-up' with a hyphen when it is a noun or adjective. The phrasal verb has no hyphen: 'We start up a company'.",
+          "note": "Very common in news and business talk. A start-up is not just any small shop: it usually has a new idea and wants fast growth.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "entrepreneur",
+          "pos": "noun",
+          "ipa": "/ˌɒntrəprəˈnɜː(r)/",
+          "definition": "a person who starts a business and takes financial risks in the hope of making a profit",
+          "mn": "бизнес эрхлэгч, шинэ бизнес үүсгэн байгуулагч, эрсдэл хүлээн бизнес эхлүүлэгч хүн",
+          "examples": ["The entrepreneur sold her first company at the age of twenty-six.", "Successful entrepreneurs are usually good at learning from their mistakes."],
+          "collocations": ["a young entrepreneur", "a serial entrepreneur", "an aspiring entrepreneur", "a successful entrepreneur"],
+          "synonyms": ["business founder"],
+          "antonyms": ["employee"],
+          "mistake": "Learners often misspell it ('enterpreneur') and stress the wrong syllable. Spell it entre-pre-neur and stress the last syllable: entrepreNEUR.",
+          "note": "The adjective is 'entrepreneurial' (an entrepreneurial spirit). A 'serial entrepreneur' starts one company after another.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "venture capital",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌventʃə ˈkæpɪtl/",
+          "definition": "money that investors give to a new company that may grow fast, in exchange for a share of the company",
+          "mn": "венчур капитал: хурдан өсөх магадлалтай шинэ компанид хувь эзэмших нөхцөлөөр оруулдаг эрсдэлтэй хөрөнгө",
+          "examples": ["The company raised two million pounds in venture capital to build its first factory.", "Venture capital is risky: most of the firms that investors support never make a profit."],
+          "collocations": ["a venture capital firm", "raise venture capital", "venture capital funding", "a venture capitalist"],
+          "synonyms": ["risk capital"],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'venture capital is…', not 'a venture capital'. The person or firm who provides it is 'a venture capitalist'.",
+          "note": "Often shortened to 'VC' in speech: 'We are looking for a VC to back us.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "investor",
+          "pos": "noun",
+          "ipa": "/ɪnˈvestə(r)/",
+          "definition": "a person or organisation that puts money into a business, hoping to get more money back later",
+          "mn": "хөрөнгө оруулагч",
+          "examples": ["The founders spent six months looking for an investor who believed in their product.", "Investors want to see clear plans for growth before they hand over any money."],
+          "collocations": ["attract investors", "a private investor", "an early investor", "a major investor"],
+          "synonyms": ["backer"],
+          "antonyms": [],
+          "mistake": "Don't mix up the spelling: investor (with -or), not 'investeer'. The verb is 'invest in': 'She invested in a small bakery', not 'invested to'.",
+          "note": "A small investor in an early company is sometimes called a 'business angel'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "revenue",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈrevənjuː/",
+          "definition": "the total amount of money that a company receives from selling its goods or services, before costs are taken away",
+          "mn": "орлого (бараа, үйлчилгээгээ борлуулснаас авсан нийт орлого, зардал хасахаас өмнөх)",
+          "examples": ["The shop's revenue rose by ten per cent after it started selling online.", "Advertising is the website's main source of revenue."],
+          "collocations": ["annual revenue", "generate revenue", "a source of revenue", "revenue growth"],
+          "synonyms": ["turnover", "income"],
+          "antonyms": ["costs", "expenses"],
+          "mistake": "Revenue is not the same as profit. Revenue is all the money that comes in; profit is what is left after costs are paid.",
+          "note": "Normally uncountable in business English. In British English, 'turnover' is a very common alternative for a company's revenue.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "overheads",
+          "pos": "noun (plural)",
+          "ipa": "/ˈəʊvəhedz/",
+          "definition": "the regular costs of running a business that are not connected to one product, such as rent, electricity and insurance",
+          "mn": "тогтмол зардал, удирдлага ба үйл ажиллагааны нэмэгдэл зардал (түрээс, цахилгаан, даатгал гэх мэт)",
+          "examples": ["Our overheads are low because we all work from home.", "The café closed because high overheads left almost no profit."],
+          "collocations": ["reduce overheads", "keep overheads low", "high overheads", "rent and other overheads"],
+          "synonyms": ["running costs"],
+          "antonyms": [],
+          "mistake": "In British English it is almost always plural: 'high overheads', not 'a high overhead'. Americans often say 'overhead' (singular, uncountable).",
+          "note": "Typical business word. Overheads are costs you pay even if you sell nothing that month.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "cash flow",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈkæʃ fləʊ/",
+          "definition": "the movement of money into and out of a business; the money a company has available to pay its bills",
+          "mn": "мөнгөн гүйлгээ, компанийн гар дээрх мөнгөний урсгал (орлого ба зарлагын хөдөлгөөн)",
+          "examples": ["Many profitable companies fail because of poor cash flow.", "Late payments from customers caused serious cash flow problems."],
+          "collocations": ["a cash flow problem", "improve cash flow", "positive / negative cash flow", "manage your cash flow"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Cash flow is not the same as profit. A company can be profitable on paper and still have no cash to pay wages this month.",
+          "note": "In compound nouns the stress is on the first word: CASH flow.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "break even",
+          "pos": "phrasal verb",
+          "ipa": "/ˌbreɪk ˈiːvn/",
+          "definition": "to reach the point where your income is equal to your costs, so that you make neither a profit nor a loss",
+          "mn": "ашиг алдагдалгүй болох, зардлаа нөхөх түвшинд хүрэх",
+          "examples": ["The restaurant should break even by the end of its second year.", "We broke even in May, and from then on every sale was profit."],
+          "collocations": ["break even in the first year", "barely break even", "expect to break even", "a break-even point"],
+          "synonyms": [],
+          "antonyms": ["make a loss", "make a profit"],
+          "mistake": "Use it as a verb with no object: 'The company broke even', not 'broke even the costs'. As a noun or adjective it has a hyphen: 'the break-even point'.",
+          "note": "Past tense: broke even. It is the first goal for most young companies.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "scale up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌskeɪl ˈʌp/",
+          "definition": "to make a business, a process or a project bigger so that it can serve many more customers",
+          "mn": "цар хүрээгээ өргөжүүлэх, үйл ажиллагаагаа томсгох",
+          "examples": ["We want to scale up production before the holiday season.", "The company scaled up too quickly and lost control of its costs."],
+          "collocations": ["scale up production", "scale up a business", "ready to scale up", "scaling up"],
+          "synonyms": ["expand", "grow"],
+          "antonyms": ["scale down"],
+          "mistake": "Don't say 'scale up the prices'. For prices you say 'raise' or 'increase'. 'Scale up' is for the size of an operation: production, a team, a service.",
+          "note": "Very common in start-up language. The related noun/adjective is 'scalable' (a scalable business model).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "bootstrap",
+          "pos": "verb",
+          "ipa": "/ˈbuːtstræp/",
+          "definition": "to start and grow a company using only your own money and the money it earns, without outside investors",
+          "mn": "гаднын хөрөнгө оруулалтгүйгээр, өөрийн хөрөнгө болон олсон орлогоороо бизнесээ эхлүүлж өсгөх",
+          "examples": ["The two friends bootstrapped their company by working in cafés at night.", "It is hard to bootstrap a company that needs expensive equipment."],
+          "collocations": ["bootstrap a business", "a bootstrapped start-up", "bootstrap the company", "bootstrapping"],
+          "synonyms": ["self-fund"],
+          "antonyms": [],
+          "mistake": "It is a verb with an object: 'They bootstrapped the company'. Don't use it for a company that takes investors' money.",
+          "note": "Informal business slang that is now standard in start-up articles. It comes from the saying 'to pull yourself up by your bootstraps'.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "niche",
+          "pos": "noun",
+          "ipa": "/niːʃ/",
+          "definition": "a small, specialised part of a market that a company can focus on",
+          "mn": "тусгай зах зээл, нарийн чиглэл, хязгаарлагдмал хэрэглэгчдийн бүлэг",
+          "examples": ["She found a niche selling vegan shoes to hikers.", "A niche market can be profitable if there are few competitors."],
+          "collocations": ["a niche market", "find a niche", "fill a niche", "a niche product"],
+          "synonyms": ["speciality"],
+          "antonyms": ["mass market"],
+          "mistake": "Pronounce it /niːʃ/ (like 'neesh'), not 'nitch'. (British English also accepts /nɪtʃ/.)",
+          "note": "Neutral and positive: a niche gives a small firm room to grow without fighting giants.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "competitor",
+          "pos": "noun",
+          "ipa": "/kəmˈpetɪtə(r)/",
+          "definition": "a company or person that sells similar goods or services and tries to win the same customers",
+          "mn": "өрсөлдөгч (ижил бараа, үйлчилгээ худалдаалдаг компани)",
+          "examples": ["Our main competitor has just cut its prices by twenty per cent.", "A strong brand makes it harder for competitors to take your customers."],
+          "collocations": ["a major competitor", "a direct competitor", "beat your competitors", "keep an eye on the competition"],
+          "synonyms": ["rival"],
+          "antonyms": ["partner"],
+          "mistake": "Stress the second syllable: comPEtitor. The verb is 'compete' (compete with / against), and the noun for the situation is 'competition'.",
+          "note": "'Rival' is more emotional and common in sport and politics; 'competitor' is the standard business word.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "reading": {
+        "id": "r-napkin-to-business",
+        "title": "From Napkin Sketch to Real Business",
+        "genre": "article",
+        "text": [
+          "Every successful company begins as an idea, but most ideas never become businesses. Tomás Herrera's did. Three years ago, while working as a warehouse supervisor, he noticed how much cardboard and plastic was thrown away every day. He sketched a design for a reusable delivery bag on a napkin, and today his start-up, Packwise, supplies more than two hundred online shops. His story shows the stages that most young companies go through.",
+          "Like many entrepreneurs, Tomás began with almost no money. He bootstrapped the company, using his own savings and a small loan from his sister to pay for the first batch of bags. He also chose a niche: instead of competing with giant packaging manufacturers, he focused on small online sellers who wanted environmentally friendly options. With few competitors in that space, he won his first twenty customers in six months, largely by word of mouth.",
+          "Early success, however, did not make life easy. Packwise's biggest problem was cash flow. Customers took up to sixty days to pay their invoices, but Tomás had to pay his supplier within thirty. 'We were growing, but our bank account was nearly empty,' he remembers. Revenue was rising every month, yet the company was still losing money because of its overheads: the rent for a small workshop, insurance, software and the wages of two employees. It took eighteen months for Packwise to break even, the point at which income finally covers costs.",
+          "By then Tomás knew the idea worked, but he also knew that he could not grow fast without help. He pitched to several investors and eventually secured £400,000 from a venture capital firm in exchange for a share of the company. 'Venture capital is not free money,' he warns. 'Investors expect the company to grow quickly, and they ask difficult questions about your numbers every month.' Other founders prefer to stay independent for as long as possible, accepting slower growth in return for full control.",
+          "With the investment, Packwise began to scale up: it moved to a larger warehouse, hired fifteen new staff and started to sell in three other countries. Scaling up is risky, because systems that work for twenty customers can fail with two thousand. Tomás admits that he made mistakes, such as hiring too quickly and underestimating the cost of international shipping. Several larger competitors have now copied his idea, so he knows that his niche will not protect him for ever.",
+          "What advice does he give to people with a business idea? 'Test it cheaply before you spend big. Watch your cash, not just your sales. And find people who will tell you the truth, even when you don't want to hear it.' It is advice that many entrepreneurs, from market-stall owners to technology founders, would recognise."
+        ],
+        "glossary": [
+          { "term": "invoice", "meaning": "a document that asks a customer to pay for goods or services", "mn": "нэхэмжлэх" },
+          { "term": "loan", "meaning": "money that you borrow and must pay back, usually with interest", "mn": "зээл" },
+          { "term": "word of mouth", "meaning": "when people hear about something because others tell them", "mn": "амнаас аманд дамжих мэдээ, хүмүүсийн яриа" },
+          { "term": "wages", "meaning": "the money that a worker receives for their work", "mn": "цалин хөлс" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To explain how to apply for a bank loan",
+              "To compare different kinds of packaging",
+              "To argue that venture capital is bad for companies",
+              "To show the stages a young company goes through, using one founder's story"
+            ],
+            "answer": 3,
+            "explanation": "The first paragraph says his story 'shows the stages that most young companies go through'."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Tomás worked in a warehouse before he started Packwise.", "answer": "true", "explanation": "Paragraph 1: he was a warehouse supervisor." },
+          { "type": "tfng", "tag": "detail", "prompt": "Tomás's sister gave him £400,000 to start the company.", "answer": "false", "explanation": "His sister lent him a small amount; the £400,000 came from a venture capital firm." },
+          { "type": "tfng", "tag": "detail", "prompt": "Tomás plans to sell Packwise to a larger company in the next five years.", "answer": "not_given", "explanation": "The article says nothing about selling the company." },
+          { "type": "short", "tag": "detail", "prompt": "How long did it take Packwise to break even?", "answers": ["eighteen months", "18 months", "a year and a half", "one and a half years"], "explanation": "Paragraph 3: 'It took eighteen months for Packwise to break even'." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why did Packwise have a cash flow problem?",
+            "options": [
+              "Customers paid late, but the supplier had to be paid sooner",
+              "The company sold too few bags",
+              "Tomás spent the investors' money on a new car",
+              "His sister asked him to repay the loan at once"
+            ],
+            "answer": 0,
+            "explanation": "Customers took up to sixty days to pay, but the supplier had to be paid within thirty."
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, 'overheads' means…",
+            "options": [
+              "the money customers owe the company",
+              "the regular costs of running a business, such as rent and insurance",
+              "the profit left after paying wages",
+              "advertising on the website"
+            ],
+            "answer": 1,
+            "explanation": "The text lists rent, insurance, software and wages as examples."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Tomás {1} the company with his own savings and chose a {2} market of small online sellers. Later, he took money from {3} so that the company could grow.",
+            "bank": ["bootstrapped", "niche", "investors", "overheads", "revenue"],
+            "answers": ["bootstrapped", "niche", "investors"]
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Tomás's attitude to venture capital?",
+            "options": [
+              "He thinks it is the only way to succeed.",
+              "He thinks that founders should never accept it.",
+              "He believes it is useful but demanding.",
+              "He has never used it."
+            ],
+            "answer": 2,
+            "explanation": "He took it, but warns that it is 'not free money' and investors ask difficult questions."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does the writer say that Tomás's niche 'will not protect him for ever'?",
+            "options": [
+              "His customers have stopped ordering.",
+              "His sister is also starting a company.",
+              "Plastic bags are becoming popular again.",
+              "Larger competitors have started to copy his idea."
+            ],
+            "answer": 3,
+            "explanation": "Paragraph 5: 'Several larger competitors have now copied his idea'."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The shop has low ___ because the owner doesn't pay rent for the building.", "answers": ["overheads"], "options": ["niche", "overheads", "revenue", "investors"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'To break even' means to…", "options": ["lose all your money", "reach the point where income equals costs", "sell your company", "double your profit"], "answer": 1 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["entrepreneur", "a person who starts a new business"],
+            ["competitor", "a company that tries to win the same customers"],
+            ["niche", "a small, specialised part of a market"],
+            ["revenue", "all the money a company receives from sales"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "The company had a serious ___ problem because customers paid their invoices so late.", "options": ["start-up", "venture capital", "cash flow", "bootstrap"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "We hope to ___ up production when the new factory opens.", "answers": ["scale"] },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "According to the article, what did Tomás get from a venture capital firm?",
+          "options": [
+            "Free advice only",
+            "A bigger warehouse",
+            "A share of the company's profits",
+            "£400,000 in exchange for part of the company"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "b2-07-l2",
+      "title": "She suggested postponing the launch",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Choose the right reporting verb and use its pattern correctly (suggest + -ing, advise + object + to-infinitive, refuse + to-infinitive)",
+        "Use 9 words and phrases for meetings and teamwork (agenda, minutes, chair, stakeholder, action point)",
+        "Report what people said at a meeting accurately and with the right attitude",
+        "Tell the story of a conversation or meeting using a variety of reporting verbs"
+      ],
+      "warmup": {
+        "intro": "Think about the last meeting you attended, at work, at university or with friends. If someone who was not there asked you what happened, would you repeat every word, or would you summarise? Try the questions below.",
+        "questions": [
+          { "type": "mcq", "prompt": "Which sentence is correct?", "options": ["She suggested changing the date.", "She suggested me to change the date.", "She suggested to change me the date.", "She suggested me changing the date."], "answer": 0, "skill": "grammar" },
+          {
+            "type": "mcq",
+            "prompt": "In which sentence does the speaker doubt that the information is true?",
+            "options": [
+              "The director stated that sales had risen.",
+              "The director claimed that sales had risen.",
+              "The director explained that sales had risen.",
+              "The director announced that sales had risen."
+            ],
+            "answer": 1,
+            "skill": "grammar",
+            "explanation": "Claim suggests that the speaker is not sure the statement is true."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "agenda",
+          "pos": "noun",
+          "ipa": "/əˈdʒendə/",
+          "definition": "a list of the subjects that people will talk about at a meeting",
+          "mn": "хурлаар хэлэлцэх асуудлын жагсаалт, хурлын хөтөлбөр",
+          "examples": ["The chair added a new item to the agenda at the last moment.", "Please send me the agenda before the meeting so that I can prepare."],
+          "collocations": ["on the agenda", "set the agenda", "a hidden agenda", "the first item on the agenda"],
+          "synonyms": ["programme"],
+          "antonyms": [],
+          "mistake": "Say 'on the agenda' or 'the first item on the agenda', not 'in the agenda'. 'Agenda' is singular and countable: one agenda, two agendas.",
+          "note": "'A hidden agenda' means a secret plan or purpose: 'I think he has a hidden agenda.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "minutes",
+          "pos": "noun (plural)",
+          "ipa": "/ˈmɪnɪts/",
+          "definition": "the official written record of what was said and decided at a meeting",
+          "mn": "хурлын тэмдэглэл, протокол",
+          "examples": ["Could you take the minutes while I chair the meeting?", "The minutes of the last meeting were approved without changes."],
+          "collocations": ["take the minutes", "circulate the minutes", "approve the minutes", "the minutes of the meeting"],
+          "synonyms": ["record"],
+          "antonyms": [],
+          "mistake": "In this meaning it is plural and has no singular: 'take minutes' or 'take the minutes', not 'make a minute'. Say 'take', not 'write' or 'make'.",
+          "note": "Formal and used in the workplace. Minutes are usually written in reported speech: 'The chair reported that…'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "chair",
+          "pos": "verb",
+          "ipa": "/tʃeə(r)/",
+          "definition": "to lead a meeting and make sure that everyone follows the agenda",
+          "mn": "хурлыг даргалах, удирдан явуулах",
+          "examples": ["Maria will chair tomorrow's meeting because the manager is away.", "He chaired the discussion calmly and made sure that everyone could speak."],
+          "collocations": ["chair a meeting", "chair a committee", "chair the discussion", "the chair of the board"],
+          "synonyms": ["lead", "run"],
+          "antonyms": [],
+          "mistake": "Don't say 'make a meeting' or 'do a meeting'. You 'hold' or 'have' a meeting, and a person 'chairs' it. The person is also called 'the chair' or 'the chairperson'.",
+          "note": "'Chair' is also a noun for the person who leads a meeting (She is the chair). In more traditional British English you may hear 'chairman'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "stakeholder",
+          "pos": "noun",
+          "ipa": "/ˈsteɪkhəʊldə(r)/",
+          "definition": "a person or group that is affected by a business or project and has an interest in its success",
+          "mn": "сонирхогч тал, төсөл, бизнест ашиг сонирхол бүхий тал (ажилтан, хөрөнгө оруулагч, үйлчлүүлэгч, иргэд гэх мэт)",
+          "examples": ["We must keep all stakeholders informed about the changes.", "The project manager met the key stakeholders before the meeting."],
+          "collocations": ["a key stakeholder", "consult stakeholders", "keep stakeholders informed", "stakeholder meeting"],
+          "synonyms": ["interested party"],
+          "antonyms": [],
+          "mistake": "A stakeholder is not the same as a shareholder. A shareholder owns part of a company; a stakeholder is anyone affected by it, including employees, customers and neighbours.",
+          "note": "Very common in business meetings and reports. It is neutral to formal.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "action point",
+          "pos": "noun",
+          "ipa": "/ˈækʃn pɔɪnt/",
+          "definition": "a task that someone agrees to do after a meeting",
+          "mn": "хурлын дараа хэн нэгэн хийхээр тохиролцсон ажил, үүрэг даалгавар",
+          "examples": ["The meeting ended with three action points, and Tom took the first one.", "Each action point has a name and a deadline next to it."],
+          "collocations": ["agree action points", "an action point for someone", "go through the action points", "list the action points"],
+          "synonyms": ["task", "next step"],
+          "antonyms": [],
+          "mistake": "Say 'an action point for Sam' or 'Sam's action point', and 'take an action point' (accept the task), not 'make an action'. It is countable: three action points.",
+          "note": "Often found at the end of minutes. Each action point should say who does what and by when.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "brainstorm",
+          "pos": "verb",
+          "ipa": "/ˈbreɪnstɔːm/",
+          "definition": "to produce many ideas quickly, as a group, without judging them at first",
+          "mn": "хамтдаа олон санаа гаргах, «оюуны довтолгоо» хийх",
+          "examples": ["We brainstormed names for the product for an hour.", "The team will brainstorm ways to reduce costs on Monday."],
+          "collocations": ["brainstorm ideas", "brainstorm solutions", "a brainstorming session", "brainstorm together"],
+          "synonyms": ["think up ideas"],
+          "antonyms": [],
+          "mistake": "It is one word: 'brainstorm', not 'brain storm'. Learners often say 'make a brainstorm'; say 'have a brainstorming session' or 'brainstorm ideas'.",
+          "note": "Neutral. The noun is also 'a brainstorm' or 'a brainstorming session'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "follow up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌfɒləʊ ˈʌp/",
+          "definition": "to take another action after a meeting or message, to make sure something is done or to get more information",
+          "mn": "дараагийн алхмаар үргэлжлүүлэх, хэрэгжилтэд нь хяналт тавьж лавлах",
+          "examples": ["I'll follow up with the client tomorrow to check that they received the quote.", "She followed up the meeting with a short email summarising the decisions."],
+          "collocations": ["follow up on something", "follow up with someone", "a follow-up email", "a follow-up meeting"],
+          "synonyms": ["pursue"],
+          "antonyms": ["forget about"],
+          "mistake": "Use 'follow up on' (a topic) or 'follow up with' (a person), not 'follow up to'. The noun and adjective have a hyphen: 'a follow-up call'.",
+          "note": "Very common in business emails: 'I'm just following up on my earlier message.'",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "put forward",
+          "pos": "phrasal verb",
+          "ipa": "/ˌpʊt ˈfɔːwəd/",
+          "definition": "to suggest an idea, a plan or a person for other people to consider",
+          "mn": "санал, санаа, төлөвлөгөө дэвшүүлэх, танилцуулж хэлэлцүүлэх",
+          "examples": ["She put forward a proposal to open a second office.", "Several names were put forward for the new director's job."],
+          "collocations": ["put forward a proposal", "put forward an idea", "put forward a candidate", "put forward a plan"],
+          "synonyms": ["propose", "suggest"],
+          "antonyms": ["withdraw"],
+          "mistake": "Put forward is followed by a noun (a proposal, a plan), not by 'to + verb': 'She put forward a plan to open an office', not 'She put forward to open an office'. Don't confuse it with 'bring forward' (move to an earlier time).",
+          "note": "Slightly formal. It is also used for people: 'The staff put her forward for the director's job' means they suggested her.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "wrap up",
+          "pos": "phrasal verb",
+          "ipa": "/ˌræp ˈʌp/",
+          "definition": "to finish something, especially a meeting, by summarising the main points",
+          "mn": "дуусгах, дүгнэж төгсгөх (хурал, ярилцлага)",
+          "examples": ["Let's wrap up the meeting; we've run out of time.", "The chair wrapped up by thanking everyone for their ideas."],
+          "collocations": ["wrap up a meeting", "wrap up the discussion", "to wrap up", "wrap things up"],
+          "synonyms": ["conclude", "finish"],
+          "antonyms": ["kick off"],
+          "mistake": "'Wrap up' (finish) has nothing to do with wrapping a present. The pronoun goes in the middle: 'wrap it up', not 'wrap up it'.",
+          "note": "Informal to neutral, very common in spoken English at the end of meetings: 'To wrap up, I'd like to thank you all.'",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "grammar": "reporting-verb-patterns",
+      "speaking": {
+        "id": "s-report-meeting",
+        "type": "story",
+        "prompt": "Tell the story of a meeting, class discussion or important conversation in which something was decided or a problem came up. Say what people said, using at least five different reporting verbs with the correct patterns.",
+        "promptMn": "Ямар нэг зүйл шийдэгдсэн эсвэл асуудал гарсан хурал, хичээлийн хэлэлцүүлэг эсвэл чухал яриагаа түүх болгон ярь. Хүмүүс юу хэлснийг дор хаяж таван өөр мэдээлэх үйл үгийг зөв бүтэцтэй хэрэглэн дамжуул.",
+        "points": [
+          "Where and when the meeting took place, and who was there",
+          "What the problem or the main topic was",
+          "Who suggested, advised, admitted, refused or complained, and about what",
+          "What was finally decided",
+          "How you felt about the result"
+        ],
+        "phrases": [
+          "It was a meeting about…",
+          "The manager started by saying that…",
+          "Someone suggested + -ing",
+          "She advised us to…",
+          "He refused to…",
+          "In the end, we agreed to…"
+        ],
+        "targetWords": ["agenda", "chair", "put forward", "action point", "wrap up"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Last month our team had an important meeting about a late project. Our manager, Bolor, chaired it. She started by explaining that the client was unhappy and that we had to put forward some solutions. Dan admitted that he had underestimated the work, and he apologised for causing the delay. Then Ana suggested hiring a freelance designer, but Bolor refused to spend more money. Instead, she advised us to work in two smaller teams and to meet every morning for ten minutes. A few people complained about having so many meetings, but in the end we all agreed to try it for two weeks. Bolor wrapped up by reminding us to send our action points before Friday. I thought it was a sensible plan, and the project was finished on time."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The ___ is the list of subjects to be discussed at a meeting.", "options": ["minutes", "stakeholder", "agenda", "action point"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Could you take the ___ while I chair the meeting?", "answers": ["minutes"], "options": ["minutes", "agenda", "chair", "stakeholder"] },
+        { "type": "mcq", "skill": "grammar", "prompt": "My lawyer ___ me not to sign the contract before reading it twice.", "options": ["advised", "suggested", "admitted", "denied"], "answer": 0, "explanation": "advise + object + (not) to-infinitive." },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "She suggested me to change the date of the meeting.",
+          "answers": [
+            "She suggested that I change the date of the meeting.",
+            "She suggested changing the date of the meeting.",
+            "She suggested that I should change the date of the meeting.",
+            "She advised me to change the date of the meeting."
+          ],
+          "explanation": "suggest cannot be followed by object + to-infinitive."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'I'm sorry I forgot the minutes,' said Karl.",
+          "keyword": "apologised",
+          "answers": ["Karl apologised for forgetting the minutes.", "Karl apologised for having forgotten the minutes."],
+          "explanation": "apologise for + -ing."
+        },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "'Follow up' means to…", "options": ["arrive after everybody else", "take another action after a meeting or message", "leave a meeting early", "write the minutes"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-07-l3",
+      "title": "Let's meet halfway",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed negotiation between a start-up founder and a supplier and note the offers and the final deal",
+        "Use 9 words and phrases for negotiation (concession, compromise, deadlock, bottom line, meet halfway)",
+        "Put the stress on the right syllable in business words (noun / verb pairs, compound nouns, -eur and -eer words)",
+        "Take part in a negotiation role-play and reach an agreement"
+      ],
+      "warmup": {
+        "intro": "Have you ever bargained for a lower price, in a market, in a shop or at work? What did you say, and did you get what you wanted? Think about what makes a negotiation successful.",
+        "questions": [
+          { "type": "mcq", "prompt": "In a negotiation, a 'compromise' is when…", "options": ["one side wins everything", "both sides refuse to talk", "both sides give up something to reach an agreement", "one side leaves the room"], "answer": 2, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear a start-up founder talk to a company that sells her mugs. What are they probably discussing?",
+            "options": ["A holiday", "A school project", "A job interview", "The price and the conditions of an order"],
+            "answer": 3,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "supplier",
+          "pos": "noun",
+          "ipa": "/səˈplaɪə(r)/",
+          "definition": "a company or person that provides goods or materials to another business",
+          "mn": "нийлүүлэгч (бараа, материал нийлүүлдэг компани, хүн)",
+          "examples": ["We have changed our supplier because the old one was always late.", "The supplier promised to deliver the parts by Monday."],
+          "collocations": ["a reliable supplier", "an overseas supplier", "switch suppliers", "a supplier of fresh fruit"],
+          "synonyms": ["provider", "vendor"],
+          "antonyms": ["customer", "buyer"],
+          "mistake": "A supplier sells to a business. Don't mix it up with 'supporter' (someone who supports a team or a cause). The verb is 'supply': supply something to someone / supply someone with something.",
+          "note": "Stress the second syllable: supPLIer. The pair 'supplier and customer' is the usual contrast.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "concession",
+          "pos": "noun",
+          "ipa": "/kənˈseʃn/",
+          "definition": "something that you agree to give or allow in order to reach an agreement",
+          "mn": "буулт, хэлэлцээрт тохиролцохын тулд өгсөн хөнгөлөлт",
+          "examples": ["The union made a concession on working hours to end the strike.", "Offering a longer payment period was a big concession for the supplier."],
+          "collocations": ["make a concession", "win a concession", "a major concession", "concessions on price"],
+          "synonyms": ["compromise", "give-and-take"],
+          "antonyms": [],
+          "mistake": "Say 'make a concession' (not 'do a concession'). Don't confuse it with 'permission'. A concession is something you give up in a negotiation.",
+          "note": "Also used in formal English for a reduced price: 'concessions for students' (discounted tickets).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "compromise",
+          "pos": "noun / verb",
+          "ipa": "/ˈkɒmprəmaɪz/",
+          "definition": "an agreement in which each side gives up something it wanted; to reach such an agreement",
+          "mn": "буулт, харилцан зөвшилцөл; харилцан буулт хийх",
+          "examples": ["After a long discussion, we reached a compromise on the delivery date.", "Neither side was willing to compromise, so the talks failed."],
+          "collocations": ["reach a compromise", "a fair compromise", "compromise on something", "compromise with someone"],
+          "synonyms": ["middle ground"],
+          "antonyms": ["stalemate"],
+          "mistake": "Use 'compromise on' (a subject) and 'compromise with' (a person): 'We compromised on the price.' Don't say 'make a compromise to the price'.",
+          "note": "The noun and the verb are spelled the same and pronounced the same: the ending is /maɪz/ (like 'size'), not 'mis'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "counteroffer",
+          "pos": "noun",
+          "ipa": "/ˈkaʊntərɒfə(r)/",
+          "definition": "a different offer that you make in reply to an offer that someone has made to you",
+          "mn": "хариу санал, эсрэг санал (өөрт тавьсан саналын хариуд гаргасан санал)",
+          "examples": ["The seller refused my first offer, so I made a counteroffer of £200.", "After the company's counteroffer, the two sides were much closer."],
+          "collocations": ["make a counteroffer", "reject a counteroffer", "consider a counteroffer", "a generous counteroffer"],
+          "synonyms": ["reply offer"],
+          "antonyms": [],
+          "mistake": "It is usually written as one word (also 'counter-offer' with a hyphen). Don't say 'a back offer' or 'an answer offer'.",
+          "note": "Typical in price and salary negotiations. The verb is 'counter': 'She countered with a lower price.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "deadlock",
+          "pos": "noun",
+          "ipa": "/ˈdedlɒk/",
+          "definition": "a situation in which neither side will change its position, so that no agreement is possible",
+          "mn": "мухардал, талууд байр сууриа өөрчлөхгүй байгаагаас тохиролцоонд хүрч чадахгүй байх байдал",
+          "examples": ["The talks ended in deadlock because neither side would lower its price.", "A new proposal helped to break the deadlock."],
+          "collocations": ["break the deadlock", "reach a deadlock", "end in deadlock", "a deadlock over pay"],
+          "synonyms": ["stalemate", "impasse"],
+          "antonyms": ["agreement", "breakthrough"],
+          "mistake": "Say 'in deadlock' or 'reach deadlock', with no article before it in these phrases: 'The talks are in deadlock.' It's uncountable here.",
+          "note": "Formal to neutral; common in news about political and business talks.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "bottom line",
+          "pos": "noun",
+          "ipa": "/ˌbɒtəm ˈlaɪn/",
+          "definition": "the lowest price or the minimum condition that you will accept; also the most important point",
+          "mn": "хамгийн сүүлчийн нөхцөл, хамгийн бага үнэ, нэн чухал дүгнэлт",
+          "examples": ["My bottom line is five pounds a unit; I can't go lower.", "The bottom line is that we can't afford to pay more."],
+          "collocations": ["my bottom line", "the bottom line is that…", "reach your bottom line", "affect the bottom line"],
+          "synonyms": ["limit", "final position"],
+          "antonyms": [],
+          "mistake": "It is a fixed expression: 'my bottom line', not 'my last line' or 'my bottom price'. In a company's accounts, 'the bottom line' is the final profit or loss figure.",
+          "note": "Informal to neutral. 'The bottom line is…' introduces the key point in a discussion.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "win-win",
+          "pos": "adjective",
+          "ipa": "/ˌwɪn ˈwɪn/",
+          "definition": "good for everyone involved, so that both sides benefit",
+          "mn": "хоёр тал хоёулаа хожсон, бүгдэд ашигтай",
+          "examples": ["We found a win-win solution: they got lower costs, and we got a long-term customer.", "A flexible schedule is a win-win situation for employees and managers."],
+          "collocations": ["a win-win situation", "a win-win solution", "a win-win deal", "a win-win outcome"],
+          "synonyms": ["mutually beneficial"],
+          "antonyms": ["lose-lose"],
+          "mistake": "It is almost always used before a noun (a win-win deal) and written with a hyphen. Don't say 'win and win'.",
+          "note": "Informal to neutral; very common in business talk and often used at the end of a negotiation.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "drive a hard bargain",
+          "pos": "idiom",
+          "ipa": "/ˌdraɪv ə ˌhɑːd ˈbɑːɡən/",
+          "definition": "to negotiate firmly and refuse to accept a deal that is not good for you",
+          "mn": "хатуу хэлэлцээр хийх, амархан буулт хийхгүй байх",
+          "examples": ["Our manager drives a hard bargain, so we usually get good prices.", "You drive a hard bargain, but I'll agree to your terms."],
+          "collocations": ["drive a hard bargain", "known for driving a hard bargain", "a hard bargain"],
+          "synonyms": ["negotiate hard"],
+          "antonyms": ["give in easily"],
+          "mistake": "The verb is 'drive', not 'make' or 'do': 'drive a hard bargain'. Use it as a half-compliment, never as an insult.",
+          "note": "Spoken and slightly humorous; people often say it to the other side with a smile: 'You drive a hard bargain!'",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "meet halfway",
+          "pos": "idiom",
+          "ipa": "/ˌmiːt hɑːfˈweɪ/",
+          "definition": "to accept a compromise in which each side gives up part of what it wanted",
+          "mn": "хоёр талаас харилцан буулт хийж дундаас нь тохирох",
+          "examples": ["You want five pounds and I want four, so let's meet halfway at four fifty.", "The company met us halfway by lowering the price but not the delivery charge."],
+          "collocations": ["meet someone halfway", "willing to meet halfway", "meet halfway on price", "let's meet halfway"],
+          "synonyms": ["compromise", "split the difference"],
+          "antonyms": [],
+          "mistake": "Say 'meet someone halfway' with the person as object. Don't say 'meet in the half' or 'meet at half way'. The adverb is one word: halfway.",
+          "note": "Informal. Useful for suggesting a deal in a conversation: 'Why don't we meet halfway?'",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "pronunciation": "business-word-stress",
+      "listening": {
+        "id": "l-supplier-negotiation",
+        "title": "Mugs, prices and payment terms",
+        "kind": "conversation",
+        "context": "Leila Karim, the founder of a small coffee-kit start-up, meets Ian Grant, a ceramics supplier, to agree the price and conditions of her first big order.",
+        "speakers": [
+          { "name": "Ian", "voice": "male", "accent": "en-GB" },
+          { "name": "Leila", "voice": "female", "accent": "en-GB" }
+        ],
+        "lines": [
+          { "speaker": "Ian", "text": "Good morning, Leila, thanks for coming in. So, you're interested in our stoneware mugs?" },
+          { "speaker": "Leila", "text": "Yes, that's right. We'd like to order two thousand for our first coffee kit, with a second order later in the year if sales go well. Your website says five pounds fifty a mug." },
+          { "speaker": "Ian", "text": "That's the price for a standard order. For two thousand, I could go down to five twenty." },
+          {
+            "speaker": "Leila",
+            "text": "Hmm. Honestly, that's more than we budgeted. We've had a quote from another supplier at four sixty. But I'd much rather work with you, because your quality is better. So, here's my counteroffer: four seventy a mug, and we commit to two orders this year, not one."
+          },
+          { "speaker": "Ian", "text": "Four seventy is too low, I'm afraid. At that price I'd barely cover my costs. You drive a hard bargain, I'll give you that." },
+          { "speaker": "Leila", "text": "I'm only trying to keep our costs down. We're a small start-up, and our cash flow is tight." },
+          { "speaker": "Ian", "text": "I understand. Look, it sounds like we're heading for deadlock on the price, so let's try something else. What matters most to you apart from the price?" },
+          { "speaker": "Leila", "text": "Payment terms, actually. Thirty days is difficult for us, because our customers only pay after they've received the kits. If you could give us sixty days, I'd be willing to pay a bit more per mug." },
+          { "speaker": "Ian", "text": "Sixty is too long. But forty-five days, I could probably do. That would be a real concession on my part, because most customers pay within thirty." },
+          { "speaker": "Leila", "text": "Forty-five works for us. So what about the price? Let's meet halfway, between your five twenty and my four seventy." },
+          { "speaker": "Ian", "text": "That's four ninety-five. Hmm. Tell you what, let me make it five pounds even, with delivery included. That's already below what I normally charge." },
+          { "speaker": "Leila", "text": "Five pounds with free delivery and forty-five days to pay. My bottom line was five pounds, so I can accept that, as long as the second order is at the same price." },
+          { "speaker": "Ian", "text": "Same price for the second order, provided you place it by September." },
+          { "speaker": "Leila", "text": "Done. I think that's a good compromise, and a real win-win for both of us." },
+          { "speaker": "Ian", "text": "Agreed. I'll send the contract over this afternoon, and we can sign it tomorrow." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What are Leila and Ian mainly doing?", "options": ["Negotiating the price and conditions of an order", "Planning a new product together", "Complaining about a delivery", "Interviewing Leila for a job"], "answer": 0 },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "How does Leila feel about the final deal?",
+            "options": [
+              "She is disappointed but accepts it.",
+              "She is satisfied and thinks it is fair to both sides.",
+              "She is angry with Ian.",
+              "She wants more time to think."
+            ],
+            "answer": 1,
+            "explanation": "'I think that's a good compromise, and a real win-win for both of us.'"
+          }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "Ian is willing to charge less for a larger order.", "answer": "true", "explanation": "He goes down from five fifty to five twenty for two thousand mugs." },
+          { "type": "mcq", "tag": "detail", "prompt": "What is Leila's counteroffer?", "options": ["£4.60 a mug", "£5.20 a mug and one order", "£4.70 a mug and two orders this year", "£5.00 a mug and a free coffee kit"], "answer": 2 },
+          { "type": "short", "tag": "detail", "prompt": "How many days to pay do they finally agree on?", "answers": ["forty-five", "45", "forty-five days", "45 days"], "explanation": "'Forty-five works for us.'" },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why are the payment terms so important to Leila?",
+            "options": [
+              "Her bank charges her for late payment.",
+              "She wants to borrow money from Ian.",
+              "She prefers not to pay at all.",
+              "Her customers pay her only after they receive the kits."
+            ],
+            "answer": 3
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Ian agrees to sell the mugs at £4.95.", "answer": "false", "explanation": "He offers five pounds with delivery included, not £4.95." },
+          { "type": "gap", "tag": "detail", "prompt": "Ian will keep the same price for the second order, provided Leila places it by ___.", "answers": ["September"] },
+          { "type": "tfng", "tag": "detail", "prompt": "Leila says another supplier has offered her a lower price than Ian's first offer.", "answer": "true", "explanation": "She has a quote of four pounds sixty from another supplier." }
+        ],
+        "expressions": [
+          { "phrase": "I'd barely cover my costs", "meaning": "I would only just earn enough to pay what the goods cost me", "mn": "Би зардлаа л гэж нөхөх хэмжээний үнэ болно" },
+          { "phrase": "cash flow is tight", "meaning": "there is very little money available to pay bills", "mn": "мөнгөний гүйлгээ ширүүн, гарт байгаа мөнгө бага" },
+          { "phrase": "Tell you what…", "meaning": "an informal way to introduce a new offer or suggestion", "mn": "Ингэе, би чамд нэг санал тавья…" },
+          { "phrase": "provided (that)…", "meaning": "only if; on the condition that", "mn": "…гэсэн нөхцөлтэйгээр" }
+        ]
+      },
+      "speaking": {
+        "id": "s-negotiation-roleplay",
+        "type": "roleplay",
+        "prompt": "Role-play: you run a small online shop and want to order 500 notebooks from a supplier. The supplier's price is £6 each, but you can only pay £4.50. Negotiate the price, the delivery date and the payment terms, and reach an agreement. Make at least one counteroffer, one concession and one suggestion for a compromise.",
+        "promptMn": "Дүрд тоглох: та жижиг онлайн дэлгүүр эзэмшдэг бөгөөд нийлүүлэгчээс 500 дэвтэр захиалахыг хүсэж байна. Нийлүүлэгчийн үнэ нэгж тус бүр £6, харин та зөвхөн £4.50 төлж чадна. Үнэ, хүргэлтийн хугацаа, төлбөрийн нөхцөлийг хэлэлцээд тохиролцоонд хүр. Дор хаяж нэг хариу санал, нэг буулт, нэг компромиссын санал хэл.",
+        "points": [
+          "Greet the supplier and explain what you need",
+          "Make an offer and a counteroffer",
+          "Explain why you cannot pay more (your start-up, cash flow)",
+          "Offer a concession (a bigger order, a quick payment)",
+          "Agree the final price, delivery date and payment terms"
+        ],
+        "phrases": [
+          "Here's my counteroffer: …",
+          "I'm afraid that's too high for us.",
+          "Could you do … if we order …?",
+          "Let's meet halfway.",
+          "My bottom line is …",
+          "That sounds like a win-win."
+        ],
+        "targetWords": ["counteroffer", "concession", "compromise", "bottom line", "meet halfway", "win-win"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Good morning, and thanks for seeing me. We're a small online shop, and we'd like to order five hundred notebooks. Your price is six pounds each, but I'm afraid that's too high for us. Here's my counteroffer: four pounds fifty, and we'll place another order of the same size in three months. Six pounds is already a fair price, you say, but our cash flow is tight, so my bottom line is five pounds. Could you do five pounds if we pay within fourteen days? That would be a concession for us, because we usually pay after thirty. Why don't we meet halfway at five pounds twenty-five, with free delivery? Good. And can you deliver by the end of the month? Great. I think that's a win-win for both of us. Please send me the contract today."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The talks ended in ___ because neither side would change its price.", "options": ["deadlock", "compromise", "concession", "agenda"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "She rejected my first offer, so I made a ___ of £300.", "answers": ["counteroffer", "counter-offer", "counter offer"], "options": ["supplier", "bottom line", "counteroffer", "concession"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the phrases with their meanings.",
+          "pairs": [
+            ["meet halfway", "each side gives up part of what it wanted"],
+            ["drive a hard bargain", "negotiate firmly"],
+            ["bottom line", "the lowest price you will accept"],
+            ["win-win", "good for both sides"]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Where is the main stress in 'entrepreneur'?",
+          "options": ["ON-tre-pre-neur", "on-TRE-pre-neur", "on-tre-pre-NEUR", "on-tre-PRE-neur"],
+          "answer": 2,
+          "explanation": "Words ending in -eur and -eer take the main stress on the last syllable: entrepreNEUR."
+        },
+        { "type": "tfng", "skill": "listening", "prompt": "Leila's bottom line was a price of five pounds a mug.", "answer": "true" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A company that provides goods or materials to another company is a…", "options": ["stakeholder", "competitor", "investor", "supplier"], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b2-07-l4",
+      "title": "Writing up what was said",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for company performance and change (turnover, market share, merger, shareholder, restructure, downsize, diversify)",
+        "Report statements, questions and requests with the correct tense, word order and time expressions",
+        "Use natural phrases for reporting decisions and summarising meetings in speech and in writing",
+        "Write a clear business report that reports what was said at a meeting (160-220 words)"
+      ],
+      "warmup": {
+        "intro": "Think about a time when you had to tell someone what was said at a meeting or on a phone call. Did you use the exact words, or did you summarise? In a business report you nearly always summarise, and you need correct reported speech to do it.",
+        "questions": [
+          { "type": "mcq", "prompt": "'We will deliver on Friday,' the supplier said. In a report written the next week: The supplier said that they ___ on Friday.", "options": ["would deliver", "will deliver", "delivered", "deliver"], "answer": 0, "skill": "grammar" },
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is more suitable for formal meeting minutes?",
+            "options": [
+              "Sam was like, 'No way!'",
+              "Sam objected to the proposal.",
+              "Sam said no, and that was that.",
+              "Sam went mad about the idea."
+            ],
+            "answer": 1,
+            "skill": "writing",
+            "tag": "register"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "turnover",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈtɜːnəʊvə(r)/",
+          "definition": "the total amount of money that a company earns from selling its goods or services in a period of time",
+          "mn": "компанийн тодорхой хугацаанд борлуулалтаас олсон нийт орлого, эргэлт",
+          "examples": ["The company's annual turnover rose from two million to three million pounds.", "Small shops with a low turnover often struggle to pay their rent."],
+          "collocations": ["annual turnover", "a turnover of £5 million", "increase turnover", "staff turnover"],
+          "synonyms": ["revenue", "sales"],
+          "antonyms": [],
+          "mistake": "Turnover is not profit. It is the total sales figure; profit is what remains after all costs. 'Staff turnover' means how many employees leave and are replaced, which is a different use.",
+          "note": "British English. In American English, 'revenue' or 'sales' is more usual for a company's income.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "market share",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈmɑːkɪt ʃeə(r)/",
+          "definition": "the percentage of all the sales in a market that one company has",
+          "mn": "зах зээлд тухайн компанийн эзлэх хувь",
+          "examples": ["The new phone helped the firm to win market share from its rivals.", "Our market share fell from twenty to fifteen per cent last year."],
+          "collocations": ["gain market share", "lose market share", "a large market share", "market share of ten per cent"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Use 'gain' or 'win' / 'lose' with market share, not 'take' or 'catch'. Say 'a market share of ten per cent' or 'ten per cent of the market'.",
+          "note": "In compound nouns the stress is on the first word: MARket share.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "merger",
+          "pos": "noun",
+          "ipa": "/ˈmɜːdʒə(r)/",
+          "definition": "the joining of two companies to form one larger company",
+          "mn": "хоёр компани нэгдэж нэг том компани болох нэгдэл",
+          "examples": ["The merger of the two airlines created the largest carrier in the region.", "Staff were worried about their jobs after the merger was announced."],
+          "collocations": ["announce a merger", "a merger between two companies", "a planned merger", "mergers and acquisitions"],
+          "synonyms": ["amalgamation"],
+          "antonyms": ["split", "break-up"],
+          "mistake": "The verb is 'merge', with 'merge with' or 'merge into': 'The bank merged with a rival.' Don't say 'make a merger' for the action; you 'agree' or 'announce' a merger.",
+          "note": "In a merger the companies join as equals. In a takeover one company buys and controls the other.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "takeover",
+          "pos": "noun",
+          "ipa": "/ˈteɪkəʊvə(r)/",
+          "definition": "the act of gaining control of a company by buying most of its shares",
+          "mn": "компанийн хувьцааг ихэнхийг нь худалдан авч хяналтдаа авах үйлдэл, худалдан авалт",
+          "examples": ["A takeover by a larger firm saved the factory from closing.", "The board rejected the takeover bid because the price was too low."],
+          "collocations": ["a takeover bid", "a hostile takeover", "a takeover offer", "launch a takeover"],
+          "synonyms": ["acquisition", "buyout"],
+          "antonyms": [],
+          "mistake": "The noun is one word, 'takeover'; the verb is two words, 'take over': 'A larger firm took over the company'. Pronounce the stress on the first part: TAKEover.",
+          "note": "A 'hostile takeover' is one that the target company does not want. A 'friendly takeover' is agreed by both sides.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "shareholder",
+          "pos": "noun",
+          "ipa": "/ˈʃeəhəʊldə(r)/",
+          "definition": "a person or organisation that owns shares in a company",
+          "mn": "хувьцаа эзэмшигч",
+          "examples": ["Shareholders voted to approve the merger at the annual meeting.", "The company's biggest shareholder owns almost a third of its shares."],
+          "collocations": ["a major shareholder", "a shareholder meeting", "shareholder value", "an annual shareholders' meeting"],
+          "synonyms": ["stockholder"],
+          "antonyms": [],
+          "mistake": "Don't mix it up with 'stakeholder'. A shareholder owns a part of the company; a stakeholder is anyone affected by it, such as workers or customers.",
+          "note": "'Stockholder' is more common in American English.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "restructure",
+          "pos": "verb",
+          "ipa": "/ˌriːˈstrʌktʃə(r)/",
+          "definition": "to change the way that a company or organisation is organised, in order to make it more efficient",
+          "mn": "компани, байгууллагын бүтэц, зохион байгуулалтыг өөрчлөх",
+          "examples": ["The airline restructured its management team after two years of losses.", "We need to restructure the company so that decisions are made faster."],
+          "collocations": ["restructure a company", "restructure the debt", "a restructuring plan", "restructure the department"],
+          "synonyms": ["reorganise"],
+          "antonyms": [],
+          "mistake": "Stress the second syllable: reSTRUCture. The noun is 'restructuring', which often suggests that people will lose their jobs.",
+          "note": "Neutral to formal. In news reports 'restructuring' is sometimes used as a polite word for cutting jobs.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "downsize",
+          "pos": "verb",
+          "ipa": "/ˈdaʊnsaɪz/",
+          "definition": "to make a company smaller by reducing the number of employees",
+          "mn": "ажилтнуудын тоог цөөрүүлж компанийг жижгэрүүлэх",
+          "examples": ["The factory had to downsize after losing its biggest customer.", "Many firms downsized their offices when more people started working from home."],
+          "collocations": ["downsize the workforce", "forced to downsize", "plans to downsize", "downsize an office"],
+          "synonyms": ["cut jobs", "scale down"],
+          "antonyms": ["expand", "scale up"],
+          "mistake": "Companies 'downsize' ('The firm downsized') or downsize something ('downsize the workforce'). Don't say 'downsize the people'; say 'reduce the number of employees' or 'make staff redundant'.",
+          "note": "Neutral business language that can sound like a polite way to talk about job losses.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "diversify",
+          "pos": "verb",
+          "ipa": "/daɪˈvɜːsɪfaɪ/",
+          "definition": "to start to make or sell new and different products or services, so that a business depends less on one thing",
+          "mn": "үйл ажиллагаа, бүтээгдэхүүнээ төрөлжүүлэх",
+          "examples": ["The bakery diversified by selling coffee and sandwiches as well.", "To reduce risk, the farm has diversified into tourism."],
+          "collocations": ["diversify into something", "diversify the economy", "diversify your income", "plans to diversify"],
+          "synonyms": ["branch out"],
+          "antonyms": ["specialise"],
+          "mistake": "Use 'diversify into' + new area: 'The company diversified into mobile games', not 'diversified to mobile games'. Stress the second syllable: diVERsify.",
+          "note": "The noun is 'diversification'. It is neutral to formal and used in business and economics.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "go bankrupt",
+          "pos": "verb phrase",
+          "ipa": "/ˌɡəʊ ˈbæŋkrʌpt/",
+          "definition": "to be unable to pay the money that you owe, so that a court decides what happens to your business",
+          "mn": "дампуурах, өрөө төлж чадахгүй болох",
+          "examples": ["Several small shops went bankrupt when the shopping centre opened.", "If sales do not improve, the company could go bankrupt within a year."],
+          "collocations": ["go bankrupt", "declare yourself bankrupt", "on the verge of bankruptcy", "file for bankruptcy"],
+          "synonyms": ["go bust", "collapse"],
+          "antonyms": ["thrive"],
+          "mistake": "Use the adjective 'bankrupt' after 'go': 'went bankrupt', not 'went bankruptcy'. The noun is 'bankruptcy': 'the company is facing bankruptcy'.",
+          "note": "'Go bust' is more informal and common in speech: 'The restaurant went bust.'",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "It was agreed that…",
+          "meaning": "the people at the meeting reached a decision",
+          "mn": "…гэж тохиролцсон.",
+          "register": "formal",
+          "whenToUse": "In minutes and formal reports. It uses the passive, so you do not need to say who agreed: 'It was agreed that the launch would be postponed.' Not for casual speech.",
+          "example": "It was agreed that the supplier would send a revised quote by Friday."
+        },
+        {
+          "phrase": "As discussed, …",
+          "meaning": "as we already talked about",
+          "mn": "Ярилцсанчлан, …",
+          "register": "professional",
+          "whenToUse": "At the start of an email or message, to refer to an earlier conversation or meeting: 'As discussed, I have attached the contract.' It is polite and efficient.",
+          "example": "As discussed on Tuesday, I'm sending you the updated budget."
+        },
+        {
+          "phrase": "According to …, …",
+          "meaning": "used to show where the information comes from",
+          "mn": "…-ийн мэдээлснээр, …-ийн хэлснээр",
+          "register": "neutral",
+          "whenToUse": "To report information from a person, document or report without saying that you agree with it: 'According to the minutes, the budget was approved.' Don't use it for your own opinion ('According to me' is wrong).",
+          "example": "According to the finance director, turnover has risen by twelve per cent."
+        },
+        {
+          "phrase": "I'm writing to follow up on…",
+          "meaning": "I'm writing to continue a conversation or to check what happened after something",
+          "mn": "…-ийн талаар цааш үргэлжлүүлэн холбогдож байна.",
+          "register": "professional",
+          "whenToUse": "At the beginning of a polite business email after a meeting or call. It sounds natural and professional.",
+          "example": "I'm writing to follow up on our meeting last week about delivery dates."
+        },
+        {
+          "phrase": "Just to keep you in the loop, …",
+          "meaning": "I'm telling you so that you know what is happening",
+          "mn": "Таныг мэдээллээр хангаж байхын тулд, …",
+          "register": "informal",
+          "whenToUse": "In friendly emails and conversation with colleagues you know well, to give a short update. Use 'for your information' in more formal messages.",
+          "example": "Just to keep you in the loop, the client has asked us to move the deadline to May."
+        },
+        {
+          "phrase": "To cut a long story short, …",
+          "meaning": "to give only the most important part of a story",
+          "mn": "Товчхондоо, …",
+          "register": "spoken",
+          "whenToUse": "In conversation, when you want to skip details and give the result. In writing, use 'In summary,' or 'In short,' instead.",
+          "example": "To cut a long story short, the supplier refused to lower the price, so we found another one."
+        }
+      ],
+      "grammar": "reported-speech-business",
+      "writing": {
+        "id": "w-report-supplier-meeting",
+        "type": "report",
+        "prompt": "You went to a meeting with a supplier, Hartley Packaging, and your manager asked you for a short report on what was said. Use these notes: prices to rise 8% from January; 5% discount for orders over 1,000 boxes; supplier refused to extend payment beyond 30 days; admitted several late deliveries in October and apologised; promised to deliver within 5 working days in future; suggested a review of the arrangement in March. Write a report (160-220 words) with an introduction, the main points and your recommendations. Use at least five different reporting verbs and report at least one question or request.",
+        "promptMn": "Та нийлүүлэгч Hartley Packaging-тэй хийсэн уулзалтад оролцсон бөгөөд менежер тань юу хэлэлцсэн тухай товч тайлан хүссэн. Эдгээр тэмдэглэлийг ашигла: 1-р сараас үнэ 8%-иар өснө; 1000-аас дээш хайрцагтай захиалгад 5% хөнгөлөлт; нийлүүлэгч төлбөрийн хугацааг 30 хоногоос хэтрүүлэхээс татгалзсан; 10-р сард хэд хэдэн хүргэлт хоцорсныг хүлээн зөвшөөрч уучлалт гуйсан; цаашид 5 ажлын өдрийн дотор хүргэнэ гэж амласан; 3-р сард тохиролцоогоо дахин хянахыг санал болгосон. Оршил, үндсэн зүйлс, зөвлөмжтэй тайлан (160-220 үг) бич. Дор хаяж таван өөр мэдээлэх үйл үг хэрэглэж, дор хаяж нэг асуулт эсвэл хүсэлтийг дам хэлбэрээр дамжуул.",
+        "register": "professional",
+        "minWords": 160,
+        "maxWords": 220,
+        "points": [
+          "Introduction: who you met, when and why",
+          "Main points: what the supplier announced, offered, refused, admitted, promised and suggested",
+          "Report at least one question or request (asked whether…, asked us to…)",
+          "Recommendations: what the company should do",
+          "Use clear headings and a neutral, professional tone"
+        ],
+        "phrases": [
+          "This report summarises…",
+          "Mr Collins announced that…",
+          "He refused to…",
+          "He admitted that… and apologised for…",
+          "I asked whether…",
+          "I would recommend that…"
+        ],
+        "targetWords": ["supplier", "turnover", "concession", "follow up", "put forward"],
+        "sample": "To: Marta Silva, Operations Manager\nFrom: Daniel Cho\nSubject: Meeting with Hartley Packaging, 12 November\n\nIntroduction\nThis report summarises the meeting I attended with Mr Collins of Hartley Packaging on Tuesday. The aim was to discuss prices and deliveries for next year.\n\nMain points\nMr Collins announced that prices would rise by eight per cent from January because of higher material costs. However, he offered us a five per cent discount on orders of more than 1,000 boxes. When I asked whether payment terms could be extended, he refused to go beyond thirty days. He also admitted that several deliveries had been late in October, and he apologised for the inconvenience. He promised to deliver all future orders within five working days and suggested reviewing the arrangement in March.\n\nRecommendations\nI recommend that we accept the discount and place larger, less frequent orders. I would also advise us to ask for the delivery promise in writing. Finally, I suggest that we look for a second supplier, so that we depend less on Hartley Packaging."
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The two airlines announced a ___ that will create one of the largest carriers in Europe.", "answers": ["merger"], "options": ["takeover", "restructure", "turnover", "merger"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A company that starts to sell new kinds of products so that it depends less on one thing is…", "options": ["downsizing", "restructuring", "merging", "diversifying"], "answer": 3 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["shareholder", "an owner of part of a company"],
+            ["turnover", "the total amount a company earns from sales"],
+            ["downsize", "make a company smaller by cutting jobs"],
+            ["go bankrupt", "be unable to pay what you owe"]
+          ]
+        },
+        { "type": "correct", "skill": "grammar", "prompt": "Correct the sentence.", "sentence": "She asked me where did I work.", "answers": ["She asked me where I worked."], "explanation": "Reported questions use statement word order and backshift." },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "'Please send the report by Friday,' my manager said to me.",
+          "keyword": "asked",
+          "answers": ["My manager asked me to send the report by Friday."],
+          "explanation": "ask + object + to-infinitive."
+        },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which phrase is best for the start of a formal report?",
+          "options": [
+            "This report summarises the meeting held on 12 November.",
+            "Hey, here's the lowdown on the meeting.",
+            "So, basically, the meeting was boring.",
+            "You won't believe what happened at the meeting."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-small-is-beautiful",
+      "title": "Small Is Beautiful? Not Every Company Needs to Scale Up",
+      "genre": "opinion",
+      "text": [
+        "Silicon Valley has taught us to admire companies that grow at breathtaking speed. Every founder is told to raise venture capital, hire fast and scale up before the competition does. Yet there is another kind of business that rarely makes the headlines: the company that chooses to stay small, and is perfectly happy to do so.",
+        "Take Gwen Davies, who runs a bakery in a Welsh market town. Her turnover has hardly changed in five years, and she has never opened a second shop. 'Several investors have told me that I should expand,' she says. 'I told them I'd rather know every customer by name.' Her overheads are low, she pays her staff well, and she makes a comfortable living. By any sensible measure, Gwen's business is a success.",
+        "Small firms of this kind are a bigger part of the economy than most people realise. In many countries, businesses with fewer than ten employees provide a large share of all jobs. They also tend to be more flexible: when a customer asks for something unusual, a small team can say yes by lunchtime, while a big company may need three meetings to reach a decision.",
+        "Growth, however, is not always a choice. Some entrepreneurs find that a niche market is too small to support a larger business, and others discover that scaling up destroys what customers loved in the first place. A craft brewery that moves to mass production may gain market share but lose its character. Meanwhile, pressure from shareholders to keep growing can lead managers to take risks that damage the company in the long run.",
+        "None of this means that ambitious start-ups are wrong. Some products, such as software, can reach millions of users at almost no extra cost, and for those businesses fast growth makes sense. The problem is the assumption that every business should follow the same path. A company that earns steady profits, treats its staff fairly and serves its community has little to apologise for.",
+        "So the next time someone asks a small business owner when they are going to 'take it to the next level', perhaps the better question is: what level are they happy with? For many entrepreneurs, the real bottom line is not how big the company becomes, but how good a life it allows them to lead."
+      ],
+      "glossary": [
+        { "term": "breathtaking", "meaning": "so fast or impressive that it surprises you", "mn": "цочмоор, гайхалтай хурдан" },
+        { "term": "craft brewery", "meaning": "a small company that makes beer in small amounts by traditional methods", "mn": "гар аргаар бага хэмжээгээр шар айраг исгэдэг жижиг үйлдвэр" },
+        { "term": "mass production", "meaning": "making large numbers of the same product, usually by machine", "mn": "бөөнөөр үйлдвэрлэх, масс үйлдвэрлэл" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the writer's main argument?",
+          "options": [
+            "Every start-up should try to raise venture capital.",
+            "Fast growth is not the right goal for every business, and staying small can be a real success.",
+            "Small businesses are always more profitable than big ones.",
+            "Customers prefer bakeries to technology companies."
+          ],
+          "answer": 1
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "Gwen Davies has opened several new shops in the last five years.", "answer": "false", "explanation": "Paragraph 2: she has never opened a second shop." },
+        { "type": "tfng", "tag": "detail", "prompt": "Some investors have advised Gwen Davies to expand her bakery.", "answer": "true", "explanation": "Paragraph 2: 'Several investors have told me that I should expand.'" },
+        { "type": "tfng", "tag": "detail", "prompt": "Gwen Davies plans to retire within the next ten years.", "answer": "not_given", "explanation": "The article does not mention her retirement." },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "How many meetings might a big company need before it reaches a decision on an unusual customer request?",
+          "answers": ["three", "3", "three meetings", "3 meetings"],
+          "explanation": "Paragraph 3: 'a big company may need three meetings to reach a decision'."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "The writer says that small firms are often more {1} than large ones. Scaling up can destroy the {2} that customers liked, although fast growth may make sense for products such as {3}.",
+          "bank": ["flexible", "character", "software", "expensive", "shareholders"],
+          "answers": ["flexible", "character", "software"]
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In the last paragraph, 'the real bottom line' means…",
+          "options": [
+            "the lowest price a company accepts",
+            "the final profit figure in the accounts",
+            "the most important point",
+            "the end of the story"
+          ],
+          "answer": 2,
+          "explanation": "The writer uses the phrase to introduce the key point: a good life matters more than size."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to ambitious start-ups?",
+          "options": [
+            "They are wrong and should be stopped.",
+            "He has no opinion about them.",
+            "They are the only companies that matter.",
+            "They are right for some products, but they should not be the model for every business."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer mention the craft brewery?",
+          "options": [
+            "To show that growth can change what made a product special",
+            "To show that mass production is always cheaper",
+            "To show that beer is a good business to start",
+            "To show that shareholders prefer small companies"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-launch-meeting",
+      "title": "A delayed launch",
+      "kind": "meeting",
+      "context": "Helen, Raj and Sofia are in a team meeting at a small travel company. They are discussing a problem with the launch of the company's new booking app.",
+      "speakers": [
+        { "name": "Helen", "voice": "female", "accent": "en-GB" },
+        { "name": "Raj", "voice": "male", "accent": "en-IN" },
+        { "name": "Sofia", "voice": "female", "accent": "en-US" }
+      ],
+      "lines": [
+        { "speaker": "Helen", "text": "Right, let's get started. We've only got forty-five minutes, so let's try to wrap up by half past. First item on the agenda: the launch of the new booking app. Raj, where are we?" },
+        { "speaker": "Raj", "text": "Well, I spoke to the developers yesterday, and they told me they need another three weeks. They said the payment feature isn't working properly yet, and they refused to release it until it's been fully tested." },
+        { "speaker": "Helen", "text": "Three weeks? That's a problem. We promised the launch by the first of March." },
+        { "speaker": "Sofia", "text": "Yeah, I've been worried about that. Our advertising is already booked, and I've told the newspapers the launch date. If we postpone, we'll lose the discount we negotiated." },
+        { "speaker": "Helen", "text": "How much is that discount worth?" },
+        { "speaker": "Sofia", "text": "About four thousand pounds." },
+        { "speaker": "Raj", "text": "One option is to launch without the payment feature. Customers could book online and pay at the venue for the first month." },
+        { "speaker": "Sofia", "text": "I'd be nervous about that. Last time we launched something half-finished, customers complained for weeks, and our ratings dropped. I'd suggest postponing and using the extra time to improve the app." },
+        { "speaker": "Helen", "text": "Hmm. Raj, did the developers say whether they could work at weekends to speed things up?" },
+        { "speaker": "Raj", "text": "I did ask them. They said they could, but it would cost extra, and I'm not sure that makes sense." },
+        { "speaker": "Helen", "text": "OK, here's what I think. We can't risk bad ratings, so we'll postpone the launch by three weeks. Sofia, could you ask the newspapers to change the date, and check whether we can keep part of the discount?" },
+        { "speaker": "Sofia", "text": "Sure. I'll follow up with them this afternoon." },
+        { "speaker": "Helen", "text": "Thanks. Raj, please ask the developers for a written plan with a progress update every week. And I'll tell the board about the delay tomorrow." },
+        { "speaker": "Raj", "text": "Will do." },
+        { "speaker": "Helen", "text": "Good. Let's leave it there. Thanks, everyone." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the meeting mainly about?", "options": ["Hiring a new developer", "Deciding what to do about the delayed launch of the app", "Choosing a name for the app", "Planning the company's holiday party"], "answer": 1 },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "What does Helen decide at the end of the meeting?",
+          "options": [
+            "To cancel the app",
+            "To launch the app on time without the payment feature",
+            "To postpone the launch by three weeks",
+            "To pay the developers extra for weekend work"
+          ],
+          "answer": 2
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why does the launch have to be delayed?",
+          "options": [
+            "The advertising is not ready.",
+            "The newspapers will not print the date.",
+            "The developers are on holiday.",
+            "The payment feature is not working properly yet."
+          ],
+          "answer": 3
+        },
+        { "type": "short", "tag": "detail", "prompt": "How much is the advertising discount worth?", "answers": ["four thousand pounds", "£4,000", "4000 pounds", "£4000", "four thousand", "4,000 pounds"], "explanation": "Sofia: 'About four thousand pounds.'" },
+        { "type": "mcq", "tag": "detail", "prompt": "What does Sofia suggest?", "options": ["Postponing the launch and improving the app", "Launching the app without payment", "Changing the developers", "Cancelling the advertising"], "answer": 0 },
+        { "type": "tfng", "tag": "detail", "prompt": "The developers refused to work at weekends.", "answer": "false", "explanation": "Raj says they could work at weekends, but it would cost extra." },
+        { "type": "tfng", "tag": "detail", "prompt": "Raj is sure that paying for weekend work is a good idea.", "answer": "false", "explanation": "He says: 'I'm not sure that makes sense.'" },
+        { "type": "gap", "tag": "detail", "prompt": "Helen says she will tell the ___ about the delay tomorrow.", "answers": ["board"] },
+        { "type": "mcq", "tag": "detail", "prompt": "What will Sofia do this afternoon?", "options": ["Speak to the developers", "Follow up with the newspapers", "Write the minutes", "Tell the board"], "answer": 1 }
+      ],
+      "expressions": [
+        { "phrase": "Where are we?", "meaning": "What is the situation now?", "mn": "Одоо ямар байдалтай байна вэ?" },
+        { "phrase": "I'd be nervous about that.", "meaning": "I am worried that this is a risky idea.", "mn": "Үүнээс би болгоомжилж байна." },
+        { "phrase": "Let's leave it there.", "meaning": "Let's finish the discussion now.", "mn": "Энд зогсъё, энэ хэмжээгээр дуусгая." },
+        { "phrase": "Will do.", "meaning": "I will do it (a short, friendly answer to a request).", "mn": "Тэгье, хийнэ." }
+      ]
+    },
+    "writing": {
+      "id": "t-email-client-call",
+      "type": "email_formal",
+      "prompt": "Your manager, Priya, was away today. A customer, Ms Alvarez, phoned you. Write a professional email to Priya (120-150 words) that reports what she said: she complained that last week's delivery was three days late and that she had lost sales; she asked for a refund of the delivery charge; she warned that she would change supplier if it happened again; she agreed to give the company another chance; she asked you to phone her on Monday with a decision. Add one suggestion of your own.",
+      "promptMn": "Таны менежер Прия өнөөдөр ажил дээрээ байгаагүй. Үйлчлүүлэгч хатагтай Альварес танд утасдсан. Прия-д тэр юу хэлснийг дамжуулсан мэргэжлийн имэйл (120-150 үг) бич: өнгөрсөн долоо хоногийн хүргэлт гурван өдөр хоцорсон бөгөөд борлуулалтаас алдсан гэж гомдоллосон; хүргэлтийн төлбөрийг буцааж өгөхийг хүссэн; дахин ийм зүйл болбол нийлүүлэгчээ солино гэж анхааруулсан; компанид дахин боломж өгөхийг зөвшөөрсөн; Даваа гарагт шийдвэрээ хэлж утасдахыг хүссэн. Өөрийн нэг санал нэм.",
+      "register": "professional",
+      "minWords": 110,
+      "maxWords": 150,
+      "points": [
+        "Say why you are writing and who called",
+        "Report the complaint and the request",
+        "Report the warning and what she agreed to",
+        "Report what she asked you to do",
+        "Add your suggestion and a polite ending"
+      ],
+      "phrases": [
+        "I'm writing to update you on…",
+        "She complained that…",
+        "She asked us to…",
+        "She warned that…",
+        "She agreed to…",
+        "I suggest that we…"
+      ],
+      "targetWords": ["supplier", "follow up", "concession"],
+      "sample": "Subject: Call with Ms Alvarez\n\nDear Priya,\n\nI'm writing to update you on my call with Ms Alvarez of Bluebird Cafés this morning. She complained that last week's delivery had arrived three days late, and she explained that she had lost sales as a result. She asked us to refund the delivery charge, and I told her that I would discuss it with you. She also warned me that she would change supplier if the problem happened again. However, she agreed to give us another chance, and she asked me to phone her on Monday with a decision.\n\nI suggest that we agree to the refund and ask the warehouse to explain what went wrong. Could you let me know by Friday whether you approve?\n\nKind regards,\nSam Reid"
+    },
+    "speaking": {
+      "id": "t-own-business-or-employee",
+      "type": "discussion",
+      "prompt": "Is it better to start your own business or to work for an established company? Give your opinion, explain the advantages and risks of each choice, and say which one you would choose and why.",
+      "promptMn": "Өөрийн бизнесийг эхлүүлэх нь дээр үү, эсвэл тогтсон компанид ажиллах нь дээр үү? Санал бодлоо хэл, сонголт бүрийн давуу тал ба эрсдэлийг тайлбарлаж, өөрөө аль нэгийг сонговол юуг, яагаад сонгохоо хэл.",
+      "points": [
+        "Your main opinion",
+        "Advantages and risks of starting a business (money, independence)",
+        "Advantages and risks of working for a company (security, promotion)",
+        "An example from someone you know",
+        "Your own choice and a conclusion"
+      ],
+      "phrases": [
+        "On the one hand, …",
+        "On the other hand, …",
+        "The main risk is that…",
+        "Personally, I'd choose… because…",
+        "All things considered, …"
+      ],
+      "targetWords": ["entrepreneur", "overheads", "cash flow", "competitor", "investor"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "All things considered, I think the answer depends on your personality. On the one hand, being an entrepreneur gives you independence, and if your business succeeds, you can earn much more than an employee. On the other hand, the risks are real. You have to pay overheads even when you have no customers, and cash flow problems can destroy a company that is actually popular. A friend of mine opened a small café, and he told me that the first year was the hardest of his life, because he worked seven days a week and had no regular salary. Working for an established company is safer: you get a monthly salary and training, and you can be promoted. The disadvantage is that you depend on other people's decisions. Personally, I'd work for a company first, learn how it operates, and save money. Then, if I still had a good idea, I would find an investor or start small, and beat my competitors with better service."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "My accountant ___ me to keep every receipt.", "options": ["suggested", "said", "advised", "explained"], "answer": 2, "explanation": "advise + object + to-infinitive." },
+      { "type": "gap", "skill": "grammar", "prompt": "The manager denied ___ (know) about the problem.", "answers": ["knowing", "having known"], "explanation": "deny + -ing." },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "She said me that the offer was too low.",
+        "answers": [
+          "She told me that the offer was too low.",
+          "She told me the offer was too low.",
+          "She said that the offer was too low.",
+          "She said the offer was too low.",
+          "She said to me that the offer was too low."
+        ],
+        "explanation": "tell + object; say has no object."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Report the sentence, using the word given.",
+        "sentence": "'I'll call you next week,' Ms Lee said to me.",
+        "keyword": "following",
+        "answers": [
+          "Ms Lee said she would call me the following week.",
+          "Ms Lee said that she would call me the following week.",
+          "Ms Lee said she'd call me the following week.",
+          "Ms Lee said that she'd call me the following week.",
+          "Ms Lee told me she would call me the following week.",
+          "Ms Lee told me that she would call me the following week.",
+          "Ms Lee told me she'd call me the following week.",
+          "Ms Lee told me that she'd call me the following week."
+        ],
+        "explanation": "will → would; next week → the following week."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": ["She asked me", "if could I", "send her", "the invoice."],
+        "wrongIndex": 1,
+        "correction": "if I could",
+        "explanation": "In a reported question the subject comes before the modal verb."
+      },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The restaurant ___ after its biggest customer stopped paying.", "options": ["put forward", "scaled up", "brainstormed", "went bankrupt"], "answer": 3 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "To reach an agreement, each side had to make a ___.", "answers": ["concession"], "options": ["takeover", "concession", "turnover", "niche"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "As a ___, she owns two per cent of the company and votes at the annual meeting.", "options": ["supplier", "shareholder", "competitor", "stakeholder"], "answer": 1 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Many profitable firms fail because they run out of cash. Poor cash ___ is a common reason.", "answers": ["flow"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A large company buys most of the shares in a smaller one so that it can control it. This is a…", "options": ["brainstorm", "action point", "takeover", "counteroffer"], "answer": 2 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "After the meeting, I'll ___ with the client to check that they received our offer.", "options": ["wrap up", "put forward", "scale up", "follow up"], "answer": 3 },
+      {
+        "type": "mcq",
+        "skill": "pronunciation",
+        "prompt": "Which word is stressed on the first syllable?",
+        "options": ["contract (noun)", "volunteer", "reduce", "employee"],
+        "answer": 0,
+        "explanation": "The noun CONtract has the stress on the first syllable; reduce, volunteer and employee are stressed later."
+      }
+    ]
+  }
+}

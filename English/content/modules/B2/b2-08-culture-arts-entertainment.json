@@ -1,0 +1,1738 @@
+{
+  "id": "b2-08",
+  "level": "B2",
+  "order": 8,
+  "title": "Culture, Arts & Entertainment",
+  "topic": "Culture",
+  "description": "Review films, books and art and describe them precisely: use the language of the arts, reviews and the entertainment industry, and build richer sentences with advanced relative clauses and participle clauses.",
+  "descriptionMn": "Кино, ном, дүрслэх урлагт тойм бичиж, тэдгээрийг нарийн дүрслэх: урлаг, тойм, энтертайнмент салбарын үг хэллэгийг ашиглаж, нарийн төвөгтэй харьцах өгүүлбэр (relative clause) болон причастийн хэллэг (participle clause) ашиглан өгүүлбэрээ баяжуулах.",
+  "objectives": [
+    { "text": "Talk about art and exhibitions with precise vocabulary (exhibition, curator, installation, masterpiece, contemporary)", "skills": ["vocabulary", "reading"] },
+    { "text": "Use advanced relative clauses correctly: commas, prepositions before whom / which, whose, 'most of which' and 'which' to comment on a whole sentence", "skills": ["grammar", "writing"] },
+    { "text": "Use participle clauses to join and shorten ideas (Having seen the film twice, I ...; Directed by a newcomer, the film ...)", "skills": ["grammar", "writing", "speaking"] },
+    { "text": "Describe and evaluate films, books and performances with review language (compelling, poignant, formulaic, far-fetched, flawed)", "skills": ["vocabulary", "speaking"] },
+    { "text": "Follow a natural-speed podcast about film adaptations and the entertainment industry, and put the stress on the right syllable in arts words", "skills": ["listening", "pronunciation"] },
+    { "text": "Discuss whether public money should support the arts and write a balanced, well-structured review", "skills": ["speaking", "writing"] }
+  ],
+  "targets": {
+    "grammar": [
+      "Advanced relative clauses: defining and non-defining clauses, preposition + whom / which, whose, quantifier + of which / whom, sentence relative 'which'",
+      "Participle clauses: -ing, -ed and perfect (having + past participle); reduced relative clauses; avoiding 'dangling' participles"
+    ],
+    "vocabulary": [
+      "the arts: exhibitions, painting, sculpture and performance",
+      "review language for films, books and shows",
+      "the entertainment industry: films, music and publicity",
+      "describing plot, characters and style"
+    ],
+    "reading": "A magazine feature about a new contemporary art exhibition and what visitors make of it",
+    "listening": "A podcast discussion about film adaptations of novels and how the film industry markets them",
+    "speaking": "Recommend a film, book or series to a friend; discuss whether public money should support the arts",
+    "writing": "A review of a film, book, play or exhibition (180-220 words)",
+    "pronunciation": "Word stress in arts words: -ion, -ic / -ical endings and compound nouns"
+  },
+  "grammar": [
+    {
+      "id": "advanced-relative-clauses",
+      "title": "Advanced relative clauses",
+      "level": "B2",
+      "summary": "A relative clause gives more information about a noun. At B2 you also use non-defining clauses with commas, a preposition before whom / which (formal), whose, 'most of which / both of whom', and 'which' to comment on a whole sentence. These patterns make reviews, essays and formal writing sound precise and fluent.",
+      "summaryMn": "Харьцах өгүүлбэр (relative clause) нь нэр үгийн тухай нэмэлт мэдээлэл өгдөг. B2 түвшинд таслалтай (non-defining) өгүүлбэр, whom / which-ийн өмнөх угтвар үг (албан ёсны хэлэнд), whose, 'most of which / both of whom' болон бүхэл өгүүлбэрт үнэлгээ өгдөг 'which'-ийг хэрэглэнэ. Эдгээр хэв маяг нь тойм, эссэ, албан бичгийг нарийн, урсгалтай болгодог.",
+      "structure": [
+        "Defining clause (no commas: it tells us WHICH one): the exhibition that / which I saw · the actor who / that won · the film (that) I saw (the object pronoun can be left out)",
+        "Non-defining clause (commas: extra information, the noun is already clear): Her first novel, which came out in 2009, won a prize. · You cannot use 'that' and you cannot leave the pronoun out.",
+        "Preposition + whom / which (formal): the director for whom she worked · the issue about which everyone is arguing. In speech: the director (who) she worked for. You cannot say 'for who' or 'about that' directly after a preposition.",
+        "whose + noun (for people, and for things in writing): an author whose books have been translated into forty languages",
+        "Quantifier + of whom / of which: She has two sons, both of whom are actors. · The festival had thirty bands, most of which were unknown.",
+        "Sentence relative 'which' (comments on the whole clause before it, always after a comma): The film ran for three hours, which annoyed many viewers.",
+        "where / when / why: the theatre where we met · a time when art was cheap · the reason why (or 'the reason that') she left",
+        "After everything, all, something, anything, nothing, the only thing and superlatives, use 'that' (or nothing), never 'what': Everything that he said was true. 'What' = 'the thing that' and has no noun before it: What I loved was the music."
+      ],
+      "usage": [
+        { "use": "Add extra, non-essential information (non-defining, with commas)", "example": "The Tate Modern, which is housed in a former power station, attracts millions of visitors.", "useMn": "Нэмэлт, зайлшгүй биш мэдээлэл нэмэх (таслалтай)" },
+        { "use": "Say exactly which person or thing you mean (defining, no commas)", "example": "The actress who plays the detective is brilliant.", "useMn": "Аль нэг хүн, юмыг тодорхой заах (таслалгүй)" },
+        { "use": "Formal writing: preposition before whom / which", "example": "The reviewer to whom the editor sent the book gave it five stars.", "useMn": "Албан ёсны бичиг: whom / which-ийн өмнө угтвар үг" },
+        { "use": "Give numbers or amounts about a group", "example": "She interviewed fifty painters, most of whom had never exhibited abroad.", "useMn": "Бүлгийн тоо, хэмжээг дурдах" },
+        { "use": "Comment on a whole situation", "example": "The lead actor was ill, which meant the show was cancelled.", "useMn": "Бүхэл нэг нөхцөл байдалд үнэлгээ өгөх" }
+      ],
+      "examples": [
+        { "en": "The novel, which she wrote in only six weeks, became a bestseller.", "note": "Non-defining: commas, 'which' (never 'that')." },
+        { "en": "The curator, whose first exhibition was a failure, is now one of the most respected in the city.", "note": "whose + noun; commas because the curator is already identified." },
+        { "en": "The singer with whom she toured has just released a solo album.", "note": "Formal: preposition + whom. In speech: The singer she toured with ..." },
+        { "en": "The play had six actors, two of whom were still at drama school.", "note": "Quantifier + of whom: no extra pronoun is needed." },
+        { "en": "Critics praised the soundtrack, which was composed by a young pianist.", "note": "Non-defining 'which' refers back to the noun 'soundtrack' and adds extra information." },
+        { "en": "Everything that the director said in the interview was about money.", "note": "After 'everything' use 'that', not 'what'." }
+      ],
+      "contrast": {
+        "with": "defining vs non-defining · what vs that / which · who vs whom",
+        "pairs": [
+          {
+            "a": "My cousin who lives in Berlin is an actor.",
+            "b": "My cousin, who lives in Berlin, is an actor.",
+            "why": "With no commas, the speaker has several cousins and says which one. With commas, there is only one cousin, and 'who lives in Berlin' is extra information.",
+            "whyMn": "Таслалгүй бол ярьж буй хүнд хэд хэдэн үеэл бий, аль нь вэ гэдгийг заана. Таслалтай бол нэг л үеэл бий, 'who lives in Berlin' нь зөвхөн нэмэлт мэдээлэл."
+          },
+          {
+            "a": "Everything that she said was true.",
+            "b": "What she said was true.",
+            "why": "'That' follows a noun or pronoun such as everything. 'What' means 'the thing that' and is used when there is no noun in front of it.",
+            "whyMn": "'That' нь everything зэрэг нэр үг, төлөөний үгийн дараа орно. 'What' нь 'the thing that' гэсэн утгатай, өмнөө нэр үггүй үед хэрэглэнэ."
+          },
+          {
+            "a": "The man to whom I spoke was the curator.",
+            "b": "The man (who) I spoke to was the curator.",
+            "why": "Both are correct. The first is formal (writing, speeches); the second is natural in speech and keeps the preposition at the end.",
+            "whyMn": "Хоёулаа зөв. Эхнийх нь албан ёсны (бичиг, илтгэл), хоёр дахь нь ярианы хэлэнд ердийн бөгөөд угтвар үг төгсгөлд үлддэг."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The film that I watched it was boring.",
+          "right": "The film that I watched was boring.",
+          "why": "The relative pronoun already replaces the object, so don't repeat it with 'it'. Mongolian relative structures are built differently, so learners often add the pronoun again.",
+          "whyMn": "Харьцах төлөөний үг тусагдахууныг аль хэдийн орлосон тул 'it'-ээр давтаж болохгүй. Монгол хэлний бүтэц өөр тул энэ алдаа элбэг гардаг."
+        },
+        {
+          "wrong": "Her first novel, that was published in 2009, won a prize.",
+          "right": "Her first novel, which was published in 2009, won a prize.",
+          "why": "After a comma (non-defining clause) use 'which' for things and 'who' for people, never 'that'.",
+          "whyMn": "Таслалын дараах (non-defining) өгүүлбэрт 'that' хэрэглэхгүй: юмонд which, хүнд who."
+        },
+        {
+          "wrong": "Everything what he said was true.",
+          "right": "Everything that he said was true.",
+          "why": "After everything, all, nothing, something use 'that' (or no pronoun). 'What' cannot follow a noun or pronoun.",
+          "whyMn": "Everything, all, nothing, something-ийн дараа 'that' (эсвэл хоосон) хэрэглэнэ. 'What' нь нэр үгийн дараа орж болохгүй."
+        },
+        {
+          "wrong": "She has three brothers, all of them are doctors.",
+          "right": "She has three brothers, all of whom are doctors.",
+          "why": "Two full clauses cannot be joined by a comma alone. Use 'all of whom' to link them.",
+          "whyMn": "Хоёр бүтэн өгүүлбэрийг зөвхөн таслалаар холбож болохгүй. 'all of whom' ашиглан холбоно."
+        },
+        { "wrong": "The film was too long, that annoyed me.", "right": "The film was too long, which annoyed me.", "why": "To comment on a whole sentence use 'which'. 'That' cannot be used here.", "whyMn": "Бүхэл өгүүлбэрт үнэлгээ өгөхөд 'which' хэрэглэнэ, 'that' боломжгүй." },
+        {
+          "wrong": "The director with who she worked is famous.",
+          "right": "The director with whom she worked is famous.",
+          "why": "After a preposition the formal pronoun is 'whom', not 'who'. (Or use the natural spoken form: The director she worked with ...)",
+          "whyMn": "Угтвар үгийн дараа 'whom' хэрэглэнэ, 'who' биш. (Эсвэл ярианы хэлбэр: The director she worked with ...)"
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "My sister, ___ lives in Tokyo, is a painter.", "options": ["that", "who", "whom", "which"], "answer": 1, "explanation": "A person, non-defining clause: who. 'That' is not used after a comma." },
+        { "type": "mcq", "prompt": "The gallery ___ we met is closing next month.", "options": ["whose", "which", "where", "whom"], "answer": 2, "explanation": "A place: where (= in which)." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The book about that everyone is talking is long.",
+            "The book about who everyone is talking is long.",
+            "The book about what everyone is talking is long.",
+            "The book about which everyone is talking is long."
+          ],
+          "answer": 3,
+          "explanation": "preposition + which: about which."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The festival invited twenty bands, most ___ were new.",
+          "options": ["of which", "which", "of them", "of whom"],
+          "answer": 0,
+          "explanation": "Bands are things here: most of which. (For people, 'of whom'. 'Most of them were new' would be a new clause, and a comma alone cannot join two clauses.)"
+        },
+        { "type": "mcq", "prompt": "The film was over three hours long, ___ made many people leave early.", "options": ["that", "which", "who", "what"], "answer": 1, "explanation": "'Which' comments on the whole fact (the film was over three hours long)." },
+        { "type": "gap", "prompt": "She is an author ___ novels have been translated into thirty languages.", "answers": ["whose"], "options": ["who", "whom", "that", "whose"], "explanation": "whose + noun shows possession." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "Everything ___ the guide told us about the paintings was fascinating.", "answers": ["that"], "explanation": "After 'everything' use 'that' (or no pronoun), not 'what'." },
+        { "type": "gap", "prompt": "The writer for ___ the prize was created has never met the winner.", "answers": ["whom"], "explanation": "preposition + whom (formal)." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The play that I saw it last night was brilliant.",
+          "answers": [
+            "The play that I saw last night was brilliant.",
+            "The play I saw last night was brilliant.",
+            "The play which I saw last night was brilliant."
+          ],
+          "explanation": "Don't repeat the object with 'it'."
+        },
+        { "type": "correct", "prompt": "Correct the sentence.", "sentence": "The museum, that opened in 2015, has a fine collection.", "answers": ["The museum, which opened in 2015, has a fine collection."], "explanation": "Non-defining clause: which, not that." },
+        {
+          "type": "transform",
+          "prompt": "Join the sentences with a relative clause. Use the word given.",
+          "sentence": "The actor lost his voice. This meant the show was cancelled.",
+          "keyword": "which",
+          "answers": [
+            "The actor lost his voice, which meant the show was cancelled.",
+            "The actor lost his voice, which meant that the show was cancelled."
+          ],
+          "explanation": "Sentence relative: comma + which."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence in a more formal style, with the word given.",
+          "sentence": "The director (who) she worked with has won three awards.",
+          "keyword": "whom",
+          "answers": ["The director with whom she worked has won three awards."],
+          "explanation": "Formal: preposition + whom."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "participle-clauses",
+      "title": "Participle clauses",
+      "level": "B2",
+      "summary": "A participle clause uses an -ing form, an -ed form or having + past participle instead of a full clause: Walking into the gallery, I felt calm. Directed by a newcomer, the film became a hit. They make writing shorter and more fluent, but the participle must always refer to the subject of the main clause.",
+      "summaryMn": "Причастийн хэллэг (participle clause) нь бүтэн өгүүлбэрийн оронд -ing, -ed хэлбэр эсвэл having + past participle ашигладаг: Walking into the gallery, I felt calm. Directed by a newcomer, the film became a hit. Бичгийг товч, урсгалтай болгодог боловч причастийн гүйцэтгэгч нь үргэлж үндсэн өгүүлбэрийн ЭЗЭН-тэй давхцах ёстой.",
+      "structure": [
+        "Present participle (-ing): active meaning, usually at the same time as the main verb, or giving a reason/result → Walking into the gallery, I noticed a huge mural. · Feeling tired, she left early.",
+        "Perfect participle (having + past participle): the action happened BEFORE the main verb → Having seen the film twice, I know every line. · Not having read the book, he couldn't join the discussion.",
+        "Past participle (-ed / irregular): passive meaning → Written in 1925, the novel is still popular. · Shot entirely on location, the film looks stunning.",
+        "After conjunctions and prepositions: while, when, after, before, since, on, by + -ing → While waiting for the show, we chatted. · Before leaving, she signed the visitors' book.",
+        "Negative: not + participle → Not wanting to spoil the ending, I said nothing.",
+        "Reduced relative clause after a noun: a film starring a famous comedian (= that stars) · a play written by a teenager (= that was written) · people queuing outside (= who were queuing)",
+        "Golden rule: the subject of the participle clause = the subject of the main clause. 'Walking home, a poster caught my eye' is wrong: a poster was not walking. Say: Walking home, I noticed a poster."
+      ],
+      "usage": [
+        { "use": "Two actions at the same time", "example": "Sitting in the front row, she could hear every word the actors said.", "useMn": "Зэрэг болсон хоёр үйлдэл" },
+        { "use": "Reason or result (instead of because / so)", "example": "Not speaking the language, he found the opera hard to follow.", "useMn": "Шалтгаан, үр дүн (because / so-ийн оронд)" },
+        { "use": "An earlier action before the main action (perfect participle)", "example": "Having finished the novel, I was sad that it was over.", "useMn": "Үндсэн үйлдлээс өмнө болсон үйлдэл" },
+        { "use": "Passive meaning: background information about a thing (past participle)", "example": "Based on a true story, the film moved audiences around the world.", "useMn": "Үйлдлийг хүлээн авагч: юмны тухай суурь мэдээлэл" },
+        { "use": "Shorten a relative clause after a noun", "example": "The woman standing next to the painting is the artist.", "useMn": "Нэр үгийн дараах харьцах өгүүлбэрийг товчлох" }
+      ],
+      "examples": [
+        { "en": "Opening the door slowly, he looked into the empty theatre.", "note": "-ing: both actions are done by 'he'." },
+        { "en": "Having been warned about the long queues, we arrived two hours early.", "note": "Perfect participle, passive: having been + past participle." },
+        { "en": "Painted in 1892, the portrait now hangs in the national gallery.", "note": "Past participle: the portrait was painted (passive)." },
+        { "en": "Not knowing what to expect, I took a friend to the first night.", "note": "Negative: not + -ing." },
+        { "en": "After watching the film, we talked about the ending for hours.", "note": "Conjunction + -ing: the subject of watching and talked is 'we'." },
+        { "en": "The author is giving a talk to the students attending the festival.", "note": "Reduced relative clause: students who are attending." }
+      ],
+      "contrast": {
+        "with": "-ing vs having + -ed · -ing vs -ed after a noun",
+        "pairs": [
+          {
+            "a": "Walking into the cinema, she met an old friend.",
+            "b": "Having bought the tickets, she waited outside.",
+            "why": "The -ing form usually shows two things at the same time (walking and meeting). Having + -ed shows that the first action was finished before the second one began.",
+            "whyMn": "-ing хэлбэр ихэвчлэн зэрэг болсон үйлдлийг, having + -ed нь эхний үйлдэл дууссаны дараа хоёр дахь үйлдэл эхэлснийг харуулна."
+          },
+          { "a": "a film showing the life of a pianist", "b": "a film shown at the festival", "why": "-ing = active (the film shows). -ed = passive (the film was shown by someone).", "whyMn": "-ing = идэвхтэй (кино үзүүлж байна), -ed = идэвхгүй (киног хэн нэгэн үзүүлсэн)." },
+          {
+            "a": "Walking home, I saw a poster.",
+            "b": "Walking home, a poster caught my eye.",
+            "why": "In the first sentence, 'I' walked. In the second, the poster seems to be walking, so the sentence is wrong (a 'dangling participle').",
+            "whyMn": "Эхний өгүүлбэрт алхсан нь 'I'. Хоёрдугаарт зурагт хуудас алхаж байгаа мэт болсон тул буруу (dangling participle)."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Walking into the gallery, the paintings looked amazing.",
+          "right": "Walking into the gallery, I thought the paintings looked amazing.",
+          "why": "The paintings were not walking. The subject of the participle clause must be the same as the subject of the main clause. In Mongolian the doer can change freely after a converb (-aad), which is why this mistake is common.",
+          "whyMn": "Зургууд алхаагүй. Причастийн хэллэгийн ЭЗЭН нь үндсэн өгүүлбэрийн эзэнтэй адил байх ёстой. Монгол хэлэнд -аад гэх мэт үйл үгийн дараа эзэн чөлөөтэй солигдож болдог тул энэ алдаа элбэг."
+        },
+        {
+          "wrong": "Seeing the film twice, I know every line.",
+          "right": "Having seen the film twice, I know every line.",
+          "why": "The seeing happened before the present time. Use having + past participle for an earlier action.",
+          "whyMn": "Үзсэн нь одоогоос өмнө болсон. Өмнөх үйлдэлд having + past participle хэрэглэнэ."
+        },
+        {
+          "wrong": "A novel writing by a young author won the prize.",
+          "right": "A novel written by a young author won the prize.",
+          "why": "The novel is written (passive), so use the past participle, not -ing.",
+          "whyMn": "Роман бичигдсэн (идэвхгүй) тул -ing биш, past participle хэрэглэнэ."
+        },
+        {
+          "wrong": "Feeling tired, so she left the cinema early.",
+          "right": "Feeling tired, she left the cinema early.",
+          "why": "A participle clause already gives the reason, so don't add 'so' or 'because'. The participle clause replaces the conjunction.",
+          "whyMn": "Причастийн хэллэг шалтгааныг өөрөө илэрхийлдэг тул 'so', 'because' нэмж болохгүй. Энэ хэллэг холбоо үгийг орлоно."
+        },
+        {
+          "wrong": "Finishing the exhibition, the café was our next stop.",
+          "right": "Having finished the exhibition, we went to the café.",
+          "why": "Two mistakes: the café did not finish the exhibition, and the finishing came first. Use the same subject and having + past participle.",
+          "whyMn": "Хоёр алдаа: кафе үзэсгэлэнг дуусгаагүй, мөн дуусгах нь эхэлж болсон. Ижил эзэн, having + past participle хэрэглэнэ."
+        }
+      ],
+      "guided": [
+        { "type": "mcq", "prompt": "___ the book twice, she knew the story by heart.", "options": ["Read", "To read", "Reading", "Having read"], "answer": 3, "explanation": "An earlier action: having + past participle." },
+        { "type": "mcq", "prompt": "___ in a small village, the festival attracts thousands of visitors.", "options": ["Held", "Holding", "Having held", "To hold"], "answer": 0, "explanation": "The festival is held (passive): past participle." },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Sitting in the cinema, the phone rang loudly.",
+            "Sitting in the cinema, I heard my phone ring loudly.",
+            "Sitting in the cinema, my phone rang loudly.",
+            "Sitting in the cinema, it was a loud phone."
+          ],
+          "answer": 1,
+          "explanation": "The subject after the comma must be the person who was sitting: I."
+        },
+        { "type": "mcq", "prompt": "___ what to say, he simply smiled at the actor.", "options": ["Having not known", "Knowing not", "Not knowing", "Not to know"], "answer": 2, "explanation": "Negative: not + -ing." },
+        { "type": "mcq", "prompt": "The people ___ outside the theatre were very patient.", "options": ["queued", "having queued", "to queue", "queuing"], "answer": 3, "explanation": "Reduced relative clause, active: people who were queuing." },
+        { "type": "gap", "prompt": "___ been told the ending, she lost interest in the film.", "answers": ["having"], "options": ["Being", "Having", "Had", "To have"], "explanation": "Having been told: perfect participle, passive." }
+      ],
+      "free": [
+        { "type": "gap", "prompt": "___ for the show to begin, we read the programme.", "answers": ["waiting"], "explanation": "Two actions at the same time: waiting ..., we read ..." },
+        { "type": "gap", "prompt": "___ by a famous architect, the new concert hall is a local landmark.", "answers": ["designed"], "explanation": "Passive meaning: the hall was designed by an architect." },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Walking out of the cinema, the rain was heavy.",
+          "answers": [
+            "Walking out of the cinema, I saw that the rain was heavy.",
+            "Walking out of the cinema, we saw that the rain was heavy.",
+            "Walking out of the cinema, I noticed that the rain was heavy.",
+            "Walking out of the cinema, we noticed that the rain was heavy."
+          ],
+          "explanation": "The subject after the comma must be the person who was walking."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with a participle clause. Start with the word given.",
+          "sentence": "She had already seen the play, so she stayed at home.",
+          "keyword": "Having",
+          "answers": ["Having already seen the play, she stayed at home.", "Having seen the play already, she stayed at home."],
+          "explanation": "Earlier action: having + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with a participle clause. Start with the word given.",
+          "sentence": "He did not know the language, so he used a translation app.",
+          "keyword": "Not",
+          "answers": ["Not knowing the language, he used a translation app."],
+          "explanation": "Reason: not + -ing."
+        }
+      ],
+      "prerequisites": ["advanced-relative-clauses"]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "arts-word-stress",
+      "title": "Word stress in arts words",
+      "category": "word_stress",
+      "explanation": "English words have one strongest syllable, and endings help you find it. (1) In words ending in -ion, the stress falls on the syllable just before the ending: exhiBItion, adapTAtion, instalLAtion, comMISsion. (2) In words ending in -ic and -ical, the stress is also on the syllable before the ending: draMAtic, arTIStic, cinemaTIC, theATrical. (3) Many compound nouns have the main stress on the FIRST part: BLOCKbuster, SOUNDtrack, SCREENplay, BOX office. (4) Long words of Latin origin often have the stress in the middle: conTEMporary. Putting the stress on the wrong syllable can make a word almost impossible for a listener to recognise, even when every sound is correct.",
+      "explanationMn": "Англи үг нэг хамгийн хүчтэй үетэй бөгөөд төгсгөл нь өргөлтийг олоход тусалдаг. (1) -ion төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэд: exhiBItion, adapTAtion, comMISsion. (2) -ic, -ical төгсгөлтэй үгэнд мөн адил төгсгөлийн өмнөх үетэд: draMAtic, arTIStic, theATrical. (3) Олон нийлмэл нэр үгэнд гол өргөлт ЭХНИЙ хэсэгт: BLOCKbuster, SOUNDtrack, SCREENplay, BOX office. (4) Урт үгэнд өргөлт дундаа байх нь элбэг: conTEMporary. Өргөлтийг буруу үетэд тавивал бүх авиа зөв байсан ч сонсогч үгийг таньж чадахгүй байж болно.",
+      "items": [
+        { "display": "exhiBItion /ˌeksɪˈbɪʃn/", "say": "exhibition", "tip": "Strong BI, then a weak ending /ʃn/. The first syllable has a lighter secondary stress." },
+        { "display": "adapTAtion /ˌædæpˈteɪʃn/", "say": "adaptation", "tip": "Stress TA: it has a long /eɪ/ sound. Say it clearly." },
+        { "display": "draMAtic /drəˈmætɪk/", "say": "dramatic", "tip": "Stress MA. The first syllable /drə/ is weak." },
+        { "display": "arTIStic /ɑːˈtɪstɪk/", "say": "artistic", "tip": "Stress TIS. The first syllable /ɑː/ is long but not stressed." },
+        { "display": "theATrical /θiˈætrɪkl/", "say": "theatrical", "tip": "Stress AT. Start with /θ/, with your tongue between your teeth." },
+        { "display": "BLOCKbuster /ˈblɒkbʌstə/ · SOUNDtrack /ˈsaʊndtræk/", "say": "blockbuster soundtrack", "tip": "In these compound nouns the first part is louder. Say the second part lightly." },
+        { "display": "conTEMporary /kənˈtemprəri/", "say": "contemporary", "tip": "Stress TEM. In British English the ending is quick: /prəri/." },
+        { "display": "BOX office /ˈbɒks ˌɒfɪs/", "say": "box office", "tip": "Main stress on BOX; a lighter stress on the first syllable of 'office'." }
+      ],
+      "shadowing": [
+        {
+          "text": "The exhibition features dramatic, contemporary sculpture.",
+          "stress": "The exhiBItion FEAtures draMAtic, conTEMporary SCULPture.",
+          "tip": "Four strong beats. Say 'The' and 'features' lightly, and link the words smoothly.",
+          "difficult": ["exhibition", "dramatic", "contemporary"]
+        },
+        { "text": "The adaptation was a blockbuster at the box office.", "stress": "The adapTAtion was a BLOCKbuster at the BOX office.", "tip": "'was a' and 'at the' are very weak: /wəz ə/, /ət ðə/.", "difficult": ["adaptation", "blockbuster", "box office"] },
+        { "text": "Her artistic talent was clear from the first rehearsal.", "stress": "Her arTIStic TALent was CLEAR from the FIRST reHEARsal.", "tip": "Stress TIS and HEAR; the first syllable of 'artistic' is long but not strong.", "difficult": ["artistic", "rehearsal"] }
+      ],
+      "spokenForms": [
+        { "written": "going to see", "spoken": "/ˈɡənə siː/ ('gonna see')", "note": "Informal speech: We're gonna see the new exhibition. Write 'going to' in essays and formal emails." },
+        { "written": "a lot of", "spoken": "/ə ˈlɒtə/ ('a lotta')", "note": "Informal speech: There were a lotta people at the premiere. Write 'a lot of' in writing." },
+        { "written": "kind of", "spoken": "/ˈkaɪndə/ ('kinda')", "note": "Informal speech: It was kinda slow. In a written review use 'rather' or 'somewhat'." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-08-l1",
+      "title": "Is it really art?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words and collocations for visual arts and exhibitions",
+        "Follow the argument and attitude of a long magazine feature about an exhibition",
+        "Talk about art you have seen, and say whether you like it and why"
+      ],
+      "warmup": {
+        "intro": "Think of the last time you visited an art gallery, a museum or a street exhibition. What did you see? Did it make you feel anything, or did you think 'my child could do that'?",
+        "questions": [
+          { "type": "mcq", "prompt": "Which of these is a piece of art that you walk around and look at from all sides?", "options": ["a poster", "a sculpture", "a photograph", "a brochure"], "answer": 1, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "The article in this lesson is called 'The Weight of Light'. What is it probably about?",
+            "options": ["A power cut in a city", "A boxing match", "A new art exhibition", "A new type of lamp"],
+            "answer": 2,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "'Light' and 'weight' are used here as the name of an artwork or show."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "exhibition",
+          "pos": "noun",
+          "ipa": "/ˌeksɪˈbɪʃn/",
+          "definition": "a public show of paintings, photographs or other objects",
+          "mn": "үзэсгэлэн",
+          "examples": ["The museum is holding an exhibition of Mongolian costumes.", "The exhibition opens on Friday and runs until the end of June."],
+          "collocations": ["hold / host an exhibition", "an exhibition of paintings", "a touring exhibition", "visit an exhibition"],
+          "synonyms": ["show", "display"],
+          "antonyms": [],
+          "mistake": "In British English an exhibition is the whole show, and an exhibit is one object in it: The main exhibit is a gold mask. You go to or visit an exhibition; the gallery holds or puts on one.",
+          "note": "In American English 'exhibit' is also used for the whole show.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "curator",
+          "pos": "noun",
+          "ipa": "/kjʊəˈreɪtə(r)/",
+          "definition": "the person who chooses and looks after the objects in a museum or an exhibition",
+          "mn": "музей, үзэсгэлэнгийн кюратор (үзмэр сонгож, хариуцдаг хүн)",
+          "examples": ["The curator spent two years choosing the paintings for the show.", "A good curator knows how to tell a story with objects."],
+          "collocations": ["the chief curator", "a guest curator", "the museum's curator", "work as a curator"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: cuRAtor, not CUrator. The verb is 'curate'.",
+          "note": "A curator is not the same as an artist: the artist makes the work, the curator selects and presents it.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "sculpture",
+          "pos": "noun",
+          "ipa": "/ˈskʌlptʃə(r)/",
+          "definition": "a work of art made by cutting stone or wood, or by shaping metal or clay; the art of making such objects",
+          "mn": "уран баримал, баримлын урлаг",
+          "examples": ["A huge bronze sculpture of a horse stands in front of the station.", "She studied sculpture at art school before she turned to painting."],
+          "collocations": ["a bronze / marble / wooden sculpture", "carve a sculpture", "a garden sculpture", "a sculpture of someone"],
+          "synonyms": ["statue"],
+          "antonyms": [],
+          "mistake": "'Sculpture' can be countable (a sculpture) or uncountable (the art). The person is a 'sculptor'. Don't say 'sculpturer'.",
+          "note": "A 'statue' usually shows a real person or animal, while 'sculpture' is the wider word and includes abstract shapes.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "installation",
+          "pos": "noun",
+          "ipa": "/ˌɪnstəˈleɪʃn/",
+          "definition": "a work of art that fills a room or space, often made from many different objects or materials",
+          "mn": "инсталляци (өрөө, орон зайг бүхэлд нь эзэлсэн орчин үеийн уран бүтээл)",
+          "examples": ["The artist filled the hall with an installation made from thousands of old clocks.", "Visitors can walk through the installation and touch some of the objects."],
+          "collocations": ["an art installation", "a video installation", "a large-scale installation", "walk through an installation"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "This is not the same as 'installation' of software or a heating system: 'the installation of a new boiler'. In arts writing it means a three-dimensional artwork.",
+          "note": "The verb is 'install'. Used mostly for contemporary art, and often in galleries and museums.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "masterpiece",
+          "pos": "noun",
+          "ipa": "/ˈmɑːstəpiːs/",
+          "definition": "an extremely good painting, book, film or piece of music; the best work by an artist",
+          "mn": "шилдэг бүтээл, мастер бүтээл",
+          "examples": ["Many critics call the film a masterpiece of modern cinema.", "Her last novel is a masterpiece, and it won every major prize."],
+          "collocations": ["a masterpiece of + noun", "a true masterpiece", "an undisputed masterpiece", "a masterpiece of storytelling"],
+          "synonyms": ["classic", "work of genius"],
+          "antonyms": [],
+          "mistake": "Use 'masterpiece' only for outstanding works. For a good but ordinary film, say 'a great film'. It is also one word, not 'master piece'.",
+          "note": "Strong praise. Overused in advertising, so serious reviewers use it carefully.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "abstract",
+          "pos": "adjective",
+          "ipa": "/ˈæbstrækt/",
+          "definition": "using shapes, colours and lines rather than showing real people or things; not based on real things",
+          "mn": "хийсвэр (хийсвэр урлаг, хийсвэр ойлголт)",
+          "examples": ["I prefer abstract paintings because they make me use my imagination.", "'Freedom' is an abstract idea that is hard to explain."],
+          "collocations": ["abstract art", "an abstract painting", "an abstract idea", "abstract thinking"],
+          "synonyms": ["non-figurative"],
+          "antonyms": ["realistic", "concrete", "figurative"],
+          "mistake": "Stress the first syllable for the adjective: ABstract. The verb 'abstract' and the noun (a summary of an article) are different words.",
+          "note": "In academic writing, an 'abstract' (noun) is also a short summary at the start of a research paper.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "contemporary",
+          "pos": "adjective",
+          "ipa": "/kənˈtemprəri/",
+          "definition": "belonging to the present time; made or living at the same time as now",
+          "mn": "орчин үеийн, одоогийн үеийн",
+          "examples": ["The gallery shows only contemporary art by living artists.", "She writes poems about contemporary life in the city."],
+          "collocations": ["contemporary art / music / dance", "a contemporary artist", "contemporary society", "in contemporary terms"],
+          "synonyms": ["modern", "present-day"],
+          "antonyms": ["traditional", "classical", "ancient"],
+          "mistake": "'Contemporary' does not mean 'temporary' (lasting a short time). Stress the second syllable: conTEMporary.",
+          "note": "It can also mean 'from the same period as something in the past': 'a contemporary account of the war' means one written at the time.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "canvas",
+          "pos": "noun",
+          "ipa": "/ˈkænvəs/",
+          "definition": "a strong cloth that artists paint on; a painting made on this cloth",
+          "mn": "зургийн даавуу, зургийн хөшиг; даавуун дээр зурсан зураг",
+          "examples": ["The painter stretched a large canvas across the wall and began to work.", "Her canvases sell for thousands of pounds."],
+          "collocations": ["an oil painting on canvas", "a blank canvas", "a large canvas", "stretch a canvas"],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Don't confuse it with 'canvass' (to ask people for their votes). With 'canvas' there is only one 's' at the end.",
+          "note": "Canvas is also the material used for tents and sails.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "portrait",
+          "pos": "noun",
+          "ipa": "/ˈpɔːtreɪt/",
+          "definition": "a painting, drawing or photograph of a person; a description of someone or something in words",
+          "mn": "хөрөг зураг, хүний дүр",
+          "examples": ["The portrait of the queen hangs above the staircase.", "The documentary paints a moving portrait of a small fishing town."],
+          "collocations": ["paint / draw / take a portrait", "a self-portrait", "a family portrait", "a portrait of someone"],
+          "synonyms": ["likeness"],
+          "antonyms": [],
+          "mistake": "A 'portrait' shows a person. For a picture of nature, say 'landscape'. Pronounce it /ˈpɔːtreɪt/ with the /eɪ/ sound at the end, not 'port-rit'.",
+          "note": "Often used figuratively: 'a portrait of a family in crisis' (a film, a book or an article).",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "mural",
+          "pos": "noun",
+          "ipa": "/ˈmjʊərəl/",
+          "definition": "a large picture painted directly on a wall",
+          "mn": "ханын зураг, ханан дээрх том зураг",
+          "examples": ["Pupils from the school painted a colourful mural along the playground wall.", "The mural shows scenes from the history of the town."],
+          "collocations": ["paint a mural", "a giant mural", "a wall mural", "a street mural"],
+          "synonyms": ["wall painting"],
+          "antonyms": [],
+          "mistake": "A mural is painted on a wall. A painting on a movable board or canvas is not a mural. Don't confuse it with 'moral'.",
+          "note": "Often found on the outside of buildings, in schools and in public spaces. Graffiti is usually illegal; murals are often officially permitted or commissioned.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "commission",
+          "pos": "verb",
+          "ipa": "/kəˈmɪʃn/",
+          "definition": "to officially ask and pay someone to make something for you, such as a painting or a piece of music",
+          "mn": "захиалж бүтээлгэх (зураг, хөгжим гэх мэт)",
+          "examples": ["The city commissioned a famous sculptor to design a statue for the square.", "The orchestra commissioned a new piece for its fiftieth anniversary."],
+          "collocations": ["commission a painting / a portrait / a piece of music", "commission someone to do something", "a commissioned work", "be commissioned by"],
+          "synonyms": ["order"],
+          "antonyms": [],
+          "mistake": "Pattern: commission someone TO do something, or commission a work FROM someone. Don't say 'commission to someone a painting'. The noun 'commission' also means a percentage of sales paid to a salesperson.",
+          "note": "The same word is also a noun: 'It was a private commission' (a piece of work ordered by someone).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "patron",
+          "pos": "noun",
+          "ipa": "/ˈpeɪtrən/",
+          "definition": "a person who gives money and support to artists, writers or organisations",
+          "mn": "ивээн тэтгэгч, урлагийг санхүүгээр дэмждэг хүн",
+          "examples": ["The theatre was saved by a generous patron who gave a million pounds.", "In the past, many great painters depended on wealthy patrons."],
+          "collocations": ["a generous patron", "a patron of the arts", "a wealthy patron", "become a patron of"],
+          "synonyms": ["sponsor", "benefactor"],
+          "antonyms": [],
+          "mistake": "Pronounce the first vowel as /eɪ/: PAY-tron, not 'pat-ron'. Be careful: in shops and restaurants 'patron' is a formal word for a regular customer.",
+          "note": "'Patronage' is the noun for the support itself. 'To patronise' as a verb usually means 'to treat someone as if they were stupid'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-weight-of-light",
+        "title": "The Weight of Light: A Glass Room That Got a City Talking",
+        "genre": "article",
+        "text": [
+          "When the Harbourside Gallery announced that its new exhibition would be a single room filled with hanging sheets of glass, many local people shrugged. 'Is that really art?' asked one taxi driver on the radio. Six weeks later, more than forty thousand people have walked through The Weight of Light, and at weekends the queue stretches round the corner.",
+          "The exhibition is the work of Ines Marlowe, a sculptor who has spent most of her career making small, quiet pieces for private buyers. The gallery's curator, Tomas Reyes, asked her to think big. 'Contemporary art doesn't have to be difficult,' he says. 'I wanted visitors to walk into something they could feel.' The main piece is an installation of two hundred glass panels, each painted with a thin layer of colour and hung at a different height, so that the sunlight from the roof windows changes the whole room every hour.",
+          "Marlowe is not afraid of other art forms either. A giant mural covers the east wall, painted with the help of local schoolchildren, and in a side room visitors can see her earliest portrait, a small oil painting on a worn canvas of her grandmother, made when she was seventeen. 'People expect abstract work to be cold,' she says. 'But for me the shapes are just another way of painting a face.'",
+          "Not everyone is convinced. One critic called the show 'beautiful but empty', and a few visitors complain that the glass panels feel more like decoration than a masterpiece. Marlowe is relaxed about this. 'If everybody agreed, I'd worry,' she laughs. The exhibition was paid for with a mixture of public money and a gift from a private patron, the businesswoman Dorothea Hale, who has also commissioned a new sculpture for the gallery's entrance. Hale says she has no wish to influence the artists: 'My job is to write the cheque and then keep quiet.'",
+          "What has surprised the gallery most is who is coming. Teenagers sit on the floor with sketchbooks, grandparents bring their grandchildren, and one security guard says he has seen visitors cry. For many of them it is the first exhibition they have ever attended. 'Art has a reputation for being for experts,' Reyes says. 'But a good exhibition doesn't ask you to know anything. It asks you to look.'",
+          "The Weight of Light runs until the end of March. Visitors are advised to go in the late morning, when the light is at its best, and to give themselves at least an hour. Whether or not it turns out to be a lasting masterpiece, it has already done something rarer: it has made a whole city talk about art."
+        ],
+        "glossary": [
+          { "term": "shrug", "meaning": "to lift your shoulders to show that you do not know or do not care", "mn": "мөрөө хавчих (тоомсортой хандаагүйгээ илэрхийлэх)" },
+          { "term": "cheque", "meaning": "a printed form on which you write an amount of money to pay someone from your bank account", "mn": "чек" },
+          { "term": "panel", "meaning": "a flat piece of glass, wood or metal that forms part of a larger object", "mn": "хавтан, самбар" },
+          { "term": "worn", "meaning": "old and damaged because of a lot of use", "mn": "элэгдсэн, хуучирсан" }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the article mainly about?",
+            "options": [
+              "Why the local gallery is short of money",
+              "How glass is made and used in modern buildings",
+              "A famous sculptor who has decided to stop working",
+              "A new exhibition that has attracted many people who rarely visit galleries"
+            ],
+            "answer": 3,
+            "explanation": "The article describes the exhibition and the surprising range of people who come to see it."
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "More than forty thousand people have visited The Weight of Light.", "answer": "true", "explanation": "Paragraph 1: 'more than forty thousand people have walked through'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Ines Marlowe painted the mural without any help.", "answer": "false", "explanation": "Paragraph 3: it was painted 'with the help of local schoolchildren'." },
+          { "type": "tfng", "tag": "detail", "prompt": "Marlowe has already sold the glass installation to a private buyer.", "answer": "not_given", "explanation": "The text does not say who will own the installation." },
+          { "type": "short", "tag": "detail", "prompt": "Who asked Ines Marlowe to think big?", "answers": ["Tomas Reyes", "the curator", "Reyes", "the gallery's curator", "the curator Tomas Reyes"], "explanation": "Paragraph 2: the gallery's curator, Tomas Reyes." },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "The main work is an {1} of two hundred glass panels, which look different as the {2} changes during the day. The show was partly paid for by a private {3}, who has also ordered a new sculpture.",
+            "bank": ["installation", "sunlight", "patron", "canvas", "mural"],
+            "answers": ["installation", "sunlight", "patron"]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does Marlowe say 'If everybody agreed, I'd worry'?",
+            "options": [
+              "She believes interesting art should produce different reactions.",
+              "She thinks critics are always wrong.",
+              "She is angry about the criticism.",
+              "She wants people to buy more tickets."
+            ],
+            "answer": 0,
+            "explanation": "She is relaxed about criticism and seems to value disagreement."
+          },
+          { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 3, 'abstract work' means art that…", "options": ["was made a long time ago", "uses shapes and colours rather than realistic pictures", "shows only famous people", "is always painted on walls"], "answer": 1 },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the exhibition?",
+            "options": ["Completely uncritical", "Mainly negative", "Positive, but aware of criticism", "Not interested"],
+            "answer": 2,
+            "explanation": "The writer is positive, but also reports the critic's and visitors' complaints fairly."
+          }
+        ]
+      },
+      "quiz": [
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ___ chose the paintings, arranged them in the rooms and wrote the labels.", "answers": ["curator"], "options": ["curator", "canvas", "patron", "mural"] },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "Which of these is a painting of a person?", "options": ["a portrait", "a sculpture", "an installation", "a mural"], "answer": 0 },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["patron", "someone who gives money to support artists"],
+            ["mural", "a big picture painted on a wall"],
+            ["canvas", "strong cloth that artists paint on"],
+            ["installation", "an artwork that fills a room"]
+          ]
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "The city decided to ___ a famous sculptor to make a statue for the square.", "options": ["curate", "commission", "exhibit", "install"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "Many people think it is a ___ of modern literature and read it again every year.", "answers": ["masterpiece"] },
+        { "type": "mcq", "skill": "reading", "prompt": "According to the article, who surprised the gallery by coming to the exhibition?", "options": ["only art experts", "mostly tourists", "people who had never visited an exhibition before", "private buyers"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-08-l2",
+      "title": "The film everyone is talking about",
+      "focus": "grammar",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use defining and non-defining relative clauses correctly, with the right pronoun and commas",
+        "Use preposition + whom / which, whose, 'most of which' and sentence 'which'",
+        "Use 9 review adjectives to judge films and books (compelling, poignant, formulaic, far-fetched, flawed)",
+        "Recommend a film, book or series with rich, precise sentences"
+      ],
+      "warmup": {
+        "intro": "Think of a film or book that you really loved, and one that disappointed you. Can you say in one sentence what the first one was like? Try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence adds extra information about a book that the speaker has already named?",
+            "options": [
+              "The book that I'm reading is long.",
+              "A book what I'm reading is long.",
+              "The book I'm reading it is long.",
+              "'Wolf Hall', which I'm reading now, is long."
+            ],
+            "answer": 3,
+            "skill": "grammar"
+          },
+          { "type": "mcq", "prompt": "A film that is 'far-fetched' has a plot that is…", "options": ["hard to believe", "very emotional", "very short", "too quiet"], "answer": 0, "skill": "vocabulary" }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "compelling",
+          "pos": "adjective",
+          "ipa": "/kəmˈpelɪŋ/",
+          "definition": "so interesting or exciting that you cannot stop watching, reading or listening; also, very convincing",
+          "mn": "сэтгэл булаам, анхаарлыг нь татсан; үнэмшилтэй (аргумент)",
+          "examples": ["It's a compelling story, and I read the whole novel in one night.", "The prosecutor presented a compelling argument."],
+          "collocations": ["a compelling story", "compelling evidence", "make a compelling case", "compelling viewing"],
+          "synonyms": ["gripping", "riveting"],
+          "antonyms": ["dull", "boring"],
+          "mistake": "Don't confuse it with 'compulsory' (required by law or rules). 'Compelling' describes something that attracts your attention or convinces you.",
+          "note": "A very common word in reviews. 'Compelling viewing' is a typical phrase for a TV programme you can't turn off.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "thought-provoking",
+          "pos": "adjective",
+          "ipa": "/ˈθɔːt prəˌvəʊkɪŋ/",
+          "definition": "making people think seriously about a subject",
+          "mn": "эргэцүүлэхэд хүргэсэн, бодол төрүүлсэн",
+          "examples": ["It's a thought-provoking documentary about how we treat old people.", "Her play is funny, but it is also deeply thought-provoking."],
+          "collocations": ["a thought-provoking film", "a thought-provoking discussion", "deeply thought-provoking", "a thought-provoking question"],
+          "synonyms": ["stimulating", "challenging"],
+          "antonyms": ["shallow"],
+          "mistake": "Learners often write 'thought-provocative' or forget the hyphen. Say 'thought-provoking' (it provokes thought) and use a hyphen before a noun: a thought-provoking film.",
+          "note": "A positive word in reviews: it suggests that the work is serious and intelligent, not only entertaining.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "poignant",
+          "pos": "adjective",
+          "ipa": "/ˈpɔɪnjənt/",
+          "definition": "causing a feeling of sadness and sympathy, often in a gentle, quiet way",
+          "mn": "сэтгэл хөдөлгөм, гуниг төрүүлсэн",
+          "examples": ["The final scene, in which the old man says goodbye to his house, is deeply poignant.", "It was a poignant reminder of how quickly time passes."],
+          "collocations": ["a poignant moment", "a poignant reminder", "a poignant story", "particularly poignant"],
+          "synonyms": ["touching", "moving"],
+          "antonyms": ["shallow", "unemotional"],
+          "mistake": "The 'g' is silent: /ˈpɔɪnjənt/, like 'point-yent'. Don't confuse it with 'pungent' (a strong smell or taste).",
+          "note": "Slightly formal and literary. Stronger and more thoughtful than 'sad'.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "formulaic",
+          "pos": "adjective",
+          "ipa": "/ˌfɔːmjuˈleɪɪk/",
+          "definition": "following a fixed pattern that has been used many times before, with nothing new or original",
+          "mn": "хэвшмэл, нэг загварын дагуу, шинэлэг биш",
+          "examples": ["The film is entertaining but formulaic: you can guess the ending after ten minutes.", "Critics described the band's second album as formulaic and safe."],
+          "collocations": ["a formulaic plot", "a formulaic romantic comedy", "rather formulaic", "formulaic and predictable"],
+          "synonyms": ["predictable", "unoriginal", "conventional"],
+          "antonyms": ["original", "innovative"],
+          "mistake": "Stress the third syllable: formuLAIc. It is a criticism: don't use it to praise something.",
+          "note": "Negative, used mainly about films, TV series, songs and novels that copy the same successful pattern.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "far-fetched",
+          "pos": "adjective",
+          "ipa": "/ˌfɑː ˈfetʃt/",
+          "definition": "very unlikely to be true or possible; hard to believe",
+          "mn": "итгэмээргүй, бодит бус, хэтрүүлсэн",
+          "examples": ["The plot is so far-fetched that I couldn't enjoy the film.", "It sounds far-fetched, but the story is based on real events."],
+          "collocations": ["a far-fetched plot", "a far-fetched idea", "sound far-fetched", "seem far-fetched"],
+          "synonyms": ["implausible", "unrealistic"],
+          "antonyms": ["believable", "realistic"],
+          "mistake": "It is written with a hyphen: 'far-fetched', not 'far fetched'. It is about how believable something is, not about distance.",
+          "note": "Often used to criticise a story, an explanation or a theory. It can also be used neutrally: 'It may sound far-fetched, but ...'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "overrated",
+          "pos": "adjective",
+          "ipa": "/ˌəʊvəˈreɪtɪd/",
+          "definition": "thought to be better or more important than it really is",
+          "mn": "хэтрүүлэн өндөр үнэлсэн, үнэ цэнээсээ илүү магтсан",
+          "examples": ["Honestly, I think that restaurant is overrated; the food was only average.", "Many critics find the director's later films overrated."],
+          "collocations": ["hugely overrated", "wildly overrated", "an overrated film", "overrated and overhyped"],
+          "synonyms": ["overhyped"],
+          "antonyms": ["underrated"],
+          "mistake": "It is an adjective formed with over- + rated: say 'it is overrated', not 'it is over rate'. Its opposite is 'underrated' (better than people think).",
+          "note": "Informal and opinionated: you are saying that other people's praise is too high.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "flawed",
+          "pos": "adjective",
+          "ipa": "/flɔːd/",
+          "definition": "having a fault or mistake that makes something less than perfect",
+          "mn": "согогтой, дутагдалтай, алдаатай",
+          "examples": ["It's a flawed but fascinating film, with a brilliant first half.", "The study was flawed because it used a very small sample."],
+          "collocations": ["a flawed masterpiece", "deeply flawed", "a flawed argument", "a flawed character"],
+          "synonyms": ["imperfect", "defective"],
+          "antonyms": ["perfect", "flawless"],
+          "mistake": "The noun is 'a flaw' (There is a flaw in the plan). Don't say 'a flaw film'. 'Flawed' has an 'ed' ending even when it sounds like /d/.",
+          "note": "Less negative than 'bad'. A 'flawed masterpiece' is a great work with some problems, and a 'flawed hero' is a main character who is not perfect.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "lacklustre",
+          "pos": "adjective",
+          "ipa": "/ˈlæklʌstə(r)/",
+          "definition": "not exciting or impressive; without energy or interest",
+          "mn": "амьгүй, сулхан, сэтгэл татахуйц биш",
+          "examples": ["The team gave a lacklustre performance and lost 3-0.", "The new series started with a lacklustre first episode."],
+          "collocations": ["a lacklustre performance", "lacklustre sales", "a lacklustre response", "rather lacklustre"],
+          "synonyms": ["uninspired", "mediocre"],
+          "antonyms": ["dazzling", "impressive"],
+          "mistake": "British spelling: lacklustre. American spelling: lackluster. Don't write it as two words.",
+          "note": "Formal and critical. Used for performances, results, sales and reviews, rarely about people.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "sluggish",
+          "pos": "adjective",
+          "ipa": "/ˈslʌɡɪʃ/",
+          "definition": "moving, developing or working more slowly than usual; lacking energy",
+          "mn": "удаан, эрч хүчгүй, тайвширсан",
+          "examples": ["The middle of the film feels sluggish, and I nearly fell asleep.", "The economy has been sluggish since the spring."],
+          "collocations": ["a sluggish start", "feel sluggish", "sluggish pace", "a sluggish economy"],
+          "synonyms": ["slow", "slack"],
+          "antonyms": ["fast-paced", "energetic", "lively"],
+          "mistake": "Pronounce the 'gg' as /ɡ/ and the ending as /ɪʃ/: /ˈslʌɡɪʃ/. It describes a lack of energy or speed, not a bad character.",
+          "note": "For a film or a book it usually refers to pacing: a story that moves too slowly.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "advanced-relative-clauses",
+      "speaking": {
+        "id": "s-recommend-film",
+        "type": "describe",
+        "prompt": "Recommend a film, book or TV series to a friend. Explain what it is about, what is good about it and what you didn't like. Use at least three relative clauses, including one with a comma and one with a preposition or 'whose'.",
+        "promptMn": "Найздаа кино, ном эсвэл телевизийн цуврал санал болго. Юуны тухай вэ, юу нь сайн, юу нь таалагдаагүй гэдгээ тайлбарла. Дор хаяж гурван харьцах өгүүлбэр (relative clause) хэрэглэ: нэг нь таслалтай, нэг нь угтвар үгтэй эсвэл 'whose'-тэй байг.",
+        "points": [
+          "The title and what kind of story it is",
+          "Who is in it or who wrote it (use a relative clause)",
+          "What you liked: story, acting, style",
+          "One weakness (a flawed or far-fetched part)",
+          "Who you would recommend it to"
+        ],
+        "phrases": [
+          "The thing I liked most was...",
+          "It's a film / book which...",
+          "It stars an actor whose...",
+          "It's slightly flawed, but...",
+          "I'd recommend it to anyone who..."
+        ],
+        "targetWords": ["compelling", "thought-provoking", "poignant", "formulaic", "far-fetched", "flawed"],
+        "prepSeconds": 45,
+        "speakSeconds": 100,
+        "sample": "I'd really recommend a series called 'The Long Winter', which is set in a remote village in the mountains. It follows a doctor whose family has just left her, and who has to look after the whole community during a storm. The thing I liked most was the acting: the lead actress, whom I'd never seen before, is brilliant, and the final episode is really poignant. It's a compelling story, so I watched all eight episodes in one weekend. It isn't perfect. Some of the plot is a bit far-fetched, especially the rescue in episode five, which no sensible doctor would try. But it's thought-provoking, and I'd recommend it to anyone who likes quiet, serious drama rather than action."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "A film that is 'formulaic' is one that…", "options": ["is based on a true story", "follows a pattern that has been used many times", "is very long", "has a very sad ending"], "answer": 1 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The first half of the film was brilliant, but the second half was slow and ___.", "answers": ["sluggish"], "options": ["compelling", "formulaic", "poignant", "sluggish"] },
+        { "type": "mcq", "skill": "grammar", "prompt": "She has written three novels, the first of ___ became a film.", "options": ["them", "that", "whom", "which"], "answer": 3, "explanation": "Things: the first of which. People: the first of whom." },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "All what the critics said about the play was true.",
+          "answers": ["All that the critics said about the play was true.", "All the critics said about the play was true."],
+          "explanation": "After 'all' use 'that' or nothing, not 'what'."
+        },
+        { "type": "mcq", "skill": "vocabulary", "tag": "collocation", "prompt": "The film is a ___ of the lives of ordinary people during the war, and the final scene is deeply poignant.", "options": ["portrait", "commission", "patron", "curator"], "answer": 0 },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Combine the sentences with a relative clause. Use the word given.",
+          "sentence": "I saw a documentary. Its director has won three awards.",
+          "keyword": "whose",
+          "answers": ["I saw a documentary whose director has won three awards.", "I saw a documentary, whose director has won three awards."],
+          "explanation": "whose + noun shows possession."
+        }
+      ]
+    },
+    {
+      "id": "b2-08-l3",
+      "title": "From page to screen",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed podcast discussion about a film adaptation",
+        "Use 9 words from the entertainment industry (blockbuster, box office, premiere, hype, backlash)",
+        "Put the stress on the right syllable in arts words ending in -ion, -ic and in compound nouns",
+        "Discuss whether the film industry relies too much on blockbusters and franchises"
+      ],
+      "warmup": {
+        "intro": "Have you ever seen a film based on a book you had already read? Was the film better, worse or just different? What usually changes?",
+        "questions": [
+          { "type": "mcq", "prompt": "When a novel is turned into a film, the film is called…", "options": ["a documentary", "an adaptation", "a trailer", "a review"], "answer": 1, "skill": "vocabulary" },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear two people talking about a new film based on a novel. What will they probably discuss?",
+            "options": [
+              "How to cook a meal",
+              "Where to buy cheap tickets",
+              "Whether the film is good and how it has been promoted",
+              "How to write a novel"
+            ],
+            "answer": 2,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "blockbuster",
+          "pos": "noun",
+          "ipa": "/ˈblɒkbʌstə(r)/",
+          "definition": "a film or book that is very popular and makes a lot of money",
+          "mn": "асар олон хүн үздэг, их ашиг олдог кино, ном (блокбастер)",
+          "examples": ["The studio is hoping that its new space film will be the summer blockbuster.", "Not every blockbuster is a good film; some just have a huge advertising budget."],
+          "collocations": ["a summer blockbuster", "a Hollywood blockbuster", "a big-budget blockbuster", "a blockbuster film"],
+          "synonyms": ["hit", "smash hit"],
+          "antonyms": ["flop"],
+          "mistake": "Stress the first syllable: BLOCKbuster. 'Blockbuster' is about success and size, not about quality.",
+          "note": "Used for films and sometimes for books, games or exhibitions. It can also be an adjective: a blockbuster deal.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "box office",
+          "pos": "noun",
+          "ipa": "/ˈbɒks ˌɒfɪs/",
+          "definition": "the place where tickets are sold in a cinema or theatre; also, the amount of money a film earns from ticket sales",
+          "mn": "тасалбарын касс; киноны тасалбарын борлуулалтын орлого",
+          "examples": ["The film took over fifty million pounds at the box office in its first month.", "You can collect your tickets at the box office before the show."],
+          "collocations": ["a box office hit", "a box office success / failure", "top the box office", "at the box office"],
+          "synonyms": ["ticket office"],
+          "antonyms": [],
+          "mistake": "The money is 'at the box office', not 'in the cinema office'. It is a compound noun and the stress is on BOX.",
+          "note": "In news about films, 'the box office' usually means ticket sales: 'The film was a hit at the box office.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "premiere",
+          "pos": "noun",
+          "ipa": "/ˈpremieə(r)/",
+          "definition": "the first public showing of a film, play or piece of music",
+          "mn": "нээлт, анхны удаагийн үзүүлбэр",
+          "examples": ["The stars walked the red carpet at the London premiere.", "The play had its world premiere in Edinburgh last August."],
+          "collocations": ["a world premiere", "attend the premiere", "the premiere of a film", "a premiere screening"],
+          "synonyms": ["first night", "opening night"],
+          "antonyms": [],
+          "mistake": "The verb is also 'premiere': 'The film premiered in Cannes.' Don't confuse it with 'premier' (a prime minister).",
+          "note": "For theatre, 'first night' or 'opening night' is more usual in British English.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "screenplay",
+          "pos": "noun",
+          "ipa": "/ˈskriːnpleɪ/",
+          "definition": "the written text of a film, with the dialogue and instructions for the actors and the camera",
+          "mn": "киноны зохиол, сценари",
+          "examples": ["She wrote the screenplay in only three weeks.", "The film won an award for best screenplay."],
+          "collocations": ["write a screenplay", "an original screenplay", "an adapted screenplay", "the screenplay for a film"],
+          "synonyms": ["script"],
+          "antonyms": [],
+          "mistake": "A 'screenplay' is for a film. A play for the theatre has a 'script' or 'text'. The person who writes it is a 'screenwriter'.",
+          "note": "'Script' is the more general word and is more common in everyday speech.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "adaptation",
+          "pos": "noun",
+          "ipa": "/ˌædæpˈteɪʃn/",
+          "definition": "a film, play or TV programme based on a book or another work; the process of changing something for a new use",
+          "mn": "(номоос) бүтээсэн кино, жүжиг; шинэ хэлбэрт оруулсан бүтээл",
+          "examples": ["The new TV adaptation of the novel is much darker than the book.", "Her screenplay is a faithful adaptation of the original story."],
+          "collocations": ["a film / stage adaptation", "an adaptation of a novel", "a faithful adaptation", "a loose adaptation"],
+          "synonyms": ["version"],
+          "antonyms": ["original"],
+          "mistake": "Say 'an adaptation of a book' (not 'adaptation from'). The verb is 'adapt': 'The novel was adapted for the stage.'",
+          "note": "Also has the general meaning of 'adjusting to new conditions': 'the adaptation of animals to the cold'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "franchise",
+          "pos": "noun",
+          "ipa": "/ˈfræntʃaɪz/",
+          "definition": "a series of films or products linked by the same characters, story or brand",
+          "mn": "цуврал кино, брэнд (нэг дүр, түүхээр холбогдсон олон бүтээл); франчайз",
+          "examples": ["The studio wants to turn its successful film into a franchise with five sequels.", "Fans are getting tired of every successful film becoming a franchise."],
+          "collocations": ["a film franchise", "a hugely successful franchise", "launch a franchise", "a long-running franchise"],
+          "synonyms": ["series", "brand"],
+          "antonyms": [],
+          "mistake": "Pronounce the last syllable /aɪz/, like 'prize'. In business, a 'franchise' is also a company's permission to sell its goods or services under a famous name.",
+          "note": "In entertainment news the word often suggests that the producers want to make money by repeating a formula.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "soundtrack",
+          "pos": "noun",
+          "ipa": "/ˈsaʊndtræk/",
+          "definition": "the music used in a film, or a recording of that music",
+          "mn": "киноны хөгжим, киноны дууны эмхэтгэл",
+          "examples": ["The soundtrack, written by a young Icelandic composer, won an award.", "I love the film, and I listen to its soundtrack on my way to work."],
+          "collocations": ["the film soundtrack", "an original soundtrack", "a haunting soundtrack", "release a soundtrack album"],
+          "synonyms": ["score"],
+          "antonyms": [],
+          "mistake": "A compound noun, written as one word, with the stress on the first syllable: SOUNDtrack. 'Score' is the music written specially for the film.",
+          "note": "A 'soundtrack' can contain songs and music; a 'score' is the orchestral music composed for the film.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "hype",
+          "pos": "noun",
+          "ipa": "/haɪp/",
+          "definition": "a lot of advertising and excitement about something, often more than it deserves",
+          "mn": "хэт их сурталчилгаа, шуугиан (ихэвчлэн хэтрүүлсэн)",
+          "examples": ["After all the hype, the film was a little disappointing.", "Don't believe the hype: it's a good game, but not a masterpiece."],
+          "collocations": ["live up to the hype", "all the hype", "media hype", "a lot of hype around"],
+          "synonyms": ["publicity", "buzz"],
+          "antonyms": [],
+          "mistake": "'Hype' is usually negative and means exaggerated publicity. It is uncountable: 'all the hype', not 'a hype' or 'hypes'.",
+          "note": "Also a verb: 'The film was heavily hyped before its release.' A film that is 'overhyped' is praised too much.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "backlash",
+          "pos": "noun",
+          "ipa": "/ˈbæklæʃ/",
+          "definition": "a strong, angry reaction by many people to something that has been said or done",
+          "mn": "олон нийтийн эрс сөрөг хариу үйлдэл, эсэргүүцэл",
+          "examples": ["The director faced a backlash from fans after changing the ending.", "There was a public backlash against the high ticket prices."],
+          "collocations": ["a backlash against something", "face / provoke a backlash", "a public backlash", "a fierce backlash"],
+          "synonyms": ["reaction", "outcry"],
+          "antonyms": [],
+          "mistake": "Use 'a backlash against' something, not 'a backlash to'. It is a strong and negative word, not just 'a reaction'.",
+          "note": "Common in news about celebrities, companies and politicians. Online, a backlash can grow very quickly.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-salt-road-podcast",
+        "title": "Screen Time: The Salt Road",
+        "kind": "podcast",
+        "context": "On the podcast Screen Time, the host Maya talks to the film critic Owen about a new film that is based on a novel.",
+        "speakers": [
+          { "name": "Maya", "voice": "female", "accent": "en-GB" },
+          { "name": "Owen", "voice": "male", "accent": "en-AU" }
+        ],
+        "lines": [
+          { "speaker": "Maya", "text": "Hello and welcome to Screen Time, the podcast about what's actually worth watching. I'm Maya Patel, and with me this week is film critic Owen Hughes. Owen, everyone's talking about The Salt Road." },
+          { "speaker": "Owen", "text": "They are, Maya. It's the adaptation of Helen Cartwright's novel, which came out about ten years ago, and it's had a pretty remarkable opening weekend." },
+          { "speaker": "Maya", "text": "Remind us what it's about, for anyone who hasn't seen it." },
+          { "speaker": "Owen", "text": "Well, it follows two sisters who drive across a desert to scatter their mother's ashes. That's pretty much it. There's hardly any action, so nobody expected it to be a blockbuster." },
+          { "speaker": "Maya", "text": "And yet it's already made more than thirty million pounds at the box office." },
+          {
+            "speaker": "Owen",
+            "text": "It has, and I think a lot of that is down to the hype. The studio did a brilliant job with the marketing. That trailer, with the haunting soundtrack, was everywhere for weeks, and the premiere in Edinburgh got a huge amount of coverage."
+          },
+          { "speaker": "Maya", "text": "But did the film live up to all that?" },
+          {
+            "speaker": "Owen",
+            "text": "Mostly, yes. The screenplay was written by the novelist herself, which is unusual, and I think that's why it stays so faithful to the book. Though, I mean, there's been a bit of a backlash from fans, because she's cut one of the main characters."
+          },
+          { "speaker": "Maya", "text": "Oh, the grandfather?" },
+          { "speaker": "Owen", "text": "That's the one. Readers are furious online. Personally, I think it was the right decision for a two-hour film. He's wonderful on the page, but he'd have slowed the story down." },
+          { "speaker": "Maya", "text": "Now, I've heard talk of a sequel. Even a whole franchise." },
+          { "speaker": "Owen", "text": "The studio would love that, honestly. These days a film does well, and before the audience has left the cinema, there's a sequel announced. But Cartwright has said she'd rather not. She says the story is finished." },
+          { "speaker": "Maya", "text": "Good for her. So, would you recommend it?" },
+          { "speaker": "Owen", "text": "I would, with one warning: don't go expecting fast action. It's a slow, thoughtful film. But the soundtrack alone is worth the price of the ticket." },
+          { "speaker": "Maya", "text": "Lovely. Owen, thank you so much." },
+          { "speaker": "Owen", "text": "My pleasure, Maya." }
+        ],
+        "gist": [
+          { "type": "mcq", "tag": "main_idea", "prompt": "What are the speakers mainly discussing?", "options": ["How to write a screenplay", "The life of a famous author", "Why cinemas are closing", "A successful film adaptation of a quiet novel"], "answer": 3 },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is Owen's overall opinion of the film?",
+            "options": [
+              "He generally recommends it, with a warning.",
+              "He thinks it is overrated.",
+              "He thinks it is a masterpiece with no faults.",
+              "He did not enjoy it at all."
+            ],
+            "answer": 0,
+            "explanation": "'I would [recommend it], with one warning.'"
+          }
+        ],
+        "detail": [
+          { "type": "tfng", "tag": "detail", "prompt": "The novel was published about ten years ago.", "answer": "true", "explanation": "Owen: 'which came out about ten years ago'." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What is the story about?",
+            "options": [
+              "Two brothers who start a business in a desert",
+              "Two sisters who drive across a desert to scatter their mother's ashes",
+              "A famous detective who travels abroad",
+              "A family that moves to a new country"
+            ],
+            "answer": 1
+          },
+          { "type": "short", "tag": "detail", "prompt": "In which city was the premiere held?", "answers": ["Edinburgh", "in Edinburgh"], "explanation": "'the premiere in Edinburgh'." },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why, according to Owen, does the film stay so faithful to the book?",
+            "options": [
+              "Because it is a very long film",
+              "Because the studio paid the author a lot of money",
+              "Because the novelist wrote the screenplay herself",
+              "Because the director has read the book ten times"
+            ],
+            "answer": 2
+          },
+          { "type": "tfng", "tag": "detail", "prompt": "Fans are happy that a main character was removed from the film.", "answer": "false", "explanation": "Readers are 'furious online'." },
+          { "type": "short", "tag": "detail", "prompt": "Which character was cut from the film?", "answers": ["the grandfather", "grandfather", "the grandfather character"], "explanation": "Maya: 'Oh, the grandfather?' Owen: 'That's the one.'" },
+          { "type": "tfng", "tag": "detail", "prompt": "Helen Cartwright wants a franchise to be made from her story.", "answer": "false", "explanation": "She'd rather not: 'She says the story is finished.'" },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "What does Owen mean by 'the soundtrack alone is worth the price of the ticket'?",
+            "options": [
+              "The soundtrack costs more than the film.",
+              "The tickets are very cheap.",
+              "The film is mostly music.",
+              "The music is so good that it would justify paying even without the rest of the film."
+            ],
+            "answer": 3
+          }
+        ],
+        "expressions": [
+          { "phrase": "a lot of that is down to…", "meaning": "a lot of that is because of…", "mn": "үүний ихэнх нь …-ээс шалтгаална" },
+          { "phrase": "live up to (all) that", "meaning": "be as good as people expect", "mn": "хүлээлтийг хангах" },
+          { "phrase": "stays faithful to the book", "meaning": "keeps close to the original story", "mn": "номын агуулгад үнэнч хэвээр байх" },
+          { "phrase": "worth the price of the ticket", "meaning": "good enough to justify paying to see it", "mn": "тасалбарын үнэ төлөх үнэтэй" }
+        ]
+      },
+      "pronunciation": "arts-word-stress",
+      "speaking": {
+        "id": "s-blockbuster-debate",
+        "type": "discussion",
+        "prompt": "Some people say that the film industry cares only about blockbusters and franchises and that there are too few original stories. Others say that big successes pay for smaller, riskier films. What do you think? Give reasons and examples.",
+        "promptMn": "Зарим хүн киноны салбар зөвхөн блокбастер, франчайзад анхаардаг тул шинэ, анхны түүх цөөн байна гэдэг. Бусад нь том амжилт нь жижиг, эрсдэлтэй кинонуудыг санхүүжүүлдэг гэдэг. Та юу гэж бодож байна? Шалтгаан, жишээгээр тайлбарла.",
+        "points": [
+          "Your general opinion",
+          "Why studios love franchises (money, less risk)",
+          "What we lose: original stories, new directors",
+          "The other side: blockbusters pay for small films",
+          "What viewers can do"
+        ],
+        "phrases": [
+          "It's true that...",
+          "On the one hand..., on the other hand...",
+          "The problem with franchises is that...",
+          "That said,...",
+          "Personally, I'd like to see..."
+        ],
+        "targetWords": ["blockbuster", "franchise", "box office", "hype", "adaptation", "backlash"],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "It's true that cinemas seem to be full of franchises these days, and I find that a bit depressing. The problem is that studios want to avoid risk. If a film does well at the box office, they make five more, and each one is a little more formulaic. A lot of money goes into the hype, and less goes into original ideas. On the other hand, I can see why they do it. Big blockbusters pay for the smaller films, and some of those small films turn out to be wonderful. A good adaptation of a novel, for example, can also be a risk, because fans may start a backlash if the film changes too much. That said, I think audiences have power. If we choose to see original films, studios will make more of them. Personally, I'd like to see more stories that aren't based on anything we already know."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "If a film 'tops the box office', it…", "options": ["earns the most money from tickets that week", "wins an award", "is shown in the biggest cinema", "has the longest running time"], "answer": 0 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The film's ___ was written by a young novelist, who also had a small part in it.", "answers": ["screenplay"], "options": ["premiere", "franchise", "screenplay", "backlash"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["hype", "excessive advertising and excitement"],
+            ["backlash", "a strong, angry public reaction"],
+            ["premiere", "the first public showing of a film"],
+            ["franchise", "a series of linked films or products"]
+          ]
+        },
+        { "type": "mcq", "skill": "pronunciation", "prompt": "Where is the main stress in 'adaptation'?", "options": ["ADaptation", "aDAPtation", "adapTAtion", "adaptaTION"], "answer": 2, "explanation": "Words ending in -ion: the stress is on the syllable before the ending." },
+        { "type": "tfng", "skill": "listening", "prompt": "Owen says the screenplay was written by the author of the novel.", "answer": "true" },
+        { "type": "mcq", "skill": "vocabulary", "prompt": "After the director changed the ending, there was a ___ from the fans.", "options": ["hype", "soundtrack", "adaptation", "backlash"], "answer": 3 }
+      ]
+    },
+    {
+      "id": "b2-08-l4",
+      "title": "Writing a review",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for describing plot, characters and style (protagonist, narrative, dialogue, cinematography, pacing)",
+        "Use participle clauses (-ing, -ed and having + past participle) to join and shorten ideas",
+        "Use natural review phrases to praise and criticise (steal the show, fall flat, leave a lot to be desired)",
+        "Write a balanced review of a film, book, play or exhibition (180-220 words)"
+      ],
+      "warmup": {
+        "intro": "Think about the last review you read before choosing a film, a book or a restaurant. What made you trust it: the facts, the writer's opinion, or the way it was written? A good review describes, judges and recommends.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence has a participle clause with the correct subject?",
+            "options": [
+              "Walking out of the cinema, we were surprised by the rain.",
+              "Walking out of the cinema, the rain surprised us.",
+              "Walking out of the cinema, it was raining heavily.",
+              "Walking out of the cinema, the street was wet."
+            ],
+            "answer": 0,
+            "skill": "grammar"
+          },
+          {
+            "type": "mcq",
+            "prompt": "In a review, which sentence gives a balanced opinion?",
+            "options": [
+              "It is the worst film ever made.",
+              "The story is strong, but the ending is a little disappointing.",
+              "It is perfect in every way.",
+              "I don't know anything about films."
+            ],
+            "answer": 1,
+            "skill": "writing",
+            "tag": "register"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "protagonist",
+          "pos": "noun",
+          "ipa": "/prəˈtæɡənɪst/",
+          "definition": "the main character in a film, book or play",
+          "mn": "гол дүр, гол баатар (кино, ном, жүжгийн)",
+          "examples": ["The protagonist is a shy teacher who discovers a secret about her town.", "It is hard to like a protagonist who never learns from his mistakes."],
+          "collocations": ["the protagonist of the story", "a female protagonist", "a flawed protagonist", "the film's protagonist"],
+          "synonyms": ["main character", "lead"],
+          "antonyms": ["antagonist"],
+          "mistake": "A protagonist is the main character, not necessarily a hero. The opposite is 'antagonist' (the character who opposes the protagonist). Stress the second syllable: proTAGonist.",
+          "note": "Formal, used in reviews and literary writing; in everyday speech people say 'the main character'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "narrative",
+          "pos": "noun",
+          "ipa": "/ˈnærətɪv/",
+          "definition": "a story, or the way in which a story is told",
+          "mn": "өгүүлэмж, түүх, түүхийг өгүүлэх арга",
+          "examples": ["The film has a simple narrative, but it is told in an original way.", "The writer uses two narratives, one set in the past and one in the present."],
+          "collocations": ["a gripping narrative", "the central narrative", "a narrative structure", "a first-person narrative"],
+          "synonyms": ["storyline", "account"],
+          "antonyms": [],
+          "mistake": "'Narrative' is the story and how it is told. Don't use it to mean 'a long speech'. The person telling the story is the 'narrator', and the verb is 'narrate'.",
+          "note": "In news and politics, 'the narrative' also means the story that people tell about an event: 'the official narrative'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "dialogue",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈdaɪəlɒɡ/",
+          "definition": "the words that characters say to each other in a book, film or play",
+          "mn": "дүрүүдийн харилцан яриа, диалог",
+          "examples": ["The dialogue is so natural that you forget you are watching actors.", "Some of the film's best dialogue was improvised by the cast."],
+          "collocations": ["sharp dialogue", "natural dialogue", "write dialogue", "a line of dialogue"],
+          "synonyms": ["conversation"],
+          "antonyms": ["monologue"],
+          "mistake": "In this meaning it is usually uncountable: 'the dialogue is good', not 'the dialogues are good'. Spell it 'dialogue' (British); 'dialog' is American or computing.",
+          "note": "In reviews, 'sharp', 'witty' or 'stilted' (unnatural) are typical adjectives for dialogue.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "cinematography",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌsɪnəməˈtɒɡrəfi/",
+          "definition": "the art of choosing and filming the images in a film, including light, colour and camera movement",
+          "mn": "киноны зураг авалт, дүрс авалтын урлаг (гэрэл, өнгө, камерын хөдөлгөөн)",
+          "examples": ["The cinematography is stunning: every shot of the mountains looks like a painting.", "The film won an award for its cinematography."],
+          "collocations": ["stunning cinematography", "award-winning cinematography", "the cinematography of the film", "beautiful cinematography"],
+          "synonyms": ["camerawork"],
+          "antonyms": [],
+          "mistake": "It is a long word, so learn the stress: cinemaTOGraphy. The person responsible is the 'cinematographer' or 'director of photography'. It is uncountable.",
+          "note": "Typical in film reviews, especially to praise how beautiful a film looks. In speech, 'camerawork' is simpler.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pacing",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈpeɪsɪŋ/",
+          "definition": "the speed at which the events in a story or film develop",
+          "mn": "үйл явдлын өрнөх хурд, хэмнэл",
+          "examples": ["The pacing is uneven: the first hour flies by, but the last half drags.", "The director's careful pacing keeps you guessing until the very end."],
+          "collocations": ["uneven pacing", "slow / fast pacing", "good pacing", "problems with the pacing"],
+          "synonyms": ["tempo", "rhythm"],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'the pacing is slow', not 'the pacings are slow'. 'Pace' (noun) is the speed: 'a fast pace'. 'Pacing' is the way the speed of the story is managed.",
+          "note": "A key word in reviews of films, TV series and novels. A 'slow-burning' film has slow pacing on purpose.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "plot twist",
+          "pos": "noun",
+          "ipa": "/ˈplɒt twɪst/",
+          "definition": "a sudden unexpected development in the story of a film, book or series",
+          "mn": "үйл явдлын гэнэтийн эргэлт",
+          "examples": ["The final plot twist completely changed how I understood the first half of the film.", "I won't spoil the plot twist, but you will not see it coming."],
+          "collocations": ["a surprising plot twist", "a clever plot twist", "an unexpected plot twist", "a plot twist at the end"],
+          "synonyms": ["twist"],
+          "antonyms": [],
+          "mistake": "Don't say 'a plot turn'. The standard collocation is 'a plot twist'. In reviews, don't reveal it: that is called a 'spoiler'.",
+          "note": "Often shortened to 'twist': 'The ending has a great twist.' Say 'no spoilers' when you don't want to give away the surprise.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "critic",
+          "pos": "noun",
+          "ipa": "/ˈkrɪtɪk/",
+          "definition": "a person whose job is to give opinions about books, films, plays, music or art in newspapers, on television or online",
+          "mn": "шүүмжлэгч, тоймч (кино, ном, урлагийн)",
+          "examples": ["The film critic of the newspaper gave the play four stars.", "Critics were divided: some loved the film, while others found it boring."],
+          "collocations": ["a film critic", "an art critic", "critics praised / panned", "critics were divided"],
+          "synonyms": ["reviewer"],
+          "antonyms": [],
+          "mistake": "Don't mix up the words: a 'critic' judges art, 'criticism' is the noun for the judgement, and 'critical' means 'finding fault'. A critic does not always criticise: critics can praise too.",
+          "note": "The adjective for a bad review is 'critical'; 'critically acclaimed' means praised by critics.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "acclaimed",
+          "pos": "adjective",
+          "ipa": "/əˈkleɪmd/",
+          "definition": "praised publicly by critics and many other people",
+          "mn": "өндөр үнэлэгдсэн, олон нийт, шүүмжлэгчдийн хүлээн зөвшөөрөл авсан",
+          "examples": ["She is an acclaimed director whose first film won three international prizes.", "The critically acclaimed novel has been translated into thirty languages."],
+          "collocations": ["critically acclaimed", "an internationally acclaimed artist", "widely acclaimed", "an acclaimed performance"],
+          "synonyms": ["celebrated", "renowned"],
+          "antonyms": ["panned"],
+          "mistake": "Stress the second syllable: acCLAIMED. Don't confuse it with 'claimed' (said that something is true). The verb is 'acclaim', and it is very formal; the adjective is far more common.",
+          "note": "Positive and formal. It is common on book covers and film posters: 'the award-winning, critically acclaimed author'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "remake",
+          "pos": "noun",
+          "ipa": "/ˈriːmeɪk/",
+          "definition": "a new version of a film or a song that has been made before",
+          "mn": "өмнө бүтээгдсэн кино, дууг шинээр дахин бүтээсэн хувилбар (ремейк)",
+          "examples": ["The remake of the 1950s film is much more violent than the original.", "Few remakes are as good as the first version."],
+          "collocations": ["a Hollywood remake", "a remake of a classic", "a shot-for-shot remake", "an unnecessary remake"],
+          "synonyms": ["new version"],
+          "antonyms": ["original"],
+          "mistake": "As a noun the stress is on the first syllable: REmake. The verb is 'remake' with stress on the second syllable (reMAKE). Don't use it for a book: a film based on a book is an 'adaptation', not a 'remake'.",
+          "note": "A 'remake' tells the same story as an earlier film; a 'sequel' continues the story, and a 'reboot' starts a series again from the beginning.",
+          "level": "B2",
+          "difficulty": 3
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "It's well worth seeing.",
+          "meaning": "it is good enough that you should make the effort to see it",
+          "mn": "Заавал үзэх хэрэгтэй, үзсэнд сая нэмэргүй.",
+          "register": "neutral",
+          "whenToUse": "At the end of a review or in conversation, to recommend a film, play or exhibition. 'Well worth' is a natural combination: well worth a visit / a read / the price.",
+          "example": "It's long, but it's well worth seeing on a big screen."
+        },
+        {
+          "phrase": "to steal the show",
+          "meaning": "to be the best or most memorable performer in a show, even if you are not the star",
+          "mn": "бусдыг нөмрөх, шоуны гол од болох",
+          "register": "informal",
+          "whenToUse": "In reviews and conversation, for an actor, a musician or even a minor character who impresses more than anyone else.",
+          "example": "The young actor playing the grandson steals the show in every scene he is in."
+        },
+        {
+          "phrase": "to fall flat",
+          "meaning": "to fail to have the effect you wanted, especially a joke or an attempt to be funny or exciting",
+          "mn": "хүлээсэн нөлөөгөө үзүүлэхгүй, амжилтгүй болох (онигоо, шоу)",
+          "register": "neutral",
+          "whenToUse": "To criticise a joke, a scene or an ending that does not work. It is not very strong, so it is polite enough for a review.",
+          "example": "The jokes in the second half fall flat, and the ending is disappointing."
+        },
+        {
+          "phrase": "to leave a lot to be desired",
+          "meaning": "to be much worse than it should be",
+          "mn": "хүссэнээс хол, сайжруулах зүйл их байна",
+          "register": "formal",
+          "whenToUse": "A polite, rather formal way to say that something is bad. It is often used in reviews and complaints when you want to sound controlled, not angry.",
+          "example": "The acting is fine, but the dialogue leaves a lot to be desired."
+        },
+        {
+          "phrase": "to get rave reviews",
+          "meaning": "to be praised very enthusiastically by critics",
+          "mn": "шүүмжлэгчдээс маш өндөр үнэлгээ авах",
+          "register": "neutral",
+          "whenToUse": "In news, reviews and conversation about a film, book or performance that critics love. The opposite is 'to get mixed reviews' or 'to be panned'.",
+          "example": "The play got rave reviews and has sold out for six months."
+        },
+        {
+          "phrase": "All in all, …",
+          "meaning": "considering everything; in conclusion",
+          "mn": "Нийтэд нь авч үзвэл, …",
+          "register": "neutral",
+          "whenToUse": "To begin the last paragraph of a review or an essay, after you have given both strengths and weaknesses. It sounds natural in speech as well.",
+          "example": "All in all, it is a flawed but memorable debut, and I look forward to her next film."
+        }
+      ],
+      "grammar": "participle-clauses",
+      "writing": {
+        "id": "w-review-film",
+        "type": "review",
+        "prompt": "Write a review (180-220 words) of a film, book, TV series, play or exhibition that you know well. Describe what it is about, say what is good and what is weak, and say who would enjoy it. Use at least two relative clauses (one non-defining) and two participle clauses, and at least four words from this module.",
+        "promptMn": "Сайн мэддэг кино, ном, телевизийн цуврал, жүжиг эсвэл үзэсгэлэнгийн тойм (180-220 үг) бич. Юуны тухай вэ, юу нь сайн, юу нь сул вэ гэдгийг хэлж, хэнд таалагдахыг дурд. Дор хаяж хоёр харьцах өгүүлбэр (нэг нь таслалтай), хоёр причастийн хэллэг, энэ модулийн дор хаяж дөрвөн үг ашигла.",
+        "register": "neutral",
+        "minWords": 180,
+        "maxWords": 220,
+        "points": [
+          "Introduction: the title, the creator and what kind of work it is",
+          "A short description of the story or subject (no spoilers)",
+          "Strengths: acting, cinematography, dialogue, music or ideas",
+          "Weaknesses: pacing, plot, characters or style",
+          "Conclusion: your overall opinion and who should see or read it"
+        ],
+        "phrases": [
+          "Directed by…, the film tells the story of…",
+          "The main strength is…, which…",
+          "Having established…, the story…",
+          "However, … leaves a lot to be desired.",
+          "All in all, …",
+          "It is well worth seeing."
+        ],
+        "targetWords": ["protagonist", "cinematography", "pacing", "plot twist", "compelling", "poignant", "flawed"],
+        "sample": "The Last Lighthouse: a quiet film with a loud heart\n\nDirected by newcomer Rosa Idris, The Last Lighthouse tells the story of Anna, a lighthouse keeper whose only companion is a stubborn old dog. Set on a remote island, the film follows the protagonist through her final winter before the lighthouse is closed for ever.\n\nThe greatest strength is the cinematography. Shot entirely in natural light, every scene looks like a painting, and the storms, which were filmed on location, feel frighteningly real. The lead actress, Maria Okoro, gives a performance that steals the show. Her scenes with the dog, most of which have no dialogue, are poignant without ever becoming sentimental. The sparse soundtrack, played on a single cello, adds to the loneliness without ever telling us how to feel.\n\nHowever, the film is not perfect. Having built a compelling mystery in the first half, the narrative loses its way, and the pacing becomes sluggish in the middle. The final plot twist, which many viewers will see coming, feels rather formulaic.\n\nAll in all, it is a flawed but memorable debut. Anyone who enjoys slow, thoughtful cinema will find it well worth seeing."
+      },
+      "quiz": [
+        { "type": "mcq", "skill": "vocabulary", "prompt": "The ___ of a story is the main character.", "options": ["critic", "narrative", "protagonist", "remake"], "answer": 2 },
+        { "type": "gap", "skill": "vocabulary", "prompt": "The ending has a clever ___ that I didn't expect, but I won't spoil it.", "answers": ["plot twist", "twist"], "options": ["plot twist", "remake", "cinematography", "dialogue"] },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            ["pacing", "the speed at which a story develops"],
+            ["dialogue", "the words that characters say to each other"],
+            ["cinematography", "the art of filming the images in a film"],
+            ["acclaimed", "praised by critics and the public"]
+          ]
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with a participle clause. Start with the word given.",
+          "sentence": "She had finished the novel, so she wrote a review.",
+          "keyword": "Having",
+          "answers": ["Having finished the novel, she wrote a review."],
+          "explanation": "Earlier action: having + past participle."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Walking home from the cinema, the film kept going round in my head.",
+          "answers": [
+            "Walking home from the cinema, I kept thinking about the film.",
+            "Walking home from the cinema, I couldn't stop thinking about the film.",
+            "Walking home from the cinema, I kept going over the film in my head."
+          ],
+          "explanation": "The subject of the participle clause and the main clause must be the same person."
+        },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which sentence is the best way to end a balanced review?",
+          "options": [
+            "All in all, it is a flawed but memorable debut.",
+            "That's all I have to say, bye!",
+            "Anyway, whatever, go and see it or don't.",
+            "Now you know everything, so don't bother watching it."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-quiet-archive-review",
+      "title": "Book review: The Quiet Archive by Nadia Brennan",
+      "genre": "review",
+      "text": [
+        "Debut novels about grief are rarely cheerful, and Nadia Brennan's The Quiet Archive, published this month, is no exception. What makes it remarkable is how gently it handles a painful subject. Narrated by Elsa, an archivist whose father has recently died, the book follows her through one long winter in a library basement, where she discovers a box of letters that she was never meant to find.",
+        "The letters, most of which are unsigned, describe a love affair that began in the 1960s. Elsa becomes obsessed with identifying their writer, and Brennan uses this mystery to carry the reader through a story that could otherwise feel slow. Brennan lets the answer arrive slowly, one letter at a time, and each new page changes how we see Elsa's father. It is a clever trick. Having promised an answer on the first page, the novel makes us wait until the very end.",
+        "Brennan's greatest strength is her prose. Her sentences are plain but precise, and she has a remarkable gift for describing small objects: a cracked teacup, a coat that still smells of pipe smoke. These details, which could easily have been sentimental, are handled with restraint, and several passages are genuinely poignant. The dialogue, too, feels natural. Elsa's conversations with her sister, a blunt and funny character, provide welcome relief from the sadness, and even the quietest moments, such as Elsa washing a single cup at midnight, carry a surprising emotional weight.",
+        "The book is not without weaknesses. Elsa's colleagues are thinly drawn, and a late subplot about a missing manuscript feels far-fetched. Readers hoping for a dramatic plot twist may also be disappointed, since the solution to the mystery is quieter than the build-up suggests. Some will find the pacing sluggish in the middle chapters.",
+        "Yet these are small complaints about a book that achieves something rare: it makes ordinary life feel important. Compared with the flashy thrillers that dominate the bestseller lists, The Quiet Archive is a modest, patient novel, and all the better for it. Brennan, whose next book has already been announced, is a writer to watch. I would recommend this novel to anyone who has ever lost someone, and to anyone who simply enjoys beautiful writing."
+      ],
+      "glossary": [
+        { "term": "archivist", "meaning": "a person whose job is to look after old documents and records", "mn": "архивч, хуучин баримт бичгийг хариуцдаг хүн" },
+        { "term": "restraint", "meaning": "careful control, so that you do not do or say too much", "mn": "хэтрүүлэхгүй байх, хязгаарлах, барьж байх чадвар" },
+        { "term": "thinly drawn", "meaning": "described without much detail, so that they do not seem like real people", "mn": "гүнзгий дүрслээгүй, өнгөцхөн бүтээсэн (дүр)" }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the reviewer's overall opinion of the novel?",
+          "options": [
+            "It is a failure with no good points.",
+            "It is a good, thoughtful novel, although it has some weaknesses.",
+            "It is a perfect novel without any faults.",
+            "It is an exciting thriller that readers will finish in one night."
+          ],
+          "answer": 1
+        },
+        { "type": "tfng", "tag": "detail", "prompt": "The story is told by an archivist whose father has recently died.", "answer": "true", "explanation": "Paragraph 1: 'Narrated by Elsa, an archivist whose father has recently died'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Elsa's sister is a serious and quiet character.", "answer": "false", "explanation": "Paragraph 3: she is 'a blunt and funny character'." },
+        { "type": "tfng", "tag": "detail", "prompt": "The Quiet Archive has won a literary prize.", "answer": "not_given", "explanation": "The review does not mention any prizes." },
+        { "type": "short", "tag": "detail", "prompt": "What does Elsa discover in the library basement?", "answers": ["a box of letters", "letters", "a box of old letters", "box of letters"], "explanation": "Paragraph 1: 'a box of letters that she was never meant to find'." },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "The reviewer praises Brennan's {1} and the natural {2} between the characters, but she finds the {3} slow in the middle of the book.",
+          "bank": ["prose", "dialogue", "pacing", "cover", "ending"],
+          "answers": ["prose", "dialogue", "pacing"]
+        },
+        { "type": "mcq", "tag": "vocab_context", "prompt": "In paragraph 4, 'thinly drawn' suggests that Elsa's colleagues are…", "options": ["very funny", "too old to work", "not developed in much depth", "drawn in the book's illustrations"], "answer": 2 },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What does the reviewer think about the solution to the mystery?",
+          "options": [
+            "It is too complicated to follow.",
+            "It is the most exciting part of the book.",
+            "It is revealed on the first page.",
+            "It is quieter than the build-up suggests."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the reviewer say that the novel is 'all the better' for being modest and patient?",
+          "options": [
+            "Because it avoids the flashy style of many bestsellers and suits its quiet subject",
+            "Because short novels are cheaper to buy",
+            "Because the writer is a beginner",
+            "Because the book has no weaknesses"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-glass-orchard-interview",
+      "title": "Old play, new setting",
+      "kind": "interview",
+      "context": "On the radio programme Arts Hour, the presenter Dan talks to the theatre director Clara Voss about her modern version of an old play.",
+      "speakers": [
+        { "name": "Dan", "voice": "male", "accent": "en-GB" },
+        { "name": "Clara", "voice": "female", "accent": "en-IE" }
+      ],
+      "lines": [
+        { "speaker": "Dan", "text": "Welcome to Arts Hour. Tonight I'm joined by theatre director Clara Voss, whose new production of The Glass Orchard opens at the Riverside Theatre next week. Clara, welcome." },
+        { "speaker": "Clara", "text": "Thanks, Dan. Lovely to be here." },
+        { "speaker": "Dan", "text": "For anyone who doesn't know it, The Glass Orchard is a play from 1894 about a family fighting over an old country house. Why put it on now?" },
+        {
+          "speaker": "Clara",
+          "text": "Honestly, because it feels so modern. The characters argue about money, about loyalty, about what you owe your parents, and those things haven't changed. But I wasn't happy with the usual version, with people in long dresses drinking tea. So we've moved it to the present day."
+        },
+        { "speaker": "Dan", "text": "Where is it set now?" },
+        {
+          "speaker": "Clara",
+          "text": "In a family-owned software company instead of a house. The orchard becomes the old office building, which the family wants to sell. It sounds like a strange idea, but the dialogue works almost word for word. We've only had to change a handful of lines."
+        },
+        { "speaker": "Dan", "text": "Have you had any complaints?" },
+        { "speaker": "Clara", "text": "A few. One older gentleman wrote to the theatre saying we'd ruined a classic. But, you know, having sold nearly all the tickets for the first two weeks, I don't think the audience agrees with him." },
+        { "speaker": "Dan", "text": "How did the actors react to the change?" },
+        { "speaker": "Clara", "text": "Brilliantly. The lead, Tom Adeyemi, was nervous at first, because he's much more used to comedy. But he's found a quiet kind of anger in the part, which I think is very powerful." },
+        { "speaker": "Dan", "text": "You've changed the ending too, haven't you?" },
+        { "speaker": "Clara", "text": "Slightly. In the original, the family loses the house. In ours, the youngest sister keeps the company, but nobody knows whether the family will survive. It's more open." },
+        { "speaker": "Dan", "text": "And what do you hope the audience takes away?" },
+        { "speaker": "Clara", "text": "I hope they leave arguing about it in the bar. That's exactly what a good play should make people do. And if a few of them go home and read the original, even better." },
+        { "speaker": "Dan", "text": "Clara Voss, thank you very much." },
+        { "speaker": "Clara", "text": "Thank you, Dan." }
+      ],
+      "gist": [
+        { "type": "mcq", "tag": "main_idea", "prompt": "What is the interview mainly about?", "options": ["How to become a theatre director", "A director's plan to bring an old play up to date", "The history of a country house", "The price of theatre tickets"], "answer": 1 },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Clara's attitude to the complaints about her production?",
+          "options": [
+            "She is very upset by them.",
+            "She has decided to change the play back.",
+            "She is not worried, because the tickets are selling well.",
+            "She thinks the complaints are correct."
+          ],
+          "answer": 2,
+          "explanation": "She says that, having sold nearly all the tickets, she doesn't think the audience agrees with the complaint."
+        }
+      ],
+      "detail": [
+        { "type": "tfng", "tag": "detail", "prompt": "The Glass Orchard was written in 1894.", "answer": "true", "explanation": "Dan: 'a play from 1894'." },
+        { "type": "mcq", "tag": "detail", "prompt": "Where is the story set in Clara's production?", "options": ["In a country house", "In a hospital", "In a school", "In a family software company"], "answer": 3 },
+        { "type": "short", "tag": "detail", "prompt": "What does the family in Clara's version want to do with the old office building?", "answers": ["sell it", "sell the building", "to sell it", "sell"], "explanation": "'the old office building, which the family wants to sell'." },
+        { "type": "tfng", "tag": "detail", "prompt": "Clara had to rewrite most of the dialogue.", "answer": "false", "explanation": "She says they only changed 'a handful of lines'." },
+        { "type": "gap", "tag": "detail", "prompt": "Clara says that Tom Adeyemi is much more used to playing ___.", "answers": ["comedy"] },
+        { "type": "tfng", "tag": "detail", "prompt": "Tom Adeyemi has won an award for his performance as the lead.", "answer": "not_given", "explanation": "Clara does not mention any awards." },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Clara hope will happen after the performance?",
+          "options": [
+            "The audience will discuss and argue about the play.",
+            "Everyone will go home quietly.",
+            "The critics will write bad reviews.",
+            "The actors will rewrite the ending."
+          ],
+          "answer": 0
+        }
+      ],
+      "expressions": [
+        { "phrase": "a handful of", "meaning": "a small number of", "mn": "цөөхөн, хэдхэн" },
+        { "phrase": "word for word", "meaning": "using exactly the same words", "mn": "үг үгээрээ, яг ижил" },
+        { "phrase": "nobody knows whether…", "meaning": "the answer is not clear to anyone", "mn": "…эсэхийг хэн ч мэдэхгүй" },
+        { "phrase": "even better", "meaning": "an additional result that is still more positive", "mn": "бүр ч дээр" }
+      ]
+    },
+    "writing": {
+      "id": "t-letter-arts-centre",
+      "type": "letter_formal",
+      "prompt": "Your town's arts centre, which has a theatre, a cinema and a gallery, may close because the council wants to cut its funding. Write a formal letter (160-190 words) to the editor of the local newspaper. Explain why the arts centre matters to the town, respond to the argument that the money should be spent elsewhere, and suggest a solution. Use at least two relative clauses and one participle clause.",
+      "promptMn": "Таны хотын урлагийн төв (театр, кино театр, галерейтай) орон нутгийн захиргаа санхүүжилтийг танасан тул хаагдаж магадгүй байна. Орон нутгийн сонины редакторт албан ёсны захидал (160-190 үг) бич. Урлагийн төв хотод яагаад чухал вэ гэдгийг тайлбарла, мөнгийг өөр зүйлд зарцуулах ёстой гэсэн аргументад хариул, шийдэл санал болго. Дор хаяж хоёр харьцах өгүүлбэр, нэг причастийн хэллэг ашигла.",
+      "register": "formal",
+      "minWords": 160,
+      "maxWords": 190,
+      "points": [
+        "Say why you are writing",
+        "Explain why the arts centre matters (young people, community, local business)",
+        "Respond to the argument that the money should be used elsewhere",
+        "Suggest a solution",
+        "End politely"
+      ],
+      "phrases": [
+        "I am writing to express my concern about…",
+        "It is often argued that…",
+        "However, …",
+        "One possible solution would be to…",
+        "I hope that the council will reconsider.",
+        "Yours faithfully,"
+      ],
+      "targetWords": ["exhibition", "patron", "contemporary", "premiere", "commission"],
+      "sample": "Dear Sir or Madam,\n\nI am writing to express my concern about the council's plan to cut funding for the town arts centre, which may now be forced to close.\n\nThe centre is much more than a building. It offers young people a place to learn, it brings visitors who spend money in our shops and cafés, and it gives local artists, many of whom have no other space to work, a chance to show their talent. Last year, my daughter took her first drama class there, and she has not stopped talking about it since.\n\nIt is often argued that the money would be better spent on roads and hospitals. However, the arts centre costs a small fraction of the council's budget, and the benefits, which include jobs and a stronger community, are real.\n\nOne possible solution would be to ask local businesses to become patrons of the centre, sharing the cost with the council. I hope that the council will reconsider its decision.\n\nYours faithfully,\nHelen Ward"
+    },
+    "speaking": {
+      "id": "t-public-money-arts",
+      "type": "debate",
+      "prompt": "Some people say that governments should spend public money on museums, theatres and orchestras. Others say that this money should go to hospitals and schools, and that the arts should pay for themselves. Choose a side, argue your case, and respond to the strongest point on the other side.",
+      "promptMn": "Зарим хүн засгийн газар музей, театр, симфони найрал хөгжимд төсвийн мөнгө зарцуулах ёстой гэдэг. Бусад нь энэ мөнгийг эмнэлэг, сургуульд өгөх ёстой, урлаг өөрөө өөрийгөө авч явах ёстой гэдэг. Нэг талыг сонгож, өөрийн байр сууриа нотол, эсрэг талын хамгийн хүчтэй аргументад хариул.",
+      "points": [
+        "State your position clearly",
+        "Give two or three reasons",
+        "Give an example (a museum, a festival, a theatre)",
+        "Respond to the opposing argument",
+        "Conclude with a clear recommendation"
+      ],
+      "phrases": [
+        "I'd argue that…",
+        "The main reason is that…",
+        "Critics might say that…, but…",
+        "Having considered both sides, …",
+        "On balance, I believe that…"
+      ],
+      "targetWords": ["exhibition", "patron", "commission", "contemporary", "masterpiece"],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "I'd argue that governments should support the arts with public money. The main reason is that culture is part of what makes a society worth living in, and many cultural activities, such as museums and young people's theatre, could not survive without help. A private patron may give money, but patrons support only what they like, and that leaves many important things unfunded. For example, free museums, which let every child see a masterpiece, would disappear if they depended on tickets alone. Critics might say that hospitals and schools matter more, and I agree that they come first. However, the arts cost a small fraction of the budget, and they bring tourism and jobs, which in turn pay for other services. Having considered both sides, I believe that a balanced budget should include a fair share for culture, with clear rules so that the money is spent well."
+    },
+    "questions": [
+      { "type": "mcq", "skill": "grammar", "prompt": "The author, ___ first novel was a bestseller, is now writing a play.", "options": ["who", "whose", "whom", "which"], "answer": 1 },
+      { "type": "gap", "skill": "grammar", "prompt": "She has written four plays, two of ___ have been made into films.", "answers": ["which"], "explanation": "Things: quantifier + of which." },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "The exhibition what we saw yesterday was wonderful.",
+        "answers": [
+          "The exhibition that we saw yesterday was wonderful.",
+          "The exhibition which we saw yesterday was wonderful.",
+          "The exhibition we saw yesterday was wonderful."
+        ],
+        "explanation": "'What' cannot follow a noun; use that / which or leave it out."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Combine the sentences with a relative clause. Use the word given.",
+        "sentence": "The cast rehearsed for months. This paid off on opening night.",
+        "keyword": "which",
+        "answers": ["The cast rehearsed for months, which paid off on opening night."],
+        "explanation": "Sentence relative: comma + which."
+      },
+      { "type": "mcq", "skill": "grammar", "prompt": "___ by a famous director, the film attracted huge audiences.", "options": ["Having directed", "Directing", "Directed", "To direct"], "answer": 2, "explanation": "The film was directed (passive): past participle." },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": ["The people", "queued", "outside the theatre", "were very patient."],
+        "wrongIndex": 1,
+        "correction": "queuing",
+        "explanation": "Reduced relative clause, active meaning: the people queuing outside."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Listening to the radio, the idea came to him.",
+          "Listening to the radio, an idea was in his head.",
+          "Listening to the radio, it was a good idea.",
+          "Listening to the radio, he had an idea."
+        ],
+        "answer": 3,
+        "explanation": "The person who was listening must be the subject of the main clause."
+      },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The film's ___ is beautiful: every scene looks like a painting.", "options": ["cinematography", "dialogue", "pacing", "narrative"], "answer": 0 },
+      { "type": "gap", "skill": "vocabulary", "prompt": "Critics praised the ___ of the story, who grows from a shy boy into a brave leader.", "answers": ["protagonist"], "options": ["remake", "critic", "protagonist", "premiere"] },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "The singer gave a ___ performance, and many people left before the end.", "options": ["compelling", "poignant", "lacklustre", "thought-provoking"], "answer": 2 },
+      { "type": "mcq", "skill": "vocabulary", "prompt": "A film that is made again, with new actors, from an earlier film is a…", "options": ["soundtrack", "backlash", "screenplay", "remake"], "answer": 3 },
+      {
+        "type": "mcq",
+        "skill": "pronunciation",
+        "prompt": "Which word has the main stress on the second syllable?",
+        "options": ["contemporary", "blockbuster", "soundtrack", "screenplay"],
+        "answer": 0,
+        "explanation": "conTEMporary. The other three are compound nouns with the stress on the first part."
+      }
+    ]
+  }
+}

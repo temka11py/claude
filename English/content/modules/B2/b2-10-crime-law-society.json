@@ -1,0 +1,3202 @@
+{
+  "id": "b2-10",
+  "level": "B2",
+  "order": 10,
+  "title": "Crime, Law & Society",
+  "topic": "Law",
+  "description": "Discuss crime, justice and social rules with precision: use causative have and get for services and unpleasant experiences, and the advanced passive (with modals, infinitives, gerunds, get and prepositional verbs) in formal and informal English.",
+  "descriptionMn": "Гэмт хэрэг, шударга ёс, нийгмийн дүрмийн талаар нарийвчлан ярих: causative have, get-ээр үйлчилгээ болон таагүй явдлыг, мөн modal, infinitive, gerund, get, угтвартай үйл үгтэй advanced passive-ийг албан болон албан бус хэлэнд зөв хэрэглэх.",
+  "objectives": [
+    {
+      "text": "Name the main types of crime and the people involved precisely (theft, burglary, robbery, fraud, victim, witness)",
+      "skills": [
+        "vocabulary",
+        "reading"
+      ]
+    },
+    {
+      "text": "Use have / get + object + past participle, have someone do and get someone to do for services and unpleasant experiences",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Use the passive with modals, passive infinitives and gerunds, the get-passive and prepositional verbs (must be enforced, to be released, being lied to)",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Use B2 vocabulary for law, courts and punishment (legislation, enforce, trial, verdict, acquit, sentence, deterrent)",
+      "skills": [
+        "vocabulary",
+        "listening"
+      ]
+    },
+    {
+      "text": "Follow a long article about the fear of crime and an interview with a former juror, and stress noun and verb forms of legal words correctly (CONvict / conVICT)",
+      "skills": [
+        "reading",
+        "listening",
+        "pronunciation"
+      ]
+    },
+    {
+      "text": "Discuss how to reduce crime and write a balanced opinion essay about punishment and rehabilitation",
+      "skills": [
+        "speaking",
+        "writing"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Causative have / get: have something done, have someone do, get someone to do, unpleasant experiences",
+      "Advanced passive: modals, perfect modals, passive infinitives and gerunds, get-passive, two-object and prepositional passives"
+    ],
+    "vocabulary": [
+      "types of crime and the people involved",
+      "law and the legal profession",
+      "courts, trials and verdicts",
+      "punishment, rehabilitation and justice"
+    ],
+    "reading": "A long magazine article about whether crime is really rising and why people fear it",
+    "listening": "A radio interview with a former juror about serving on a jury",
+    "speaking": "Describe something you had done by someone else; discuss how to reduce crime in a city",
+    "writing": "An opinion essay: should prison aim to punish or to rehabilitate?",
+    "pronunciation": "Word stress in legal words: noun and verb pairs (CONvict / conVICT) and endings such as -ation and -ant"
+  },
+  "grammar": [
+    {
+      "id": "causative-have-get",
+      "title": "Causative have and get: services, experiences and persuading people",
+      "level": "B2",
+      "summary": "Causative have and get describe things that someone else does for us (a service) or things that happen to us, often unpleasant. Both use an object + past participle: I had my laptop repaired. To name the person who does the action, use have someone + base form or get someone + to-infinitive.",
+      "summaryMn": "Causative have, get нь бидний төлөө өөр хүн хийсэн (үйлчилгээ), эсвэл бидэнд тохиолдсон (ихэвчлэн таагүй) зүйлийг илэрхийлнэ. Хоёулаа тусагдахуун + past participle авна: I had my laptop repaired. Үйлдлийг хийсэн хүнийг нэрлэхдээ have someone + энгийн хэлбэр, get someone + to-тэй хэлбэр хэрэглэнэ.",
+      "structure": [
+        "have + object + past participle (a service: someone does it for you): I had my contract checked by a solicitor. · She is having the locks changed. · We need to have the alarm fitted.",
+        "get + object + past participle (more informal; often suggests some effort or arrangement): I got my passport renewed. · I must get my phone repaired.",
+        "have + object + past participle for an unpleasant event that happens to you (you did not arrange it): He had his wallet stolen on the train. · They had their house burgled twice. (In informal speech, got is also possible: He got his wallet stolen.)",
+        "have someone + base form (a person does the job): I had the mechanic check the brakes. · get someone + to-infinitive (you persuade or arrange it): I got my brother to lend me his car.",
+        "Tenses follow have or get: I'll have it checked. · I've had it checked. · She's having it repaired. · Did you have it repaired? · Where do you have your hair cut? · having it done · to have it done.",
+        "Use by + person only when the person matters: I had the contract checked by a specialist solicitor.",
+        "get something done can also mean finish it yourself: I need to get this report done by Friday. The context shows which meaning is intended."
+      ],
+      "usage": [
+        {
+          "use": "A service done by a professional",
+          "example": "We're having the kitchen redesigned by a local company.",
+          "useMn": "Мэргэжлийн хүнээр хийлгэх үйлчилгээ"
+        },
+        {
+          "use": "Unpleasant things that happen to you",
+          "example": "She had her bag snatched outside the station.",
+          "useMn": "Танд тохиолдсон таагүй явдал"
+        },
+        {
+          "use": "Asking or persuading someone to do something",
+          "example": "I got the landlord to repair the heating at last.",
+          "useMn": "Хэн нэгнийг ямар нэг зүйл хийхийг гуйх, итгүүлэх"
+        },
+        {
+          "use": "Finishing a task yourself (get something done)",
+          "example": "I'd like to get the washing-up done before the film starts.",
+          "useMn": "Өөрөө ажлаа дуусгах (get something done)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I had my laptop repaired last week; it cost more than a new one!",
+          "note": "A service: had + object + past participle."
+        },
+        {
+          "en": "He had his car stolen while he was on holiday.",
+          "note": "An unpleasant event: he did not arrange it."
+        },
+        {
+          "en": "I'll have the solicitor look at the contract before we sign.",
+          "note": "have + someone + base form: simple arrangement."
+        },
+        {
+          "en": "It took weeks to get the council to remove the graffiti.",
+          "note": "get + someone + to-infinitive: effort or persuasion."
+        },
+        {
+          "en": "Where do you have your hair cut?",
+          "note": "A question with have as the main verb needs do or did."
+        }
+      ],
+      "contrast": {
+        "with": "doing it yourself vs having it done · service vs bad experience · have someone do vs get someone to do",
+        "pairs": [
+          {
+            "a": "I painted the kitchen.",
+            "b": "I had the kitchen painted.",
+            "why": "The first sentence means I did the work myself. The second means someone else did it for me.",
+            "whyMn": "Эхний өгүүлбэр өөрөө хийснийг, хоёр дахь нь өөр хүнээр хийлгэснийг илтгэнэ."
+          },
+          {
+            "a": "We had the locks changed.",
+            "b": "We had our house burgled.",
+            "why": "The structure is the same. The meaning depends on the context: a planned service or an unwanted event. We didn't ask the burglar to come!",
+            "whyMn": "Бүтэц нь ижил. Утга нь нөхцөлөөс хамаарна: төлөвлөсөн үйлчилгээ эсвэл хүсээгүй явдал."
+          },
+          {
+            "a": "I had the mechanic check the brakes.",
+            "b": "I got the mechanic to check the brakes.",
+            "why": "Have + person + base form is a simple arrangement. Get + person + to-infinitive often suggests that you had to ask, remind or persuade the person.",
+            "whyMn": "Have + хүн + энгийн хэлбэр нь энгийн зохицуулалт. Get + хүн + to-тэй хэлбэр нь гуйх, сануулах, итгүүлэх хүчин чармайлт байсныг илтгэнэ."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I cut my hair at the salon yesterday.",
+          "right": "I had my hair cut at the salon yesterday.",
+          "why": "If someone else did it, you need have + object + past participle. 'I cut my hair' means you did it yourself.",
+          "whyMn": "Өөр хүн хийсэн бол have + тусагдахуун + past participle хэрэгтэй. 'I cut my hair' нь өөрөө хайчилсан гэсэн утга. Англи хэлэнд энэ утгыг заавал have / get бүтцээр илэрхийлдэг."
+        },
+        {
+          "wrong": "I had repaired my laptop by a technician.",
+          "right": "I had my laptop repaired by a technician.",
+          "why": "The object goes between have and the past participle. 'Had repaired' is the past perfect, which is a different structure.",
+          "whyMn": "Тусагдахуун have ба past participle-ийн ДУНД орно. 'Had repaired' нь past perfect буюу өөр бүтэц."
+        },
+        {
+          "wrong": "I had my brother to fix my bike.",
+          "right": "I had my brother fix my bike. / I got my brother to fix my bike.",
+          "why": "After have + person use the base form (no to). After get + person use to + infinitive.",
+          "whyMn": "Have + хүний дараа 'to'-гүй энгийн хэлбэр, get + хүний дараа to + infinitive хэрэглэнэ."
+        },
+        {
+          "wrong": "We are going to get painted the house.",
+          "right": "We are going to have the house painted.",
+          "why": "Keep the order: have / get + object + past participle.",
+          "whyMn": "Дарааллыг хадгал: have / get + тусагдахуун + past participle."
+        },
+        {
+          "wrong": "He had stolen his wallet on the train.",
+          "right": "He had his wallet stolen on the train.",
+          "why": "For something that happened to you, use have + object + past participle. 'He had stolen his wallet' means he stole it himself earlier!",
+          "whyMn": "Танд тохиолдсон зүйлд have + тусагдахуун + past participle. 'He had stolen his wallet' гэвэл өөрөө хулгайлсан гэсэн утгатай болно!"
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "I don't cut my own hair. I always ___ at the same salon.",
+          "options": [
+            "have cut it",
+            "cut it",
+            "have it to cut",
+            "have it cut"
+          ],
+          "answer": 3,
+          "explanation": "A service: have + object + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "They were on holiday for a week, and they ___ while they were away.",
+          "options": [
+            "had burgled their house",
+            "burgled their house",
+            "had their house burgled",
+            "had their house to burgle"
+          ],
+          "answer": 2,
+          "explanation": "An unpleasant event: had + object + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "I need to ___ my passport renewed before the trip.",
+          "options": [
+            "make",
+            "get",
+            "do",
+            "take"
+          ],
+          "answer": 1,
+          "explanation": "Get + object + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "It took me ages, but I finally got my sister ___ me some money.",
+          "options": [
+            "to lend",
+            "lend",
+            "lending",
+            "lent"
+          ],
+          "answer": 0,
+          "explanation": "Get + person + to-infinitive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means that the speaker did the work himself?",
+          "options": [
+            "He painted the fence.",
+            "He had the fence painted.",
+            "He got the fence painted.",
+            "He is having the fence painted."
+          ],
+          "answer": 0,
+          "explanation": "Painted (no have / get) = he did it."
+        },
+        {
+          "type": "gap",
+          "prompt": "Where do you usually ___ your car serviced?",
+          "answers": [
+            "have"
+          ],
+          "options": [
+            "make",
+            "have",
+            "do",
+            "take"
+          ],
+          "explanation": "Have + object + past participle."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "We are ___ our kitchen redecorated next month. (have)",
+          "answers": [
+            "having",
+            "getting"
+          ],
+          "explanation": "A planned service: present continuous + object + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "She had her bag ___ on the bus. (steal)",
+          "answers": [
+            "stolen"
+          ],
+          "explanation": "An unpleasant event: had + object + past participle."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "I had repaired my laptop by a technician.",
+          "answers": [
+            "I had my laptop repaired by a technician.",
+            "I got my laptop repaired by a technician."
+          ],
+          "explanation": "The object goes before the past participle."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "I cut my hair at the salon yesterday.",
+          "answers": [
+            "I had my hair cut at the salon yesterday.",
+            "I got my hair cut at the salon yesterday."
+          ],
+          "explanation": "Someone else did it: have / get + object + past participle."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "A mechanic checked my brakes yesterday.",
+          "keyword": "had",
+          "answers": [
+            "I had my brakes checked yesterday.",
+            "I had my brakes checked by a mechanic yesterday.",
+            "I had my brakes checked by a mechanic."
+          ],
+          "explanation": "I + had + object + past participle."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "advanced-passive",
+      "title": "The advanced passive: modals, infinitives, gerunds, get and prepositional verbs",
+      "level": "B2",
+      "summary": "The passive is more than be + past participle. After modals we use be + past participle (must be punished) and, for the past, have been + past participle (should have been told). We also use passive infinitives (to be released) and gerunds (being questioned), the informal get-passive (get arrested), and passives of verbs with two objects or a preposition (She was given a fine. He hates being lied to). Passive reporting structures such as 'He is said to…' are practised in the technology module.",
+      "summaryMn": "Passive нь be + past participle-ээс хавьгүй өргөн. Modal-ын дараа be + past participle (must be punished), өнгөрсөнд have been + past participle (should have been told). Мөн passive infinitive (to be released), gerund (being questioned), ярианы get-passive (get arrested), хоёр тусагдахуунтай болон угтвартай үйл үгийн passive (She was given a fine. He hates being lied to) байдаг.",
+      "structure": [
+        "modal + be + past participle (present or future): Offenders must be punished. · The law can't be changed overnight. · The report should be published soon.",
+        "modal + have been + past participle (about the past: criticism, deduction, possibility): The evidence should have been checked. · He could have been arrested. · The files may have been destroyed.",
+        "passive infinitive: to be + past participle / to have been + past participle: He expects to be released soon. · She seems to have been forgotten. · I would hate to be sent to prison.",
+        "passive gerund: being + past participle / having been + past participle: He hates being told what to do. · She remembers being questioned for hours. · Having been warned twice, he did it again.",
+        "get-passive (informal): get + past participle for events, often unexpected or unlucky: He got arrested outside the club. · Cyclists who don't use lights get fined. It is not used with state verbs and is rare in formal writing.",
+        "Verbs with two objects (give, offer, send, show, tell, award, pay): She was given a fine. (more natural) or A fine was given to her.",
+        "Prepositional and phrasal verbs keep the particle: The case was looked into. · He was brought up by his grandparents. · Nobody likes being lied to. · The court order must be complied with.",
+        "Intransitive verbs have no passive: happen, occur, take place, arrive, die → The crime happened (never: was happened). Use by + agent only if it is new or important: The painting was stolen by a former guard."
+      ],
+      "usage": [
+        {
+          "use": "Formal, legal and news style when the doer is unknown or unimportant",
+          "example": "The suspect was arrested near the station and has been charged with fraud.",
+          "useMn": "Үйлдэгч нь тодорхойгүй эсвэл чухал биш үед албан, хуулийн, мэдээний хэлэнд"
+        },
+        {
+          "use": "Obligation, possibility and criticism with modals",
+          "example": "The mistake should have been noticed much earlier.",
+          "useMn": "Modal-оор үүрэг, боломж, шүүмжлэл илэрхийлэх"
+        },
+        {
+          "use": "Talking about experiences we like or dislike (gerunds and infinitives)",
+          "example": "Nobody enjoys being kept waiting by the police.",
+          "useMn": "Таалагддаг эсвэл таалагддаггүй туршлагын тухай (gerund, infinitive)"
+        },
+        {
+          "use": "Events, especially unlucky ones, in informal speech (get-passive)",
+          "example": "My brother got caught speeding twice last month.",
+          "useMn": "Ярианы хэлэнд тохиолдсон явдал, ялангуяа санамсаргүй таагүй явдал (get-passive)"
+        },
+        {
+          "use": "Focus on the person who receives something",
+          "example": "He was given a suspended sentence.",
+          "useMn": "Ямар нэг зүйл хүлээн авсан хүн дээр анхаарлаа төвлөрүүлэх"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Prisoners ought to be given a chance to learn new skills.",
+          "note": "ought to be + past participle; two-object verb: the person is the subject."
+        },
+        {
+          "en": "The evidence may have been destroyed before the police arrived.",
+          "note": "Past possibility: may have been + past participle."
+        },
+        {
+          "en": "He denied having been at the scene, but he admitted being seen near the shop.",
+          "note": "having been (perfect gerund) and being seen (passive gerund) after deny and admit."
+        },
+        {
+          "en": "Two teenagers got arrested for graffiti last night.",
+          "note": "get-passive: informal, focus on the event."
+        },
+        {
+          "en": "Nobody likes being lied to, especially by the police.",
+          "note": "Prepositional passive keeps the preposition: lied to."
+        }
+      ],
+      "contrast": {
+        "with": "be-passive vs get-passive · passive vs have something done · must be done vs must have been done",
+        "pairs": [
+          {
+            "a": "He was arrested.",
+            "b": "He got arrested.",
+            "why": "Both describe the same event. The get-passive is more informal and focuses on what happened (often unexpectedly or unluckily). The be-passive is neutral and is the normal choice in formal writing.",
+            "whyMn": "Хоёулаа ижил явдлыг хэлнэ. Get-passive нь илүү ярианы, болсон явдалд (ихэвчлэн санамсаргүй, золгүй) анхаарна. Be-passive нь саармаг бөгөөд албан бичгийн хэлэнд хэвийн сонголт."
+          },
+          {
+            "a": "The house was burgled.",
+            "b": "We had the house burgled.",
+            "why": "The passive simply states the event. Have + object + past participle looks at it from the point of view of the person affected: it happened to us.",
+            "whyMn": "Passive нь явдлыг зүгээр хэлнэ. Have + тусагдахуун + past participle нь нөлөөлөлд өртсөн хүний байр сууринаас хэлнэ: энэ нь бидэнд тохиолдсон."
+          },
+          {
+            "a": "The law must be changed.",
+            "b": "The law must have been changed.",
+            "why": "Must be changed = it is necessary to change the law now or soon. Must have been changed = I am sure that the law was changed in the past (a deduction).",
+            "whyMn": "Must be changed = хуулийг одоо эсвэл удахгүй өөрчлөх шаардлагатай. Must have been changed = хуулийг өнгөрсөнд өөрчилсөн гэдэгт итгэлтэй байна (дүгнэлт)."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The crime was happened at night.",
+          "right": "The crime happened at night.",
+          "why": "Intransitive verbs (happen, occur, take place, arrive, die) cannot be passive. A passive needs a verb that takes an object.",
+          "whyMn": "Тусагдахуунгүй үйл үг (happen, occur, take place, arrive, die) passive болдоггүй. Монголоор 'болсон' гэх мэт тул 'was happened' гэж алддаг."
+        },
+        {
+          "wrong": "The law must enforce more strictly.",
+          "right": "The law must be enforced more strictly.",
+          "why": "The law doesn't do the enforcing; it receives the action. After a modal, use be + past participle.",
+          "whyMn": "Хууль өөрөө хэрэгжүүлэхгүй, харин хэрэгждэг. Modal-ын дараа be + past participle хэрэглэнэ."
+        },
+        {
+          "wrong": "The evidence should have checked more carefully.",
+          "right": "The evidence should have been checked more carefully.",
+          "why": "For the past, use modal + have been + past participle. Don't forget been.",
+          "whyMn": "Өнгөрсөнд modal + have been + past participle. 'been'-ийг орхиж болохгүй."
+        },
+        {
+          "wrong": "Nobody likes being lied.",
+          "right": "Nobody likes being lied to.",
+          "why": "In a passive with a prepositional verb (lie to, look into, deal with), the preposition stays after the verb.",
+          "whyMn": "Угтвартай үйл үгийн passive-д угтвар үйл үгийн ард үлдэнэ (lie to, look into, deal with)."
+        },
+        {
+          "wrong": "The prisoner was get released early.",
+          "right": "The prisoner got released early. / The prisoner was released early.",
+          "why": "Use either be + past participle or get + past participle. Don't mix be and get.",
+          "whyMn": "Be + past participle эсвэл get + past participle-ийн аль нэгийг хэрэглэ, хоёрыг нь хольж болохгүй."
+        },
+        {
+          "wrong": "I remember to be questioned by the police for hours.",
+          "right": "I remember being questioned by the police for hours.",
+          "why": "Remember + -ing is for memories of things that happened. Use the passive gerund: being questioned.",
+          "whyMn": "Remember + -ing нь болсон зүйлийн дурсамжид. Passive gerund хэрэглэнэ: being questioned."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "prompt": "The evidence should ___ more carefully before the trial last week.",
+          "options": [
+            "be checked",
+            "have checked",
+            "been checked",
+            "have been checked"
+          ],
+          "answer": 3,
+          "explanation": "Criticism about the past: should have been + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "He expects ___ from prison next month.",
+          "options": [
+            "to release",
+            "releasing",
+            "to be released",
+            "being release"
+          ],
+          "answer": 2,
+          "explanation": "Passive infinitive: to be + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "She hates ___ what to do by her boss.",
+          "options": [
+            "telling",
+            "to tell",
+            "having told",
+            "being told"
+          ],
+          "answer": 3,
+          "explanation": "Passive gerund: being + past participle."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence contains a get-passive?",
+          "options": [
+            "He got arrested for speeding.",
+            "He got a fine for speeding.",
+            "He got up early to drive.",
+            "He has got a new car."
+          ],
+          "answer": 0,
+          "explanation": "got + past participle (arrested) = passive meaning. 'Got a fine' = received."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The crime was happened last night.",
+            "The crime has been happen last night.",
+            "The crime happened last night.",
+            "The crime was happening by someone last night."
+          ],
+          "answer": 2,
+          "explanation": "Happen is intransitive: it has no passive."
+        },
+        {
+          "type": "gap",
+          "prompt": "She hates being lied ___ by people she trusts.",
+          "answers": [
+            "to"
+          ],
+          "options": [
+            "at",
+            "to",
+            "by",
+            "for"
+          ],
+          "explanation": "The preposition stays: lie to someone → being lied to."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "prompt": "The documents must ___ before Friday. (sign)",
+          "answers": [
+            "be signed"
+          ],
+          "explanation": "Modal passive: must + be + past participle."
+        },
+        {
+          "type": "gap",
+          "prompt": "I remember ___ by the police for several hours. (question)",
+          "answers": [
+            "being questioned"
+          ],
+          "explanation": "Remember + passive gerund."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "The law must enforce more strictly.",
+          "answers": [
+            "The law must be enforced more strictly."
+          ],
+          "explanation": "Modal passive: must be enforced."
+        },
+        {
+          "type": "correct",
+          "prompt": "Correct the sentence.",
+          "sentence": "Nobody likes being lied.",
+          "answers": [
+            "Nobody likes being lied to."
+          ],
+          "explanation": "Keep the preposition in the prepositional passive."
+        },
+        {
+          "type": "transform",
+          "prompt": "Rewrite the sentence with the word given.",
+          "sentence": "Someone should have told him about the risks.",
+          "keyword": "been",
+          "answers": [
+            "He should have been told about the risks.",
+            "He should have been told of the risks."
+          ],
+          "explanation": "Past criticism in the passive: should have been + past participle."
+        }
+      ],
+      "prerequisites": [
+        "causative-have-get"
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "legal-word-stress",
+      "title": "Word stress in legal words: noun and verb pairs",
+      "category": "word_stress",
+      "explanation": "Many two-syllable words are both nouns and verbs, and the stress tells you which: the noun is stressed on the first syllable and the verb on the second. CONvict (a person in prison) but conVICT (to declare guilty); SUSpect (a person) but susPECT (to think someone is guilty); PROtest / proTEST; REcord / reCORD. In longer legal words, the endings help: words in -ation are stressed on the syllable before the ending (legisLAtion, rehabiliTAtion), and many words ending in -ant or -ent are stressed on the syllable before it (deFENdant). Wrong stress can make a word very difficult to recognise.",
+      "explanationMn": "Хоёр үетэй олон үг нэр үг, үйл үг хоёулаа байж болдог бөгөөд өргөлт нь аль нь болохыг заана: нэр үг нь эхний үет дээр, үйл үг нь хоёр дахь үет дээр өргөлттэй. CONvict (хоригдол) гэхдээ conVICT (гэм буруутайд тооцох); SUSpect (сэжигтэн) гэхдээ susPECT (сэжиглэх); PROtest / proTEST; REcord / reCORD. Урт хуулийн үгэнд төгсгөл тусална: -ation төгсгөлтэй үгэнд өргөлт төгсгөлийн өмнөх үетэй (legisLAtion), -ant төгсгөлтэй олон үгэнд мөн адил (deFENdant). Өргөлтийг буруу тавибал үгийг таних хэцүү болно.",
+      "items": [
+        {
+          "display": "CONvict (noun) /ˈkɒnvɪkt/ · conVICT (verb) /kənˈvɪkt/",
+          "say": "convict",
+          "tip": "The noun starts strongly: CON-vict. In the verb the first syllable is weak /kən/ and the stress moves to VICT."
+        },
+        {
+          "display": "SUSpect (noun) /ˈsʌspekt/ · susPECT (verb) /səˈspekt/",
+          "say": "suspect",
+          "tip": "The same pattern: the noun stress is first, the verb stress is second."
+        },
+        {
+          "display": "legisLAtion /ˌledʒɪsˈleɪʃn/",
+          "say": "legislation",
+          "tip": "Main stress on LA, just before -tion. The first syllable has a lighter secondary stress."
+        },
+        {
+          "display": "deFENdant /dɪˈfendənt/",
+          "say": "defendant",
+          "tip": "Stress FEN. The ending -ant is weak: /dənt/."
+        },
+        {
+          "display": "arREST /əˈrest/",
+          "say": "arrest",
+          "tip": "Weak /ə/ at the start, then a clear, strong REST."
+        },
+        {
+          "display": "VERdict /ˈvɜːdɪkt/",
+          "say": "verdict",
+          "tip": "Stress the first syllable and make it long: /vɜː/. The second syllable is short and weak."
+        },
+        {
+          "display": "rehabiliTAtion /ˌriːəˌbɪlɪˈteɪʃn/",
+          "say": "rehabilitation",
+          "tip": "Six syllables, but the strongest one is TA, just before -tion."
+        },
+        {
+          "display": "PROtest (noun) /ˈprəʊtest/ · proTEST (verb) /prəˈtest/",
+          "say": "protest",
+          "tip": "Compare: a PROtest in the street, but they proTEST against the law."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "Police suspect that the suspect was the only person in the building.",
+          "stress": "poLICE susPECT that the SUSpect was the ONly PERson in the BUILding.",
+          "tip": "Hear the stress shift: susPECT (verb) and SUSpect (noun).",
+          "difficult": [
+            "suspect",
+            "suspect",
+            "building"
+          ]
+        },
+        {
+          "text": "The defendant refused to testify, so the jury reached a verdict without hearing his story.",
+          "stress": "The deFENdant reFUSed to TESTify, so the JUry REACHed a VERdict without HEARing his STOry.",
+          "tip": "Don't stress the small words (the, to, so, a, his). The stressed syllables carry the rhythm.",
+          "difficult": [
+            "defendant",
+            "testify",
+            "verdict"
+          ]
+        },
+        {
+          "text": "New legislation was introduced to stop drivers from using their phones.",
+          "stress": "NEW legisLAtion was introDUCED to STOP DRIvers from USing their PHONES.",
+          "tip": "Was is weak: /wəz/. The stress is on LA in legislation and DUCED in introduced.",
+          "difficult": [
+            "legislation",
+            "introduced"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "was arrested",
+          "spoken": "/wəz əˈrestɪd/",
+          "note": "In the passive, was, were, been and be are weak and unstressed. The stress is on the participle: was arREStid."
+        },
+        {
+          "written": "has been convicted",
+          "spoken": "/həz bɪn kənˈvɪktɪd/",
+          "note": "'Been' is weak /bɪn/ in British English. Don't give it a long vowel."
+        },
+        {
+          "written": "have to",
+          "spoken": "/ˈhæftə/ ('hafta')",
+          "note": "Informal speech: You have to comply → 'You hafta comply'. Always write have to."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2-10-l1",
+      "title": "Is crime really rising?",
+      "focus": "vocabulary",
+      "difficulty": 5,
+      "minutes": 35,
+      "objectives": [
+        "Use 12 precise words for types of crime and the people involved",
+        "Follow a long article about crime and the fear of crime, and identify the writer's attitude",
+        "Explain the difference between theft, burglary and robbery"
+      ],
+      "warmup": {
+        "intro": "Do you think crime is increasing or decreasing in your town or country? What are you basing your opinion on: the news, personal experience, or official figures? Try the questions below before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which crime involves breaking into a building in order to steal things?",
+            "options": [
+              "fraud",
+              "burglary",
+              "assault",
+              "bribery"
+            ],
+            "answer": 1,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "The article is called 'Is Crime Really Rising?'. What do you think the writer will discuss?",
+            "options": [
+              "How to become a police officer",
+              "The history of prisons",
+              "Why some people believe crime is rising, and whether they are right",
+              "The best way to protect your house"
+            ],
+            "answer": 2,
+            "skill": "reading",
+            "tag": "prediction",
+            "explanation": "The title is a question about whether crime is really increasing."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "theft",
+          "pos": "noun",
+          "ipa": "/θeft/",
+          "definition": "the crime of taking something that belongs to someone else",
+          "mn": "хулгай (гэмт хэрэг)",
+          "examples": [
+            "He was arrested for the theft of a laptop from the library.",
+            "Bicycle theft has fallen in the town since the new cameras were installed."
+          ],
+          "collocations": [
+            "car theft",
+            "petty theft",
+            "the theft of something",
+            "commit theft"
+          ],
+          "synonyms": [
+            "stealing"
+          ],
+          "antonyms": [],
+          "mistake": "'Theft' is the crime; the person is a 'thief' and the verb is 'steal'. Say 'commit theft' or 'a case of theft', not 'make a theft'.",
+          "note": "Theft is the general word. Burglary, robbery and shoplifting are more specific kinds of theft.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "burglary",
+          "pos": "noun",
+          "ipa": "/ˈbɜːɡləri/",
+          "definition": "the crime of breaking into a building to steal things",
+          "mn": "орон сууц, барилга руу нэвтэрч хулгай хийх гэмт хэрэг",
+          "examples": [
+            "There was a burglary on our street last night.",
+            "After the burglary, they installed an alarm and new locks."
+          ],
+          "collocations": [
+            "a burglary at / in",
+            "commit a burglary",
+            "burglary rates",
+            "a burglar alarm"
+          ],
+          "synonyms": [
+            "break-in"
+          ],
+          "antonyms": [],
+          "mistake": "A burglary is a crime against a building. Say 'My house was burgled', not 'My house was robbed'. You rob a person or a bank, but you burgle a house. The person is a 'burglar'.",
+          "note": "The verb is 'burgle' in British English and 'burglarize' in American English.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "robbery",
+          "pos": "noun",
+          "ipa": "/ˈrɒbəri/",
+          "definition": "the crime of stealing from a person or place using force or threats",
+          "mn": "хүч хэрэглэж, заналхийлж дээрэмдэх гэмт хэрэг",
+          "examples": [
+            "Two men were arrested after an armed robbery at a petrol station.",
+            "The bank robbery was filmed by security cameras."
+          ],
+          "collocations": [
+            "armed robbery",
+            "bank robbery",
+            "commit a robbery",
+            "a robbery at"
+          ],
+          "synonyms": [
+            "hold-up"
+          ],
+          "antonyms": [],
+          "mistake": "You rob a person or a place (rob a bank), but you steal things (steal a phone). Say 'I was robbed' (me, the person) or 'My phone was stolen' (the thing), not 'I was robbed my phone'.",
+          "note": "More serious than theft, because force or threats are used against a person.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "fraud",
+          "pos": "noun",
+          "ipa": "/frɔːd/",
+          "definition": "the crime of getting money from people by tricking them",
+          "mn": "залилан, луйвар (гэмт хэрэг)",
+          "examples": [
+            "She was charged with fraud after she took money from elderly customers.",
+            "Online fraud is increasing as more people shop on the internet."
+          ],
+          "collocations": [
+            "commit fraud",
+            "credit-card fraud",
+            "insurance fraud",
+            "a victim of fraud"
+          ],
+          "synonyms": [
+            "swindling"
+          ],
+          "antonyms": [],
+          "mistake": "In general it is uncountable: 'Fraud is a serious crime'. The person who does it is a 'fraudster'. A 'scam' is an informal word for one particular trick.",
+          "note": "'A fraud' can also mean a person who pretends to be something they are not.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "assault",
+          "pos": "noun",
+          "ipa": "/əˈsɔːlt/",
+          "definition": "a violent physical attack on a person",
+          "mn": "халдлага, хүчирхийлэл (биед халдах)",
+          "examples": [
+            "He was charged with assault after the fight outside the club.",
+            "The assault left the victim with a broken arm."
+          ],
+          "collocations": [
+            "a violent assault",
+            "assault on a police officer",
+            "be charged with assault",
+            "physical assault"
+          ],
+          "synonyms": [
+            "attack"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: asSAULT. It is also a verb: 'He assaulted a man'. For words only, use 'insult' or 'abuse', not 'assault'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "shoplifting",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈʃɒplɪftɪŋ/",
+          "definition": "the crime of stealing goods from a shop while pretending to be a customer",
+          "mn": "дэлгүүрээс бараа хулгайлах",
+          "examples": [
+            "Shoplifting costs shops a lot of money every year, and prices rise as a result.",
+            "The teenager was caught shoplifting in a clothes shop."
+          ],
+          "collocations": [
+            "caught shoplifting",
+            "a shoplifter",
+            "shoplifting from a shop",
+            "petty crime"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The person is a 'shoplifter' and the verb is 'shoplift' (regular: shoplifted). Say 'He was caught shoplifting', not 'He was caught to shoplift'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "arson",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈɑːsn/",
+          "definition": "the crime of deliberately setting fire to a building or other property",
+          "mn": "санаатайгаар галдан шатаах гэмт хэрэг",
+          "examples": [
+            "Police suspect arson after the warehouse burned down at night.",
+            "The fire was caused by arson, not by an accident."
+          ],
+          "collocations": [
+            "suspected arson",
+            "an arson attack",
+            "commit arson",
+            "an arsonist"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "The r is silent in the middle: /ˈɑːsn/. Use it only for deliberate fires, not accidents. The criminal is an 'arsonist'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "bribery",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˈbraɪbəri/",
+          "definition": "the crime of giving or taking money or gifts to persuade someone to do something dishonest",
+          "mn": "хээл хахууль өгөх, авах гэмт хэрэг",
+          "examples": [
+            "The official lost his job after being accused of bribery.",
+            "Bribery makes it difficult for honest companies to win contracts."
+          ],
+          "collocations": [
+            "accused of bribery",
+            "bribery and corruption",
+            "a bribery scandal",
+            "take / offer a bribe"
+          ],
+          "synonyms": [
+            "corruption"
+          ],
+          "antonyms": [],
+          "mistake": "'Bribery' is the crime (uncountable). 'A bribe' is the money or gift itself: 'He accepted a bribe'. The verb is 'bribe': 'They bribed the guard'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "offender",
+          "pos": "noun",
+          "ipa": "/əˈfendə/",
+          "definition": "a person who has committed a crime",
+          "mn": "гэмт хэрэгтэн, хууль зөрчигч",
+          "examples": [
+            "Many young offenders are never given help to change their lives.",
+            "The police keep a record of repeat offenders."
+          ],
+          "collocations": [
+            "a young offender",
+            "a first-time offender",
+            "a repeat offender",
+            "a persistent offender"
+          ],
+          "synonyms": [
+            "criminal",
+            "lawbreaker"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: ofFENder. It is a neutral, official word; 'criminal' sounds stronger.",
+          "note": "Related to 'offence' (a crime) and to the verb 'offend', which can also mean 'to upset someone'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "victim",
+          "pos": "noun",
+          "ipa": "/ˈvɪktɪm/",
+          "definition": "a person who has been harmed or injured by a crime, an accident or a disaster",
+          "mn": "хохирогч",
+          "examples": [
+            "The victim of the burglary was an elderly woman living alone.",
+            "Victims of fraud are often too embarrassed to report it."
+          ],
+          "collocations": [
+            "a victim of crime",
+            "fall victim to",
+            "an accident victim",
+            "victim support"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "offender"
+          ],
+          "mistake": "Say 'fall victim to something' (fall victim to a scam), not 'fall in victim'. 'Victim' does not mean a 'sacrifice'.",
+          "note": "For people who have lived through a serious crime, some organisations prefer the word 'survivor'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "witness",
+          "pos": "noun",
+          "ipa": "/ˈwɪtnəs/",
+          "definition": "a person who sees a crime or an accident happen",
+          "mn": "гэрч, үзсэн хүн",
+          "examples": [
+            "A witness saw two men running away from the shop.",
+            "The police are asking witnesses to come forward."
+          ],
+          "collocations": [
+            "a key witness",
+            "a witness to a crime",
+            "a witness statement",
+            "come forward as a witness"
+          ],
+          "synonyms": [
+            "eyewitness",
+            "observer"
+          ],
+          "antonyms": [],
+          "mistake": "The person is a 'witness' (there is no 'witnesser'). As a verb it means to see something happen: 'Many people witnessed the accident'.",
+          "note": "A witness can also be a person who speaks in court about what they know.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "culprit",
+          "pos": "noun",
+          "ipa": "/ˈkʌlprɪt/",
+          "definition": "the person who is responsible for a crime or for something bad",
+          "mn": "буруутан, гэм буруутай этгээд",
+          "examples": [
+            "When the window broke, nobody admitted being the culprit.",
+            "The police are still searching for the culprit."
+          ],
+          "collocations": [
+            "find the culprit",
+            "catch the culprit",
+            "the real culprit",
+            "the main culprit"
+          ],
+          "synonyms": [
+            "guilty party"
+          ],
+          "antonyms": [
+            "innocent person"
+          ],
+          "mistake": "Before a court decides, use 'suspect', not 'culprit': a suspect might be innocent. Say 'the culprit' when it is clear who did it.",
+          "note": "Also used for causes: 'Sugar is the main culprit behind many health problems.'",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-fear-of-crime",
+        "title": "Is Crime Really Rising?",
+        "genre": "article",
+        "text": [
+          "If you read the news every day, you could be forgiven for thinking that the streets are becoming more dangerous. A robbery at a petrol station, a burglary on a quiet street, a shoplifter caught on camera: dramatic stories travel fast. Yet in several countries, official figures suggest that some traditional crimes, such as burglary and car theft, have fallen over recent decades. Why, then, do so many people believe the opposite?",
+          "One reason is how the news works. A peaceful week is not a story, but an armed robbery is. Imagine a medium-sized town that we will call Easterbrook. Police records there show that burglaries have fallen steadily for five years, yet the local newspaper still publishes three burglary stories a month, which is enough to keep residents worried. People remember vivid stories, and they assume that something they hear about often must also happen often.",
+          "It also helps to understand what the words mean. Theft is the general crime of taking something that belongs to someone else, and shoplifting is theft from a shop. A burglary involves entering a building, usually to steal. A robbery is more serious, because the thief uses force or threats against a person. Assault is a physical attack, with or without theft. Because the crimes are different, so are their causes and the ways of preventing them.",
+          "Crime has also changed shape. Some experts argue that, as it has become harder to break into houses and cars, criminals have moved online. Fraud, which means tricking people out of money, is now one of the most common crimes in several countries, but many victims are too embarrassed to report it, so the official picture may be incomplete. Crimes such as bribery are also hard to measure, because everyone involved has a reason to keep quiet.",
+          "The fear of crime has real costs, even when the crime itself is rare. Older people may stay at home after dark, and shoppers may avoid certain streets, which can make a neighbourhood feel emptier and less safe. Research suggests that communities where neighbours know each other, where the streets are well lit and where witnesses are willing to speak to the police tend to feel safer and may find offenders more easily.",
+          "None of this means that crime is not a problem. Every victim deserves help, and every culprit who is never found is a failure of the system. But a sensible response starts with accurate information. Before we decide how worried to be, we should ask not 'What stories have I heard?' but 'What do the figures actually show?'"
+        ],
+        "glossary": [
+          {
+            "term": "you could be forgiven for thinking",
+            "meaning": "it would be understandable if you thought",
+            "mn": "ингэж бодсон ч гайхах зүйлгүй"
+          },
+          {
+            "term": "vivid",
+            "meaning": "very clear and strong in the mind",
+            "mn": "тод, амьд, сэтгэлд хоногшсон"
+          },
+          {
+            "term": "incomplete",
+            "meaning": "not having all the parts",
+            "mn": "дутуу, бүрэн бус"
+          },
+          {
+            "term": "sensible response",
+            "meaning": "a sensible way of reacting to a problem",
+            "mn": "оновчтой хариу арга хэмжээ"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the writer's main point?",
+            "options": [
+              "People often fear crime more than the figures justify, so we need accurate information and a clear understanding of how crime is changing.",
+              "Crime has increased in every country over recent decades.",
+              "The police should publish fewer crime stories.",
+              "Fraud is a much more serious crime than burglary."
+            ],
+            "answer": 0,
+            "explanation": "The article explains why people overestimate crime and ends by asking what the figures actually show."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "According to the article, burglaries in the imaginary town of Easterbrook have increased over five years.",
+            "answer": "false",
+            "explanation": "Paragraph 2: burglaries there have fallen steadily for five years."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer says that a robbery involves force or threats against a person.",
+            "answer": "true",
+            "explanation": "Paragraph 3."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer has been the victim of a burglary.",
+            "answer": "not_given",
+            "explanation": "The writer gives no personal experience."
+          },
+          {
+            "type": "short",
+            "tag": "vocab_context",
+            "prompt": "Which word does the writer use for tricking people out of money?",
+            "answers": [
+              "fraud"
+            ],
+            "explanation": "Paragraph 4: 'Fraud, which means tricking people out of money'."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "People often think crime is {1} than it really is, because the news reports {2} stories. Some crimes, such as fraud, may go unreported because {3} feel embarrassed.",
+            "bank": [
+              "worse",
+              "dramatic",
+              "victims",
+              "culprits",
+              "calmer"
+            ],
+            "answers": [
+              "worse",
+              "dramatic",
+              "victims"
+            ]
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does the writer mention that Easterbrook's newspaper publishes three burglary stories a month?",
+            "options": [
+              "To show that many more burglaries are happening",
+              "To criticise the police in the town",
+              "To show that burglaries are the most common crime",
+              "To show that frequent reporting can keep people worried even when crime is falling"
+            ],
+            "answer": 3,
+            "explanation": "The police figures show a fall, but the stories keep residents worried."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the problem of crime?",
+            "options": [
+              "Dismissive: crime is not a real problem",
+              "Balanced: crime matters, but we should judge it using accurate facts",
+              "Alarmed: crime is out of control",
+              "Indifferent: the writer does not express a view"
+            ],
+            "answer": 1,
+            "explanation": "'None of this means that crime is not a problem… a sensible response starts with accurate information.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 4, 'Crime has also changed shape' means that crime…",
+            "options": [
+              "has become more violent",
+              "is less serious than before",
+              "is harder to prevent in houses",
+              "has taken a different form"
+            ],
+            "answer": 3,
+            "explanation": "The writer goes on to say that criminals have moved online."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Last night there was a ___ in our street: someone broke into three houses while the families were asleep.",
+          "answers": [
+            "burglary"
+          ],
+          "options": [
+            "robbery",
+            "assault",
+            "burglary",
+            "bribery"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the crimes with their meanings.",
+          "pairs": [
+            [
+              "fraud",
+              "getting money by tricking people"
+            ],
+            [
+              "arson",
+              "deliberately setting fire to property"
+            ],
+            [
+              "bribery",
+              "giving money to make someone act dishonestly"
+            ],
+            [
+              "assault",
+              "a violent physical attack"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "My phone was stolen on the bus.",
+            "I was robbed my phone on the bus.",
+            "My phone was robbed on the bus.",
+            "I was stolen my phone on the bus."
+          ],
+          "answer": 0,
+          "explanation": "You steal things, and you rob people."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A police officer asked the ___ to describe the man she saw running away from the shop.",
+          "answers": [
+            "witness"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Someone who 'falls victim to' a scam…",
+          "options": [
+            "organises it",
+            "reports it to the police",
+            "is tricked by it",
+            "refuses to believe it"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "prompt": "According to the article, what helps communities to feel safer?",
+          "options": [
+            "Stronger locks on every door",
+            "Neighbours who know each other, good street lighting and witnesses willing to talk to the police",
+            "Fewer newspapers",
+            "More shops that stay open at night"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-10-l2",
+      "title": "Having it done properly",
+      "focus": "grammar",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Use have / get + object + past participle for services and unpleasant experiences",
+        "Choose between have someone do, get someone to do and have something done",
+        "Use 9 words for laws, lawyers and legal action",
+        "Describe something you had done by someone else"
+      ],
+      "warmup": {
+        "intro": "Think about the last time you paid someone to do something for you: cut your hair, repair a phone, check a document. Did you do it yourself, or did you have it done? Try the questions below.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence means that someone else repaired the speaker's phone?",
+            "options": [
+              "I repaired my phone.",
+              "I was repairing my phone.",
+              "My phone repaired.",
+              "I had my phone repaired."
+            ],
+            "answer": 3,
+            "skill": "grammar"
+          },
+          {
+            "type": "mcq",
+            "prompt": "In Britain, which kind of lawyer usually gives legal advice and prepares documents, such as contracts?",
+            "options": [
+              "a solicitor",
+              "a juror",
+              "a witness",
+              "a culprit"
+            ],
+            "answer": 0,
+            "skill": "vocabulary"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "legislation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌledʒɪsˈleɪʃn/",
+          "definition": "laws that are made by a government",
+          "mn": "хууль тогтоомж, батлагдсан хууль",
+          "examples": [
+            "The government has introduced new legislation to protect tenants.",
+            "Legislation on data protection differs from country to country."
+          ],
+          "collocations": [
+            "pass legislation",
+            "introduce new legislation",
+            "tough legislation",
+            "legislation against / on something"
+          ],
+          "synonyms": [
+            "laws"
+          ],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'new legislation' or 'a new law / a new piece of legislation', not 'a new legislation'. The stress is on LA: legisLAtion.",
+          "note": "Formal. In everyday speech people say 'law' or 'laws'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "enforce",
+          "pos": "verb",
+          "ipa": "/ɪnˈfɔːs/",
+          "definition": "to make people obey a law or a rule",
+          "mn": "хууль, дүрмийг мөрдүүлэх, хэрэгжүүлэх",
+          "examples": [
+            "Police find it hard to enforce the speed limit on empty roads.",
+            "The rules are not enforced strictly in our school."
+          ],
+          "collocations": [
+            "enforce the law",
+            "strictly enforced",
+            "enforce a ban",
+            "law enforcement"
+          ],
+          "synonyms": [
+            "apply",
+            "impose"
+          ],
+          "antonyms": [],
+          "mistake": "The object must be a law or a rule: 'enforce the law'. Don't say 'enforce people to obey'. For people, use 'force' or 'make': 'force people to obey'.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "loophole",
+          "pos": "noun",
+          "ipa": "/ˈluːphəʊl/",
+          "definition": "a gap or mistake in a law that allows people to avoid obeying it",
+          "mn": "хуулийн цоорхой",
+          "examples": [
+            "Some companies use a loophole in the law to avoid paying tax.",
+            "The government promised to close the loophole."
+          ],
+          "collocations": [
+            "exploit a loophole",
+            "close a loophole",
+            "a legal loophole",
+            "a loophole in the law"
+          ],
+          "synonyms": [
+            "gap"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'a loophole in the law', not 'a loophole of the law'.",
+          "note": "Usually used when people find a clever way to avoid a rule without exactly breaking it.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "sue",
+          "pos": "verb",
+          "ipa": "/suː/",
+          "definition": "to take legal action against someone, usually to get money from them",
+          "mn": "шүүхэд нэхэмжлэл гаргах, шүүхэд өгөх",
+          "examples": [
+            "She sued the company after she slipped on a wet floor in their shop.",
+            "He threatened to sue the newspaper for printing false stories."
+          ],
+          "collocations": [
+            "sue someone for something",
+            "threaten to sue",
+            "sue for damages",
+            "sue for compensation"
+          ],
+          "synonyms": [
+            "take to court"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'sue someone for something' (sue him for damages), not 'sue against him' or 'sue to him'. The verb already means 'take action against'.",
+          "note": "Mostly for money disputes (civil cases). For crimes, the police 'charge' someone; you don't 'sue' a criminal.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "solicitor",
+          "pos": "noun",
+          "ipa": "/səˈlɪsɪtə/",
+          "definition": "in Britain, a lawyer who gives legal advice, prepares documents and speaks for people in some courts",
+          "mn": "хуульч, хууль зүйн зөвлөх (Британид зөвлөгөө өгч баримт бичиг бэлтгэдэг хуульч)",
+          "examples": [
+            "We asked a solicitor to check the contract before we signed it.",
+            "Her solicitor advised her not to say anything to the police."
+          ],
+          "collocations": [
+            "consult a solicitor",
+            "a family solicitor",
+            "a solicitor's letter",
+            "instruct a solicitor"
+          ],
+          "synonyms": [
+            "lawyer"
+          ],
+          "antonyms": [],
+          "mistake": "'Lawyer' is the general word. 'Solicitor' is a specific job, mainly in Britain and some other countries; in the US people say 'attorney' or 'lawyer'. Note the spelling: -or.",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "barrister",
+          "pos": "noun",
+          "ipa": "/ˈbærɪstə/",
+          "definition": "in England and Wales, a lawyer who speaks for people in the higher courts",
+          "mn": "өмгөөлөгч (Англи, Уэльст дээд шүүхэд өмгөөлөх эрхтэй хуульч)",
+          "examples": [
+            "The barrister spoke for two hours in defence of her client.",
+            "A solicitor often hires a barrister for a serious trial."
+          ],
+          "collocations": [
+            "a leading barrister",
+            "instruct a barrister",
+            "a defence barrister",
+            "a barrister in court"
+          ],
+          "synonyms": [
+            "advocate"
+          ],
+          "antonyms": [],
+          "mistake": "Don't mix up barrister and solicitor. The stress is on the first syllable: BARrister. In most other countries one word, 'lawyer', covers both jobs.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "abolish",
+          "pos": "verb",
+          "ipa": "/əˈbɒlɪʃ/",
+          "definition": "to officially end a law, a system or a custom",
+          "mn": "хууль, тогтолцоог албан ёсоор халах, цуцлах",
+          "examples": [
+            "Slavery was abolished in the British Empire in the 1830s.",
+            "The council voted to abolish the old parking charges."
+          ],
+          "collocations": [
+            "abolish a law",
+            "abolish a system",
+            "abolish a tax",
+            "call for something to be abolished"
+          ],
+          "synonyms": [
+            "end",
+            "scrap"
+          ],
+          "antonyms": [
+            "introduce"
+          ],
+          "mistake": "'Abolish' is for laws, systems and customs, not for objects or people. You 'destroy' a building and 'abolish' a law. The noun is 'abolition'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "breach",
+          "pos": "noun / verb",
+          "ipa": "/briːtʃ/",
+          "definition": "(noun) an act of breaking a law, rule or agreement; (verb) to break it",
+          "mn": "зөрчил, зөрчих (хууль, дүрэм, гэрээ)",
+          "examples": [
+            "The company breached the contract by delivering the goods late.",
+            "Reading someone's private emails is a breach of privacy."
+          ],
+          "collocations": [
+            "a breach of contract",
+            "a breach of security",
+            "breach the rules",
+            "a serious breach"
+          ],
+          "synonyms": [
+            "violation",
+            "violate"
+          ],
+          "antonyms": [
+            "comply with"
+          ],
+          "mistake": "It is pronounced /briːtʃ/ with a long vowel; don't confuse it with 'beach' /biːtʃ/. Say 'a breach of contract', not 'a breach to the contract'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "comply",
+          "pos": "verb",
+          "ipa": "/kəmˈplaɪ/",
+          "definition": "to obey a rule, a law or an order",
+          "mn": "дүрэм, хууль, захиалгыг дагаж мөрдөх, биелүүлэх",
+          "examples": [
+            "All restaurants must comply with health and safety regulations.",
+            "He refused to comply with the court's order."
+          ],
+          "collocations": [
+            "comply with the law",
+            "fail to comply",
+            "comply with regulations",
+            "fully comply"
+          ],
+          "synonyms": [
+            "obey",
+            "follow"
+          ],
+          "antonyms": [
+            "breach",
+            "disobey"
+          ],
+          "mistake": "Always use 'with': 'comply with the rules', not 'comply the rules'. Mongolian 'дагаж мөрдөх' takes a direct object, but English needs 'with'.",
+          "note": "Formal. The noun is 'compliance'.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "causative-have-get",
+      "speaking": {
+        "id": "s-had-it-done",
+        "type": "describe",
+        "prompt": "Describe something you had done by someone else (a repair, a haircut, a check-up, work on your home), or an unpleasant thing that happened to you or someone you know (a stolen bag, a damaged car). Use at least four have / get + object + past participle structures.",
+        "promptMn": "Өөр хүнээр хийлгэсэн зүйлээ (засвар, үс засалт, үзлэг, байшингийн ажил) эсвэл өөрт, эсвэл таньдаг хүндээ тохиолдсон таагүй явдлыг (хулгайд алдсан цүнх, эвдэрсэн машин) дүрсэл. Дор хаяж дөрвөн have / get + тусагдахуун + past participle бүтэц хэрэглэ.",
+        "points": [
+          "What you had done, and why",
+          "Who did it and how long it took",
+          "A problem or surprise",
+          "How much it cost, or how you felt",
+          "What you will have done next"
+        ],
+        "phrases": [
+          "I had my … repaired / checked / cut…",
+          "I got … done in one trip.",
+          "I managed to get them to…",
+          "I'm having … done next week.",
+          "I should have had it done earlier."
+        ],
+        "targetWords": [
+          "legislation",
+          "enforce",
+          "sue",
+          "solicitor",
+          "comply"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "Last month I had my laptop repaired, and it turned out to be quite an adventure. The screen had been cracked since I dropped it in the spring, but I kept putting it off. Finally I took it to a small repair shop near the station. The technician said he could get it fixed in two days, which surprised me. I also had the battery replaced, because it was running out so quickly. While I was waiting, I had my hair cut at the barber's next door, so I got two jobs done in one trip. When I collected the laptop, I got him to show me what he had done. It cost more than I expected, but I'm glad I didn't try to do it myself. Next week I'm having the heating checked, because I want to be sure that it works before winter."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The police find it difficult to ___ the new law at weekends because there are too few officers.",
+          "answers": [
+            "enforce"
+          ],
+          "options": [
+            "abolish",
+            "sue",
+            "breach",
+            "enforce"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A 'loophole' in a law is…",
+          "options": [
+            "a punishment for breaking it",
+            "a new law that replaces an old one",
+            "a gap that lets people avoid it",
+            "a judge who explains it"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "legislation",
+              "laws made by a government"
+            ],
+            [
+              "solicitor",
+              "a lawyer who gives advice and prepares documents (UK)"
+            ],
+            [
+              "barrister",
+              "a lawyer who speaks in the higher courts (England and Wales)"
+            ],
+            [
+              "sue",
+              "take legal action to get money"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "All drivers must ___ with the speed limit.",
+          "answers": [
+            "comply"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence means that something unpleasant happened to him?",
+          "options": [
+            "He had his car stolen.",
+            "He had his car washed.",
+            "He had his car serviced.",
+            "He had his car painted."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "She is going to get painted her house.",
+          "answers": [
+            "She is going to have her house painted.",
+            "She is going to get her house painted.",
+            "She's going to have her house painted.",
+            "She's going to get her house painted."
+          ],
+          "explanation": "Have / get + object + past participle."
+        }
+      ]
+    },
+    {
+      "id": "b2-10-l3",
+      "title": "Twelve strangers in a room",
+      "focus": "listening",
+      "difficulty": 6,
+      "minutes": 35,
+      "objectives": [
+        "Follow a natural-speed radio interview about serving on a jury",
+        "Use 9 words for arrests, trials and verdicts",
+        "Stress noun and verb forms of legal words correctly (CONvict / conVICT)",
+        "Discuss how crime can be reduced in a city"
+      ],
+      "warmup": {
+        "intro": "In many countries, ordinary citizens can be called to serve on a jury and decide whether a person is guilty. Would you want to do it? What would be the hardest part?",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "At the end of a trial, a jury gives its…",
+            "options": [
+              "bail",
+              "verdict",
+              "fine",
+              "arrest"
+            ],
+            "answer": 1,
+            "skill": "vocabulary"
+          },
+          {
+            "type": "mcq",
+            "prompt": "You are going to hear an interview with a woman who served on a jury. What will she probably talk about?",
+            "options": [
+              "Her experience of a trial and how she felt about it",
+              "How to become a police officer",
+              "How to open a business",
+              "Why she moved house"
+            ],
+            "answer": 0,
+            "skill": "listening",
+            "tag": "prediction"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "arrest",
+          "pos": "verb / noun",
+          "ipa": "/əˈrest/",
+          "definition": "(verb) to take someone to a police station because you think they have committed a crime",
+          "mn": "баривчлах, цагдаад авч явах",
+          "examples": [
+            "Police arrested two men outside the shop.",
+            "He was arrested on suspicion of fraud."
+          ],
+          "collocations": [
+            "arrest someone for / on suspicion of",
+            "make an arrest",
+            "under arrest",
+            "be arrested"
+          ],
+          "synonyms": [
+            "detain"
+          ],
+          "antonyms": [
+            "release"
+          ],
+          "mistake": "Only the police or other authorities can arrest. Say 'arrested for stealing' or 'on suspicion of theft'. The stress is on the second syllable: arREST.",
+          "note": "An arrest is not a punishment: a person who has been arrested may be released, or may later go on trial.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "trial",
+          "pos": "noun",
+          "ipa": "/ˈtraɪəl/",
+          "definition": "the formal process in a court in which a judge and sometimes a jury decide whether someone is guilty",
+          "mn": "шүүх хурал, шүүх хуралдаан",
+          "examples": [
+            "The trial lasted three weeks.",
+            "She will stand trial next month for fraud."
+          ],
+          "collocations": [
+            "stand trial",
+            "go on trial",
+            "a fair trial",
+            "trial by jury"
+          ],
+          "synonyms": [
+            "court case"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'stand trial' or 'be on trial', not 'make a trial'. 'Trial' also means a test of something new, as in a 'clinical trial'.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "jury",
+          "pos": "noun",
+          "ipa": "/ˈdʒʊəri/",
+          "definition": "a group of ordinary people (twelve in many courts) who listen to a case and decide on a verdict",
+          "mn": "тангарагтны шүүгч нар, тангарагтан",
+          "examples": [
+            "The jury listened carefully to the witnesses.",
+            "A jury of twelve decided the case."
+          ],
+          "collocations": [
+            "jury service",
+            "serve on a jury",
+            "the jury returned a verdict",
+            "trial by jury"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "One member is a 'juror'; the plural of jury is 'juries'. In British English the group can take a singular or a plural verb: 'The jury is / are considering the evidence.'",
+          "note": "Not every country uses juries. In some systems, judges alone decide the verdict.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "defendant",
+          "pos": "noun",
+          "ipa": "/dɪˈfendənt/",
+          "definition": "the person who is accused of a crime or sued in a court",
+          "mn": "яллагдагч, шүүгдэгч",
+          "examples": [
+            "The defendant denied all the charges.",
+            "The defendant sat quietly while the witness spoke."
+          ],
+          "collocations": [
+            "the defendant denies",
+            "the defendant's lawyer",
+            "a defendant in a trial",
+            "the defence of the defendant"
+          ],
+          "synonyms": [
+            "the accused"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the second syllable: deFENdant. Don't confuse 'defendant' (the person) with 'defence' (the arguments in favour of the person).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "testify",
+          "pos": "verb",
+          "ipa": "/ˈtestɪfaɪ/",
+          "definition": "to say in a court of law what you know or saw",
+          "mn": "шүүхэд мэдүүлэг өгөх, гэрчлэх",
+          "examples": [
+            "Three neighbours testified that they had heard shouting.",
+            "He refused to testify against his brother."
+          ],
+          "collocations": [
+            "testify in court",
+            "testify against someone",
+            "testify that…",
+            "be called to testify"
+          ],
+          "synonyms": [
+            "give evidence"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is 'testimony' /ˈtestɪməni/ (uncountable), not 'a testify'. Say 'testify against / for someone'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "verdict",
+          "pos": "noun",
+          "ipa": "/ˈvɜːdɪkt/",
+          "definition": "the decision of a jury or judge at the end of a trial about whether someone is guilty or not guilty",
+          "mn": "шүүхийн шийдвэр, тангарагтны дүгнэлт (гэм буруутай эсэх)",
+          "examples": [
+            "The jury took two days to reach a verdict.",
+            "The verdict was announced at noon."
+          ],
+          "collocations": [
+            "reach a verdict",
+            "a guilty / not guilty verdict",
+            "return a verdict",
+            "a unanimous verdict"
+          ],
+          "synonyms": [
+            "ruling"
+          ],
+          "antonyms": [],
+          "mistake": "A verdict (guilty or not guilty) is not the same as a sentence (the punishment). A jury gives a verdict; a judge passes a sentence.",
+          "note": "Also used outside courts: 'The public's verdict on the new film was very positive.'",
+          "level": "B2",
+          "difficulty": 4
+        },
+        {
+          "word": "convict",
+          "pos": "verb",
+          "ipa": "/kənˈvɪkt/",
+          "definition": "to decide in a court of law that someone is guilty of a crime",
+          "mn": "гэм буруутайд тооцох, ялтай болгох",
+          "examples": [
+            "He was convicted of fraud after a two-week trial.",
+            "A person can only be convicted if the evidence is strong enough."
+          ],
+          "collocations": [
+            "convicted of a crime",
+            "be convicted of theft",
+            "a convicted criminal",
+            "wrongly convicted"
+          ],
+          "synonyms": [
+            "find guilty"
+          ],
+          "antonyms": [
+            "acquit"
+          ],
+          "mistake": "The verb is conVICT /kənˈvɪkt/; the noun is CONvict /ˈkɒnvɪkt/ (a person in prison). Say 'convicted of burglary', not 'convicted for'.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "acquit",
+          "pos": "verb",
+          "ipa": "/əˈkwɪt/",
+          "definition": "to decide in a court of law that someone is not guilty",
+          "mn": "цагаатгах, гэм буруугүй гэж шийдэх",
+          "examples": [
+            "A jury should acquit the defendant if it is not sure that he is guilty.",
+            "He was acquitted of all the charges."
+          ],
+          "collocations": [
+            "acquitted of a crime",
+            "be acquitted",
+            "an acquittal",
+            "acquit someone of fraud"
+          ],
+          "synonyms": [
+            "find not guilty"
+          ],
+          "antonyms": [
+            "convict"
+          ],
+          "mistake": "Double the t in the past form: 'acquitted'. Say 'acquitted of a crime', not 'acquitted from'. Don't use 'release' for the court's decision.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "bail",
+          "pos": "noun (uncountable)",
+          "ipa": "/beɪl/",
+          "definition": "money that a person pays to a court so that they can stay free until their trial",
+          "mn": "батлан даалт (шүүх хурал хүртэл суллагдахын тулд тавьдаг барьцаа)",
+          "examples": [
+            "The judge granted him bail, but he must stay at home at night.",
+            "She was released on bail of five thousand pounds."
+          ],
+          "collocations": [
+            "grant bail",
+            "be released on bail",
+            "refuse bail",
+            "bail conditions"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: 'He was refused bail', not 'a bail'. Don't confuse bail with a 'fine': bail is usually returned if the person attends court, while a fine is a punishment.",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "listening": {
+        "id": "l-jury-service",
+        "title": "Three weeks on a jury",
+        "kind": "interview",
+        "context": "On a radio programme, the presenter Tom talks to Karen Doyle about her three weeks of jury service at a fraud trial in England.",
+        "speakers": [
+          {
+            "name": "Tom",
+            "voice": "male",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Karen",
+            "voice": "female",
+            "accent": "en-GB"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Tom",
+            "text": "My guest today has done something that many of us hope we'll never be asked to do. Karen Doyle spent three weeks on a jury. Karen, welcome."
+          },
+          {
+            "speaker": "Karen",
+            "text": "Thanks, Tom. Yes, it was quite an experience, I have to say."
+          },
+          {
+            "speaker": "Tom",
+            "text": "How did it begin? A letter?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "That's right, a letter through the door. I'd just had my kitchen redone, and I'd booked a holiday, so honestly my first reaction was, 'Oh no, not now.' But it's a legal duty, so I got my boss to agree, and I turned up at the court on the Monday."
+          },
+          {
+            "speaker": "Tom",
+            "text": "And what was the case?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "I can't give details, obviously, but it was a fraud trial. The defendant had been arrested after several elderly customers said they'd paid for building work that was never done."
+          },
+          {
+            "speaker": "Tom",
+            "text": "So what's the day like for a juror?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "Mostly waiting, to be honest, and then a lot of listening. Twelve strangers in a room, and we were told very clearly: you decide only on the evidence you hear in court, not on what you've read online or what you think of the person. The witnesses testified one by one, and the lawyers questioned them. Some days I came home exhausted."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Was it hard to reach a verdict?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "Very. At the start we were split almost down the middle. Some people said that the defendant was obviously guilty. Others said that there wasn't enough proof to convict him, and that it's better to acquit someone than to convict an innocent person. We argued for two days, politely, mostly."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Did that change how you saw the system?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "Completely. Before, I thought it was just lawyers and judges. Now I understand why people say a fair trial matters so much. You really feel the weight of it when somebody's future depends on what you decide."
+          },
+          {
+            "speaker": "Tom",
+            "text": "And did you reach a verdict in the end?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "We did. It was read out in court, and then it was over. I can't tell you what was said in the jury room, because that's against the rules, but I walked out feeling that we'd taken it seriously."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Would you do it again?"
+          },
+          {
+            "speaker": "Karen",
+            "text": "I would, yes, although I'd rather they didn't send the letter in the middle of my holiday season!"
+          },
+          {
+            "speaker": "Tom",
+            "text": "Karen Doyle, thank you very much."
+          },
+          {
+            "speaker": "Karen",
+            "text": "Thank you, Tom."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the interview mainly about?",
+            "options": [
+              "How to become a lawyer",
+              "Why fraud is increasing",
+              "How to avoid being called for jury service",
+              "Karen's experience of serving on a jury"
+            ],
+            "answer": 3
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "How does Karen feel about the experience in the end?",
+            "options": [
+              "She regrets that she took part.",
+              "She thinks that juries should be abolished.",
+              "She thinks that it was serious and important, and she would do it again.",
+              "She is angry that her boss let her go."
+            ],
+            "answer": 2,
+            "explanation": "'We'd taken it seriously.' 'I would, yes.'"
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "How was Karen called for jury service?",
+            "options": [
+              "By a phone call",
+              "By a letter",
+              "By an email",
+              "By a visit from the police"
+            ],
+            "answer": 1
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Karen was delighted when she received the letter.",
+            "answer": "false",
+            "explanation": "'My first reaction was, Oh no, not now.'"
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "What kind of trial was it?",
+            "answers": [
+              "a fraud trial",
+              "fraud",
+              "fraud trial"
+            ],
+            "explanation": "'It was a fraud trial.'"
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What were the jurors told to base their decision on?",
+            "options": [
+              "Only the evidence they heard in court",
+              "What they had read about the case online",
+              "Their opinion of the defendant",
+              "The advice of the lawyers"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "At the start of the discussion, the jury was split almost evenly.",
+            "answer": "true",
+            "explanation": "'We were split almost down the middle.'"
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "Some jurors said it is better to ___ someone than to convict an innocent person.",
+            "answers": [
+              "acquit"
+            ]
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The defendant was released on bail during the trial.",
+            "answer": "not_given",
+            "explanation": "Bail is not mentioned."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "a legal duty",
+            "meaning": "something the law says you must do",
+            "mn": "хуулиар хүлээсэн үүрэг"
+          },
+          {
+            "phrase": "turn up",
+            "meaning": "to arrive, especially when you are expected",
+            "mn": "ирэх, ирж хүрэх"
+          },
+          {
+            "phrase": "split down the middle",
+            "meaning": "divided into two equal groups with different opinions",
+            "mn": "яг хоёр тэнцүү хэсэг болон хуваагдах"
+          },
+          {
+            "phrase": "feel the weight of it",
+            "meaning": "feel how serious and important a responsibility is",
+            "mn": "хариуцлагын ачааг мэдрэх"
+          }
+        ]
+      },
+      "pronunciation": "legal-word-stress",
+      "speaking": {
+        "id": "s-reduce-crime",
+        "type": "discussion",
+        "prompt": "What is the best way to reduce crime in a big city? Consider options such as more police, tougher punishments, better street lighting and cameras, and programmes for young people. Say which you think would work best and why, and mention one problem with your choice.",
+        "promptMn": "Томоохон хотод гэмт хэргийг бууруулах хамгийн сайн арга юу вэ? Цагдаа нэмэх, хатуу шийтгэл, гудамжны гэрэлтүүлэг, камер, залуучуудын хөтөлбөр зэрэг хувилбарыг авч үз. Аль нь хамгийн үр дүнтэй гэж боддогоо, яагаад гэдгийг хэл, мөн сонголтынхоо нэг сул талыг дурд.",
+        "points": [
+          "Your main idea",
+          "Why it would work",
+          "Another option and why it may be weaker",
+          "A possible problem with your choice",
+          "A balanced conclusion"
+        ],
+        "phrases": [
+          "In my view, the most effective way is…",
+          "One reason for this is that…",
+          "Admittedly, …",
+          "Another option would be…, but…",
+          "On balance, I'd say…"
+        ],
+        "targetWords": [
+          "offender",
+          "victim",
+          "witness",
+          "enforce",
+          "legislation",
+          "arrest"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 150,
+        "sample": "In my view, the most effective way to reduce crime is to prevent it before it starts, for example with good street lighting and programmes for young people. One reason for this is that many offenders are young people who have nothing to do in the evenings, and activities can give them a better future. Another option would be tougher punishments, but I'm not convinced that they work, because people who commit crimes rarely think they will be caught. What matters more is that crimes are noticed: cameras, good lighting and neighbours who are willing to act as witnesses can all make a difference. Admittedly, cameras can be expensive, and some people worry about privacy. And of course the police still need to enforce the law fairly. On balance, I'd say that a mixture of prevention and reliable enforcement works best, because it protects victims and helps offenders to change."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "After a two-week trial, the jury returned a not guilty ___.",
+          "answers": [
+            "verdict"
+          ],
+          "options": [
+            "bail",
+            "arrest",
+            "trial",
+            "verdict"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "arrest",
+              "take a suspect to the police station"
+            ],
+            [
+              "testify",
+              "say in court what you know"
+            ],
+            [
+              "acquit",
+              "decide that someone is not guilty"
+            ],
+            [
+              "bail",
+              "money paid to stay free until the trial"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "In which sentence is 'convict' stressed on the second syllable?",
+          "options": [
+            "The convict escaped from prison.",
+            "The jury will convict him if the evidence is strong.",
+            "A convict is a person in prison.",
+            "The convict wore a grey uniform."
+          ],
+          "answer": 1,
+          "explanation": "The verb is conVICT; the noun is CONvict."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "She was ___ of all charges, so she was free to leave the court.",
+          "answers": [
+            "acquitted"
+          ]
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "prompt": "Karen says that jurors must decide only on the evidence they hear in court.",
+          "answer": "true"
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If a defendant is 'released on bail', he…",
+          "options": [
+            "is found not guilty",
+            "has been sent to prison",
+            "can stay free until the trial",
+            "must pay a fine as punishment"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2-10-l4",
+      "title": "Punishment or rehabilitation?",
+      "focus": "writing",
+      "difficulty": 6,
+      "minutes": 40,
+      "objectives": [
+        "Use 9 words for punishment, prison alternatives and rehabilitation",
+        "Use passives with modals, passive infinitives and gerunds, and the get-passive appropriately",
+        "Use natural phrases for justice and fairness in debates and essays",
+        "Write a balanced opinion essay about punishment and rehabilitation (220–260 words)"
+      ],
+      "warmup": {
+        "intro": "What should be the main purpose of a prison: to punish people, to protect society, or to help offenders change? Think about your own opinion before you read about the language of justice.",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "Offenders must punish.",
+              "Offenders must been punished.",
+              "Offenders must be punish.",
+              "Offenders must be punished."
+            ],
+            "answer": 3,
+            "skill": "grammar"
+          },
+          {
+            "type": "mcq",
+            "prompt": "In an opinion essay, which phrase introduces the opposite point of view?",
+            "options": [
+              "In conclusion,",
+              "For instance,",
+              "However,",
+              "In addition,"
+            ],
+            "answer": 2,
+            "skill": "writing",
+            "tag": "register"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "sentence",
+          "pos": "noun / verb",
+          "ipa": "/ˈsentəns/",
+          "definition": "(noun) the punishment that a judge gives to someone who has been found guilty; (verb) to give someone this punishment",
+          "mn": "ял, шийтгэл; ял оноох",
+          "examples": [
+            "The judge gave him a two-year prison sentence.",
+            "She was sentenced to two hundred hours of community service."
+          ],
+          "collocations": [
+            "a prison sentence",
+            "a suspended sentence",
+            "serve a sentence",
+            "a life sentence"
+          ],
+          "synonyms": [
+            "punishment"
+          ],
+          "antonyms": [
+            "acquittal"
+          ],
+          "mistake": "A sentence is the punishment; the verdict is the decision about guilt. Say 'sentenced to five years', not 'sentenced five years'.",
+          "note": "The same word means a group of words with a verb, so the context shows which meaning is intended.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "fine",
+          "pos": "noun / verb",
+          "ipa": "/faɪn/",
+          "definition": "(noun) money that you must pay as a punishment for breaking a law; (verb) to make someone pay it",
+          "mn": "торгууль; торгох",
+          "examples": [
+            "He received a heavy fine for parking in front of the hospital.",
+            "The company was fined for polluting the river."
+          ],
+          "collocations": [
+            "pay a fine",
+            "a parking fine",
+            "a heavy fine",
+            "be fined for something"
+          ],
+          "synonyms": [
+            "penalty"
+          ],
+          "antonyms": [],
+          "mistake": "Say 'I got a fine' or 'I was fined £50'. Don't confuse this noun with 'fine' meaning 'OK', or with 'fee', which is a payment for a service.",
+          "level": "B2",
+          "difficulty": 3
+        },
+        {
+          "word": "imprisonment",
+          "pos": "noun (uncountable)",
+          "ipa": "/ɪmˈprɪznmənt/",
+          "definition": "the state of being kept in prison as a punishment",
+          "mn": "хорих ял, хоригдох байдал",
+          "examples": [
+            "The crime carries a maximum penalty of ten years' imprisonment.",
+            "Many experts believe that imprisonment should be used only for serious crimes."
+          ],
+          "collocations": [
+            "life imprisonment",
+            "a term of imprisonment",
+            "sentenced to imprisonment",
+            "wrongful imprisonment"
+          ],
+          "synonyms": [
+            "jail time"
+          ],
+          "antonyms": [
+            "release"
+          ],
+          "mistake": "It is uncountable: 'five years' imprisonment', not 'five imprisonments'. The verb is 'imprison'; in speech people usually say 'prison' or 'jail'.",
+          "note": "Formal. In everyday speech: 'He got five years in prison.'",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "community service",
+          "pos": "noun (uncountable)",
+          "ipa": "/kəˌmjuːnəti ˈsɜːvɪs/",
+          "definition": "unpaid work that an offender does to help the community, instead of going to prison",
+          "mn": "хорих ялын оронд олон нийтэд тустай ажил хийх ял",
+          "examples": [
+            "The teenagers were given one hundred hours of community service for vandalism.",
+            "Community service lets offenders repair some of the harm they have caused."
+          ],
+          "collocations": [
+            "do community service",
+            "sentenced to community service",
+            "hours of community service",
+            "a community service order"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "imprisonment"
+          ],
+          "mistake": "Don't say 'social service' for this. 'Social services' are government departments that help families. The punishment is 'community service' (uncountable).",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "probation",
+          "pos": "noun (uncountable)",
+          "ipa": "/prəˈbeɪʃn/",
+          "definition": "a period when an offender is allowed to stay out of prison if they behave well and meet an officer regularly",
+          "mn": "хорихын оронд тэнсэн харгалзах хугацаа",
+          "examples": [
+            "She was given two years' probation instead of a prison sentence.",
+            "He must meet his probation officer every week."
+          ],
+          "collocations": [
+            "be on probation",
+            "a probation officer",
+            "put someone on probation",
+            "a probation period"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "In crime, probation is an alternative to prison: the person lives at home but is supervised. In a job, a 'probation period' is a trial period at the start of employment.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "deterrent",
+          "pos": "noun",
+          "ipa": "/dɪˈterənt/",
+          "definition": "something that makes people afraid to do something because of what may happen to them",
+          "mn": "гэмт хэрэг үйлдэхээс айлган сэргийлэх хүчин зүйл",
+          "examples": [
+            "Many people believe that heavy fines act as a deterrent to dangerous driving.",
+            "Cameras on the street can be an effective deterrent against theft."
+          ],
+          "collocations": [
+            "act as a deterrent",
+            "a powerful deterrent",
+            "a deterrent to / against crime",
+            "a deterrent effect"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "incentive"
+          ],
+          "mistake": "Say 'a deterrent to / against crime'. The verb is 'deter' /dɪˈtɜː/: 'Cameras deter thieves' or 'deter someone from doing something'.",
+          "level": "B2+",
+          "difficulty": 5
+        },
+        {
+          "word": "rehabilitation",
+          "pos": "noun (uncountable)",
+          "ipa": "/ˌriːəˌbɪlɪˈteɪʃn/",
+          "definition": "the process of helping someone return to a normal life after prison, illness or addiction",
+          "mn": "нийгэмд эргэн нэгтгэх, нөхөн сэргээх, хүмүүжүүлэн засах үйл явц",
+          "examples": [
+            "Rehabilitation programmes teach prisoners skills so that they can find work after release.",
+            "The aim of the system should be rehabilitation, not only punishment."
+          ],
+          "collocations": [
+            "a rehabilitation programme",
+            "focus on rehabilitation",
+            "the rehabilitation of offenders",
+            "a rehabilitation centre"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "punishment"
+          ],
+          "mistake": "The stress is on TA: rehabiliTAtion. The verb is 'rehabilitate'. Informal 'rehab' means a treatment centre, for example for drug addiction.",
+          "level": "B2+",
+          "difficulty": 5
+        },
+        {
+          "word": "reoffend",
+          "pos": "verb",
+          "ipa": "/ˌriːəˈfend/",
+          "definition": "to commit another crime after being punished for an earlier one",
+          "mn": "дахин гэмт хэрэг үйлдэх",
+          "examples": [
+            "Some studies suggest that prisoners who learn a trade are less likely to reoffend.",
+            "Some young offenders reoffend soon after their release."
+          ],
+          "collocations": [
+            "likely to reoffend",
+            "reoffend after release",
+            "the risk of reoffending",
+            "reoffending rates"
+          ],
+          "synonyms": [
+            "commit another crime"
+          ],
+          "antonyms": [],
+          "mistake": "It has no object: 'He reoffended', not 'He reoffended a crime'. The noun is 'reoffending', and a person who does it is a 'repeat offender'.",
+          "level": "B2+",
+          "difficulty": 5
+        },
+        {
+          "word": "lenient",
+          "pos": "adjective",
+          "ipa": "/ˈliːniənt/",
+          "definition": "not strict; giving a mild punishment or little criticism",
+          "mn": "зөөлөн, хэт нялуун, хөнгөн ял өгдөг",
+          "examples": [
+            "Many people think that the judge was too lenient with the thieves.",
+            "Our teacher is quite lenient about homework deadlines."
+          ],
+          "collocations": [
+            "a lenient sentence",
+            "too lenient",
+            "lenient with / towards someone",
+            "a lenient attitude"
+          ],
+          "synonyms": [
+            "merciful",
+            "soft"
+          ],
+          "antonyms": [
+            "strict",
+            "harsh",
+            "severe"
+          ],
+          "mistake": "'Lenient' describes how someone applies rules or punishment, not a kind personality. For a kind person say 'kind' or 'gentle'. The noun is 'leniency'.",
+          "note": "Often used critically: 'The sentence was far too lenient.'",
+          "level": "B2+",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "bring someone to justice",
+          "meaning": "to arrest someone and make them face a court",
+          "mn": "хариуцлага хүлээлгэх, шүүхэд өгөх",
+          "register": "formal",
+          "whenToUse": "In news reports and serious speeches about crimes: 'The police are determined to bring the culprits to justice.' It sounds too formal for everyday chat.",
+          "example": "The police promised to bring the people responsible for the fraud to justice."
+        },
+        {
+          "phrase": "innocent until proven guilty",
+          "meaning": "the principle that a person is treated as not guilty until a court shows otherwise",
+          "mn": "буруутайг нотлох хүртэл гэм буруугүй гэж үздэг зарчим",
+          "register": "neutral",
+          "whenToUse": "In discussions about fairness, in news and in essays. Useful when you want to say that people should not be judged before a trial.",
+          "example": "Everyone is innocent until proven guilty, so we should wait for the verdict."
+        },
+        {
+          "phrase": "a miscarriage of justice",
+          "meaning": "a serious mistake by a court, for example punishing an innocent person",
+          "mn": "шүүхийн алдаатай, шударга бус шийдвэр",
+          "register": "formal",
+          "whenToUse": "In essays, news and debates about the legal system. It is a strong phrase, so use it only for real injustice.",
+          "example": "The man spent ten years in prison, and the case is now seen as a miscarriage of justice."
+        },
+        {
+          "phrase": "take the law into your own hands",
+          "meaning": "to punish someone yourself instead of leaving it to the police and courts",
+          "mn": "хууль хяналтыг өөрөө гартаа авах, өөрөө шийтгэх",
+          "register": "neutral",
+          "whenToUse": "Usually a criticism, in news and conversation: it describes people who act as police and judge.",
+          "example": "Even if the police do nothing, you must not take the law into your own hands."
+        },
+        {
+          "phrase": "get away with it",
+          "meaning": "to do something wrong and not be punished",
+          "mn": "ял шийтгэлгүй өнгөрөх, цагаатчихах",
+          "register": "informal",
+          "whenToUse": "In speech, about cheating, small crimes or rule-breaking. Don't use it in formal writing; there, use 'escape punishment'.",
+          "example": "He thought he could copy the answers and get away with it."
+        },
+        {
+          "phrase": "above the law",
+          "meaning": "so powerful or important that the rules seem not to apply to you",
+          "mn": "хуулиас дээгүүр",
+          "register": "neutral",
+          "whenToUse": "In opinions about fairness and power: 'No one should be above the law.' Common in news, speeches and essays.",
+          "example": "In a fair society, nobody, however rich or famous, should be above the law."
+        }
+      ],
+      "grammar": "advanced-passive",
+      "writing": {
+        "id": "w-essay-punishment",
+        "type": "essay_opinion",
+        "prompt": "Some people believe that the main purpose of prison is to punish offenders. Others think that it should prepare them for life after release. Write an opinion essay (220–260 words) discussing both views and giving your own opinion. Use at least four words from this lesson and at least three advanced passive structures (for example a modal passive, a passive infinitive or a passive gerund).",
+        "promptMn": "Зарим хүн шоронгийн гол зорилго нь гэмт хэрэгтнийг шийтгэх гэж үздэг. Бусад нь суллагдсаны дараах амьдралд бэлтгэх ёстой гэж боддог. Хоёр үзлийг авч хэлэлцэж, өөрийн санал бодлыг илэрхийлсэн эссэ (220–260 үг) бич. Энэ хичээлийн үгнээс дор хаяж дөрөв, advanced passive-ийн дор хаяж гурван бүтэц (жишээ нь modal passive, passive infinitive эсвэл passive gerund) хэрэглэ.",
+        "register": "formal",
+        "minWords": 220,
+        "maxWords": 260,
+        "points": [
+          "Introduction: state the debate and your position",
+          "Paragraph 2: the case for punishment",
+          "Paragraph 3: the case for rehabilitation (with an example)",
+          "A realistic comment: alternatives to prison for minor crimes",
+          "Conclusion: restate your opinion"
+        ],
+        "phrases": [
+          "It is often argued that…",
+          "Those who support… make a fair point.",
+          "However, …",
+          "Furthermore, …",
+          "Admittedly, …",
+          "In conclusion, …"
+        ],
+        "targetWords": [
+          "deterrent",
+          "rehabilitation",
+          "reoffend",
+          "sentence",
+          "community service",
+          "lenient"
+        ],
+        "sample": "Prison is meant to protect society, but there is little agreement about what else it should do. Some people argue that offenders must be punished, while others believe that they should be prepared for a better life after release. In my opinion, a balanced system is needed.\n\nThose who support punishment make a fair point: serious crimes should not be treated lightly. Victims deserve to see that justice has been done, and heavy sentences may act as a deterrent. A person who has been convicted of a violent assault, for example, ought to be kept away from the public for a time.\n\nHowever, punishment alone does not seem to work. Prisoners who are simply locked up for years and then released with no skills or support are more likely to reoffend. If offenders are to be turned into responsible citizens, they must be given education, training and help with their problems while they are in prison. Rehabilitation cannot be ignored if we want fewer victims in the future.\n\nOf course, not every crime requires imprisonment. Minor offenders could be sentenced to community service, which allows them to repair some of the harm they have caused and avoids their being surrounded by serious criminals.\n\nIn conclusion, justice should be both fair and useful. Offenders need to be punished, but they should also be helped, because a system that is judged by how few people reoffend will protect society better than one that is judged only by how harsh it is."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The judge gave her a six-month prison ___, but it was suspended.",
+          "answers": [
+            "sentence"
+          ],
+          "options": [
+            "sentence",
+            "verdict",
+            "bail",
+            "probation"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "'Community service' as a punishment means…",
+          "options": [
+            "paying money to the court",
+            "doing unpaid work to help the community",
+            "living at home under supervision",
+            "staying in prison for a short time"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "deterrent",
+              "something that stops people from committing crimes"
+            ],
+            [
+              "reoffend",
+              "commit another crime after being punished"
+            ],
+            [
+              "lenient",
+              "not strict; giving a mild punishment"
+            ],
+            [
+              "rehabilitation",
+              "helping offenders return to normal life"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The documents should have been checked earlier.",
+            "The documents should have checked earlier.",
+            "The documents should been checked earlier.",
+            "The documents should be have checked earlier."
+          ],
+          "answer": 0,
+          "explanation": "Past criticism: should have been + past participle."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "I remember to be questioned by the police for hours.",
+          "answers": [
+            "I remember being questioned by the police for hours."
+          ],
+          "explanation": "Remember + -ing: the passive gerund is being questioned."
+        },
+        {
+          "type": "mcq",
+          "skill": "writing",
+          "tag": "register",
+          "prompt": "Which sentence is best in a formal essay?",
+          "options": [
+            "The thief got caught by the cops.",
+            "The cops nabbed the thief.",
+            "The thief was arrested by the police.",
+            "They got the thief, finally."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-restorative-justice",
+      "title": "Facing the Person You Harmed",
+      "genre": "opinion",
+      "text": [
+        "Imagine that a teenager, whom we will call Daniel, throws a stone through the window of a small shop. He is caught, taken to court and ordered to pay a fine. The shop owner is paid for the damage, but she never hears a word from the boy who frightened her, and Daniel never has to look at the person whose business he harmed. Some people believe that this is exactly where the traditional system falls short.",
+        "Restorative justice offers a different approach. If both sides agree, the victim and the offender meet, usually with a trained facilitator, to talk about what happened and how it affected them. The offender is expected to listen, to explain and, if possible, to make amends, for example by repairing the damage or writing a letter of apology. Nothing is forced: the victim can refuse to take part, and the meeting can be stopped at any moment.",
+        "Supporters point to encouraging results. In several countries, studies have suggested that victims who take part in these meetings often feel calmer and less afraid afterwards, and some research indicates that offenders may be less likely to reoffend, although the results vary from place to place. For minor crimes such as vandalism or shoplifting, the process may also be cheaper and quicker than a trial.",
+        "Critics, however, raise serious questions. They worry that victims may feel pressured to forgive, or that offenders may say sorry only in order to receive a lighter sentence. Others argue that the approach is too lenient for violent crimes, which should be dealt with by the courts, and that it can never replace the principle that serious offences must be punished. Supporters reply that restorative justice is not meant to replace the courts in these cases but to be added to them.",
+        "Perhaps the most sensible view is that restorative justice should be offered, not imposed, and that it should be used with care. A meeting must be prepared in advance, both people must be listened to, and it should never be presented as a way of avoiding punishment. Used in this way, it may give some victims what a courtroom rarely can: an explanation, an apology and a sense that the person responsible finally understands what they did."
+      ],
+      "glossary": [
+        {
+          "term": "falls short",
+          "meaning": "is not as good as it should be",
+          "mn": "хүлээлтэд хүрэхгүй, дутмаг байх"
+        },
+        {
+          "term": "facilitator",
+          "meaning": "a person whose job is to help a discussion go smoothly",
+          "mn": "ярилцлагыг удирдан зохион байгуулагч, зуучлагч"
+        },
+        {
+          "term": "make amends",
+          "meaning": "to do something to correct a wrong you have done",
+          "mn": "алдаагаа засах, нөхөн төлөх"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "Restorative justice should replace the courts completely.",
+            "Restorative justice is a useful addition to the legal system if it is offered carefully, but it has limits.",
+            "Young offenders should never be taken to court.",
+            "Victims are never satisfied by traditional trials."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "In restorative justice, a meeting takes place only if both sides agree.",
+          "answer": "true",
+          "explanation": "Paragraph 2: 'If both sides agree…'"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The article says that studies prove that offenders never reoffend after taking part in restorative justice.",
+          "answer": "false",
+          "explanation": "Paragraph 3: some research indicates that offenders 'may be' less likely to reoffend; results vary."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Restorative justice is used in more than twenty countries.",
+          "answer": "not_given",
+          "explanation": "The article says 'several countries' and gives no number."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "Who usually leads a restorative justice meeting? (two or three words)",
+          "answers": [
+            "a trained facilitator",
+            "trained facilitator",
+            "a facilitator",
+            "facilitator"
+          ],
+          "explanation": "Paragraph 2: 'usually with a trained facilitator'."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "In restorative justice, the {1} and the offender meet to talk about what happened. Some studies suggest that people who take part feel {2} afterwards, but critics worry that the method may be too {3} for violent crimes.",
+          "bank": [
+            "victim",
+            "calmer",
+            "lenient",
+            "harsh",
+            "angrier"
+          ],
+          "answers": [
+            "victim",
+            "calmer",
+            "lenient"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does the Daniel example suggest about the traditional system?",
+          "options": [
+            "It always punishes offenders too severely.",
+            "It never catches young offenders.",
+            "It pays too much money to shop owners.",
+            "It deals with punishment and payment, but may not bring the offender and the victim face to face."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to restorative justice?",
+          "options": [
+            "Completely positive",
+            "Strongly negative",
+            "Cautiously positive: useful when used with care",
+            "Uninterested"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 2, 'make amends' means…",
+          "options": [
+            "to explain why you did something",
+            "to change the law",
+            "to pay a fine to the court",
+            "to do something to correct a wrong you have done"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-reporting-burglary",
+      "title": "Reporting a burglary",
+      "kind": "conversation",
+      "context": "Mrs Patel has come to the police station to report a burglary at her house. She is talking to Constable Reid.",
+      "speakers": [
+        {
+          "name": "Reid",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Mrs Patel",
+          "voice": "female",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Reid",
+          "text": "Good afternoon, Mrs Patel. Please take a seat. I understand you want to report a burglary."
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "Yes. I got home from work at about six and found that the back window had been broken."
+        },
+        {
+          "speaker": "Reid",
+          "text": "I'm sorry to hear that. Was anyone in the house at the time?"
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "No, my husband is away on business, and the children were at their grandmother's. Thank goodness."
+        },
+        {
+          "speaker": "Reid",
+          "text": "That's something. Can you tell me what was taken?"
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "My laptop, my husband's watch and some jewellery from the bedroom. The television wasn't touched, which is odd. I think they were disturbed."
+        },
+        {
+          "speaker": "Reid",
+          "text": "It's possible. Did you have an alarm fitted?"
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "No. We'd been meaning to have one put in for ages, but we never got round to it. I wish we had."
+        },
+        {
+          "speaker": "Reid",
+          "text": "Don't blame yourself. Now, did any of your neighbours see anything?"
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "The woman next door said she saw a white van parked outside around lunchtime, but she didn't think anything of it at the time."
+        },
+        {
+          "speaker": "Reid",
+          "text": "That could be useful. I'll ask an officer to speak to her. We'll also get a forensic officer to come tomorrow morning to check the window for fingerprints, so please don't touch it."
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "Should I have the window repaired in the meantime?"
+        },
+        {
+          "speaker": "Reid",
+          "text": "I'd rather you waited until the officer has finished. You can cover it with a sheet of wood for tonight, though. Here's your crime reference number; you'll need it for your insurance company."
+        },
+        {
+          "speaker": "Mrs Patel",
+          "text": "Thank you. Do you think the things will be found?"
+        },
+        {
+          "speaker": "Reid",
+          "text": "I can't promise anything, but we'll do everything we can. Someone will call you tomorrow."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the conversation mainly about?",
+          "options": [
+            "Mrs Patel reporting a burglary at her house",
+            "A policeman giving advice about alarms",
+            "A neighbour describing a crime",
+            "Mrs Patel complaining about the police"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Mrs Patel feel about not having an alarm?",
+          "options": [
+            "She thinks that alarms are a waste of money.",
+            "She regrets that she did not have one fitted.",
+            "She is angry with her husband.",
+            "She does not care."
+          ],
+          "answer": 1,
+          "explanation": "'We never got round to it. I wish we had.'"
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What time did Mrs Patel get home?",
+          "options": [
+            "About four",
+            "About five",
+            "About six",
+            "About seven"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Nobody was in the house at the time of the burglary.",
+          "answer": "true",
+          "explanation": "Her husband is away and the children were at their grandmother's."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What did the neighbour see outside the house at lunchtime?",
+          "answers": [
+            "a white van",
+            "white van",
+            "a white van parked outside"
+          ],
+          "explanation": "'She saw a white van parked outside around lunchtime.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why does the constable ask Mrs Patel not to touch the window?",
+          "options": [
+            "It might fall down.",
+            "The glass is dangerous.",
+            "The insurance company wants to see it.",
+            "The forensic officer will check it for fingerprints."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The thieves took the television.",
+          "answer": "false",
+          "explanation": "'The television wasn't touched.'"
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "The constable says Mrs Patel will need the crime reference number for her ___ company.",
+          "answers": [
+            "insurance"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Mrs Patel has lived in the house for ten years.",
+          "answer": "not_given",
+          "explanation": "She does not say how long she has lived there."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What does the constable suggest she does with the window tonight?",
+          "options": [
+            "Cover it with a sheet of wood",
+            "Repair it with glass",
+            "Leave it open",
+            "Ask a neighbour to look after it"
+          ],
+          "answer": 0
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "never got round to it",
+          "meaning": "never found the time to do something",
+          "mn": "хэзээ ч цаг гаргаж чадаагүй"
+        },
+        {
+          "phrase": "Don't blame yourself.",
+          "meaning": "It is not your fault.",
+          "mn": "Өөрийгөө битгий буруутга."
+        },
+        {
+          "phrase": "didn't think anything of it",
+          "meaning": "didn't consider it important or suspicious",
+          "mn": "тоосонгүй, чухал гэж үзсэнгүй"
+        },
+        {
+          "phrase": "in the meantime",
+          "meaning": "during the time before something happens",
+          "mn": "энэ хооронд"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-bike-theft-letter",
+      "type": "letter_formal",
+      "prompt": "You live near the railway station in the town of Riverton. Several bicycles have been stolen from outside the station in recent months. Write a formal letter (170–200 words) to the town council. Describe the problem, say what should be done, and ask for a reply. Use at least three passive structures (for example a modal passive) and at least one have / get something done structure.",
+      "promptMn": "Та Ривертон хотын төмөр замын буудлын ойролцоо амьдардаг. Сүүлийн саруудад буудлын гадаа хэд хэдэн дугуй хулгайд алдагджээ. Хотын зөвлөлд албан ёсны захидал (170–200 үг) бич. Асуудлыг тайлбарлаж, юу хийх ёстойг хэлж, хариу хүс. Passive-ийн дор хаяж гурван бүтэц (жишээ нь modal passive) болон have / get something done-ийн дор хаяж нэгийг хэрэглэ.",
+      "register": "formal",
+      "minWords": 170,
+      "maxWords": 200,
+      "points": [
+        "Say why you are writing",
+        "Describe the problem (what, where, how often)",
+        "Say what should be done (cameras, lighting, shelter, patrols)",
+        "Say how the problem affects people",
+        "Ask for a reply"
+      ],
+      "phrases": [
+        "I am writing to draw your attention to…",
+        "It has been reported that…",
+        "I would suggest that… should be…",
+        "I would be grateful if you could…",
+        "I look forward to hearing from you.",
+        "Yours faithfully,"
+      ],
+      "targetWords": [
+        "theft",
+        "witness",
+        "enforce",
+        "deterrent",
+        "victim"
+      ],
+      "sample": "Dear Sir or Madam,\n\nI am writing to draw your attention to the growing number of bicycle thefts outside Riverton railway station. During the past three months, at least a dozen bicycles have been stolen from the cycle racks, and I had my own bike taken last month, even though it was locked with an expensive chain.\n\nThe racks are not covered by any cameras, and the area is poorly lit in the evening, so thieves are unlikely to be seen. Many cyclists depend on their bikes to get to work, and they are becoming afraid to leave them there. Some people have already stopped cycling to the station altogether.\n\nI would suggest that cameras should be installed above the racks and that the lighting should be improved as soon as possible. A secure, locked cycle shelter could also be built, and I would be happy to pay a small yearly fee to use it. In addition, the police ought to be asked to patrol the area more regularly.\n\nI would be grateful if you could let me know what action is planned. I look forward to hearing from you.\n\nYours faithfully,\nSarah Evans"
+    },
+    "speaking": {
+      "id": "t-prison-minor-crimes",
+      "type": "debate",
+      "prompt": "Some people say that prison should be used only for violent and serious crimes, and that people who commit minor crimes should do community service or pay fines instead. Do you agree? Argue your case, then answer the strongest point against your view.",
+      "promptMn": "Зарим хүн шоронг зөвхөн хүчирхийллийн болон ноцтой гэмт хэрэгт хэрэглэх ёстой, бага зэргийн гэмт хэрэгтнүүд олон нийтэд тустай ажил хийх эсвэл торгууль төлөх ёстой гэж үздэг. Та санал нийлэх үү? Байр сууриа нотолж, дараа нь эсрэг талын хамгийн хүчтэй аргументад хариул.",
+      "points": [
+        "State your position clearly",
+        "Give two or three reasons",
+        "Give an example",
+        "Respond to the opposing argument",
+        "Conclude"
+      ],
+      "phrases": [
+        "I'd argue that…",
+        "The main reason is that…",
+        "Critics might say that…, but…",
+        "That said, …",
+        "On balance, …"
+      ],
+      "targetWords": [
+        "sentence",
+        "community service",
+        "deterrent",
+        "rehabilitation",
+        "reoffend",
+        "lenient"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 150,
+      "sample": "I'd argue that prison should be kept for violent and serious crimes. The main reason is that prison often makes minor offenders worse, not better. A young person who is sent to prison for shoplifting may meet serious criminals there and be more likely to reoffend when he is released. Community service, on the other hand, lets offenders repair some of the harm they have caused, and it costs the state much less than a prison place. For example, a teenager who has been caught doing graffiti could be sentenced to clean the walls he damaged, and he would probably learn more from that than from a few weeks in a cell. Critics might say that this is too lenient and will not act as a deterrent. That said, there is little evidence that short prison sentences stop people from committing crimes, and the fear of being caught matters more than the size of the punishment. So, on balance, I think rehabilitation works better for minor offences, and prison should be saved for people who are dangerous."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "'Burglary' is a crime in which someone…",
+        "options": [
+          "takes money from a person using threats",
+          "breaks into a building to steal things",
+          "tricks people out of money online",
+          "sets fire to a building on purpose"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "After the trial, the judge gave him a two-year prison ___.",
+        "answers": [
+          "sentence"
+        ],
+        "options": [
+          "verdict",
+          "bail",
+          "sentence",
+          "fine"
+        ]
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "Because there was not enough evidence, the jury ___ her of all the charges.",
+        "options": [
+          "convicted",
+          "acquitted",
+          "arrested",
+          "sued"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "I don't repair my own car. I always ___ at the garage on Park Road.",
+        "options": [
+          "have it repaired",
+          "have repaired it",
+          "get repairing it",
+          "have it to repair"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence with the word given.",
+        "sentence": "A burglar stole our television last week.",
+        "keyword": "had",
+        "answers": [
+          "We had our television stolen last week.",
+          "We had our TV stolen last week.",
+          "We had our television stolen by a burglar last week.",
+          "We had our TV stolen by a burglar last week."
+        ],
+        "explanation": "An unpleasant event: had + object + past participle."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "The suspect should questioned carefully.",
+          "The suspect should be question carefully.",
+          "The suspect should been questioned carefully.",
+          "The suspect should be questioned carefully."
+        ],
+        "answer": 3,
+        "explanation": "Modal passive: should be + past participle."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part with the mistake.",
+        "segments": [
+          "The mistake",
+          "should have noticed",
+          "much earlier."
+        ],
+        "wrongIndex": 1,
+        "correction": "should have been noticed",
+        "explanation": "Past criticism in the passive: should have been + past participle."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "She remembers to be arrested outside the club.",
+        "answers": [
+          "She remembers being arrested outside the club."
+        ],
+        "explanation": "Remember + -ing: the passive gerund is being arrested."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "I got my brother to repair my bike.",
+          "I got my brother repair my bike.",
+          "I had my brother to repair my bike.",
+          "I got repaired my bike by my brother."
+        ],
+        "answer": 0,
+        "explanation": "Get + person + to-infinitive."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "Don't leave your bag there; it might ___ stolen.",
+        "answers": [
+          "be"
+        ],
+        "options": [
+          "been",
+          "is",
+          "be",
+          "being"
+        ],
+        "explanation": "Modal passive: might be stolen."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "The company ___ the rules by dumping waste in the river, and it was fined heavily.",
+        "options": [
+          "enforced",
+          "complied with",
+          "sued",
+          "breached"
+        ],
+        "answer": 3
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Put the words in the correct order.",
+        "answer": "We had the locks changed last year",
+        "distractors": [
+          "have",
+          "changing"
+        ],
+        "explanation": "have + object + past participle."
+      }
+    ]
+  }
+}
