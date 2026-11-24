@@ -1,0 +1,3544 @@
+{
+  "id": "c1-04",
+  "level": "C1",
+  "order": 4,
+  "title": "Economics & Inequality",
+  "topic": "Economics",
+  "description": "Interpret data and discuss economic inequality: describe tables and graphs with precise figures, follow balanced policy debates, and hedge claims so that they match the evidence.",
+  "objectives": [
+    {
+      "text": "Read a long, balanced article on economic inequality and policy, and identify the arguments, the policy tools and the writer's attitude",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Use precise data language: approximations, fractions, multiples, ratios, and the difference between per cent and percentage points",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Describe a table or graph orally and in writing with an overall statement, key figures and comparisons",
+      "skills": [
+        "speaking",
+        "grammar"
+      ]
+    },
+    {
+      "text": "Follow a radio debate and an interview that contain figures, hedged claims and disagreement",
+      "skills": [
+        "listening"
+      ]
+    },
+    {
+      "text": "Hedge academic and professional claims with modal verbs, cautious verbs, adverbs and fixed phrases, without over-hedging",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Use economics, inequality and policy vocabulary (Gini coefficient, progressive, means-tested, outlay, tax base, robust, unintended consequences) accurately",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Say numbers, fractions and ratios clearly, with the right stress",
+      "skills": [
+        "pronunciation",
+        "listening"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Precise data language: approximations (roughly, just under, upwards of), fractions and proportions, multiples (threefold), ratios, percentage points vs per cent, prepositions of change, agreement, and describing tables and graphs",
+      "Academic hedging: modal verbs, hedging and reporting verbs, adverbs, limiting phrases, fixed phrases, and avoiding over-hedging and over-confident claims"
+    ],
+    "vocabulary": [
+      "inequality and welfare (Gini coefficient, social mobility, progressive, regressive, welfare, safety net, means-tested, purchasing power, fiscal, deficit, levy, windfall)",
+      "data and statistics (median, quintile, plateau, baseline, outlier, ratio, discrepancy, disproportionate, negligible)",
+      "economic policy (disincentive, stimulus, dependency, outlay, tax base, underwrite, stopgap, overhaul, bureaucracy)",
+      "evaluating evidence (intervention, evidence base, robust, cost-effective, unintended consequences, rollout, presumably, conceivably, ostensibly)"
+    ],
+    "reading": "A long balanced feature on inequality and policy, and an editorial on the inheritance tax debate in the test",
+    "listening": "A radio debate on a basic income pilot, and an interview on the minimum wage in the test",
+    "speaking": "Describing a table of income shares, a roleplay on a basic income pilot, and an opinion on growth and equality",
+    "writing": "A professional evaluation report on a pilot scheme with hedged interpretation, and a report describing a housing-cost table in the test",
+    "pronunciation": "Saying numbers, fractions, ratios and data clearly: -teen vs -ty, per cent, and stress in from-to phrases"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "precise-data-language",
+      "title": "Precise data language: approximations, proportions, multiples and percentage points",
+      "level": "C1",
+      "summary": "Precise data language lets you report numbers and describe tables and graphs exactly: how big a figure is, how much it changed and how it compares. At C1 you choose between approximate and exact wording, and you keep per cent and percentage points apart.",
+      "structure": [
+        "Approximation: approximately, roughly, about, around (more informal), some (some forty per cent), in the region of, or so (forty or so). Just under, just over, a little under, well over and well under show on which side of a number the real figure lies: just under 40 per cent is perhaps 39; well under means clearly lower. Nearly, almost and close to approach a number from below; upwards of means more than, and perhaps much more (upwards of two million).",
+        "Fractions and proportions: a half, a third, two-thirds, a quarter, three-quarters, a fifth; one in five, nine out of ten; the vast majority, a large minority, a small minority. Use the proportion of / the share of + noun: Roughly a third of workers earn less than the median.",
+        "Multiples: double, triple (or treble), twofold, threefold, tenfold. A threefold increase = increase threefold = become three times as high as before. Twice as many, half as much, three times as high as. A ratio: the ratio of A to B is four to one (4:1).",
+        "Per cent and percentage points: write 12 per cent (American English: percent), with no s. A rise from 8 per cent to 12 per cent is an increase of four percentage points, or 50 per cent in relative terms. Use percentage points for the difference between two percentages.",
+        "Prepositions of change: rise / fall by (the size of the change), to (the end figure), from (the start figure), at (a level). Unemployment rose by two points, from 6 to 8 per cent, and has stood at 8 per cent ever since. Also peak at, remain at, account for, make up.",
+        "Agreement: the number of ... takes a singular verb, a number of ... takes a plural verb. A third of households own ...; two-thirds of the population are ...: the verb agrees with the noun after of. Numbers before a noun never take s: two million people, not two millions people.",
+        "Describing a graph or table: The table shows / compares / illustrates ...; According to the figures, ...; the highest / the lowest; the gap between A and B widened / narrowed from ... to ...; whereas / while for contrast. Start with an overall statement, then give the key figures, then mention exceptions.",
+        "Saying numbers: 0.5 is nought point five (zero point five in American English); 3.2 billion is three point two billion; 1,250,000 is one million, two hundred and fifty thousand."
+      ],
+      "usage": [
+        {
+          "use": "Reporting a figure without false precision",
+          "example": "Roughly a third of workers earn less than the median wage."
+        },
+        {
+          "use": "Showing on which side of a number the figure lies",
+          "example": "Just under half of all households have no savings; just over a quarter have more than six months' income saved."
+        },
+        {
+          "use": "Expressing the size of a change with a multiple or a fraction",
+          "example": "In Marenia, average rents have risen threefold since 1995."
+        },
+        {
+          "use": "Separating a change in percentage points from a relative change",
+          "example": "The poverty rate fell from 20 to 15 per cent, a drop of five percentage points, or 25 per cent in relative terms."
+        },
+        {
+          "use": "Introducing and organising the description of a table or graph",
+          "example": "The table compares the share of income received by each fifth of households in 2004 and 2024."
+        },
+        {
+          "use": "Comparing two groups with a ratio or a multiple",
+          "example": "The top fifth receives nearly ten times as much income as the bottom fifth."
+        }
+      ],
+      "examples": [
+        {
+          "en": "In Marenia, the share of income going to the top fifth rose from 41 to 48 per cent, an increase of seven percentage points.",
+          "note": "By gives the size of the change in points, from and to give the start and end. (Marenia is an invented country.)"
+        },
+        {
+          "en": "The unemployment rate fell from 8 to 6 per cent: a fall of two percentage points, or 25 per cent in relative terms.",
+          "note": "Two points out of eight is a quarter. The two figures are not the same."
+        },
+        {
+          "en": "Just under two-thirds of the households surveyed own their home.",
+          "note": "Just under shows that the real figure is slightly below two-thirds (about 64 or 65 per cent)."
+        },
+        {
+          "en": "Upwards of 200,000 people live below the poverty line.",
+          "note": "Upwards of is formal and means more than; the total may be well above 200,000."
+        },
+        {
+          "en": "The cost of the scheme has tripled, a threefold increase in only six years.",
+          "note": "Tripled = became three times as large. A twofold increase is a doubling."
+        },
+        {
+          "en": "One in five households has no savings at all.",
+          "note": "One in five = 20 per cent. The verb agrees with household(s)."
+        },
+        {
+          "en": "The number of people on the waiting list is roughly 4,000, give or take a few hundred.",
+          "note": "The number of takes a singular verb. Give or take is an informal way of showing the margin."
+        }
+      ],
+      "contrast": {
+        "with": "similar-looking expressions",
+        "pairs": [
+          {
+            "a": "Unemployment rose by 2 per cent.",
+            "b": "Unemployment rose by two percentage points.",
+            "why": "If the rate rose from 5 to 7 per cent, the first sentence is wrong: 2 per cent of 5 per cent is only 0.1 points. Use percentage points for a change in a percentage, and per cent for a relative change."
+          },
+          {
+            "a": "Rents are three times higher than in 1990.",
+            "b": "Rents are three times as high as in 1990.",
+            "why": "The second is exact: the rent is 3 x the 1990 figure. The first is common but ambiguous, because some readers take it to mean four times the old figure. Careful writers prefer as high as."
+          },
+          {
+            "a": "Up to 200 people attended.",
+            "b": "Upwards of 200 people attended.",
+            "why": "Up to gives the maximum (no more than 200); upwards of gives the minimum (200 or more)."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The number of unemployed people were two million.",
+          "right": "The number of unemployed people was two million.",
+          "why": "The number of takes a singular verb. A number of takes a plural verb (A number of people were surprised)."
+        },
+        {
+          "wrong": "Prices increased with 5 per cent.",
+          "right": "Prices increased by 5 per cent.",
+          "why": "Use by for the size of a change, to for the end figure and from for the start figure. With is a common error from translating."
+        },
+        {
+          "wrong": "The unemployment rate raised from 6 to 8 per cent.",
+          "right": "The unemployment rate rose from 6 to 8 per cent.",
+          "why": "Rise is intransitive (it has no object): prices rise. Raise needs an object: the bank raised interest rates."
+        },
+        {
+          "wrong": "The poverty rate increased by 3 per cent, from 12 to 15 per cent.",
+          "right": "The poverty rate increased by three percentage points, from 12 to 15 per cent.",
+          "why": "A change from 12 to 15 per cent is three percentage points (or 25 per cent in relative terms). By 3 per cent would give 12.36 per cent."
+        },
+        {
+          "wrong": "There were approximately two millions of unemployed.",
+          "right": "There were approximately two million unemployed people.",
+          "why": "Million, thousand, hundred and billion stay singular after a number: two million people. We use millions of only without a number (millions of people)."
+        },
+        {
+          "wrong": "Women earn two times less than men.",
+          "right": "Women earn half as much as men. / Men earn twice as much as women.",
+          "why": "Times less is illogical, because less cannot be multiplied. Use as much as with a multiple, or a fraction."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Unemployment rose from 5 per cent to 7 per cent. Which statement is correct?",
+          "options": [
+            "Unemployment rose by 2 per cent.",
+            "Unemployment rose by 7 per cent.",
+            "Unemployment rose by two percentage points.",
+            "Unemployment rose two times."
+          ],
+          "answer": 2,
+          "explanation": "The difference between two percentages is measured in percentage points. By 2 per cent would mean 5.1 per cent."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The proportion of households in debt ___ risen sharply since the recession.",
+          "answers": [
+            "has"
+          ],
+          "options": [
+            "has",
+            "have",
+            "are",
+            "is"
+          ],
+          "explanation": "The proportion of ... takes a singular verb: the proportion has risen."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which phrase means slightly more than 30 per cent?",
+          "options": [
+            "just under 30 per cent",
+            "well under 30 per cent",
+            "up to 30 per cent",
+            "just over 30 per cent"
+          ],
+          "answer": 3,
+          "explanation": "Just over = a little above the number. Just under = a little below. Up to = no more than."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each expression with its meaning.",
+          "pairs": [
+            [
+              "a threefold increase",
+              "the figure became three times as large"
+            ],
+            [
+              "a fall of 50 per cent",
+              "the figure halved"
+            ],
+            [
+              "one in five",
+              "20 per cent"
+            ],
+            [
+              "just under a quarter",
+              "slightly less than 25 per cent"
+            ],
+            [
+              "upwards of two million",
+              "more than two million, and possibly a lot more"
+            ]
+          ],
+          "explanation": "Learn the fractions and multiples as fixed expressions."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "The unemployment rate",
+            "raised from",
+            "six per cent",
+            "to eight per cent",
+            "last year."
+          ],
+          "wrongIndex": 1,
+          "correction": "rose from",
+          "explanation": "Rise has no object. Raise needs an object (raise interest rates)."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Average rents rose ___ 8 per cent, from 900 to 972 euros a month.",
+          "answers": [
+            "by"
+          ],
+          "options": [
+            "with",
+            "by",
+            "at",
+            "of"
+          ],
+          "explanation": "By gives the size of the change; from and to give the start and end."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "The ratio of the highest to the lowest income is roughly ten to one.",
+          "explanation": "The ratio of A to B is X to one.",
+          "distractors": [
+            "percent",
+            "twice"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Women earn two times less than men.",
+            "Women earn half as much as men.",
+            "Women earn the half of men.",
+            "Women earn half than men."
+          ],
+          "answer": 1,
+          "explanation": "Use a fraction or a multiple with as much as: half as much as, twice as much as."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Rents have doubled since 2015: they are now twice as high ___ they were then.",
+          "answers": [
+            "as"
+          ],
+          "explanation": "Twice / three times + as + adjective + as."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The savings rate was 4 per cent in 2020 and 6 per cent in 2024. It rose by two ___ between those years.",
+          "answers": [
+            "percentage points",
+            "percentage point",
+            "points"
+          ],
+          "explanation": "The difference between two percentages is measured in percentage points."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The number of people in poverty were approximately two millions.",
+          "answers": [
+            "The number of people in poverty was approximately two million."
+          ],
+          "explanation": "The number of takes a singular verb, and million is singular after a number."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence. Begin with 'Roughly one in'.",
+          "sentence": "Roughly 20 per cent of households have no savings.",
+          "answers": [
+            "Roughly one in five households has no savings",
+            "Roughly one in five households have no savings"
+          ],
+          "explanation": "20 per cent = one in five."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence. Begin with 'Sales' and use 'threefold'.",
+          "sentence": "Sales rose from 100 units to 300 units.",
+          "answers": [
+            "Sales rose threefold",
+            "Sales increased threefold",
+            "Sales grew threefold"
+          ],
+          "explanation": "Threefold = three times as large. The adverb goes after the verb."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "academic-hedging",
+      "title": "Academic hedging: claiming only what the evidence supports",
+      "level": "C1",
+      "summary": "Hedging means softening a claim so that it matches the strength of the evidence. Academic writers hedge to be accurate, not to be vague: they use modal verbs, cautious verbs, adverbs and fixed phrases to show how sure they are.",
+      "structure": [
+        "Modal verbs: may, might and could for possibility; would for a more tentative statement; should for what is expected. Inequality may reduce trust. This could explain the gap. Avoid must unless you are certain.",
+        "Lexical verbs that hedge: suggest, indicate, appear, seem, tend, imply, point to, estimate, assume. The data suggest that ...; There appears to be a link between ...; Wages tend to rise faster in cities.",
+        "Reporting verbs: choose the verb to match the strength of the evidence. Strong: show, demonstrate, prove (use rarely). Medium: indicate, suggest, find. Weak: imply, hint, claim (claim can show doubt), allege. Passive and impersonal frames also distance the writer: It has been suggested that ...; It is widely believed that ...; The policy is thought to have reduced poverty.",
+        "Adverbs and adjectives: probably, possibly, perhaps, presumably, arguably, apparently, conceivably, ostensibly, broadly, largely, somewhat, relatively; likely, possible, plausible, apparent, potential. Perhaps can start a sentence; maybe is informal, and may be is a modal verb (Inequality may be rising) but maybe is a single adverb (Maybe inequality is rising).",
+        "Limiting quantity and frequency: tend to, in general, on the whole, by and large, to some extent, in most cases, often, a number of, in some cases. Replace all with most or many, and always with usually or often, unless you can really prove it.",
+        "Fixed hedging phrases: There is some evidence to suggest that ...; It would seem that ...; It could be argued that ...; One possible explanation is ...; The findings are consistent with ...; ... cannot be ruled out; It would be premature to conclude that ...; The results should be interpreted with caution.",
+        "Do not over-hedge: one or two hedges per claim are enough. A sentence such as It would seem that perhaps the policy might possibly have had some effect says almost nothing. And do not hedge facts that are certain."
+      ],
+      "usage": [
+        {
+          "use": "Reporting a correlation without claiming a cause",
+          "example": "The figures suggest that higher inequality may be associated with lower trust."
+        },
+        {
+          "use": "Interpreting evidence from a small or short study",
+          "example": "Because the pilot lasted only a year, it would be premature to draw firm conclusions."
+        },
+        {
+          "use": "Offering an explanation that is possible but not proved",
+          "example": "One possible explanation is that employers raised prices instead of cutting jobs."
+        },
+        {
+          "use": "Criticising another view politely",
+          "example": "It could be argued that this approach underestimates the cost of the policy."
+        },
+        {
+          "use": "Making a recommendation based on uncertain evidence",
+          "example": "Subject to further evidence, the council should consider extending the pilot."
+        },
+        {
+          "use": "Generalising without saying always or all",
+          "example": "Wages tend to rise faster in cities than in rural areas."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The data suggest that early education may have long-term benefits.",
+          "note": "A cautious verb (suggest) and a modal (may): two hedges, not three."
+        },
+        {
+          "en": "There appears to be a link between rising rents and homelessness, although the causes are complex.",
+          "note": "There appears to be: an impersonal hedge. Although adds a limit."
+        },
+        {
+          "en": "The results are consistent with the view that tax cuts raise investment, but they do not prove it.",
+          "note": "Consistent with means that the data fit the idea, not that they confirm it."
+        },
+        {
+          "en": "The effect of the policy is presumably small, since few firms took part.",
+          "note": "Presumably: an assumption based on the context, not checked."
+        },
+        {
+          "en": "A case can be made that the benefits outweigh the costs, but the evidence is thin.",
+          "note": "A case can be made: the claim is defensible, not established."
+        },
+        {
+          "en": "Most economists agree that very high inflation harms growth, but opinions differ on the cost of reducing it.",
+          "note": "Most instead of all: an accurate generalisation, which does not hide disagreement."
+        }
+      ],
+      "contrast": {
+        "with": "strong and over-confident claims",
+        "pairs": [
+          {
+            "a": "Free school meals improve exam results.",
+            "b": "Free school meals appear to improve exam results, although other factors may also play a part.",
+            "why": "The first states a cause as a fact. The second says what the evidence can bear, and invites further questions."
+          },
+          {
+            "a": "The figures prove that inequality causes crime.",
+            "b": "The figures suggest that inequality may be linked to higher crime rates.",
+            "why": "A correlation does not prove a cause, so show, prove and cause are too strong. Suggest, may be linked and associated with are accurate."
+          },
+          {
+            "a": "It would seem that perhaps the policy might possibly have had some effect.",
+            "b": "The policy may have had some effect.",
+            "why": "The first has four hedges and no clear meaning. One hedge is enough."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The data prove that tax cuts cause growth.",
+          "right": "The data suggest that tax cuts may contribute to growth.",
+          "why": "Prove and cause are too strong for most economic evidence, which usually shows correlation. Match your verb to the evidence."
+        },
+        {
+          "wrong": "Inequality maybe reduces trust.",
+          "right": "Inequality may reduce trust.",
+          "why": "The modal verb is may + base verb. Maybe is an adverb (a different word), and it is informal."
+        },
+        {
+          "wrong": "Perhaps it can possibly be explained by a lack of investment.",
+          "right": "This may be explained by a lack of investment.",
+          "why": "Do not stack hedges: perhaps + can + possibly says the same thing three times."
+        },
+        {
+          "wrong": "It seems that the policy seems to work.",
+          "right": "It seems that the policy works. / The policy seems to work.",
+          "why": "Use seem once: either the impersonal structure (It seems that ...) or the personal one (The policy seems to ...). Never both."
+        },
+        {
+          "wrong": "All economists agree that the policy is a mistake.",
+          "right": "Most economists agree that the policy is a mistake.",
+          "why": "All is almost never accurate. Use most, many or some, and mention who disagrees if it matters."
+        },
+        {
+          "wrong": "The study clearly suggests that wages might possibly fall.",
+          "right": "The study suggests that wages may fall.",
+          "why": "Clearly (a booster) and suggests (a hedge) pull in opposite directions. Choose the hedge or the booster, not both."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is the most appropriately hedged way to report a correlation?",
+          "options": [
+            "The figures prove that inequality destroys trust.",
+            "Inequality always reduces trust.",
+            "It is a fact that trust falls because of inequality.",
+            "The figures suggest that higher inequality may be associated with lower trust."
+          ],
+          "answer": 3,
+          "explanation": "Suggest and may be associated with match the evidence for a correlation. The others claim a certain cause."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each hedging expression with its function.",
+          "pairs": [
+            [
+              "may",
+              "shows that something is possible"
+            ],
+            [
+              "tend to",
+              "shows a general pattern with exceptions"
+            ],
+            [
+              "arguably",
+              "shows that a view can be defended but is not certain"
+            ],
+            [
+              "presumably",
+              "shows that you assume something is true, without having checked"
+            ],
+            [
+              "cannot be ruled out",
+              "shows that something is still possible, although not proved"
+            ]
+          ],
+          "explanation": "Each device shows a different kind of caution."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "Inequality",
+            "maybe reduces",
+            "trust in",
+            "public",
+            "institutions."
+          ],
+          "wrongIndex": 1,
+          "correction": "may reduce",
+          "explanation": "May is a modal verb followed by the base form. Maybe is an adverb."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The findings are ___ with the view that early education has long-term effects, but they do not prove it.",
+          "answers": [
+            "consistent"
+          ],
+          "options": [
+            "consistent",
+            "constant",
+            "consisting",
+            "persistent"
+          ],
+          "explanation": "Consistent with = fits the idea without proving it."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which reporting verb is the strongest?",
+          "options": [
+            "suggest",
+            "imply",
+            "demonstrate",
+            "indicate"
+          ],
+          "answer": 2,
+          "explanation": "Demonstrate means to show clearly and prove. Suggest, imply and indicate are weaker."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "It would be ___ to conclude that the programme failed after only six months of data.",
+          "answers": [
+            "premature"
+          ],
+          "options": [
+            "precarious",
+            "presumed",
+            "pre-emptive",
+            "premature"
+          ],
+          "explanation": "Premature = too early."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "These results should be interpreted with caution.",
+          "explanation": "Passive modal + with caution is a standard hedge.",
+          "distractors": [
+            "cautious",
+            "interpret"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is over-hedged?",
+          "options": [
+            "The policy may have had some effect.",
+            "It would seem that perhaps the policy might possibly have had some effect.",
+            "The policy appears to have had some effect.",
+            "The policy probably had some effect."
+          ],
+          "answer": 1,
+          "explanation": "Four hedges in one sentence make the claim almost meaningless."
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Hedge the claim. Begin with 'Higher taxes tend'.",
+          "sentence": "Higher taxes reduce investment.",
+          "answers": [
+            "Higher taxes tend to reduce investment"
+          ],
+          "explanation": "tend + to-infinitive turns a general claim into a tendency."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Inequality maybe reduces trust.",
+          "answers": [
+            "Inequality may reduce trust.",
+            "Inequality might reduce trust.",
+            "Inequality could reduce trust."
+          ],
+          "explanation": "Modal verb + base form."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Hedge the claim by changing 'show' to 'suggest' and adding a modal verb.",
+          "sentence": "The data show that the policy works.",
+          "answers": [
+            "The data suggest that the policy may work",
+            "The data suggest that the policy might work",
+            "The data suggest that the policy could work"
+          ],
+          "explanation": "A cautious verb and a modal verb together."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "There ___ to be a link between rising rents and homelessness, although more research is needed.",
+          "answers": [
+            "appears",
+            "seems"
+          ],
+          "explanation": "There appears / seems to be: an impersonal hedge."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence so that it is accurate.",
+          "sentence": "All economists agree that the policy is a mistake.",
+          "answers": [
+            "Most economists agree that the policy is a mistake.",
+            "Many economists agree that the policy is a mistake.",
+            "Some economists agree that the policy is a mistake."
+          ],
+          "explanation": "All is too strong."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "saying-numbers-and-data",
+      "title": "Saying numbers and data clearly",
+      "category": "sentence_stress",
+      "explanation": "In data talk, the numbers carry the meaning, so they must be heard clearly. The pairs -teen and -ty are easy to confuse: thirTEEN has its stress on the last syllable when said alone, while THIRty has it on the first. In a phrase, stress shifts to the noun, but the -teen vowel stays long. In comparisons, stress both numbers and the units: from SIX to EIGHT per CENT. Fractions have difficult clusters (/θɜːdz/, /fɪfθs/), and linking words such as and are weak (/ən/).",
+      "items": [
+        {
+          "display": "thirTEEN /ˌθɜːˈtiːn/ vs THIRty /ˈθɜːti/",
+          "say": "thirteen, thirty",
+          "tip": "The -teen ending has a long /iːn/ and is stressed when the number stands alone; -ty has a weak /i/. Say THIRteen POUNDS in a phrase, but keep the long vowel."
+        },
+        {
+          "display": "per CENT /pə ˈsent/",
+          "say": "per cent",
+          "tip": "The stress falls on cent. Per is weak /pə/. Say forty per CENT, not FORty percent as one word."
+        },
+        {
+          "display": "two-THIRDS /ˌtuː ˈθɜːdz/",
+          "say": "two-thirds",
+          "tip": "The ending /dz/ needs a clear voiced stop and hiss. Practise thirds slowly: /θɜːdz/."
+        },
+        {
+          "display": "three-FIFTHS /ˌθriː ˈfɪfθs/",
+          "say": "three-fifths",
+          "tip": "A difficult cluster: /fθs/. Keep the tongue between the teeth for /θ/ and finish with /s/."
+        },
+        {
+          "display": "a HUNdred and FIFty /ə ˌhʌndrəd n ˈfɪfti/",
+          "say": "a hundred and fifty",
+          "tip": "And is weak: /ən/ or just /n/. Stress hundred and the last number."
+        },
+        {
+          "display": "nought POINT five /ˌnɔːt pɔɪnt ˈfaɪv/",
+          "say": "nought point five",
+          "tip": "In British English, 0.5 is nought point five. After point, say each digit separately: 3.14 is three point one four."
+        },
+        {
+          "display": "THREE-fold /ˈθriːfəʊld/",
+          "say": "threefold",
+          "tip": "The stress is on the number, and -fold is weaker: THREEfold, TENfold."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The share of income going to the top fifth rose from forty-two to forty-seven per cent.",
+          "stress": "The SHARE of INcome going to the top FIFTH rose from FORty-TWO to FORty-SEVen per CENT.",
+          "tip": "Stress both numbers in a from-to phrase and fall on cent. Do not confuse fortyTWO with fourTEEN.",
+          "difficult": [
+            "fifth",
+            "forty-two",
+            "forty-seven"
+          ]
+        },
+        {
+          "text": "Just under two-thirds of households have savings of less than three thousand pounds.",
+          "stress": "Just UNder two-THIRDS of HOUSEholds have SAVings of LESS than three THOUsand POUNDS.",
+          "tip": "Two-thirds carries a strong stress on THIRDS. Keep of and than weak.",
+          "difficult": [
+            "two-thirds",
+            "households",
+            "thousand"
+          ]
+        },
+        {
+          "text": "Prices have risen threefold since nineteen ninety, from about twelve to roughly thirty-six pounds.",
+          "stress": "PRICes have RIsen THREEfold since NINEteen NINEty, from aBOUT TWELVE to ROUGHly THIRty-SIX POUNDS.",
+          "tip": "Years are read as two pairs: nineteen ninety. Notice the -teen and -ty contrast in nineteen and ninety.",
+          "difficult": [
+            "threefold",
+            "nineteen ninety",
+            "thirty-six"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "0.5",
+          "spoken": "nought point five",
+          "note": "British English; American English says zero point five."
+        },
+        {
+          "written": "2/3",
+          "spoken": "two-thirds",
+          "note": "Say thirds with /dz/ at the end."
+        },
+        {
+          "written": "£3.2bn",
+          "spoken": "three point two billion pounds",
+          "note": "The currency word comes last when you say it."
+        },
+        {
+          "written": "5 pp",
+          "spoken": "five percentage points",
+          "note": "Write pp or p.p. in tables; say the full words aloud."
+        },
+        {
+          "written": "3:1",
+          "spoken": "three to one",
+          "note": "A ratio is read with to, not with the word divided or colon."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1-04-l1",
+      "title": "The widening gap: measuring and debating inequality",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 12 precise words for economic inequality and policy (Gini coefficient, social mobility, progressive, regressive, means-tested, levy...)",
+        "Follow a long, balanced feature on inequality and identify its structure and the writer's attitude",
+        "Explain, with an example, the difference between two policy tools and the trade-off between them"
+      ],
+      "warmup": {
+        "intro": "Imagine two countries with the same average income. In one, most people earn close to the average; in the other, a few people earn a great deal and most earn much less. Which would you prefer to live in, and what would you need to know before deciding?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called 'The widening gap'. What is most likely to be described as 'widening'?",
+            "options": [
+              "the width of a river",
+              "the number of schools",
+              "the age of the population",
+              "the difference in income between richer and poorer households"
+            ],
+            "answer": 3,
+            "explanation": "A widening gap is a growing difference, and in this context it refers to inequality."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A 'tax' that is 'regressive' takes…",
+            "options": [
+              "a larger share of income from richer people",
+              "a larger share of income from poorer people",
+              "the same amount from everyone",
+              "nothing from workers"
+            ],
+            "answer": 1,
+            "explanation": "Regressive taxes fall more heavily, as a proportion of income, on people with low incomes."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "Gini coefficient",
+          "pos": "noun",
+          "ipa": "/ˈdʒiːni ˌkəʊɪˈfɪʃnt/",
+          "definition": "a number between 0 and 1 that measures how unequally income or wealth is shared in a country (0 means everyone has the same, 1 means one person has everything)",
+          "mn": "Жини коэффициент; орлого, баялаг хэр тэгш бус хуваарилагдсаныг 0-ээс 1 хүртэл хэмждэг үзүүлэлт",
+          "examples": [
+            "The Gini coefficient of the country rose from 0.31 to 0.37 over thirty years.",
+            "A single Gini coefficient cannot show how much the very richest households receive."
+          ],
+          "collocations": [
+            "a high Gini coefficient",
+            "the Gini coefficient for income",
+            "a rise in the Gini coefficient",
+            "calculate the Gini coefficient"
+          ],
+          "synonyms": [
+            "Gini index"
+          ],
+          "antonyms": [],
+          "mistake": "The name Gini is pronounced /ˈdʒiːni/ (JEE-nee), not like the English word gin. Do not write it as a percentage: it is a number such as 0.35.",
+          "note": "Technical, but common in newspapers and reports on inequality. A lower value means more equality.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "social mobility",
+          "pos": "noun",
+          "ipa": "/ˌsəʊʃl məʊˈbɪləti/",
+          "definition": "the ability of people to move to a higher or lower income or social position than their parents",
+          "mn": "нийгмийн шатлалд дээш доош шилжих боломж, нийгмийн хөдөлгөөнт байдал",
+          "examples": [
+            "Critics argue that high inequality tends to go together with low social mobility.",
+            "Good schools in poor areas can improve social mobility."
+          ],
+          "collocations": [
+            "low social mobility",
+            "improve social mobility",
+            "promote social mobility",
+            "upward social mobility"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable: say social mobility is low, not a social mobility. The stress is on BIL: social moBILity.",
+          "note": "Used in politics, sociology and education. Upward and downward mobility describe the two directions.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "progressive",
+          "pos": "adjective",
+          "ipa": "/prəˈɡresɪv/",
+          "definition": "describing a tax that takes a larger share of income from people who earn more",
+          "mn": "дэвшилтэт (татвар); орлого ихтэй хүнээс илүү хувь авдаг",
+          "examples": [
+            "Under a progressive tax system, a higher earner pays a larger percentage of income than a lower earner.",
+            "Supporters of progressive taxation say it spreads the cost of public services fairly."
+          ],
+          "collocations": [
+            "progressive taxation",
+            "a progressive tax system",
+            "a progressive income tax",
+            "highly progressive"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "regressive"
+          ],
+          "mistake": "In politics progressive also means in favour of reform and new ideas. In tax language it only describes how the share of income paid changes with income.",
+          "note": "In economics the opposite is regressive. A third type is a flat tax, which takes the same percentage from everyone.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "regressive",
+          "pos": "adjective",
+          "ipa": "/rɪˈɡresɪv/",
+          "definition": "describing a tax that takes a larger share of income from people who earn less",
+          "mn": "регрессив (татвар); бага орлоготой хүнээс харьцангуй их хувийг авдаг",
+          "examples": [
+            "A flat charge on essential goods is regressive, because poor households spend more of their income on essentials.",
+            "Opponents describe the fee as a regressive measure that hits low earners hardest."
+          ],
+          "collocations": [
+            "a regressive tax",
+            "regressive effects",
+            "a regressive measure",
+            "prove regressive"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "progressive"
+          ],
+          "mistake": "Do not translate regressive as backward or old-fashioned. In economics it describes the effect on different income groups, not the age of an idea.",
+          "note": "Economics and politics. A tax can be regressive even if the same rate applies to everyone, because of how much of a poor person's income it takes.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "welfare",
+          "pos": "noun",
+          "ipa": "/ˈwelfeə/",
+          "definition": "financial and other help that the state gives to people who need it, for example because they are unemployed, ill or old",
+          "mn": "нийгмийн халамж, хангамж",
+          "examples": [
+            "The country spends a growing share of its budget on welfare.",
+            "Reforms to the welfare system were debated for months."
+          ],
+          "collocations": [
+            "the welfare state",
+            "a welfare system",
+            "welfare payments",
+            "child welfare"
+          ],
+          "synonyms": [
+            "social security",
+            "benefits"
+          ],
+          "antonyms": [],
+          "mistake": "Welfare is uncountable and takes no s. In British English it often means state benefits; it can also mean general wellbeing (animal welfare).",
+          "note": "In American English welfare is more negative than in British English, where the welfare state is a neutral term for a system of public support.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "safety net",
+          "pos": "noun",
+          "ipa": "/ˈseɪfti net/",
+          "definition": "a system of benefits and services that protects people from poverty if they lose their job or income",
+          "mn": "нийгмийн хамгаалал; ядуурлаас хамгаалах тогтолцоо",
+          "examples": [
+            "A strong safety net means that losing a job does not lead to losing a home.",
+            "Some economists argue that a generous safety net allows people to take risks, such as starting a business."
+          ],
+          "collocations": [
+            "a social safety net",
+            "a safety net for",
+            "provide a safety net",
+            "cut the safety net"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not say a net of safety. The usual verbs are provide, strengthen and cut. It is a countable noun: a safety net, safety nets.",
+          "note": "Journalistic and political. The original meaning is a net under a circus performer.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "means-tested",
+          "pos": "adjective",
+          "ipa": "/ˈmiːnz ˌtestɪd/",
+          "definition": "given only to people whose income or savings are below a certain level",
+          "mn": "орлого, хөрөнгийг шалгаж олгодог (зөвхөн тодорхой түвшнээс доогуур орлоготой хүнд олгох)",
+          "examples": [
+            "Housing benefit is means-tested, so it is paid only to households with low incomes.",
+            "Means-tested benefits target help, but they can discourage people from earning more."
+          ],
+          "collocations": [
+            "a means-tested benefit",
+            "means-tested support",
+            "means-tested access",
+            "be means-tested"
+          ],
+          "synonyms": [
+            "income-related"
+          ],
+          "antonyms": [
+            "universal"
+          ],
+          "mistake": "The word has a hyphen and the noun is means-testing: the means-testing of benefits. Do not say mean-tested.",
+          "note": "Used in policy discussion. The opposite is universal: a benefit paid to everyone.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "purchasing power",
+          "pos": "noun",
+          "ipa": "/ˈpɜːtʃəsɪŋ ˌpaʊə/",
+          "definition": "the amount of goods and services that a unit of money can buy",
+          "mn": "худалдан авах чадвар",
+          "examples": [
+            "When prices rise faster than wages, workers lose purchasing power.",
+            "Inflation steadily reduces the purchasing power of savings."
+          ],
+          "collocations": [
+            "lose purchasing power",
+            "the purchasing power of wages",
+            "boost purchasing power",
+            "real purchasing power"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "It is uncountable and singular: purchasing power falls, not purchasing powers fall.",
+          "note": "Economics and news reports. The related phrase cost of living describes how expensive daily life is.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "fiscal",
+          "pos": "adjective",
+          "ipa": "/ˈfɪskl/",
+          "definition": "connected with government money, especially taxes and public spending",
+          "mn": "төсвийн, санхүү-татварын",
+          "examples": [
+            "The minister announced a fiscal package that combined tax cuts with new spending.",
+            "Fiscal policy involves hard choices between taxing, spending and borrowing."
+          ],
+          "collocations": [
+            "fiscal policy",
+            "a fiscal year",
+            "fiscal responsibility",
+            "fiscal measures"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Fiscal is about government tax and spending. Do not confuse it with financial (about money in general) or monetary (about the money supply and interest rates).",
+          "note": "Formal. A fiscal year is a government's 12-month budget year; it may not match the calendar year.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "deficit",
+          "pos": "noun",
+          "ipa": "/ˈdefɪsɪt/",
+          "definition": "the amount by which spending is greater than income, especially in a government budget",
+          "mn": "алдагдал (төсвийн); зарлага орлогоос давсан хэмжээ",
+          "examples": [
+            "The government is trying to reduce its budget deficit without raising taxes.",
+            "A trade deficit means that a country imports more than it exports."
+          ],
+          "collocations": [
+            "a budget deficit",
+            "run a deficit",
+            "reduce the deficit",
+            "a trade deficit"
+          ],
+          "synonyms": [
+            "shortfall"
+          ],
+          "antonyms": [
+            "surplus"
+          ],
+          "mistake": "The stress is on the first syllable: DEficit. A deficit is a flow in one year; the debt is the total amount owed over time.",
+          "note": "Economics and finance. The opposite is a surplus.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "levy",
+          "pos": "verb",
+          "ipa": "/ˈlevi/",
+          "definition": "to officially demand a tax or fee and make people pay it",
+          "mn": "татвар ногдуулах, хураамж тогтоох",
+          "examples": [
+            "The government plans to levy a new charge on large technology companies.",
+            "A one-off tax was levied on unexpectedly high profits."
+          ],
+          "collocations": [
+            "levy a tax",
+            "levy a charge on",
+            "a levy on",
+            "a windfall levy"
+          ],
+          "synonyms": [
+            "impose"
+          ],
+          "antonyms": [],
+          "mistake": "Levy is used with on: levy a tax on something. As a noun, a levy on plastic bags is also correct. Do not confuse it with level.",
+          "note": "Formal. It is a regular verb: levy, levied, levying.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "windfall",
+          "pos": "noun",
+          "ipa": "/ˈwɪndfɔːl/",
+          "definition": "a sum of money that you receive unexpectedly, or a sudden, large profit",
+          "mn": "санаандгүй олсон их хэмжээний мөнгө, гэнэтийн их ашиг",
+          "examples": [
+            "The firm made a windfall when energy prices unexpectedly doubled.",
+            "Many governments debated whether to tax the windfall profits of energy companies."
+          ],
+          "collocations": [
+            "a windfall tax",
+            "windfall profits",
+            "receive a windfall",
+            "an unexpected windfall"
+          ],
+          "synonyms": [
+            "bonanza"
+          ],
+          "antonyms": [],
+          "mistake": "It is a compound noun with no hyphen: windfall. It is used for money you did not earn or plan to receive, not for ordinary income.",
+          "note": "Neutral to journalistic. A windfall tax is a one-off tax on unexpectedly large profits.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-widening-gap",
+        "title": "The widening gap: how unequal is too unequal?",
+        "genre": "article",
+        "text": [
+          "Every few years a new set of statistics sets off the same argument. Take Delmara, an invented country used here to illustrate a real debate. Its national statistics office has published household incomes for sixty years, and the latest release shows that the richest fifth of households now receives just under half of all income, compared with roughly two-fifths a generation ago. Whether this is a scandal, a sign of a dynamic economy or simply a reflection of how work has changed depends largely on who is reading the table.",
+          "Economists measure inequality in several ways. The best known is the Gini coefficient, which runs from zero, where every household has the same income, to one, where a single household has everything. In Delmara it rose from 0.31 to 0.37 in thirty years. A single number, however, hides detail: two countries can share a Gini coefficient and yet differ greatly in how much the top one per cent receives. For that reason researchers also compare the share of each fifth of households, and they distinguish income, which flows in each year, from wealth, which is what households own. Wealth is almost always distributed less equally than income.",
+          "The causes are contested. Some analysts stress technology, which has raised the pay of workers with scarce skills while reducing demand for routine jobs. Others point to globalisation, to the decline of trade unions, or to changes in taxation. Most researchers accept that several factors operate together, and they disagree mainly about the weight of each. It is worth noting that none of these explanations is a verdict on whether the outcome is fair.",
+          "Defenders of the present distribution make three arguments. They say that differences in reward reflect differences in effort, skill and risk; that the prospect of a large reward drives innovation; and that heavy redistribution may weaken incentives and slow growth. They also observe that a country with a high Gini coefficient may still be improving the lives of its poorest households, provided that total income is growing fast enough. In their view, the right question is not how large the gap is, but whether everyone is getting better off.",
+          "Critics reply that the more important question is social mobility. If a child's prospects depend largely on the income of their parents, then inequality of outcome hardens into inequality of opportunity. Evidence from several countries suggests, cautiously, that high inequality and low mobility tend to go together, although the direction of cause is disputed. Others add that very large gaps may weaken trust and make political agreement harder, and that rising prices erode the purchasing power of the poor faster than that of the rich, because they spend more of their income on necessities.",
+          "Governments have a range of tools, and each involves a trade-off. Progressive taxes, under which people with higher incomes pay a larger share, narrow the gap directly, whereas regressive charges, such as flat fees on basic goods, take proportionally more from poorer households. A welfare system can offer a safety net, and benefits can be means-tested, paid only to those below an income threshold. That targets help efficiently, but it can create a situation in which earning a little more means losing support. Universal benefits avoid the problem and cost more. A one-off levy on windfall profits may raise money quickly, though firms argue that it discourages investment. Behind all of this stands fiscal arithmetic: more generous support means higher taxes, higher borrowing, or a larger deficit.",
+          "No dataset can settle how much inequality is too much, because the question is partly one of values. What numbers can do is show what each choice costs and who pays for it. That, at least, makes the argument more precise, even if it does not end it."
+        ],
+        "source": "Written for this course in the style of a newspaper feature. Delmara and its figures are invented; the concepts and the debate described are real and are presented without taking a side.",
+        "glossary": [
+          {
+            "term": "dynamic",
+            "meaning": "full of energy and change; growing and developing quickly"
+          },
+          {
+            "term": "erode",
+            "meaning": "to reduce something gradually, like water wearing away rock"
+          },
+          {
+            "term": "threshold",
+            "meaning": "a level or limit at which something starts or changes"
+          },
+          {
+            "term": "necessities",
+            "meaning": "things that people must have, such as food, housing and heating"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To prove that inequality is harmful to growth",
+              "To argue that the Gini coefficient is useless",
+              "To explain how inequality is measured and to set out the arguments and policy choices without taking a side",
+              "To persuade readers to support higher taxes"
+            ],
+            "answer": 2,
+            "explanation": "The writer describes measures, causes, two sets of arguments and policy tools, and ends by saying the question is partly one of values."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The article says that the richest fifth of households in Delmara receives just under half of all income.",
+            "answer": "true",
+            "explanation": "Paragraph 1."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "According to the article, a Gini coefficient of one means that everyone has the same income.",
+            "answer": "false",
+            "explanation": "Paragraph 2: one means that a single household has everything; zero means equality."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The article says that Delmara has a higher Gini coefficient than its neighbouring countries.",
+            "answer": "not_given",
+            "explanation": "Delmara is not compared with other countries."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "According to the critics in paragraph 5, which matters more than the size of the gap?",
+            "answers": [
+              "social mobility",
+              "mobility"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 5: 'the more important question is social mobility'."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "prompt": "Why does the writer say that a single Gini coefficient 'hides detail'?",
+            "options": [
+              "Two countries can have the same figure but very different shares for their richest households",
+              "The Gini coefficient is always calculated incorrectly",
+              "It only measures wealth, not income",
+              "It changes every year"
+            ],
+            "answer": 0,
+            "explanation": "Paragraph 2: 'two countries can share a Gini coefficient and yet differ greatly in how much the top one per cent receives'."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the debate about inequality?",
+            "options": [
+              "Balanced: the writer presents several views and treats the final question as partly about values",
+              "Strongly critical of the rich",
+              "Strongly critical of redistribution",
+              "Indifferent to the outcome"
+            ],
+            "answer": 0,
+            "explanation": "The last paragraph says that the question is 'partly one of values' and that numbers can only make the argument more precise."
+          },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each policy tool with its description in the article.",
+            "pairs": [
+              [
+                "progressive tax",
+                "people with higher incomes pay a larger share"
+              ],
+              [
+                "regressive charge",
+                "takes proportionally more from poorer households"
+              ],
+              [
+                "means-tested benefit",
+                "paid only to people below an income threshold"
+              ],
+              [
+                "windfall levy",
+                "a one-off charge on unexpectedly large profits"
+              ]
+            ],
+            "explanation": "Paragraph 6 describes all four tools."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Inequality can be measured with the Gini {1}, but researchers also look at the share of each fifth of households. Defenders of the present distribution argue that large rewards encourage {2}, while critics worry about low social {3}. Policy choices always involve a trade-off with the cost to the government.",
+            "bank": [
+              "coefficient",
+              "innovation",
+              "mobility",
+              "deficit",
+              "inflation",
+              "welfare"
+            ],
+            "answers": [
+              "coefficient",
+              "innovation",
+              "mobility"
+            ],
+            "explanation": "Paragraphs 2, 4 and 5."
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the writer say that means-testing 'can create a situation in which earning a little more means losing support'?",
+            "options": [
+              "To prove that means-tested benefits should be abolished",
+              "To argue that poor people do not want to work",
+              "To show a possible disadvantage of targeting benefits at low earners",
+              "To show that universal benefits cost less"
+            ],
+            "answer": 2,
+            "explanation": "The sentence is a criticism of one tool, followed by the point that universal benefits avoid it but cost more."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Under a ___ tax system, a person who earns more pays a higher percentage of their income.",
+          "answers": [
+            "progressive"
+          ],
+          "options": [
+            "regressive",
+            "progressive",
+            "fiscal",
+            "universal"
+          ],
+          "explanation": "Progressive taxes take a larger share from higher earners."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the terms with their meanings.",
+          "pairs": [
+            [
+              "Gini coefficient",
+              "a measure of how unequally income is shared"
+            ],
+            [
+              "means-tested",
+              "paid only to people whose income is below a certain level"
+            ],
+            [
+              "windfall",
+              "a large sum of money received unexpectedly"
+            ],
+            [
+              "deficit",
+              "the amount by which spending is greater than income"
+            ]
+          ],
+          "explanation": "Four terms from the article."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The government plans to ___ a tax on windfall profits made by energy companies.",
+          "answers": [
+            "levy"
+          ],
+          "options": [
+            "lend",
+            "level",
+            "leave",
+            "levy"
+          ],
+          "explanation": "Levy a tax = officially demand a tax."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If prices rise faster than wages, workers' purchasing power…",
+          "options": [
+            "rises",
+            "is not affected",
+            "falls",
+            "doubles"
+          ],
+          "answer": 2,
+          "explanation": "The same wages buy fewer goods, so purchasing power falls."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "What is a 'safety net' in welfare policy?",
+          "options": [
+            "Support that protects people from falling into poverty",
+            "A tax paid only by the rich",
+            "A law that fixes prices",
+            "A loan from a bank"
+          ],
+          "answer": 0,
+          "explanation": "It catches people who lose their job or income."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Pensions are paid to everyone, but housing support is often ___-tested: only people with low incomes receive it.",
+          "answers": [
+            "means"
+          ],
+          "explanation": "Means-tested benefits are paid only to people below an income level."
+        }
+      ]
+    },
+    {
+      "id": "c1-04-l2",
+      "title": "Describing data precisely: figures, proportions and percentage points",
+      "focus": "grammar",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Use approximations, fractions, multiples and ratios precisely, and keep per cent and percentage points apart",
+        "Describe a table or graph with a clear overall statement, key figures and comparisons",
+        "Use 9 data and statistics words (median, quintile, plateau, baseline, outlier, ratio, discrepancy...) accurately"
+      ],
+      "warmup": {
+        "intro": "A newspaper says: 'The number of people out of work rose by 2 per cent.' A second newspaper says: 'The unemployment rate rose by two percentage points.' Are they saying the same thing? Decide before you read on.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "The unemployment rate rose from 4 per cent to 6 per cent. Which description is precise?",
+            "options": [
+              "a rise of 6 per cent",
+              "a rise of two per cent",
+              "a twofold rise of 2",
+              "a rise of two percentage points"
+            ],
+            "answer": 3,
+            "explanation": "The difference between 4 and 6 per cent is two percentage points (or 50 per cent in relative terms)."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "The 'median' wage is…",
+            "options": [
+              "the total of all wages divided by the number of workers",
+              "the wage in the middle: half of workers earn more and half earn less",
+              "the lowest wage in the country",
+              "the wage most often paid"
+            ],
+            "answer": 1,
+            "explanation": "The median is the middle value; the mean is the average."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "median",
+          "pos": "noun",
+          "ipa": "/ˈmiːdiən/",
+          "definition": "the middle value in a list of numbers arranged in order, so that half the values are above it and half below",
+          "mn": "медиан; эрэмбэлсэн тоонуудын яг дунд байрлах утга",
+          "examples": [
+            "The median household income divides households into two equal halves: half earn more and half earn less.",
+            "Because a few very high salaries raise the average, the median gives a better picture of a typical worker."
+          ],
+          "collocations": [
+            "the median income",
+            "the median age",
+            "the median wage",
+            "above / below the median"
+          ],
+          "synonyms": [
+            "middle value"
+          ],
+          "antonyms": [],
+          "mistake": "The median is not the average. The average (mean) adds all values and divides by their number, so a few very large values can raise it. The stress is on the first syllable: MEdian.",
+          "note": "Statistics and economics. Median is also an adjective: the median wage.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "quintile",
+          "pos": "noun",
+          "ipa": "/ˈkwɪntaɪl/",
+          "definition": "one of five equal-sized groups into which a population is divided according to a measure such as income",
+          "mn": "квинтиль; хүн амыг орлогоор нь таван тэнцүү хэсэгт хуваасан нэг хэсэг",
+          "examples": [
+            "In the poorest quintile, households receive about five per cent of total income.",
+            "The report compares the top quintile with the bottom quintile."
+          ],
+          "collocations": [
+            "the top quintile",
+            "the bottom quintile",
+            "the middle quintile",
+            "income quintiles"
+          ],
+          "synonyms": [
+            "fifth"
+          ],
+          "antonyms": [],
+          "mistake": "A quintile is one fifth of the households (or people), not a fifth of the money. The top quintile is the richest fifth of households.",
+          "note": "Statistical and academic. Related groups: quartile (a quarter), decile (a tenth).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "plateau",
+          "pos": "noun",
+          "ipa": "/ˈplætəʊ/",
+          "definition": "a period when a figure stops rising or falling and stays at about the same level",
+          "mn": "тогтворжилт; өсөлт зогсож тэгш түвшинд хүрсэн үе",
+          "examples": [
+            "After a decade of growth, house prices reached a plateau.",
+            "Wages have plateaued since 2015, even though the economy has grown."
+          ],
+          "collocations": [
+            "reach a plateau",
+            "a plateau in",
+            "hit a plateau",
+            "the figures plateau"
+          ],
+          "synonyms": [
+            "levelling off"
+          ],
+          "antonyms": [],
+          "mistake": "Plateau is also a verb: Sales plateaued. The plural is plateaus or plateaux. The stress is on the first syllable: PLATeau.",
+          "note": "Used in graph description and everyday English. A plateau is stable, while a peak is a high point followed by a fall.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "baseline",
+          "pos": "noun",
+          "ipa": "/ˈbeɪslaɪn/",
+          "definition": "a starting level or set of figures that is used for comparison",
+          "mn": "харьцуулах суурь түвшин, анхны үзүүлэлт",
+          "examples": [
+            "The researchers measured employment at the start of the pilot to create a baseline.",
+            "Compared with the 2010 baseline, emissions have fallen by about a fifth."
+          ],
+          "collocations": [
+            "a baseline for comparison",
+            "a baseline figure",
+            "establish a baseline",
+            "against the baseline"
+          ],
+          "synonyms": [
+            "starting point"
+          ],
+          "antonyms": [],
+          "mistake": "Baseline is one word and countable: a baseline, baselines. Do not confuse it with bottom line (the final result).",
+          "note": "Research, business and policy writing. Results are often described as changes from the baseline.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "outlier",
+          "pos": "noun",
+          "ipa": "/ˈaʊtlaɪə/",
+          "definition": "a value or case that is very different from the others in a set of data",
+          "mn": "бусад утгаас эрс ялгарсан утга",
+          "examples": [
+            "One outlier, a single enormous salary, pushed up the average for the whole group.",
+            "The authors excluded two outliers because their incomes were extreme."
+          ],
+          "collocations": [
+            "a statistical outlier",
+            "exclude outliers",
+            "an obvious outlier",
+            "an outlier in the data"
+          ],
+          "synonyms": [
+            "exception"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: OUTlier. An outlier is an unusual case, not necessarily a mistake in the data.",
+          "note": "Statistics, but also used about people who are exceptional: an outlier in the group.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "ratio",
+          "pos": "noun",
+          "ipa": "/ˈreɪʃiəʊ/",
+          "definition": "the relationship between two numbers that shows how many times one is contained in the other",
+          "mn": "харьцаа",
+          "examples": [
+            "The ratio of the top fifth's income to the bottom fifth's is nearly ten to one.",
+            "The student-to-teacher ratio has improved over the last decade."
+          ],
+          "collocations": [
+            "the ratio of A to B",
+            "a ratio of four to one",
+            "the debt-to-income ratio",
+            "a high ratio"
+          ],
+          "synonyms": [
+            "proportion"
+          ],
+          "antonyms": [],
+          "mistake": "Say the ratio of A to B is four to one (4:1). Do not say the ratio between A and B is four per cent: a ratio is not a percentage.",
+          "note": "Mathematics, economics and everyday English. The plural is ratios.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "discrepancy",
+          "pos": "noun",
+          "ipa": "/dɪˈskrepənsi/",
+          "definition": "a difference between two things that should be the same",
+          "mn": "зөрүү, зөрчил (нэг төрлийн байх ёстой зүйлийн хоорондын)",
+          "examples": [
+            "There was a large discrepancy between the official figures and the survey results.",
+            "The auditors found a discrepancy of several thousand pounds in the accounts."
+          ],
+          "collocations": [
+            "a discrepancy between",
+            "a discrepancy in",
+            "explain the discrepancy",
+            "a wide discrepancy"
+          ],
+          "synonyms": [
+            "inconsistency",
+            "mismatch"
+          ],
+          "antonyms": [],
+          "mistake": "A discrepancy is a difference between two reports or figures, not between two people's opinions (use disagreement for opinions). The stress is on SKREP.",
+          "note": "Formal. A discrepancy suggests that one of the figures may be wrong or incomplete.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "disproportionate",
+          "pos": "adjective",
+          "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+          "definition": "too large or too small in comparison with something else",
+          "mn": "харьцаагүй их (эсвэл бага); хэт их, хэтэрхий бага",
+          "examples": [
+            "Low-income households spend a disproportionate share of their income on rent.",
+            "The tax has a disproportionate effect on small firms."
+          ],
+          "collocations": [
+            "a disproportionate share",
+            "a disproportionate effect",
+            "disproportionate to",
+            "disproportionately affected"
+          ],
+          "synonyms": [
+            "out of proportion"
+          ],
+          "antonyms": [
+            "proportionate"
+          ],
+          "mistake": "The adverb is disproportionately: Women were disproportionately affected. After disproportionate use to: disproportionate to the risk. The ending -ate is pronounced /ət/.",
+          "note": "Formal and common in reports about fairness, effect or cost.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "negligible",
+          "pos": "adjective",
+          "ipa": "/ˈneɡlɪdʒəbl/",
+          "definition": "so small or unimportant that it is not worth considering",
+          "mn": "үл ойшоох хэмжээний, маш бага",
+          "examples": [
+            "The effect on prices was negligible: less than one per cent.",
+            "The cost of the change is negligible compared with the possible benefits."
+          ],
+          "collocations": [
+            "a negligible effect",
+            "negligible cost",
+            "almost negligible",
+            "negligible impact"
+          ],
+          "synonyms": [
+            "insignificant",
+            "minimal"
+          ],
+          "antonyms": [
+            "significant",
+            "considerable"
+          ],
+          "mistake": "Negligible does not mean zero; it means too small to matter. Do not confuse it with negligent (careless).",
+          "note": "Formal and academic. It often follows verbs such as be and remain.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "grammar": "precise-data-language",
+      "speaking": {
+        "id": "s-describe-table",
+        "type": "describe",
+        "prompt": "Describe the table below as if you were presenting it to a colleague in a meeting. You have about 90 seconds.\n\nShare of total household income received by each fifth (quintile) of households in Marenia (an invented country), in per cent.\n2004: bottom fifth 7, second fifth 12, middle fifth 17, fourth fifth 23, top fifth 41.\n2024: bottom fifth 5, second fifth 10, middle fifth 15, fourth fifth 22, top fifth 48.",
+        "points": [
+          "An overall statement about the main trend",
+          "The most important figures, using from ... to ... and by ... correctly",
+          "At least one change in percentage points and one ratio or comparison",
+          "One approximate expression (just under, roughly, nearly)",
+          "A brief conclusion"
+        ],
+        "phrases": [
+          "The table compares ...",
+          "Overall, the picture is one of ...",
+          "rose from ... to ..., an increase of ... percentage points",
+          "the ratio of ... to ... widened from ... to ...",
+          "whereas / while ...",
+          "The gap between ... and ... widened."
+        ],
+        "targetWords": [
+          "median",
+          "quintile",
+          "plateau",
+          "baseline",
+          "outlier",
+          "ratio",
+          "discrepancy",
+          "disproportionate",
+          "negligible"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "The table compares how household income was shared among five equal groups, or quintiles, in Marenia in 2004 and 2024. Overall, the picture is one of growing concentration at the top. The richest fifth received 41 per cent of income in 2004, roughly two-fifths, but by 2024 its share had risen by seven percentage points to 48 per cent, which is just under half. Every other group lost ground. The share of the poorest fifth fell from 7 to 5 per cent, a drop of two percentage points, or roughly 29 per cent in relative terms. As a result, the ratio of the top fifth to the bottom fifth widened from almost six to one to nearly ten to one. The middle three groups changed less, each losing between one and two points. In short, a gap that was already large has become considerably wider."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The ___ of the five incomes 12, 15, 18, 40 and 95 is 18.",
+          "answers": [
+            "median"
+          ],
+          "options": [
+            "ratio",
+            "median",
+            "baseline",
+            "plateau"
+          ],
+          "explanation": "The median is the middle value when the numbers are in order."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the terms with their meanings.",
+          "pairs": [
+            [
+              "quintile",
+              "one of five equal groups of a population"
+            ],
+            [
+              "plateau",
+              "a period when a figure stays at a similar level"
+            ],
+            [
+              "baseline",
+              "a starting level used for comparison"
+            ],
+            [
+              "outlier",
+              "a value very different from the others"
+            ]
+          ],
+          "explanation": "Four data terms from the lesson."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Prices rose steadily until 2022 and have since reached a ___, staying at about the same level.",
+          "answers": [
+            "plateau"
+          ],
+          "options": [
+            "baseline",
+            "outlier",
+            "quintile",
+            "plateau"
+          ],
+          "explanation": "A plateau is a flat period after a rise."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "A tax rate went from 20 to 25 per cent. Which statement is correct?",
+          "options": [
+            "It rose by five percentage points, or 25 per cent in relative terms.",
+            "It rose by five per cent, or twenty-five percentage points.",
+            "It rose by twenty-five percentage points.",
+            "It rose five times."
+          ],
+          "answer": 0,
+          "explanation": "The change in the percentage is five points; five is a quarter of 20, so the relative rise is 25 per cent."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "The number",
+            "of households",
+            "in debt",
+            "have doubled",
+            "since 2010."
+          ],
+          "wrongIndex": 3,
+          "correction": "has doubled",
+          "explanation": "The number of takes a singular verb."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A 'disproportionate' effect is one that is…",
+          "options": [
+            "exactly equal for everyone",
+            "impossible to measure",
+            "too large or too small compared with something else",
+            "caused by a mistake in the data"
+          ],
+          "answer": 2,
+          "explanation": "Dis- + proportion: out of proportion."
+        }
+      ]
+    },
+    {
+      "id": "c1-04-l3",
+      "title": "Who pays? A radio debate on basic income",
+      "focus": "listening",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Follow a radio debate with three speakers, with figures, hedging and disagreement, at natural speed",
+        "Use 9 words for economic policy (disincentive, stimulus, dependency, outlay, tax base, underwrite, stopgap...)",
+        "Say numbers, fractions and ratios clearly, with the right stress",
+        "Take part in a roleplay in which you explain a policy and answer an objection with precise figures"
+      ],
+      "warmup": {
+        "intro": "A 'universal basic income' means that every adult receives a regular payment from the government, whatever their income. What advantages and what problems can you think of? Make a short list of two of each before you listen.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "In a debate about a basic income, which question is most likely to be discussed?",
+            "options": [
+              "How many hours of sleep do adults need?",
+              "How would the government pay for it, and would people still work?",
+              "Which team will win the league?",
+              "How can museums attract tourists?"
+            ],
+            "answer": 1,
+            "explanation": "The cost and the effect on work are the two classic questions about universal payments."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "An 'incentive' encourages people to do something. A 'disincentive' …",
+            "options": [
+              "pays them to do it",
+              "makes it compulsory",
+              "has no effect on them",
+              "discourages people from doing something"
+            ],
+            "answer": 3,
+            "explanation": "Dis- reverses the meaning of incentive."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "disincentive",
+          "pos": "noun",
+          "ipa": "/ˌdɪsɪnˈsentɪv/",
+          "definition": "something that makes people less willing to do something",
+          "mn": "саад болох сэдэл; хүсэл эрмэлзлийг сулруулдаг зүйл",
+          "examples": [
+            "Critics say a high tax rate can be a disincentive to work extra hours.",
+            "The fear that a basic income would act as a disincentive to work was not borne out in the pilot."
+          ],
+          "collocations": [
+            "a disincentive to",
+            "act as a disincentive",
+            "a powerful disincentive",
+            "a financial disincentive"
+          ],
+          "synonyms": [
+            "deterrent"
+          ],
+          "antonyms": [
+            "incentive"
+          ],
+          "mistake": "The preposition is to: a disincentive to invest, not a disincentive for investing. The stress is on SEN: disinCENtive.",
+          "note": "Economics and policy. The opposite is incentive, which is already a familiar word.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "stimulus",
+          "pos": "noun",
+          "ipa": "/ˈstɪmjʊləs/",
+          "definition": "something that encourages activity or growth, especially government spending that boosts a weak economy",
+          "mn": "идэвхжүүлэгч, өдөөлт (ялангуяа эдийн засгийг дэмжих төсвийн арга хэмжээ)",
+          "examples": [
+            "The government announced a stimulus package to support the economy during the slowdown.",
+            "Local shops benefited from the extra spending, a modest stimulus for the area."
+          ],
+          "collocations": [
+            "an economic stimulus",
+            "a stimulus package",
+            "provide a stimulus",
+            "fiscal stimulus"
+          ],
+          "synonyms": [
+            "boost"
+          ],
+          "antonyms": [],
+          "mistake": "The plural is stimuli /ˈstɪmjʊlaɪ/ in science, but in economics people usually say stimulus measures. Do not say stimuluses in formal writing.",
+          "note": "Economics and news. The related verb is stimulate: stimulate demand.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "dependency",
+          "pos": "noun",
+          "ipa": "/dɪˈpendənsi/",
+          "definition": "a situation in which someone relies on something or someone else, especially on state benefits",
+          "mn": "хараат байдал, тулгуурлах байдал",
+          "examples": [
+            "Critics worry that generous payments could create dependency.",
+            "The country's dependency on imported energy makes it vulnerable to price shocks."
+          ],
+          "collocations": [
+            "create dependency",
+            "benefit dependency",
+            "dependency on",
+            "reduce dependency"
+          ],
+          "synonyms": [
+            "reliance"
+          ],
+          "antonyms": [
+            "self-sufficiency"
+          ],
+          "mistake": "Dependency is the noun for the situation, and dependence is the more common noun for the general fact of depending. The preposition is on.",
+          "note": "Policy language. The phrase dependency culture is controversial: it implies that people choose to rely on benefits.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "outlay",
+          "pos": "noun",
+          "ipa": "/ˈaʊtleɪ/",
+          "definition": "an amount of money that is spent on something, especially at the beginning",
+          "mn": "зарлага, гарз (ялангуяа эхний үеийн мөнгөн зарцуулалт)",
+          "examples": [
+            "The new railway needs a huge initial outlay of public money.",
+            "The outlay on equipment will be recovered within three years."
+          ],
+          "collocations": [
+            "a large outlay",
+            "an initial outlay",
+            "capital outlay",
+            "outlay on"
+          ],
+          "synonyms": [
+            "expenditure"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on the first syllable: OUTlay. Do not mix it up with the verb lay out; the noun has no s: outlay, outlays.",
+          "note": "Formal business and government language. Outlay emphasises the spending, not the return.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "tax base",
+          "pos": "noun",
+          "ipa": "/ˈtæks ˌbeɪs/",
+          "definition": "the total amount of income, property or activity that a government can tax",
+          "mn": "татварын суурь; татвар ногдуулж болох нийт орлого, хөрөнгө, үйл ажиллагаа",
+          "examples": [
+            "A shrinking workforce narrows the tax base and makes public services harder to pay for.",
+            "The government wants to widen the tax base rather than raise rates."
+          ],
+          "collocations": [
+            "widen the tax base",
+            "a narrow tax base",
+            "erode the tax base",
+            "broaden the tax base"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Tax base is two words and the verb is usually widen, broaden or narrow. Do not confuse it with tax rate, which is the percentage charged on the base.",
+          "note": "Economics and public finance. A wide base with low rates is often contrasted with a narrow base with high rates.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "underwrite",
+          "pos": "verb",
+          "ipa": "/ˌʌndəˈraɪt/",
+          "definition": "to agree to pay for something, or to accept financial responsibility if it fails",
+          "mn": "зардлыг хариуцан үүрэх, санхүүгийн баталгаа гаргах",
+          "examples": [
+            "Who will underwrite the cost if the scheme runs over budget?",
+            "The state agreed to underwrite the loans to small firms."
+          ],
+          "collocations": [
+            "underwrite the cost",
+            "underwrite a loan",
+            "underwrite the risk",
+            "be underwritten by"
+          ],
+          "synonyms": [
+            "guarantee",
+            "finance"
+          ],
+          "antonyms": [],
+          "mistake": "The past forms are underwrote and underwritten. The stress is on the last syllable: underWRITE.",
+          "note": "Financial and formal. In insurance, it also means to agree to cover risks for a fee.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "stopgap",
+          "pos": "noun",
+          "ipa": "/ˈstɒpɡæp/",
+          "definition": "a temporary solution used until a better one is found",
+          "mn": "түр зуурын арга хэмжээ, дараагийн шийдэл гартал хэрэглэх зүйл",
+          "examples": [
+            "The extra payments were meant as a stopgap until the benefit system could be reformed.",
+            "A stopgap is not a policy: it only buys time."
+          ],
+          "collocations": [
+            "a stopgap measure",
+            "a stopgap solution",
+            "as a stopgap",
+            "a temporary stopgap"
+          ],
+          "synonyms": [
+            "temporary fix"
+          ],
+          "antonyms": [],
+          "mistake": "It is written as one word and is also used as an adjective: a stopgap measure. Do not write stop-gap with a space.",
+          "note": "Neutral, journalistic. It is often slightly critical: it suggests that the real problem remains.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "overhaul",
+          "pos": "noun",
+          "ipa": "/ˈəʊvəhɔːl/",
+          "definition": "a thorough examination and improvement of a system, with major changes",
+          "mn": "тогтолцоог бүхэлд нь шинэчлэх, томоохон өөрчлөлт хийх",
+          "examples": [
+            "The government promised a complete overhaul of the tax system.",
+            "The report calls for an overhaul of how benefits are assessed."
+          ],
+          "collocations": [
+            "a complete overhaul",
+            "a major overhaul",
+            "an overhaul of",
+            "undergo an overhaul"
+          ],
+          "synonyms": [
+            "reform",
+            "shake-up"
+          ],
+          "antonyms": [],
+          "mistake": "As a noun the stress is on the first syllable (OVerhaul); as a verb it is on the last (overHAUL): They plan to overhaul the system.",
+          "note": "Neutral to formal. Overhaul is stronger than adjust: it implies deep and wide change.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "bureaucracy",
+          "pos": "noun",
+          "ipa": "/bjʊəˈrɒkrəsi/",
+          "definition": "a system of rules and procedures, especially one that is slow and complicated",
+          "mn": "бюрократи, хүнд сурталт тогтолцоо",
+          "examples": [
+            "Applying for the benefit involves so much bureaucracy that many people give up.",
+            "Supporters say a universal payment would cut bureaucracy."
+          ],
+          "collocations": [
+            "cut bureaucracy",
+            "excessive bureaucracy",
+            "a layer of bureaucracy",
+            "government bureaucracy"
+          ],
+          "synonyms": [
+            "red tape"
+          ],
+          "antonyms": [],
+          "mistake": "The stress is on ROC: buREAUcracy. The adjective is bureaucratic, with the stress on CRAT.",
+          "note": "Often negative in everyday use. In academic writing it can also be a neutral name for administrative systems.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "pronunciation": "saying-numbers-and-data",
+      "listening": {
+        "id": "l-basic-income-debate",
+        "title": "The Policy Hour: should everyone receive a basic income?",
+        "kind": "debate",
+        "context": "On a radio programme, the presenter Jonas talks to an economist and a policy analyst about a pilot of a universal basic income in the invented region of Kelvane.",
+        "speakers": [
+          {
+            "name": "Jonas",
+            "voice": "male",
+            "accent": "en-US"
+          },
+          {
+            "name": "Amara",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Callum",
+            "voice": "male",
+            "accent": "en-AU"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Jonas",
+            "text": "Hello and welcome to The Policy Hour. Today's question: should governments pay everyone a basic income, with no conditions attached? With me are Dr Amara Okoye, an economist who has studied a pilot in the region of Kelvane, and Callum Reid, a policy analyst who is more sceptical. Amara, what happened in Kelvane?"
+          },
+          {
+            "speaker": "Amara",
+            "text": "Thanks, Jonas. For two years, two thousand adults in Kelvane received six hundred pounds a month, no questions asked, and we compared them with a similar group who received nothing. The headline finding is that employment in the two groups was roughly level. About sixty-two per cent of the pilot group were in work at the end, against sixty-one per cent in the comparison group, which is well within the margin of error."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "So the fear of a disincentive to work didn't materialise?"
+          },
+          {
+            "speaker": "Amara",
+            "text": "Not on these numbers, no. But I'd stress the words so far, because two years is short."
+          },
+          {
+            "speaker": "Callum",
+            "text": "And that's my first point, Jonas. People in a pilot know it will end. A permanent scheme might change behaviour in ways a temporary one can't. If I know I'm getting money for two years, I might use it to retrain. If I know I'm getting it for life, I might make quite different choices. We simply can't tell from a pilot."
+          },
+          {
+            "speaker": "Amara",
+            "text": "That's a fair point, and I'd accept that it cuts both ways. A permanent payment might make some people work less, but it might also let others take risks, start a business, care for a relative. What we did see is that local shops did well. Sales in the area rose by around three per cent, which is a modest stimulus, though I wouldn't call it dramatic."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Callum, what's your main worry?"
+          },
+          {
+            "speaker": "Callum",
+            "text": "Cost, plain and simple. Our adult population is about forty million. Six hundred pounds a month is seven thousand two hundred pounds a year. Multiply it out, and you get just under three hundred billion pounds. That's an enormous outlay, and either the tax base would have to widen or the rates would have to rise sharply. Somebody has to underwrite it."
+          },
+          {
+            "speaker": "Amara",
+            "text": "The gross figure is misleading, though. Much of that money would come back through taxes, and we'd no longer need parts of the current benefits system. The net cost might be a fraction of three hundred billion. Estimates vary widely, I admit. I'd say anything from a tenth to a third of the gross figure, and that is a very wide range."
+          },
+          {
+            "speaker": "Callum",
+            "text": "A very wide range is exactly my problem. When estimates differ threefold, it's hard to defend a decision to spend this much."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "What about dependency? Opponents say people could become reliant on the payments."
+          },
+          {
+            "speaker": "Amara",
+            "text": "The evidence for that is thin. In Kelvane, recipients' use of other benefits stayed roughly flat. What they did report was lower stress and fewer missed bills."
+          },
+          {
+            "speaker": "Callum",
+            "text": "Self-reported, though. I'm cautious about that. And on the administrative side, a universal payment would cut bureaucracy, true, but nobody believes we'd scrap the whole system. We'd end up running both."
+          },
+          {
+            "speaker": "Amara",
+            "text": "Possibly. Although the current system's bureaucracy is costly in itself: we spend a great deal of money checking who qualifies. A basic income would remove most of that, not all of it."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Is there a middle path?"
+          },
+          {
+            "speaker": "Callum",
+            "text": "I'd favour an overhaul of the existing support: simpler, more generous top-ups for people on low incomes. It keeps the targeting, and it removes the cliff edge where you lose benefits the moment you earn more."
+          },
+          {
+            "speaker": "Amara",
+            "text": "I'd see that as a sensible stopgap, but not the end of the story. If the aim is security for everyone, a universal payment does that more simply."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Where do you two agree?"
+          },
+          {
+            "speaker": "Callum",
+            "text": "That we need better evidence. A bigger pilot, running for longer, with people chosen at random."
+          },
+          {
+            "speaker": "Amara",
+            "text": "Agreed. And that whoever proposes a scheme should say plainly who pays for it."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Amara Okoye, Callum Reid, thank you both. That's all from The Policy Hour. Join us next week for a look at housing."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the programme mainly about?",
+            "options": [
+              "An announcement that a basic income will be introduced",
+              "A debate about how to reduce tax rates",
+              "A balanced discussion of whether a universal basic income is a good idea, based on a pilot",
+              "A report on the end of the Kelvane pilot"
+            ],
+            "answer": 2,
+            "explanation": "The presenter asks whether governments should pay everyone a basic income and the guests discuss evidence and costs."
+          },
+          {
+            "type": "mcq",
+            "tag": "tone",
+            "prompt": "How would you describe the tone of the discussion?",
+            "options": [
+              "Courteous disagreement, with some common ground at the end",
+              "Angry and personal",
+              "Humorous from start to finish",
+              "One-sided, because both guests agree"
+            ],
+            "answer": 0,
+            "explanation": "They disagree openly but politely ('That's a fair point') and agree on better evidence and clear funding."
+          }
+        ],
+        "detail": [
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "How many adults received the monthly payment in the Kelvane pilot?",
+            "answers": [
+              "two thousand",
+              "2000",
+              "2,000",
+              "2 thousand"
+            ],
+            "match": "keywords",
+            "explanation": "'two thousand adults in Kelvane received six hundred pounds a month'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "At the end of the pilot, the employment rate in the pilot group was much higher than in the comparison group.",
+            "answer": "false",
+            "explanation": "About 62 per cent against 61 per cent, 'well within the margin of error'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "Why does Callum say that a pilot cannot tell us everything?",
+            "options": [
+              "People in a pilot know the payments will end, so a permanent scheme could change behaviour differently",
+              "The pilot was too expensive to repeat",
+              "The pilot group was chosen unfairly",
+              "Employment figures are always unreliable"
+            ],
+            "answer": 0,
+            "explanation": "'People in a pilot know it will end. A permanent scheme might change behaviour in ways a temporary one can't.'"
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "According to Amara, sales in the local area rose by around ___ per cent.",
+            "answers": [
+              "three",
+              "3"
+            ],
+            "explanation": "'Sales in the area rose by around three per cent'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "How does Callum reach the figure of just under three hundred billion pounds?",
+            "options": [
+              "He adds the cost of the pilot over two years",
+              "He takes a tenth of national income",
+              "He multiplies the yearly payment by the adult population",
+              "He copies the figure from the pilot report"
+            ],
+            "answer": 2,
+            "explanation": "'Six hundred pounds a month is seven thousand two hundred pounds a year. Multiply it out' (about forty million adults)."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Amara says that estimates of the net cost of a basic income vary widely.",
+            "answer": "true",
+            "explanation": "'Estimates vary widely, I admit.'"
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Callum accepts without any reservation the finding that recipients felt less stressed.",
+            "answer": "false",
+            "explanation": "'Self-reported, though. I'm cautious about that.'"
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "Callum would prefer an ___ of the existing support system to a universal payment.",
+            "answers": [
+              "overhaul"
+            ],
+            "explanation": "'I'd favour an overhaul of the existing support'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Amara has advised the government on the pilot.",
+            "answer": "not_given",
+            "explanation": "Her advisory work is not mentioned."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What do the two guests agree on at the end?",
+            "options": [
+              "The scheme should start immediately",
+              "Better evidence is needed and the funding should be explained clearly",
+              "The pilot should be stopped",
+              "Benefits should be cut"
+            ],
+            "answer": 1,
+            "explanation": "Callum: 'we need better evidence'. Amara: 'whoever proposes a scheme should say plainly who pays'."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "no questions asked",
+            "meaning": "without checking or demanding reasons"
+          },
+          {
+            "phrase": "within the margin of error",
+            "meaning": "so small that it could be caused by chance or by errors in measuring"
+          },
+          {
+            "phrase": "it cuts both ways",
+            "meaning": "it has advantages and disadvantages for both sides"
+          },
+          {
+            "phrase": "plain and simple",
+            "meaning": "without any complication; basically"
+          },
+          {
+            "phrase": "a cliff edge",
+            "meaning": "a point at which support or income suddenly drops sharply"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-basic-income-roleplay",
+        "type": "roleplay",
+        "prompt": "Roleplay. You are an adviser to a city council that is considering a two-year pilot in which 500 residents would receive £600 a month. A sceptical councillor (your partner) challenges you. Explain the case for a pilot, answer objections about cost and dependency, and say how you would measure the results. Use hedged language and at least three precise figures (for example, about £3.6 million a year).",
+        "points": [
+          "Make the case for a pilot, not for a permanent scheme",
+          "State the cost with precise figures (500 residents x £600 x 12 months = £3.6 million a year)",
+          "Respond to the objection about dependency with hedged language",
+          "Explain how the results would be measured (a comparison group, a baseline, follow-up)",
+          "Agree on one thing with the councillor"
+        ],
+        "phrases": [
+          "The evidence suggests that ...",
+          "I would not claim that ... but ...",
+          "That is a fair point, and ...",
+          "It would be premature to ...",
+          "The cost would be in the region of ...",
+          "What we would measure is ..."
+        ],
+        "targetWords": [
+          "disincentive",
+          "stimulus",
+          "dependency",
+          "outlay",
+          "tax base",
+          "underwrite",
+          "stopgap",
+          "overhaul",
+          "bureaucracy"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "Thank you, Councillor. I would like to make the case for a pilot, not for a permanent scheme. We would pay 500 residents £600 a month for two years, which comes to roughly £3.6 million a year, give or take administration costs. That is a real outlay, so I understand your concern. As for dependency, the evidence from other pilots is limited, so I would not claim that the risk is zero. That is precisely what we would measure. What we would do is compare the 500 residents with a similar group who receive nothing, record employment, health and debt at the start as a baseline, and follow both groups for two years. If the results suggest that people stop working, we can say so. If they do not, we will at least have evidence. I think we agree that a decision of this size should not be made on guesswork."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The new bridge will need a huge initial ___ of public money.",
+          "answers": [
+            "outlay"
+          ],
+          "options": [
+            "stopgap",
+            "disincentive",
+            "overhaul",
+            "outlay"
+          ],
+          "explanation": "An outlay is an amount of money spent, especially at the start."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A 'stopgap' is…",
+          "options": [
+            "a permanent reform",
+            "a type of tax",
+            "a temporary solution until a better one is found",
+            "a gap in the statistics"
+          ],
+          "answer": 2,
+          "explanation": "A stopgap fills a space for a short time."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the terms with their meanings.",
+          "pairs": [
+            [
+              "disincentive",
+              "something that makes people less willing to act"
+            ],
+            [
+              "stimulus",
+              "something that boosts activity in a weak economy"
+            ],
+            [
+              "tax base",
+              "the total income or activity that can be taxed"
+            ],
+            [
+              "dependency",
+              "a situation of relying on something else"
+            ]
+          ],
+          "explanation": "Four words from the debate."
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which number word has the main stress on the last syllable when it is said alone?",
+          "options": [
+            "thirteen",
+            "thirty",
+            "forty",
+            "eighty"
+          ],
+          "answer": 0,
+          "explanation": "The -teen words are stressed on -teen; the -ty words on the first syllable."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Critics say that decades of generous benefits can create ___ and discourage people from looking for work.",
+          "answers": [
+            "dependency"
+          ],
+          "options": [
+            "stimulus",
+            "outlay",
+            "overhaul",
+            "dependency"
+          ],
+          "explanation": "Dependency = relying on something, here on benefits."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word describes a system of rules and forms that is slow and complicated?",
+          "options": [
+            "underwriting",
+            "bureaucracy",
+            "stimulus",
+            "baseline"
+          ],
+          "answer": 1,
+          "explanation": "Bureaucracy is often connected with delay and red tape."
+        }
+      ]
+    },
+    {
+      "id": "c1-04-l4",
+      "title": "What the evidence can bear: hedging in a policy report",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Hedge claims with modal verbs, cautious verbs, adverbs and fixed phrases, and avoid over-hedging",
+        "Use 9 words and phrases for evaluating policy evidence (intervention, evidence base, robust, presumably, conceivably, ostensibly...)",
+        "Write a professional evaluation report that combines precise data with hedged interpretation and a conditional recommendation"
+      ],
+      "warmup": {
+        "intro": "A new scheme is followed by a fall in crime. A politician says: 'The scheme cut crime.' A researcher says: 'The fall in crime may be partly due to the scheme.' What does the researcher know that the politician does not say?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which statement is best supported if crime fell after a scheme began, but crime fell in other cities too?",
+            "options": [
+              "The scheme may have contributed to the fall, but other factors cannot be ruled out.",
+              "The scheme definitely caused the fall.",
+              "The scheme had no effect at all.",
+              "Crime always falls after a scheme."
+            ],
+            "answer": 0,
+            "explanation": "When other places show the same change, a cause cannot be proved from one case."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "'Cost-effective' means…",
+            "options": [
+              "giving good results for the money spent",
+              "very cheap",
+              "extremely expensive",
+              "not paid for by taxes"
+            ],
+            "answer": 0,
+            "explanation": "It compares results with cost; a cheap thing that fails is not cost-effective."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "intervention",
+          "pos": "noun",
+          "ipa": "/ˌɪntəˈvenʃn/",
+          "definition": "an action taken to change or improve a situation, especially by a government or organisation",
+          "mn": "хөндлөнгийн арга хэмжээ, оролцоо",
+          "examples": [
+            "The study compares the results of three different interventions to reduce child poverty.",
+            "Critics argue that too much government intervention in the market can reduce efficiency."
+          ],
+          "collocations": [
+            "a policy intervention",
+            "government intervention",
+            "an early intervention",
+            "a targeted intervention"
+          ],
+          "synonyms": [
+            "measure",
+            "action"
+          ],
+          "antonyms": [],
+          "mistake": "Use intervention in or into something: intervention in the housing market. The stress is on VEN: interVENtion. The verb is intervene.",
+          "note": "Policy, medicine and politics. In economics, state intervention means government action in a market.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "evidence base",
+          "pos": "noun",
+          "ipa": "/ˈevɪdəns ˌbeɪs/",
+          "definition": "the body of research and data that supports a decision or a policy",
+          "mn": "нотолгооны сан; шийдвэр, бодлогыг дэмждэг судалгаа, өгөгдлийн цогц",
+          "examples": [
+            "The evidence base for the programme is limited: only two small studies have been published.",
+            "Decisions on public spending should rest on a strong evidence base."
+          ],
+          "collocations": [
+            "a strong evidence base",
+            "a limited evidence base",
+            "build an evidence base",
+            "the evidence base for"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Evidence is uncountable, so do not say evidences base. Say the evidence base for the policy.",
+          "note": "Professional and policy language. Evidence-based policy means policy that is chosen on the basis of good research.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "robust",
+          "pos": "adjective",
+          "ipa": "/rəʊˈbʌst/",
+          "definition": "strong and reliable; of evidence or results, still valid when tested in different ways",
+          "mn": "бат бөх; найдвартай (судалгааны үр дүн, нотолгоо)",
+          "examples": [
+            "The results are robust: they hold even when the outliers are removed.",
+            "A robust economy can absorb shocks better than a fragile one."
+          ],
+          "collocations": [
+            "robust evidence",
+            "a robust result",
+            "a robust economy",
+            "a robust test"
+          ],
+          "synonyms": [
+            "solid",
+            "sound"
+          ],
+          "antonyms": [
+            "fragile",
+            "weak"
+          ],
+          "mistake": "The stress is on the second syllable: roBUST. In science, robust does not mean physically strong but means that a result does not collapse when conditions change.",
+          "note": "Academic and professional. It is positive and stronger than fair or reasonable.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "cost-effective",
+          "pos": "adjective",
+          "ipa": "/ˌkɒst ɪˈfektɪv/",
+          "definition": "giving good results for the money that is spent",
+          "mn": "зардал хэмнэсэн, өгөөжтэй",
+          "examples": [
+            "Free vaccination is one of the most cost-effective ways of improving public health.",
+            "The council is looking for a cost-effective alternative to the current scheme."
+          ],
+          "collocations": [
+            "a cost-effective solution",
+            "highly cost-effective",
+            "cost-effective measures",
+            "prove cost-effective"
+          ],
+          "synonyms": [
+            "good value"
+          ],
+          "antonyms": [
+            "wasteful"
+          ],
+          "mistake": "Cost-effective is not the same as cheap. A cheap scheme that does not work is not cost-effective. Write it with a hyphen.",
+          "note": "Professional and policy writing. The noun is cost-effectiveness.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "unintended consequences",
+          "pos": "noun",
+          "ipa": "/ˌʌnɪnˈtendɪd ˈkɒnsɪkwənsɪz/",
+          "definition": "results of an action that nobody planned, often harmful ones",
+          "mn": "санаандгүй үр дагавар; төлөвлөөгүй, ихэвчлэн сөрөг үр дүн",
+          "examples": [
+            "Rent controls can have unintended consequences, such as fewer homes available to rent.",
+            "Every reform risks unintended consequences, so pilots are valuable."
+          ],
+          "collocations": [
+            "the law of unintended consequences",
+            "risk unintended consequences",
+            "avoid unintended consequences",
+            "serious unintended consequences"
+          ],
+          "synonyms": [
+            "side effects"
+          ],
+          "antonyms": [],
+          "mistake": "Use the plural in this phrase: unintended consequences (a single result is an unintended consequence). Do not say unwanted consequences for results that nobody foresaw.",
+          "note": "Policy, economics and social science. The idea is that actions can produce results different from, even opposite to, their aim.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "rollout",
+          "pos": "noun",
+          "ipa": "/ˈrəʊlaʊt/",
+          "definition": "the gradual introduction of a new service, product or policy across an area or organisation",
+          "mn": "шинэ үйлчилгээ, бодлогыг шат дараатай өргөн нэвтрүүлэх явц",
+          "examples": [
+            "The rollout of the scheme will begin in three pilot districts.",
+            "A staged rollout lets the government fix problems before the programme goes nationwide."
+          ],
+          "collocations": [
+            "a national rollout",
+            "the rollout of",
+            "a phased rollout",
+            "delay the rollout"
+          ],
+          "synonyms": [
+            "introduction"
+          ],
+          "antonyms": [],
+          "mistake": "As a noun it is one word: rollout. As a verb it is two words: to roll out a scheme.",
+          "note": "Business, technology and policy. It suggests a planned, step-by-step process.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "presumably",
+          "pos": "adverb",
+          "ipa": "/prɪˈzjuːməbli/",
+          "definition": "used for saying that you think something is probably true, although you have not checked",
+          "mn": "таамаглахад, нэлээд магадлалтайгаар",
+          "examples": [
+            "Households that volunteered were presumably more motivated than the average household.",
+            "The firm presumably raised prices because its costs had gone up."
+          ],
+          "collocations": [
+            "presumably because",
+            "presumably the case",
+            "presumably not",
+            "it is presumably true"
+          ],
+          "synonyms": [
+            "probably",
+            "I assume"
+          ],
+          "antonyms": [],
+          "mistake": "Presumably is a hedge based on an assumption. It is not the same as supposedly (used for what other people say, often doubtfully).",
+          "note": "Neutral to formal. It can start a sentence or sit before the verb.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "conceivably",
+          "pos": "adverb",
+          "ipa": "/kənˈsiːvəbli/",
+          "definition": "possibly; in a way that can be imagined, though it is not certain or likely",
+          "mn": "боломжтойгоор; тохиолдож болохоор",
+          "examples": [
+            "The rise in employment could conceivably have been caused by the growth of the city's economy.",
+            "The programme might conceivably save money in the long run."
+          ],
+          "collocations": [
+            "could conceivably",
+            "might conceivably",
+            "conceivably the case",
+            "conceivably explain"
+          ],
+          "synonyms": [
+            "possibly"
+          ],
+          "antonyms": [
+            "inconceivably"
+          ],
+          "mistake": "Conceivably is weaker than probably: it only says that something is possible. It is usually used with could or might.",
+          "note": "Formal. It is a very cautious hedge, suitable when a claim is a real possibility but not the best explanation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "ostensibly",
+          "pos": "adverb",
+          "ipa": "/ɒˈstensɪbli/",
+          "definition": "apparently, or according to what is officially stated, but perhaps not in reality",
+          "mn": "гаднаасаа, албан ёсоор хэлснээр (гэхдээ бодит байдал өөр байж болно)",
+          "examples": [
+            "The tax was introduced ostensibly to protect the environment, although critics saw it as a way of raising revenue.",
+            "The programme was ostensibly aimed at the poorest households."
+          ],
+          "collocations": [
+            "ostensibly to",
+            "ostensibly for",
+            "ostensibly designed to",
+            "ostensibly independent"
+          ],
+          "synonyms": [
+            "supposedly",
+            "apparently"
+          ],
+          "antonyms": [],
+          "mistake": "Ostensibly suggests that the real reason may be different; it is not a neutral word for apparently. The stress is on STEN: osTENsibly.",
+          "note": "Formal. It often signals doubt about a stated purpose, so use it with care.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "all things being equal",
+          "meaning": "if no other factors change; in normal conditions",
+          "register": "neutral",
+          "whenToUse": "When you describe a general expectation and want to show that other factors might change it. Also written as all else being equal.",
+          "example": "All things being equal, a higher minimum wage should raise the incomes of low-paid workers."
+        },
+        {
+          "phrase": "it would be premature to conclude that…",
+          "meaning": "it is too early to decide that…",
+          "register": "formal",
+          "whenToUse": "In reports and academic writing, when evidence is limited or early. It is polite and cautious.",
+          "example": "It would be premature to conclude that the scheme works on the basis of one year's data."
+        },
+        {
+          "phrase": "a case can be made that…",
+          "meaning": "there are good arguments to say that…, though the claim is not established",
+          "register": "formal",
+          "whenToUse": "To introduce a defensible view without claiming that it is proved. Typical of essays and policy papers.",
+          "example": "A case can be made that the money would be better spent on schools."
+        },
+        {
+          "phrase": "by and large",
+          "meaning": "in most cases; generally",
+          "register": "neutral",
+          "whenToUse": "To generalise while admitting exceptions. Common in speech and in less formal writing.",
+          "example": "By and large, the evidence suggests that early intervention is cost-effective."
+        },
+        {
+          "phrase": "give or take",
+          "meaning": "plus or minus a small amount",
+          "register": "informal",
+          "whenToUse": "In speech, after a number, to show it is approximate. Avoid it in formal reports, where you write approximately or roughly.",
+          "example": "The scheme cost three million pounds, give or take a few thousand."
+        },
+        {
+          "phrase": "… cannot be ruled out",
+          "meaning": "it is still possible, even if it is not proved",
+          "register": "formal",
+          "whenToUse": "When you want to keep an alternative explanation open. Common in academic and professional writing.",
+          "example": "The effect of other economic changes cannot be ruled out."
+        }
+      ],
+      "grammar": "academic-hedging",
+      "writing": {
+        "id": "w-pilot-evaluation",
+        "type": "proposal",
+        "prompt": "You work in the research team of the city council of Hartlow (an invented city). The council ran a one-year pilot of free bus passes for low-income residents. Write a report of 260 to 320 words for the council that (1) summarises the results, (2) interprets them with appropriate hedging, and (3) recommends what to do next.\n\nPilot data. 1,200 households received a free bus pass; a comparison group of about 1,200 similar households did not. Households volunteered for the pilot. Employment rate at the start: 55 per cent in both groups. After one year: pilot group 61 per cent, comparison group 57 per cent. Average bus trips per month: pilot 38, comparison 21. Households that missed a medical appointment in the previous six months: at the start 20 per cent in both groups; after one year 14 per cent in the pilot group and 19 per cent in the comparison group. Total cost: 372,000 pounds (310 pounds per household). Employment in Hartlow as a whole rose during the year.",
+        "register": "professional",
+        "minWords": 260,
+        "maxWords": 320,
+        "points": [
+          "A short purpose statement",
+          "The main findings, with precise figures (percentage points, comparisons, cost)",
+          "Interpretation with hedging: what the data suggest, and what they cannot show",
+          "At least two limitations of the evidence",
+          "Three recommendations, one of which depends on a condition"
+        ],
+        "phrases": [
+          "The figures suggest that ... may ...",
+          "There appears to be ...",
+          "It would be premature to conclude that ...",
+          "The effect of ... cannot be ruled out.",
+          "The results should be interpreted with caution.",
+          "Provided that ..., the council should ..."
+        ],
+        "targetWords": [
+          "intervention",
+          "evidence base",
+          "robust",
+          "cost-effective",
+          "unintended consequences",
+          "rollout",
+          "presumably",
+          "conceivably",
+          "ostensibly"
+        ],
+        "sample": "Free bus passes for low-income residents: evaluation of the Hartlow pilot\n\nPurpose\nThis report assesses the first twelve months of the pilot and recommends next steps.\n\nFindings\nAround 1,200 households received a free bus pass, and a similar number formed a comparison group. Both groups started with an employment rate of 55 per cent. After a year the rate stood at 61 per cent in the pilot group and 57 per cent in the comparison group, a difference of four percentage points. Pass holders made 38 bus trips a month on average, compared with 21. The share of households that had missed a medical appointment fell from 20 to 14 per cent in the pilot group, but only to 19 per cent in the comparison group. The scheme cost 372,000 pounds, or 310 pounds per household.\n\nInterpretation\nThese figures suggest that free travel may have helped some residents to find work and to attend appointments. However, the evidence base is limited. Households volunteered for the scheme, so they were presumably more motivated than average, and employment rose across the city as a whole, which could conceivably account for part of the improvement. It would be premature to conclude that the passes caused the change, and unintended consequences, such as crowding on popular routes, cannot be ruled out. The results should therefore be interpreted with caution.\n\nRecommendations\nFirst, extend the pilot for a further year, with households chosen at random so that the comparison is fairer. Second, track employment and appointments for a longer period. Third, delay a citywide rollout until the results are more robust, and proceed only if the extra evidence confirms the early pattern and the intervention proves cost-effective."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The results are ___: they hold even when the unusual cases are removed from the data.",
+          "answers": [
+            "robust"
+          ],
+          "options": [
+            "robust",
+            "rapid",
+            "rigid",
+            "reluctant"
+          ],
+          "explanation": "Robust results do not collapse when conditions change."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which adverb is the most cautious: it only says that something is possible?",
+          "options": [
+            "clearly",
+            "presumably",
+            "conceivably",
+            "obviously"
+          ],
+          "answer": 2,
+          "explanation": "Conceivably = in a way that can be imagined; it is weaker than presumably."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "'The tax was introduced ostensibly to protect the environment.' What does the writer suggest?",
+          "options": [
+            "The tax was very successful",
+            "The tax was introduced by an environmental group",
+            "Nobody opposed the tax",
+            "The stated reason may not be the real one"
+          ],
+          "answer": 3,
+          "explanation": "Ostensibly points to a stated purpose that may differ from the real one."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Rent controls can have unintended ___, such as fewer homes available to rent.",
+          "answers": [
+            "consequences"
+          ],
+          "options": [
+            "conclusions",
+            "consequences",
+            "consciences",
+            "constraints"
+          ],
+          "explanation": "Unintended consequences = results that nobody planned."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is hedged most appropriately for a small, early study?",
+          "options": [
+            "The results prove that the programme works.",
+            "The programme definitely works in every city.",
+            "The results may suggest a benefit, but it would be premature to draw firm conclusions.",
+            "It is impossible that the programme has no effect."
+          ],
+          "answer": 2,
+          "explanation": "A small early study can only support a cautious claim."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The study clearly suggests that wages might possibly fall.",
+          "answers": [
+            "The study suggests that wages may fall.",
+            "The study suggests that wages might fall.",
+            "The study suggests that wages could fall."
+          ],
+          "explanation": "Remove the booster (clearly) and the stacked hedges: one cautious verb and one modal are enough."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "tr-inheritance-tax",
+      "title": "Passing it on: the inheritance tax debate",
+      "genre": "editorial",
+      "text": [
+        "Few taxes provoke as much feeling per crown raised as the inheritance tax. In Corvalia, an invented country used here to illustrate a real policy debate, the tax applies only to estates worth more than 500,000 crowns. Roughly one estate in twenty pays it, and it brings in just under two per cent of government revenue. Yet politicians tend to talk about it as if the fate of the economy, or of the family, depended on the rate.",
+        "The background is a change in how wealth moves between generations. Over the last twenty years, the average inheritance received by Corvalian heirs has grown from about 60,000 crowns to about 150,000, which is two and a half times as much, while median earnings rose by roughly a quarter. An average, however, conceals a great deal. According to a survey by the Aldrin Institute, which is also invented, the top tenth of heirs receive close to half of all the wealth that is inherited, whereas the bottom half of heirs receive only a small fraction.",
+        "Supporters of a higher tax start from fairness. Inherited wealth, they argue, is the clearest example of an unearned advantage: it gives some young people a head start that has nothing to do with effort or talent. They would lower the threshold and close the exemptions for family farms and firms, which, they say, wealthy families sometimes use to shelter assets. A tax on a one-off transfer, they add, may also discourage enterprise less than a tax on income, because the heir has done nothing to earn the money in the first place.",
+        "Opponents answer that the money has usually been taxed already, when it was earned, and that taxing it again at death is a form of double taxation. Parents, they say, have a natural wish to provide for their children, and a heavy tax may discourage saving. In practice, many estates consist of property rather than cash, so heirs may be forced to sell a family firm or farm to pay the bill. Finally, the best-advised families can avoid the tax through gifts and trusts, which means that the burden falls on those who are comfortable but not rich, and the revenue may be modest compared with the cost of avoidance.",
+        "Between these positions, economists have suggested compromises. One is to tax the heir rather than the estate, with a lifetime allowance, so that many small gifts and one large bequest are treated alike. Another is to let family firms pay in instalments over ten years. A third is to reduce other taxes on property and make up the revenue elsewhere. Each option solves one problem and, arguably, creates another, usually in the form of complexity.",
+        "Opinion polls are an uncertain guide. A survey of 1,000 adults found that 54 per cent supported a higher tax on large inheritances and 38 per cent opposed it, with the remainder undecided. But many respondents seemed to believe that most estates already pay the tax, which is far from the truth. The debate may be about revenue in public and about fairness in private. Evidence can narrow the disagreement, but it is unlikely to close it, because the question of how much people may pass on to their children is, in the end, a question about what kind of society we want."
+      ],
+      "source": "Written for this course in the style of a newspaper editorial. Corvalia, the Aldrin Institute and all figures are invented; the arguments reflect the real debate and the article does not take a side.",
+      "glossary": [
+        {
+          "term": "estate",
+          "meaning": "all the money and property that a person leaves when they die"
+        },
+        {
+          "term": "heir",
+          "meaning": "a person who receives money or property after someone dies"
+        },
+        {
+          "term": "bequest",
+          "meaning": "money or property that is left to someone in a will"
+        },
+        {
+          "term": "trust",
+          "meaning": "a legal arrangement in which someone looks after property for another person"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main purpose of the editorial?",
+          "options": [
+            "To prove that inheritance tax raises very little money",
+            "To argue that all inherited wealth should be taxed away",
+            "To set out the arguments for and against a higher inheritance tax and some compromises, without choosing a side",
+            "To report the result of a new opinion poll"
+          ],
+          "answer": 2,
+          "explanation": "The writer presents supporters, opponents and middle options, and concludes that evidence is unlikely to settle a question of values."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "According to the editorial, fewer than one in ten estates in Corvalia currently pays inheritance tax.",
+          "answer": "true",
+          "explanation": "Paragraph 1: roughly one in twenty."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The average inheritance in Corvalia grew more slowly than median earnings.",
+          "answer": "false",
+          "explanation": "Paragraph 2: the average inheritance grew about two and a half times, median earnings by about a quarter."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The editorial states that Corvalia introduced its inheritance tax in the twentieth century.",
+          "answer": "not_given",
+          "explanation": "The text does not say when the tax began."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What percentage of the adults in the survey supported a higher tax on large inheritances?",
+          "answers": [
+            "54",
+            "54 per cent",
+            "fifty-four",
+            "fifty-four per cent"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 6: '54 per cent supported'."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer say that an average 'conceals a great deal'?",
+          "options": [
+            "A few heirs receive very large sums, so the typical heir receives much less",
+            "Averages are always calculated wrongly",
+            "The data came from an invented institute",
+            "The average has not changed in twenty years"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 2: the top tenth of heirs receive close to half of all inherited wealth."
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "What does 'shelter assets' mean in paragraph 3?",
+          "options": [
+            "sell wealth quickly",
+            "hide a business from its customers",
+            "give wealth to charity",
+            "protect wealth from tax"
+          ],
+          "answer": 3,
+          "explanation": "The supporters' complaint is that exemptions allow wealthy families to avoid the tax."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the debate?",
+          "options": [
+            "Strongly in favour of a higher tax",
+            "Balanced: the writer presents both sides and accepts that the final question is about values",
+            "Strongly opposed to any inheritance tax",
+            "Amused by the politicians involved"
+          ],
+          "answer": 1,
+          "explanation": "The final sentence calls it 'a question about what kind of society we want'."
+        },
+        {
+          "type": "match",
+          "tag": "detail",
+          "prompt": "Match each group with its position.",
+          "pairs": [
+            [
+              "Supporters of a higher tax",
+              "inherited wealth is an unearned advantage"
+            ],
+            [
+              "Opponents of a higher tax",
+              "the money has already been taxed once"
+            ],
+            [
+              "Economists proposing a compromise",
+              "tax the heir, with a lifetime allowance"
+            ],
+            [
+              "The opinion survey",
+              "more support than opposition, with some undecided"
+            ]
+          ],
+          "explanation": "Paragraphs 3 to 6."
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Supporters see inherited wealth as an {1} advantage, while opponents point out that the money has already been {2} and that heirs may have to sell family {3}.",
+          "bank": [
+            "unearned",
+            "taxed",
+            "firms",
+            "exported",
+            "hidden",
+            "invented"
+          ],
+          "answers": [
+            "unearned",
+            "taxed",
+            "firms"
+          ],
+          "explanation": "Paragraphs 3 and 4."
+        }
+      ]
+    },
+    "listening": {
+      "id": "tl-minimum-wage-interview",
+      "title": "Money Matters: what does the evidence say about the minimum wage?",
+      "kind": "interview",
+      "context": "On a radio programme, the presenter Tom interviews Dr Ines Carvalho, an economist who studies low-paid work, about the effects of a minimum wage.",
+      "speakers": [
+        {
+          "name": "Tom",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Ines",
+          "voice": "female",
+          "accent": "en-CA"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Tom",
+          "text": "Welcome to Money Matters. Is the minimum wage good for the workers it's meant to help? My guest is Dr Ines Carvalho, who studies low-paid work. Ines, where does the evidence stand?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Thanks, Tom. The honest answer is that it depends on the size of the increase and on local conditions. A few decades ago many economists expected that raising the minimum wage would always destroy jobs. Today the evidence is more mixed. Several studies have found that moderate increases had small effects on employment, although that doesn't mean the effect is always zero."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Can you give an example?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Take the city of Brightvale, an invented example based on the kind of study I mean. The minimum wage rose from ten pounds to eleven pounds fifty, an increase of fifteen per cent. Employment in the restaurants and shops affected changed by less than one per cent, and the researchers called the effect negligible. Weekly hours, though, fell slightly, by about two per cent, and prices rose by around one and a half per cent."
+        },
+        {
+          "speaker": "Tom",
+          "text": "So workers earned more, but they worked slightly fewer hours?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "On average, yes. A typical worker's weekly pay went up by about thirteen per cent, give or take, because the pay rise was bigger than the fall in hours."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That sounds like good news. Is it?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Broadly, yes, but I'd add three cautions. First, Brightvale was growing, and employers were struggling to find staff, so they could afford to absorb the cost. In a weaker economy the result might be different. Second, one study can't settle the matter. And third, averages hide variation: some small firms may have cut jobs even if the overall figure hardly moved."
+        },
+        {
+          "speaker": "Tom",
+          "text": "What about the argument that a minimum wage raises prices, so the poor pay in the end?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Prices did rise a little, as I said, by roughly one and a half per cent in the affected sectors. Whether that cancels the gain depends on how much low earners spend there. For most families the extra wages appear to outweigh the price rises, but I'd be cautious, because the data cover only eighteen months."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Are there cases where the policy hasn't worked as well?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Where the minimum is set very high relative to the local median wage, the picture may change. Some researchers think that when the minimum approaches the median, say, sixty or seventy per cent of it, jobs for the least experienced workers could be at risk. But there is less evidence at such levels, so nobody can be sure."
+        },
+        {
+          "speaker": "Tom",
+          "text": "So is there a right level?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "I don't think the evidence supports a single magic number. A sensible approach might be to raise it gradually, watch the effects, and be ready to adjust. Several countries do that, with an independent body that advises the government."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Some people say the minimum wage is the wrong tool altogether, and that tax credits would be better."
+        },
+        {
+          "speaker": "Ines",
+          "text": "Tax credits are a serious alternative. One advantage is that they can be targeted at poor households rather than at all low-paid workers, since a teenager from a wealthy family could earn the minimum wage. But they cost the taxpayer, whereas a minimum wage puts the cost on employers and consumers. Which is fairer is partly a question of values."
+        },
+        {
+          "speaker": "Tom",
+          "text": "One last question: what would persuade you that you were wrong?"
+        },
+        {
+          "speaker": "Ines",
+          "text": "Good question. If larger, better-designed studies found consistent job losses at moderate levels, I'd change my view. That's what evidence is for."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Dr Ines Carvalho, thank you very much."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How to apply for a minimum-wage job",
+            "Why all economists agree that wages should rise",
+            "What the evidence says about the effects of a minimum wage, and how far it can be trusted",
+            "The history of tax credits"
+          ],
+          "answer": 2,
+          "explanation": "Tom asks where the evidence stands and Ines explains findings and limits."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "Which best describes Dr Carvalho's approach?",
+          "options": [
+            "Cautious: she presents findings but stresses their limits",
+            "Dismissive of all research",
+            "Certain that a minimum wage always works",
+            "Opposed to any government intervention"
+          ],
+          "answer": 0,
+          "explanation": "She repeatedly says 'it depends', 'I'd be cautious' and 'nobody can be sure'."
+        }
+      ],
+      "detail": [
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "By what percentage did the minimum wage rise in the Brightvale example?",
+          "answers": [
+            "15",
+            "15 per cent",
+            "fifteen",
+            "fifteen per cent"
+          ],
+          "match": "keywords",
+          "explanation": "'an increase of fifteen per cent'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "In the Brightvale example, employment in the affected businesses changed by more than five per cent.",
+          "answer": "false",
+          "explanation": "'changed by less than one per cent'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Weekly hours in the Brightvale example fell by about ___ per cent.",
+          "answers": [
+            "two",
+            "2"
+          ],
+          "explanation": "'by about two per cent'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Dr Carvalho says that a single study can settle the question.",
+          "answer": "false",
+          "explanation": "'one study can't settle the matter'."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does she say that the Brightvale result might not apply elsewhere?",
+          "options": [
+            "Brightvale had no small firms",
+            "The researchers made a mistake",
+            "Prices fell in Brightvale",
+            "Brightvale's economy was growing, so employers could absorb the extra cost"
+          ],
+          "answer": 3,
+          "explanation": "'Brightvale was growing ... they could afford to absorb the cost. In a weaker economy the result might be different.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What does she say may happen when the minimum wage approaches the median wage?",
+          "options": [
+            "Prices fall sharply",
+            "Jobs for the least experienced workers could be at risk, but the evidence is thin",
+            "Employment always rises",
+            "The government must abolish the minimum wage"
+          ],
+          "answer": 1,
+          "explanation": "'jobs for the least experienced workers could be at risk. But there is less evidence at such levels'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Dr Carvalho thinks that there is one correct level for the minimum wage.",
+          "answer": "false",
+          "explanation": "'I don't think the evidence supports a single magic number.'"
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What can tax credits be targeted at, rather than at all low-paid workers?",
+          "answers": [
+            "poor households",
+            "poorer households",
+            "low-income households",
+            "households on low incomes"
+          ],
+          "match": "keywords",
+          "explanation": "'they can be targeted at poor households'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Dr Carvalho would change her view if larger, better-designed studies found consistent job ___ at moderate levels.",
+          "answers": [
+            "losses",
+            "loss"
+          ],
+          "explanation": "'consistent job losses at moderate levels'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Dr Carvalho is employed by the government.",
+          "answer": "not_given",
+          "explanation": "Her employer is not mentioned."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "give or take",
+          "meaning": "plus or minus a small amount"
+        },
+        {
+          "phrase": "absorb the cost",
+          "meaning": "to pay an extra cost without raising prices or reducing something else"
+        },
+        {
+          "phrase": "a magic number",
+          "meaning": "a single perfect figure that solves a problem (often used to say that none exists)"
+        },
+        {
+          "phrase": "averages hide variation",
+          "meaning": "a typical figure may cover large differences between cases"
+        },
+        {
+          "phrase": "that's what evidence is for",
+          "meaning": "evidence exists so that people can change their minds"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-housing-report",
+      "type": "report",
+      "prompt": "You work for a research institute. Write a short report of 200 to 250 words describing the table below and offering a cautious interpretation. Use at least four data expressions (for example percentage points, a ratio or a multiple, just under / just over, from ... to ...) and at least three hedging devices. Do not claim to know the causes.\n\nTavoria (an invented country). Share of household income spent on housing, by income fifth, in per cent.\n2005: bottom fifth 31, second fifth 26, middle fifth 21, fourth fifth 18, top fifth 13.\n2025: bottom fifth 42, second fifth 33, middle fifth 24, fourth fifth 19, top fifth 13.\nAverage monthly rent: 480 euros in 2005, 1,200 euros in 2025.\nMedian monthly household income: 2,400 euros in 2005, 3,600 euros in 2025.",
+      "register": "professional",
+      "minWords": 200,
+      "maxWords": 250,
+      "points": [
+        "An overall statement of the main trend",
+        "Key figures with from ... to ... and percentage points",
+        "A comparison between the poorest and richest groups",
+        "A comparison of the rise in rent with the rise in income",
+        "A hedged interpretation and one limitation"
+      ],
+      "phrases": [
+        "The table shows ...",
+        "Overall, ...",
+        "rose from ... to ..., an increase of ... percentage points",
+        "The figures suggest that ... may ...",
+        "It would be premature to ...",
+        "cannot be ruled out"
+      ],
+      "targetWords": [
+        "disproportionate",
+        "ratio",
+        "median",
+        "robust",
+        "presumably",
+        "conceivably"
+      ],
+      "sample": "The table shows how much of their income households in Tavoria spent on housing in 2005 and 2025. Overall, housing costs have become a heavier burden, but the burden has not been shared equally.\n\nThe share of income spent on housing by the poorest fifth rose from 31 to 42 per cent, an increase of eleven percentage points. The second fifth also saw a clear rise, from 26 to 33 per cent, whereas the middle group moved by only three points, from 21 to 24 per cent. The richest fifth was unchanged at 13 per cent. As a result, the poorest fifth now spends just over three times as large a share of income on housing as the richest fifth, compared with a little under two and a half times in 2005.\n\nThe average rent rose from 480 to 1,200 euros, which is two and a half times as high as before, whereas median household income rose by 50 per cent, from 2,400 to 3,600 euros. Rents have therefore risen much faster than incomes.\n\nThese figures suggest that low-income households may have been disproportionately affected by rising rents. However, the table does not show how many households rent rather than own, and changes in the type of housing cannot be ruled out as a partial explanation. The results should therefore be interpreted with caution."
+    },
+    "speaking": {
+      "id": "ts-growth-or-equality",
+      "type": "opinion",
+      "prompt": "Some people say that a government should concentrate on making the economy grow, because growth helps everyone in the end. Others say that growth means little if its benefits are not shared. Give your opinion in about 90 seconds. Use hedged language, acknowledge the other side, and refer to at least two figures (approximate or invented figures are fine).",
+      "points": [
+        "A clear opinion in your first sentence, with an appropriate hedge",
+        "One reason, supported by a figure or an example",
+        "An acknowledgement of the strongest argument on the other side",
+        "A limitation of the evidence or an unintended consequence",
+        "A balanced conclusion"
+      ],
+      "phrases": [
+        "On balance, I would argue that ...",
+        "The evidence suggests that ...",
+        "Granted, ...; nevertheless, ...",
+        "It would be premature to ...",
+        "All things being equal, ...",
+        "That is not to say that ..."
+      ],
+      "targetWords": [
+        "disincentive",
+        "stimulus",
+        "safety net",
+        "progressive",
+        "robust",
+        "unintended consequences"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "On balance, I would argue that growth and fairness need each other, so a government should not treat them as alternatives. Growth matters, because an economy that is expanding by two or three per cent a year can fund schools and hospitals without raising taxes sharply. All things being equal, a bigger economy is easier to share. But if the gains go mostly to the top tenth of households, ordinary people may not feel any benefit, and their purchasing power could even fall if prices rise faster than wages. Granted, redistribution has costs: a very high tax rate may act as a disincentive to work or invest, and unintended consequences, such as people moving their money abroad, cannot be ruled out. That is not to say that nothing should be done. A progressive tax system and a decent safety net seem to me a sensible compromise. The evidence is mixed, so I would advise governments to introduce reforms gradually and to measure the results."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "In a set of salaries, one director earns 2 million while everyone else earns about 30,000. The director's salary is an…",
+        "options": [
+          "baseline",
+          "quintile",
+          "outlier",
+          "ratio"
+        ],
+        "answer": 2,
+        "explanation": "An outlier is a value very different from the rest of the data."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The new law was introduced ___ to reduce pollution, although most experts believed that its real purpose was to raise money.",
+        "answers": [
+          "ostensibly"
+        ],
+        "options": [
+          "ostensibly",
+          "robustly",
+          "cumulatively",
+          "negligibly"
+        ],
+        "explanation": "Ostensibly = apparently, according to what is stated, but perhaps not in reality."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The government wants to ___ the tax base by closing loopholes.",
+        "answers": [
+          "widen",
+          "broaden"
+        ],
+        "options": [
+          "underwrite",
+          "levy",
+          "outlay",
+          "widen"
+        ],
+        "explanation": "We widen (or broaden) the tax base, so that more income or activity can be taxed."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Rents rose from 480 to 1,200 euros a month. Which statement is correct?",
+        "options": [
+          "Rents rose by 250 per cent.",
+          "Rents are now two and a half times as high as before.",
+          "Rents rose by 2.5 per cent.",
+          "Rents are now two and a half times lower than before."
+        ],
+        "answer": 1,
+        "explanation": "1,200 divided by 480 is 2.5, so rents are 2.5 times as high and have risen by 150 per cent."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "A number of households ___ now spending more than half of their income on rent.",
+        "answers": [
+          "are"
+        ],
+        "options": [
+          "is",
+          "are",
+          "has",
+          "does"
+        ],
+        "explanation": "A number of takes a plural verb (unlike The number of)."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is the most appropriately hedged?",
+        "options": [
+          "Rent rises are the only cause of homelessness.",
+          "It is certain that rent rises create homelessness.",
+          "Rent rises always lead to more homelessness.",
+          "The evidence points to a possible link between rent rises and rising homelessness."
+        ],
+        "answer": 3,
+        "explanation": "Points to and possible link match what a correlation can show."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The authors ___ that the effect is small, although they admit that their data are limited.",
+        "answers": [
+          "suggest"
+        ],
+        "options": [
+          "suggest",
+          "prove",
+          "demonstrate",
+          "establish"
+        ],
+        "explanation": "A cautious verb fits with admitting that the data are limited; prove, demonstrate and establish are too strong."
+      },
+      {
+        "type": "mcq",
+        "skill": "pronunciation",
+        "prompt": "Which number word has the main stress on the first syllable when it is said alone?",
+        "options": [
+          "sixteen",
+          "thirteen",
+          "sixty",
+          "nineteen"
+        ],
+        "answer": 2,
+        "explanation": "The -ty numbers are stressed on the first syllable; the -teen numbers on -teen."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "Prices increased with ten per cent last year.",
+        "answers": [
+          "Prices increased by ten per cent last year."
+        ],
+        "explanation": "Use by for the size of a change."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "Approximately",
+          "two millions",
+          "people",
+          "are affected",
+          "by the change."
+        ],
+        "wrongIndex": 1,
+        "correction": "two million",
+        "explanation": "Million is singular after a number."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Hedge the claim. Begin with 'Younger workers tend'.",
+        "sentence": "Younger workers earn less than older workers.",
+        "answers": [
+          "Younger workers tend to earn less than older workers"
+        ],
+        "explanation": "tend + to-infinitive."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using 'as high as'.",
+        "sentence": "Prices are now three times what they were in 2000.",
+        "answers": [
+          "Prices are now three times as high as they were in 2000",
+          "Prices are now three times as high as in 2000"
+        ],
+        "explanation": "Multiple + as + adjective + as."
+      }
+    ]
+  }
+}

@@ -1,0 +1,3513 @@
+{
+  "id": "c1-03",
+  "level": "C1",
+  "order": 3,
+  "title": "Philosophy & Big Ideas",
+  "topic": "Philosophy",
+  "description": "Discuss abstract ideas and complex concepts: follow balanced debates on free will, certainty and argument, pack information into noun phrases with nominalisation, and give precise emphasis with advanced cleft sentences.",
+  "objectives": [
+    {
+      "text": "Read a long, balanced article on free will and determinism, and identify the positions it describes and the writer's attitude",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Use nominalisation to pack information into noun phrases, link ideas with verbs such as lead to and give rise to, and avoid heavy, over-nominalised prose",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Use it-clefts, wh-clefts, reverse wh-clefts and all-clefts to emphasise, introduce topics and explain what happened",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a university lecture and a radio discussion about knowledge and thought experiments, and recognise a speaker's attitude",
+      "skills": [
+        "listening"
+      ]
+    },
+    {
+      "text": "Use abstract and argument vocabulary (determinism, paradox, dichotomy, conviction, cogent, multifaceted, overarching) accurately in discussion and debate",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Put the stress correctly in abstract nouns and related adjectives (validity, paradoxical, existential)",
+      "skills": [
+        "pronunciation",
+        "listening"
+      ]
+    },
+    {
+      "text": "Write a balanced argumentative essay that states a stance, anticipates a counterargument and answers it",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Nominalisation in depth: verb and adjective to noun, packaging information in long noun phrases, linking verbs of cause and effect, cohesion with summary nouns, and the risk of over-nominalisation",
+      "Advanced cleft sentences: it-clefts, wh-clefts, reverse wh-clefts, all-clefts, the thing / reason is that, and what happened was..."
+    ],
+    "vocabulary": [
+      "philosophical debate (determinism, free will, empirical, paradox, dichotomy, notion, postulate, inherent, tenet, existential, thought experiment, elusive)",
+      "abstract nouns (conviction, virtue, validity, coherence, dignity, humility, inclination, ambivalence, reciprocity)",
+      "knowledge and certainty (scepticism, fallible, infer, illusion, ponder, deduce, cogent, indisputable, self-evident)",
+      "argument and analysis (presuppose, stance, objection, counterargument, reductive, multifaceted, juxtapose, substantive, overarching)"
+    ],
+    "reading": "A long balanced article on free will, determinism and compatibilism, and an editorial on Plato's cave in the test",
+    "listening": "A university lecture on Descartes and doubt, and a radio discussion on thought experiments in the test",
+    "speaking": "A short talk explaining an abstract concept, and a debate on truth versus comfortable illusion",
+    "writing": "A balanced argumentative essay on whether philosophy should be taught in schools",
+    "pronunciation": "Word stress in abstract nouns and related adjectives: the effect of -ion, -ity, -ic, -ical and -ial"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "nominalisation-in-depth",
+      "title": "Nominalisation: packing ideas into noun phrases",
+      "level": "C1",
+      "summary": "Nominalisation turns verbs and adjectives into nouns, so that a whole action or quality becomes a 'thing' that can be described, compared and used as the subject of a sentence. It lets academic English pack a lot of information into one noun phrase.",
+      "structure": [
+        "Verb to noun: -tion / -sion (decide, decision), -ment (develop, development), -al (refuse, refusal), -ance / -ence (rely, reliance; exist, existence), -ure (fail, failure), -ing (the understanding of), no change (a doubt, a debate), irregular (prove, proof; choose, choice; believe, belief).",
+        "Adjective to noun: -ity / -ty (valid, validity; certain, certainty), -ness (aware, awareness), -ence / -ance (different, difference; significant, significance), -cy (complacent, complacency), -th (true, truth).",
+        "Build the noun phrase round the head noun: premodifiers + head + postmodifiers, e.g. a growing (premodifier) public (premodifier) scepticism (head) about the reliability of scientific claims (postmodifier).",
+        "Turn a clause into a noun phrase: the verb becomes the head noun, the subject moves to a possessive or an of-phrase, and the object follows of (People rejected the theory, so ... becomes The rejection of the theory by most scholars ... / Their rejection of the theory ...).",
+        "Use the noun phrase as a subject and link it to another idea with a strong verb: lead to, result in, give rise to, account for, stem from, reflect, undermine, call into question.",
+        "Summarise the previous sentence with a noun for cohesion: Many scholars denied the claim. This denial, however, ... / Such an assumption ...",
+        "Keep control: a chain of nominalisations (the implementation of the introduction of ...) is heavy and hides who does what. Keep a real subject and verb when the agent matters, and mix noun phrases with verbs."
+      ],
+      "usage": [
+        {
+          "use": "Packing an argument into a compact, impersonal noun phrase (typical of academic writing)",
+          "example": "The assumption that every event has a cause underlies most scientific enquiry."
+        },
+        {
+          "use": "Summarising the previous idea with a noun, so that the text flows (given information first, new information last)",
+          "example": "Some philosophers deny that we ever choose freely. This denial sits uneasily with everyday life."
+        },
+        {
+          "use": "Making cause and effect explicit with a linking verb",
+          "example": "The spread of mass literacy gave rise to a new public interest in philosophical debate."
+        },
+        {
+          "use": "Talking about abstract qualities and processes as things you can evaluate",
+          "example": "The coherence of a theory matters more than its elegance."
+        },
+        {
+          "use": "Removing the person to sound objective and formal",
+          "example": "The rejection of the proposal was widely welcomed."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The decline in public trust in experts has changed the way we argue.",
+          "note": "From: People no longer trust experts, and this has changed the way we argue. The first clause became a noun phrase subject."
+        },
+        {
+          "en": "Scholarly disagreement over the nature of consciousness makes experimental design difficult.",
+          "note": "From: Scholars disagree about what consciousness is, so it is hard to design experiments. Disagree became disagreement; the adjective scholarly replaced the subject."
+        },
+        {
+          "en": "Kant's insistence on the absolute nature of duty leads many critics to find his theory rigid.",
+          "note": "The possessive Kant's shows the agent; insistence on is a nominalised verb + preposition."
+        },
+        {
+          "en": "The persuasiveness of the argument surprised even its critics.",
+          "note": "Adjective to noun: persuasive, persuasiveness. The agent (its critics) stays at the end."
+        },
+        {
+          "en": "A growing public scepticism about the reliability of scientific claims has pushed universities to explain their methods more openly.",
+          "note": "A long subject noun phrase: two premodifiers, the head noun scepticism, and a long postmodifier. The verb phrase is short."
+        },
+        {
+          "en": "Descartes' defence of the separation of mind and body remained influential for centuries.",
+          "note": "Two nominalisations (defence, separation) replace two clauses."
+        }
+      ],
+      "contrast": {
+        "with": "verbal style (the same ideas with clauses and verbs)",
+        "pairs": [
+          {
+            "a": "When governments regulate markets more tightly, people feel that they have less freedom.",
+            "b": "Tighter regulation of markets reduces perceived freedom.",
+            "why": "The second sentence is shorter and more impersonal, and is typical of academic writing. The first is clearer and more natural in speech and in explanations for beginners."
+          },
+          {
+            "a": "Because the study was badly designed, nobody could trust its conclusions.",
+            "b": "The poor design of the study undermined confidence in its conclusions.",
+            "why": "The noun phrase subject (the poor design of the study) and a strong verb (undermined) make the cause-and-effect link explicit, without because."
+          },
+          {
+            "a": "The government's implementation of the revision of the regulation of the use of data caused a reduction in participation.",
+            "b": "The government revised the rules on data use, and participation fell.",
+            "why": "Too many nominalisations in one sentence are hard to follow. At C1 you should be able to choose when a noun phrase helps the reader and when a verb is clearer."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The existing of free will is disputed.",
+          "right": "The existence of free will is disputed.",
+          "why": "Existing is a participle (existing laws = laws that exist now). The noun from exist is existence. Check the noun form in a dictionary; do not simply add -ing."
+        },
+        {
+          "wrong": "There is a difficulty to define the term 'justice'.",
+          "right": "There is a difficulty in defining the term 'justice'. / The term 'justice' is difficult to define.",
+          "why": "The noun difficulty takes in + -ing; the adjective difficult takes a to-infinitive. The grammar changes when the word class changes."
+        },
+        {
+          "wrong": "Her critic of the theory was fair.",
+          "right": "Her criticism of the theory was fair.",
+          "why": "A critic is a person; criticism is the act or the opinion. Learners often use the person noun for the abstract noun."
+        },
+        {
+          "wrong": "People's knowledges about philosophy are limited.",
+          "right": "People's knowledge of philosophy is limited.",
+          "why": "Knowledge is uncountable, and the usual preposition is of (or a possessive). The same is true of research, evidence, advice and progress."
+        },
+        {
+          "wrong": "The reason of the failure was a lack of evidence.",
+          "right": "The reason for the failure was a lack of evidence.",
+          "why": "Reason takes for, and cause takes of: the cause of the failure, the reason for the failure. Check the preposition that goes with each noun."
+        },
+        {
+          "wrong": "The freedom is more important than the security.",
+          "right": "Freedom is more important than security.",
+          "why": "Abstract nouns used in a general sense take no article. Use the only when the noun is made specific (the freedom of the press in that country)."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is the best nominalised version of: 'Many people have started to doubt scientists, and this worries researchers'?",
+          "options": [
+            "Growing public doubting about scientists worries researchers.",
+            "The growing of public doubt scientists worries researchers.",
+            "Growing public doubt about scientists worries researchers.",
+            "Growing public doubtful about scientists worries researchers."
+          ],
+          "answer": 2,
+          "explanation": "The verb doubt is also a noun. The subject becomes the premodifier public; the object follows about."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The ___ of free will is still hotly debated.",
+          "answers": [
+            "existence"
+          ],
+          "options": [
+            "existence",
+            "existing",
+            "exist",
+            "existent"
+          ],
+          "explanation": "The noun from exist is existence. Existing is a participle and existent is a rare adjective."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Philosophers have long questioned the ___ of moral judgements: can they be true for everyone, or only for some people?",
+          "answers": [
+            "objectivity"
+          ],
+          "options": [
+            "objective",
+            "objectively",
+            "object",
+            "objectivity"
+          ],
+          "explanation": "After the we need a noun. The noun from the adjective objective is objectivity."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each verb or adjective with its noun.",
+          "pairs": [
+            [
+              "refuse",
+              "refusal"
+            ],
+            [
+              "prove",
+              "proof"
+            ],
+            [
+              "choose",
+              "choice"
+            ],
+            [
+              "certain",
+              "certainty"
+            ],
+            [
+              "aware",
+              "awareness"
+            ],
+            [
+              "significant",
+              "significance"
+            ]
+          ],
+          "explanation": "Learn noun forms as part of each word family: -al, zero/irregular change, -ty, -ness, -ance."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "The spread of printing ___ a new market for books.",
+          "options": [
+            "arose from",
+            "gave rise to",
+            "stemmed from",
+            "was caused by"
+          ],
+          "answer": 1,
+          "explanation": "The cause (the spread of printing) is the subject, so we need a verb that points from cause to effect. Arose from, stemmed from and was caused by all point backwards, from effect to cause."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "The existing",
+            "of free will",
+            "is still",
+            "hotly debated",
+            "among philosophers."
+          ],
+          "wrongIndex": 0,
+          "correction": "The existence",
+          "explanation": "We need the noun existence. Existing is a participle."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "The failure of the committee to act caused widespread anger.",
+          "explanation": "Noun phrase subject: the failure of the committee to act, followed by a strong verb and an object.",
+          "distractors": [
+            "failing",
+            "angered"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is over-nominalised, and so hardest to read?",
+          "options": [
+            "The new policy reduced participation.",
+            "The implementation of the introduction of the revision of the policy caused the reduction of participation.",
+            "Revising the policy led to lower participation.",
+            "The revision of the policy reduced participation."
+          ],
+          "answer": 1,
+          "explanation": "The first sentence stacks noun after noun with of, and nobody does anything. The others keep a clear subject and verb."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The ___ (fail) of the argument to convince the audience was obvious.",
+          "answers": [
+            "failure"
+          ],
+          "explanation": "Verb fail, noun failure (-ure)."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Many students underestimate the ___ (difficult) of defining a simple word such as 'fair'.",
+          "answers": [
+            "difficulty"
+          ],
+          "explanation": "Adjective difficult, noun difficulty (-ty)."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Her critic of the theory was fair.",
+          "answers": [
+            "Her criticism of the theory was fair."
+          ],
+          "explanation": "Criticism is the abstract noun; a critic is a person."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence. Begin with 'Scholarly disagreement about' and end with 'makes translation difficult'.",
+          "sentence": "Scholars disagree about the meaning of the text, and this makes translation difficult.",
+          "answers": [
+            "Scholarly disagreement about the meaning of the text makes translation difficult"
+          ],
+          "explanation": "The verb disagree becomes the noun disagreement, and the subject Scholars becomes the adjective scholarly."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "advanced-clefts",
+      "title": "Advanced cleft sentences: it-clefts, wh-clefts and more",
+      "level": "C1",
+      "summary": "A cleft sentence splits one clause into two parts so that one piece of information stands out. At C1 you choose the right cleft for the job: to contrast, to introduce a topic, to explain what happened, or to play something down.",
+      "structure": [
+        "It-cleft: It + be + focus + that / who + clause. The focus can be a subject, an object or an adverbial: It was Plato who ...; It was the method that worried them; It was in 1641 that Descartes published ... Use who for people (that is also possible) and that for everything else. Do not use when or where here.",
+        "Negative and limiting it-clefts: It wasn't the answer but the question that mattered; It was not until the 1960s that ...; It was only when she read the data that she changed her mind.",
+        "Wh-cleft (pseudo-cleft): What + clause + be + focus. What worries me is the lack of evidence. What he did was (to) ask for proof. After What ... did, the verb is a bare infinitive or a to-infinitive.",
+        "Reverse wh-cleft: focus + be + what-clause. A clear definition is what we need. That is what I mean. Putting the focus first gives a firmer, more final tone.",
+        "All-cleft: All + clause + be + focus. All I'm saying is that we should check. All he did was ask a question. It means 'only' or 'nothing more than', and often minimises or reassures.",
+        "The thing / reason / place / person + clause + be: The thing that puzzles me is ...; The reason why the experiment failed is that ... (not The reason is because).",
+        "What happened / The trouble / The problem + was (that): What happened was that nobody checked the data. This is a common way to explain events in speech and in reports.",
+        "Stress: the focus carries the main stress in speech (It was the METHOD that worried them). In writing, clefts replace the voice."
+      ],
+      "usage": [
+        {
+          "use": "Giving contrastive or corrective focus to one piece of information",
+          "example": "It was Aristotle, not Plato, who argued that virtue is a habit."
+        },
+        {
+          "use": "Announcing the topic you are about to discuss (lectures, presentations, essays)",
+          "example": "What I want to explore today is whether we can ever be certain of anything."
+        },
+        {
+          "use": "Correcting a misunderstanding about the reason",
+          "example": "It isn't that I disagree with you; it's that I want more evidence."
+        },
+        {
+          "use": "Highlighting the key quality or evaluation",
+          "example": "What makes the argument so powerful is its simplicity."
+        },
+        {
+          "use": "Explaining a sequence of events and the problem in it",
+          "example": "What happened was that the first test produced no result at all."
+        },
+        {
+          "use": "Minimising or reassuring",
+          "example": "All I'm suggesting is that we check the figures again."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It was only when she read Hume that she began to doubt the argument.",
+          "note": "It-cleft with a time clause as the focus. Only when ... that gives a sense of 'not before then'."
+        },
+        {
+          "en": "It is the question rather than the answer that keeps philosophy alive.",
+          "note": "It-cleft with a contrast. Rather than marks the contrast."
+        },
+        {
+          "en": "What fascinates me is how little we agree on the basics.",
+          "note": "Wh-cleft. The focus is a how-clause."
+        },
+        {
+          "en": "What the committee did was postpone the decision for a year.",
+          "note": "What ... did + bare infinitive (to-infinitive is also possible)."
+        },
+        {
+          "en": "A clear definition is what the discussion lacks.",
+          "note": "Reverse wh-cleft: the focus comes first."
+        },
+        {
+          "en": "All you have to do is read the first page.",
+          "note": "All-cleft with a bare infinitive after is."
+        },
+        {
+          "en": "The thing that puzzles me is why nobody objected.",
+          "note": "The thing that ... is + wh-clause."
+        },
+        {
+          "en": "The reason why the experiment failed is that the sample was too small.",
+          "note": "The reason why ... is that ... (not because)."
+        }
+      ],
+      "contrast": {
+        "with": "plain sentences and other kinds of emphasis",
+        "pairs": [
+          {
+            "a": "Descartes doubted everything.",
+            "b": "It was Descartes who doubted everything.",
+            "why": "The it-cleft answers an unspoken question (who?) and so is useful for contrast or correction. The plain sentence simply states the fact."
+          },
+          {
+            "a": "What we need is clarity.",
+            "b": "Clarity is what we need.",
+            "why": "The wh-cleft builds up to the focus (clarity) at the end. The reverse wh-cleft states the focus first, which sounds more definite and often ends a point."
+          },
+          {
+            "a": "He only asked a question.",
+            "b": "All he did was ask a question.",
+            "why": "Both mean 'nothing more', but the all-cleft is more conversational and often defends or minimises someone's action."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "It was in 1641 when Descartes published the Meditations.",
+          "right": "It was in 1641 that Descartes published the Meditations.",
+          "why": "After the focus of an it-cleft use that (or who for people). When and where belong to relative clauses after a noun, not to the cleft."
+        },
+        {
+          "wrong": "What I need it is more time.",
+          "right": "What I need is more time.",
+          "why": "The what-clause is the subject, so no pronoun is added. Mongolian speakers often repeat the subject."
+        },
+        {
+          "wrong": "What he did was to went straight to the dean.",
+          "right": "What he did was go (or to go) straight to the dean.",
+          "why": "After What ... did, use the base form, with or without to. Never a past tense."
+        },
+        {
+          "wrong": "The reason is because the data were incomplete.",
+          "right": "The reason is that the data were incomplete. / The reason why they stopped is that the data were incomplete.",
+          "why": "The reason is followed by that, not because: both the reason and because already express cause."
+        },
+        {
+          "wrong": "It was Plato which wrote the Republic.",
+          "right": "It was Plato who wrote the Republic.",
+          "why": "Use who (or that) when the focus is a person. Which is not used for people."
+        },
+        {
+          "wrong": "What worries me is that the lack of evidence.",
+          "right": "What worries me is the lack of evidence. / What worries me is that there is a lack of evidence.",
+          "why": "After is that you need a full clause with its own verb; for a noun phrase use is without that."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is a correct it-cleft that emphasises the date?",
+          "options": [
+            "It was in 1641 when Descartes published the Meditations.",
+            "What Descartes published in 1641 it was the Meditations.",
+            "It was Descartes published the Meditations in 1641 that.",
+            "It was in 1641 that Descartes published the Meditations."
+          ],
+          "answer": 3,
+          "explanation": "The focus (in 1641) is followed by that and a full clause."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "It was Plato ___ founded the Academy in Athens, as Aristotle's teacher.",
+          "answers": [
+            "who",
+            "that"
+          ],
+          "options": [
+            "who",
+            "which",
+            "what",
+            "whom"
+          ],
+          "explanation": "The focus is a person and the subject of the clause, so use who (or that)."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "All he did ___ ask a question, and the whole room went silent.",
+          "answers": [
+            "was"
+          ],
+          "options": [
+            "were",
+            "is it",
+            "was",
+            "has"
+          ],
+          "explanation": "In an all-cleft the verb is be, in the same tense as did: All he did was ask."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "What I need",
+            "it is",
+            "a clearer",
+            "definition of",
+            "the term."
+          ],
+          "wrongIndex": 1,
+          "correction": "is",
+          "explanation": "The what-clause is the subject, so we do not add it. What I need is a clearer definition."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is a reverse wh-cleft?",
+          "options": [
+            "What we need is clear evidence.",
+            "It is clear evidence that we need.",
+            "All we need is clear evidence.",
+            "Clear evidence is what we need."
+          ],
+          "answer": 3,
+          "explanation": "In a reverse wh-cleft the focus comes first and the what-clause last."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each type of cleft with an example.",
+          "pairs": [
+            [
+              "it-cleft",
+              "It was her honesty that impressed me."
+            ],
+            [
+              "wh-cleft",
+              "What impressed me was her honesty."
+            ],
+            [
+              "reverse wh-cleft",
+              "Her honesty is what impressed me."
+            ],
+            [
+              "all-cleft",
+              "All I noticed was her honesty."
+            ],
+            [
+              "what-happened-was",
+              "What happened was that she told the truth."
+            ]
+          ],
+          "explanation": "Each cleft uses a different frame. Notice where the focus stands."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "What the council did was ___ the proposal without any discussion.",
+          "answers": [
+            "reject",
+            "to reject"
+          ],
+          "options": [
+            "rejecting",
+            "reject",
+            "rejected",
+            "rejects"
+          ],
+          "explanation": "After What ... did, use a bare infinitive (or to + infinitive)."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "It was only after years of doubt that she accepted the argument.",
+          "explanation": "Only after + noun phrase is the focus; that introduces the clause.",
+          "distractors": [
+            "when",
+            "which"
+          ]
+        }
+      ],
+      "free": [
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence as an it-cleft that emphasises 'in 1641'. Begin with 'It was'.",
+          "sentence": "Descartes published the Meditations in 1641.",
+          "answers": [
+            "It was in 1641 that Descartes published the Meditations"
+          ],
+          "explanation": "It was + focus + that + the rest of the clause."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence as a wh-cleft. Begin with 'What'.",
+          "sentence": "I find the lack of evidence most worrying.",
+          "answers": [
+            "What I find most worrying is the lack of evidence"
+          ],
+          "explanation": "What + clause + is + focus."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "___ I really want to know is whether the experiment can be repeated.",
+          "answers": [
+            "What"
+          ],
+          "explanation": "A wh-cleft: What I really want to know is ..."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "What he did was to went straight to the dean.",
+          "answers": [
+            "What he did was go straight to the dean.",
+            "What he did was to go straight to the dean."
+          ],
+          "explanation": "Base form after What he did was."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence as an all-cleft. Begin with 'All he'.",
+          "sentence": "He only asked one question.",
+          "answers": [
+            "All he did was ask one question",
+            "All he did was to ask one question"
+          ],
+          "explanation": "All he did was + bare infinitive."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-in-abstract-nouns",
+      "title": "Stress in abstract nouns and their related words",
+      "category": "word_stress",
+      "explanation": "Abstract nouns are long, and English moves the main stress when the ending changes. The suffixes -ion, -ity, -ic, -ical, -ial and -ian pull the stress to the syllable just before them: PARadox but paraDOXical, VAlid but vaLIDity. The endings -ness, -ment, -ful, -ship, -ism and -ty leave the stress where it was: CERtain, CERtainty. Always check a new word in a dictionary, because there are exceptions. A stressed syllable is longer, louder and clearer; the other vowels become weak /ə/ or /ɪ/. Learners often stress every syllable equally, or stress the first syllable out of habit, and this makes abstract words hard to understand.",
+      "items": [
+        {
+          "display": "phiLOSophy /fɪˈlɒsəfi/ → philoSOPHical /ˌfɪləˈsɒfɪkl/",
+          "say": "philosophy, philosophical",
+          "tip": "The stress moves to the syllable before -ical. The first syllable in philosophical gets a weaker, secondary stress."
+        },
+        {
+          "display": "deTERminism /dɪˈtɜːmɪnɪzəm/ → determiNIStic /dɪˌtɜːmɪˈnɪstɪk/",
+          "say": "determinism, deterministic",
+          "tip": "-ism does not move the stress, but -istic does: it pulls the stress to NIS."
+        },
+        {
+          "display": "PARadox /ˈpærədɒks/ → paraDOXical /ˌpærəˈdɒksɪkl/",
+          "say": "paradox, paradoxical",
+          "tip": "Stress on the first syllable in the noun; on DOX in the adjective. Say the noun with a short, clipped ending: /dɒks/."
+        },
+        {
+          "display": "exISTence /ɪɡˈzɪstəns/ → existENtial /ˌeɡzɪˈstenʃl/",
+          "say": "existence, existential",
+          "tip": "The stress lands on STEN before -ial. Do not stress the first syllable."
+        },
+        {
+          "display": "VAlid /ˈvælɪd/ → vaLIDity /vəˈlɪdəti/",
+          "say": "valid, validity",
+          "tip": "-ity always pulls the stress to the syllable before it. The first vowel weakens to /ə/."
+        },
+        {
+          "display": "obJECtive /əbˈdʒektɪv/ → objecTIVity /ˌɒbdʒekˈtɪvəti/",
+          "say": "objective, objectivity",
+          "tip": "Again -ity moves the stress, this time to TIV. The word has a strong rhythm: da-da-DUM-da-da."
+        },
+        {
+          "display": "CERtain /ˈsɜːtn/ → CERtainty /ˈsɜːtnti/",
+          "say": "certain, certainty",
+          "tip": "The ending -ty is not -ity, so the stress stays on CER. Compare certainty with validity."
+        },
+        {
+          "display": "HUMble /ˈhʌmbl/ → huMILity /hjuːˈmɪləti/",
+          "say": "humble, humility",
+          "tip": "The root changes vowel and the stress moves to MIL because of -ity."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The validity of an argument depends on its structure, not on its conclusion.",
+          "stress": "The vaLIDity of an ARgument dePENDS on its STRUCture, not on its conCLUsion.",
+          "tip": "Stress LID in validity. Keep the small words (of, an, on, its) short and weak.",
+          "difficult": [
+            "validity",
+            "argument",
+            "conclusion"
+          ]
+        },
+        {
+          "text": "Philosophical scepticism begins with the possibility that our experience is an illusion.",
+          "stress": "philoSOPHical SCEPticism beGINS with the possiBILity that our exPErience is an ilLUsion.",
+          "tip": "Four long words: find the stressed syllable of each before you say the sentence at speed.",
+          "difficult": [
+            "philosophical",
+            "scepticism",
+            "possibility",
+            "illusion"
+          ]
+        },
+        {
+          "text": "The paradox is that determinism seems both obvious and impossible to live by.",
+          "stress": "The PARadox is that deTERminism SEEMS both OBvious and imPOSsible to LIVE by.",
+          "tip": "Paradox and determinism carry different stress patterns; do not copy the first onto the second.",
+          "difficult": [
+            "paradox",
+            "determinism",
+            "impossible"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "the validity of an argument",
+          "spoken": "/ðə vəˈlɪdəti əv ən ˈɑːɡjumənt/",
+          "note": "Of is weak /əv/ and the article is weak /ðə/: only validity and argument carry stress."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1-03-l1",
+      "title": "Could you have done otherwise? Free will and determinism",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 12 precise words for philosophical debate (determinism, paradox, dichotomy, tenet, postulate, elusive...)",
+        "Follow a long balanced article and identify the positions it describes and the writer's attitude",
+        "Explain, in your own words, why free will is hard to settle by evidence alone"
+      ],
+      "warmup": {
+        "intro": "Think of a small choice you made today, such as what you ate for breakfast. Could you really have chosen differently? Give yourself one minute to think of a reason for your answer before you read.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called 'Could you have done otherwise?' Which question lies behind this title?",
+            "options": [
+              "Are our choices truly free, or fixed by earlier events?",
+              "Why do people change their minds?",
+              "How can we make better decisions?",
+              "Should the law punish more people?"
+            ],
+            "answer": 0,
+            "explanation": "To 'have done otherwise' means to have chosen differently, which is the central problem of free will."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A 'thought experiment' is…",
+            "options": [
+              "a laboratory test on the brain",
+              "a survey of people's opinions",
+              "a dream that explains a problem",
+              "an imagined situation used to test an idea"
+            ],
+            "answer": 3,
+            "explanation": "No real equipment is needed: the experiment takes place in the imagination."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "determinism",
+          "pos": "noun",
+          "ipa": "/dɪˈtɜːmɪnɪzəm/",
+          "definition": "the view that every event, including a human decision, is fully caused by earlier events and natural laws",
+          "mn": "детерминизм; бүх үйл явдал, түүний дотор хүний шийдвэр өмнөх шалтгаануудаар бүрэн тодорхойлогддог гэсэн үзэл",
+          "examples": [
+            "Strict determinism leaves little room for the idea that we could have chosen otherwise.",
+            "Many scientists accept some form of determinism in physics without drawing conclusions about human choice."
+          ],
+          "collocations": [
+            "strict determinism",
+            "causal determinism",
+            "biological determinism",
+            "reject determinism"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "indeterminism"
+          ],
+          "mistake": "The stress is on the second syllable: deTERminism. Do not confuse determinism (a theory) with determination (a strong will to succeed).",
+          "note": "Used in philosophy and social science. The person is a determinist, and the adjective is deterministic.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "free will",
+          "pos": "noun",
+          "ipa": "/ˌfriː ˈwɪl/",
+          "definition": "the ability to choose and act in a way that is not completely controlled by earlier events or outside forces",
+          "mn": "чөлөөт хүсэл зориг; өөрөө сонгон шийдэх чадвар",
+          "examples": [
+            "The debate over free will is older than modern science.",
+            "Some philosophers argue that free will is compatible with a fully caused universe."
+          ],
+          "collocations": [
+            "believe in free will",
+            "the problem of free will",
+            "an illusion of free will",
+            "of your own free will"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Free will is uncountable: say free will exists, not a free will exists. The idiom is of your own free will (without being forced), not of your free will.",
+          "note": "Both a technical term in philosophy and an everyday idiom: She signed the form of her own free will.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "empirical",
+          "pos": "adjective",
+          "ipa": "/ɪmˈpɪrɪkl/",
+          "definition": "based on observation, experiment or experience rather than on theory or pure reasoning",
+          "mn": "эмпирик; туршлага, ажиглалт, туршилтад тулгуурласан",
+          "examples": [
+            "There is little empirical evidence that people can predict their own future happiness.",
+            "Philosophers and scientists often disagree about whether a question can be settled by empirical methods."
+          ],
+          "collocations": [
+            "empirical evidence",
+            "empirical research",
+            "an empirical question",
+            "empirical data"
+          ],
+          "synonyms": [
+            "observational"
+          ],
+          "antonyms": [
+            "theoretical"
+          ],
+          "mistake": "Spelling: empirical has one p after the m (em-PIR-i-cal). Learners often write emperical.",
+          "note": "Academic. The adverb is empirically; the related philosophy term is empiricism.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "paradox",
+          "pos": "noun",
+          "ipa": "/ˈpærədɒks/",
+          "definition": "a statement or situation that seems impossible or self-contradictory, but may in fact be true",
+          "mn": "парадокс; зөрчилтэй мэт боловч үнэн байж болох санаа, нөхцөл байдал",
+          "examples": [
+            "It is a paradox that the more choices we have, the less satisfied we sometimes feel.",
+            "The liar paradox arises when a sentence says of itself that it is false."
+          ],
+          "collocations": [
+            "an apparent paradox",
+            "a paradox of modern life",
+            "resolve a paradox",
+            "a paradox arises"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not use paradox for anything that is simply surprising: it needs an apparent contradiction. The adjective is paradoxical, with the stress on DOX.",
+          "note": "Academic and quality journalism. In the plural, the final s is pronounced /s/: paradoxes /ˈpærədɒksɪz/.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "dichotomy",
+          "pos": "noun",
+          "ipa": "/daɪˈkɒtəmi/",
+          "definition": "a division into two opposed groups or ideas, especially one that is too simple",
+          "mn": "хоёр эсрэг талд хуваах хуваалт; хоёрдмол ангилал",
+          "examples": [
+            "The dichotomy between reason and emotion is less clear than it looks.",
+            "Critics say the dichotomy of nature versus nurture oversimplifies how people develop."
+          ],
+          "collocations": [
+            "a false dichotomy",
+            "the dichotomy between X and Y",
+            "a sharp dichotomy",
+            "create a dichotomy"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "A dichotomy is a split of ideas or categories into two. Do not use it for a difficult personal choice, which is a dilemma.",
+          "note": "Often used critically: calling something a false dichotomy means that more than two options exist.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "notion",
+          "pos": "noun",
+          "ipa": "/ˈnəʊʃn/",
+          "definition": "an idea, belief or understanding of something",
+          "mn": "ойлголт, санаа, төсөөлөл",
+          "examples": [
+            "The notion that we are fully rational has been challenged for decades.",
+            "She rejected the notion of progress as a straight line."
+          ],
+          "collocations": [
+            "the notion that",
+            "the notion of freedom",
+            "reject the notion",
+            "a vague notion"
+          ],
+          "synonyms": [
+            "idea",
+            "concept"
+          ],
+          "antonyms": [],
+          "mistake": "Use the notion of + noun or the notion that + clause. Notion about is not standard.",
+          "note": "More formal than idea, and often slightly sceptical: a notion may be doubtful or too simple.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "postulate",
+          "pos": "verb",
+          "ipa": "/ˈpɒstʃʊleɪt/",
+          "definition": "to suggest or assume that something is true, as the starting point of an argument or theory",
+          "mn": "(онолын үндэс болгон) үнэн гэж үзэж дэвшүүлэх, урьдчилан таамаглах",
+          "examples": [
+            "Some philosophers postulate a mind that is distinct from the body.",
+            "The theory postulates that every event has a sufficient cause."
+          ],
+          "collocations": [
+            "postulate that",
+            "postulate the existence of",
+            "a theory postulates",
+            "it has been postulated that"
+          ],
+          "synonyms": [
+            "propose",
+            "assume"
+          ],
+          "antonyms": [],
+          "mistake": "Do not use postulate for an ordinary guess (I postulate he is late). It introduces a basic assumption of a theory. For guesses use suspect or guess.",
+          "note": "Academic. The noun postulate is pronounced /ˈpɒstʃʊlət/, with a weak ending.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "inherent",
+          "pos": "adjective",
+          "ipa": "/ɪnˈhɪərənt/",
+          "definition": "existing as a natural and permanent part of something",
+          "mn": "салшгүй, угаасаа байдаг, дотоод шинж чанар болсон",
+          "examples": [
+            "There is an inherent tension between personal freedom and public safety.",
+            "Some risk is inherent in any big decision."
+          ],
+          "collocations": [
+            "inherent in",
+            "an inherent risk",
+            "inherent tension",
+            "inherent value"
+          ],
+          "synonyms": [
+            "built-in",
+            "intrinsic"
+          ],
+          "antonyms": [],
+          "mistake": "The preposition is in: inherent in the system, not inherent of or to the system.",
+          "note": "Formal and academic. The adverb inherently is common: inherently unstable.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "tenet",
+          "pos": "noun",
+          "ipa": "/ˈtenɪt/",
+          "definition": "a principle or belief that forms a central part of a theory, religion or philosophy",
+          "mn": "үндсэн зарчим, үзлийн гол заалт",
+          "examples": [
+            "A central tenet of utilitarianism is that actions should be judged by their results.",
+            "Respect for evidence is a basic tenet of the scientific method."
+          ],
+          "collocations": [
+            "a central tenet",
+            "a basic tenet",
+            "the tenets of a religion",
+            "reject a tenet"
+          ],
+          "synonyms": [
+            "principle",
+            "doctrine"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse tenet /ˈtenɪt/ with tenant (someone who rents a home) or tenure (the period of holding a post).",
+          "note": "Formal. Usually used for ideas that people must accept in order to belong to a group or school of thought.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "existential",
+          "pos": "adjective",
+          "ipa": "/ˌeɡzɪˈstenʃl/",
+          "definition": "connected with human existence and the meaning of life, or with the survival of something",
+          "mn": "оршихуйн; амьдралын утга учир, оршин тогтнолтой холбоотой",
+          "examples": [
+            "Many people face an existential crisis when a long career ends.",
+            "The film asks existential questions about death and meaning, but never answers them."
+          ],
+          "collocations": [
+            "an existential crisis",
+            "existential questions",
+            "an existential threat",
+            "existential dread"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not use existential to mean simply existing: existing laws are laws that exist now. The stress is on STEN: existENtial.",
+          "note": "In news English, an existential threat is a danger to the survival of something (a company, a language, a country).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "thought experiment",
+          "pos": "noun",
+          "ipa": "/ˈθɔːt ɪkˌsperɪmənt/",
+          "definition": "an imagined situation used to test an idea or principle, without a real experiment",
+          "mn": "сэтгэхүйн туршилт; бодит туршилтгүйгээр оюун ухаанд төсөөлөн хийдэг туршилт",
+          "examples": [
+            "Plato's story of the ring that makes its owner invisible is a famous thought experiment about justice.",
+            "A good thought experiment isolates one factor so that our intuitions can be tested."
+          ],
+          "collocations": [
+            "a famous thought experiment",
+            "devise a thought experiment",
+            "a thought experiment about",
+            "thought experiments in physics"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not say imaginary experiment. The main stress is on THOUGHT, and the plural is thought experiments.",
+          "note": "Used in philosophy and in physics (Schrödinger's cat is a famous example).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "elusive",
+          "pos": "adjective",
+          "ipa": "/ɪˈluːsɪv/",
+          "definition": "difficult to find, catch, define or achieve",
+          "mn": "барьж авахад хэцүү, тодорхойлоход эсвэл олоход бэрх, баригдашгүй",
+          "examples": [
+            "A final answer to the free will problem has remained elusive for centuries.",
+            "Happiness is elusive: the more directly we chase it, the less we seem to find it."
+          ],
+          "collocations": [
+            "remain elusive",
+            "an elusive goal",
+            "an elusive concept",
+            "prove elusive"
+          ],
+          "synonyms": [
+            "hard to pin down"
+          ],
+          "antonyms": [],
+          "mistake": "Do not mix up elusive (hard to catch) with exclusive (limited to a few) or illusive (a rare word meaning deceptive).",
+          "note": "Common in journalism and academic writing: the verbs remain and prove often go with it.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "reading": {
+        "id": "r-free-will-determinism",
+        "title": "Could you have done otherwise? Free will and the limits of explanation",
+        "genre": "article",
+        "text": [
+          "Few questions are as stubborn as the question of whether we are really free. The notion that our choices belong to us underlies almost everything in ordinary life: we thank people, blame them, reward them and punish them on the assumption that they could have acted differently. Yet philosophers have doubted this assumption since antiquity, and the debate that followed has produced more positions than agreements. Free will is one of those rare topics on which a mathematician, a neuroscientist and a judge may find that they are discussing the same problem in three different languages.",
+          "The challenge begins with determinism. Its central tenet is that every event, including every human decision, is the necessary result of earlier events combined with the laws of nature. In the early nineteenth century the French mathematician Pierre-Simon Laplace imagined an intelligence that knew the position and motion of every particle in the universe. For such a being, he suggested, nothing would be uncertain, and the future would be as visible as the past. This thought experiment, later nicknamed Laplace's demon, makes the worry vivid. If the state of the world a moment ago fixes the state of the world now, then my sense of deliberating and then choosing begins to look like an illusion that arrives after the fact.",
+          "The opposite camp holds that at least some of our choices are not fully fixed in advance. This position, usually called libertarianism in the metaphysical debate (and unrelated to the political doctrine of the same name), postulates that a free agent can be the genuine origin of an action. Critics reply that it faces a paradox of its own. If a decision is not caused by my character, my desires or my reasons, then it seems random, and a random event is hardly something for which I can take credit or blame. Each side thus carries an inherent difficulty: determinism seems to threaten responsibility because I could not have done otherwise, while the denial of determinism seems to threaten it because the choice becomes a matter of chance.",
+          "A third group rejects the dichotomy. Compatibilists argue that the real question is not whether our actions have causes, but what kind of causes they have. On this view, a person acts freely when the action flows from her own reasons and desires, without coercion or compulsion, even if those reasons and desires have a history. Someone who orders coffee because he wants it is free, whereas someone who orders it at gunpoint is not, and the difference remains whether or not the universe is deterministic. Opponents object that this changes the subject: what ordinary people mean by freedom, they say, is the ability to have done something else, not merely the absence of a pistol.",
+          "Can empirical research settle the matter? Some neuroscientists have reported that measurable brain activity precedes the moment at which people say they decided to move a finger, and have argued that conscious choice arrives too late to be the cause. Other researchers and philosophers reply that these experiments use very simple decisions, such as when to press a button, and that the results can be read in several ways. Evidence matters, but it can only answer a question once the question has been defined, and the meaning of 'free' is exactly what is in dispute.",
+          "None of this is merely academic. The law assumes that adults are responsible for what they do; parents and teachers assume that effort matters; and each of us, at some point, faces an existential question about whether we are the authors of our own lives. Some thinkers argue that, even if the metaphysical answer stays elusive, we cannot help living as if we were free, and that this fact is itself worth examining. Others suspect that the feeling is only a useful habit. The most that an honest discussion can offer, perhaps, is precision: a clear view of what each answer would commit us to. Whether that is a consolation or a disappointment is, appropriately enough, a matter of temperament."
+        ],
+        "source": "Written for this course in the style of a long-form magazine essay. Laplace's thought experiment and the positions described are standard in the history of philosophy; the article takes no side.",
+        "glossary": [
+          {
+            "term": "coercion",
+            "meaning": "forcing someone to do something by threats or pressure"
+          },
+          {
+            "term": "compulsion",
+            "meaning": "a strong inner force that you cannot resist"
+          },
+          {
+            "term": "metaphysical",
+            "meaning": "concerned with the basic nature of reality, such as time, causes and existence"
+          },
+          {
+            "term": "precede",
+            "meaning": "to come before something in time"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To prove that determinism is true",
+              "To argue that neuroscience has solved the problem of free will",
+              "To set out the main positions on free will and show why the question is hard to settle",
+              "To explain why the law should not punish anyone"
+            ],
+            "answer": 2,
+            "explanation": "The article describes determinism, libertarianism, compatibilism and the evidence, and ends without choosing a side."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Laplace claimed that the intelligence he imagined really existed.",
+            "answer": "false",
+            "explanation": "Paragraph 2: he 'imagined' it as a thought experiment."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The writer says that an uncaused decision seems random, and this worries critics of libertarian free will.",
+            "answer": "true",
+            "explanation": "Paragraph 3: 'it seems random'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The article states that most philosophers today are compatibilists.",
+            "answer": "not_given",
+            "explanation": "No such statement is made: the article does not say how many philosophers hold each view."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "According to the compatibilists, a free action flows from a person's own reasons and what else?",
+            "answers": [
+              "desires",
+              "desire",
+              "her desires",
+              "own desires"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 4: 'her own reasons and desires'."
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the writer mention that the experiments used simple decisions, such as when to press a button?",
+            "options": [
+              "To suggest that the results may not apply to more important decisions",
+              "To show that button-pressing is a moral choice",
+              "To argue that only simple decisions are free",
+              "To prove that the experiments were badly paid"
+            ],
+            "answer": 0,
+            "explanation": "Paragraph 5: critics reply that the decisions were very simple and that the results can be read in several ways."
+          },
+          {
+            "type": "match",
+            "tag": "detail",
+            "prompt": "Match each position with its main claim.",
+            "pairs": [
+              [
+                "determinism",
+                "every event is the necessary result of earlier events and natural laws"
+              ],
+              [
+                "libertarian free will",
+                "some choices have the free agent as their genuine origin"
+              ],
+              [
+                "compatibilism",
+                "freedom is possible even if actions have causes, as long as they flow from one's own reasons"
+              ],
+              [
+                "the neuroscience argument",
+                "conscious choice may come after brain activity has already begun"
+              ]
+            ],
+            "explanation": "Each description is taken from one paragraph of the article."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Determinists hold that every event is {1} by earlier events. Critics of the opposite view say that an uncaused choice would seem {2}. Compatibilists therefore define freedom as acting on one's own reasons without {3}.",
+            "bank": [
+              "caused",
+              "random",
+              "coercion",
+              "ignored",
+              "illegal",
+              "visible"
+            ],
+            "answers": [
+              "caused",
+              "random",
+              "coercion"
+            ],
+            "explanation": "Paragraphs 2, 3 and 4."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude in the final paragraph?",
+            "options": [
+              "Thoughtful and balanced, accepting that the answer may stay uncertain",
+              "Confident that science will soon end the debate",
+              "Impatient with the whole question",
+              "Strongly in favour of determinism"
+            ],
+            "answer": 0,
+            "explanation": "The writer offers 'precision' as the most an honest discussion can offer and takes no side."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A central ___ of utilitarianism is that actions should be judged by their results.",
+          "answers": [
+            "tenet"
+          ],
+          "options": [
+            "tenant",
+            "tenure",
+            "tenet",
+            "tenor"
+          ],
+          "explanation": "A tenet is a central principle of a theory."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "paradox",
+              "a situation that seems impossible but may be true"
+            ],
+            [
+              "dichotomy",
+              "a split into two opposed groups or ideas"
+            ],
+            [
+              "notion",
+              "an idea or belief about something"
+            ],
+            [
+              "elusive",
+              "difficult to find, define or achieve"
+            ]
+          ],
+          "explanation": "Check each definition against the reading."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which sentence uses 'inherent' correctly?",
+          "options": [
+            "The conflict was inherent by his friend.",
+            "Some conflict is inherent in any close friendship.",
+            "She was inherent about the result.",
+            "It is an inherent of the language."
+          ],
+          "answer": 1,
+          "explanation": "Inherent is an adjective followed by in."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "There is little ___ evidence that willpower runs out like petrol in a tank.",
+          "answers": [
+            "empirical"
+          ],
+          "options": [
+            "emphatic",
+            "imperial",
+            "empathic",
+            "empirical"
+          ],
+          "explanation": "Empirical evidence comes from observation and experiment."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "What is a 'false dichotomy'?",
+          "options": [
+            "A mistake in a mathematical proof",
+            "An argument that has no premises",
+            "A choice between two options presented as if there were no others",
+            "A decision with no consequences"
+          ],
+          "answer": 2,
+          "explanation": "A false dichotomy ignores a third possibility."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Plato's story of the ring of Gyges is a famous ___ about justice.",
+          "answers": [
+            "thought experiment",
+            "thought experiments"
+          ],
+          "explanation": "A thought experiment is an imagined situation used to test an idea."
+        }
+      ]
+    },
+    {
+      "id": "c1-03-l2",
+      "title": "Packing ideas into noun phrases: nominalisation",
+      "focus": "grammar",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Turn verbs and adjectives into nouns and build long noun phrases that carry a whole idea",
+        "Link nominalised ideas with strong verbs (lead to, give rise to, stem from) and avoid over-nominalised, heavy prose",
+        "Use 9 abstract nouns (conviction, virtue, validity, coherence, dignity, humility...) in a short talk"
+      ],
+      "warmup": {
+        "intro": "Compare two ways of saying the same thing: 'When prices rose, people stopped buying' and 'The rise in prices reduced demand.' Which sounds more like a textbook? Why?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which version packs the information into a noun phrase?",
+            "options": [
+              "The rejection of the proposal surprised the committee.",
+              "They rejected the proposal, and the committee was surprised.",
+              "The committee was surprised because they rejected it.",
+              "The proposal was rejected, which surprised the committee."
+            ],
+            "answer": 0,
+            "explanation": "The verb reject became the noun rejection, and the whole event is now the subject."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "'Humility' is the opposite of…",
+            "options": [
+              "generosity",
+              "loneliness",
+              "arrogance",
+              "honesty"
+            ],
+            "answer": 2,
+            "explanation": "Humility means not thinking you are better than others, so its opposite is arrogance."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "conviction",
+          "pos": "noun",
+          "ipa": "/kənˈvɪkʃn/",
+          "definition": "a strong belief or opinion that you hold firmly",
+          "mn": "хатуу итгэл үнэмшил, зарчимч байр суурь",
+          "examples": [
+            "She argued with the quiet conviction of someone who had thought about the question for years.",
+            "His moral convictions were tested when the company asked him to hide the figures."
+          ],
+          "collocations": [
+            "a deeply held conviction",
+            "moral convictions",
+            "have the courage of your convictions",
+            "lack conviction"
+          ],
+          "synonyms": [
+            "firm belief"
+          ],
+          "antonyms": [],
+          "mistake": "Use conviction only for deep beliefs, not for ordinary opinions: say my opinion or I think about food or the weather.",
+          "note": "Also a legal term: a conviction for fraud means a court has found someone guilty. The meaning here is the first one.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "virtue",
+          "pos": "noun",
+          "ipa": "/ˈvɜːtʃuː/",
+          "definition": "a good quality in a person's character, such as honesty or courage; also an advantage",
+          "mn": "сайн чанар, буян, ариун журам; давуу тал",
+          "examples": [
+            "Aristotle saw courage as a virtue that lies between recklessness and cowardice.",
+            "She was allowed to vote by virtue of her citizenship."
+          ],
+          "collocations": [
+            "a cardinal virtue",
+            "the virtues of patience",
+            "by virtue of",
+            "make a virtue of necessity"
+          ],
+          "synonyms": [
+            "good quality"
+          ],
+          "antonyms": [
+            "vice"
+          ],
+          "mistake": "The fixed phrase is by virtue of (formal: because of), without the or an article in front of virtue.",
+          "note": "In philosophy, virtue ethics focuses on character, not on rules or results. By virtue of is formal writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "validity",
+          "pos": "noun",
+          "ipa": "/vəˈlɪdəti/",
+          "definition": "the quality of being logically correct, well based or acceptable",
+          "mn": "үндэслэлтэй, хүчин төгөлдөр байдал; үнэн зөв байдал",
+          "examples": [
+            "No one questioned the validity of the study until the data were checked again.",
+            "In logic, the validity of an argument depends on its form, not on whether its premises are true."
+          ],
+          "collocations": [
+            "question the validity of",
+            "the validity of a claim",
+            "scientific validity",
+            "test the validity"
+          ],
+          "synonyms": [
+            "soundness"
+          ],
+          "antonyms": [
+            "invalidity"
+          ],
+          "mistake": "The stress is on the second syllable: vaLIDity, not VAlidity. Do not confuse with validation (checking that something is valid).",
+          "note": "Academic. The adjective is valid and the opposite is invalid /ɪnˈvælɪd/ (different from the noun invalid /ˈɪnvəlɪd/, a person who is ill).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "coherence",
+          "pos": "noun",
+          "ipa": "/kəʊˈhɪərəns/",
+          "definition": "the quality of being logical and well connected, so that all the parts fit together",
+          "mn": "уялдаа холбоо, логик нэгдмэл байдал",
+          "examples": [
+            "The essay was full of interesting ideas, but it lacked coherence.",
+            "A good theory needs both coherence and explanatory power."
+          ],
+          "collocations": [
+            "lack coherence",
+            "logical coherence",
+            "internal coherence",
+            "a sense of coherence"
+          ],
+          "synonyms": [
+            "consistency"
+          ],
+          "antonyms": [
+            "incoherence"
+          ],
+          "mistake": "Coherence is about ideas that make sense together. Cohesion is about the links (linking words, pronouns) that join sentences. Learners often mix them up.",
+          "note": "Academic. The adjective is coherent, the adverb coherently.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "dignity",
+          "pos": "noun",
+          "ipa": "/ˈdɪɡnəti/",
+          "definition": "the quality of deserving respect; calm and serious behaviour",
+          "mn": "нэр төр, хүндлэгдэх зохистой байдал",
+          "examples": [
+            "Philosophers often argue that every person has a basic dignity that must never be ignored.",
+            "She faced the criticism with great dignity."
+          ],
+          "collocations": [
+            "human dignity",
+            "with dignity",
+            "treat someone with dignity",
+            "lose your dignity"
+          ],
+          "synonyms": [
+            "self-respect"
+          ],
+          "antonyms": [],
+          "mistake": "Say treat someone with dignity, not in dignity.",
+          "note": "Used in ethics, law and everyday English. The adjective is dignified.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "humility",
+          "pos": "noun",
+          "ipa": "/hjuːˈmɪləti/",
+          "definition": "the quality of not thinking that you are better or more important than other people",
+          "mn": "даруу байдал",
+          "examples": [
+            "Intellectual humility means admitting that you may be wrong.",
+            "He accepted the prize with genuine humility."
+          ],
+          "collocations": [
+            "show humility",
+            "intellectual humility",
+            "with humility",
+            "humility in the face of"
+          ],
+          "synonyms": [
+            "modesty"
+          ],
+          "antonyms": [
+            "arrogance",
+            "pride"
+          ],
+          "mistake": "Do not confuse humility (a positive quality) with humiliation (the feeling of shame). The stress is on MIL.",
+          "note": "Neutral to formal. The adjective is humble /ˈhʌmbl/, with a different vowel.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "inclination",
+          "pos": "noun",
+          "ipa": "/ˌɪŋklɪˈneɪʃn/",
+          "definition": "a natural tendency, or a feeling that you want to do something",
+          "mn": "хандлага, дур сонирхол",
+          "examples": [
+            "He had little inclination to defend his views in public.",
+            "Our natural inclination is to look for evidence that supports what we already believe."
+          ],
+          "collocations": [
+            "a natural inclination",
+            "have no inclination to do",
+            "an inclination towards",
+            "follow your inclinations"
+          ],
+          "synonyms": [
+            "tendency",
+            "leaning"
+          ],
+          "antonyms": [],
+          "mistake": "Say an inclination to + verb or an inclination towards + noun. Inclination for is not natural.",
+          "note": "Formal and slightly literary. The verb is incline, and be inclined to means to tend to.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "ambivalence",
+          "pos": "noun",
+          "ipa": "/æmˈbɪvələns/",
+          "definition": "a state of having two opposite feelings or opinions about something at the same time",
+          "mn": "хоёрдмол сэтгэгдэл; нэгэн зэрэг хоёр эсрэг мэдрэмжтэй байх байдал",
+          "examples": [
+            "Many people feel ambivalence about technology that improves life but weakens privacy.",
+            "Her ambivalence about the job made it hard for her to give a clear answer."
+          ],
+          "collocations": [
+            "ambivalence about",
+            "a sense of ambivalence",
+            "deep ambivalence",
+            "moral ambivalence"
+          ],
+          "synonyms": [
+            "mixed feelings"
+          ],
+          "antonyms": [
+            "certainty"
+          ],
+          "mistake": "Ambivalence is not the same as indifference. An ambivalent person cares, but in two directions at once.",
+          "note": "Formal. The adjective is ambivalent: She was ambivalent about moving abroad.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "reciprocity",
+          "pos": "noun",
+          "ipa": "/ˌresɪˈprɒsəti/",
+          "definition": "a relationship in which two people or groups give each other similar help or treatment",
+          "mn": "харилцан бие биедээ хариу барих байдал; харилцан адил хандлага",
+          "examples": [
+            "Reciprocity is the idea that if someone helps you, you should be ready to help them.",
+            "Trade agreements often depend on reciprocity between countries."
+          ],
+          "collocations": [
+            "the principle of reciprocity",
+            "reciprocity between",
+            "a lack of reciprocity",
+            "expect reciprocity"
+          ],
+          "synonyms": [
+            "mutual exchange"
+          ],
+          "antonyms": [],
+          "mistake": "The adjective is reciprocal, not reciprocative: reciprocal respect. The stress is on PROC: reciPROCity.",
+          "note": "Academic and formal; also used in diplomacy and economics.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "grammar": "nominalisation-in-depth",
+      "speaking": {
+        "id": "s-explain-concept",
+        "type": "presentation",
+        "prompt": "Give a short talk of about 90 seconds in which you explain one abstract concept to a listener who has never thought about it. Choose from humility, dignity, reciprocity or conviction, or choose another abstract noun of your own.",
+        "points": [
+          "A definition in one sentence, using a noun phrase (for example, the willingness to ...)",
+          "A real or imagined example that shows the concept at work",
+          "One case in which the concept is difficult to apply",
+          "Your own view on how important the concept is"
+        ],
+        "phrases": [
+          "In simple terms, ... is ...",
+          "Take, for instance, ...",
+          "What makes the idea interesting is ...",
+          "The difficulty lies in ...",
+          "My own view is that ...",
+          "The lack of ... leads to ..."
+        ],
+        "targetWords": [
+          "conviction",
+          "virtue",
+          "validity",
+          "coherence",
+          "dignity",
+          "humility",
+          "inclination",
+          "ambivalence",
+          "reciprocity"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "Let me talk about reciprocity. In simple terms, reciprocity is the expectation that help will be returned: if you do something for me, I feel an obligation to do something for you. The principle underlies friendship, trade and even politeness. Take, for instance, a neighbour who looks after your plants while you are away. Your gratitude, and your readiness to return the favour, are reciprocity at work. What makes the idea interesting, though, is that it has limits. Real generosity involves giving without keeping score, so a relationship built only on reciprocity can feel cold. My own view is that reciprocity is the foundation of trust, but not the whole of it. The deepest relationships combine a sense of fairness with a willingness to give first."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "She argued with the quiet ___ of someone who had thought about the question for years.",
+          "answers": [
+            "conviction"
+          ],
+          "options": [
+            "inclination",
+            "conviction",
+            "reciprocity",
+            "ambivalence"
+          ],
+          "explanation": "A conviction is a firmly held belief."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which noun means having two opposite feelings about something at the same time?",
+          "options": [
+            "indifference",
+            "ambivalence",
+            "coherence",
+            "humility"
+          ],
+          "answer": 1,
+          "explanation": "Ambivalence: caring, but in two directions."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the nouns with their meanings.",
+          "pairs": [
+            [
+              "validity",
+              "the quality of being logically sound or acceptable"
+            ],
+            [
+              "coherence",
+              "the quality of being logical and well connected"
+            ],
+            [
+              "dignity",
+              "the quality of deserving respect"
+            ],
+            [
+              "inclination",
+              "a natural tendency to do something"
+            ]
+          ],
+          "explanation": "Four abstract nouns from the lesson."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "She was allowed to vote by ___ of her citizenship.",
+          "answers": [
+            "virtue"
+          ],
+          "explanation": "By virtue of = because of (formal)."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence correctly nominalises 'The government failed to react, and this angered voters'?",
+          "options": [
+            "The government's failing react angered voters.",
+            "The failure the government react angered voters.",
+            "The government failure of reacting angered voters.",
+            "The government's failure to react angered voters."
+          ],
+          "answer": 3,
+          "explanation": "The verb fail becomes the noun failure, followed by a to-infinitive: failure to react."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "The knowledges",
+            "of ancient philosophers",
+            "was passed on",
+            "in oral form",
+            "for centuries."
+          ],
+          "wrongIndex": 0,
+          "correction": "The knowledge",
+          "explanation": "Knowledge is uncountable and has no plural form."
+        }
+      ]
+    },
+    {
+      "id": "c1-03-l3",
+      "title": "What can you be sure of? Descartes and doubt",
+      "focus": "listening",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Follow a university lecture and a student's questions at natural speed, and identify the lecturer's attitude",
+        "Use 9 words for argument and certainty (scepticism, fallible, infer, deduce, cogent, indisputable...)",
+        "Place the stress correctly in abstract nouns and related adjectives (validity, existential, paradoxical)",
+        "Argue for a position in a short debate and answer an objection"
+      ],
+      "warmup": {
+        "intro": "Imagine that someone proved that you could never be completely certain about anything outside your own mind. Would it change how you live? Think about your answer, then listen to a lecture about a philosopher who asked this very question.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "The lecture is about doubt. Which question is the lecturer most likely to ask first?",
+            "options": [
+              "How can we make more money?",
+              "Who should govern a country?",
+              "What is the best way to learn a language?",
+              "What can we be absolutely sure of?"
+            ],
+            "answer": 3,
+            "explanation": "Doubt is about certainty, so a question about what we can be sure of fits best."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a person is 'fallible', they are…",
+            "options": [
+              "always honest",
+              "able to make mistakes",
+              "never wrong",
+              "very rich"
+            ],
+            "answer": 1,
+            "explanation": "Fallible comes from the Latin for 'to deceive' and means able to be wrong."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "scepticism",
+          "pos": "noun",
+          "ipa": "/ˈskeptɪsɪzəm/",
+          "definition": "an attitude of doubting whether claims or beliefs are true",
+          "mn": "эргэлзэх үзэл, шүүмжлэлтэй эргэлзэлт",
+          "examples": [
+            "Descartes used methodical scepticism to look for something he could not doubt.",
+            "There was healthy scepticism in the room about the official figures."
+          ],
+          "collocations": [
+            "healthy scepticism",
+            "philosophical scepticism",
+            "treat something with scepticism",
+            "deep scepticism about"
+          ],
+          "synonyms": [
+            "doubt"
+          ],
+          "antonyms": [
+            "credulity"
+          ],
+          "mistake": "British spelling: scepticism (American: skepticism). It is pronounced with /sk/, not /s/. Do not confuse it with cynicism, the belief that people are selfish.",
+          "note": "In philosophy, scepticism is also a position: the view that we cannot have certain knowledge.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "fallible",
+          "pos": "adjective",
+          "ipa": "/ˈfæləbl/",
+          "definition": "able to make mistakes or be wrong",
+          "mn": "алдаа гаргамтгай, алдаж болох",
+          "examples": [
+            "Even the best scientists are fallible, which is why their work is checked by others.",
+            "If human memory is fallible, eyewitness reports must be handled with care."
+          ],
+          "collocations": [
+            "human and fallible",
+            "fallible judgement",
+            "a fallible memory",
+            "all too fallible"
+          ],
+          "synonyms": [
+            "error-prone"
+          ],
+          "antonyms": [
+            "infallible"
+          ],
+          "mistake": "The negative is infallible (never wrong), not unfallible. The stress is on the first syllable: FALlible.",
+          "note": "Formal. The noun is fallibility, which is often used in discussions of science and human judgement.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "infer",
+          "pos": "verb",
+          "ipa": "/ɪnˈfɜː/",
+          "definition": "to reach a conclusion from evidence or reasoning, not from a direct statement",
+          "mn": "(баримт, нотолгооноос) дүгнэж гаргах",
+          "examples": [
+            "From the footprints, we can infer that someone had passed this way recently.",
+            "Readers must infer the narrator's attitude because he never states it."
+          ],
+          "collocations": [
+            "infer something from",
+            "infer that",
+            "easy to infer",
+            "infer a meaning"
+          ],
+          "synonyms": [
+            "conclude",
+            "deduce"
+          ],
+          "antonyms": [],
+          "mistake": "Infer is not the same as imply. A speaker or writer implies something; the listener or reader infers it. The forms are inferred and inferring (double r).",
+          "note": "Formal and academic. The noun is inference: a reasonable inference.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "illusion",
+          "pos": "noun",
+          "ipa": "/ɪˈluːʒn/",
+          "definition": "a false idea or belief, or something that seems real but is not",
+          "mn": "хуурмаг, төөрөгдөл",
+          "examples": [
+            "The sense that we are in complete control may be an illusion.",
+            "An optical illusion makes two equal lines look different in length."
+          ],
+          "collocations": [
+            "an optical illusion",
+            "be under the illusion that",
+            "create the illusion of",
+            "shatter an illusion"
+          ],
+          "synonyms": [
+            "delusion"
+          ],
+          "antonyms": [
+            "reality"
+          ],
+          "mistake": "We say be under the illusion that, not in the illusion. Do not confuse illusion with allusion (an indirect reference) or delusion (a strong false belief, often a medical term).",
+          "note": "Neutral. The verb is not common; the adjective is illusory /ɪˈluːsəri/.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "ponder",
+          "pos": "verb",
+          "ipa": "/ˈpɒndə/",
+          "definition": "to think about something carefully for a long time",
+          "mn": "удаан сайтар бодох, эргэцүүлэх",
+          "examples": [
+            "Philosophers have pondered the nature of time for thousands of years.",
+            "She pondered whether to accept the offer or to stay where she was."
+          ],
+          "collocations": [
+            "ponder a question",
+            "ponder over",
+            "ponder whether",
+            "ponder the meaning of"
+          ],
+          "synonyms": [
+            "contemplate",
+            "mull over"
+          ],
+          "antonyms": [],
+          "mistake": "Ponder takes a direct object or a wh-clause: ponder the question. Ponder about is not standard.",
+          "note": "Formal or literary. In speech people say think about, or mull over.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "deduce",
+          "pos": "verb",
+          "ipa": "/dɪˈdjuːs/",
+          "definition": "to reach a conclusion by reasoning from facts or general rules",
+          "mn": "логик сэтгэлгээгээр дүгнэх, гаргаж авах",
+          "examples": [
+            "If all humans are mortal and Socrates is human, we can deduce that Socrates is mortal.",
+            "Detectives in stories deduce the truth from tiny clues, though real investigation is usually less neat."
+          ],
+          "collocations": [
+            "deduce that",
+            "deduce something from",
+            "logically deduce",
+            "it can be deduced that"
+          ],
+          "synonyms": [
+            "conclude",
+            "infer"
+          ],
+          "antonyms": [],
+          "mistake": "Do not mix up deduce, induce (to cause) and deduct (to subtract). The noun is deduction.",
+          "note": "Formal. In philosophy, deduction moves from general rules to a certain conclusion.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "cogent",
+          "pos": "adjective",
+          "ipa": "/ˈkəʊdʒənt/",
+          "definition": "clearly expressed and convincing, with good reasons",
+          "mn": "үндэслэл сайтай, ятган итгүүлэхүйц",
+          "examples": [
+            "She made a cogent case for teaching philosophy in schools.",
+            "The reviewer found the argument cogent but incomplete."
+          ],
+          "collocations": [
+            "a cogent argument",
+            "a cogent case",
+            "cogent reasons",
+            "a cogent analysis"
+          ],
+          "synonyms": [
+            "convincing",
+            "compelling"
+          ],
+          "antonyms": [
+            "weak"
+          ],
+          "mistake": "The first vowel is /əʊ/ (as in go), not /ɒ/. The adverb is cogently.",
+          "note": "Formal and positive. It praises the quality of reasoning, not the topic or the style.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "indisputable",
+          "pos": "adjective",
+          "ipa": "/ˌɪndɪˈspjuːtəbl/",
+          "definition": "certainly true; impossible to argue against",
+          "mn": "маргашгүй, эргэлзээгүй",
+          "examples": [
+            "It is indisputable that exercise improves health, although how much we need is still debated.",
+            "Few philosophers would claim that their own conclusions are indisputable."
+          ],
+          "collocations": [
+            "an indisputable fact",
+            "indisputable evidence",
+            "an indisputable right",
+            "remain indisputable"
+          ],
+          "synonyms": [
+            "undeniable",
+            "incontrovertible"
+          ],
+          "antonyms": [
+            "debatable"
+          ],
+          "mistake": "The word is indisputable, not undisputable. Do not confuse it with undisputed, which means that nobody has challenged something (an undisputed champion).",
+          "note": "Formal. The adverb is indisputably.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "self-evident",
+          "pos": "adjective",
+          "ipa": "/ˌself ˈevɪdənt/",
+          "definition": "so obvious that no proof or explanation is needed",
+          "mn": "өөрөө тодорхой, нотолгоо шаардахгүй",
+          "examples": [
+            "For Descartes, the fact that he was thinking seemed self-evident.",
+            "Many people treat the value of education as self-evident, yet philosophers still ask why we value it."
+          ],
+          "collocations": [
+            "a self-evident truth",
+            "seem self-evident",
+            "hardly self-evident",
+            "take something as self-evident"
+          ],
+          "synonyms": [
+            "obvious"
+          ],
+          "antonyms": [],
+          "mistake": "Write it with a hyphen: self-evident. The noun form is rarely used; say that something is self-evident.",
+          "note": "Formal. Often used in arguments: something that seems self-evident may still need examination.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "pronunciation": "stress-in-abstract-nouns",
+      "listening": {
+        "id": "l-descartes-doubt",
+        "title": "What can you be sure of? A lecture on Descartes and doubt",
+        "kind": "lecture",
+        "context": "In a first-year philosophy lecture, Professor Lindqvist introduces Descartes' method of doubt, and a student, Dan, asks questions.",
+        "speakers": [
+          {
+            "name": "Professor Lindqvist",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Dan",
+            "voice": "male",
+            "accent": "en-US"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "Right, good morning, everyone. Today I want to start with a question that sounds silly and turns out not to be: what can you be absolutely sure of? I don't mean what you're fairly sure of. I mean what you could not possibly be wrong about."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "Descartes asked exactly that in his Meditations, published in sixteen forty-one, and he did something quite radical. He decided to treat as false anything he could doubt, even slightly, to see whether anything was left standing at the end. We call this methodical doubt, and it's important to see that it was a tool, not a conclusion. Descartes was not a sceptic; he used scepticism the way you might use a very strong cleaning product, to see what survives."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "So, first, the senses. We all know they're fallible. A straight stick looks bent in water; a distant tower looks round and then turns out to be square when you get close. If my senses have deceived me once, he says, it isn't wise to trust them completely."
+          },
+          {
+            "speaker": "Dan",
+            "text": "But that only applies to some cases, doesn't it? I mean, I know I'm sitting in this room right now. I can see the hall, I can feel the chair."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "That's exactly the objection Descartes raises himself, Dan, and it's a good one. His reply is what we call the dream argument. Haven't you ever dreamt that you were sitting in a room, in vivid detail, and then woken up? If so, what feature of your experience right now guarantees that you aren't dreaming? He ponders this and concludes that there is no certain sign that separates being awake from being asleep."
+          },
+          {
+            "speaker": "Dan",
+            "text": "Okay, that's a bit unsettling."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "It's meant to be! And then he goes further, with the evil demon. Suppose, he says, that a powerful and cunning being devoted all its energy to deceiving me. It could make me believe in an outside world, in my own body, even in simple sums like two plus three, when none of it is true."
+          },
+          {
+            "speaker": "Dan",
+            "text": "So maths isn't safe either."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "Not on this hypothesis, no. Everything he thought he knew now looks like a possible illusion. This is the low point of the argument, the moment at which many students think, well, that's the end of knowledge, then."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "But here's the turn. Even if the demon is deceiving me about everything, there must be an I that is being deceived. To be fooled, I have to exist. So the one thing he can deduce with certainty is his own existence, at least while he is thinking. That's the famous cogito, I think, therefore I am, a phrase that appears in his earlier Discourse on Method, written in French, and whose argument he reworks in the Meditations."
+          },
+          {
+            "speaker": "Dan",
+            "text": "So that's the indisputable bit?"
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "Descartes thought so. He took it to be self-evident, something the mind sees the moment it considers it, with no need for further proof. Now, and this is where I'd like you to be careful, notice how little it gives him. One thing: that he exists as a thinking thing."
+          },
+          {
+            "speaker": "Dan",
+            "text": "What about the rest? He can't just stop there."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "No. And this is where the argument becomes more controversial. To rebuild his knowledge of the outside world, he argues that God exists and would not deceive him. Many critics, from his own time onwards, said that this reasoning is circular: he relies on clear and distinct ideas to prove that God exists, and on God to guarantee that clear and distinct ideas are reliable. It's known as the Cartesian circle, and whether it really is a circle is still debated."
+          },
+          {
+            "speaker": "Dan",
+            "text": "Is the demon still taken seriously today, then?"
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "In a modern form, yes. A well-known version is the brain in a vat. Suppose your brain were kept alive in a tank and fed electrical signals that created all your experiences. Could you tell the difference? Philosophers disagree about the answer, and some argue that the question itself doesn't make sense, but it shows how hard it is to infer an outside world from experience alone."
+          },
+          {
+            "speaker": "Dan",
+            "text": "I suppose my first reaction is: this is a game. Nobody really lives like this."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "Quite right, and sceptics have always said so themselves. Hume remarked that a game of backgammon with friends was enough to make his own doubts seem ridiculous. But I'd defend the exercise. The aim isn't to make you doubt your lunch. It's to make you ask what justifies a belief, and a cogent answer to that question is much harder to give than you'd think."
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "So, for next week, I'd like you to read the first two Meditations and write one paragraph: which step in Descartes' argument is the most vulnerable, and why? You don't have to agree with him, please don't, but you do have to be precise about where you disagree."
+          },
+          {
+            "speaker": "Dan",
+            "text": "And can we use the brain in a vat?"
+          },
+          {
+            "speaker": "Professor Lindqvist",
+            "text": "You can, as long as you explain what it adds. Right, let's take a short break, and then we'll look at what Descartes' contemporaries made of all this."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "prompt": "What is the lecture mainly about?",
+            "options": [
+              "Why Descartes believed in an evil demon",
+              "Why the senses can always be trusted",
+              "How to study philosophy at university",
+              "How Descartes used doubt to look for a certain starting point for knowledge"
+            ],
+            "answer": 3,
+            "explanation": "The lecturer follows Descartes' doubt step by step to the one thing he finds certain."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "prompt": "What is the lecturer's attitude to Descartes' method?",
+            "options": [
+              "She thinks it is pointless",
+              "She values it as a useful exercise but admits that its later steps are controversial",
+              "She believes it has been proved completely",
+              "She finds it entertaining but irrelevant"
+            ],
+            "answer": 1,
+            "explanation": "She says 'I'd defend the exercise' but also that the argument 'becomes more controversial'."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "What does the lecturer mean when she compares methodical doubt to a strong cleaning product?",
+            "options": [
+              "It is dangerous for beginners",
+              "It makes an argument easier to read",
+              "It removes everything doubtful so that you can see what remains",
+              "It was used only for scientific beliefs"
+            ],
+            "answer": 2,
+            "explanation": "She says he used it 'to see what survives'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "According to the lecturer, Descartes ended his argument as a convinced sceptic.",
+            "answer": "false",
+            "explanation": "'Descartes was not a sceptic; he used scepticism ...'"
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "What name does the lecturer give to the argument based on the experience of waking up from a vivid dream?",
+            "answers": [
+              "dream argument",
+              "the dream argument",
+              "dream"
+            ],
+            "match": "keywords",
+            "explanation": "She says 'what we call the dream argument'."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "prompt": "According to the lecturer, what does the cogito show Descartes?",
+            "options": [
+              "That he exists, at least while he is thinking",
+              "That the outside world exists",
+              "That God exists",
+              "That mathematics is certain"
+            ],
+            "answer": 0,
+            "explanation": "'his own existence, at least while he is thinking'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "The lecturer says that the phrase 'I think, therefore I am' first appeared in the Meditations.",
+            "answer": "false",
+            "explanation": "She says it appears in his earlier Discourse on Method."
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "prompt": "The reasoning that uses God to guarantee clear ideas, and clear ideas to prove God, is known as the Cartesian ___.",
+            "answers": [
+              "circle"
+            ],
+            "explanation": "'It's known as the Cartesian circle'."
+          },
+          {
+            "type": "mcq",
+            "tag": "purpose",
+            "prompt": "Why does the lecturer mention the brain in a vat?",
+            "options": [
+              "It is a modern version of the evil demon that raises the same question",
+              "It proves that Descartes was wrong",
+              "It is an experiment performed in laboratories",
+              "It explains how dreams work"
+            ],
+            "answer": 0,
+            "explanation": "'In a modern form, yes. A well-known version is the brain in a vat.'"
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "prompt": "Which game did Hume mention in connection with his doubts?",
+            "answers": [
+              "backgammon",
+              "back-gammon"
+            ],
+            "match": "keywords",
+            "explanation": "'a game of backgammon with friends'."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "prompt": "Dan has studied philosophy before.",
+            "answer": "not_given",
+            "explanation": "Nothing in the lecture says whether Dan has studied philosophy before."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "turns out (to be)",
+            "meaning": "proves to be, after all, when you discover the facts"
+          },
+          {
+            "phrase": "left standing",
+            "meaning": "still remaining after other things have been removed or attacked"
+          },
+          {
+            "phrase": "the low point",
+            "meaning": "the worst or weakest moment in a process or an argument"
+          },
+          {
+            "phrase": "I'd defend the exercise",
+            "meaning": "I would argue that the activity is worth doing"
+          },
+          {
+            "phrase": "as long as",
+            "meaning": "provided that; on the condition that"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-comfortable-illusion",
+        "type": "debate",
+        "prompt": "Debate: 'It is better to know an uncomfortable truth than to enjoy a comfortable illusion.' Choose a side, argue for it for about 90 seconds, and then answer one objection from the other side.",
+        "points": [
+          "State your position clearly in the first sentence",
+          "Give two reasons, one of them with an example",
+          "Anticipate the strongest objection and respond to it",
+          "Say whether any exceptions exist",
+          "Finish with a firm conclusion"
+        ],
+        "phrases": [
+          "I would argue that...",
+          "The strongest objection is that...",
+          "Granted, ... but...",
+          "That is not to say that...",
+          "It stands to reason that...",
+          "On balance, ..."
+        ],
+        "targetWords": [
+          "scepticism",
+          "fallible",
+          "infer",
+          "illusion",
+          "ponder",
+          "deduce",
+          "cogent",
+          "indisputable",
+          "self-evident"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 90,
+        "sample": "I would argue that an uncomfortable truth is better than a comfortable illusion, with one condition. The first reason is practical: we make decisions on the basis of what we believe, and an illusion leads us to poor decisions. If I believe my savings are safe when they are not, my comfort is real but so is the damage. The second reason is about dignity. To prefer an illusion is to treat myself as someone who cannot cope with reality, and that seems to me a kind of disrespect. The strongest objection is that some illusions are harmless, even helpful: a patient who is hopeful may recover faster. Granted, but that is not to say that hope is the same as false belief. We can hope while knowing the facts. So my conclusion is that truth comes first, and kindness lies in how, and when, we tell it."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If a claim is 'self-evident', it is…",
+          "options": [
+            "impossible to understand",
+            "known only to experts",
+            "so obvious that no proof is needed",
+            "based on a recent experiment"
+          ],
+          "answer": 2,
+          "explanation": "Self-evident means obvious in itself."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Readers must ___ the narrator's attitude, because he never states it directly.",
+          "answers": [
+            "infer"
+          ],
+          "options": [
+            "imply",
+            "infer",
+            "induce",
+            "deduct"
+          ],
+          "explanation": "The reader infers; the writer implies."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "fallible",
+              "able to be wrong or to make mistakes"
+            ],
+            [
+              "illusion",
+              "something that seems real but is not"
+            ],
+            [
+              "ponder",
+              "to think about something for a long time"
+            ],
+            [
+              "cogent",
+              "clearly expressed and convincing"
+            ]
+          ],
+          "explanation": "Four words from the lecture."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Even the best scientists are ___, which is why other researchers check their work.",
+          "answers": [
+            "fallible"
+          ],
+          "options": [
+            "flexible",
+            "fragile",
+            "feasible",
+            "fallible"
+          ],
+          "explanation": "Fallible means able to make mistakes."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which verb means 'to reach a conclusion by reasoning from facts or general rules'?",
+          "options": [
+            "induce",
+            "deduct",
+            "deduce",
+            "reduce"
+          ],
+          "answer": 2,
+          "explanation": "Deduce is about reasoning; induce means to cause, and deduct means to subtract."
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which is the correct stress pattern for 'existential'?",
+          "options": [
+            "existENtial",
+            "EXistential",
+            "exISTential",
+            "existenTIAL"
+          ],
+          "answer": 0,
+          "explanation": "The suffix -ial pulls the stress to the syllable before it: existENtial."
+        }
+      ]
+    },
+    {
+      "id": "c1-03-l4",
+      "title": "Making your point: clefts and the argumentative essay",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Use it-clefts, wh-clefts, reverse wh-clefts and all-clefts to emphasise and organise ideas",
+        "Use 9 words for building and criticising arguments (stance, objection, counterargument, multifaceted, reductive...)",
+        "Write a balanced argumentative essay that states a position, anticipates a counterargument and answers it"
+      ],
+      "warmup": {
+        "intro": "In a good argument, the writer does not only say what they think: they also decide what to put first. Look at these two sentences: 'The experiment was repeated only last year.' and 'It was only last year that the experiment was repeated.' What is different about what the reader notices?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence best emphasises WHEN the experiment was repeated?",
+            "options": [
+              "It was only last year what the experiment was repeated.",
+              "It was only last year that the experiment was repeated.",
+              "What happened only last year was the experiment repeated.",
+              "It only last year was that the experiment was repeated."
+            ],
+            "answer": 1,
+            "explanation": "It-cleft: It was + focus + that + clause."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A 'reductive' explanation…",
+            "options": [
+              "explains something in great detail",
+              "reduces the cost of research",
+              "treats a complex thing as simpler than it really is",
+              "is based on very strong evidence"
+            ],
+            "answer": 2,
+            "explanation": "Reductive describes accounts that oversimplify."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "presuppose",
+          "pos": "verb",
+          "ipa": "/ˌpriːsəˈpəʊz/",
+          "definition": "to need something to be true before something else can be true or make sense",
+          "mn": "урьдчилан нөхцөл болгох; ямар нэг зүйл үнэн байхыг урьдчилан шаардах",
+          "examples": [
+            "Asking 'Why did you stop lying?' presupposes that you used to lie.",
+            "Any theory of blame presupposes that people can choose how to act."
+          ],
+          "collocations": [
+            "presuppose that",
+            "presuppose the existence of",
+            "presuppose knowledge of",
+            "a question that presupposes"
+          ],
+          "synonyms": [
+            "assume",
+            "take for granted"
+          ],
+          "antonyms": [],
+          "mistake": "Presuppose is not the same as suppose (to imagine or guess). The stress is on POSE: presupPOSE. The noun is presupposition.",
+          "note": "Academic. It describes a condition that is already built into a statement or argument, often without being said.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "stance",
+          "pos": "noun",
+          "ipa": "/stæns/",
+          "definition": "the opinion or position that someone publicly takes on an issue",
+          "mn": "байр суурь, хандлага",
+          "examples": [
+            "The minister took a firm stance against the proposal.",
+            "The philosopher's stance on animal rights changed during her career."
+          ],
+          "collocations": [
+            "take a stance on",
+            "a firm stance",
+            "soften your stance",
+            "a moral stance"
+          ],
+          "synonyms": [
+            "position",
+            "standpoint"
+          ],
+          "antonyms": [],
+          "mistake": "The preposition is on or against: a stance on immigration, a stance against violence. Do not say stance of the issue.",
+          "note": "Neutral to formal; common in news and academic writing. The pronunciation /stɑːns/ is also heard in British English.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "objection",
+          "pos": "noun",
+          "ipa": "/əbˈdʒekʃn/",
+          "definition": "a reason that you give for disagreeing with or opposing something",
+          "mn": "эсэргүүцэл, татгалзах үндэслэл",
+          "examples": [
+            "The main objection to this theory is that no one can test it.",
+            "She raised a serious objection to the second premise."
+          ],
+          "collocations": [
+            "raise an objection",
+            "overcome an objection",
+            "a serious objection",
+            "have no objection to"
+          ],
+          "synonyms": [
+            "complaint",
+            "counterargument"
+          ],
+          "antonyms": [],
+          "mistake": "After objection the preposition is to, and to is followed by a noun or an -ing form: no objection to going, not no objection to go.",
+          "note": "Neutral. In an argument, an objection is a reason against one step; the writer then usually replies to it.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "counterargument",
+          "pos": "noun",
+          "ipa": "/ˈkaʊntərˌɑːɡjumənt/",
+          "definition": "an argument made against another argument",
+          "mn": "эсрэг үндэслэл, сөрөг аргумент",
+          "examples": [
+            "A strong essay does not ignore counterarguments; it answers them.",
+            "The best counterargument is that the experiment cannot be repeated."
+          ],
+          "collocations": [
+            "anticipate a counterargument",
+            "address a counterargument",
+            "present a counterargument",
+            "a strong counterargument"
+          ],
+          "synonyms": [
+            "rebuttal"
+          ],
+          "antonyms": [],
+          "mistake": "Write it as one word (or with a hyphen), not as two words. Do not say contra-argument.",
+          "note": "Academic. A good argumentative essay presents the strongest counterargument and replies to it.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "reductive",
+          "pos": "adjective",
+          "ipa": "/rɪˈdʌktɪv/",
+          "definition": "explaining something complex as if it were simpler than it really is",
+          "mn": "(төвөгтэй зүйлийг) хэт хялбарчилсан, хураангуйлсан",
+          "examples": [
+            "It is reductive to say that love is only chemistry.",
+            "Critics called the film reductive because it presented a long conflict as a story of good against evil."
+          ],
+          "collocations": [
+            "a reductive view",
+            "a reductive account",
+            "overly reductive",
+            "a reductive reading"
+          ],
+          "synonyms": [
+            "oversimplified",
+            "simplistic"
+          ],
+          "antonyms": [
+            "multifaceted"
+          ],
+          "mistake": "Reductive is a criticism of a way of explaining. It is not just the adjective of reduce (a reduction in costs).",
+          "note": "Academic and critical. The noun is reductionism.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "multifaceted",
+          "pos": "adjective",
+          "ipa": "/ˌmʌltiˈfæsɪtɪd/",
+          "definition": "having many different parts, sides or features",
+          "mn": "олон талт, олон тал бүхий",
+          "examples": [
+            "The book offers a multifaceted view of the debate rather than choosing a side.",
+            "Identity is multifaceted: one person can be a parent, a teacher and a sceptic at the same time."
+          ],
+          "collocations": [
+            "a multifaceted problem",
+            "a multifaceted approach",
+            "a multifaceted character",
+            "a multifaceted issue"
+          ],
+          "synonyms": [
+            "many-sided",
+            "complex"
+          ],
+          "antonyms": [
+            "one-dimensional",
+            "simplistic"
+          ],
+          "mistake": "Write it as one word. The noun is facet (one side of something): a facet of the problem. The ending -ed is pronounced /ɪd/, and the main stress is on the third syllable: multiFAceted.",
+          "note": "Positive in academic and journalistic writing: it praises an account or a character that is complex and has many aspects. The spelling multi-faceted also occurs.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "juxtapose",
+          "pos": "verb",
+          "ipa": "/ˌdʒʌkstəˈpəʊz/",
+          "definition": "to place two different things close together so that the contrast between them is clear",
+          "mn": "зэрэгцүүлэн тавьж ялгааг харуулах",
+          "examples": [
+            "The exhibition juxtaposes ancient sculpture with modern photographs.",
+            "In the essay, she juxtaposes two accounts of freedom to show where they conflict."
+          ],
+          "collocations": [
+            "juxtapose A with B",
+            "juxtaposed with",
+            "juxtapose two views",
+            "the juxtaposition of"
+          ],
+          "synonyms": [
+            "place side by side"
+          ],
+          "antonyms": [],
+          "mistake": "The usual prepositions are with or and, not to: juxtapose one idea with another. The stress is on POSE.",
+          "note": "Formal and academic, also common in art and literature. The noun is juxtaposition.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "substantive",
+          "pos": "adjective",
+          "ipa": "/ˈsʌbstəntɪv/",
+          "definition": "real, important and meaningful, and not only a matter of words or form",
+          "mn": "мөн чанарын, бодитой агуулгатай",
+          "examples": [
+            "The committee has made no substantive changes to the proposal.",
+            "Is there a substantive disagreement between the two writers, or only a difference in vocabulary?"
+          ],
+          "collocations": [
+            "a substantive point",
+            "substantive changes",
+            "substantive progress",
+            "a substantive discussion"
+          ],
+          "synonyms": [
+            "meaningful",
+            "real"
+          ],
+          "antonyms": [
+            "superficial"
+          ],
+          "mistake": "Do not confuse substantive (real, meaningful) with substantial (large in amount): substantial profits, substantive changes.",
+          "note": "Formal. Often used in law, politics and academic writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "overarching",
+          "pos": "adjective",
+          "ipa": "/ˌəʊvərˈɑːtʃɪŋ/",
+          "definition": "including or covering everything; most general and most important",
+          "mn": "бүгдийг хамарсан, ерөнхий гол",
+          "examples": [
+            "The overarching question of the course is: how should we live?",
+            "Beyond the details, the overarching aim of the policy is to reduce waste."
+          ],
+          "collocations": [
+            "an overarching theme",
+            "an overarching principle",
+            "an overarching goal",
+            "an overarching framework"
+          ],
+          "synonyms": [
+            "all-embracing",
+            "general"
+          ],
+          "antonyms": [],
+          "mistake": "It is one word and normally has no hyphen. The stress is on ARCH: overARCHing.",
+          "note": "Formal. It usually goes before a noun such as theme, aim, principle, concern.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "That is not to say that…",
+          "meaning": "I am not claiming that…; used to stop the reader drawing an extreme conclusion from your last point",
+          "register": "formal",
+          "whenToUse": "In essays and talks, straight after a point you have made. Not used in casual chat, where people say 'But I'm not saying…'.",
+          "example": "The evidence is encouraging. That is not to say that the problem has been solved."
+        },
+        {
+          "phrase": "It all comes down to…",
+          "meaning": "the most important factor or issue is…",
+          "register": "spoken",
+          "whenToUse": "In discussion, to name the real issue behind a long debate. In formal writing use 'The central issue is…'.",
+          "example": "In the end, it all comes down to what you think people owe to strangers."
+        },
+        {
+          "phrase": "It stands to reason that…",
+          "meaning": "it is logical to conclude that…",
+          "register": "neutral",
+          "whenToUse": "When a conclusion follows naturally from what you have said. Take care: it can sound dismissive if the point is actually disputed.",
+          "example": "If memory is fallible, it stands to reason that eyewitness evidence should be checked."
+        },
+        {
+          "phrase": "Granted, …",
+          "meaning": "I accept that this point is true (before I disagree or add a but)",
+          "register": "formal",
+          "whenToUse": "In arguments, to concede a point before you reply to it. It sounds fair-minded and signals a counterargument.",
+          "example": "Granted, the sample was small; nevertheless, the pattern is striking."
+        },
+        {
+          "phrase": "for the sake of argument",
+          "meaning": "accepting something as true for a moment, even if you do not believe it",
+          "register": "neutral",
+          "whenToUse": "When you test an idea by assuming it. Common in philosophy and in debates.",
+          "example": "Let us assume, for the sake of argument, that every choice has a cause."
+        },
+        {
+          "phrase": "Strictly speaking, …",
+          "meaning": "if we use the exact meaning of the words",
+          "register": "neutral",
+          "whenToUse": "When you correct or sharpen a common use of a word. In speech it can sound slightly pedantic, so use it sparingly.",
+          "example": "Strictly speaking, a paradox does not contradict itself; it only seems to."
+        }
+      ],
+      "grammar": "advanced-clefts",
+      "writing": {
+        "id": "w-philosophy-in-schools",
+        "type": "essay_argument",
+        "prompt": "Some educators argue that philosophy should be a compulsory subject in secondary schools because it teaches young people to reason. Others reply that the curriculum is already crowded and that abstract debate is a poor use of time. Write an argumentative essay of 300 to 380 words in which you take a clear position, give at least two reasons, and respond to the strongest counterargument. Use at least two cleft sentences (for example an it-cleft and a wh-cleft) and at least three nominalisations.",
+        "register": "academic",
+        "minWords": 300,
+        "maxWords": 380,
+        "points": [
+          "An introduction with a clear position (your stance)",
+          "First reason, with an example",
+          "Second reason",
+          "The strongest counterargument, and your reply to it",
+          "A conclusion that returns to your overarching claim"
+        ],
+        "phrases": [
+          "It is often argued that…, but…",
+          "What … is…",
+          "It is … that…",
+          "The most serious counterargument is that…",
+          "Granted, …; nevertheless, …",
+          "That is not to say that…",
+          "Provided that…, …"
+        ],
+        "targetWords": [
+          "stance",
+          "objection",
+          "counterargument",
+          "presuppose",
+          "overarching",
+          "substantive",
+          "reductive",
+          "multifaceted",
+          "juxtapose"
+        ],
+        "sample": "Should philosophy be taught in every school?\n\nIt is often argued that philosophy belongs at university, after students have mastered the basics. I would argue, however, that it should be a compulsory part of the school curriculum, provided that it is taught as a practice and not as a list of famous names.\n\nThe overarching case rests on the nature of the skill involved. What philosophy trains is the ability to ask what justifies a belief and to follow an argument wherever it leads. This is not a luxury. In a world of competing claims, the capacity to separate a cogent argument from a persuasive but empty one is a civic need. It is not memorisation that matters, but practice, and few subjects ask pupils to defend a stance and then answer an objection to it.\n\nThe most serious counterargument is that the curriculum is already crowded. Every new subject displaces another, and a substantive addition presupposes trained teachers, who are scarce. Moreover, some critics suggest that abstract debate is a poor use of time for pupils who have not yet mastered reading or mathematics. These worries are legitimate and I do not dismiss them. Nevertheless, the objection loses force once we notice that philosophy need not be a heavy, separate subject. What several schools have done is to introduce short, regular discussion sessions in which pupils examine a single question, such as whether it is ever right to break a promise. Such sessions require little equipment, and teachers often describe an improvement in pupils' confidence and in the coherence of their writing.\n\nA further concern is that philosophy may become reductive when it is simplified for children, turning serious questions into slogans. This risk is real, but it is a risk of poor teaching, not of the subject itself. A multifaceted approach, in which the teacher juxtaposes competing views and refuses to announce the right answer, avoids it.\n\nIn conclusion, the strongest reason for teaching philosophy early is that young people already ask its questions. What schools can add is the discipline to answer them carefully. Provided that the time is protected and the teachers are supported, the benefits for reasoning and for public debate outweigh the costs."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The main ___ to this theory is that nobody can test it.",
+          "answers": [
+            "objection"
+          ],
+          "options": [
+            "stance",
+            "objection",
+            "notion",
+            "tenet"
+          ],
+          "explanation": "An objection is a reason for opposing something; we say an objection to."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which adjective means 'including or covering everything; the most general'?",
+          "options": [
+            "substantive",
+            "reductive",
+            "multifaceted",
+            "overarching"
+          ],
+          "answer": 3,
+          "explanation": "An overarching theme or aim covers all the smaller points."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Is there any ___ disagreement between them, or only a difference in vocabulary?",
+          "answers": [
+            "substantive"
+          ],
+          "options": [
+            "substantive",
+            "substance",
+            "substantiate",
+            "substantively"
+          ],
+          "explanation": "We need an adjective before disagreement; substantive means real and meaningful."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "To 'juxtapose' two ideas is to…",
+          "options": [
+            "combine them into one idea",
+            "prove that one of them is false",
+            "place them side by side to show the contrast between them",
+            "explain them in simple words"
+          ],
+          "answer": 2,
+          "explanation": "Juxtapose A with B puts them next to each other."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is a correct wh-cleft?",
+          "options": [
+            "What matters it is the quality of the argument.",
+            "What matters is that the quality of the argument.",
+            "It matters is the quality of the argument.",
+            "What matters is the quality of the argument."
+          ],
+          "answer": 3,
+          "explanation": "What + clause + is + focus. No extra it, and no that before a noun phrase."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The reason is because the sample was too small.",
+          "answers": [
+            "The reason is that the sample was too small."
+          ],
+          "explanation": "The reason is followed by that, not because."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "tr-plato-cave",
+      "title": "Shadows on the wall: why Plato's cave still unsettles us",
+      "genre": "editorial",
+      "text": [
+        "Few images from ancient philosophy have travelled as far as the cave. In the Republic, Plato asks us to imagine prisoners who have been chained since childhood in an underground chamber, facing a blank wall. Behind them a fire burns, and between the fire and the prisoners people carry objects whose shadows fall on the wall in front. Since the prisoners can see nothing else, they take the shadows for the whole of reality, and they even hold competitions in predicting which shadow will appear next.",
+        "Now suppose, Plato says, that one prisoner is freed and forced to turn round. The firelight hurts his eyes, and the objects seem less real to him than the shadows he knew. Dragged up into the sunlight, he is blinded at first and only gradually learns to look at things themselves, and finally at the sun, which Plato presents as the source of light and, by analogy, of truth. If he then goes back down to tell the others what he has seen, he will be clumsy in the darkness, and his former companions will conclude that the journey has damaged him. They might even kill anyone who tried to set them free.",
+        "Plato intended the story as an allegory of education and of the philosopher's place in society. The climb out of the cave stands for the turn from appearances to understanding of what he called the Forms: the unchanging realities that, in his view, lie behind the changing things we see. Whether such Forms exist is another matter, and many later philosophers rejected that theory while keeping the image. Few thought experiments can claim to have outlived the argument they were invented to support.",
+        "Modern commentators have found the cave irresistible. Screens, news, advertising and social media can all be described as the shadows on our wall, and the temptation to swap the prisoners' fire for a glowing phone is obvious. The comparison deserves care, however. Plato's prisoners do not know that they are prisoners, whereas most people who scroll through a feed are well aware that it is a feed. And the freed prisoner trusts the sun; our situation is rather that no single sun is available, only competing lights, each claiming to be the real one.",
+        "A more uncomfortable reading concerns the person who returns. Plato suggests that someone who has seen more is not necessarily welcomed by those who have seen less. Critics point out that the story flatters philosophers: it casts them as the enlightened few and everyone else as prisoners, and it can be used to justify the idea that experts should rule without being questioned. Plato himself, in the same book, argued that philosophers ought to govern, a proposal that readers have attacked and defended for centuries. A careful reader can therefore admire the image and still resist the uses to which it is sometimes put.",
+        "Perhaps the cave endures because it combines three claims. Our ordinary picture of the world may be only partial; seeing more is difficult and often painful; and those who do see more have both a duty and a danger in sharing it. None of these claims is a proof, and all of them are invitations to look again at what we take for granted. As thought experiments go, few have asked so much of their readers while describing nothing more than a wall, a fire and a handful of shadows."
+      ],
+      "source": "Written for this course in the style of a newspaper editorial. The summary of Plato's allegory follows the standard account in the Republic.",
+      "glossary": [
+        {
+          "term": "allegory",
+          "meaning": "a story in which characters and events stand for ideas about life or society"
+        },
+        {
+          "term": "the Forms",
+          "meaning": "in Plato's theory, the perfect, unchanging realities behind the objects we see"
+        },
+        {
+          "term": "clumsy",
+          "meaning": "moving or acting awkwardly, without skill"
+        },
+        {
+          "term": "irresistible",
+          "meaning": "so attractive that you cannot say no to it"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the editorial?",
+          "options": [
+            "Plato's theory of the Forms has been proved correct",
+            "Social media is exactly like the cave",
+            "Plato's cave remains powerful, but it should be read critically and not applied too easily",
+            "Philosophers should never be allowed to govern"
+          ],
+          "answer": 2,
+          "explanation": "The writer describes the story, admires it, and then notes limits, such as the unsafe comparison with screens and the flattering role it gives to philosophers."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "In Plato's story, the prisoners know that the shadows are only copies of real objects.",
+          "answer": "false",
+          "explanation": "Paragraph 1: they 'take the shadows for the whole of reality'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "According to the writer, the freed prisoner is immediately comfortable in the sunlight.",
+          "answer": "false",
+          "explanation": "Paragraph 2: he is 'blinded at first'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer states that, in the Republic, Plato argued that philosophers ought to govern.",
+          "answer": "true",
+          "explanation": "Paragraph 5."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Plato wrote the story of the cave when he was an old man.",
+          "answer": "not_given",
+          "explanation": "The text does not say when in his life Plato wrote it."
+        },
+        {
+          "type": "order",
+          "tag": "detail",
+          "prompt": "Put the events of the story in the order in which they happen.",
+          "items": [
+            "The prisoners watch shadows on the wall.",
+            "One prisoner is freed and turned round.",
+            "He is dragged up into the sunlight.",
+            "He learns to look at the sun itself.",
+            "He returns to the cave and meets disbelief."
+          ],
+          "explanation": "Paragraphs 1 and 2 give the sequence."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "By analogy, the sun in the story stands for the source of what?",
+          "answers": [
+            "truth",
+            "the truth"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 2: 'the source of light and, by analogy, of truth'."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer say that the comparison between the cave and a social-media feed 'deserves care'?",
+          "options": [
+            "The prisoners do not know they are prisoners, but most users know they are looking at a feed",
+            "Social media did not exist in Plato's time",
+            "Shadows and feeds are exactly the same",
+            "Plato wrote about the internet"
+          ],
+          "answer": 0,
+          "explanation": "Paragraph 4: the difference in awareness weakens the comparison."
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "What does 'flatters' mean in paragraph 5?",
+          "options": [
+            "makes them laugh",
+            "argues with them",
+            "ignores them completely",
+            "presents them in an unrealistically positive way"
+          ],
+          "answer": 3,
+          "explanation": "The story casts philosophers as 'the enlightened few', which is more than the facts may justify."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's overall attitude to the cave allegory?",
+          "options": [
+            "Entirely dismissive",
+            "Admiring, but aware of its limits and of how it can be misused",
+            "Uncritically enthusiastic",
+            "Bored by how familiar it is"
+          ],
+          "answer": 1,
+          "explanation": "The final paragraph calls it a lasting set of 'invitations', and earlier paragraphs raise criticisms."
+        },
+        {
+          "type": "match",
+          "tag": "main_idea",
+          "prompt": "Match each paragraph with the heading that suits it best.",
+          "pairs": [
+            [
+              "Paragraph 1",
+              "Prisoners who mistake shadows for reality"
+            ],
+            [
+              "Paragraph 2",
+              "The painful journey into the light and back"
+            ],
+            [
+              "Paragraph 3",
+              "What the story was meant to show"
+            ],
+            [
+              "Paragraph 4",
+              "Is the cave really a picture of our screens?"
+            ],
+            [
+              "Paragraph 5",
+              "The danger of casting philosophers as heroes"
+            ],
+            [
+              "Paragraph 6",
+              "Three claims that explain its lasting appeal"
+            ]
+          ],
+          "explanation": "Each heading summarises the main point of one paragraph."
+        }
+      ]
+    },
+    "listening": {
+      "id": "tl-thought-experiments",
+      "title": "Ideas Live: are thought experiments any use?",
+      "kind": "debate",
+      "context": "On a radio programme, the presenter Maya talks to two philosophers who disagree about whether thought experiments can be trusted.",
+      "speakers": [
+        {
+          "name": "Maya",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Rafael",
+          "voice": "male",
+          "accent": "en-US"
+        },
+        {
+          "name": "Hannah",
+          "voice": "female",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Maya",
+          "text": "Welcome back to Ideas Live. Tonight's question: are thought experiments a serious tool of enquiry, or just clever stories? With me are Dr Rafael Ruiz, who works on the philosophy of science, and Dr Hannah Bell, a philosopher of mind. Rafael, you'd say they're serious?"
+        },
+        {
+          "speaker": "Rafael",
+          "text": "I would, Maya, and I'd start with Galileo. Aristotle's followers held that heavier objects fall faster. Galileo asked us to imagine tying a heavy stone to a light one. If the heavy stone falls faster, the light one should slow it down, so the pair should fall more slowly than the heavy stone alone. But the pair is also heavier than the stone alone, so it should fall faster. That's a contradiction, and you needed no equipment at all to find it."
+        },
+        {
+          "speaker": "Maya",
+          "text": "That's neat. Hannah, are you impressed?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I am, actually. It's a lovely example. But I'd say it works precisely because the physics is so simple. Galileo's case rests on one piece of logic. Many of the thought experiments we argue about in philosophy aren't like that. They rely on our intuitions, on what feels natural to say in a strange case, and I'm not convinced those feelings are very reliable."
+        },
+        {
+          "speaker": "Rafael",
+          "text": "Why not? We use intuitions all the time, in law, in language, in everyday life."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "In ordinary situations, yes. But our intuitions were trained on ordinary life. Ask me about a machine that copies a person atom by atom and then destroys the original, and I honestly don't know what my intuition is worth. And the answers change with the wording. Tell the same story in different words and people often reverse their verdict."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Is that true, Rafael? Does framing matter?"
+        },
+        {
+          "speaker": "Rafael",
+          "text": "It does, and it's a fair criticism. But I'd draw a different conclusion. If the answer changes when the wording changes, that tells us something: it tells us which part of the story is doing the work. A good thought experiment is a kind of controlled test, and you can run it several times with several wordings."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "In theory, yes. In practice, philosophers often run it once, in the armchair, with their own colleagues' intuitions, and then announce a result."
+        },
+        {
+          "speaker": "Rafael",
+          "text": "Fair enough, though that's a complaint about the practice rather than about the method."
+        },
+        {
+          "speaker": "Maya",
+          "text": "So where do you two agree?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I think we agree that a thought experiment can't prove anything on its own. What it can do is raise a question sharply, or show that two beliefs we hold can't both be true."
+        },
+        {
+          "speaker": "Rafael",
+          "text": "Yes. I'd put it like this: a thought experiment is a question with a very precise shape. The answer still needs argument, and sometimes evidence."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Hannah, you've described yourself as a sceptic. Has a thought experiment ever changed your mind about something?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Funnily enough, yes. The old one about the ring that makes you invisible. I used to think the answer, that most of us would behave badly if we could never be caught, was rather cynical. Then I noticed how little I trusted my own answer. It proved nothing, but it made me ask myself questions I'd been avoiding."
+        },
+        {
+          "speaker": "Rafael",
+          "text": "Which is exactly the point."
+        },
+        {
+          "speaker": "Maya",
+          "text": "One last question. If you had to give a student a rule of thumb for using thought experiments, what would it be?"
+        },
+        {
+          "speaker": "Rafael",
+          "text": "Always ask what the story assumes, and change one thing at a time."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "And ask who might answer differently. If only people like me find the verdict obvious, that's worth knowing."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Rafael Ruiz, Hannah Bell, thank you both. And listeners, if you'd like to try a few yourselves, we've put three on our website. Goodbye for now."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the discussion mainly about?",
+          "options": [
+            "Whether Galileo's results were accurate",
+            "How to design a laboratory experiment",
+            "Whether thought experiments can be trusted as a way of finding things out",
+            "Why philosophers argue with scientists"
+          ],
+          "answer": 2,
+          "explanation": "The presenter's opening question and the whole discussion concern the value of thought experiments."
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "How would you describe the relationship between the two guests?",
+          "options": [
+            "They disagree politely and find some common ground",
+            "They are openly hostile",
+            "They agree on everything from the start",
+            "They avoid the question"
+          ],
+          "answer": 0,
+          "explanation": "They criticise each other's views courteously ('a fair criticism') and then say where they agree."
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why does Rafael think Galileo's example is a good one?",
+          "options": [
+            "It was confirmed by a laboratory test",
+            "It was invented by Aristotle's followers",
+            "It shows that heavy things fall more slowly",
+            "It uncovers a contradiction in a theory using only logic"
+          ],
+          "answer": 3,
+          "explanation": "'That's a contradiction, and you needed no equipment at all.'"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Hannah thinks that the Galileo example is a poor one.",
+          "answer": "false",
+          "explanation": "She says 'I am, actually. It's a lovely example.'"
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Hannah argues that our intuitions about strange cases are unreliable because they were shaped by ordinary life.",
+          "answer": "true",
+          "explanation": "'our intuitions were trained on ordinary life'."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "In Hannah's example, what does the machine do to a person, atom by atom, before it destroys the original?",
+          "answers": [
+            "copies",
+            "copy",
+            "copies them",
+            "copies a person",
+            "duplicates",
+            "duplicate"
+          ],
+          "match": "keywords",
+          "explanation": "'a machine that copies a person atom by atom'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Rafael denies that the wording of a case can change people's answers.",
+          "answer": "false",
+          "explanation": "He says 'It does, and it's a fair criticism.'"
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Rafael says that a good thought experiment is a kind of ___ test.",
+          "answers": [
+            "controlled"
+          ],
+          "explanation": "'a kind of controlled test'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Both guests agree that a thought experiment cannot prove anything on its own.",
+          "answer": "true",
+          "explanation": "Hannah says it and Rafael agrees: 'The answer still needs argument, and sometimes evidence.'"
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "How did the story of the invisible ring affect Hannah?",
+          "options": [
+            "It convinced her that people are cynical",
+            "It made her ask herself questions that she had been avoiding",
+            "It proved to her that most people behave well",
+            "It made her stop doing philosophy"
+          ],
+          "answer": 1,
+          "explanation": "'it made me ask myself questions I'd been avoiding'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Rafael advises students to change ___ thing at a time.",
+          "answers": [
+            "one"
+          ],
+          "explanation": "'change one thing at a time'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Hannah has written a book about thought experiments.",
+          "answer": "not_given",
+          "explanation": "Her publications are not mentioned."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "in the armchair",
+          "meaning": "by thinking alone, without gathering evidence or testing ideas in practice"
+        },
+        {
+          "phrase": "funnily enough",
+          "meaning": "it is a strange or amusing coincidence that…"
+        },
+        {
+          "phrase": "a fair criticism",
+          "meaning": "an objection that is reasonable and should be accepted"
+        },
+        {
+          "phrase": "draw a different conclusion",
+          "meaning": "decide something different after looking at the same facts"
+        },
+        {
+          "phrase": "doing the work",
+          "meaning": "being the part that actually produces the result"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-summary-river",
+      "type": "summary",
+      "prompt": "Read this extract from a newspaper column (the writer, Tomas Reyes, is invented). Then write a summary of his argument in 110 to 160 words, in your own words. Use at least three nominalisations and do not copy any phrase of more than four words.\n\n'Every schoolchild learns that the river you step into today is not the river you stepped into yesterday: the water has moved on, yet we keep the same name. The puzzle is old, and it is easy to dismiss as a trick with words. I think that would be a mistake. The river case shows that we use the word same in two senses. In one, same means exactly the same stuff; in the other, it means the same pattern, continuing through time. Rivers, cities, football clubs and human beings all depend on the second sense. A club that has replaced every player in twenty years is still the same club, because we count the continuity of its history, its name and its supporters, not of its members. The difficulty comes when the two senses collide, as in debates about whether a person who has changed beliefs, memories and habits is the same person. Some conclude that the question has no answer. My view is more modest: it has several answers, one for each purpose. For the law, continuity of the body may matter most; for friendship, continuity of character. The mistake is to demand one verdict that serves every purpose. Philosophy does not remove the puzzle, but it does tell us which question we are really asking.'",
+      "register": "academic",
+      "minWords": 110,
+      "maxWords": 160,
+      "points": [
+        "The writer's main claim about the puzzle",
+        "The two senses of the word same",
+        "The example of the club (or the city)",
+        "The writer's view on whether there is one answer",
+        "The conclusion"
+      ],
+      "phrases": [
+        "The writer argues that…",
+        "According to the writer, …",
+        "The distinction between…",
+        "The writer rejects the claim that…",
+        "In conclusion, the writer suggests that…"
+      ],
+      "targetWords": [
+        "inherent",
+        "paradox",
+        "notion",
+        "multifaceted",
+        "stance",
+        "overarching"
+      ],
+      "sample": "The writer argues that the old puzzle of the changing river should not be dismissed as a word game. In his analysis, the word same has two meanings: sameness of material and continuity of a pattern over time. Rivers, cities and clubs are the same in the second sense only, because their water or members change completely. Disagreement arises when the two meanings conflict, for instance in the question whether a person who has changed beliefs and habits remains the same person. The writer rejects the claim that no answer exists. Instead, he proposes that there are several answers, each suited to a particular purpose: the law may rely on continuity of the body, whereas friendship may rely on continuity of character. His conclusion is that philosophy cannot remove the puzzle, but it can clarify which question is actually being asked."
+    },
+    "speaking": {
+      "id": "ts-meaningful-life",
+      "type": "compare",
+      "prompt": "Compare two answers to the question 'What makes a life meaningful?': (a) achieving something lasting that benefits other people, and (b) deepening your relationships and enjoying your experiences. Say what is convincing about each, what is weak about each, and which you find closer to your own view.",
+      "points": [
+        "A clear description of each answer",
+        "One strength of each",
+        "One weakness or objection for each",
+        "Your own stance, with a reason"
+      ],
+      "phrases": [
+        "On the one hand, ... On the other hand, ...",
+        "The strength of this view is...",
+        "The most serious objection is...",
+        "What matters to me is...",
+        "That is not to say that...",
+        "On balance, ..."
+      ],
+      "targetWords": [
+        "conviction",
+        "dignity",
+        "reciprocity",
+        "multifaceted",
+        "reductive",
+        "overarching"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 100,
+      "sample": "On the one hand, the first answer says that a meaningful life leaves something behind that helps other people, whether a discovery, an institution or a family business. The strength of this view is that it gives effort a purpose beyond the self. On the other hand, it can be reductive: it implies that a life without a lasting achievement is somehow empty, and that seems unfair to most people. The second answer places meaning in relationships and experience. What attracts me is its realism, because most of us remember people and moments, not achievements. The most serious objection, however, is that enjoyment alone can feel thin without any sense of contribution. On balance, I find a mixture more convincing. What matters to me is reciprocity: being useful to people I love, and being loved in return. That is not to say that ambition is wrong; it is simply not the whole story."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "Which word is closest in meaning to 'inherent'?",
+        "options": [
+          "occasional",
+          "unexpected",
+          "built-in",
+          "imaginary"
+        ],
+        "answer": 2,
+        "explanation": "An inherent quality is a permanent part of something."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The study's authors admit that their conclusions are not ___: other explanations are possible.",
+        "answers": [
+          "indisputable"
+        ],
+        "options": [
+          "indisputable",
+          "indistinct",
+          "indifferent",
+          "indirect"
+        ],
+        "explanation": "Indisputable means impossible to argue against."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "Her ___ about the promotion was obvious: she wanted the money, but she dreaded the longer hours.",
+        "answers": [
+          "ambivalence"
+        ],
+        "options": [
+          "inclination",
+          "conviction",
+          "humility",
+          "ambivalence"
+        ],
+        "explanation": "Ambivalence is having two opposite feelings at the same time."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence best nominalises 'Because the experiment was repeated, researchers trusted the result more'?",
+        "options": [
+          "The repeat of the experiment trusted the result.",
+          "The repetition of the experiment increased researchers' trust in the result.",
+          "Repeating the experiment, the trust of researchers was increased by it.",
+          "The experiment's repeating was increased trust."
+        ],
+        "answer": 1,
+        "explanation": "Repeat becomes repetition; trusted becomes trust; increased links the two ideas."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "Strong scepticism about official figures ___ many readers to check the data themselves.",
+        "answers": [
+          "prompted"
+        ],
+        "options": [
+          "resulted",
+          "prompted",
+          "stemmed",
+          "arose"
+        ],
+        "explanation": "Prompted ... to check: the cause is the subject. Resulted needs in, and stemmed and arose point from effect to cause."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which is a correct reverse wh-cleft?",
+        "options": [
+          "What every defendant deserves it is a fair trial.",
+          "Is a fair trial what every defendant deserves.",
+          "A fair trial is that every defendant deserves.",
+          "A fair trial is what every defendant deserves."
+        ],
+        "answer": 3,
+        "explanation": "Focus first, then is, then the what-clause."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "It was not until the nineteenth century ___ the idea became widely accepted.",
+        "answers": [
+          "that"
+        ],
+        "options": [
+          "that",
+          "which",
+          "what",
+          "where"
+        ],
+        "explanation": "It was not until ... that ..."
+      },
+      {
+        "type": "mcq",
+        "skill": "pronunciation",
+        "prompt": "Where is the main stress in 'objectivity'?",
+        "options": [
+          "OBjectivity",
+          "obJECtivity",
+          "objecTIVity",
+          "objectiVIty"
+        ],
+        "answer": 2,
+        "explanation": "The suffix -ity pulls the stress to the syllable before it."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "The reason",
+          "of the failure",
+          "was a lack",
+          "of reliable data",
+          "in the study."
+        ],
+        "wrongIndex": 1,
+        "correction": "for the failure",
+        "explanation": "The noun reason takes for. (The cause takes of.)"
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "It was Hume which questioned the idea of cause and effect.",
+        "answers": [
+          "It was Hume who questioned the idea of cause and effect.",
+          "It was Hume that questioned the idea of cause and effect."
+        ],
+        "explanation": "Use who (or that) when the focus is a person."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence. Begin with 'Widespread distrust of' and end with 'the way news is produced'.",
+        "sentence": "Many people distrust the media, and this has changed the way news is produced.",
+        "answers": [
+          "Widespread distrust of the media has changed the way news is produced"
+        ],
+        "explanation": "The verb distrust becomes a noun and the first clause becomes the subject."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence as an all-cleft. Begin with 'All she'.",
+        "sentence": "She only wanted a fair hearing.",
+        "answers": [
+          "All she wanted was a fair hearing"
+        ],
+        "explanation": "All + clause + was + focus."
+      }
+    ]
+  }
+}
