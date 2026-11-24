@@ -1,0 +1,3589 @@
+{
+  "id": "c1-05",
+  "level": "C1",
+  "order": 5,
+  "title": "Scientific Debates",
+  "topic": "Science",
+  "description": "Evaluate evidence and discuss scientific controversies: read and write in the impersonal style of academic prose, weigh evidence with precise language, and follow expert debate about methods, replication and causation.",
+  "objectives": [
+    {
+      "text": "Read a long, balanced article about a scientific dispute and identify the arguments, the evidence on each side and the writer's attitude",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Use impersonal structures (it is widely accepted that, there appears to be, is thought to have been) and agentless passives to write academic prose without I or we",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Present research findings orally in an impersonal, academic register",
+      "skills": [
+        "speaking",
+        "grammar"
+      ]
+    },
+    {
+      "text": "Follow a radio debate and an interview in which experts discuss methods, limitations and causation",
+      "skills": [
+        "listening"
+      ]
+    },
+    {
+      "text": "Weigh evidence precisely: data suggest, fail to support, a robust or tenuous link, correlation versus causation, methodological limitations, replication",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Use academic and research-methods vocabulary (cohort, spurious, confounding variable, extrapolate, longitudinal, credence, equivocal) accurately",
+      "skills": [
+        "vocabulary",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Place word stress correctly in academic words ending in -ic, -ity, -ology and -ation",
+      "skills": [
+        "pronunciation",
+        "listening"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Impersonal structures: it is thought / believed / widely accepted that ..., the personal passive with reporting verbs (is said to, is thought to have, is believed to be), there is thought to be / there appears to be, agentless passives for methods, and ways of avoiding I and we",
+      "Evaluating evidence: the data suggest / indicate / fail to support, a robust or tenuous link, correlation versus causation, methodological limitations, replication, and the strength of reporting verbs"
+    ],
+    "vocabulary": [
+      "research design (cohort, longitudinal, double-blind, representative, attrition, confounding variable, proxy, methodology, quantify)",
+      "evidence and reasoning (causation, spurious, anomaly, extrapolate, circumstantial, preliminary, publication bias, reproducible, tenuous, bear out)",
+      "academic argument (hypothesise, conjecture, posit, underpin, hinge on, warrant, contention, orthodoxy, dissent)",
+      "judging claims (magnitude, exacting, equivocal, credence, seminal, fringe, pseudoscience, discernible, pronounced, cite, underscore)"
+    ],
+    "reading": "A long balanced feature on an invented scientific dispute and a failed replication, and a piece on a dating dispute in the test",
+    "listening": "A radio debate on whether a long-term study can show that music protects the ageing brain, and an interview on pre-registration in the test",
+    "speaking": "Presenting findings in an impersonal register, a debate on publishing negative results, and a roleplay as a peer reviewer in the test",
+    "writing": "A critical evaluation of a study with weighed evidence, and a synthesis of two sources in the test",
+    "pronunciation": "Word stress in academic vocabulary: -ic, -ity, -ology, -ation, and noun-verb pairs"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "impersonal-structures",
+      "title": "Impersonal structures: it is thought that, is believed to, there appears to be",
+      "level": "C1",
+      "summary": "Academic writers often keep themselves out of the sentence so that the evidence, not the writer, is in focus. They do this with it + passive reporting verb (It is widely believed that ...), the personal passive (The drug is thought to reduce pain), there + appear / be thought to be, and agentless passives (Samples were collected at dawn).",
+      "structure": [
+        "It + passive reporting verb + that-clause: It is thought / believed / said / known / reported / estimated / widely accepted / generally agreed that ... Also It has been suggested / argued / shown / proposed that .... The pattern works with almost any reporting verb, including suggest, propose, recommend and hope: It is hoped that the trial will be repeated. English needs the dummy subject it: It is widely believed that ..., never Is widely believed that ....",
+        "Personal passive + to-infinitive: subject + is / are + said / thought / believed / known / considered / understood / expected / reported / estimated / alleged + to + verb. The compound is thought to slow cell ageing. Use to have + past participle for an earlier time (The first results are now believed to have been exaggerated) and to be + -ing for an action in progress (The ice is reported to be thinning). With suggest, propose and recommend, use the it-pattern instead: It is suggested that ....",
+        "There + passive reporting verb + to be: There is thought to be a link between sleep and memory; There are believed to be several causes. With appear / seem: There appears to be no evidence of harm; There appear to be two separate effects; There seems to have been a change in method. Also There is some evidence to suggest that ... and There is a growing consensus that ....",
+        "Agentless passive: in methods and results, the person who did the action is obvious or unimportant, so it is left out. Samples were collected at dawn. Participants were assigned at random to one of two groups. No effect was observed. Keep the agent with by only when it matters (The theory was first put forward by Dr Holt). Intransitive verbs (happen, occur, take place, arise, rise) have no passive form.",
+        "Avoiding I and we: replace opinion verbs with an impersonal frame and make the evidence the subject. I think the sample is too small becomes The sample appears to be too small. I will show that ... becomes This essay will show that ... or This paper argues that .... We found no effect becomes No effect was found / The analysis found no effect. Typical subjects: the data, the results, the findings, this study, the evidence, the literature, the analysis. Some journals accept we in co-authored papers; follow the style guide.",
+        "Anticipatory it: It is important to note that ...; It should be noted that ...; It is worth asking whether ...; It remains unclear whether ...; It is unlikely that ...; It is difficult to establish whether ...; It follows that .... The impersonal one (One might object that ...) is formal and a little dated; It could be argued that ... is more common. Do not use you in academic writing.",
+        "Style: do not stack impersonal structures. A paragraph with six passives and no clear subject is hard to read. Mix them with active sentences that have a concrete subject (The study found ...), and use one impersonal frame per claim."
+      ],
+      "usage": [
+        {
+          "use": "Reporting a belief held by experts without naming them",
+          "example": "It is widely accepted that the climate of the region has warmed over the last century."
+        },
+        {
+          "use": "Reporting a claim with some distance, because it is not proved",
+          "example": "The ancient settlement is thought to have been abandoned after a drought."
+        },
+        {
+          "use": "Saying that something exists without a personal opinion",
+          "example": "There appears to be a modest link between early reading and later vocabulary."
+        },
+        {
+          "use": "Describing methods when the researcher is not the point",
+          "example": "Participants were assigned at random to either the treatment group or the control group."
+        },
+        {
+          "use": "Giving your own judgement without I",
+          "example": "It could be argued that the sample was too small to detect a real difference."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It is generally agreed that a control group is essential in a clinical trial.",
+          "note": "It + passive + that-clause. The experts are not named; the writer shows a consensus without saying I."
+        },
+        {
+          "en": "The new method is said to be more accurate than the old one.",
+          "note": "Personal passive: is said + to + base verb (a present state)."
+        },
+        {
+          "en": "The earlier results are now believed to have been inflated by publication bias.",
+          "note": "to have been + past participle looks back to an earlier time."
+        },
+        {
+          "en": "The glacier is reported to be retreating faster than expected.",
+          "note": "to be + -ing: an action in progress at the time of the report."
+        },
+        {
+          "en": "There is thought to be a link between low light and mood, although the evidence is mixed.",
+          "note": "There + is thought + to be. The grammatical subject is there; the real subject follows be."
+        },
+        {
+          "en": "There appear to be two separate explanations for the pattern.",
+          "note": "The verb appear agrees with the noun that follows: explanations, so appear is plural."
+        }
+      ],
+      "contrast": {
+        "with": "personal wording and impersonal wording",
+        "pairs": [
+          {
+            "a": "I think the study is flawed because we cannot see the raw data.",
+            "b": "The study appears to be flawed, because the raw data are not available.",
+            "why": "The second version removes I and we and puts the evidence in subject position. It sounds more objective and more cautious (appears to be)."
+          },
+          {
+            "a": "It is believed that the compound lowers blood pressure.",
+            "b": "The compound is believed to lower blood pressure.",
+            "why": "Both are correct and mean the same. The second puts the topic (the compound) first, which is shorter and often easier to read. Use the it-pattern when the that-clause is long or has its own subject."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Is widely believed that the sea level is rising faster.",
+          "right": "It is widely believed that the sea level is rising faster.",
+          "why": "English sentences need a subject. In Mongolian the subject can be left out, but in English the dummy subject it must be there."
+        },
+        {
+          "wrong": "It is thought that the effect to be small.",
+          "right": "It is thought that the effect is small. / The effect is thought to be small.",
+          "why": "Do not mix the two patterns. After that, use a full clause with a finite verb; the to-infinitive belongs to the personal passive."
+        },
+        {
+          "wrong": "There is believed to have a link between the two conditions.",
+          "right": "There is believed to be a link between the two conditions.",
+          "why": "After there, use to be (or to have been) to say that something exists. Have is not possible here."
+        },
+        {
+          "wrong": "The results are suggested that the drug is safe.",
+          "right": "It is suggested that the drug is safe. / The results suggest that the drug is safe.",
+          "why": "Suggest takes the it-pattern. A thing (the results) cannot be the subject of a passive followed by a that-clause."
+        },
+        {
+          "wrong": "The experiment was happened in 1998.",
+          "right": "The experiment took place in 1998.",
+          "why": "Intransitive verbs (happen, occur, take place, arise) have no passive. Learners sometimes make a passive by analogy with other verbs, but these verbs only exist in the active form."
+        },
+        {
+          "wrong": "In my opinion, I personally think that the data are unreliable.",
+          "right": "The data appear to be unreliable. / It seems that the data are unreliable.",
+          "why": "In academic writing, in my opinion and I think are repetitive and sound subjective. Hedge with appear, seem or It could be argued instead."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "It is believed that the drug to reduce inflammation.",
+            "Is believed that the drug reduces inflammation.",
+            "The drug is believed to reduce inflammation.",
+            "The drug believes to reduce inflammation."
+          ],
+          "answer": 2,
+          "explanation": "The personal passive is subject + is believed + to + base verb."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "There is thought ___ a link between sleep and memory.",
+          "answers": [
+            "to be"
+          ],
+          "options": [
+            "to be",
+            "being",
+            "to have",
+            "be"
+          ],
+          "explanation": "After there + is thought, use to be to say that something exists."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Researchers now think the first results were inflated. Which sentence reports this?",
+          "options": [
+            "The first results are thought to inflate.",
+            "The first results are thought to be inflating.",
+            "It is thought the first results to be inflated.",
+            "The first results are thought to have been inflated."
+          ],
+          "answer": 3,
+          "explanation": "Use to have + past participle (here to have been inflated) to refer to an earlier time."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "It is generally accepted",
+            "that smoking",
+            "to be",
+            "harmful to health."
+          ],
+          "wrongIndex": 2,
+          "correction": "is",
+          "explanation": "After It is generally accepted that, a full clause with a finite verb is needed: that smoking is harmful."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "Participants were assigned at random to one of two groups.",
+          "explanation": "Agentless passive for methods: were assigned at random.",
+          "distractors": [
+            "have",
+            "assign"
+          ]
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each personal sentence with its impersonal version.",
+          "pairs": [
+            [
+              "I think the sample is too small.",
+              "The sample appears to be too small."
+            ],
+            [
+              "People say the method is unreliable.",
+              "The method is said to be unreliable."
+            ],
+            [
+              "We found no effect.",
+              "No effect was found."
+            ],
+            [
+              "Everyone agrees that the data are weak.",
+              "It is widely accepted that the data are weak."
+            ],
+            [
+              "I will show that the claim is false.",
+              "This essay will show that the claim is false."
+            ]
+          ],
+          "explanation": "Impersonal wording makes the evidence, not the writer, the subject."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "There appears to have no evidence of harm.",
+            "There appears to be no evidence of harm.",
+            "It appears there to be no evidence of harm.",
+            "There is appeared no evidence of harm."
+          ],
+          "answer": 1,
+          "explanation": "There appears to be + noun phrase."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The original claim is now considered to ___ been exaggerated.",
+          "answers": [
+            "have"
+          ],
+          "explanation": "Use to have + past participle for an earlier time."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Is believed that the volcano erupted around 1600.",
+          "answers": [
+            "It is believed that the volcano erupted around 1600.",
+            "The volcano is believed to have erupted around 1600."
+          ],
+          "explanation": "English needs the dummy subject it. The personal passive with to have erupted is also correct."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with a passive reporting verb. Begin with the words given.",
+          "sentence": "People say that the new method is more accurate.",
+          "answers": [
+            "The new method is said to be more accurate."
+          ],
+          "explanation": "Personal passive: is said + to be."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence. Begin with \"There is\".",
+          "sentence": "Researchers believe that a link exists between the two diseases.",
+          "answers": [
+            "There is believed to be a link between the two diseases.",
+            "There is believed by researchers to be a link between the two diseases."
+          ],
+          "explanation": "There is believed to be + noun phrase."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Participants ___ (assign) at random to either the treatment group or the control group.",
+          "answers": [
+            "were assigned"
+          ],
+          "explanation": "Agentless passive in the past: were assigned."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "evaluating-evidence",
+      "title": "Evaluating evidence: the data suggest, fail to support, a tenuous link",
+      "level": "C1",
+      "summary": "To weigh evidence you need verbs of different strength (suggest, indicate, demonstrate, fail to support), adjectives that describe a link (robust, tenuous, spurious), a careful split between correlation and causation, and a clear way of naming a methodological limitation or a failed replication.",
+      "structure": [
+        "Verbs of strength. Strong: show, demonstrate, establish, confirm (prove is rarely safe). Medium: indicate, suggest, point to, find, reveal, support, be consistent with. Weak: imply, hint at, raise the possibility that. Negative: fail to support, do not support, contradict, undermine, cast doubt on, bear no relation to. The data suggest that ...; The results are consistent with the hypothesis; The study failed to replicate the effect. After fail, use to + base verb.",
+        "Inanimate subjects: the data, the results, the findings, the evidence, the study, the analysis and the literature carry the verb. In formal British academic English, data is plural (the data suggest; the data are), although a singular verb is common in everyday use. Research and evidence are uncountable: no -s, and no an evidence; say a study, a piece of evidence, a body of evidence, a line of evidence.",
+        "Describing a link: a robust / strong / consistent / modest / tenuous / weak / spurious / statistically significant link, association or correlation. Prepositions: a link, correlation or relationship between X and Y; a link to X; X is associated with Y; X is correlated with Y; evidence of a link; evidence for a claim; evidence against a claim; evidence that + clause; no evidence to suggest that ....",
+        "Correlation versus causation. Correlational language: is associated with, is linked to, is correlated with, goes hand in hand with, co-occurs with. Causal language: causes, leads to, results in, gives rise to, is responsible for, produces. Do not use a causal verb for a correlational finding. Name the alternatives: reverse causation (B causes A), a confounding variable (C causes both A and B) and coincidence (chance). Frames: This does not necessarily mean that ...; It is possible that the relationship runs in the opposite direction; A third factor, such as income, may account for both.",
+        "Methodological limitations: a small, unrepresentative or self-selected sample; short follow-up; self-reported data; no control group; selection bias; attrition (participants dropping out); publication bias. Frames: A limitation of the study is that ...; The sample was too small to detect ...; Because participants were not randomly assigned, ...; These limitations mean that the findings cannot be generalised to ....",
+        "Replication. To replicate a study is to repeat it independently and see whether the result is similar; the noun is replication (a replication study, a failed replication). Frames: The effect has yet to be replicated; Two attempts to replicate the finding failed; The result has been replicated in several independent samples. An unreplicated result should be described with caution.",
+        "Weighing and concluding: On the one hand ..., on the other ...; The evidence is mixed / inconclusive; On balance, the evidence favours ...; Taken together, these studies suggest ...; Overall, the case for ... is stronger than the case against; While ..., it remains true that ...; Further research is needed to establish whether ... (say what the research should do; do not use more research is needed as an empty ending)."
+      ],
+      "usage": [
+        {
+          "use": "Reporting a finding with the right strength",
+          "example": "The data suggest that the programme improved reading scores, although the effect was modest."
+        },
+        {
+          "use": "Saying that evidence does not back up a claim",
+          "example": "The results fail to support the claim that the supplement improves memory."
+        },
+        {
+          "use": "Describing a correlation without claiming a cause",
+          "example": "Greater screen time is associated with poorer sleep, but the study cannot show that one causes the other."
+        },
+        {
+          "use": "Offering a rival explanation",
+          "example": "It is possible that wealthier families both buy more books and provide more support, so income may confound the link."
+        },
+        {
+          "use": "Naming a limitation and its consequence",
+          "example": "Because the sample was self-selected, the findings cannot be generalised to the wider population."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The findings are consistent with an earlier study, which also reported a small effect.",
+          "note": "Be consistent with = fits with. Followed by with, not to."
+        },
+        {
+          "en": "There is little evidence that the intervention works outside the original setting.",
+          "note": "Evidence + that-clause. Evidence is uncountable: little evidence, not few evidences."
+        },
+        {
+          "en": "A robust link has been found between sleep loss and poor concentration.",
+          "note": "Robust = strong and holds up under testing; the passive hides the researchers."
+        },
+        {
+          "en": "The apparent link is tenuous: it disappears when age and income are taken into account.",
+          "note": "A tenuous link is weak and easily broken, often after controlling for another variable."
+        },
+        {
+          "en": "Taken together, the two trials point to a small benefit, but neither was large enough to be conclusive.",
+          "note": "Taken together introduces a combined judgement; point to is a medium-strength verb."
+        },
+        {
+          "en": "Because the study relied on self-reported data, the figures may understate the true level.",
+          "note": "A methodological limitation is named and its likely effect is stated."
+        }
+      ],
+      "contrast": {
+        "with": "wording of different strength",
+        "pairs": [
+          {
+            "a": "The data prove that the policy reduced crime.",
+            "b": "The data suggest that the policy may have reduced crime.",
+            "why": "Single studies rarely prove. The second sentence matches the strength of the claim to the strength of the evidence, and also keeps open other explanations."
+          },
+          {
+            "a": "Children with more books at home score higher, so books raise scores.",
+            "b": "Children with more books at home score higher; this is probably explained at least in part by other family advantages.",
+            "why": "The first sentence moves from correlation to causation without evidence. The second names a confounding variable as a possible explanation."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The data proves that the drug works.",
+          "right": "The data suggest that the drug works.",
+          "why": "Prove is usually too strong for one study, and in formal British writing data is plural. Choose suggest, indicate or support."
+        },
+        {
+          "wrong": "The study failed to supporting the hypothesis.",
+          "right": "The study failed to support the hypothesis.",
+          "why": "Fail is followed by to + base verb. Alternatively say The study did not support the hypothesis."
+        },
+        {
+          "wrong": "There is a strong correlation between sleep with memory.",
+          "right": "There is a strong correlation between sleep and memory.",
+          "why": "Between needs and. Correlated is followed by with (sleep is correlated with memory), but the noun correlation is followed by between ... and ...."
+        },
+        {
+          "wrong": "These evidences suggest that the effect is real.",
+          "right": "This evidence suggests that the effect is real. / These findings suggest that the effect is real.",
+          "why": "Evidence is uncountable; it has no plural. Some learners add -s because the idea feels countable, but evidence and research take no plural."
+        },
+        {
+          "wrong": "Researches show that exercise improves mood.",
+          "right": "Research shows that exercise improves mood. / Studies show that exercise improves mood.",
+          "why": "Research is uncountable. Use a study / studies when you want a plural."
+        },
+        {
+          "wrong": "The two rates are correlated, so one causes the other.",
+          "right": "The two rates are correlated, but a third factor may explain both.",
+          "why": "Correlation does not establish causation. Name the possibilities: reverse causation, a confounding variable, or coincidence."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which verb is the weakest in strength?",
+          "options": [
+            "demonstrate",
+            "hint at",
+            "establish",
+            "confirm"
+          ],
+          "answer": 1,
+          "explanation": "Hint at is weak. Demonstrate, establish and confirm are strong."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The new study fails ___ support the earlier claim.",
+          "answers": [
+            "to"
+          ],
+          "options": [
+            "for",
+            "with",
+            "in",
+            "to"
+          ],
+          "explanation": "Fail is followed by to + base verb."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which statement avoids claiming causation?",
+          "options": [
+            "Book ownership is associated with higher test scores.",
+            "Owning books raises test scores.",
+            "Book ownership results in higher test scores.",
+            "Higher test scores are caused by books."
+          ],
+          "answer": 0,
+          "explanation": "Is associated with describes a correlation. Raises, results in and caused by are causal."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "A reviewer calls the link between two variables \"tenuous\". What does this mean?",
+          "options": [
+            "The link is strong and well established.",
+            "The link is surprising to most scientists.",
+            "The link is weak and not well supported.",
+            "The link works in both directions."
+          ],
+          "answer": 2,
+          "explanation": "Tenuous means thin and weak: the link may disappear under closer examination."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "There is a strong",
+            "correlation between",
+            "exercise with",
+            "happiness in this sample."
+          ],
+          "wrongIndex": 2,
+          "correction": "exercise and",
+          "explanation": "A correlation is between X and Y. With is used after the verb: X is correlated with Y."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each term with its meaning.",
+          "pairs": [
+            [
+              "reverse causation",
+              "B causes A, not A causes B"
+            ],
+            [
+              "a confounding variable",
+              "a third factor that influences both A and B"
+            ],
+            [
+              "selection bias",
+              "the sample does not represent the population because of how it was chosen"
+            ],
+            [
+              "attrition",
+              "participants leaving a study before it ends"
+            ],
+            [
+              "a failed replication",
+              "an independent repeat of a study that does not find the same result"
+            ]
+          ],
+          "explanation": "These are the standard terms for limitations and alternative explanations."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The results are consistent ___ the hypothesis that sleep helps memory.",
+          "answers": [
+            "with"
+          ],
+          "options": [
+            "to",
+            "for",
+            "of",
+            "with"
+          ],
+          "explanation": "Be consistent with."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "A reanalysis of the data has cast doubt ___ the original conclusion.",
+          "answers": [
+            "on",
+            "upon"
+          ],
+          "explanation": "Cast doubt on something."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "Previous researches shows that sleep is important for memory.",
+          "answers": [
+            "Previous research shows that sleep is important for memory.",
+            "Previous studies show that sleep is important for memory."
+          ],
+          "explanation": "Research is uncountable and takes a singular verb; studies is countable and plural."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence so that it does not claim causation. Begin with the words given.",
+          "sentence": "Cycling to work leads to better health.",
+          "answers": [
+            "Cycling to work is associated with better health.",
+            "Cycling to work is linked to better health.",
+            "Cycling to work is correlated with better health."
+          ],
+          "explanation": "Use a correlational verb: is associated with, is linked to, is correlated with."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using \"yet\". Begin with \"The effect\".",
+          "sentence": "Nobody has replicated the effect so far.",
+          "answers": [
+            "The effect has yet to be replicated.",
+            "The effect has yet to be replicated by anyone."
+          ],
+          "explanation": "Has yet to be + past participle = has not happened so far.",
+          "keyword": "yet"
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Because participants chose whether to join the study, the sample is self-___ and may not represent the wider population.",
+          "answers": [
+            "selected"
+          ],
+          "explanation": "A self-selected sample is one where people choose themselves."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-academic-words",
+      "title": "Word stress in academic vocabulary",
+      "category": "word_stress",
+      "explanation": "Long academic words are hard to hear unless the stress is right. The stress usually depends on the ending. Words ending in -ic or -ical are stressed on the syllable before the ending (emPIRical, staTIStical). Words in -ity and -ation are stressed on the syllable just before the ending (probaBILity, correLAtion), and words in -ology are stressed on the -ol- (methoDOLogy, psyCHOlogy). Stress can move inside a word family: REplica, REplicate, repliCAtion. Only the stressed syllable is clear and long; the other vowels reduce to /ə/. Wrong stress is a common reason why listeners do not understand a technical word that the speaker knows well.",
+      "items": [
+        {
+          "display": "emPIRical /ɪmˈpɪrɪkl/",
+          "say": "empirical",
+          "tip": "The stress is on the second syllable. The ending -ical is weak: /ɪkl/."
+        },
+        {
+          "display": "staTIStical /stəˈtɪstɪkl/",
+          "say": "statistical",
+          "tip": "Stress the syllable before -ical. The first vowel is a weak /ə/."
+        },
+        {
+          "display": "correLAtion /ˌkɒrəˈleɪʃn/",
+          "say": "correlation",
+          "tip": "Words ending in -ation are stressed on -a-: correLAtion, extrapoLAtion, repliCAtion."
+        },
+        {
+          "display": "methoDOLogy /ˌmeθəˈdɒlədʒi/",
+          "say": "methodology",
+          "tip": "In words ending in -ology, the stress falls on the -ol-: psyCHOlogy, bioLOgy, methoDOLogy."
+        },
+        {
+          "display": "probaBILity /ˌprɒbəˈbɪləti/",
+          "say": "probability",
+          "tip": "Words in -ity are stressed on the syllable before the ending. Compare PROBable and probaBILity."
+        },
+        {
+          "display": "REplica /ˈreplɪkə/, REplicate /ˈreplɪkeɪt/, repliCAtion /ˌreplɪˈkeɪʃn/",
+          "say": "replica, replicate, replication",
+          "tip": "The stress moves when -ation is added. In the verb the last syllable has the strong vowel /eɪ/, in the noun replica it is weak /ə/."
+        },
+        {
+          "display": "hyPOthesis /haɪˈpɒθəsɪs/, hyPOtheses /haɪˈpɒθəsiːz/",
+          "say": "hypothesis, hypotheses",
+          "tip": "The stress stays on -POth- in the singular and plural. The plural ends in /iːz/."
+        },
+        {
+          "display": "aNOmaly /əˈnɒməli/",
+          "say": "anomaly",
+          "tip": "Three weak vowels around one strong one: /ə ˈnɒ mə li/."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The methodology was criticised because the sample was not statistically representative.",
+          "stress": "The methoDOLogy was CRITicised beCAUSE the SAMple was NOT staTIStically repreSENtative.",
+          "tip": "Keep was, the and because weak. Give long words a clear single stress.",
+          "difficult": [
+            "methodology",
+            "statistically",
+            "representative"
+          ]
+        },
+        {
+          "text": "There appears to be a correlation between the two variables, but the causation is unclear.",
+          "stress": "There aPPEARS to be a correLAtion beTWEEN the TWO VARiables, but the cauSAtion is unCLEAR.",
+          "tip": "The two -ation words carry stress on the a: correLAtion, cauSAtion /kɔːˈzeɪʃn/.",
+          "difficult": [
+            "correlation",
+            "variables",
+            "causation"
+          ]
+        },
+        {
+          "text": "An anomaly in the data prompted a new hypothesis, which has yet to be replicated.",
+          "stress": "An aNOmaly in the DAta PROMPted a new hyPOthesis, which has YET to be REPlicated.",
+          "tip": "Hypothesis: stress -POth-; replicated: stress the first syllable.",
+          "difficult": [
+            "anomaly",
+            "hypothesis",
+            "replicated"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "The data suggest that ...",
+          "spoken": "thuh DAY-tuh suh-JEST thut",
+          "note": "Data is /ˈdeɪtə/ in British English; the first the is weak /ðə/."
+        },
+        {
+          "written": "It is thought to be",
+          "spoken": "it's THOUGHT tuh bee",
+          "note": "The weak forms of is and to make a continuous rhythm: it's thought to be."
+        },
+        {
+          "written": "a number of studies",
+          "spoken": "uh NUMber uv STUdies",
+          "note": "Of is reduced to /əv/ and a is /ə/."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1-05-l1",
+      "title": "A result too good to be true: replication and the limits of evidence",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Read a long, balanced article about a scientific dispute and follow the arguments on each side",
+        "Use 12 research-methods words (cohort, spurious, confounding variable, extrapolate, anomaly, tenuous...) accurately",
+        "Recognise how writers describe replication, publication bias and weak links in evidence"
+      ],
+      "warmup": {
+        "intro": "Imagine a newspaper headline: \"Listening to birdsong improves memory by 20%, new study shows.\" The study involved forty students in one university. What would you want to know before you believed it? Think about the sample, the comparison group and whether anyone has repeated the study.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "prompt": "A study with forty volunteers finds a striking effect. What is the most sensible reaction?",
+            "options": [
+              "Accept it as proved because the effect is large",
+              "Treat it as promising but wait for it to be repeated with a larger sample",
+              "Reject it at once because the sample is small",
+              "Ignore it because only experts can judge it"
+            ],
+            "answer": 1,
+            "explanation": "A small study can produce a large effect by chance. A careful reader waits for replication."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "To \"replicate\" a study means to",
+            "options": [
+              "copy another study's text",
+              "make the sample larger by adding volunteers",
+              "translate the results into another language",
+              "repeat it independently and see whether the result is similar"
+            ],
+            "answer": 3,
+            "explanation": "A replication is an independent repeat of the experiment."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "confounding variable",
+          "pos": "noun phrase",
+          "ipa": "/kənˌfaʊndɪŋ ˈveəriəbl/",
+          "definition": "a third factor that affects both things being studied, so that it looks as if one causes the other when it does not",
+          "mn": "нөлөөлөгч гуравдахь хүчин зүйл; хоёр зүйлийн хоорондын холбоог төөрөгдүүлдэг хувьсагч",
+          "examples": [
+            "Age is a classic confounding variable in studies of memory, because older people differ from younger people in many other ways.",
+            "The researchers adjusted for several confounding variables, including income and education."
+          ],
+          "collocations": [
+            "control for a confounding variable",
+            "an unmeasured confounding variable",
+            "a possible confounding variable"
+          ],
+          "synonyms": [
+            "confounder",
+            "third factor"
+          ],
+          "antonyms": [],
+          "mistake": "Do not say \"confusing variable\". The word is confounding (from confound = to confuse a result). A confounding variable is not the same as the independent variable.",
+          "note": "Technical but widely understood in quality-press science writing. Often used with control for and adjust for.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "cohort",
+          "pos": "noun",
+          "ipa": "/ˈkəʊhɔːt/",
+          "definition": "a group of people who share a characteristic (such as the year they were born) and are followed over time in a study",
+          "mn": "когорт; нийтлэг шинжээр нь сонгож, цаг хугацаагаар хянадаг бүлэг хүмүүс",
+          "examples": [
+            "A cohort of 3,000 adults was followed for twenty years to see how their habits affected their health.",
+            "The 1990 birth cohort showed different reading levels from the cohort born a decade earlier."
+          ],
+          "collocations": [
+            "a birth cohort",
+            "a cohort study",
+            "follow a cohort",
+            "a large cohort"
+          ],
+          "synonyms": [
+            "group",
+            "sample"
+          ],
+          "antonyms": [],
+          "mistake": "A cohort is a group followed over time. Do not use it as a general word for any group of people, such as \"a cohort of friends\".",
+          "note": "Often in cohort study. In general English a cohort can also mean a group of students who start a course together.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "spurious",
+          "pos": "adjective",
+          "ipa": "/ˈspjʊəriəs/",
+          "definition": "seeming to be real or logical, but actually false because there is no genuine connection",
+          "mn": "хуурамч; үнэн мэт боловч үндэслэлгүй (холбоо, дүгнэлт)",
+          "examples": [
+            "The spurious link between ice cream sales and drowning disappears once the weather is taken into account.",
+            "It is easy to find a spurious correlation if you test enough variables."
+          ],
+          "collocations": [
+            "a spurious correlation",
+            "a spurious claim",
+            "spurious results",
+            "spurious reasoning"
+          ],
+          "synonyms": [
+            "false",
+            "misleading",
+            "bogus"
+          ],
+          "antonyms": [
+            "genuine",
+            "valid"
+          ],
+          "mistake": "Do not confuse spurious with suspicious or curious. It does not mean strange or interesting: it means false or not genuine. It goes before a noun or after be.",
+          "note": "Common in statistics and logic: a spurious correlation looks real in the data but has no causal basis.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "reproducible",
+          "pos": "adjective",
+          "ipa": "/ˌriːprəˈdjuːsəbl/",
+          "definition": "able to be repeated by other researchers with the same method to get the same result",
+          "mn": "давтан хийж болдог, дахин ижил үр дүн гаргаж болох",
+          "examples": [
+            "A result that cannot be repeated by other teams is not reproducible, however exciting it looks.",
+            "The journal now asks authors to share their data so that experiments are reproducible."
+          ],
+          "collocations": [
+            "reproducible results",
+            "a reproducible effect",
+            "easily reproducible",
+            "reproducible findings"
+          ],
+          "synonyms": [
+            "replicable",
+            "repeatable"
+          ],
+          "antonyms": [
+            "unrepeatable",
+            "irreproducible"
+          ],
+          "mistake": "Do not confuse it with reproductive (to do with having babies). The noun is reproducibility; the verb is reproduce.",
+          "note": "In science, reproducible and replicable are close in meaning. Both stress that a finding must survive repetition.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "publication bias",
+          "pos": "noun phrase",
+          "ipa": "/ˌpʌblɪˈkeɪʃn ˈbaɪəs/",
+          "definition": "the tendency for studies with exciting or positive results to be published more often than studies that find nothing",
+          "mn": "нийтлэлийн хазайлт; эерэг, сонирхолтой үр дүнтэй судалгааг илүү их нийтэлдэг хэвийх байдал",
+          "examples": [
+            "Publication bias means that the published literature can show a stronger effect than really exists.",
+            "Because of publication bias, studies that found no effect often stay in a drawer and are never read."
+          ],
+          "collocations": [
+            "suffer from publication bias",
+            "evidence of publication bias",
+            "correct for publication bias"
+          ],
+          "synonyms": [
+            "file-drawer problem"
+          ],
+          "antonyms": [],
+          "mistake": "The first word is publication (a noun), not \"publish\" or \"published\": say publication bias, not \"publish bias\".",
+          "note": "Used in reviews and critical commentary. Related idea: the file-drawer problem (unpublished studies stay in a drawer).",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "extrapolate",
+          "pos": "verb",
+          "ipa": "/ɪkˈstræpəleɪt/",
+          "definition": "to use facts you know to make a guess about something you do not know, often about a different situation or the future",
+          "mn": "экстраполяц хийх; мэдэгдэж буй өгөгдлөөс үл мэдэгдэх зүйлд дүгнэлтээ өргөтгөх",
+          "examples": [
+            "It is risky to extrapolate from a study of forty students to the whole population.",
+            "The forecast extrapolates recent trends, so it assumes that nothing important will change."
+          ],
+          "collocations": [
+            "extrapolate from",
+            "extrapolate to",
+            "extrapolate the results",
+            "extrapolate beyond the data"
+          ],
+          "synonyms": [
+            "project",
+            "generalise"
+          ],
+          "antonyms": [],
+          "mistake": "Say extrapolate from X to Y. The preposition after the starting point is from, not \"of\". The noun is extrapolation.",
+          "note": "Often used critically: critics say a finding was extrapolated too far.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "anomaly",
+          "pos": "noun",
+          "ipa": "/əˈnɒməli/",
+          "definition": "something that is different from what is normal or expected, and often cannot be easily explained",
+          "mn": "хэвийн бус зүйл; гажиг, хазайлт; тайлбарлахад хэцүү өвөрмөц тохиолдол",
+          "examples": [
+            "The data contained a strange anomaly: one group scored far higher than the model predicted.",
+            "Scientists often learn the most from an anomaly that existing theory cannot explain."
+          ],
+          "collocations": [
+            "a statistical anomaly",
+            "an anomaly in the data",
+            "explain an anomaly",
+            "a puzzling anomaly"
+          ],
+          "synonyms": [
+            "irregularity",
+            "oddity"
+          ],
+          "antonyms": [
+            "norm"
+          ],
+          "mistake": "The adjective is anomalous /əˈnɒmələs/. Say anomalous data or an anomaly in the data, not \"anomaly data\".",
+          "note": "Technical and neutral. In science it often marks the starting point of a new discovery.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "tenuous",
+          "pos": "adjective",
+          "ipa": "/ˈtenjuəs/",
+          "definition": "very weak or slight, and easy to doubt or break (a link, a connection or an argument)",
+          "mn": "сул, нимгэн, найдваргүй (холбоо, үндэслэл); бараг байхгүй мэт",
+          "examples": [
+            "The evidence for a link between the two conditions is tenuous at best.",
+            "He has only a tenuous grasp of the statistics, so his conclusions should not be trusted."
+          ],
+          "collocations": [
+            "a tenuous link",
+            "a tenuous connection",
+            "tenuous evidence",
+            "tenuous at best"
+          ],
+          "synonyms": [
+            "weak",
+            "flimsy",
+            "slender"
+          ],
+          "antonyms": [
+            "strong",
+            "robust",
+            "solid"
+          ],
+          "mistake": "Do not confuse it with tense. It is mostly used for abstract things (a link, a claim, a hold), so \"a tenuous argument\" is natural but \"a tenuous person\" is not.",
+          "note": "Formal. A reviewer who writes \"the link is tenuous\" is politely saying that the claim is poorly supported.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "preliminary",
+          "pos": "adjective",
+          "ipa": "/prɪˈlɪmɪnəri/",
+          "definition": "coming before the main or final part, and so not yet complete or certain",
+          "mn": "урьдчилсан; анхан шатны, эцсийн биш",
+          "examples": [
+            "The authors stress that these are preliminary findings that must be confirmed in a larger trial.",
+            "A preliminary analysis of the first hundred cases suggested a small effect."
+          ],
+          "collocations": [
+            "preliminary results",
+            "a preliminary study",
+            "preliminary findings",
+            "preliminary evidence"
+          ],
+          "synonyms": [
+            "initial",
+            "provisional",
+            "tentative"
+          ],
+          "antonyms": [
+            "final",
+            "definitive"
+          ],
+          "mistake": "Do not use preliminary as a noun for an introduction (\"a preliminary of the book\"). It is an adjective; the noun is preliminaries (steps before the main part).",
+          "note": "In research reports, calling a result preliminary is a way of hedging: it signals that more work is needed.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "representative",
+          "pos": "adjective",
+          "ipa": "/ˌreprɪˈzentətɪv/",
+          "definition": "having the same characteristics as the larger group it is taken from, so that it gives a fair picture of that group",
+          "mn": "бүхэл бүлгийг төлөөлсөн, төлөөлөх чадвартай (түүвэр)",
+          "examples": [
+            "A sample of volunteers from one university is not representative of the whole population.",
+            "The survey used a representative sample of 2,000 households, chosen at random."
+          ],
+          "collocations": [
+            "a representative sample",
+            "representative of",
+            "broadly representative",
+            "not representative"
+          ],
+          "synonyms": [
+            "typical",
+            "characteristic"
+          ],
+          "antonyms": [
+            "unrepresentative",
+            "atypical"
+          ],
+          "mistake": "The adjective is followed by of: representative of the population, not \"representative for\". As a noun, a representative is a person who acts on behalf of a group (a union representative).",
+          "note": "Common in survey and polling reports. Often paired with random sampling.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "bear out",
+          "pos": "phrasal verb",
+          "ipa": "/ˌbeə ˈaʊt/",
+          "definition": "to show that something is true or correct; to support a claim or earlier prediction",
+          "mn": "баталгаажуулах, үнэн болохыг нотлох; таамаглал, мэдэгдлийг дэмжих",
+          "examples": [
+            "The later results bear out the original prediction that the effect depends on age.",
+            "Her theory is not borne out by the data from the larger study."
+          ],
+          "collocations": [
+            "bear out a claim",
+            "bear out a prediction",
+            "bear out the findings",
+            "not borne out by"
+          ],
+          "synonyms": [
+            "confirm",
+            "support",
+            "corroborate"
+          ],
+          "antonyms": [
+            "contradict",
+            "refute"
+          ],
+          "mistake": "Bear out takes an object: \"The data bear out the claim\", not \"The data bear out.\" The passive is irregular: borne out by, not \"beared out\".",
+          "note": "Formal-neutral. A claim is borne out by evidence; a person can also bear someone out when giving support to what they said.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "double-blind",
+          "pos": "adjective",
+          "ipa": "/ˌdʌbl ˈblaɪnd/",
+          "definition": "describing a test in which neither the participants nor the researchers know who is receiving the real treatment, to prevent bias",
+          "mn": "давхар сохор (оролцогч ч, судлаач ч хэнийг ямар бүлэгт хамруулсныг мэддэггүй туршилт)",
+          "examples": [
+            "The drug was tested in a double-blind trial in which neither doctors nor patients knew who received the placebo.",
+            "A double-blind design is impossible in some studies, because participants can tell what they are doing."
+          ],
+          "collocations": [
+            "a double-blind trial",
+            "double-blind design",
+            "a randomised double-blind study",
+            "run a double-blind test"
+          ],
+          "synonyms": [
+            "masked"
+          ],
+          "antonyms": [
+            "open-label"
+          ],
+          "mistake": "Blind here does not mean unable to see: it means unaware of who is in which group. Keep the hyphen: a double-blind trial.",
+          "note": "A standard feature of good clinical trials. Single-blind means only the participants (or only the researchers) are kept unaware.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "reading": {
+        "id": "r-birdsong-effect",
+        "title": "The birdsong effect: how a striking result met its first test",
+        "genre": "article",
+        "source": "Written for this course in the style of a science feature. The people, institutions, studies and figures are invented; the methodological ideas (replication, publication bias, confounding) are standard and are presented without taking a side on any real controversy.",
+        "glossary": [
+          {
+            "term": "registered in advance",
+            "meaning": "recorded publicly before the data were collected, so the plan cannot be changed afterwards"
+          },
+          {
+            "term": "burden of proof",
+            "meaning": "the duty to show that a claim is true, which lies with the person making it"
+          }
+        ],
+        "text": [
+          "Some years ago a small laboratory at Halvard University published a result that was almost too good to be true. Students who studied lists of unfamiliar words while listening to recordings of birdsong, reported Dr Ilse Brandmoor and her colleagues, remembered about a fifth more of them the next day than students who studied in silence. Within a week the finding was on the radio; within a month an app was promising to \"bring the dawn chorus to your desk\". (All people, institutions and figures in this article are invented.)",
+          "Specialists were pleased, but many were cautious. The study was a preliminary one: it involved forty students, divided between two groups, and the memory test was given only once. A sample that small can produce a striking difference by chance alone. Nor was it clear that the students were representative of anyone but themselves: all of them were undergraduate volunteers recruited from the same course. Brandmoor was careful in her paper, describing the result as \"promising\" and calling for replication. The press coverage was less careful.",
+          "The call was answered. In what became known as the Kestrel Project, eleven laboratories in six countries ran the same experiment with 1,100 students, following a procedure that was registered in advance so that nobody could adjust the analysis after seeing the data. The outcome was a disappointment. Across the eleven laboratories the birdsong group recalled, on average, less than one word more out of fifty than the silent group, and the margin of error was wide enough to include no effect at all. The authors concluded that their data \"fail to support\" the original claim.",
+          "Brandmoor's team did not accept that the matter was closed. They pointed out that the Kestrel laboratories had used different recordings, that the participants were on average two years younger, and that the memory test had been taken online rather than in a classroom. \"A weaker result under different conditions does not bear out the claim that the original effect was spurious,\" they wrote; \"it may simply show that the effect depends on conditions we do not yet understand.\" The replicators accept that this is possible, but they reply that a claim which holds in only one laboratory, with one set of recordings, is of limited interest, and that the burden of proof rests with the original authors.",
+          "Why do striking findings so often shrink when they are tested again? The usual explanation combines chance with filtering. If hundreds of small studies test hundreds of ideas, a few will produce large effects by luck, and those are the ones most likely to be published and reported. Journals and newspapers like novelty, and a study that finds nothing is less likely to be submitted, accepted or noticed: a pattern known as publication bias. Peer reviewers, who see only the finished paper, can check the logic but cannot easily tell how many other analyses were tried and dropped. The result is a literature in which early effects are, on average, exaggerated, a problem that several fields have confronted in recent years and that is usually discussed, in general terms, as the replication crisis.",
+          "The birdsong story has a second strand. A cohort study that followed 3,000 adults found that people who spent more time outdoors scored better on memory tests, and enthusiasts quickly took this as support for the nature-sound idea. But the link is tenuous at best. People who spend time outdoors may also be younger, healthier or better educated, and these confounding variables could explain the scores without any role for nature at all. It is also possible that the arrow points the other way: adults with good memories may simply be more active. To extrapolate from the walking habits of adults to the desks of students would stretch the evidence further still.",
+          "None of this means that the original study was careless, still less dishonest. Brandmoor's team reported what they found, and the system worked as it should when a larger, better-designed project tested the claim. The real anomaly in this story is not the failed replication but the speed with which a preliminary result became a consumer product. For now, the most reasonable position is a modest one: there may be a small benefit under some conditions, but there is no reproducible evidence that birdsong will improve anyone's memory. A fully double-blind design is impossible here, because students know what they are hearing; the most that can be done is to keep the markers unaware of each student's group. Whether such a study, run at scale, could settle the matter is a question for the next round of research."
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "skill": "reading",
+            "prompt": "What is the main point of the article?",
+            "options": [
+              "Birdsong has been proved to have no effect on memory.",
+              "A striking early result did not survive a larger test, and the episode shows how scientific claims should be weighed.",
+              "The original researchers produced misleading data on purpose.",
+              "Replication studies are less reliable than original studies."
+            ],
+            "answer": 1,
+            "explanation": "The article describes a small study, a larger failed replication and the reasons why early results shrink. It does not claim proof and does not accuse anyone of dishonesty."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "reading",
+            "prompt": "The original study involved forty students.",
+            "answer": "true",
+            "explanation": "Paragraph 2: \"it involved forty students, divided between two groups\"."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "reading",
+            "prompt": "In her paper, Dr Brandmoor claimed that birdsong definitely improves memory.",
+            "answer": "false",
+            "explanation": "Paragraph 2: she described the result as \"promising\" and called for replication."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "reading",
+            "prompt": "The Kestrel Project was paid for by the company that sells the birdsong app.",
+            "answer": "not_given",
+            "explanation": "Nothing in the text says who paid for the project."
+          },
+          {
+            "type": "short",
+            "tag": "detail",
+            "skill": "reading",
+            "prompt": "How many laboratories took part in the Kestrel Project?",
+            "answers": [
+              "eleven",
+              "11"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 3: \"eleven laboratories in six countries\"."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "skill": "reading",
+            "prompt": "Why does the writer mention that the Kestrel procedure was \"registered in advance\"?",
+            "options": [
+              "To show that the project was cheaper than the original study",
+              "To prove that the original study was dishonest",
+              "To show that the analysis could not be changed to fit the results",
+              "To explain why only eleven laboratories could take part"
+            ],
+            "answer": 2,
+            "explanation": "The text says the registration meant that \"nobody could adjust the analysis after seeing the data\"."
+          },
+          {
+            "type": "mcq",
+            "tag": "vocab_context",
+            "skill": "reading",
+            "prompt": "In paragraph 4, \"bear out\" is closest in meaning to",
+            "options": [
+              "confirm as true",
+              "carry a heavy load",
+              "tolerate with patience",
+              "give birth to"
+            ],
+            "answer": 0,
+            "explanation": "To bear out a claim is to show that it is correct."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "skill": "reading",
+            "prompt": "What is the writer's attitude to Dr Brandmoor's team?",
+            "options": [
+              "Fair: critical of how far the result was taken, but not of their honesty",
+              "Scornful: the team should have known the result was wrong",
+              "Admiring: the team have been proved right",
+              "Indifferent: the writer does not take a view"
+            ],
+            "answer": 0,
+            "explanation": "The last paragraph says the study was not careless or dishonest and that the system worked as it should."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "skill": "reading",
+            "prompt": "In paragraph 6, \"the arrow points the other way\" suggests that",
+            "options": [
+              "outdoor activity is bad for memory",
+              "the study measured memory in the wrong direction",
+              "good memory may lead to more outdoor activity, not the reverse",
+              "memory tests are unreliable outdoors"
+            ],
+            "answer": 2,
+            "explanation": "This describes reverse causation: the supposed effect may actually be the cause."
+          },
+          {
+            "type": "match",
+            "tag": "main_idea",
+            "skill": "reading",
+            "prompt": "Match each paragraph with the heading that best sums it up.",
+            "pairs": [
+              [
+                "Paragraph 2",
+                "Reasons for caution about the first study"
+              ],
+              [
+                "Paragraph 3",
+                "A large, registered test finds almost no effect"
+              ],
+              [
+                "Paragraph 4",
+                "The original team suggests the conditions were different"
+              ],
+              [
+                "Paragraph 5",
+                "Why early results tend to be exaggerated"
+              ],
+              [
+                "Paragraph 6",
+                "A second study that cannot show a cause"
+              ]
+            ],
+            "explanation": "Each heading summarises the main point of one paragraph."
+          },
+          {
+            "type": "summary",
+            "tag": "summary",
+            "skill": "reading",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "A small study of forty students suggested that birdsong improved memory, but a large, registered {1} found almost no effect. The original authors said that the conditions were different. Early findings often shrink because of chance and {2}, in which exciting results are published more often. A second, observational study can be explained by {3} such as age and health, so the link is {4}.",
+            "bank": [
+              "replication",
+              "publication bias",
+              "confounding variables",
+              "tenuous",
+              "reproducible",
+              "cohort",
+              "anomaly"
+            ],
+            "answers": [
+              "replication",
+              "publication bias",
+              "confounding variables",
+              "tenuous"
+            ],
+            "explanation": "Paragraphs 3, 5 and 6."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A \"cohort study\" is a study that",
+          "options": [
+            "compares two different laboratories",
+            "collects opinions in a single survey",
+            "follows the same group of people over time",
+            "tests a new drug on animals"
+          ],
+          "answer": 2,
+          "explanation": "A cohort is a group followed over time."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "It is unsafe to ___ from a sample of forty students to the whole population.",
+          "answers": [
+            "extrapolate"
+          ],
+          "options": [
+            "extrapolate",
+            "elaborate",
+            "fluctuate",
+            "postulate"
+          ],
+          "explanation": "Extrapolate from X to Y = draw conclusions about something unknown from what is known."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which situation is an example of publication bias?",
+          "options": [
+            "A journal publishes a paper with a spelling mistake",
+            "A researcher is paid by a company",
+            "A newspaper reports a study in headlines",
+            "Studies that find no effect are rarely published, so the literature looks more positive than the truth"
+          ],
+          "answer": 3,
+          "explanation": "Publication bias is the tendency to publish positive results more often than negative ones."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The volunteers were all students from one course, so the sample was not ___ of the general population.",
+          "answers": [
+            "representative"
+          ],
+          "explanation": "A representative sample reflects the larger group."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The link between the two conditions is ___: it disappears when age is taken into account.",
+          "answers": [
+            "tenuous"
+          ],
+          "options": [
+            "pronounced",
+            "tenuous",
+            "seminal",
+            "robust"
+          ],
+          "explanation": "A tenuous link is weak and easily broken."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "anomaly",
+              "something that does not fit what is expected"
+            ],
+            [
+              "preliminary",
+              "coming before the final stage; not yet certain"
+            ],
+            [
+              "reproducible",
+              "able to be repeated with the same result"
+            ],
+            [
+              "bear out",
+              "show that a claim is true"
+            ],
+            [
+              "confounding variable",
+              "a hidden factor that affects both things being compared"
+            ]
+          ],
+          "explanation": "These are all words for evaluating studies."
+        }
+      ]
+    },
+    {
+      "id": "c1-05-l2",
+      "title": "Keeping yourself out of it: impersonal structures in academic prose",
+      "focus": "grammar",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Use it + passive reporting verb, the personal passive and there + appear / be thought to be in academic prose",
+        "Write and say methods and results with agentless passives and without I or we",
+        "Use 9 academic-argument words (hypothesise, posit, underpin, hinge on, warrant, contention, orthodoxy...) accurately"
+      ],
+      "warmup": {
+        "intro": "Compare two sentences. (a) \"I think that the sample is too small, and we cannot trust the results.\" (b) \"The sample appears to be too small, and the results should be treated with caution.\" Which one sounds more like a journal article? What has changed?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which version sounds most suitable for a formal academic report?",
+            "options": [
+              "I reckon the sample is too small to prove anything.",
+              "The sample appears to be too small to support firm conclusions.",
+              "You can see that the sample is too small.",
+              "We think the sample is way too small."
+            ],
+            "answer": 1,
+            "explanation": "The impersonal subject (the sample) and the hedge appears to be are typical of academic style."
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Why is the passive natural in \"Participants were assigned at random to two groups\"?",
+            "options": [
+              "Passive sentences are always more correct than active ones.",
+              "Because assigned has no active form.",
+              "Because the participants chose their own groups.",
+              "The researchers are obvious, and the focus is on the participants and the method."
+            ],
+            "answer": 3,
+            "explanation": "In a methods section the agent is obvious or unimportant, so an agentless passive keeps attention on the method."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "hypothesise",
+          "pos": "verb",
+          "ipa": "/haɪˈpɒθəsaɪz/",
+          "definition": "to suggest an explanation for something, as a starting point that still has to be tested",
+          "mn": "таамаглал дэвшүүлэх; шалгах шаардлагатай тайлбар дэвшүүлэх",
+          "examples": [
+            "Researchers hypothesise that the effect is strongest in younger people.",
+            "It was hypothesised that sleep loss would impair recall, and the experiment was designed to test this."
+          ],
+          "collocations": [
+            "hypothesise that",
+            "it is hypothesised that",
+            "originally hypothesised",
+            "as hypothesised"
+          ],
+          "synonyms": [
+            "theorise",
+            "speculate"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is hypothesis /haɪˈpɒθəsɪs/ (plural hypotheses), not \"hypothese\". The verb is spelt hypothesise in British English and hypothesize in American English.",
+          "note": "Formal and academic. In reports, the result may be described as \"as hypothesised\" or \"contrary to what was hypothesised\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "conjecture",
+          "pos": "noun",
+          "ipa": "/kənˈdʒektʃə/",
+          "definition": "an opinion or idea formed without enough evidence to prove it",
+          "mn": "таамаг; нотлох баримтгүй дүгнэлт, төсөөлөл",
+          "examples": [
+            "Any explanation at this stage remains pure conjecture.",
+            "The paper is frank that its account of the mechanism is conjecture rather than proof."
+          ],
+          "collocations": [
+            "pure conjecture",
+            "a matter of conjecture",
+            "mere conjecture",
+            "based on conjecture"
+          ],
+          "synonyms": [
+            "speculation",
+            "guesswork"
+          ],
+          "antonyms": [
+            "proof",
+            "fact"
+          ],
+          "mistake": "Conjecture is mostly uncountable in this meaning: \"pure conjecture\", not \"a pure conjecture\". The verb conjecture is formal and rare.",
+          "note": "Formal. It is a strong word for \"no evidence yet\": say \"this is conjecture\" when you want to warn the reader.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "posit",
+          "pos": "verb",
+          "ipa": "/ˈpɒzɪt/",
+          "definition": "to put forward an idea or theory as a basis for discussion or argument",
+          "mn": "санал болгох, онолын үндэс болгон дэвшүүлэх; (бодит гэж) таамаглан үзэх",
+          "examples": [
+            "The theory posits that memory is stored in a network of connections rather than in one place.",
+            "Several researchers have posited a third factor behind the pattern."
+          ],
+          "collocations": [
+            "posit a theory",
+            "posit that",
+            "posited by",
+            "posit the existence of"
+          ],
+          "synonyms": [
+            "propose",
+            "put forward",
+            "postulate"
+          ],
+          "antonyms": [],
+          "mistake": "Posit is followed directly by an object or a that-clause: \"The theory posits that ...\", not \"posits to\". It is a verb here; do not confuse it with position.",
+          "note": "Academic and formal. It often introduces a theoretical assumption that the argument depends on.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "underpin",
+          "pos": "verb",
+          "ipa": "/ˌʌndəˈpɪn/",
+          "definition": "to support or form the basis of an idea, theory or system",
+          "mn": "үндэс суурь болох; онол, аргумент, тогтолцоог дэмжин баталгаажуулах",
+          "examples": [
+            "A body of careful experiments underpins the theory.",
+            "The assumption that samples are random underpins most statistical tests."
+          ],
+          "collocations": [
+            "underpin a theory",
+            "underpin the argument",
+            "underpinned by evidence",
+            "the principles that underpin"
+          ],
+          "synonyms": [
+            "support",
+            "form the basis of",
+            "strengthen"
+          ],
+          "antonyms": [
+            "undermine"
+          ],
+          "mistake": "Underpin is a transitive verb: \"The evidence underpins the claim\", not \"underpins to the claim\". Do not confuse it with undermine, which has the opposite meaning.",
+          "note": "Often used in the passive: a theory is underpinned by data or principles. Formal.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "hinge on",
+          "pos": "phrasal verb",
+          "ipa": "/ˈhɪndʒ ɒn/",
+          "definition": "to depend completely on one thing or one event",
+          "mn": "(юунаас) бүрэн шалтгаалах, гол нь байх",
+          "examples": [
+            "The whole argument hinges on whether the original data were reliable.",
+            "Whether the programme is extended hinges on the results of the next trial."
+          ],
+          "collocations": [
+            "hinge on a decision",
+            "hinge on whether",
+            "the case hinges on",
+            "hinges on one point"
+          ],
+          "synonyms": [
+            "depend on",
+            "turn on",
+            "rest on"
+          ],
+          "antonyms": [],
+          "mistake": "Use hinge on, not \"hinge in\". After on you can use a noun phrase or a clause with whether or what: \"hinges on whether the sample was random\".",
+          "note": "Neutral to formal. Often introduces the one factor that decides the whole argument.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "warrant",
+          "pos": "verb",
+          "ipa": "/ˈwɒrənt/",
+          "definition": "to make something seem necessary, reasonable or deserved",
+          "mn": "үндэслэл болох, шаардлагатай болгох, зохих байх",
+          "examples": [
+            "The evidence is too thin to warrant such a bold conclusion.",
+            "These anomalies warrant further investigation."
+          ],
+          "collocations": [
+            "warrant further investigation",
+            "warrant attention",
+            "warrant a conclusion",
+            "not warranted by the evidence"
+          ],
+          "synonyms": [
+            "justify",
+            "merit",
+            "deserve"
+          ],
+          "antonyms": [],
+          "mistake": "As a verb, warrant takes a direct object: \"warrant an investigation\", not \"warrant for\". The noun warrant (a police document) is a different meaning.",
+          "note": "Formal. Often in negative sentences: the data do not warrant such a conclusion.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "contention",
+          "pos": "noun",
+          "ipa": "/kənˈtenʃn/",
+          "definition": "a claim or opinion that someone puts forward and defends in an argument",
+          "mn": "мэтгэлцэж буй байр суурь, зарчмын нэхэмжлэл; тулгуур санал",
+          "examples": [
+            "Her central contention is that the trial was too small to detect any real difference.",
+            "The data do little to support the contention that the new method is more accurate."
+          ],
+          "collocations": [
+            "the central contention",
+            "support the contention",
+            "reject a contention",
+            "the contention that"
+          ],
+          "synonyms": [
+            "claim",
+            "assertion",
+            "argument"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is followed by that: \"the contention that ...\", not \"contention about that\". The adjective contentious means causing disagreement; the noun can also mean disagreement (a point of contention).",
+          "note": "Formal. A writer's contention is the main claim their argument tries to prove.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "orthodoxy",
+          "pos": "noun",
+          "ipa": "/ˈɔːθədɒksi/",
+          "definition": "the beliefs or methods that most people in a field accept as normal and correct",
+          "mn": "ноёрхогч, уламжлалт үзэл баримтлал; зонхилон хүлээн зөвшөөрөгдсөн дадал",
+          "examples": [
+            "The findings challenged the prevailing orthodoxy in the field.",
+            "Breaking with orthodoxy can be risky for a young researcher with no tenure."
+          ],
+          "collocations": [
+            "scientific orthodoxy",
+            "challenge orthodoxy",
+            "the prevailing orthodoxy",
+            "break with orthodoxy"
+          ],
+          "synonyms": [
+            "established view",
+            "consensus"
+          ],
+          "antonyms": [
+            "heresy",
+            "dissent"
+          ],
+          "mistake": "Do not capitalise it or confuse it with the Orthodox church. In science the adjective orthodox means standard or generally accepted.",
+          "note": "Neutral to slightly critical. It can suggest that a view is accepted out of habit rather than because of current evidence.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "dissent",
+          "pos": "noun",
+          "ipa": "/dɪˈsent/",
+          "definition": "the expression of disagreement with a widely held or official opinion",
+          "mn": "эсрэг санал, зөрөлдөөн; давамгайлсан үзэлтэй санал нийлэхгүй байх",
+          "examples": [
+            "There was little dissent among the reviewers about the quality of the paper.",
+            "A healthy scientific culture makes room for dissent as well as consensus."
+          ],
+          "collocations": [
+            "voice dissent",
+            "express dissent",
+            "little dissent",
+            "a note of dissent"
+          ],
+          "synonyms": [
+            "disagreement",
+            "opposition"
+          ],
+          "antonyms": [
+            "consensus",
+            "agreement"
+          ],
+          "mistake": "As a verb, dissent is followed by from: \"dissent from the majority view\". Do not use it as a count noun with a: say \"there was dissent\", or \"a dissenting voice\".",
+          "note": "Formal. In science and law a dissent can be a written opinion that disagrees with the majority.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "impersonal-structures",
+      "speaking": {
+        "id": "s-present-findings",
+        "type": "presentation",
+        "prompt": "Present the findings below to colleagues at a department seminar. Use impersonal structures (it is thought that ..., there appears to be ..., participants were ...) and avoid I and we. Speak for about two minutes.\n\nInvented study. In the region of Dunmoor, ten secondary schools moved their start time from 8.15 to 9.15 am for one school year, and ten similar schools did not. Schools were chosen by their local councils, not at random. Results: attendance rose by about three percentage points in the later-start schools and by less than one point elsewhere; exam scores differed very little between the two groups; self-reported tiredness fell in the later-start schools. Limits: only one year; no random assignment; one region.",
+        "points": [
+          "A short statement of purpose and method (agentless passive)",
+          "The main results with figures",
+          "At least two impersonal structures (It is thought ... / There appears to be ... / is said to ...)",
+          "Two limitations of the design",
+          "A cautious conclusion and a suggestion for further research"
+        ],
+        "phrases": [
+          "The aim of this study was to ...",
+          "Schools were assigned / chosen ...",
+          "It is generally agreed that ...",
+          "There appears to be ...",
+          "It remains unclear whether ...",
+          "The findings suggest that ..."
+        ],
+        "targetWords": [
+          "hypothesise",
+          "conjecture",
+          "posit",
+          "underpin",
+          "hinge on",
+          "warrant",
+          "contention",
+          "orthodoxy",
+          "dissent"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "The aim of this study was to establish whether a later start to the school day affects attendance and attainment. Ten secondary schools in Dunmoor moved their start from a quarter past eight to a quarter past nine for one year, and ten similar schools kept the old time. Schools were chosen by their councils, not at random. The results are mixed. Attendance rose by about three percentage points in the later-start schools, compared with less than one point elsewhere, and self-reported tiredness fell. However, there appears to be little difference in exam scores. It is widely thought that teenagers need more sleep, and the findings are consistent with that view. Two limitations should be noted. First, the study covered only a single year. Second, because schools were not randomly assigned, other differences between them may account for the pattern. It would therefore be premature to conclude that the later start caused the improvement. Further research should follow a larger number of schools for longer."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The theory ___ that memory is stored across a network of connections, not in a single place.",
+          "answers": [
+            "posits"
+          ],
+          "options": [
+            "posits",
+            "warrants",
+            "hinges",
+            "underpins"
+          ],
+          "explanation": "Posit + that-clause = put forward as a theoretical assumption."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Whether the scheme continues ___ on the results of the next trial.",
+          "answers": [
+            "hinges"
+          ],
+          "options": [
+            "relies",
+            "bases",
+            "hinges",
+            "counts"
+          ],
+          "explanation": "Hinge on = depend completely on."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct and avoids I?",
+          "options": [
+            "Widely believed that the earlier figures were overstated.",
+            "It is widely believed the earlier figures to be overstated.",
+            "The earlier figures believe to be overstated.",
+            "It is widely believed that the earlier figures were overstated."
+          ],
+          "answer": 3,
+          "explanation": "It + is believed + that-clause. English needs the dummy subject it."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence with a passive reporting verb. Begin with \"The old model\".",
+          "sentence": "Many people believe that the old model is out of date.",
+          "answers": [
+            "The old model is believed to be out of date.",
+            "The old model is widely believed to be out of date.",
+            "The old model is generally believed to be out of date.",
+            "The old model is commonly believed to be out of date."
+          ],
+          "explanation": "Personal passive: is believed + to be.",
+          "keyword": "believed"
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "conjecture",
+              "an opinion formed without enough evidence"
+            ],
+            [
+              "orthodoxy",
+              "the view most people in a field accept as correct"
+            ],
+            [
+              "dissent",
+              "open disagreement with the majority view"
+            ],
+            [
+              "contention",
+              "a claim someone puts forward and defends"
+            ],
+            [
+              "underpin",
+              "form the basis or support of a theory"
+            ]
+          ],
+          "explanation": "These words belong to academic argument."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "In \"The data do not warrant such a bold conclusion\", warrant means",
+          "options": [
+            "guarantee in writing",
+            "justify",
+            "arrest",
+            "predict"
+          ],
+          "answer": 1,
+          "explanation": "To warrant something is to make it seem reasonable or necessary."
+        }
+      ]
+    },
+    {
+      "id": "c1-05-l3",
+      "title": "Correlation, causation and the music debate: listening to experts disagree",
+      "focus": "listening",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Follow a native-speed radio debate in which two experts evaluate the same evidence differently",
+        "Use 9 research-design and evidence words (longitudinal, causation, attrition, proxy, magnitude, exacting...) accurately",
+        "Put word stress correctly in academic words ending in -ic, -ity, -ology and -ation, and argue a position in a short debate"
+      ],
+      "warmup": {
+        "intro": "Imagine a study that follows several thousand people for twelve years and finds that those who play an instrument show slower memory decline. Does that mean music protects the brain? Think of at least two other explanations before you listen.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "prompt": "Healthy older people may be more likely to keep playing an instrument. This is an example of",
+            "options": [
+              "reverse causation",
+              "publication bias",
+              "attrition",
+              "a double-blind design"
+            ],
+            "answer": 0,
+            "explanation": "The supposed effect (good health) may be the cause of the activity."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "prompt": "Which type of study best shows causation?",
+            "options": [
+              "A single survey of volunteers",
+              "A newspaper opinion poll",
+              "A case study of one person",
+              "A randomised controlled trial"
+            ],
+            "answer": 3,
+            "explanation": "Randomisation reduces the influence of confounding variables."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "longitudinal",
+          "pos": "adjective",
+          "ipa": "/ˌlɒŋɡɪˈtjuːdɪnl/",
+          "definition": "describing research that follows the same people or things over a long period of time",
+          "mn": "урт хугацааны, нэг бүлгийг удаан хугацаанд давтан хэмждэг (судалгаа)",
+          "examples": [
+            "A longitudinal study of 6,000 adults tracked their memory over twelve years.",
+            "Longitudinal data are valuable because they show change within the same person."
+          ],
+          "collocations": [
+            "a longitudinal study",
+            "longitudinal data",
+            "a longitudinal design",
+            "longitudinal research"
+          ],
+          "synonyms": [
+            "long-term"
+          ],
+          "antonyms": [
+            "cross-sectional"
+          ],
+          "mistake": "Do not confuse it with longitude (geography). The study is \"longitudinal\", not \"longitude study\". It is stressed on the -TU- syllable.",
+          "note": "Technical. It is often contrasted with a cross-sectional study, which compares different people at one moment.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "causation",
+          "pos": "noun",
+          "ipa": "/kɔːˈzeɪʃn/",
+          "definition": "the relationship in which one thing makes another thing happen",
+          "mn": "шалтгаант холбоо; нэг зүйл нөгөөгөө үүсгэдэг холбоо",
+          "examples": [
+            "The methodology can show an association, but it cannot establish causation.",
+            "The slogan \"correlation is not causation\" reminds readers not to assume that one thing causes another."
+          ],
+          "collocations": [
+            "establish causation",
+            "prove causation",
+            "correlation and causation",
+            "evidence of causation"
+          ],
+          "synonyms": [
+            "cause and effect",
+            "causality"
+          ],
+          "antonyms": [],
+          "mistake": "Causation is uncountable. Do not say \"a causation\" or \"causations\". It is a noun; the adjective is causal.",
+          "note": "In science writing, causation is the standard contrast to correlation: showing causation needs stronger evidence.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "quantify",
+          "pos": "verb",
+          "ipa": "/ˈkwɒntɪfaɪ/",
+          "definition": "to measure or express something as an exact number or amount",
+          "mn": "тоогоор илэрхийлэх, хэмжих; тоо хэмжээг тогтоох",
+          "examples": [
+            "It is hard to quantify the effect of music, because memory can be measured in so many ways.",
+            "The report tries to quantify how much of the gap is explained by income."
+          ],
+          "collocations": [
+            "difficult to quantify",
+            "quantify the effect",
+            "quantify the risk",
+            "impossible to quantify"
+          ],
+          "synonyms": [
+            "measure",
+            "put a number on"
+          ],
+          "antonyms": [],
+          "mistake": "Quantify is a verb: \"quantify the risk\", not \"make quantify\". The noun is quantity or quantification; the adjective quantitative means based on numbers.",
+          "note": "Formal. Often in negative sentences: \"difficult to quantify\" suggests that something is real but hard to measure.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "methodology",
+          "pos": "noun",
+          "ipa": "/ˌmeθəˈdɒlədʒi/",
+          "definition": "the system of methods used in a piece of research; a study's design and procedures",
+          "mn": "арга зүй; судалгаанд хэрэглэсэн аргуудын систем, судалгааны загвар",
+          "examples": [
+            "The reviewers found no fault with the methodology, only with the way the results were reported.",
+            "A weakness in the methodology may explain why other teams could not repeat the result."
+          ],
+          "collocations": [
+            "research methodology",
+            "a flawed methodology",
+            "criticise the methodology",
+            "the methodology section"
+          ],
+          "synonyms": [
+            "method",
+            "research design"
+          ],
+          "antonyms": [],
+          "mistake": "Methodology is not just a longer word for method. A method is one technique; the methodology is the whole system and reasoning behind the methods. Stress: methoDOLogy.",
+          "note": "Academic. Scientific papers have a Methods or Methodology section describing exactly what was done.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "attrition",
+          "pos": "noun",
+          "ipa": "/əˈtrɪʃn/",
+          "definition": "the gradual loss of participants from a study because they leave or cannot be contacted",
+          "mn": "оролцогчид судалгаанаас аажмаар гарч багасах байдал; хорогдол",
+          "examples": [
+            "Nearly a third of the participants dropped out, and this attrition may have affected the results.",
+            "Attrition is a particular problem in long studies, because people move, lose interest or fall ill."
+          ],
+          "collocations": [
+            "high attrition",
+            "attrition rate",
+            "because of attrition",
+            "participant attrition"
+          ],
+          "synonyms": [
+            "dropout",
+            "loss to follow-up"
+          ],
+          "antonyms": [],
+          "mistake": "Attrition is uncountable and singular: \"attrition is high\", not \"attritions\". In other fields it also means a gradual wearing down, as in a war of attrition.",
+          "note": "Technical in research. If the people who leave are different from those who stay, attrition can bias the results.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "proxy",
+          "pos": "noun",
+          "ipa": "/ˈprɒksi/",
+          "definition": "something you measure because you cannot measure the thing you really want to know about",
+          "mn": "шууд хэмжих боломжгүй зүйлийн оронд хэмждэг орлуулагч үзүүлэлт",
+          "examples": [
+            "Years of schooling are often used as a proxy for social class.",
+            "A single yes-no question is a crude proxy for a lifetime of musical activity."
+          ],
+          "collocations": [
+            "a proxy for",
+            "a proxy measure",
+            "a crude proxy",
+            "use X as a proxy"
+          ],
+          "synonyms": [
+            "stand-in",
+            "substitute"
+          ],
+          "antonyms": [],
+          "mistake": "Say a proxy for something, not \"a proxy of\". Do not confuse this meaning with proxy server or voting by proxy, which are separate meanings.",
+          "note": "Technical and common in social science. A proxy may be convenient but imperfect.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "magnitude",
+          "pos": "noun",
+          "ipa": "/ˈmæɡnɪtjuːd/",
+          "definition": "the size or importance of something, especially of an effect or a difference",
+          "mn": "хэмжээ, цар хүрээ; нөлөөллийн их багын зэрэг",
+          "examples": [
+            "The magnitude of the effect was small, even though it was statistically significant.",
+            "Scientists disagree about the magnitude of the risk, not about its existence."
+          ],
+          "collocations": [
+            "the magnitude of",
+            "of the same magnitude",
+            "an order of magnitude",
+            "a large magnitude"
+          ],
+          "synonyms": [
+            "size",
+            "extent",
+            "scale"
+          ],
+          "antonyms": [],
+          "mistake": "Use the magnitude of something: the magnitude of the effect. It is a formal word; in everyday English use size. An order of magnitude means about ten times bigger.",
+          "note": "Formal and technical. A result can be significant but small in magnitude: always ask about both.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "exacting",
+          "pos": "adjective",
+          "ipa": "/ɪɡˈzæktɪŋ/",
+          "definition": "demanding great care, effort or accuracy; very strict (standards, tests or work)",
+          "mn": "маш өндөр шаардлага тавьсан, нямбай нарийвчлал шаарддаг (стандарт, шалгуур, ажил)",
+          "examples": [
+            "The standards of evidence for a causal claim should be exacting.",
+            "Drugs must pass exacting safety tests before they reach patients."
+          ],
+          "collocations": [
+            "exacting standards",
+            "an exacting test",
+            "exacting requirements",
+            "an exacting schedule"
+          ],
+          "synonyms": [
+            "demanding",
+            "rigorous",
+            "strict"
+          ],
+          "antonyms": [
+            "lax",
+            "undemanding"
+          ],
+          "mistake": "Do not confuse exacting with exact. Exact means precisely correct; exacting describes standards, tasks or people that demand a great deal. Say \"exacting standards\", not \"exact standards\", when you mean very strict ones.",
+          "note": "Formal. Used with standards, tests and work; with people (an exacting boss) it means hard to please.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "circumstantial",
+          "pos": "adjective",
+          "ipa": "/ˌsɜːkəmˈstænʃl/",
+          "definition": "based on facts that suggest something is true but do not prove it directly",
+          "mn": "шууд бус, нөхцөл байдлаас үүссэн (нотолгоо); шууд нотлохгүй ч санаа өгдөг",
+          "examples": [
+            "The evidence for the link is circumstantial: it fits the theory, but nothing proves it.",
+            "A court may convict on circumstantial evidence, but scientists usually want stronger direct proof."
+          ],
+          "collocations": [
+            "circumstantial evidence",
+            "a circumstantial case",
+            "purely circumstantial",
+            "circumstantial support"
+          ],
+          "synonyms": [
+            "indirect",
+            "inferential"
+          ],
+          "antonyms": [
+            "direct",
+            "conclusive"
+          ],
+          "mistake": "Circumstantial evidence is not the same as \"weak\" or \"false\" evidence: it can be useful, but it is indirect. Do not confuse it with circumstances (the noun).",
+          "note": "Common in law and science. It signals that evidence is suggestive, not conclusive.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "pronunciation": "stress-academic-words",
+      "listening": {
+        "id": "l-music-debate",
+        "title": "Does playing music protect the ageing brain?",
+        "kind": "debate",
+        "context": "On a radio programme, a presenter, a researcher and a statistician discuss a long-term study (the invented Ardeen Study) of musicians and memory in older age.",
+        "speakers": [
+          {
+            "name": "Helen",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Tomas",
+            "voice": "male",
+            "accent": "en-US"
+          },
+          {
+            "name": "Adaeze",
+            "voice": "female",
+            "accent": "en-AU"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Helen",
+            "text": "Hello, and welcome to Science Matters. Today's question: does playing a musical instrument protect the brain as we age? A long-running piece of research called the Ardeen Study says it might. With me are Dr Tomas Weir, one of its authors, and Professor Adaeze Obi, a statistician who's rather more cautious. Tomas, what did you find?"
+          },
+          {
+            "speaker": "Tomas",
+            "text": "Thanks, Helen. We followed a cohort of six thousand adults, all over fifty-five, for twelve years. Every two years they did memory and reaction-time tests. People who played an instrument regularly declined roughly a fifth more slowly than people who didn't, and we tried to quantify that carefully. That's after adjusting for education, income and general health."
+          },
+          {
+            "speaker": "Helen",
+            "text": "A fifth sounds like quite a lot. Adaeze, are you convinced?"
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "Not yet, no. It's an interesting result, and a longitudinal design is exactly the right place to start. But I'd be careful with the word \"protects\". The methodology can show an association. It can't establish causation, and there are at least three other ways to explain it."
+          },
+          {
+            "speaker": "Helen",
+            "text": "Go on."
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "Well, first, reverse causation. Someone whose memory is starting to fail may well give up the piano, so declining health could be stopping people playing, rather than playing preventing the decline. Second, a confounding variable that nobody measured, like lifelong curiosity, or simply having plenty of leisure time. And third, attrition. Nearly a third of participants dropped out over the twelve years, and I'd guess the ones who left were more likely to be declining."
+          },
+          {
+            "speaker": "Tomas",
+            "text": "I'd take issue with that. We did look at the dropouts. They were a bit older on average, but the pattern held when we re-ran the analysis with only the people who stayed to the end. And we found a dose-response effect: the more years someone had played, the slower their decline. That's hard to explain by reverse causation alone."
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "It's suggestive, I'll grant you that. But how did you measure playing? As I understand it, you asked one question: \"Do you currently play an instrument?\" That's a pretty crude proxy for a lifetime of musical engagement."
+          },
+          {
+            "speaker": "Tomas",
+            "text": "It is crude, yes, and we say so in the paper. If anything, though, you'd expect that kind of noise to make a real effect look smaller, not larger."
+          },
+          {
+            "speaker": "Helen",
+            "text": "So, Adaeze, what would it take to convince you?"
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "A randomised trial. Give one group of older adults lessons, give another group something equally sociable, and follow them. The standards of evidence for causation ought to be exacting, because people change what they do on the basis of headlines. Everything we have so far is circumstantial."
+          },
+          {
+            "speaker": "Tomas",
+            "text": "And yet a trial like that has problems of its own. To measure a real change in memory you'd need years, and most trials run for months. Also, you can't hide from people whether they're learning the violin, so there's no blinding. I'd say the observational evidence is the best we can realistically get, and it points in one direction."
+          },
+          {
+            "speaker": "Helen",
+            "text": "Let me ask about the size of the effect. A fifth sounds large. Is it?"
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "Well, it depends what you compare it with. In absolute terms the magnitude is modest: we're talking about a few points on a hundred-point test. Individual differences between people are far bigger than that."
+          },
+          {
+            "speaker": "Helen",
+            "text": "Is there anything you both agree on?"
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "I think we'd agree that nobody should be told that music will keep their memory sharp. That claim goes well beyond the evidence."
+          },
+          {
+            "speaker": "Tomas",
+            "text": "Yes. The data are consistent with a protective effect, but they don't demonstrate one. And playing an instrument is good for plenty of other reasons."
+          },
+          {
+            "speaker": "Adaeze",
+            "text": "Which is why I'd never discourage anyone from picking up a clarinet at seventy. I just wouldn't promise them it'll do anything for their memory."
+          },
+          {
+            "speaker": "Helen",
+            "text": "A good note to end on. Dr Tomas Weir and Professor Adaeze Obi, thank you both."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "skill": "listening",
+            "prompt": "What is the programme mainly about?",
+            "options": [
+              "How to learn a musical instrument after the age of fifty-five",
+              "Why statisticians distrust all medical research",
+              "Whether a long-term study shows that playing an instrument really protects memory",
+              "An announcement that a new trial of music lessons will begin"
+            ],
+            "answer": 2,
+            "explanation": "The presenter introduces the question, and the guests discuss what the Ardeen Study can and cannot show."
+          },
+          {
+            "type": "mcq",
+            "tag": "main_idea",
+            "skill": "listening",
+            "prompt": "What do the two guests agree about at the end?",
+            "options": [
+              "The evidence does not justify telling people that music will protect their memory.",
+              "The study proves that music causes slower decline.",
+              "No further research is needed.",
+              "Older adults should not take up an instrument."
+            ],
+            "answer": 0,
+            "explanation": "Adaeze says the claim goes beyond the evidence, and Tomas says the data are consistent with an effect but do not demonstrate one."
+          }
+        ],
+        "detail": [
+          {
+            "type": "short",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "For how many years were the adults followed?",
+            "answers": [
+              "twelve",
+              "12",
+              "twelve years",
+              "12 years"
+            ],
+            "match": "keywords",
+            "explanation": "Tomas: \"for twelve years\"."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "The participants were tested every two years.",
+            "answer": "true",
+            "explanation": "Tomas: \"Every two years they did memory and reaction-time tests.\""
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "The Ardeen Study was paid for by a music charity.",
+            "answer": "not_given",
+            "explanation": "Nobody mentions who funded the study."
+          },
+          {
+            "type": "tfng",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "Professor Obi would discourage older adults from taking up an instrument.",
+            "answer": "false",
+            "explanation": "Adaeze: \"I'd never discourage anyone from picking up a clarinet at seventy.\""
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "skill": "listening",
+            "prompt": "Why does Dr Weir mention the dose-response effect?",
+            "options": [
+              "It is hard to explain by reverse causation alone",
+              "It proves that attrition was low",
+              "It shows that the sample was representative",
+              "It means that no confounding variable exists"
+            ],
+            "answer": 0,
+            "explanation": "The longer someone had played, the slower their decline, which is not what you would expect if declining health simply stopped people playing."
+          },
+          {
+            "type": "mcq",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "What is Professor Obi's criticism of how playing was measured?",
+            "options": [
+              "Participants were not asked at all.",
+              "The question was asked only to people who had stopped playing.",
+              "A single yes-no question is a crude stand-in for lifelong musical activity.",
+              "The question was too long and complicated."
+            ],
+            "answer": 2,
+            "explanation": "She calls the single question \"a pretty crude proxy\"."
+          },
+          {
+            "type": "mcq",
+            "tag": "inference",
+            "skill": "listening",
+            "prompt": "What does Dr Weir mean when he says \"noise\" would make a real effect look smaller?",
+            "options": [
+              "The interviews were recorded in a noisy room.",
+              "Crude measurement usually hides a real effect more often than it creates one.",
+              "Music is too loud for older people to hear.",
+              "Random errors always produce larger effects."
+            ],
+            "answer": 1,
+            "explanation": "Random measurement error tends to blur differences, so a real effect would probably appear smaller."
+          },
+          {
+            "type": "mcq",
+            "tag": "attitude",
+            "skill": "listening",
+            "prompt": "How would you describe Professor Obi's attitude to the study?",
+            "options": [
+              "Hostile: she thinks the authors were dishonest",
+              "Enthusiastic: she believes the result will be confirmed",
+              "Indifferent: she has not looked at the details",
+              "Cautious but fair: she accepts it is interesting while doubting the causal claim"
+            ],
+            "answer": 3,
+            "explanation": "She calls the result interesting and suggestive, but she insists that it shows only an association."
+          },
+          {
+            "type": "gap",
+            "tag": "detail",
+            "skill": "listening",
+            "prompt": "Professor Obi says the standards of evidence for causation ought to be ___.",
+            "answers": [
+              "exacting"
+            ],
+            "options": [
+              "preliminary",
+              "circumstantial",
+              "exacting",
+              "spurious"
+            ],
+            "explanation": "She says the standards should be exacting, because people act on headlines."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "I'd take issue with that",
+            "meaning": "I disagree with what you have just said (polite but firm)"
+          },
+          {
+            "phrase": "I'll grant you that",
+            "meaning": "I admit that this point is true, before I make a counter-argument"
+          },
+          {
+            "phrase": "a dose-response effect",
+            "meaning": "a pattern in which more of the cause produces more of the effect"
+          },
+          {
+            "phrase": "goes well beyond the evidence",
+            "meaning": "is much stronger than the evidence can support"
+          },
+          {
+            "phrase": "a crude proxy",
+            "meaning": "a rough, imperfect stand-in measurement"
+          },
+          {
+            "phrase": "on the basis of",
+            "meaning": "using as a reason or evidence"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-debate-negative-results",
+        "type": "debate",
+        "prompt": "Debate motion: \"Scientific journals should publish studies that find no effect as readily as studies that find a positive result.\"\n\nChoose a side (for or against). Give your argument for about two minutes, including at least one counter-argument that you answer. Use impersonal structures and the language of evidence where it is natural.",
+        "points": [
+          "A clear position at the start",
+          "Two supporting arguments with reasons or examples",
+          "A reference to publication bias or replication",
+          "One objection that the other side might make, and your reply",
+          "A short conclusion"
+        ],
+        "phrases": [
+          "It is widely accepted that ...",
+          "There is a strong case for ...",
+          "It could be argued that ... However, ...",
+          "The evidence suggests that ...",
+          "This is not to say that ...",
+          "On balance, ..."
+        ],
+        "targetWords": [
+          "longitudinal",
+          "causation",
+          "quantify",
+          "methodology",
+          "attrition",
+          "proxy",
+          "magnitude",
+          "exacting",
+          "circumstantial"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I will be arguing in favour of the motion. It is widely accepted that a study which finds no effect is just as informative as one which finds an effect, because it narrows down what is true. Yet journals publish positive results far more readily, and the result is publication bias: the published record makes an effect look stronger than it really is. If negative results were published as readily, other teams would not waste time repeating dead ends, and reviews could quantify the true magnitude of an effect more accurately. It could be argued that journals have limited space and that readers prefer new discoveries. However, a well-designed study with an exacting methodology is valuable whatever it finds, and the cost of publishing it online is small. This is not to say that every weak study should be printed; quality should be the test, not the direction of the result. On balance, a literature that includes the failures as well as the successes would be more reliable, and ultimately more useful to everyone who relies on it."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A \"proxy\" measure is",
+          "options": [
+            "a very accurate laboratory instrument",
+            "something measured instead of the thing you really want to know about",
+            "a measure taken by a third party who lives far away",
+            "a result that cannot be repeated"
+          ],
+          "answer": 1,
+          "explanation": "A proxy stands in for something that is hard to measure directly."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A ___ study measures the same people repeatedly over many years.",
+          "answers": [
+            "longitudinal"
+          ],
+          "options": [
+            "circumstantial",
+            "longitudinal",
+            "exacting",
+            "preliminary"
+          ],
+          "explanation": "Longitudinal = following the same subjects over time."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Nearly a third of participants dropped out, so ___ may have biased the results.",
+          "answers": [
+            "attrition"
+          ],
+          "explanation": "Attrition = loss of participants over time."
+        },
+        {
+          "type": "mcq",
+          "skill": "pronunciation",
+          "prompt": "Which shows the correct stress in \"correlation\"?",
+          "options": [
+            "CORrelation",
+            "corRELation",
+            "correlaTION",
+            "correLAtion"
+          ],
+          "answer": 3,
+          "explanation": "Words ending in -ation have their main stress on the syllable before -tion: correLAtion."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "The standards of evidence for causation \"should be exacting\". This means they should be",
+          "options": [
+            "strict and demanding",
+            "cheap and quick to apply",
+            "flexible and informal",
+            "based on personal opinion"
+          ],
+          "answer": 0,
+          "explanation": "Exacting = demanding; difficult to meet."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "causation",
+              "the relationship in which one thing makes another happen"
+            ],
+            [
+              "magnitude",
+              "the size of an effect or difference"
+            ],
+            [
+              "circumstantial",
+              "suggesting something is true without proving it"
+            ],
+            [
+              "quantify",
+              "express as an exact number"
+            ],
+            [
+              "methodology",
+              "the system of methods used in a study"
+            ]
+          ],
+          "explanation": "These words are used to describe research design and evidence."
+        }
+      ]
+    },
+    {
+      "id": "c1-05-l4",
+      "title": "Weighing the evidence in writing: a critical evaluation",
+      "focus": "writing",
+      "difficulty": 9,
+      "minutes": 55,
+      "objectives": [
+        "Weigh evidence precisely with verbs of different strength, and separate correlation from causation",
+        "Name methodological limitations and failed or missing replication in an academic evaluation",
+        "Use 9 words and 6 phrases for judging claims (equivocal, credence, discernible, pronounced, cite, underscore, on balance...) accurately"
+      ],
+      "warmup": {
+        "intro": "An advert says: \"Scientists have shown that kessla tea lowers cholesterol.\" The \"study\" asked volunteers from a tea shop's newsletter how much tea they drank, and measured their cholesterol. What would you want to know before accepting the claim?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "writing",
+            "prompt": "Which detail would most weaken the claim that the tea lowers cholesterol?",
+            "options": [
+              "The tea is grown in a mountainous region.",
+              "The study was published in English.",
+              "Regular tea drinkers also exercised more and smoked less.",
+              "The tea shop has a long history."
+            ],
+            "answer": 2,
+            "explanation": "Exercise and smoking are possible confounding variables that could explain the difference without any effect of tea."
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which phrase is the most cautious way to report a correlation?",
+            "options": [
+              "The data prove that tea lowers cholesterol.",
+              "Tea drinking certainly causes lower cholesterol.",
+              "Everyone who drinks tea has low cholesterol.",
+              "The data suggest that tea drinking may be associated with lower cholesterol."
+            ],
+            "answer": 3,
+            "explanation": "Suggest, may and associated with together give a cautious, correlational statement."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "equivocal",
+          "pos": "adjective",
+          "ipa": "/ɪˈkwɪvəkl/",
+          "definition": "having more than one possible meaning, or not clearly pointing to one conclusion",
+          "mn": "хоёрдмол утгатай; тодорхой нэг дүгнэлт өгдөггүй (үр дүн, хариулт)",
+          "examples": [
+            "The results were equivocal: one measure improved while another got slightly worse.",
+            "Her answer to the question about funding was equivocal, and the journalist pressed her again."
+          ],
+          "collocations": [
+            "equivocal results",
+            "equivocal evidence",
+            "an equivocal answer",
+            "remain equivocal"
+          ],
+          "synonyms": [
+            "ambiguous",
+            "inconclusive",
+            "indecisive"
+          ],
+          "antonyms": [
+            "unequivocal",
+            "clear-cut"
+          ],
+          "mistake": "Equivocal is not the same as \"equal\". Its opposite, unequivocal, is much more common: \"an unequivocal answer\" means completely clear.",
+          "note": "Formal. Used for evidence, answers and statements that can be read in more than one way, sometimes deliberately.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "credence",
+          "pos": "noun",
+          "ipa": "/ˈkriːdns/",
+          "definition": "acceptance that something is true or believable",
+          "mn": "итгэл, үнэмшил; үнэн гэж хүлээн зөвшөөрөх байдал",
+          "examples": [
+            "The new data lend credence to the older theory.",
+            "Few scientists give credence to claims of that kind."
+          ],
+          "collocations": [
+            "lend credence to",
+            "give credence to",
+            "gain credence",
+            "deserve credence"
+          ],
+          "synonyms": [
+            "belief",
+            "credibility",
+            "support"
+          ],
+          "antonyms": [],
+          "mistake": "Credence is uncountable and mainly used in fixed phrases: lend / give credence to something. Do not say \"have credence for\". Do not confuse it with credit or credibility.",
+          "note": "Formal. Typical in discussions of whether to believe a claim: \"The report lends credence to the rumours.\"",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "seminal",
+          "pos": "adjective",
+          "ipa": "/ˈsemɪnl/",
+          "definition": "very important and influential, and the first of its kind, so that later work is based on it",
+          "mn": "үндэс суурь тавьсан, эрин үеийн; салбарт анхдагч нөлөө үзүүлсэн (бүтээл)",
+          "examples": [
+            "Her seminal paper on sleep and learning shaped the field for decades.",
+            "The seminal studies of the 1970s are still cited today."
+          ],
+          "collocations": [
+            "a seminal paper",
+            "a seminal work",
+            "a seminal study",
+            "seminal research"
+          ],
+          "synonyms": [
+            "groundbreaking",
+            "influential",
+            "pioneering"
+          ],
+          "antonyms": [
+            "derivative"
+          ],
+          "mistake": "Seminal has nothing to do with a seminar. It describes the first, most influential piece of work in an area, not simply any good or recent book.",
+          "note": "Formal and positive. Used for books, papers, studies and ideas that opened up a field.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "fringe",
+          "pos": "adjective",
+          "ipa": "/frɪndʒ/",
+          "definition": "outside the main or accepted part of a subject, group or activity, and usually not taken seriously by most experts",
+          "mn": "захын, гол урсгалаас гадуурх (үзэл, онол, бүлэг)",
+          "examples": [
+            "The idea was once confined to the fringe of the field, but a few well-known scientists have now taken it up.",
+            "Fringe theories often spread faster online than careful corrections do."
+          ],
+          "collocations": [
+            "a fringe theory",
+            "fringe science",
+            "a fringe group",
+            "on the fringes of"
+          ],
+          "synonyms": [
+            "marginal",
+            "unorthodox",
+            "peripheral"
+          ],
+          "antonyms": [
+            "mainstream",
+            "orthodox"
+          ],
+          "mistake": "Fringe has several meanings (a hairstyle, an edge, a decoration). In this meaning it describes ideas outside the mainstream, usually before a noun: a fringe theory, not \"a theory of fringe\".",
+          "note": "Neutral to slightly negative. A fringe idea is not necessarily wrong, but the label shows that most experts do not accept it.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pseudoscience",
+          "pos": "noun",
+          "ipa": "/ˌsjuːdəʊˈsaɪəns/",
+          "definition": "a set of beliefs or practices that claims to be scientific but does not follow scientific methods",
+          "mn": "хуурамч шинжлэх ухаан; шинжлэх ухаан мэт харагддаг боловч шинжлэх ухааны аргад нийцдэггүй итгэл үнэмшил",
+          "examples": [
+            "Astrology is often given as an example of pseudoscience.",
+            "Advertisers sometimes dress up pseudoscience in technical language to make products sound impressive."
+          ],
+          "collocations": [
+            "dismiss as pseudoscience",
+            "peddle pseudoscience",
+            "debunk pseudoscience",
+            "a form of pseudoscience"
+          ],
+          "synonyms": [
+            "quackery",
+            "junk science"
+          ],
+          "antonyms": [
+            "science"
+          ],
+          "mistake": "The prefix pseudo- means false, and the s is pronounced /sj/ or /s/, not /z/. Pseudoscience is uncountable and has no plural in normal use.",
+          "note": "Critical and rather strong: calling something pseudoscience is an accusation, so be prepared to say why.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "discernible",
+          "pos": "adjective",
+          "ipa": "/dɪˈsɜːnəbl/",
+          "definition": "able to be noticed or recognised, although perhaps only with effort",
+          "mn": "ялгаж мэдэгдэхүйц, анзаарагдахуйц",
+          "examples": [
+            "There was no discernible difference between the two groups after six months.",
+            "A discernible pattern emerged only after the data were averaged over several years."
+          ],
+          "collocations": [
+            "no discernible difference",
+            "a discernible pattern",
+            "barely discernible",
+            "a discernible effect"
+          ],
+          "synonyms": [
+            "noticeable",
+            "detectable",
+            "perceptible"
+          ],
+          "antonyms": [
+            "imperceptible"
+          ],
+          "mistake": "The usual spelling is discernible, not \"discernable\". It is most common in negative phrases (no discernible effect).",
+          "note": "Formal. In results sections, \"no discernible difference\" is a standard way to report a null result.",
+          "level": "C1+",
+          "difficulty": 5
+        },
+        {
+          "word": "pronounced",
+          "pos": "adjective",
+          "ipa": "/prəˈnaʊnst/",
+          "definition": "very noticeable or obvious; strongly marked",
+          "mn": "тод илэрхий, мэдэгдэхүйц их",
+          "examples": [
+            "The effect was most pronounced in the oldest group of participants.",
+            "There is a pronounced difference between the two sets of results."
+          ],
+          "collocations": [
+            "a pronounced effect",
+            "more pronounced",
+            "a pronounced difference",
+            "a pronounced decline"
+          ],
+          "synonyms": [
+            "marked",
+            "noticeable",
+            "striking"
+          ],
+          "antonyms": [
+            "slight",
+            "subtle"
+          ],
+          "mistake": "The adjective pronounced (/prəˈnaʊnst/) is not the verb pronounce meaning to say a word, although the spelling is the same. Use it before a noun or after be: the change was pronounced.",
+          "note": "Formal. Often in comparisons: \"the effect was more pronounced in women than in men\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "cite",
+          "pos": "verb",
+          "ipa": "/saɪt/",
+          "definition": "to mention a source, study or example in order to support an argument",
+          "mn": "иш татах, эшлэх; нотолгоо болгон дурдах",
+          "examples": [
+            "The authors cite three earlier studies to support their claim.",
+            "The paper has been widely cited by researchers in other fields."
+          ],
+          "collocations": [
+            "cite evidence",
+            "cite a study",
+            "be widely cited",
+            "cite as an example"
+          ],
+          "synonyms": [
+            "refer to",
+            "quote",
+            "mention"
+          ],
+          "antonyms": [],
+          "mistake": "Cite takes a direct object: \"cite a study\", not \"cite from a study\". It sounds the same as site and sight, but only cite is a verb that means mention a source. The noun is citation.",
+          "note": "Formal and academic. In reports you cite a source; in speech you can say \"refer to\" or \"point to\".",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "underscore",
+          "pos": "verb",
+          "ipa": "/ˌʌndəˈskɔː/",
+          "definition": "to show clearly that something is important or true",
+          "mn": "онцлон тэмдэглэх, тодотгох; ач холбогдлыг нь харуулах",
+          "examples": [
+            "The failed replication underscores the need for larger samples.",
+            "Reviewers underscored the importance of sharing raw data."
+          ],
+          "collocations": [
+            "underscore the importance of",
+            "underscore the need for",
+            "further underscore",
+            "underscore the point that"
+          ],
+          "synonyms": [
+            "emphasise",
+            "highlight",
+            "stress"
+          ],
+          "antonyms": [
+            "downplay"
+          ],
+          "mistake": "Underscore is a verb with an object: \"underscore the need for X\", not \"underscore about\". Its meaning is figurative (to draw a line under something).",
+          "note": "Formal, common in reports, press releases and editorials. Close to highlight.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "the jury is still out (on ...)",
+          "meaning": "no decision has been reached yet, because there is not enough evidence",
+          "register": "neutral",
+          "whenToUse": "In speech, articles and the opening of a discussion, to say the question is open. It is slightly informal for a formal journal paper, where \"the evidence is inconclusive\" is safer.",
+          "example": "The jury is still out on whether the supplement has any benefit for healthy adults."
+        },
+        {
+          "phrase": "lend weight to ...",
+          "meaning": "make a claim or theory more convincing by adding support",
+          "register": "formal",
+          "whenToUse": "In academic writing, to show that new evidence supports an earlier claim. The opposite is cast doubt on.",
+          "example": "The second trial lends weight to the earlier finding that the effect is small."
+        },
+        {
+          "phrase": "stand up to scrutiny",
+          "meaning": "be shown to be correct or sound after being carefully examined",
+          "register": "neutral",
+          "whenToUse": "When you assess a claim, a study or an argument. It is often used in the negative: the claim did not stand up to scrutiny.",
+          "example": "The claim looked impressive in the press release, but it did not stand up to scrutiny."
+        },
+        {
+          "phrase": "on balance",
+          "meaning": "after considering all the evidence for and against",
+          "register": "neutral",
+          "whenToUse": "To introduce a final judgement after weighing two sides, in essays and speech. Do not use it before you have discussed both sides.",
+          "example": "On balance, the evidence favours a small benefit, although the trials were short."
+        },
+        {
+          "phrase": "taken at face value",
+          "meaning": "accepted exactly as it appears, without checking further",
+          "register": "neutral",
+          "whenToUse": "Before a \"but\" in critical writing: it warns that a result looks impressive only if you do not look deeper.",
+          "example": "Taken at face value, the figures suggest a large effect, but the sample was self-selected."
+        },
+        {
+          "phrase": "fall short of ...",
+          "meaning": "fail to reach the necessary standard or level",
+          "register": "formal",
+          "whenToUse": "To say that evidence does not reach the level needed for a claim, often with proving or establishing.",
+          "example": "The evidence falls short of establishing that the treatment is responsible for the improvement."
+        }
+      ],
+      "grammar": "evaluating-evidence",
+      "writing": {
+        "id": "w-evaluate-study",
+        "type": "report",
+        "prompt": "You write the \"Evidence check\" column of a health magazine. A company claims that \"drinking kessla tea lowers cholesterol\" (kessla tea is invented). Write a critical evaluation of the evidence in 280 to 340 words. Use an academic, impersonal style (no I or we), and organise it under the headings Summary, Evaluation and Conclusion.\n\nEvidence available.\nSurvey: the (invented) Brenholm Institute surveyed 1,800 adults. People who drank at least three cups of kessla tea a day had cholesterol readings about 6 per cent lower than non-drinkers. Tea intake was self-reported. Participants were recruited through a tea shop's newsletter. Regular drinkers also exercised more and smoked less. After these two factors were taken into account, the difference fell to about 2 per cent. Part of the funding came from a tea company (declared in the paper).\nTrial: a follow-up, double-blind trial of 60 people lasted eight weeks. The tea group's average cholesterol fell by about 1.5 per cent compared with a placebo infusion, a difference too small to be statistically distinguishable from zero. No other team has repeated either study.",
+        "register": "academic",
+        "minWords": 280,
+        "maxWords": 340,
+        "points": [
+          "A short, neutral summary of both studies",
+          "A judgement on correlation versus causation, with at least one confounding variable",
+          "Two methodological limitations and their consequences",
+          "A comment on the trial result and on replication",
+          "A cautious conclusion using at least two impersonal structures"
+        ],
+        "phrases": [
+          "The data suggest that ... / fail to support ...",
+          "It is possible that ... may account for ...",
+          "There appears to be ...",
+          "The result has yet to be replicated.",
+          "The evidence falls short of ...",
+          "On balance, ..."
+        ],
+        "targetWords": [
+          "equivocal",
+          "credence",
+          "seminal",
+          "fringe",
+          "pseudoscience",
+          "discernible",
+          "pronounced",
+          "cite",
+          "underscore"
+        ],
+        "sample": "Evaluation of the evidence for kessla tea and cholesterol\n\nSummary\nThe Brenholm Institute surveyed 1,800 adults and reported that people who drank at least three cups of kessla tea a day had cholesterol readings about six per cent lower than non-drinkers. A small follow-up trial of 60 participants lasted eight weeks. Part of the funding came from a tea company, which was declared in the paper.\n\nEvaluation\nThe survey is correlational, so it cannot establish causation. Tea intake was self-reported, and participants were recruited through a tea shop's newsletter, so the sample is unlikely to be representative of the wider population. More importantly, regular drinkers also exercised more and smoked less. When these confounding variables were taken into account, the difference shrank from six to two per cent, which suggests that most of the original gap was not due to tea. The remaining difference may reflect other lifestyle factors that were not measured.\n\nThe trial is better designed, since it was double-blind and used a placebo infusion. However, only 60 people took part, and the average fall in cholesterol, about 1.5 per cent, was not statistically distinguishable from zero. The result is therefore equivocal: it neither supports nor rules out a small benefit. Neither study has yet been replicated, and the industry funding, although openly declared, warrants additional caution.\n\nConclusion\nTaken together, the evidence is tenuous. There appears to be a modest association between drinking the tea and lower cholesterol, but the data fail to show that the tea is responsible, and the evidence falls short of the standard needed for a health claim. On balance, the claim that kessla tea lowers cholesterol is not warranted at present. A larger, independently funded randomised trial with longer follow-up should be completed before any such claim is made."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A reviewer calls the results \"equivocal\". She means that they",
+          "options": [
+            "are completely clear and convincing",
+            "can be read in more than one way and do not give a clear answer",
+            "were published in the wrong journal",
+            "have been copied from earlier work"
+          ],
+          "answer": 1,
+          "explanation": "Equivocal = ambiguous, not clearly pointing one way."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "After six months there was no ___ difference between the two groups.",
+          "answers": [
+            "discernible"
+          ],
+          "options": [
+            "seminal",
+            "equivocal",
+            "discernible",
+            "fringe"
+          ],
+          "explanation": "No discernible difference = no difference that can be noticed."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The authors ___ three earlier studies to support their claim.",
+          "answers": [
+            "cite",
+            "cited"
+          ],
+          "explanation": "Cite a study = mention it as support."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence weighs the evidence most appropriately?",
+          "options": [
+            "The data fail to support the claim, although the trial was small.",
+            "The data prove that the claim is false.",
+            "The data is suggested that the claim fails.",
+            "The researches shows the claim is false."
+          ],
+          "answer": 0,
+          "explanation": "Fail to support is a negative evidential verb, and the second clause notes a limitation."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which description best fits \"pseudoscience\"?",
+          "options": [
+            "Beliefs that look scientific but do not follow scientific methods",
+            "Science that is done in a laboratory with computers",
+            "A very new branch of science",
+            "Science written for children"
+          ],
+          "answer": 0,
+          "explanation": "The prefix pseudo- means false."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "credence",
+              "acceptance that something is believable"
+            ],
+            [
+              "seminal",
+              "very influential and original"
+            ],
+            [
+              "fringe",
+              "outside the accepted mainstream"
+            ],
+            [
+              "underscore",
+              "show clearly that something is important"
+            ],
+            [
+              "pronounced",
+              "very noticeable"
+            ]
+          ],
+          "explanation": "These words are used to judge claims and sources."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-karsen-cave",
+      "title": "Old charcoal, new dates: the Karsen Cave dispute",
+      "genre": "article",
+      "source": "Written for this course in the style of a science feature. The cave, the people, the laboratories and the dates are invented; the method described (radiocarbon dating, contamination, independent laboratories) is standard.",
+      "glossary": [
+        {
+          "term": "radiocarbon dating",
+          "meaning": "a method of estimating the age of once-living material by measuring a radioactive form of carbon"
+        },
+        {
+          "term": "calibrated",
+          "meaning": "adjusted by comparison with a reliable standard"
+        },
+        {
+          "term": "churned",
+          "meaning": "mixed up and moved around, like soil that has been dug over"
+        }
+      ],
+      "text": [
+        "In the Orlan Hills, a dry limestone range, a cave called Karsen has been excavated every summer for fifteen years. Last spring its excavation director, Dr Marit Solvang, announced a result that, if correct, would force the early human history of the region to be rewritten: charcoal from the cave's lowest layer was dated to roughly 18,000 years ago, some six thousand years earlier than the oldest evidence of people accepted anywhere in the hills. (The cave, the people and the laboratories in this article are invented.)",
+        "The dating method itself is not in dispute. Radiocarbon dating measures how much of a radioactive form of carbon remains in once-living material, such as wood or bone, and converts that amount into an age. It is one of the best-tested techniques in archaeology, but it has well-known weak points. Results must be calibrated against independent records, and very old samples are easily contaminated: a tiny amount of modern carbon is enough to make an ancient piece of charcoal look younger. The Pellam Laboratory, which dated the Karsen charcoal, reported an uncertainty of about four hundred years either way and described its cleaning procedure as exacting.",
+        "Professor Dana Hartwig, a geologist who has worked in the region for decades, accepts the laboratory's number but not the conclusion drawn from it. Her objection concerns what the date actually measures. It is the age of the charcoal, she points out, not the age of the stone tools found beside it, and the link between the two is only circumstantial. Floods, burrowing animals and the digging of later occupants can move material between layers, so that old charcoal ends up next to much younger tools, or the reverse. \"A date is only as good as the context it comes from,\" she wrote. \"Four pieces of charcoal from a single layer is a thin base for a claim of this size.\"",
+        "Solvang's team replies that the context was examined with exceptional care. The four samples agree closely with one another, which would be hard to explain if the layer had been churned, and an analysis of the sediment found none of the signs usually associated with disturbance. When Hartwig's objection was published, the team did something that critics welcomed: it sent three further samples to a second institution, the Yarrow Laboratory, without telling the staff how old the samples were expected to be. Two of the three dates agreed with the original. The third was some nine thousand years younger.",
+        "That third result has become the centre of the quarrel. The excavators regard it as an anomaly caused by contamination, pointing out that modern carbon has a disproportionate effect on very old samples. Their critics reply that an explanation offered after the event, and only for the unwelcome result, deserves little credence unless it can be tested. Each side can claim, with some justice, that the evidence bears out its view, and the figures alone cannot decide between them.",
+        "Disputes of this kind are rarely settled by a single decisive experiment. More often they end when evidence accumulates from several directions: samples from other layers of the cave, results from further independent laboratories, the dating of animal bones that carry cut marks, and the publication of the raw data so that outsiders can check the work. Dissent, in this sense, is not an obstacle to science but part of its machinery. A claim that would overturn an established picture is rightly asked for more support than a modest one, and that is not a sign of hostility.",
+        "For the moment, the sensible description of the Karsen date is a promising but unconfirmed hypothesis. It may prove correct; it may equally turn out to be an artefact of contamination or of a disturbed layer. What is certain is that the next two or three summers of fieldwork will matter more than any press release."
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "skill": "reading",
+          "prompt": "What is the main purpose of the article?",
+          "options": [
+            "To prove that the Karsen charcoal is 18,000 years old",
+            "To show that radiocarbon dating is unreliable",
+            "To explain why a surprising dating result is disputed and how such disputes are normally resolved",
+            "To criticise the excavation team for dishonesty"
+          ],
+          "answer": 2,
+          "explanation": "The article describes the claim, the objections, the evidence and how disagreements are usually settled, without choosing a side."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "reading",
+          "prompt": "The Pellam Laboratory described its own cleaning procedure as exacting.",
+          "answer": "true",
+          "explanation": "Paragraph 2: the laboratory \"described its cleaning procedure as exacting\"."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "reading",
+          "prompt": "Professor Hartwig disputes the accuracy of the laboratory's measurement of the charcoal.",
+          "answer": "false",
+          "explanation": "Paragraph 3: she \"accepts the laboratory's number but not the conclusion\"."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "reading",
+          "prompt": "Dr Solvang's team has refused to share its raw data with outside researchers.",
+          "answer": "not_given",
+          "explanation": "The text says that publishing raw data would help, but it does not say whether the team has refused."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "skill": "reading",
+          "prompt": "How many further samples were sent to the Yarrow Laboratory?",
+          "answers": [
+            "three",
+            "3"
+          ],
+          "match": "keywords",
+          "explanation": "Paragraph 4: \"three further samples\"."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "skill": "reading",
+          "prompt": "Why did the team not tell the Yarrow staff how old the samples were expected to be?",
+          "options": [
+            "Because the team did not know the expected ages",
+            "So that the staff would not be influenced by what the team hoped to find",
+            "Because the Yarrow Laboratory could not read radiocarbon results",
+            "Because the samples were too old to be dated"
+          ],
+          "answer": 1,
+          "explanation": "Keeping the laboratory unaware of the expected result is a way of preventing bias, which is why critics welcomed the step."
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "skill": "reading",
+          "prompt": "In paragraph 3, the word \"circumstantial\" suggests that the link between the charcoal and the tools is",
+          "options": [
+            "strong and well tested",
+            "accidental and recent",
+            "false and invented",
+            "indirect and not proved"
+          ],
+          "answer": 3,
+          "explanation": "Circumstantial evidence suggests a connection without proving it."
+        },
+        {
+          "type": "mcq",
+          "tag": "reference",
+          "skill": "reading",
+          "prompt": "In paragraph 5, \"it\" in \"The excavators regard it as an anomaly\" refers to",
+          "options": [
+            "the original date from the Pellam Laboratory",
+            "the quarrel between the two sides",
+            "the third result from the Yarrow Laboratory",
+            "the layer of sediment in the cave"
+          ],
+          "answer": 2,
+          "explanation": "The third result is the one that differed and is described as the centre of the quarrel."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "skill": "reading",
+          "prompt": "Which best describes the writer's overall position?",
+          "options": [
+            "Neutral and cautious: the claim is treated as promising but unconfirmed",
+            "Convinced that the original date is correct",
+            "Convinced that the critics are protecting an old theory",
+            "Uninterested in whether the date is right"
+          ],
+          "answer": 0,
+          "explanation": "The final paragraph calls the date \"a promising but unconfirmed hypothesis\"."
+        },
+        {
+          "type": "order",
+          "tag": "detail",
+          "skill": "reading",
+          "prompt": "Put the events in the order in which they happened.",
+          "items": [
+            "Dr Solvang announces the 18,000-year date.",
+            "Professor Hartwig questions what the date measures.",
+            "The team sends three more samples to a second laboratory.",
+            "One of the second laboratory's dates is far younger than the others."
+          ],
+          "explanation": "Paragraphs 1, 3, 4 and 4-5 give the order."
+        },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "skill": "reading",
+          "prompt": "Why does the writer say that asking for more support for a surprising claim is \"not a sign of hostility\"?",
+          "options": [
+            "To suggest that the critics are friendly with the excavators",
+            "To argue that unusual claims should be ignored",
+            "To show that the press releases were hostile",
+            "To explain that higher standards for bigger claims are a normal part of scientific practice"
+          ],
+          "answer": 3,
+          "explanation": "The sentence defends the idea that a claim overturning an established picture should meet a higher bar."
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-preregistration",
+      "title": "Planning before the data: pre-registration explained",
+      "kind": "interview",
+      "context": "On a podcast about research methods, the host Ruth interviews Dr Samir Haddad, a methodologist, about pre-registration of studies.",
+      "speakers": [
+        {
+          "name": "Ruth",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Samir",
+          "voice": "male",
+          "accent": "en-US"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Ruth",
+          "text": "Welcome to Methods Matter. My guest today is Dr Samir Haddad, who studies how research can be made more reliable. Samir, I keep hearing the word pre-registration. What is it?"
+        },
+        {
+          "speaker": "Samir",
+          "text": "Thanks, Ruth. It's quite simple in principle. Before collecting any data, researchers write down publicly what question they're asking, how many participants they'll recruit, and exactly how they'll analyse the results. Then the plan is time-stamped, so anyone can check later whether the team stuck to it."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "And what problem is that supposed to solve?"
+        },
+        {
+          "speaker": "Samir",
+          "text": "Mainly flexibility. A dataset can be analysed in dozens of reasonable ways. You can exclude some participants, split the groups differently, test a slightly different outcome. If you try enough of them, something will look significant by chance. Researchers don't have to be dishonest for that to happen; they simply notice the analysis that works and, understandably, remember it as the plan all along."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "So the plan stops you changing your mind after you've seen the results."
+        },
+        {
+          "speaker": "Samir",
+          "text": "Exactly. It separates two kinds of work. Confirmatory work tests a prediction made in advance, and exploratory work looks for patterns nobody predicted. Both are valuable, but they deserve different levels of trust, and without a registered plan readers can't tell which is which."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "I've also heard of something called a registered report. Is that the same thing?"
+        },
+        {
+          "speaker": "Samir",
+          "text": "It goes one step further. With a registered report, the journal reviews the question and the method before the data exist, and agrees to publish the paper whatever the result. That tackles publication bias directly, because a study that finds nothing is just as publishable as one that finds something."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "That sounds almost too good to be true. Are there downsides?"
+        },
+        {
+          "speaker": "Samir",
+          "text": "A few. First, pre-registration doesn't make a bad design good. You can pre-register a study with a tiny sample or a poor measure, and the paper will be perfectly transparent about being weak. Second, plans sometimes have to change. A piece of equipment breaks, or fewer people turn up than expected. That's fine, as long as the deviation is reported and explained."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "And there's the paperwork, I imagine."
+        },
+        {
+          "speaker": "Samir",
+          "text": "There is, and some researchers say it slows down fast-moving fields. I think that's partly true. But in my experience the time you spend writing the plan is saved later, because you've already thought through the analysis."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "Does it actually work? Is there evidence that pre-registered studies are more reliable?"
+        },
+        {
+          "speaker": "Samir",
+          "text": "There's some, though I'd describe it as encouraging rather than conclusive. Pre-registered studies seem to report fewer large positive effects than studies without a plan, which is what you'd expect if flexibility was inflating results before. But the people who choose to pre-register may also be more careful in general, so we have to be cautious about causation there too."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "Ha, so the same problem applies to the evidence for the method itself."
+        },
+        {
+          "speaker": "Samir",
+          "text": "It does, and I think that's a healthy reminder. No method is a magic fix. Pre-registration is one tool, alongside larger samples, open data and independent replication."
+        },
+        {
+          "speaker": "Ruth",
+          "text": "Samir Haddad, thank you very much."
+        },
+        {
+          "speaker": "Samir",
+          "text": "My pleasure, Ruth."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "skill": "listening",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How to write a successful research grant",
+            "What pre-registration is, what it can do and what its limits are",
+            "Why most scientists are dishonest",
+            "A new law that regulates scientific journals"
+          ],
+          "answer": 1,
+          "explanation": "Samir explains the purpose of pre-registration and discusses its strengths and weaknesses."
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "skill": "listening",
+          "prompt": "How does Samir sound about pre-registration overall?",
+          "options": [
+            "Doubtful and rather dismissive",
+            "Supportive, but realistic about its limits",
+            "Enthusiastic and uncritical",
+            "Neutral because he has not used it"
+          ],
+          "answer": 1,
+          "explanation": "He calls it one useful tool and says that it does not make a bad design good."
+        }
+      ],
+      "detail": [
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "listening",
+          "prompt": "In a registered report, the journal reviews the study only after the results are known.",
+          "answer": "false",
+          "explanation": "Samir: the journal reviews \"the question and the method before the data exist\"."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "listening",
+          "prompt": "Samir says that researchers who change their analysis are usually dishonest.",
+          "answer": "false",
+          "explanation": "He says researchers \"don't have to be dishonest for that to happen\"."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "skill": "listening",
+          "prompt": "Most medical journals now require registered reports.",
+          "answer": "not_given",
+          "explanation": "Nothing is said about how many journals require them."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "skill": "listening",
+          "prompt": "What does Samir say about the paperwork needed for pre-registration?",
+          "options": [
+            "It is the main reason scientists reject pre-registration",
+            "It is so easy that it takes only minutes",
+            "It makes research slower in every field",
+            "It takes time, but writing the plan saves time later"
+          ],
+          "answer": 3,
+          "explanation": "He says some researchers complain, but the planning saves time during the analysis."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "skill": "listening",
+          "prompt": "What point does Samir make about the evidence that pre-registration works?",
+          "options": [
+            "People who pre-register may already be more careful, so causation is uncertain",
+            "The evidence proves that pre-registration removes all bias",
+            "There is no evidence of any kind",
+            "The evidence comes only from medical studies"
+          ],
+          "answer": 0,
+          "explanation": "He says the evidence is encouraging but conclusive proof is lacking, because careful researchers may choose to pre-register."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "skill": "listening",
+          "prompt": "Samir calls the evidence for pre-registration encouraging rather than ___.",
+          "answers": [
+            "conclusive"
+          ],
+          "options": [
+            "preliminary",
+            "equivocal",
+            "conclusive",
+            "pronounced"
+          ],
+          "explanation": "He says: \"encouraging rather than conclusive\"."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "stuck to the plan",
+          "meaning": "followed the plan without changing it"
+        },
+        {
+          "phrase": "inflating results",
+          "meaning": "making results look larger than they really are"
+        },
+        {
+          "phrase": "a magic fix",
+          "meaning": "a simple solution that solves a complex problem completely"
+        },
+        {
+          "phrase": "encouraging rather than conclusive",
+          "meaning": "promising, but not strong enough to settle the question"
+        },
+        {
+          "phrase": "time-stamped",
+          "meaning": "recorded with the exact date and time, so it cannot be changed unnoticed"
+        },
+        {
+          "phrase": "a deviation",
+          "meaning": "a departure from the original plan"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-synthesis",
+      "type": "synthesis",
+      "prompt": "Read the two extracts below (both invented) and write a synthesis of 250 to 300 words for a university newsletter. Compare what the sources claim, evaluate how strong the evidence behind each is, and reach a balanced conclusion. Use an academic, impersonal style (no I or we).\n\nSource A: press release from the Calden Institute.\n\"Memory-training app doubles recall in older adults. In a study of 120 volunteers aged 65 to 80, those who used the Mnemo app for four weeks recalled on average twice as many words from a list as they had at the start. 'This is a breakthrough,' said the app's lead designer.\"\n\nSource B: comment by an independent statistician.\n\"The study had no control group, so it is impossible to say how much of the improvement was due to the app and how much to practice: people score better on any memory test the second time. Volunteers were recruited through an advertisement for the app. Twenty-two of the 120 dropped out and were left out of the results. No follow-up was done after the four weeks.\"",
+      "register": "academic",
+      "minWords": 250,
+      "maxWords": 300,
+      "points": [
+        "The claim in Source A and the criticisms in Source B",
+        "Correlation, causation or a practice effect, explained in your own words",
+        "At least two methodological limitations",
+        "A hedged judgement on how far the claim can be believed",
+        "A recommendation for better evidence"
+      ],
+      "phrases": [
+        "The press release claims that ...",
+        "By contrast, the statistician points out that ...",
+        "It is possible that ... may account for ...",
+        "The findings cannot be generalised to ...",
+        "Taken together, ...",
+        "It would be premature to conclude that ..."
+      ],
+      "targetWords": [
+        "practice effect",
+        "attrition",
+        "representative",
+        "quantify",
+        "warrant",
+        "credence"
+      ],
+      "sample": "The two sources offer sharply different assessments of the same study. The press release from the Calden Institute reports that 120 volunteers aged 65 to 80 recalled twice as many words after four weeks of using the Mnemo app, and its designer calls the result a breakthrough. The independent statistician, by contrast, argues that the figures say little about the app itself.\n\nThe statistician's criticisms are persuasive. Because there was no control group, it is impossible to separate the effect of the app from a practice effect: people usually score higher when they repeat a memory test. In addition, the volunteers were recruited through an advertisement for the app, so they were probably more motivated than older adults in general, and the sample is unlikely to be representative. Attrition is a further problem. Twenty-two of the 120 participants dropped out and were excluded from the results, and if they were the people who benefited least, the average improvement would be overstated. Finally, without a follow-up it is unknown whether any gain lasted.\n\nNone of this shows that the app is useless. The improvement may be partly genuine. However, the evidence as reported is too weak to warrant the claim of a breakthrough, and the press release deserves little credence until the study is better designed. Taken together, the sources suggest that a randomised comparison with an active control group, a larger and more varied sample, and a follow-up several months later would be needed before the effect could be quantified with any confidence."
+    },
+    "speaking": {
+      "id": "t-reviewer",
+      "type": "roleplay",
+      "prompt": "Roleplay. You are a peer reviewer for a scientific journal. The editor has asked for your recommendation on a manuscript. The study (invented) claims that a \"gratitude diary\" app reduces anxiety. It surveyed 300 app users, who rated their anxiety on the first day and again after six weeks. Their scores fell on average by about a fifth. There was no comparison group, 40 per cent of the users did not complete the second survey, and the authors work for the company that makes the app.\n\nGive your recommendation (accept, revise or reject) for about 90 seconds, explaining your reasons as an expert would. Use impersonal structures and the language of evidence.",
+      "points": [
+        "Your overall recommendation",
+        "The main strength of the study",
+        "Two limitations and what they mean for the conclusions",
+        "The language of evidence (suggest, fail to support, tenuous, correlation versus causation)",
+        "What the authors should do to improve the study"
+      ],
+      "phrases": [
+        "My recommendation would be to ...",
+        "The data are consistent with ..., but ...",
+        "It is not clear whether ...",
+        "The authors would need to ...",
+        "This does not necessarily mean that ...",
+        "On balance, ..."
+      ],
+      "targetWords": [
+        "attrition",
+        "confounding variable",
+        "representative",
+        "tenuous",
+        "warrant",
+        "replicate"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 90,
+      "sample": "My recommendation would be major revision. The paper addresses a worthwhile question, and the sample of 300 users is reasonably large. However, the evidence does not yet warrant the conclusion that the app reduces anxiety. First, there is no comparison group, so the fall in scores of about a fifth may simply reflect time passing or a practice effect: people often report less anxiety when they are asked a second time. Second, 40 per cent of the users did not complete the second survey, and attrition on that scale is a serious concern, because the people who dropped out may be those who were not helped. The result may therefore be overstated. It is also worth noting that the authors work for the company that makes the app. That does not mean the work is flawed, but it makes independent replication more important. The authors would need to add a control group and report the dropouts, and until then the link between the app and anxiety remains tenuous."
+    },
+    "questions": [
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "Because the results were ___, the committee decided to delay its decision until more data were available.",
+        "answers": [
+          "equivocal"
+        ],
+        "options": [
+          "seminal",
+          "robust",
+          "pronounced",
+          "equivocal"
+        ],
+        "explanation": "Equivocal results do not point clearly to one conclusion."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "A \"spurious correlation\" is one that",
+        "options": [
+          "is very strong and has been replicated often",
+          "appears in the data but has no genuine causal connection",
+          "is measured over a long period of time",
+          "is too small to be noticed"
+        ],
+        "answer": 1,
+        "explanation": "Spurious = not genuine, even though it looks real."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The researchers tried to ___ the effect in numbers, but it proved difficult to measure.",
+        "answers": [
+          "quantify"
+        ],
+        "explanation": "Quantify = express as an exact number."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "Years of schooling are often used as a ___ for social class, although the link is imperfect.",
+        "answers": [
+          "proxy"
+        ],
+        "options": [
+          "cohort",
+          "conjecture",
+          "proxy",
+          "anomaly"
+        ],
+        "explanation": "A proxy stands in for something that is hard to measure directly."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The success of the whole project ___ on a single assumption about funding.",
+        "answers": [
+          "hinges"
+        ],
+        "options": [
+          "hinges",
+          "underpins",
+          "warrants",
+          "posits"
+        ],
+        "explanation": "Hinge on = depend completely on."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The mineral is believed ___ been formed more than a billion years ago.",
+        "answers": [
+          "to have"
+        ],
+        "options": [
+          "to have",
+          "to be",
+          "having",
+          "be"
+        ],
+        "explanation": "Personal passive + to have + past participle for an earlier time."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "There is believed",
+          "to have",
+          "a connection",
+          "between the two species."
+        ],
+        "wrongIndex": 1,
+        "correction": "to be",
+        "explanation": "After there, use to be (or to have been) to say that something exists: There is believed to be a connection."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "These evidences suggests that the drug works.",
+        "answers": [
+          "This evidence suggests that the drug works.",
+          "These findings suggest that the drug works."
+        ],
+        "explanation": "Evidence is uncountable: this evidence suggests. Alternatively use a countable noun such as findings."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence without I. Begin with \"The sample\".",
+        "sentence": "I think the sample is too small to be reliable.",
+        "answers": [
+          "The sample appears to be too small to be reliable.",
+          "The sample seems to be too small to be reliable."
+        ],
+        "explanation": "Use appear / seem + to be, with the sample as the subject."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence so that it does not claim causation. Begin with \"Sleep loss\".",
+        "sentence": "Sleep loss causes poor exam results.",
+        "answers": [
+          "Sleep loss is associated with poor exam results.",
+          "Sleep loss is linked to poor exam results.",
+          "Sleep loss is correlated with poor exam results."
+        ],
+        "explanation": "Use a correlational phrase: is associated with / linked to / correlated with."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "In the invented region of Vellmoor, towns with more nesting storks also record more births. What is the most likely explanation?",
+        "options": [
+          "Storks bring the babies",
+          "Babies attract storks to a town",
+          "A confounding variable, such as the size of the towns",
+          "Births cause storks to build nests"
+        ],
+        "answer": 2,
+        "explanation": "Larger towns can be expected to have both more nesting sites for storks and more births: a third factor, size, may explain both without any causal link."
+      },
+      {
+        "type": "mcq",
+        "skill": "pronunciation",
+        "prompt": "Which shows the correct stress in \"methodology\"?",
+        "options": [
+          "METHodology",
+          "methoDOLogy",
+          "meTHODology",
+          "methodoLOGy"
+        ],
+        "answer": 1,
+        "explanation": "In words ending in -ology, the main stress falls on the -ol-: methoDOLogy."
+      }
+    ]
+  }
+}

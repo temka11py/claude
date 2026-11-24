@@ -1,0 +1,3709 @@
+{
+  "id": "c1-06",
+  "level": "C1",
+  "order": 6,
+  "title": "Technology Ethics & AI",
+  "topic": "Technology Ethics",
+  "description": "Debate the ethics of technology and AI: read and listen to balanced arguments about algorithms, privacy and regulation, speculate precisely about what might have happened or may happen, and build persuasive arguments with strong, natural collocations.",
+  "objectives": [
+    {
+      "text": "Read a long, balanced article on algorithmic decision-making, data and accountability, and identify the arguments, the proposals and the writer's attitude",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Speculate about the past, the present and the future with graded certainty: must have, may well have, can't possibly have, would have been, might conceivably, and formal hypotheticals with were it to",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Follow a radio debate on regulating AI and recognise each speaker's position, concessions and rebuttals",
+      "skills": [
+        "listening"
+      ]
+    },
+    {
+      "text": "Take part in a structured debate and a case discussion, using precise speculation and strong collocations",
+      "skills": [
+        "speaking",
+        "grammar"
+      ]
+    },
+    {
+      "text": "Use verb-noun, adjective-noun and adverb-adjective collocations (pose a threat, raise concerns, deeply flawed, widespread adoption) instead of weak \"very + adjective\" phrases",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Use technology-ethics, privacy and regulation vocabulary (opaque, liability, audit, moratorium, overreach, stringent, allay) accurately",
+      "skills": [
+        "vocabulary",
+        "writing"
+      ]
+    },
+    {
+      "text": "Write a persuasive essay and a synthesis that take a clear position on a technology issue and answer the opposing view",
+      "skills": [
+        "writing",
+        "reading"
+      ]
+    },
+    {
+      "text": "Use weak forms and stress to speak modal perfects naturally (must've, could've, can't have)",
+      "skills": [
+        "pronunciation",
+        "listening"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Advanced speculation: the certainty scale for the past (must have, will have, may well have, might conceivably have, can't possibly have), continuous and passive modal perfects, would have been for informed reconstruction, future speculation (may well, might conceivably, is bound to, stands to), and formal inverted hypotheticals (were it to, should, had)",
+      "Strong collocations: verb-noun (pose a threat, raise concerns, strike a balance), adjective-noun (widespread adoption, legitimate concern, blanket ban), adverb-adjective (deeply flawed, highly sensitive, ethically questionable), and ways to avoid weak \"very + adjective\""
+    ],
+    "vocabulary": [
+      "data, privacy and algorithms (opaque, profiling, anonymise, discriminatory, liability, deploy, pervasive, monetise, audit, harvest, malicious, black box)",
+      "speculating about technology (augment, proliferation, advent, far-reaching, unfettered, inadvertently, precautionary, dehumanise, foreseeable)",
+      "regulation and policy (lobby, overreach, moratorium, curtail, mandate, self-regulation, red tape, infringe, stringent)",
+      "argument and evaluation (allay, mounting, blanket, tighten, hallucination, monopoly, minefield, double-edged, grave)"
+    ],
+    "reading": "A long, balanced feature on algorithmic decision-making, and an editorial on workplace monitoring in the test",
+    "listening": "A radio debate on whether to regulate AI now or wait, and an interview about a data-protection investigation in the test",
+    "speaking": "A case discussion that speculates about a data leak, a structured debate on regulating AI, and a short presentation on the future of a technology in the test",
+    "writing": "A persuasive essay on a proposed ban on automated decision-making, and a synthesis of two sources on workplace monitoring in the test",
+    "pronunciation": "Weak forms and stress in modal perfects: must've, could've, can't have, may well have been"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "advanced-speculation",
+      "title": "Advanced speculation: graded certainty, modal perfects and \"were it to...\"",
+      "level": "C1",
+      "summary": "At C1 you do not just say \"maybe\" or \"probably\". You grade your certainty precisely: must have, will have, may well have, might conceivably have, can't possibly have for the past; may well, might conceivably, is bound to for the future; and formal inverted hypotheticals (were it to, should, had) when you imagine what a technology could do.",
+      "structure": [
+        "The certainty scale for the past. Almost certain: must have + past participle (The files must have been copied before the alarm went off); will have is a confident British variant for identifying something (That'll have been the update). Probable: may well have, could well have, is likely to have (The error may well have been introduced in the last update). Open possibility: may / might / could have (It might have been a software fault). Remote possibility: might conceivably have, could just possibly have, might just have (The data might conceivably have been copied by a former employee). Almost certainly not: can't have, couldn't have, and the emphatic can't possibly have / couldn't possibly have (The engineers can't possibly have known).",
+        "Impossible vs unlikely: can't / couldn't have means \"I am sure it did not happen\" because it is logically impossible. may not / might not have means \"it is possible that it did not happen\". Compare: She can't have seen the warning (it was never sent) and She might not have seen the warning (perhaps it went to her spam folder). In careful British English, use can't have, not mustn't have, for negative deduction.",
+        "Continuous, passive and stative forms. Use may well have been + -ing for an activity that was in progress (The company may well have been collecting location data for years). Use a passive modal perfect when the agent is unknown or unimportant (The records may have been deleted). Do not put stative verbs (know, believe, own, have) in the continuous: The company may have known about the flaw, not may have been knowing.",
+        "Would have been for informed reconstruction. When you place something in a period you cannot check, or identify a person or thing from general knowledge, you can use would have been: That would have been around 2015, before the rules changed. A programmer of that era would have worked on a very small machine. It sounds informed and slightly formal, whereas must have been is a deduction from evidence in front of you. This is not the third conditional, where would have refers to an unreal past result.",
+        "Speculating about the present and future. Present: may well be, might conceivably be, can't possibly be (The server may well be down). Future: may well (probable), might conceivably / could conceivably (remote), is bound to / is liable to / stands to (The system is liable to fail under heavy load; the firm stands to lose its licence), there is every chance that, it would not surprise me if, in all likelihood, for all we know. Future perfect for a confident prediction: By 2040 most routine approvals will have been automated; add may well to soften it.",
+        "Formal inverted hypotheticals. Drop if and invert: Were it to + infinitive (hypothetical, unlikely future), Should + subject + infinitive (a possible event), Had + subject + past participle (unreal past). Were the company to disclose the breach, trust would recover. Should the system fail, staff will switch to manual control. Had the engineers tested it on older users, the bias would have been found. Negatives: Were it not to work, ...; Had it not been for the audit, ... (never Weren't it to). These are formal and typical of reports, speeches and quality writing.",
+        "Hedging adverbs and fixed frames that add precision: presumably, conceivably, arguably, just possibly, for all we know, it is just conceivable that. Do not stack two hedges that mean the same thing (may well probably), and match the time: for the present use may be (not may have been).",
+        "Register and sound. Written reports prefer it is possible that or the full forms; speech uses weak forms: must've, could've, can't have. Never write must of, could of, would of."
+      ],
+      "usage": [
+        {
+          "use": "Deducing what must have happened from evidence you have",
+          "example": "The log shows that the account was opened at three in the morning, so it must have been an automated script."
+        },
+        {
+          "use": "Ruling out a possibility with emphasis",
+          "example": "The developers can't possibly have known that the tool would be used to track journalists."
+        },
+        {
+          "use": "Saying something is probable but unproven",
+          "example": "The fault may well have been introduced when the software was last updated."
+        },
+        {
+          "use": "Mentioning a remote possibility you cannot exclude",
+          "example": "The images might conceivably have been scraped from public websites, but the company has not said so."
+        },
+        {
+          "use": "Reconstructing a past situation from general knowledge",
+          "example": "The first speech-recognition systems would have been painfully slow by today's standards."
+        },
+        {
+          "use": "Imagining an unlikely future event in formal writing",
+          "example": "Were it to emerge that the model had been trained on private messages, public trust would be seriously damaged."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The breach must have been discovered quickly, because the company shut down its servers within an hour.",
+          "note": "Strong deduction from evidence (the quick shutdown)."
+        },
+        {
+          "en": "The delivery drone may well have been blown off course, although the investigators have not ruled out a software error.",
+          "note": "May well = probable; the second clause leaves other explanations open."
+        },
+        {
+          "en": "A rogue employee might conceivably have copied the files, but nothing in the audit points that way.",
+          "note": "Might conceivably = a remote possibility the speaker is not really expecting."
+        },
+        {
+          "en": "The designers can't possibly have intended the system to reject so many older applicants.",
+          "note": "Emphatic: the speaker is sure that this was not the designers' intention."
+        },
+        {
+          "en": "The company may well have been selling anonymised location data for years before anyone noticed.",
+          "note": "Continuous perfect: an activity over a period of time."
+        },
+        {
+          "en": "That would have been around the time the first smart speakers appeared, so people had not yet thought about the privacy implications.",
+          "note": "Would have been: informed reconstruction of a period."
+        },
+        {
+          "en": "Were the regulator to publish its findings, several firms would almost certainly face legal action.",
+          "note": "Inversion with were + subject + to-infinitive; formal and hypothetical."
+        },
+        {
+          "en": "Should the system fail, a human operator will take over immediately.",
+          "note": "Should + subject + infinitive: a possible event, with a real, practical result."
+        }
+      ],
+      "contrast": {
+        "with": "Basic modals of deduction (b2-06) and ordinary conditionals",
+        "pairs": [
+          {
+            "a": "The data might have been stolen.",
+            "b": "The data may well have been stolen.",
+            "why": "Might have leaves the possibility open. May well have shows that the speaker thinks it is probable, even though it is not proved."
+          },
+          {
+            "a": "She couldn't have seen the warning.",
+            "b": "She might not have seen the warning.",
+            "why": "Couldn't have: I am sure she did not see it. Might not have: perhaps she did not see it; I do not know."
+          },
+          {
+            "a": "That must have been in 2012.",
+            "b": "That would have been in 2012.",
+            "why": "Must have is a strong deduction from evidence. Would have is an informed reconstruction from general knowledge, and it sounds more tentative and more formal."
+          },
+          {
+            "a": "If the system fails, we will shut it down.",
+            "b": "Were the system to fail, we would shut it down.",
+            "why": "Were it to is formal and treats the event as unlikely and hypothetical. The if form with the present tense treats failure as a real possibility."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The hacker mustn't have known the password.",
+          "right": "The hacker can't have known the password.",
+          "why": "For negative deduction about the past, British English uses can't have or couldn't have. Mustn't have is avoided in careful writing."
+        },
+        {
+          "wrong": "The company may have been knowing about the flaw for years.",
+          "right": "The company may have known about the flaw for years.",
+          "why": "Know is a stative verb and is not used in the continuous, even in modal perfects."
+        },
+        {
+          "wrong": "The employee must have been being monitored.",
+          "right": "The employee must have been monitored.",
+          "why": "Have been being is very awkward. Use the passive modal perfect (must have been monitored)."
+        },
+        {
+          "wrong": "Was the company to refuse, the regulator would act.",
+          "right": "Were the company to refuse, the regulator would act.",
+          "why": "The inverted form of the hypothetical is always were, even with a singular subject, and it is followed by to + infinitive."
+        },
+        {
+          "wrong": "The error may well probably have been an accident.",
+          "right": "The error may well have been an accident.",
+          "why": "Do not stack hedges. May well already means probable, so probably is repeated information."
+        },
+        {
+          "wrong": "The server might have been down at the moment.",
+          "right": "The server might be down at the moment.",
+          "why": "At the moment refers to the present, so use might be. Use the perfect infinitive only for a time before now."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "The log shows the door opened at three in the morning, and nobody was in the building. The speaker is almost certain: \"It ___ an automated script.\"",
+          "options": [
+            "can't have been",
+            "might not have been",
+            "must have been",
+            "should have been"
+          ],
+          "answer": 2,
+          "explanation": "Must have been is the strong deduction from evidence. Can't have been would mean the opposite, and the other two options do not express certainty."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The engineers ___ possibly have known that the tool would be misused; nobody had ever tried it that way before.",
+          "answers": [
+            "can't",
+            "couldn't"
+          ],
+          "options": [
+            "can't",
+            "mustn't",
+            "needn't",
+            "should"
+          ],
+          "explanation": "Can't possibly have is the emphatic way to say that something was impossible."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence shows that the speaker thinks the explanation is probable but not proved?",
+          "options": [
+            "The leak can't have come from inside the company.",
+            "The leak might conceivably have come from inside the company.",
+            "The leak will have come from inside the company, as we have proved.",
+            "The leak may well have come from inside the company."
+          ],
+          "answer": 3,
+          "explanation": "May well have = probable. Might conceivably is a remote possibility, and can't have is almost certainly not."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each phrase with the degree of certainty it expresses.",
+          "pairs": [
+            [
+              "must have been",
+              "almost certain"
+            ],
+            [
+              "may well have been",
+              "probable"
+            ],
+            [
+              "might conceivably have been",
+              "remote possibility"
+            ],
+            [
+              "can't have been",
+              "almost certainly not"
+            ]
+          ],
+          "explanation": "Must = almost certain; may well = probable; might conceivably = remote; can't = almost certainly not."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "The company",
+            "may have been knowing",
+            "about the flaw",
+            "for several years."
+          ],
+          "wrongIndex": 1,
+          "correction": "may have known",
+          "explanation": "Know is stative and cannot be used in the continuous form."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "___ the regulator to publish its findings, the firm would lose many customers.",
+          "answers": [
+            "Were"
+          ],
+          "options": [
+            "Was",
+            "Were",
+            "Had",
+            "Did"
+          ],
+          "explanation": "The formal inverted hypothetical is Were + subject + to + infinitive."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "The analyst may well have been using the tool for months.",
+          "explanation": "May well have been + -ing: a probable activity over a period of time.",
+          "distractors": [
+            "must",
+            "being"
+          ]
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence expresses the weakest possibility?",
+          "options": [
+            "The files must have been copied by a visitor.",
+            "The files might conceivably have been copied by a visitor.",
+            "The files may well have been copied by a visitor.",
+            "The files will have been copied by a visitor."
+          ],
+          "answer": 1,
+          "explanation": "Might conceivably is the most remote option on the certainty scale."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The database was fully encrypted, so the thieves ___ possibly have read it. (certain they could not)",
+          "answers": [
+            "can't",
+            "couldn't",
+            "cannot"
+          ],
+          "explanation": "Can't / couldn't possibly have: emphatic deduction that something was impossible."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The hacker mustn't have known about the weakness, because he never used it.",
+          "answers": [
+            "The hacker can't have known about the weakness, because he never used it.",
+            "The hacker couldn't have known about the weakness, because he never used it."
+          ],
+          "explanation": "Negative deduction about the past uses can't have or couldn't have."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the keyword.",
+          "sentence": "It is just about possible that the files were copied by an employee.",
+          "answers": [
+            "The files might conceivably have been copied by an employee.",
+            "The files could conceivably have been copied by an employee.",
+            "The files may conceivably have been copied by an employee."
+          ],
+          "explanation": "Modal + conceivably + have + past participle (passive here).",
+          "keyword": "conceivably"
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence in a formal style, beginning with the word given.",
+          "sentence": "If the company published its source code, rivals could copy it.",
+          "answers": [
+            "Were the company to publish its source code, rivals could copy it."
+          ],
+          "explanation": "Inverted hypothetical: Were + subject + to + infinitive.",
+          "keyword": "Were"
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the keyword. The speaker is almost certain.",
+          "sentence": "I am almost certain that the update caused the crash.",
+          "answers": [
+            "The update must have caused the crash."
+          ],
+          "explanation": "Almost certain deduction about the past: must have + past participle.",
+          "keyword": "must"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "strong-collocations",
+      "title": "Strong collocations: verb-noun, adjective-noun and adverb-adjective",
+      "level": "C1",
+      "summary": "Collocations are words that natives combine automatically: we pose a threat (not make one) and raise concerns (not rise them). Strong collocations make writing and speech sound natural and precise, and they replace weak phrases such as very bad, very big or very worried.",
+      "structure": [
+        "Verb + noun. Threats and risks: pose a threat / a risk / a challenge / a danger. Worries: raise concerns, voice concerns, address concerns, allay fears, cast doubt on. Debate: spark a debate, fuel speculation, hold a debate, settle the matter. Rules and laws: impose a ban / restrictions / a fine, tighten the rules, pass / enact legislation, breach a rule, meet a standard, face scrutiny. Balance and benefit: strike a balance, reap the benefits, bear responsibility, draw a distinction, shed light on, take precautions.",
+        "Adjective + noun. Concern and pressure: legitimate / serious / grave concern, mounting pressure, mounting evidence. Debate: a heated / fierce debate, a public outcry. Rules: stringent regulation, a blanket ban, sweeping powers, a tight deadline. Technology: widespread adoption, widespread use, rapid advances, unintended consequences, hidden costs, tangible benefits, unchecked power, a vested interest, an ethical dilemma, an ethical minefield.",
+        "Adverb + adjective. Degree adverbs are not interchangeable: deeply flawed / divided / troubling / concerned; highly sensitive / unlikely / effective / controversial; fundamentally flawed / different; hugely popular / influential / controversial; increasingly sophisticated / common; widely available / used / criticised / regarded; bitterly divided / disappointed; strongly opposed / criticised; perfectly legitimate / reasonable / possible; wholly / utterly inadequate / unacceptable; ethically questionable; hopelessly outdated; vastly different / superior.",
+        "Avoiding weak \"very + adjective\". Three tools: (1) a stronger single adjective (very bad becomes harmful or disastrous; very big becomes vast or immense; very important becomes crucial or vital; very worried becomes alarmed; very sure becomes convinced); (2) a collocating adverb (deeply flawed, highly unlikely, hugely influential); (3) a noun phrase (a serious risk, a grave concern). The best choice depends on the noun or adjective, so learn the pairs as units.",
+        "Absolute (non-gradable) adjectives such as impossible, essential, unique, devastating, enormous and perfect do not take very. Use completely, utterly, absolutely or virtually: virtually impossible, utterly devastating, absolutely essential. With absolute adjectives, quite can mean completely (quite impossible, quite unique). Gradable adjectives (flawed, concerned, sensitive) take degree adverbs, but only the ones that collocate.",
+        "Quantifying noun phrases are collocations too: a raft of regulations, a wealth of data, a flood of complaints, a wave of protests, a growing body of evidence, a string of failures.",
+        "Collocations are learned, not logical. The same idea uses different words in different pairs (heavy traffic, strong coffee, tight regulation, heated debate), and a dictionary or a corpus is the best check. Learn each collocation inside a whole sentence, and note the preposition: tighten the rules on, a ban on, concern about / over, a threat to."
+      ],
+      "usage": [
+        {
+          "use": "Describing a risk or danger precisely",
+          "example": "Unregulated data brokers pose a serious threat to personal privacy."
+        },
+        {
+          "use": "Expressing worry in a measured, formal way",
+          "example": "Several researchers have raised concerns about the accuracy of the software."
+        },
+        {
+          "use": "Describing how widely a technology is used",
+          "example": "The widespread adoption of home assistants has changed what people consider private."
+        },
+        {
+          "use": "Criticising an argument or a system strongly but precisely",
+          "example": "The report is deeply flawed: its sample was too small and its questions were leading."
+        },
+        {
+          "use": "Replacing very + adjective with a collocating adverb",
+          "example": "It is highly unlikely that the model will ever be completely free of errors."
+        },
+        {
+          "use": "Weighing up a policy",
+          "example": "Lawmakers must strike a balance between security and the right to privacy."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Facial recognition poses a threat to anonymity in public spaces.",
+          "note": "Pose a threat / a risk / a challenge: not make a threat or give a threat."
+        },
+        {
+          "en": "Critics have raised legitimate concerns about the way the data is stored.",
+          "note": "Raise (transitive, with an object) concerns; legitimate concerns are ones that are reasonable."
+        },
+        {
+          "en": "The decision sparked a fierce debate between privacy campaigners and the police.",
+          "note": "Spark a debate; fierce / heated debate."
+        },
+        {
+          "en": "A blanket ban on automated tools would have far-reaching consequences.",
+          "note": "Blanket ban and far-reaching consequences are fixed adjective + noun pairs."
+        },
+        {
+          "en": "The testing procedure was deeply flawed, and the results are therefore hugely misleading.",
+          "note": "Deeply flawed and hugely misleading are adverb + adjective collocations."
+        },
+        {
+          "en": "It would be virtually impossible to enforce the law across hundreds of platforms.",
+          "note": "Virtually (not very) with the absolute adjective impossible."
+        },
+        {
+          "en": "The company faces mounting pressure to publish the results of its safety tests.",
+          "note": "Mounting pressure; also face pressure."
+        }
+      ],
+      "contrast": {
+        "with": "Weak \"very + adjective\" phrases",
+        "pairs": [
+          {
+            "a": "This is a very bad idea.",
+            "b": "This is a fundamentally flawed idea.",
+            "why": "Fundamentally flawed says what kind of badness (the basic design is wrong). Very bad only gives intensity."
+          },
+          {
+            "a": "Parents are very worried about the app.",
+            "b": "Parents are deeply concerned about the app.",
+            "why": "Deeply concerned is a stronger, more formal collocation. The adjective concerned is the usual partner of deeply in news writing."
+          },
+          {
+            "a": "The data is very private.",
+            "b": "The data is highly sensitive.",
+            "why": "Highly sensitive is the fixed collocation for information that needs protection, and it is more precise than very private."
+          },
+          {
+            "a": "It is very impossible to monitor everyone.",
+            "b": "It is virtually impossible to monitor everyone.",
+            "why": "Impossible is an absolute adjective and cannot take very. Virtually means almost, which is what the speaker really means."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The new law raises a threat to privacy.",
+          "right": "The new law poses a threat to privacy.",
+          "why": "The collocation is pose a threat. Raise goes with concerns, questions and awareness."
+        },
+        {
+          "wrong": "Many experts rise concerns about facial recognition.",
+          "right": "Many experts raise concerns about facial recognition.",
+          "why": "Rise is intransitive and has no object (prices rise). Raise takes an object (raise concerns)."
+        },
+        {
+          "wrong": "The rule is very impossible to enforce.",
+          "right": "The rule is virtually impossible to enforce.",
+          "why": "Absolute adjectives do not take very. Use virtually, practically or quite."
+        },
+        {
+          "wrong": "The study is strongly flawed.",
+          "right": "The study is deeply flawed.",
+          "why": "Flawed collocates with deeply and fundamentally, not strongly. Strongly goes with verbs and attitudes: strongly criticised, strongly opposed."
+        },
+        {
+          "wrong": "There was a heavy debate in parliament.",
+          "right": "There was a heated debate in parliament.",
+          "why": "Debates are heated, fierce or lively. Heavy goes with traffic, rain and regulation."
+        },
+        {
+          "wrong": "The widely adoption of cameras worries residents.",
+          "right": "The widespread adoption of cameras worries residents.",
+          "why": "Use the adjective widespread before a noun; the adverb widely goes before a participle (widely adopted)."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Complete the collocation: Unregulated data brokers ___ a serious threat to privacy.",
+          "options": [
+            "make",
+            "raise",
+            "give",
+            "pose"
+          ],
+          "answer": 3,
+          "explanation": "The fixed verb for threat, risk and challenge is pose."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Researchers have ___ concerns about how the system treats minority groups.",
+          "answers": [
+            "raised"
+          ],
+          "options": [
+            "raised",
+            "risen",
+            "made",
+            "lifted"
+          ],
+          "explanation": "Raise concerns is the collocation. Risen is the participle of the intransitive verb rise."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which adverb best completes the sentence? The privacy policy was ___ misleading, and many users did not understand it.",
+          "options": [
+            "strongly",
+            "heavily",
+            "highly",
+            "strictly"
+          ],
+          "answer": 2,
+          "explanation": "Highly misleading is the usual collocation. Strongly, heavily and strictly do not fit this adjective naturally."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match the verbs and nouns to make strong collocations.",
+          "pairs": [
+            [
+              "strike",
+              "a balance"
+            ],
+            [
+              "impose",
+              "a fine"
+            ],
+            [
+              "spark",
+              "a debate"
+            ],
+            [
+              "meet",
+              "a standard"
+            ]
+          ],
+          "explanation": "Strike a balance, impose a fine, spark a debate and meet a standard are fixed verb-noun pairs."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains the mistake.",
+          "segments": [
+            "The measure is",
+            "very impossible",
+            "to enforce",
+            "across the whole country."
+          ],
+          "wrongIndex": 1,
+          "correction": "virtually impossible",
+          "explanation": "Impossible is an absolute adjective; use virtually, practically or almost."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which phrase is the most natural collocation?",
+          "options": [
+            "high regulations",
+            "hard regulations",
+            "sharp regulations",
+            "stringent regulations"
+          ],
+          "answer": 3,
+          "explanation": "Stringent regulations (or controls) is the strong collocation. The other options are not natural."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The ___ adoption of mobile payments has changed how people think about cash.",
+          "answers": [
+            "widespread"
+          ],
+          "options": [
+            "widely",
+            "widespread",
+            "wideness",
+            "widen"
+          ],
+          "explanation": "Widespread is the adjective before the noun adoption. Widely is an adverb."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Choose the best replacement for \"very sure\" in this sentence: Investigators are very sure that the failure was not deliberate.",
+          "options": [
+            "certainty",
+            "heavily sure",
+            "convinced",
+            "highly sure"
+          ],
+          "answer": 2,
+          "explanation": "A single stronger adjective (convinced) is the natural replacement for very sure."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The company's refusal to answer questions has ___ doubt on its claims. (verb)",
+          "answers": [
+            "cast",
+            "thrown"
+          ],
+          "explanation": "Cast doubt on (or throw doubt on) is the collocation."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "The new law raises a threat to the privacy of children.",
+          "answers": [
+            "The new law poses a threat to the privacy of children."
+          ],
+          "explanation": "Pose a threat is the fixed verb-noun collocation."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Correct the sentence.",
+          "sentence": "It is very impossible to check every message.",
+          "answers": [
+            "It is virtually impossible to check every message.",
+            "It is practically impossible to check every message.",
+            "It is almost impossible to check every message.",
+            "It is quite impossible to check every message.",
+            "It is impossible to check every message."
+          ],
+          "explanation": "Impossible is absolute; use virtually, practically, almost or quite, or no adverb."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the keyword. Do not use very.",
+          "sentence": "The report is very bad because its basic method is wrong.",
+          "answers": [
+            "The report is fundamentally flawed.",
+            "The report is deeply flawed.",
+            "The report is fundamentally flawed because its basic method is wrong.",
+            "The report is deeply flawed because its basic method is wrong.",
+            "The report is seriously flawed.",
+            "The report is seriously flawed because its basic method is wrong."
+          ],
+          "explanation": "Fundamentally / deeply / seriously flawed replaces very bad.",
+          "keyword": "flawed"
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the keyword.",
+          "sentence": "Many people feel increasing pressure to share their data.",
+          "answers": [
+            "Many people feel mounting pressure to share their data.",
+            "Many people are under mounting pressure to share their data."
+          ],
+          "explanation": "Mounting pressure is the adjective + noun collocation.",
+          "keyword": "mounting"
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "modal-perfects-weak-forms",
+      "title": "Modal perfects in speech: weak \"have\" and stress for certainty",
+      "category": "weak_forms",
+      "explanation": "In natural speech, have in a modal perfect is almost always weak: /əv/ or /ə/, never /hæv/. So must have been sounds like \"must-uv-been\", and this is why many learners write must of by mistake. The modal itself carries the stress when you want to show how certain you are: IT can't have been him (I am sure), but it might have been him (open). The negative modals are strongly stressed: CAN'T and COULDN'T are never swallowed. In a longer phrase such as may well have been, stress falls on well, which carries the idea of probability. In British English can't is /kɑːnt/.",
+      "items": [
+        {
+          "display": "must've /ˈmʌst əv/",
+          "say": "It must have been a mistake.",
+          "tip": "Stress must; have is weak: /əv/. Always write must have (or must've), never must of."
+        },
+        {
+          "display": "could've /ˈkʊd əv/",
+          "say": "They could have noticed the error earlier.",
+          "tip": "Could is /kʊd/ and have is /əv/, so the whole phrase sounds like one word: could-uv."
+        },
+        {
+          "display": "can't have /ˈkɑːnt əv/ (BrE)",
+          "say": "She can't have known about the leak.",
+          "tip": "Give can't a long, clear vowel in British English /kɑːnt/ and a full stress. A weak can't sounds like can."
+        },
+        {
+          "display": "couldn't possibly have /ˈkʊdnt ˈpɒsəbli əv/",
+          "say": "They couldn't possibly have known.",
+          "tip": "Stress couldn't and pos-: couldn't POSsibly have. Have stays weak."
+        },
+        {
+          "display": "may well have been /meɪ ˈwel əv bɪn/",
+          "say": "The error may well have been human.",
+          "tip": "Well is the stressed word. Been is weak /bɪn/ in British English."
+        },
+        {
+          "display": "would've been /ˈwʊd əv bɪn/",
+          "say": "That would have been in the nineties.",
+          "tip": "Said quickly, would have been sounds like would-uv-bin. Keep the stress on would and on the time phrase."
+        },
+        {
+          "display": "might conceivably have /maɪt kənˈsiːvəbli əv/",
+          "say": "It might conceivably have been a mistake.",
+          "tip": "The stress falls on -SEEV- in conceivably. Say it with a slight pause after might to sound tentative."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "The system can't possibly have known that the data was private.",
+          "stress": "The SYStem CAN'T POSsibly have KNOWN that the DAta was PRIvate.",
+          "tip": "Stress can't and possibly strongly. Have is weak.",
+          "difficult": [
+            "possibly",
+            "can't have"
+          ]
+        },
+        {
+          "text": "The leak may well have been caused by an old password.",
+          "stress": "The LEAK may WELL have been CAUSED by an old PASSword.",
+          "tip": "Stress well, caused and password. May and have are weak.",
+          "difficult": [
+            "may well have",
+            "caused"
+          ]
+        },
+        {
+          "text": "It must have been an automated script, because no human could type that fast.",
+          "stress": "It MUST have been an AUtomated SCRIPT, because no HUman could TYPE that FAST.",
+          "tip": "Must carries the certainty. Could is weak /kəd/ here because it is not the focus.",
+          "difficult": [
+            "must have been",
+            "automated"
+          ]
+        },
+        {
+          "text": "Were the company to publish the results, trust would be restored.",
+          "stress": "WERE the COMpany to PUBlish the reSULTS, TRUST would be reSTORED.",
+          "tip": "Were begins the sentence with stress; to is weak /tə/. Pause briefly after results.",
+          "difficult": [
+            "were the",
+            "restored"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "must have",
+          "spoken": "must've /ˈmʌstəv/",
+          "note": "Never write must of; it only sounds like that."
+        },
+        {
+          "written": "could have been",
+          "spoken": "could've been /ˈkʊdəv bɪn/",
+          "note": "Weak have; been is /bɪn/ in British English."
+        },
+        {
+          "written": "would have",
+          "spoken": "would've /ˈwʊdəv/",
+          "note": "Common in speech and informal writing; use the full form in formal reports."
+        },
+        {
+          "written": "can't have",
+          "spoken": "can't have /ˈkɑːnt əv/",
+          "note": "Strong stress on can't in British English; there is no standard written contraction of can't + have."
+        },
+        {
+          "written": "might have",
+          "spoken": "might've /ˈmaɪtəv/",
+          "note": "Spoken contraction; the written form might've is informal."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1-06-l1",
+      "title": "Inside the black box: who answers for the algorithm?",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Use 12 precise words for data, algorithms and accountability (opaque, profiling, anonymise, liability, audit, black box...)",
+        "Follow a long, balanced feature on algorithmic decision-making and identify its structure and the writer's attitude",
+        "Explain, with an example, why an algorithm can be discriminatory even when nobody intended it"
+      ],
+      "warmup": {
+        "intro": "A bank rejects your loan application. The decision was made by a computer program, and nobody at the bank can tell you exactly why. How would you feel, and what would you want the bank to do?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "prediction",
+            "prompt": "The article is called \"Inside the black box\". In a text about algorithms, what is the \"black box\" most likely to be?",
+            "options": [
+              "a device that records the last moments of an aircraft",
+              "a secret government building",
+              "a box used for storing old computer files",
+              "a system whose reasoning cannot be seen or explained"
+            ],
+            "answer": 3,
+            "explanation": "In AI, a black box is a system whose inputs and outputs can be seen but whose reasoning cannot be understood."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A hiring tool is \"discriminatory\" if it...",
+            "options": [
+              "makes decisions very quickly",
+              "cannot be used on mobile phones",
+              "treats some groups of applicants unfairly",
+              "costs more than human recruiters"
+            ],
+            "answer": 2,
+            "explanation": "Discriminatory means unfair to people because of a characteristic such as age, sex or race."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "opaque",
+          "pos": "adjective",
+          "ipa": "/əʊˈpeɪk/",
+          "definition": "difficult to understand or see into; not open or transparent",
+          "mn": "ойлгомжгүй, дотоод ажиллагаа нь тодорхойгүй, ил тод биш",
+          "examples": [
+            "The bank's credit-scoring system is so opaque that even its managers cannot explain a single decision.",
+            "Critics say the company's data practices are deliberately opaque."
+          ],
+          "collocations": [
+            "an opaque process",
+            "an opaque algorithm",
+            "deliberately opaque",
+            "opaque to outsiders"
+          ],
+          "synonyms": [
+            "unclear",
+            "impenetrable"
+          ],
+          "antonyms": [
+            "transparent",
+            "clear"
+          ],
+          "mistake": "Opaque also has an abstract meaning (\"not open\"), not only \"not clear glass\". Do not confuse it with obscure, which means little known or hard to understand because it is very specialised.",
+          "note": "Common in quality newspapers and reports about algorithms, finance and government. Its noun is opacity.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "profiling",
+          "pos": "noun",
+          "ipa": "/ˈprəʊfaɪlɪŋ/",
+          "definition": "collecting information about a person's behaviour in order to predict what they will do, buy or be like",
+          "mn": "хэрэглэгчийн зан төлвийн мэдээллийг цуглуулж урьдчилан таамаглах профайл бүрдүүлэх үйл ажиллагаа",
+          "examples": [
+            "Automated profiling can predict a person's income from the way they use their phone.",
+            "The regulator wants consumers to be told whenever profiling is used to set prices."
+          ],
+          "collocations": [
+            "automated profiling",
+            "behavioural profiling",
+            "racial profiling",
+            "consumer profiling"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Profiling is the process (uncountable here); a profile is the result. Stress the first syllable: PRO-fy-ling, not pro-FILE-ing.",
+          "note": "In data protection, profiling is a technical term. In policing, racial profiling is a strongly negative phrase.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "anonymise",
+          "pos": "verb",
+          "ipa": "/əˈnɒnɪmaɪz/",
+          "definition": "to remove names and personal details from information so that people cannot be identified",
+          "mn": "мэдээллээс нэр болон танигдах шинжийг арилгаж, хэн болохыг тодорхойлох боломжгүй болгох",
+          "examples": [
+            "Hospitals must anonymise patient records before sharing them with researchers.",
+            "Even data that has been anonymised can sometimes be traced back to individuals."
+          ],
+          "collocations": [
+            "anonymise data",
+            "anonymise records",
+            "fully anonymised",
+            "an anonymised dataset"
+          ],
+          "synonyms": [
+            "de-identify"
+          ],
+          "antonyms": [],
+          "mistake": "The verb takes a direct object: anonymise the data (not make anonymous the data). The stress is on NON: a-NON-y-mise.",
+          "note": "British spelling -ise (American: anonymize). The noun is anonymity; the adjective is anonymous.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "discriminatory",
+          "pos": "adjective",
+          "ipa": "/dɪˈskrɪmɪnətri/",
+          "definition": "treating some people worse than others for an unfair reason, such as their age, sex or race",
+          "mn": "ялгаварласан, зарим бүлгийг шударга бусаар гадуурхсан",
+          "examples": [
+            "The recruitment tool turned out to be discriminatory against older applicants.",
+            "A discriminatory outcome can occur even when nobody intended it."
+          ],
+          "collocations": [
+            "discriminatory practices",
+            "a discriminatory effect",
+            "discriminatory pricing",
+            "inherently discriminatory"
+          ],
+          "synonyms": [
+            "unfair",
+            "prejudiced"
+          ],
+          "antonyms": [
+            "fair",
+            "impartial"
+          ],
+          "mistake": "The verb is discriminate (against), the noun is discrimination. Discriminative is a different, rarer word meaning able to see differences. Say discriminate against someone, not discriminate to someone.",
+          "note": "Used in law, employment and technology debates. Stress: dis-CRIM-i-na-tory.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "liability",
+          "pos": "noun",
+          "ipa": "/ˌlaɪəˈbɪləti/",
+          "definition": "legal responsibility for harm or damage, especially the duty to pay for it",
+          "mn": "хууль зүйн хариуцлага, учирсан хохирлыг нөхөн төлөх үүрэг",
+          "examples": [
+            "Under the proposed rules, a manufacturer would bear liability for harm caused by a faulty AI system.",
+            "Companies fear that unclear liability will discourage them from investing in new products."
+          ],
+          "collocations": [
+            "accept liability",
+            "bear liability",
+            "limit liability",
+            "product liability"
+          ],
+          "synonyms": [
+            "legal responsibility"
+          ],
+          "antonyms": [],
+          "mistake": "Liability is legal responsibility for harm, not responsibility in general. A liability (countable) also means a disadvantage: He turned out to be a liability to the team. The adjective is liable (to).",
+          "note": "Common in law, insurance and business. Uncountable when it means legal responsibility.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "deploy",
+          "pos": "verb",
+          "ipa": "/dɪˈplɔɪ/",
+          "definition": "to put a system, tool or group of people into use, usually on a large scale",
+          "mn": "ашиглалтад оруулах, нэвтрүүлэх, байршуулж ажиллуулах",
+          "examples": [
+            "The council plans to deploy cameras with automatic number-plate recognition across the city centre.",
+            "Several hospitals deployed the diagnostic tool before it had been independently tested."
+          ],
+          "collocations": [
+            "deploy software",
+            "deploy troops",
+            "widely deployed",
+            "rapidly deployed"
+          ],
+          "synonyms": [
+            "put into use",
+            "roll out"
+          ],
+          "antonyms": [
+            "withdraw"
+          ],
+          "mistake": "Deploy a system means to put it into operation. It is not the same as employ, which in this sense means to give someone a job. The noun is deployment.",
+          "note": "Formal; common with technology, military and emergency services. The passive is very frequent: The system was deployed in 2024.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pervasive",
+          "pos": "adjective",
+          "ipa": "/pəˈveɪsɪv/",
+          "definition": "present or felt everywhere; spreading into every part of something",
+          "mn": "хаа сайгүй тархсан, бүх талд нэвтэрсэн",
+          "examples": [
+            "Pervasive tracking means that few of our daily movements go unrecorded.",
+            "There is a pervasive sense of distrust towards large technology companies."
+          ],
+          "collocations": [
+            "a pervasive influence",
+            "a pervasive culture",
+            "a pervasive feeling",
+            "increasingly pervasive"
+          ],
+          "synonyms": [
+            "widespread",
+            "ubiquitous"
+          ],
+          "antonyms": [],
+          "mistake": "Pervasive often suggests something unwelcome or hard to avoid, so it is unusual with praise (not a pervasive success). Stress the second syllable: per-VA-sive.",
+          "note": "Formal. Often used with abstract nouns: influence, sense, culture, surveillance.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "monetise",
+          "pos": "verb",
+          "ipa": "/ˈmʌnɪtaɪz/",
+          "definition": "to make money from something that did not earn money before, such as data or an audience",
+          "mn": "өмнө нь орлого өгдөггүй зүйлийг (мэдээлэл, хэрэглэгч) орлого олох арга болгон ашиглах",
+          "examples": [
+            "Many free apps monetise their users' attention by selling advertising space.",
+            "Critics argue that firms should not be allowed to monetise sensitive health data."
+          ],
+          "collocations": [
+            "monetise data",
+            "monetise content",
+            "monetise an app",
+            "ways to monetise"
+          ],
+          "synonyms": [
+            "profit from",
+            "cash in on"
+          ],
+          "antonyms": [],
+          "mistake": "Monetise is about turning an asset (data, traffic, a platform) into income. Do not use it for ordinary earning: say earn money from a job, not monetise a job.",
+          "note": "British spelling -ise (American: monetize). Common in business and technology articles; the noun is monetisation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "audit",
+          "pos": "noun",
+          "ipa": "/ˈɔːdɪt/",
+          "definition": "an independent, official check of a system, process or set of accounts",
+          "mn": "хараат бус байгууллагын албан ёсны шалгалт, аудит",
+          "examples": [
+            "The regulator can order an independent audit of any algorithm used to decide who receives a loan.",
+            "An outside firm audited the system and found that it favoured male applicants."
+          ],
+          "collocations": [
+            "carry out an audit",
+            "an independent audit",
+            "a security audit",
+            "pass an audit"
+          ],
+          "synonyms": [
+            "inspection",
+            "review"
+          ],
+          "antonyms": [],
+          "mistake": "You carry out or conduct an audit; do not say make an audit. Stress the first syllable: AU-dit. It is also a verb: to audit a system.",
+          "note": "Used for finances, but now also for algorithms, security and environmental performance.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "harvest",
+          "pos": "verb",
+          "ipa": "/ˈhɑːvɪst/",
+          "definition": "to collect large amounts of something, here personal data, often with little attention to people's wishes",
+          "mn": "(мэдээллийг) их хэмжээгээр цуглуулах, хураах",
+          "examples": [
+            "The app was accused of harvesting contact lists from users' phones.",
+            "Companies harvest information about almost every click we make."
+          ],
+          "collocations": [
+            "harvest data",
+            "harvest personal information",
+            "data harvesting",
+            "harvest crops"
+          ],
+          "synonyms": [
+            "collect",
+            "gather"
+          ],
+          "antonyms": [],
+          "mistake": "With crops, harvest is neutral. With data it often suggests taking too much, without clear permission. For neutral, everyday collecting, say collect or gather: collect feedback from customers, not harvest feedback.",
+          "note": "A noun too: the harvest. In technology, data harvesting is usually a criticism.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "malicious",
+          "pos": "adjective",
+          "ipa": "/məˈlɪʃəs/",
+          "definition": "intended to cause harm or damage",
+          "mn": "хор хөнөөл учруулах санаатай, муу санаатай",
+          "examples": [
+            "Malicious software can spread through an innocent-looking email attachment.",
+            "There was no evidence that the error was malicious; it appears to have been simple carelessness."
+          ],
+          "collocations": [
+            "malicious software",
+            "malicious intent",
+            "a malicious attack",
+            "malicious code"
+          ],
+          "synonyms": [
+            "spiteful",
+            "harmful"
+          ],
+          "antonyms": [
+            "harmless",
+            "benign"
+          ],
+          "mistake": "The noun is malice. Learners misspell the ending: it is -cious (malicious), not -tious. Stress the second syllable: ma-LI-cious.",
+          "note": "Formal. In computing, malicious code and malicious software (malware) are standard phrases.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "black box",
+          "pos": "noun",
+          "ipa": "/ˌblæk ˈbɒks/",
+          "definition": "a system whose inputs and results can be seen but whose inner reasoning cannot be understood",
+          "mn": "«хар хайрцаг»: оролт, гаралтыг нь харж болох ч дотоод шийдвэрлэх логикийг нь ойлгох боломжгүй систем",
+          "examples": [
+            "Doctors are reluctant to rely on a black box that cannot explain its diagnosis.",
+            "Many deep-learning models are described as black boxes, even by the people who build them."
+          ],
+          "collocations": [
+            "a black box model",
+            "treat it as a black box",
+            "open the black box",
+            "a black box system"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "transparent system"
+          ],
+          "mistake": "In an aeroplane a black box records flight data after an accident. In AI the meaning is figurative: a system nobody can see inside. Stress the first word: BLACK box.",
+          "note": "Written as two words (a noun) or hyphenated before another noun (a black-box model). Very common in AI and science writing.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "phrases": [],
+      "reading": {
+        "id": "r-inside-the-black-box",
+        "title": "Inside the black box: who answers when an algorithm gets it wrong?",
+        "genre": "article",
+        "text": [
+          "Last spring, a logistics company in Pellmar, an invented country used here to illustrate a real debate, stopped using a hiring tool called TalentLens. The software, built by a firm called Lumora Analytics, had been deployed across forty branches and sorted some twelve thousand applications a year. Then an internal check revealed that candidates over fifty were being shortlisted at roughly half the rate of younger people with similar records. Nobody had told the system to prefer the young. It had simply learned, from ten years of past hiring decisions, what a \"successful\" employee looked like.",
+          "Cases like this have turned algorithmic decision-making into one of the most contested issues in technology policy. Such systems are now pervasive. They help to decide who is offered a loan, which patients are seen first, which streets are patrolled and which advertisements we see. Their defenders make a serious argument. Human decisions are also inconsistent and often biased, they say, whereas a well-designed algorithm applies the same rule to everyone, never has a bad morning and can be tested in ways that a human manager cannot. The problem, according to critics, is not that algorithms are always worse than people but that their mistakes are harder to see and harder to challenge.",
+          "That difficulty has several sources. Many modern systems are, in effect, black boxes: their builders can observe what goes in and what comes out, but cannot say in plain language why a particular applicant was rejected. Even where the code could be inspected, it is often protected as a trade secret, so the process remains opaque to the people it affects. And the training data may carry old prejudices into new decisions, producing outcomes that are discriminatory even though nobody intended them to be. In the TalentLens case, a lawyer for the rejected applicants argued that intention was irrelevant: a rule that damages one group is no less damaging because it was learned rather than written.",
+          "Data raises a second set of questions. To work well, such systems need large quantities of personal information, and the business models behind them often depend on it. Some firms harvest data from apps, devices and browsing histories, then use automated profiling to predict what people will buy, how they will vote or whether they are likely to default on a loan. Others monetise that information by selling it to third parties. Defenders point out that much of the data is anonymised before it is shared, and that profiling allows firms to offer cheaper and better-targeted services. Sceptics reply that anonymisation is less reliable than it sounds, since a few extra facts can sometimes be enough to identify a person, and that people rarely understand what they have agreed to. There is also the risk of malicious use. A large collection of personal data is an attractive target for criminals, and detailed profiles can be used to manipulate people as well as to serve them.",
+          "Policymakers in Pellmar have therefore floated three measures. The first is a compulsory independent audit of any system used for decisions about employment, credit or health, with the results sent to the regulator. The second is a right to a meaningful explanation, so that a rejected applicant can learn the main factors behind a decision and ask a human being to review it. The third concerns liability: if a harmful decision cannot be traced to a single person, who should be responsible, the company that built the system or the organisation that deployed it? At present the law gives no clear answer, and each side tends to point at the other.",
+          "Each proposal has its critics. Industry groups warn that audits are expensive, that explanations may be impossible for the most powerful models, and that strict liability would push small firms out of the market and leave the field to a handful of giants. Some researchers add that insisting on explanations could force companies to use simpler, less accurate models, which might harm patients or borrowers more than a flawed but accurate tool would. Campaigners answer that a system which cannot be explained should not be making decisions that change people's lives, and that, if accuracy were really the issue, firms would welcome independent testing rather than resist it.",
+          "What makes the debate hard is that both sides are partly right. Algorithms can reduce some kinds of unfairness while creating others, and rules that are too light leave people unprotected, while rules that are too heavy may stifle useful tools. Few people would now argue that these systems should remain wholly unexamined. The real question is how much visibility society should demand, at what cost, and who should pay for it. As the manager who ended the TalentLens contract put it: \"We did not stop using it because it was clever. We stopped because we could not say why it was wrong, and neither could anyone else.\""
+        ],
+        "source": "Written for this course in the style of a newspaper feature. Pellmar, Lumora Analytics and TalentLens are invented; the concepts and the debate described are real and are presented without taking a side.",
+        "glossary": [
+          {
+            "term": "shortlisted",
+            "meaning": "chosen for the final small group of candidates from whom one will be selected"
+          },
+          {
+            "term": "default on a loan",
+            "meaning": "to fail to repay money that you borrowed"
+          },
+          {
+            "term": "floated",
+            "meaning": "suggested an idea for others to consider (a measure or proposal)"
+          },
+          {
+            "term": "third parties",
+            "meaning": "other companies or people who are not directly involved in the original arrangement"
+          }
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To set out the arguments for and against algorithmic decision-making and the proposed safeguards without taking a side",
+              "To prove that the TalentLens system was illegal",
+              "To argue that algorithms should be banned from hiring",
+              "To explain how machine-learning models are built"
+            ],
+            "answer": 0,
+            "explanation": "The writer presents defenders, critics and three policy proposals, and ends by saying that both sides are partly right."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "According to the article, candidates over fifty were shortlisted at about half the rate of younger candidates with similar records.",
+            "answer": "true",
+            "explanation": "Paragraph 1."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The article says that the designers of TalentLens had programmed it to prefer younger candidates.",
+            "answer": "false",
+            "explanation": "Paragraph 1: nobody had told the system to prefer the young; it learned the pattern from past decisions."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The article states that most people in Pellmar support independent audits of algorithms.",
+            "answer": "not_given",
+            "explanation": "Public opinion is not mentioned; only proposals by policymakers and reactions from industry groups and campaigners."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "What kind of data did TalentLens learn from? (two or three words)",
+            "answers": [
+              "hiring decisions",
+              "past hiring decisions",
+              "previous hiring decisions"
+            ],
+            "match": "keywords",
+            "explanation": "Paragraph 1: ten years of past hiring decisions."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "prompt": "What can be inferred about the manager's decision to end the TalentLens contract?",
+            "options": [
+              "It was based on the company's inability to explain the system's errors, not on a belief that the tool was useless",
+              "It was forced on the company by the regulator",
+              "It showed that the manager wanted to stop using all software in recruitment",
+              "It happened because the tool was too slow to sort applications"
+            ],
+            "answer": 0,
+            "explanation": "The manager's final quotation says they stopped because they could not say why it was wrong."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 3, the word \"opaque\" is closest in meaning to",
+            "options": [
+              "legally protected",
+              "dishonest",
+              "difficult to understand or see into",
+              "expensive to operate"
+            ],
+            "answer": 2,
+            "explanation": "The process is opaque to the people it affects: they cannot see how it works."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "prompt": "What is the writer's attitude to the three policy proposals?",
+            "options": [
+              "Enthusiastic: the writer clearly prefers independent audits",
+              "Balanced: each is presented with its supporters and critics, and the writer suggests that both sides are partly right",
+              "Hostile: the writer believes any regulation will stifle innovation",
+              "Dismissive: the writer thinks the proposals are unrealistic"
+            ],
+            "answer": 1,
+            "explanation": "The last paragraph says that both sides are partly right and that the real question is how much visibility society should demand."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Match each measure or practice with the concern the article attaches to it.",
+            "pairs": [
+              [
+                "independent audits",
+                "expensive, according to industry groups"
+              ],
+              [
+                "a right to an explanation",
+                "could force firms to use less accurate models"
+              ],
+              [
+                "strict liability",
+                "could push small firms out of the market"
+              ],
+              [
+                "anonymising data",
+                "less reliable than it sounds, say sceptics"
+              ]
+            ],
+            "explanation": "Paragraphs 4 and 6 describe these objections."
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "The TalentLens case shows how an algorithm can produce {1} results without anyone intending it. Because many systems are {2} to outsiders, the people affected find it hard to challenge decisions. Policymakers have therefore proposed independent {3}, a right to an explanation and clearer rules about who is responsible.",
+            "bank": [
+              "discriminatory",
+              "opaque",
+              "audits",
+              "profiling",
+              "pervasive",
+              "harvest"
+            ],
+            "answers": [
+              "discriminatory",
+              "opaque",
+              "audits"
+            ],
+            "explanation": "Paragraphs 1, 3 and 5."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Critics describe the model as a ___: engineers can see the data going in and the decision coming out, but not the reasoning in between.",
+          "answers": [
+            "black box"
+          ],
+          "options": [
+            "black box",
+            "blind spot",
+            "loophole",
+            "watchdog"
+          ],
+          "explanation": "A black box is a system whose inner reasoning cannot be understood."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "If a company accepts liability for a data leak, it...",
+          "options": [
+            "announces that the leak was the user's fault",
+            "promises to delete all customer data",
+            "refuses to say what happened",
+            "agrees that it is legally responsible for the harm"
+          ],
+          "answer": 3,
+          "explanation": "Liability means legal responsibility for harm or damage."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Hospitals must ___ patient records (remove names and details) before sharing them with researchers.",
+          "answers": [
+            "anonymise",
+            "anonymize"
+          ],
+          "explanation": "Anonymise = remove personal details so that people cannot be identified."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "profiling",
+              "predicting a person's behaviour from collected information"
+            ],
+            [
+              "harvest",
+              "to collect large amounts of data, often with little regard for people's wishes"
+            ],
+            [
+              "monetise",
+              "to make money from something such as data or an audience"
+            ],
+            [
+              "malicious",
+              "intended to cause harm"
+            ]
+          ],
+          "explanation": "Four words from the article."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word is closest in meaning to \"pervasive\"?",
+          "options": [
+            "rare",
+            "widespread",
+            "temporary",
+            "harmless"
+          ],
+          "answer": 1,
+          "explanation": "Pervasive = present everywhere, spreading into every part of something."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Before the system is used to approve loans, an independent ___ should check whether it treats all groups fairly.",
+          "answers": [
+            "audit"
+          ],
+          "options": [
+            "auction",
+            "audit",
+            "apology",
+            "appeal"
+          ],
+          "explanation": "An audit is an independent official check of a system or process."
+        }
+      ]
+    },
+    {
+      "id": "c1-06-l2",
+      "title": "What might have happened? Speculating about technology",
+      "focus": "grammar",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Grade your certainty about the past with must have, may well have, might conceivably have and can't possibly have",
+        "Speculate about the present and future, and use formal hypotheticals with were it to, should and had",
+        "Use 9 words for speculating about technology (augment, proliferation, advent, far-reaching, unfettered, foreseeable...) in a case discussion"
+      ],
+      "warmup": {
+        "intro": "Think of a time something went wrong with technology: a lost file, a wrong route, a hacked account. How did you work out what had happened, and how sure were you?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "A technician says: \"It can't have been a hardware problem, because the machine was brand new.\" What does she mean?",
+            "options": [
+              "She thinks it was possibly a hardware problem.",
+              "She wishes it had not been a hardware problem.",
+              "She does not know what the problem was.",
+              "She is sure that it was not a hardware problem."
+            ],
+            "answer": 3,
+            "explanation": "Can't have + past participle expresses a strong negative deduction about the past."
+          },
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "What does the speaker signal with \"may well\"? \"The error may well have been caused by the update.\"",
+            "options": [
+              "She thinks it is quite likely, though not proved.",
+              "She is completely certain.",
+              "She thinks it is impossible.",
+              "She has no opinion."
+            ],
+            "answer": 0,
+            "explanation": "May well = probable. It is stronger than might or could and weaker than must."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "augment",
+          "pos": "verb",
+          "ipa": "/ɔːɡˈment/",
+          "definition": "to make something larger, stronger or better by adding to it",
+          "mn": "нэмэгдүүлэх, бататгах, өргөжүүлэх",
+          "examples": [
+            "Many experts believe AI will augment human judgement rather than replace it.",
+            "The tool augments the work of radiologists by flagging unusual scans."
+          ],
+          "collocations": [
+            "augment human ability",
+            "augment an income",
+            "augmented reality",
+            "augment the workforce"
+          ],
+          "synonyms": [
+            "supplement",
+            "enhance"
+          ],
+          "antonyms": [
+            "reduce"
+          ],
+          "mistake": "The stress is on the second syllable: aug-MENT. It is formal; for small everyday things use add to or increase. The noun is augmentation.",
+          "note": "Formal. In technology, augmented reality (AR) and augmented intelligence are common phrases.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "proliferation",
+          "pos": "noun",
+          "ipa": "/prəˌlɪfəˈreɪʃn/",
+          "definition": "a rapid increase in the number or amount of something",
+          "mn": "хурдацтай олшрох, тархах байдал",
+          "examples": [
+            "The proliferation of cheap sensors has made constant monitoring technically easy.",
+            "Regulators are worried about the proliferation of fake product reviews generated by software."
+          ],
+          "collocations": [
+            "the proliferation of (devices, apps)",
+            "rapid proliferation",
+            "nuclear proliferation",
+            "curb the proliferation"
+          ],
+          "synonyms": [
+            "spread",
+            "multiplication"
+          ],
+          "antonyms": [],
+          "mistake": "It is usually followed by of: the proliferation of cameras (not the proliferation cameras). The verb is proliferate /prəˈlɪfəreɪt/ and is intransitive: Apps have proliferated.",
+          "note": "Often has a slightly negative tone: it suggests that there are too many of something. Formal.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "advent",
+          "pos": "noun",
+          "ipa": "/ˈædvent/",
+          "definition": "the arrival of an important new thing, invention or period",
+          "mn": "(чухал шинэ зүйл, технологи, үеийн) гарч ирэх, эхлэл",
+          "examples": [
+            "Since the advent of smartphones, location data has been collected on a huge scale.",
+            "Few people predicted the advent of conversational AI so soon."
+          ],
+          "collocations": [
+            "the advent of (the internet, AI)",
+            "since the advent of",
+            "with the advent of",
+            "the advent of mass production"
+          ],
+          "synonyms": [
+            "arrival",
+            "emergence"
+          ],
+          "antonyms": [],
+          "mistake": "Use it with the and of: the advent of television. It is for important new developments, not for ordinary arrivals: do not say the advent of my friend.",
+          "note": "Formal; very common in history, economics and technology writing. The Advent season before Christmas is the same word with a capital letter.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "far-reaching",
+          "pos": "adjective",
+          "ipa": "/ˌfɑː ˈriːtʃɪŋ/",
+          "definition": "having wide effects or influence, especially ones that last a long time",
+          "mn": "өргөн хүрээнд, удаан хугацаанд нөлөөлөх, үр дагавар нь том",
+          "examples": [
+            "The ruling could have far-reaching consequences for how companies store personal data.",
+            "Few reforms in recent years have been as far-reaching as this one."
+          ],
+          "collocations": [
+            "far-reaching consequences",
+            "far-reaching implications",
+            "far-reaching reforms",
+            "far-reaching changes"
+          ],
+          "synonyms": [
+            "wide-ranging",
+            "sweeping"
+          ],
+          "antonyms": [
+            "minor",
+            "limited"
+          ],
+          "mistake": "It is hyphenated before a noun: far-reaching consequences (not far reaching). It describes the size of effects, not physical distance.",
+          "note": "Formal; common in news, law and policy writing.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "unfettered",
+          "pos": "adjective",
+          "ipa": "/ʌnˈfetəd/",
+          "definition": "not controlled or limited by rules or restrictions",
+          "mn": "хязгаарлалтгүй, хяналтгүй, бүрэн чөлөөтэй",
+          "examples": [
+            "Few people would accept unfettered access to their medical records by private companies.",
+            "Supporters of light regulation argue that innovation needs unfettered freedom to experiment."
+          ],
+          "collocations": [
+            "unfettered access",
+            "unfettered freedom",
+            "unfettered power",
+            "unfettered competition"
+          ],
+          "synonyms": [
+            "unrestricted",
+            "unchecked"
+          ],
+          "antonyms": [
+            "restricted",
+            "controlled"
+          ],
+          "mistake": "It is spelled with -tt-: unfettered. It is used mostly before abstract nouns such as access, freedom and power, not for people or objects.",
+          "note": "Formal and slightly literary; it comes from fetter, a chain for the feet. Usually before a noun.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "inadvertently",
+          "pos": "adverb",
+          "ipa": "/ˌɪnədˈvɜːtntli/",
+          "definition": "without intending to; by mistake",
+          "mn": "санамсаргүйгээр, санаандгүй, санаатай бус",
+          "examples": [
+            "The engineer inadvertently deleted the backup along with the original files.",
+            "Well-meaning rules can inadvertently harm the people they are meant to protect."
+          ],
+          "collocations": [
+            "inadvertently reveal",
+            "inadvertently delete",
+            "inadvertently cause",
+            "inadvertently leave"
+          ],
+          "synonyms": [
+            "accidentally",
+            "unintentionally"
+          ],
+          "antonyms": [
+            "deliberately",
+            "on purpose"
+          ],
+          "mistake": "The ending is -ently, not -antly: inadvertently. It is more formal than accidentally and is often used for mistakes that have consequences.",
+          "note": "Formal or neutral; common in reports and journalism. The adjective is inadvertent.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "precautionary",
+          "pos": "adjective",
+          "ipa": "/prɪˈkɔːʃənri/",
+          "definition": "done in advance to prevent possible harm or danger",
+          "mn": "урьдчилан сэргийлэх, болгоомжлох",
+          "examples": [
+            "As a precautionary measure, the hospital switched off the system until the fault was found.",
+            "The precautionary principle says that a new technology should be restricted if serious harm is possible, even before the evidence is certain."
+          ],
+          "collocations": [
+            "a precautionary measure",
+            "the precautionary principle",
+            "a precautionary approach",
+            "a precautionary step"
+          ],
+          "synonyms": [
+            "preventive",
+            "protective"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is precaution (take precautions); the adjective is precautionary, not precautional. Stress: pre-CAU-tion-ary.",
+          "note": "Neutral to formal. The precautionary principle is a standard phrase in policy debates about new technology and the environment.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "dehumanise",
+          "pos": "verb",
+          "ipa": "/diːˈhjuːmənaɪz/",
+          "definition": "to treat people as if they were machines or had no individual value",
+          "mn": "хүнлэг чанарыг нь үгүйсгэх, хүнийг машин мэт харьцах",
+          "examples": [
+            "Some nurses fear that constant electronic monitoring will dehumanise patient care.",
+            "Critics say that automated phone systems dehumanise customer service."
+          ],
+          "collocations": [
+            "dehumanise care",
+            "dehumanise the workplace",
+            "a dehumanising effect",
+            "dehumanising treatment"
+          ],
+          "synonyms": [
+            "depersonalise"
+          ],
+          "antonyms": [
+            "humanise"
+          ],
+          "mistake": "It is a strong word about dignity; do not use it for small inconveniences. The adjective is dehumanising. British spelling -ise (American: dehumanize).",
+          "note": "Formal, serious tone. The opposite verb is humanise.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "foreseeable",
+          "pos": "adjective",
+          "ipa": "/fɔːˈsiːəbl/",
+          "definition": "able to be predicted or expected",
+          "mn": "урьдчилан харж болохуйц, таамаглаж болохуйц",
+          "examples": [
+            "In the foreseeable future, most cars will still need a human driver.",
+            "The company was found to have ignored a foreseeable risk."
+          ],
+          "collocations": [
+            "in the foreseeable future",
+            "a foreseeable risk",
+            "reasonably foreseeable",
+            "foreseeable consequences"
+          ],
+          "synonyms": [
+            "predictable",
+            "expected"
+          ],
+          "antonyms": [
+            "unforeseeable",
+            "unexpected"
+          ],
+          "mistake": "The fixed phrase is in the foreseeable future, with the. Do not say in a foreseeable future. The verb is foresee (foresaw, foreseen).",
+          "note": "Neutral to formal; in law, a foreseeable harm is one a reasonable person could have predicted.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [],
+      "grammar": "advanced-speculation",
+      "speaking": {
+        "id": "s-data-leak-case",
+        "type": "discussion",
+        "prompt": "Case discussion. An invented health app, PulseLine, has been in the news. A journalist found that supposedly anonymised step and sleep data from thousands of its users appeared on a list sold by a data broker. The company says there was no breach and that its systems were not hacked. Nobody knows how the data reached the broker. Discuss with a partner (or alone, as if answering questions) what might have happened, who might be responsible, what the app may well have been doing for years, and what could follow. Use graded speculation, not just \"maybe\".",
+        "points": [
+          "Give at least two different explanations of how the data reached the broker, with different degrees of certainty",
+          "Rule out one explanation with can't / couldn't (possibly) have and give your reason",
+          "Say what the company may well have been doing or might conceivably have overlooked",
+          "Use were it to or should for one hypothetical about the future",
+          "Say what the foreseeable consequences could be for users and for the company"
+        ],
+        "phrases": [
+          "It must have been ...",
+          "It may well have been ...",
+          "It might conceivably have been ...",
+          "They can't possibly have ...",
+          "That would have been ...",
+          "Were the company to ..., ...",
+          "Should it turn out that ..., ...",
+          "For all we know, ..."
+        ],
+        "targetWords": [
+          "inadvertently",
+          "proliferation",
+          "far-reaching",
+          "foreseeable",
+          "precautionary",
+          "unfettered"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 100,
+        "sample": "Well, let's start with what we know. The company says it wasn't hacked, so the leak can't have come from an outside attack, or at least the company is sure of that. That leaves a few possibilities. The data may well have been shared with a partner years ago, perhaps in an agreement that nobody remembers, and that partner may then have passed it on. It's also conceivable that an employee inadvertently uploaded a file to the wrong place, though I think that's less likely because it affected thousands of users. One thing I'd rule out is that the broker collected the data by itself: it can't possibly have guessed what people's sleep patterns were. As for the future, were the regulator to investigate, it would probably find that the \"anonymised\" label was misleading, because even a few details can identify someone. Should that turn out to be true, the consequences would be far-reaching: a fine, loss of trust and perhaps new rules on data sharing. For users, the foreseeable result is that they would stop trusting health apps, which would be a pity, because the proliferation of these tools has also helped a lot of people."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Since the ___ of smartphones, companies have been able to collect location data on a huge scale.",
+          "answers": [
+            "advent"
+          ],
+          "options": [
+            "advance",
+            "adventure",
+            "advent",
+            "advertisement"
+          ],
+          "explanation": "The advent of = the arrival of an important new development."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A \"precautionary measure\" is one that is taken...",
+          "options": [
+            "after a disaster, to repair the damage",
+            "in secret, to avoid public attention",
+            "by law, to punish a company",
+            "in advance, to prevent possible harm"
+          ],
+          "answer": 3,
+          "explanation": "Precautionary = done in advance to prevent possible harm or danger."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The password was twenty characters long and random, so it ___ been a lucky guess. (certain it was not)",
+          "answers": [
+            "can't have",
+            "couldn't have",
+            "cannot have",
+            "can't possibly have",
+            "couldn't possibly have"
+          ],
+          "explanation": "Negative deduction about the past: can't / couldn't have + past participle."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The engineer ___ left the database open to the public when she changed the settings; she had no idea.",
+          "answers": [
+            "inadvertently"
+          ],
+          "options": [
+            "deliberately",
+            "inadvertently",
+            "eagerly",
+            "gradually"
+          ],
+          "explanation": "Inadvertently = without intending to. The context says she had no idea."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Was the firm to disclose the error, customers would probably stay.",
+            "Were the firm to disclosing the error, customers would probably stay.",
+            "Were the firm to disclose the error, customers would probably stay.",
+            "Would the firm to disclose the error, customers would probably stay."
+          ],
+          "answer": 2,
+          "explanation": "The inverted hypothetical is Were + subject + to + infinitive."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the keyword.",
+          "sentence": "I would guess that those early smart speakers were very simple.",
+          "answers": [
+            "Those early smart speakers would have been very simple.",
+            "Those early smart speakers would have been quite simple."
+          ],
+          "explanation": "Would have been = an informed reconstruction of the past.",
+          "keyword": "would"
+        }
+      ]
+    },
+    {
+      "id": "c1-06-l3",
+      "title": "Regulate now or wait? A debate on governing AI",
+      "focus": "listening",
+      "difficulty": 8,
+      "minutes": 45,
+      "objectives": [
+        "Follow a native-speed radio debate and identify each speaker's position, concessions and rebuttals",
+        "Use 9 words for regulation and policy (lobby, overreach, moratorium, curtail, mandate, stringent...) in a debate",
+        "Pronounce modal perfects naturally with weak have and the right stress"
+      ],
+      "warmup": {
+        "intro": "Should a government wait until a technology is fully developed before it makes laws about it, or make rules early? What are the risks of each approach?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "prediction",
+            "prompt": "In a debate about regulating AI, a speaker who complains about \"red tape\" is mainly worried about...",
+            "options": [
+              "tape recorders used in courtrooms",
+              "the danger of cyber attacks",
+              "the lack of experts in government",
+              "unnecessary rules and paperwork that slow businesses down"
+            ],
+            "answer": 3,
+            "explanation": "Red tape = excessive official rules and paperwork."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "\"Self-regulation\" in an industry means that...",
+            "options": [
+              "the government writes every rule",
+              "the industry controls itself, not the government",
+              "consumers decide what is allowed",
+              "each company works alone"
+            ],
+            "answer": 1,
+            "explanation": "Self-regulation = control by the industry's own members."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "lobby",
+          "pos": "verb",
+          "ipa": "/ˈlɒbi/",
+          "definition": "to try to persuade politicians to support or oppose a law (the noun means the group that does this)",
+          "mn": "хууль тогтоогчдод нөлөөлөхийг оролдох, лобби хийх; лобби бүлэг",
+          "examples": [
+            "Technology firms have lobbied hard against the proposed limits on data collection.",
+            "The privacy lobby argues that the bill does not go far enough."
+          ],
+          "collocations": [
+            "lobby for / against",
+            "lobby the government",
+            "a powerful lobby",
+            "the tech lobby"
+          ],
+          "synonyms": [
+            "campaign",
+            "press"
+          ],
+          "antonyms": [],
+          "mistake": "Use lobby for or against + noun, or lobby + the person: lobby ministers, lobby for change. Do not say lobby to the government. Stress the first syllable: LOB-by.",
+          "note": "Neutral in law and politics, but it often hints at private interests trying to influence decisions.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "overreach",
+          "pos": "noun",
+          "ipa": "/ˈəʊvəriːtʃ/ (noun); /ˌəʊvəˈriːtʃ/ (verb)",
+          "definition": "going beyond what is reasonable or allowed, especially by using too much power",
+          "mn": "эрх мэдлээ хэтрүүлэх, зохистой хэмжээнээс хэтрэх",
+          "examples": [
+            "Civil-liberties groups warn that the new law amounts to government overreach.",
+            "Regulators that overreach risk driving innovation abroad."
+          ],
+          "collocations": [
+            "government overreach",
+            "regulatory overreach",
+            "accuse someone of overreach",
+            "a risk of overreach"
+          ],
+          "synonyms": [
+            "excess",
+            "overstepping"
+          ],
+          "antonyms": [],
+          "mistake": "As a noun it is uncountable (government overreach, not an overreach in most uses). Do not confuse it with overreact, which means to react too strongly. The verb is regular: overreach, overreached.",
+          "note": "Used in politics and law, usually as criticism of an authority that goes too far.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "moratorium",
+          "pos": "noun",
+          "ipa": "/ˌmɒrəˈtɔːriəm/",
+          "definition": "an official pause on an activity, usually until a decision is made or a problem is investigated",
+          "mn": "албан ёсоор түр зогсоох, хориг, мораторий",
+          "examples": [
+            "Several cities have introduced a moratorium on the use of automated facial recognition by the police.",
+            "A moratorium would give lawmakers time to understand the risks."
+          ],
+          "collocations": [
+            "a moratorium on",
+            "impose a moratorium",
+            "lift a moratorium",
+            "a temporary moratorium"
+          ],
+          "synonyms": [
+            "suspension",
+            "temporary ban"
+          ],
+          "antonyms": [],
+          "mistake": "It is followed by on: a moratorium on testing (not of or for). The plural is moratoria or moratoriums. Stress: mo-ra-TOR-i-um.",
+          "note": "Formal; used in law, politics and science. A moratorium is a pause, not a permanent ban.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "curtail",
+          "pos": "verb",
+          "ipa": "/kɜːˈteɪl/",
+          "definition": "to reduce or limit something, especially a right, an activity or a power",
+          "mn": "хязгаарлах, танах, богиносгох",
+          "examples": [
+            "Opponents fear that the measure will curtail freedom of expression online.",
+            "The company was forced to curtail its research when the funding was cut."
+          ],
+          "collocations": [
+            "curtail freedom",
+            "curtail rights",
+            "curtail activities",
+            "severely curtailed"
+          ],
+          "synonyms": [
+            "restrict",
+            "limit"
+          ],
+          "antonyms": [
+            "extend",
+            "expand"
+          ],
+          "mistake": "The object is usually a thing: curtail freedom, powers, spending. Do not use it for people. It is stronger than reduce because it suggests cutting something short. Stress: cur-TAIL.",
+          "note": "Formal; common in news and law.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "mandate",
+          "pos": "verb",
+          "ipa": "/ˈmændeɪt/",
+          "definition": "to order officially that something must be done (the noun means the official authority to act)",
+          "mn": "албан ёсоор заавал биелүүлэхээр тогтоох; бүрэн эрх, мандат",
+          "examples": [
+            "The new law would mandate human review of every automated decision about benefits.",
+            "The commission has a clear mandate to investigate complaints about data misuse."
+          ],
+          "collocations": [
+            "mandate by law",
+            "mandate that firms disclose",
+            "a clear mandate",
+            "a mandate to investigate"
+          ],
+          "synonyms": [
+            "require",
+            "order"
+          ],
+          "antonyms": [],
+          "mistake": "The verb takes a thing or a that-clause (mandate testing; mandate that firms report breaches). It is not normally followed by person + to-infinitive: use require for that. The adjective is mandatory.",
+          "note": "Formal. As a noun, a mandate is also the authority that voters give a government.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "self-regulation",
+          "pos": "noun",
+          "ipa": "/ˌself ˌreɡjuˈleɪʃn/",
+          "definition": "control of an industry or profession by its own members rather than by the government",
+          "mn": "салбар өөрөө өөрийгөө зохицуулах, өөрийн хяналт",
+          "examples": [
+            "The industry insists that voluntary codes and self-regulation are enough.",
+            "Critics say that self-regulation rarely works when profits are at stake."
+          ],
+          "collocations": [
+            "voluntary self-regulation",
+            "industry self-regulation",
+            "rely on self-regulation",
+            "effective self-regulation"
+          ],
+          "synonyms": [],
+          "antonyms": [
+            "government regulation"
+          ],
+          "mistake": "It is uncountable and hyphenated. The verb is self-regulate. In psychology it can mean controlling your own emotions, but in policy it means industry control.",
+          "note": "Common in business, media and technology policy debates.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "red tape",
+          "pos": "noun",
+          "ipa": "/ˌred ˈteɪp/",
+          "definition": "unnecessary official rules and paperwork that slow things down",
+          "mn": "шаардлагагүй албан дүрэм, цаасан ажил, бюрократ чирэгдэл",
+          "examples": [
+            "Start-ups complain that complying with the new rules means drowning in red tape.",
+            "The minister promised to cut red tape for small businesses."
+          ],
+          "collocations": [
+            "cut red tape",
+            "a mountain of red tape",
+            "bureaucratic red tape",
+            "drown in red tape"
+          ],
+          "synonyms": [
+            "bureaucracy",
+            "paperwork"
+          ],
+          "antonyms": [],
+          "mistake": "It is an uncountable idiom: say red tape, not a red tape or red tapes. It is always negative.",
+          "note": "Neutral in newspapers, informal in conversation. The phrase refers to the red ribbon once used to tie official documents.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "infringe",
+          "pos": "verb",
+          "ipa": "/ɪnˈfrɪndʒ/",
+          "definition": "to break a rule or law, or to limit someone's rights",
+          "mn": "(хууль, дүрэм, эрхийг) зөрчих, халдах",
+          "examples": [
+            "Critics say that constant monitoring infringes on workers' right to privacy.",
+            "The company was sued for infringing a rival's patent."
+          ],
+          "collocations": [
+            "infringe on / upon rights",
+            "infringe copyright",
+            "infringe a patent",
+            "infringe privacy"
+          ],
+          "synonyms": [
+            "violate",
+            "breach",
+            "encroach on"
+          ],
+          "antonyms": [],
+          "mistake": "You infringe on (or upon) a right, but you infringe a law, patent or copyright with no preposition. The noun is infringement. Stress: in-FRINGE.",
+          "note": "Formal; very common in law and rights debates.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "stringent",
+          "pos": "adjective",
+          "ipa": "/ˈstrɪndʒənt/",
+          "definition": "very strict and demanding; applied with firmness",
+          "mn": "маш хатуу, хатуу шаардлагатай",
+          "examples": [
+            "Medical devices face stringent safety tests before they reach the market.",
+            "Some countries have introduced stringent controls on how companies may share personal data."
+          ],
+          "collocations": [
+            "stringent rules",
+            "stringent regulations",
+            "stringent standards",
+            "stringent controls"
+          ],
+          "synonyms": [
+            "strict",
+            "tough",
+            "rigorous"
+          ],
+          "antonyms": [
+            "lax",
+            "lenient"
+          ],
+          "mistake": "Stringent describes rules, tests and standards, not people: say a strict teacher, not a stringent teacher. Stress the first syllable: STRIN-gent, with /dʒ/ in the middle.",
+          "note": "Formal; typical of regulation, law and science.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [],
+      "pronunciation": "modal-perfects-weak-forms",
+      "listening": {
+        "id": "l-regulate-ai-debate",
+        "title": "Digital Questions: regulate AI now, or wait?",
+        "kind": "debate",
+        "context": "On a radio programme, a presenter hosts a debate between a digital-rights lawyer and an industry researcher about a bill in the invented Republic of Tarvos that would regulate high-risk AI systems.",
+        "speakers": [
+          {
+            "name": "Helena",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Ruth",
+            "voice": "female",
+            "accent": "en-IE"
+          },
+          {
+            "name": "Daniel",
+            "voice": "male",
+            "accent": "en-US"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Helena",
+            "text": "Hello and welcome to Digital Questions. Today the Republic of Tarvos is debating an AI Accountability Bill, and the question dividing opinion is simple to state and hard to answer: should governments regulate artificial intelligence now, or wait until the technology matures? With me are Ruth Okafor, a lawyer who works on digital rights, and Daniel Kerr, who leads research at an industry association for AI developers. Ruth, you first. Why act now?"
+          },
+          {
+            "speaker": "Ruth",
+            "text": "Thanks, Helena. Because the harms aren't hypothetical, they're already happening. Automated systems are deciding who gets benefits, whose tax return gets flagged, who's shortlisted for a job. And when those systems get it wrong, people have no clear way to find out why, let alone challenge it. The bill would mandate independent testing before any high-risk system is used, and it would give people the right to a human review. That's not radical. We do it for medicines and for aeroplanes."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "I'd love to agree, Ruth, but I think the comparison's a bit misleading. A drug is a fixed product. An AI model changes every few months. So any rule written in detail today may well be out of date by the time it comes into force, and the people who suffer most are small firms. A big company can hire fifty lawyers to cope with red tape. A start-up with ten staff can't. So you end up protecting the giants from competition, which is the opposite of what we want."
+          },
+          {
+            "speaker": "Helena",
+            "text": "Ruth, is that a fair worry?"
+          },
+          {
+            "speaker": "Ruth",
+            "text": "It's a fair worry, and I'd take it seriously. But it's an argument for designing the rules well, not for having none. The bill only covers high-risk uses: welfare, policing, hiring, credit. A company building a music recommendation tool wouldn't be affected. And I'd add something else. The industry has had years to regulate itself, and self-regulation has produced a lot of voluntary codes and not much enforcement."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Well, that's unfair, I think. Plenty of firms do publish their testing results, and some have withdrawn products after internal reviews. And let's be honest about the politics. When a bill like this is being drafted, every interest group lobbies for its own version. Industry lobbies, yes, but so do the campaign groups, and the final text can end up as a compromise that nobody really understands. Then you've got a rigid law and a fast-moving technology, and the law loses."
+          },
+          {
+            "speaker": "Ruth",
+            "text": "I'd say lobbying cuts both ways, and that's exactly why independent oversight matters. But let me put a harder case. Last year a welfare agency in one region used a scoring tool to flag suspected fraud. It wrongly flagged thousands of families, and some had their payments stopped for months. The designers can't possibly have intended that, but nobody tested it properly, and it may well have been running for two years before anyone asked questions. A moratorium on tools like that, until they've been audited, seems to me the least we can do."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "I accept that case, and frankly it's a bad failure. But a moratorium is a blunt instrument. If we freeze every automated tool in public services, we also freeze the ones that catch real errors and save money. I'd rather see targeted rules for that agency than a blanket pause. My worry is overreach. A law that's too broad could curtail research, and researchers would simply move to a country with fewer rules, so we'd lose whatever influence we might have had on safety."
+          },
+          {
+            "speaker": "Helena",
+            "text": "Daniel, you've said you'd accept some rules. Which ones?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Honestly, I'd back stringent requirements for the narrow set of cases where a mistake changes someone's life: benefits, bail, medical decisions. Real transparency about what the system does, and a person who can overrule it. For everything else, I think flexible standards that industry and regulators write together would work better than detailed legislation."
+          },
+          {
+            "speaker": "Ruth",
+            "text": "Which brings us surprisingly close, actually. If we agree that high-risk uses need strict rules, then the disagreement is about what counts as high-risk, and who decides. I'd say a public body should decide, not the industry. Otherwise self-regulation becomes marking your own homework."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "And I'd say a public body should decide only with proper technical advice, or it'll get it wrong. So, I suppose we might both be right."
+          },
+          {
+            "speaker": "Helena",
+            "text": "One argument you haven't touched on is rights. Some campaigners say that if you don't regulate now, privacy will be infringed before the law catches up. Ruth?"
+          },
+          {
+            "speaker": "Ruth",
+            "text": "Yes, that's the core of it for me. Once a technology's widely adopted, it's very hard to take back. Think how long it took to get any control over online tracking. If lawmakers had acted ten years earlier, we might well have avoided a lot of the problems we've got now. Waiting isn't neutral. It's a decision too."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "I'd turn that round. If they'd acted ten years earlier, they'd have been regulating the technology of ten years ago, and they'd probably have got it wrong. Waiting isn't neutral, I agree, but nor is rushing. Were the bill to pass in its current form, I think we'd see companies spending their money on compliance rather than on safety, and that's not an improvement."
+          },
+          {
+            "speaker": "Helena",
+            "text": "We're almost out of time, so a last word from each of you. Ruth?"
+          },
+          {
+            "speaker": "Ruth",
+            "text": "Pass the bill, but build in a review after two years, so it can be adjusted. A law can be changed. A harm that's already been done can't be undone."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "I'd say narrow the bill to the high-risk cases, give the regulator real technical expertise, and let the rest of the sector develop standards. If we did that, I could live with it."
+          },
+          {
+            "speaker": "Helena",
+            "text": "Well, the debate's far from over, but it does sound as though there's more common ground than the headlines suggest. Ruth Okafor, Daniel Kerr, thank you both."
+          },
+          {
+            "speaker": "Ruth",
+            "text": "Thank you, Helena."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Thanks for having us."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the debate mainly about?",
+            "options": [
+              "Whether AI should be regulated now or later, and how far the rules should go",
+              "Which company has built the most accurate AI system",
+              "Whether AI will replace workers in public services",
+              "How the Republic of Tarvos should spend its research budget"
+            ],
+            "answer": 0,
+            "explanation": "The presenter frames the question as regulating now or waiting, and the speakers discuss the scope of the rules."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "summary",
+            "prompt": "How do the speakers' positions compare by the end of the programme?",
+            "options": [
+              "They still disagree about timing and scope, but both accept strict rules for high-risk uses",
+              "They completely agree that the bill should be passed unchanged",
+              "They both think the bill should be rejected",
+              "They have decided that self-regulation is enough"
+            ],
+            "answer": 0,
+            "explanation": "Both speakers accept stringent rules for the narrow set of high-risk cases; the presenter says there is more common ground than the headlines suggest."
+          }
+        ],
+        "detail": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Why does Daniel say the comparison with medicines is misleading?",
+            "options": [
+              "Medicines are more dangerous than AI",
+              "Medicines are tested by industry, not by the government",
+              "An AI model changes every few months, while a drug is a fixed product",
+              "Aeroplanes are much simpler than AI systems"
+            ],
+            "answer": 2,
+            "explanation": "Daniel: a drug is a fixed product and an AI model changes every few months."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Ruth says that the bill would apply to all AI products, including music recommendation tools.",
+            "answer": "false",
+            "explanation": "Ruth says it covers only high-risk uses; a music tool would not be affected."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Ruth, a welfare scoring tool wrongly flagged thousands of families.",
+            "answer": "true",
+            "explanation": "Ruth describes the welfare agency's tool and says it wrongly flagged thousands of families."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Daniel believes that no rules at all are needed for AI.",
+            "answer": "false",
+            "explanation": "Daniel says he would back stringent requirements for cases where a mistake changes someone's life."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Daniel agrees that the bill should be reviewed after two years.",
+            "answer": "not_given",
+            "explanation": "Ruth proposes the review; Daniel does not comment on it."
+          },
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "According to Daniel, who suffers most from detailed rules written now? (two or three words)",
+            "answers": [
+              "small firms",
+              "small companies",
+              "small businesses",
+              "start-ups",
+              "startups"
+            ],
+            "match": "exact",
+            "explanation": "Daniel: the people who suffer most are small firms; a start-up cannot cope with red tape like a big company."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "inference",
+            "prompt": "What does Ruth mean by \"self-regulation becomes marking your own homework\"?",
+            "options": [
+              "Companies should employ more teachers",
+              "Companies that set and check their own rules cannot be trusted to judge themselves fairly",
+              "Self-regulation is too difficult for large firms",
+              "Homework is a good way to train AI developers"
+            ],
+            "answer": 1,
+            "explanation": "Marking your own homework = judging your own work, which is unreliable."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Why does Daniel call a moratorium \"a blunt instrument\"?",
+            "options": [
+              "It would be too cheap to have any effect",
+              "It would be impossible to explain to the public",
+              "It would only apply to private companies",
+              "It would stop useful tools as well as harmful ones"
+            ],
+            "answer": 3,
+            "explanation": "Daniel: freezing every automated tool in public services also freezes the ones that catch errors and save money."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Ruth argues that waiting is not ___: it is a decision too.",
+            "answers": [
+              "neutral"
+            ],
+            "options": [
+              "cheap",
+              "inevitable",
+              "neutral",
+              "legal"
+            ],
+            "explanation": "Ruth: \"Waiting isn't neutral. It's a decision too.\""
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "tone",
+            "prompt": "How would you describe the tone of the debate?",
+            "options": [
+              "Firm disagreement expressed politely, with some concessions on both sides",
+              "Angry and personal",
+              "Humorous and informal throughout",
+              "Neutral, because both speakers say the same things"
+            ],
+            "answer": 0,
+            "explanation": "Both speakers say things like \"that's a fair worry\" and \"I accept that case\" while keeping their positions."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "cuts both ways",
+            "meaning": "has both advantages and disadvantages, or can help either side"
+          },
+          {
+            "phrase": "a blunt instrument",
+            "meaning": "a method that is too crude or general and has unwanted effects"
+          },
+          {
+            "phrase": "marking your own homework",
+            "meaning": "judging your own work, so that the judgement may not be fair"
+          },
+          {
+            "phrase": "common ground",
+            "meaning": "points on which different sides agree"
+          },
+          {
+            "phrase": "I'd turn that round",
+            "meaning": "I would use the same argument to support the opposite conclusion"
+          },
+          {
+            "phrase": "I could live with it",
+            "meaning": "I would accept it, although it is not perfect"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-regulate-ai-debate",
+        "type": "debate",
+        "prompt": "Debate. The motion is: \"This house believes that governments should regulate artificial intelligence now, without waiting for the technology to mature.\" Speak for the motion for about 90 seconds (or, if you prefer, against it). Open with a clear position, give two main arguments with an example each, answer one objection from the other side, and close with a short summary. Try to use the vocabulary from this lesson and at least one speculative structure (may well, might conceivably, were it to).",
+        "points": [
+          "State your position clearly in the first sentence",
+          "Give two arguments, each with a concrete example",
+          "Answer the strongest objection of the other side and concede one point",
+          "Use at least two collocations (for example raise concerns, pose a risk, widespread adoption)",
+          "Finish with a short conclusion or recommendation"
+        ],
+        "phrases": [
+          "I'd like to argue that ...",
+          "The strongest argument for ... is ...",
+          "My opponents will say ... , but ...",
+          "I'll grant you that ... , however ...",
+          "Were that to happen, ...",
+          "In short, ..."
+        ],
+        "targetWords": [
+          "mandate",
+          "moratorium",
+          "stringent",
+          "self-regulation",
+          "overreach",
+          "red tape",
+          "infringe",
+          "lobby"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 100,
+        "sample": "I'd like to argue that governments should regulate AI now. My first argument is that the harms are already happening. Automated tools decide who gets a loan or a job interview, and when they get it wrong, people can't find out why. A law could mandate independent testing for these high-risk uses, and that would protect people today, not in ten years. My second argument is that waiting is not neutral. Once a technology is widely adopted, it becomes very hard to control, so the cost of delay may well be higher than the cost of acting early. My opponents will say that rules written now will be out of date quickly and that small firms will drown in red tape. I'll grant you that this is a real risk, which is why the rules should cover only high-risk uses and include a review after two years. They will also say that self-regulation is enough, but self-regulation has produced voluntary codes and little enforcement. In short, we should act now, act narrowly, and be ready to adjust the law as we learn."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The commission has a clear ___ to investigate complaints about the misuse of personal data.",
+          "answers": [
+            "mandate"
+          ],
+          "options": [
+            "monopoly",
+            "mandate",
+            "moratorium",
+            "minefield"
+          ],
+          "explanation": "A mandate is the official authority to act. A moratorium is a pause; a monopoly is control of a market."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A \"moratorium\" on a new technology is...",
+          "options": [
+            "a permanent ban for ever",
+            "a tax on companies that use it",
+            "a free trial for the public",
+            "an official pause on its use until a decision is made"
+          ],
+          "answer": 3,
+          "explanation": "A moratorium is a temporary pause, not a permanent ban."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The minister promised to cut ___ so that small firms could grow more easily.",
+          "answers": [
+            "red tape"
+          ],
+          "options": [
+            "red tape",
+            "red meat",
+            "red alert",
+            "red carpet"
+          ],
+          "explanation": "Red tape = unnecessary rules and paperwork."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "lobby",
+              "try to influence politicians' decisions"
+            ],
+            [
+              "overreach",
+              "use more power than is justified"
+            ],
+            [
+              "curtail",
+              "limit or reduce something"
+            ],
+            [
+              "infringe",
+              "break a rule or limit someone's rights"
+            ]
+          ],
+          "explanation": "Four verbs used in the debate."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Stringent\" is most naturally used to describe...",
+          "options": [
+            "people's personalities",
+            "the weather",
+            "rules, tests and standards",
+            "food and drink"
+          ],
+          "answer": 2,
+          "explanation": "Stringent = very strict; typical partners are rules, regulations, standards and controls."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Industry groups say that voluntary codes and ___ are enough, but critics disagree.",
+          "answers": [
+            "self-regulation"
+          ],
+          "options": [
+            "self-esteem",
+            "self-defence",
+            "self-service",
+            "self-regulation"
+          ],
+          "explanation": "Self-regulation = control by the industry itself."
+        }
+      ]
+    },
+    {
+      "id": "c1-06-l4",
+      "title": "The case for firm rules: strong collocations in persuasive writing",
+      "focus": "writing",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Use verb-noun, adjective-noun and adverb-adjective collocations (pose a threat, raise concerns, deeply flawed) instead of weak \"very + adjective\"",
+        "Use 9 words for argument and evaluation (allay, mounting, blanket, tighten, minefield, grave...) and 6 phrases for persuasive writing",
+        "Write a persuasive essay that takes a clear position, concedes a legitimate objection and answers it"
+      ],
+      "warmup": {
+        "intro": "Persuasive English relies on fixed pairs such as \"pose a threat\" and \"raise concerns\". Write one sentence about technology and privacy that uses \"pose\" or \"raise\". Then decide: does it sound natural, or does it sound like a translation?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence is the most natural?",
+            "options": [
+              "Facial recognition makes a threat to privacy in public spaces.",
+              "Facial recognition poses a threat to privacy in public spaces.",
+              "Facial recognition raises a threat to privacy in public spaces.",
+              "Facial recognition gives a threat to privacy in public spaces."
+            ],
+            "answer": 1,
+            "explanation": "The collocation is pose a threat. Raise goes with concerns and questions."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "If a ruling is described as \"a double-edged sword\", it...",
+            "options": [
+              "is dangerous only to the government",
+              "is very strict and cannot be changed",
+              "has both advantages and disadvantages",
+              "punishes both sides equally"
+            ],
+            "answer": 2,
+            "explanation": "A double-edged sword has good and bad effects."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "allay",
+          "pos": "verb",
+          "ipa": "/əˈleɪ/",
+          "definition": "to make fears, doubts or worries weaker or less serious",
+          "mn": "(айдас, болгоомжлол, эргэлзээг) намжаах, замхруулах",
+          "examples": [
+            "The minister tried to allay public fears about the new health database.",
+            "Independent testing may allay concerns that the software is biased."
+          ],
+          "collocations": [
+            "allay fears",
+            "allay concerns",
+            "allay suspicions",
+            "allay anxiety"
+          ],
+          "synonyms": [
+            "calm",
+            "ease",
+            "reduce"
+          ],
+          "antonyms": [
+            "fuel",
+            "heighten"
+          ],
+          "mistake": "Allay is only used with negative feelings (fears, concerns, doubts), never with hopes. Do not confuse it with ally (a partner) or alley (a narrow street). The stress is on the second syllable: al-LAY.",
+          "note": "Formal; very common in news and official statements: to allay fears.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "mounting",
+          "pos": "adjective",
+          "ipa": "/ˈmaʊntɪŋ/",
+          "definition": "growing steadily in amount or strength",
+          "mn": "улам нэмэгдсээр байгаа, даамжирч буй",
+          "examples": [
+            "There is mounting evidence that the software performs worse for some groups of users.",
+            "The company is under mounting pressure to explain how it uses customer data."
+          ],
+          "collocations": [
+            "mounting pressure",
+            "mounting evidence",
+            "mounting concern",
+            "mounting costs"
+          ],
+          "synonyms": [
+            "growing",
+            "increasing"
+          ],
+          "antonyms": [
+            "declining"
+          ],
+          "mistake": "Mounting is used with abstract, usually negative nouns (pressure, evidence, concern, costs); it is unusual with pleasant things (not mounting happiness). The verb mount can also be used after the noun: Pressure is mounting.",
+          "note": "Formal; typical of news and reports.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "blanket",
+          "pos": "adjective",
+          "ipa": "/ˈblæŋkɪt/",
+          "definition": "applying to everyone or every case, without exceptions",
+          "mn": "бүх тохиолдолд ялгаагүй хамаарах, нийтэд нь хамарсан",
+          "examples": [
+            "A blanket ban on facial recognition would also stop uses that most people support.",
+            "Experts warn against blanket rules that treat a hospital and an online shop in the same way."
+          ],
+          "collocations": [
+            "a blanket ban",
+            "a blanket policy",
+            "blanket coverage",
+            "a blanket statement"
+          ],
+          "synonyms": [
+            "sweeping",
+            "across-the-board"
+          ],
+          "antonyms": [
+            "selective",
+            "targeted"
+          ],
+          "mistake": "As an adjective it comes before the noun: a blanket ban (not a ban blanket). The noun blanket (for a bed) is a different meaning.",
+          "note": "Often critical: it suggests that a rule is crude because it does not allow for differences between cases.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "tighten",
+          "pos": "verb",
+          "ipa": "/ˈtaɪtn/",
+          "definition": "to make rules, controls or security stricter",
+          "mn": "(дүрэм, хяналт, аюулгүй байдлыг) чангатгах, хатуужуулах",
+          "examples": [
+            "Parliament voted to tighten the rules on how children's data can be collected.",
+            "After the breach, the bank tightened security around customer accounts."
+          ],
+          "collocations": [
+            "tighten rules",
+            "tighten regulations",
+            "tighten security",
+            "tighten controls"
+          ],
+          "synonyms": [
+            "strengthen",
+            "make stricter"
+          ],
+          "antonyms": [
+            "loosen",
+            "relax"
+          ],
+          "mistake": "The preposition is on: tighten the rules on data collection (not tighten the rules of or for). The gh is silent: /ˈtaɪtn/.",
+          "note": "Neutral; the opposite is loosen or relax. Tighten your belt means spend less money.",
+          "level": "B2+",
+          "difficulty": 4
+        },
+        {
+          "word": "hallucination",
+          "pos": "noun",
+          "ipa": "/həˌluːsɪˈneɪʃn/",
+          "definition": "in AI, a confident but false or invented statement produced by a language model",
+          "mn": "(хиймэл оюуны) өөрөө зохиосон худал мэдээллийг итгэлтэйгээр өгөх; хий үзэгдэл",
+          "examples": [
+            "The chatbot's hallucination included a court case that never existed.",
+            "Developers are trying to reduce hallucinations, but no system is entirely free of them."
+          ],
+          "collocations": [
+            "an AI hallucination",
+            "prone to hallucinations",
+            "reduce hallucinations",
+            "detect hallucinations"
+          ],
+          "synonyms": [
+            "fabrication"
+          ],
+          "antonyms": [],
+          "mistake": "Spelling: one c and double l (hallucination). Stress: hal-LU-ci-NA-tion. The verb is hallucinate.",
+          "note": "In medicine, a hallucination is seeing or hearing something that is not there. The AI meaning is a newer, figurative use.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "monopoly",
+          "pos": "noun",
+          "ipa": "/məˈnɒpəli/",
+          "definition": "a situation in which one company controls all or almost all of a market",
+          "mn": "монополь, нэг компани зах зээлийг бүхэлд нь эзэмшсэн байдал",
+          "examples": [
+            "Regulators fear that a single platform could acquire a monopoly over online search.",
+            "The firm denies that it holds a monopoly, pointing to dozens of smaller competitors."
+          ],
+          "collocations": [
+            "hold a monopoly",
+            "break up a monopoly",
+            "a monopoly on / over",
+            "a natural monopoly"
+          ],
+          "synonyms": [
+            "sole control"
+          ],
+          "antonyms": [
+            "competition"
+          ],
+          "mistake": "Stress the second syllable: mo-NOP-o-ly. Use on, of or over, not in: a monopoly on data, not a monopoly in data.",
+          "note": "Neutral to critical. A monopoly is one seller; a duopoly is two.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "minefield",
+          "pos": "noun",
+          "ipa": "/ˈmaɪnfiːld/",
+          "definition": "a situation with many hidden dangers or difficulties",
+          "mn": "олон нууц аюул, хүндрэлтэй нөхцөл; (шууд утга) мина тавьсан талбай",
+          "examples": [
+            "Deciding who owns the data produced by a shared device is a legal minefield.",
+            "The ethics of medical AI is a minefield even for experienced researchers."
+          ],
+          "collocations": [
+            "a legal minefield",
+            "an ethical minefield",
+            "a political minefield",
+            "navigate a minefield"
+          ],
+          "synonyms": [
+            "trap",
+            "maze"
+          ],
+          "antonyms": [],
+          "mistake": "It is a countable noun and is almost always figurative: a minefield, not just minefield. Use an adjective to say what kind of danger: a legal minefield.",
+          "note": "Journalistic and fairly informal. It is common in editorials and conversation.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "double-edged",
+          "pos": "adjective",
+          "ipa": "/ˌdʌbl ˈedʒd/",
+          "definition": "having both good and bad effects",
+          "mn": "хоёр талдаа иртэй, сайн муу хоёр талтай",
+          "examples": [
+            "The lawyer called the decision double-edged: it protects users but burdens small firms.",
+            "Personalisation is a double-edged sword, because the same data that saves time also reveals how much the system knows about us."
+          ],
+          "collocations": [
+            "a double-edged sword",
+            "a double-edged effect",
+            "a double-edged ruling",
+            "double-edged praise"
+          ],
+          "synonyms": [
+            "two-sided",
+            "mixed"
+          ],
+          "antonyms": [],
+          "mistake": "The fixed idiom is a double-edged sword. Do not drop the -d (double-edge sword). It is pronounced with two beats: double-EDGED /edʒd/.",
+          "note": "Neutral and very frequent in editorials. Written with a hyphen before a noun.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "grave",
+          "pos": "adjective",
+          "ipa": "/ɡreɪv/",
+          "definition": "very serious and worrying",
+          "mn": "ноцтой, хүнд (үр дагавар, алдаа, санаа зовнил)",
+          "examples": [
+            "Several scientists have expressed grave concerns about releasing the system without further testing.",
+            "A security failure of this kind could have grave consequences for patients."
+          ],
+          "collocations": [
+            "grave concerns",
+            "grave danger",
+            "grave consequences",
+            "a grave mistake"
+          ],
+          "synonyms": [
+            "serious",
+            "severe"
+          ],
+          "antonyms": [
+            "trivial",
+            "minor"
+          ],
+          "mistake": "As an adjective, grave is formal and used with abstract nouns (concern, danger, mistake, doubts). Do not use it for weather or food. The noun grave (a burial place) is the same spelling.",
+          "note": "Formal. Collocates strongly with concerns, consequences and danger.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "the thin end of the wedge",
+          "meaning": "a small first step that may lead to something much bigger and worse",
+          "register": "neutral",
+          "whenToUse": "In arguments about policy, to warn that a small change could open the door to larger ones. It is common in British speech and editorials; in very formal academic writing it is better to say the first step towards. It is a warning, not proof.",
+          "example": "Opponents of the scheme see the pilot as the thin end of the wedge: today it is one street, tomorrow it could be the whole city."
+        },
+        {
+          "phrase": "err on the side of caution",
+          "meaning": "to choose the safer option when you are not sure",
+          "register": "neutral",
+          "whenToUse": "When you recommend a careful approach under uncertainty, in speech and in reports. It sounds measured and responsible.",
+          "example": "Until the tool has been independently tested, hospitals should err on the side of caution and keep a doctor involved in every diagnosis."
+        },
+        {
+          "phrase": "a case in point",
+          "meaning": "an example that clearly illustrates what you have just said",
+          "register": "neutral",
+          "whenToUse": "After a general claim, to introduce a specific example. Put it directly after the claim, and then give details.",
+          "example": "Automated systems can repeat old prejudices; the hiring tool that favoured younger candidates is a case in point."
+        },
+        {
+          "phrase": "in the wrong hands",
+          "meaning": "if used or controlled by people who intend to cause harm",
+          "register": "neutral",
+          "whenToUse": "When you argue that a technology is not dangerous in itself but could become dangerous if misused. It is often used at the start of a warning.",
+          "example": "In the wrong hands, even a harmless-looking tracking app can become a tool for harassment."
+        },
+        {
+          "phrase": "come at a price",
+          "meaning": "to have a cost or disadvantage, even though something is useful or pleasant",
+          "register": "neutral",
+          "whenToUse": "When you want to point out hidden costs in a balanced argument, in speech and writing. Often used with convenience, progress and success.",
+          "example": "Convenience comes at a price: every free service we use collects something about us."
+        },
+        {
+          "phrase": "by the same token",
+          "meaning": "for the same reason; in a similar way",
+          "register": "formal",
+          "whenToUse": "In formal writing and careful speech, to apply an earlier argument to a new case. It is not used in casual conversation, where people say in the same way or equally.",
+          "example": "We would not accept a human decision-maker who could not be questioned; by the same token, we should not accept an algorithm that cannot be questioned."
+        }
+      ],
+      "grammar": "strong-collocations",
+      "writing": {
+        "id": "w-human-final-say",
+        "type": "essay_argument",
+        "prompt": "The government of Brandell (an invented country) is considering a law that would require a human being to make the final decision in every case where an automated system affects a person's job, credit or benefits. Supporters say it would protect fairness and accountability. Opponents say it would be costly and would slow down useful technology. Write a persuasive essay of 280 to 350 words in which you take a clear position, develop two main arguments with examples, answer the strongest objection, and end with a recommendation. Use at least six strong collocations from this lesson (verb-noun, adjective-noun or adverb-adjective) and avoid weak \"very + adjective\" phrases.",
+        "register": "formal",
+        "minWords": 280,
+        "maxWords": 350,
+        "points": [
+          "An opening that states your position clearly (for, against or for with conditions)",
+          "Two main arguments, each supported by a reason or example",
+          "A paragraph that concedes a legitimate objection and answers it",
+          "At least six strong collocations (for example pose a threat, raise concerns, mounting evidence, widespread adoption, deeply flawed, strike a balance)",
+          "A conclusion with a concrete recommendation, which may use were it to or should"
+        ],
+        "phrases": [
+          "The strongest argument for/against ... is ...",
+          "Opponents raise legitimate concerns, but ...",
+          "A case in point is ...",
+          "By the same token, ...",
+          "Were [Brandell] to ..., ...",
+          "This would strike a balance between ... and ..."
+        ],
+        "targetWords": [
+          "allay",
+          "mounting",
+          "blanket",
+          "tighten",
+          "hallucination",
+          "monopoly",
+          "minefield",
+          "double-edged",
+          "grave"
+        ],
+        "sample": "Human in the loop: why a person should have the final say\n\nFew technologies are as double-edged as automated decision-making. The software that processes thousands of applications in an afternoon can also repeat an old prejudice thousands of times before anyone notices. That is why Brandell's proposal to require a human decision-maker in every case that affects a person's job, credit or benefits deserves support, with some important adjustments.\n\nThe strongest argument for the proposal is that automated systems pose a serious threat to fairness when nobody is accountable for their mistakes. At present a rejected applicant often receives a message that nobody can explain. A human reviewer, by contrast, can be questioned, can give reasons and can bear responsibility for the outcome. Evidence from audits of hiring tools is mounting, and it suggests that bias can go undetected for years.\n\nOpponents raise legitimate concerns. Human reviewers can be biased too, and a rule requiring a person to approve every decision may become a mere formality: a tired clerk who clicks \"accept\" a hundred times an hour is not a real safeguard. Others fear that the cost would fall hardest on small organisations, which cannot afford large review teams. These objections are serious, but they are arguments for designing the rule carefully, not for abandoning it. A blanket requirement would be a blunt tool. Brandell should tighten the rules on high-stakes decisions, such as dismissals and the refusal of benefits, and leave low-risk uses, such as sorting emails, alone.\n\nThere is also a wider principle. When a decision alters someone's life, the person affected has a right to a reason that they can understand. Machines can augment human judgement, but they should not replace the duty to explain. Without that duty, public confidence is likely to erode, and the widespread adoption of the technology could stall.\n\nIn conclusion, a human-in-the-loop rule is not a perfect solution, but it is a sound one. Were Brandell to adopt it for high-stakes cases only, it would strike a balance between efficiency and accountability, and it would allay the fears of citizens who rightly want to know who is answerable when software gets it wrong."
+      },
+      "quiz": [
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The minister tried to ___ public fears about the new health database by promising independent checks.",
+          "answers": [
+            "allay"
+          ],
+          "options": [
+            "allay",
+            "alloy",
+            "alley",
+            "allude"
+          ],
+          "explanation": "Allay fears = make fears weaker."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "There is ___ evidence that the software performs worse for some groups of users.",
+          "answers": [
+            "mounting"
+          ],
+          "options": [
+            "mounting",
+            "mountain",
+            "mounted",
+            "mountainous"
+          ],
+          "explanation": "Mounting evidence = evidence that keeps growing."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A \"blanket ban\" is a ban that...",
+          "options": [
+            "covers only a few cases",
+            "lasts for one night",
+            "applies to every case, without exceptions",
+            "is applied only to companies"
+          ],
+          "answer": 2,
+          "explanation": "Blanket = covering everyone and every case."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Parliament voted to ___ the rules on how children's data can be collected. (make stricter)",
+          "answers": [
+            "tighten"
+          ],
+          "explanation": "Tighten the rules on = make them stricter."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match the words with their meanings.",
+          "pairs": [
+            [
+              "monopoly",
+              "control of a market by one company"
+            ],
+            [
+              "minefield",
+              "a situation full of hidden dangers"
+            ],
+            [
+              "hallucination",
+              "a confident but false statement by an AI"
+            ],
+            [
+              "double-edged",
+              "having both good and bad effects"
+            ]
+          ],
+          "explanation": "Four words from this lesson."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Several scientists have expressed ___ concerns about releasing the system without further testing.",
+          "answers": [
+            "grave"
+          ],
+          "options": [
+            "thick",
+            "grave",
+            "soft",
+            "loud"
+          ],
+          "explanation": "Grave concerns is a formal, strong collocation meaning very serious worries."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "tr-always-on",
+      "title": "Always on: should employers be allowed to watch their staff?",
+      "genre": "editorial",
+      "text": [
+        "When the staff of Marlowe Insurance, an invented firm, returned to the office after two years of working from home, they found that something had changed. A program called WorkSight, installed on every laptop, now recorded how many hours each person was logged in, which websites they visited and how often their keyboards stood idle. A dashboard ranked employees by an \"activity score\". Management called it a productivity tool. Staff had other words for it.",
+        "Workplace monitoring is not new. Employers have long checked attendance, listened to sales calls for training purposes and scanned emails for security threats. What is new is the scale and the detail. Cheap storage and powerful analytics mean that almost every action on a work device can now be logged, stored and compared, and the spread of remote work has left many managers feeling that they are working blind. The market for such software has, by most accounts, grown rapidly, although the claims of the companies that sell it should be treated with caution.",
+        "The case for monitoring is not frivolous. Employers have legal duties: a bank must be able to show regulators who looked at customer records, and a company that handles medical data must be able to detect unauthorised access. Monitoring can also protect staff. A log of who opened a file can clear an innocent employee who has been wrongly accused, and in safety-critical jobs, such as long-distance lorry driving, tracking can pick up dangerous tiredness. Some managers argue, with reason, that clear data about workload can reveal the colleagues who are quietly overloaded.",
+        "Critics respond that what is measured is rarely what matters. Keystrokes and mouse movements are poor indicators of the quality of an insurance assessor's judgement, and employees quickly learn to game them. At Marlowe, some staff reportedly bought small devices that keep a cursor moving while they are away from their desks. Constant observation may also damage the trust on which good work depends. Some studies of workplace attitudes, though far from conclusive, suggest that people who feel watched tend to do exactly what is measured and no more. There are privacy questions too. A work laptop is often used for a quick personal message or a medical appointment, and a system that records everything records that as well.",
+        "Law in many countries has begun to respond, although the rules differ widely and few have kept pace with the technology. The principles that regulators most often invoke are familiar. Monitoring should have a clear and legitimate purpose, it should be proportionate to that purpose, and employees should be told about it in advance. Under those principles, checking who has opened customer records is easy to defend, whereas capturing a worker's screen every few seconds for the sake of an activity score is much harder to justify. Yet the principles leave plenty of room for argument about what counts as proportionate, and that is where most disputes arise.",
+        "The sensible position, then, lies between two extremes. A blanket ban on monitoring would deprive employers of tools they need for security and safety, and would be impractical to enforce. Unlimited monitoring would turn every employee into a suspect and would probably make the organisation worse at the work it exists to do. Employers who want to find a balance might begin with a simple test: could we explain this measure to our staff face to face, and would we be comfortable if they did not like our answer? If the honest reply is no, the system is probably doing more to reassure the managers than to help the business. At Marlowe, the genie is already out of the bottle, because the software is installed. Whether it stays will depend on whether the company can show clearly what it is for."
+      ],
+      "source": "Written for this course in the style of a newspaper editorial. Marlowe Insurance and WorkSight are invented; the issues described are real and are presented without taking a side.",
+      "glossary": [
+        {
+          "term": "frivolous",
+          "meaning": "not serious; not deserving to be taken seriously"
+        },
+        {
+          "term": "proportionate",
+          "meaning": "in a reasonable relationship to something else, not too much or too little"
+        },
+        {
+          "term": "invoke",
+          "meaning": "to mention a rule or principle as a reason for something"
+        },
+        {
+          "term": "impractical",
+          "meaning": "not realistic or sensible in practice"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the writer's main point?",
+          "options": [
+            "Employers should be banned from monitoring staff in any way",
+            "Monitoring software is the best way to measure productivity",
+            "Remote work should be abolished because it cannot be supervised",
+            "Monitoring staff has legitimate uses, but it needs a clear purpose and limits, and employers should be able to explain it openly"
+          ],
+          "answer": 3,
+          "explanation": "The editorial weighs both sides and recommends a position between the extremes, with a test based on being able to explain the measure openly."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "WorkSight ranked the employees of Marlowe Insurance by an activity score.",
+          "answer": "true",
+          "explanation": "Paragraph 1: a dashboard ranked employees by an \"activity score\"."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Marlowe Insurance has now removed WorkSight from its laptops.",
+          "answer": "false",
+          "explanation": "The final paragraph says that the software is installed and that whether it stays is still undecided."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "According to the writer, most countries have laws that fully cover the new forms of monitoring.",
+          "answer": "false",
+          "explanation": "Paragraph 5: few have kept pace with the technology."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The article says that monitoring software is used more often in banks than in insurance companies.",
+          "answer": "not_given",
+          "explanation": "No comparison between industries is made."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "What do the small devices bought by some Marlowe employees keep moving? (one or two words)",
+          "answers": [
+            "cursor",
+            "a cursor",
+            "the cursor",
+            "mouse cursor"
+          ],
+          "match": "exact",
+          "explanation": "Paragraph 4: small devices that keep a cursor moving."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "prompt": "What does the writer imply with the final test, \"could we explain this measure to our staff face to face\"?",
+          "options": [
+            "A measure that managers could not explain openly to staff is probably hard to justify",
+            "Employers should ask every employee for permission before using any software",
+            "Face-to-face meetings are better than software for managing staff",
+            "Staff are likely to agree with any measure that is explained well"
+          ],
+          "answer": 0,
+          "explanation": "The writer says that if the honest answer is no, the system does more to reassure managers than to help the business."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 4, \"employees quickly learn to game them\" means that employees...",
+          "options": [
+            "play computer games during office hours",
+            "report the software to the regulators",
+            "find ways to get a good score without really working better",
+            "improve their work to match the measures"
+          ],
+          "answer": 2,
+          "explanation": "To game a system is to manipulate it to get a good result without doing what it is meant to measure."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "attitude",
+          "prompt": "What does the sentence \"The case for monitoring is not frivolous\" show about the writer's tone?",
+          "options": [
+            "Mocking: the writer finds the arguments absurd",
+            "Alarmed: the writer thinks monitoring is a grave danger",
+            "Neutral to the point of indifference",
+            "Fair-minded: the writer takes the employers' arguments seriously"
+          ],
+          "answer": 3,
+          "explanation": "The negative form is a polite, understated way of saying that the case deserves serious consideration."
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "Match each paragraph with the best heading.",
+          "pairs": [
+            [
+              "Paragraph 3",
+              "Legitimate reasons for employers to monitor"
+            ],
+            [
+              "Paragraph 4",
+              "Why measuring activity can backfire"
+            ],
+            [
+              "Paragraph 5",
+              "Principles found in the law"
+            ],
+            [
+              "Paragraph 6",
+              "A practical test for employers"
+            ]
+          ],
+          "explanation": "Each paragraph has one main purpose."
+        },
+        {
+          "type": "summary",
+          "skill": "reading",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the bank.",
+          "text": "Employers can have {1} reasons for monitoring staff, such as security and safety. However, keystrokes are poor guides to the quality of work, and constant observation can damage {2}. Regulators generally expect monitoring to be {3} to its purpose, and employees to be told about it in advance.",
+          "bank": [
+            "legitimate",
+            "trust",
+            "proportionate",
+            "productivity",
+            "banned",
+            "anonymous"
+          ],
+          "answers": [
+            "legitimate",
+            "trust",
+            "proportionate"
+          ],
+          "explanation": "Paragraphs 3, 4 and 5."
+        }
+      ]
+    },
+    "listening": {
+      "id": "tl-fitness-app-investigation",
+      "title": "The Briefing: an investigation into a fitness app",
+      "kind": "interview",
+      "context": "On a news programme, a presenter interviews a data-protection adviser about an investigation into StrideBox, an invented fitness app accused of selling users' location records, in the invented country of Kelmoor.",
+      "speakers": [
+        {
+          "name": "Anna",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Samuel",
+          "voice": "male",
+          "accent": "en-CA"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Anna",
+          "text": "Welcome to The Briefing. This week the information commission in Kelmoor announced an investigation into StrideBox, a fitness app that says it has around two million users. The app records where people run and cycle. To explain what's at stake, I'm joined by Dr Samuel Adeyemi, who advises companies on data protection. Samuel, what's the allegation?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Thanks, Anna. The allegation is that StrideBox passed detailed location records to a number of advertising companies, and that it described those records as anonymised. The commission is asking two questions. First, were users properly told? And second, was the data really anonymous?"
+        },
+        {
+          "speaker": "Anna",
+          "text": "And what does the company say?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "It says users agreed to the terms, and that names were removed before anything was shared. Now, on the first point, I've read the terms. The relevant sentence is on page eleven of a document that's about four thousand words long, so I'd say \"agreed\" is doing a lot of work there. Consent that nobody could reasonably have understood isn't worth much."
+        },
+        {
+          "speaker": "Anna",
+          "text": "But people do tick the box."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "They do, and that's exactly the problem. Almost nobody reads those documents, and the companies know it. I'd expect the investigators to ask whether a reasonable person would have expected their running routes to be sold, and I suspect the answer is no."
+        },
+        {
+          "speaker": "Anna",
+          "text": "And the second question? If the names were removed..."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Well, that's the subtle part. A route is a bit like a fingerprint. If your run starts and finishes at the same address every morning, nobody needs your name. Anyone with a little other information can work out who you are. So removing names may well have been the minimum step, but it can't have been enough on its own."
+        },
+        {
+          "speaker": "Anna",
+          "text": "Might the company have acted in good faith?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "It's possible. Plenty of firms honestly believed that taking names out was sufficient. That would have been the common view some years ago. But it's hard to claim innocence now, because the weakness of that method has been widely discussed for a long time. So, conceivably yes, but not very convincingly."
+        },
+        {
+          "speaker": "Anna",
+          "text": "What's the worst outcome for the firm?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "The commission could order the company to stop sharing the data and delete what it holds, and it could impose a fine. I wouldn't want to guess a figure. The reputational damage may well be heavier than the fine, though. Should users start deleting the app in large numbers, the advertising partners would lose interest too."
+        },
+        {
+          "speaker": "Anna",
+          "text": "How long will all this take?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Months, usually, and sometimes more than a year. The commission will want to see the contracts with the advertisers and the company's own records of what it sent. Were it to find that the firm knew the data could identify people, the case would become a lot more serious."
+        },
+        {
+          "speaker": "Anna",
+          "text": "Some people will say this is red tape being used against a harmless app."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "I understand that view. Nobody is accusing the company of malice. The point is proportion. Fitness data is highly sensitive, because it shows when you're at home, when you're away, even something about your health. Collecting it is perfectly legitimate. Selling it without clear permission isn't."
+        },
+        {
+          "speaker": "Anna",
+          "text": "So what can users do?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Three things. Check the app's privacy settings and turn off any sharing you don't want. Delete the account if you aren't comfortable, and ask the company to delete your data as well, which you have the right to do. And think twice about where your routes begin and end. Some apps let you hide the first and last few hundred metres, and I'd recommend using that."
+        },
+        {
+          "speaker": "Anna",
+          "text": "A practical tip to finish. Samuel Adeyemi, thank you."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "My pleasure."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What is the investigation mainly about?",
+          "options": [
+            "Whether the app was hacked by criminals",
+            "Whether a fitness app told users clearly that their location data would be shared, and whether the data was really anonymous",
+            "Whether the app's routes were drawn on correct maps",
+            "Whether the company has paid its taxes"
+          ],
+          "answer": 1,
+          "explanation": "Samuel names two questions: were users properly told, and was the data really anonymous?"
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "prompt": "What is Samuel's attitude to the company?",
+          "options": [
+            "Openly hostile: he thinks it acted with malice",
+            "Supportive: he thinks the investigation is unnecessary",
+            "Critical but fair: he questions its claims without accusing it of bad intentions",
+            "Uninterested: he does not express a view"
+          ],
+          "answer": 2,
+          "explanation": "He doubts the consent and anonymisation claims, but says nobody is accusing the company of malice and that collecting the data is legitimate."
+        }
+      ],
+      "detail": [
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "The commission accuses StrideBox of hacking its users' accounts.",
+          "answer": "false",
+          "explanation": "The allegation is that StrideBox passed location records to advertising companies."
+        },
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "On which page of the terms is the relevant sentence?",
+          "answers": [
+            "eleven",
+            "page eleven",
+            "11",
+            "page 11"
+          ],
+          "match": "exact",
+          "explanation": "Samuel: \"The relevant sentence is on page eleven.\""
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "inference",
+          "prompt": "Why does Samuel compare a running route to a fingerprint?",
+          "options": [
+            "A regular route can identify a person even when the name has been removed",
+            "A route is unique to each type of sport",
+            "Routes are stored in the same place as fingerprints",
+            "Everyone leaves the same route after running"
+          ],
+          "answer": 0,
+          "explanation": "If a run starts and finishes at the same address every morning, a name is not needed to identify the runner."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "inference",
+          "prompt": "What does Samuel imply when he says that \"agreed\" is \"doing a lot of work\" in the company's statement?",
+          "options": [
+            "The word suggests more real agreement than users actually gave",
+            "The company has employed many people to write the terms",
+            "Users read the terms carefully before agreeing",
+            "The word is difficult to translate into other languages"
+          ],
+          "answer": 0,
+          "explanation": "He implies that the idea of users agreeing is stretched too far, because the relevant sentence is buried in a long document."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Samuel says that the company definitely acted in bad faith.",
+          "answer": "false",
+          "explanation": "He says it is possible that the company acted in good faith, though not convincingly."
+        },
+        {
+          "type": "gap",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Samuel thinks that the ___ damage to the company may be heavier than the fine.",
+          "answers": [
+            "reputational"
+          ],
+          "options": [
+            "financial",
+            "technical",
+            "reputational",
+            "physical"
+          ],
+          "explanation": "He says the reputational damage may well be heavier than the fine."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Samuel says that the fine will be larger than one million.",
+          "answer": "not_given",
+          "explanation": "He says that he would not want to guess a figure."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Samuel recommends hiding the beginning and end of routes, if the app allows it.",
+          "answer": "true",
+          "explanation": "Samuel: some apps let you hide the first and last few hundred metres, and he recommends it."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "purpose",
+          "prompt": "Why does Samuel say that \"nobody is accusing the company of malice\"?",
+          "options": [
+            "To suggest that the investigation will be dropped",
+            "To make clear that the issue is about proportion and permission, not bad intentions",
+            "To argue that fitness data is not sensitive",
+            "To show that the presenter's question was wrong"
+          ],
+          "answer": 1,
+          "explanation": "He then says that collecting the data is legitimate but selling it without clear permission is not."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "doing a lot of work",
+          "meaning": "being asked to carry more meaning or weight than it really can"
+        },
+        {
+          "phrase": "tick the box",
+          "meaning": "agree to something by marking a box, often without reading"
+        },
+        {
+          "phrase": "in good faith",
+          "meaning": "with honest intentions"
+        },
+        {
+          "phrase": "think twice",
+          "meaning": "consider carefully before you decide"
+        },
+        {
+          "phrase": "on its own",
+          "meaning": "by itself, without anything else"
+        }
+      ]
+    },
+    "writing": {
+      "id": "tw-smart-streetlights",
+      "type": "synthesis",
+      "prompt": "Read the two extracts about smart streetlights in Linden Quay (an invented city).\n\nExtract A (city council): \"The new smart streetlights record traffic flow, air quality and noise levels. They save energy because they dim when streets are empty, and they help us respond faster to accidents. The sensors do not record faces or voices, and data is deleted after thirty days. An independent body will publish an audit each year.\"\n\nExtract B (residents' association): \"We do not oppose better lighting. But the council tells us what the lights record today; it has not told us what they might be made to record tomorrow. Once a network of sensors exists, adding a camera is a small step. Nothing in the plan stops the data from being shared with the police or sold to companies, and the audit will check only the council's own claims. We ask for a legal limit on what the sensors can ever record.\"\n\nWrite a synthesis of 280 to 350 words. Summarise the two positions in your own words, show where they agree and disagree, evaluate the strongest point on each side, and end with your own conclusion or recommendation. Do not copy phrases from the extracts.",
+      "register": "academic",
+      "minWords": 280,
+      "maxWords": 350,
+      "points": [
+        "A neutral summary of each position, in your own words",
+        "One point of agreement and one point of disagreement between the two sides",
+        "An evaluation of the strongest argument on each side, with hedged language (may well, might conceivably, appears to)",
+        "A conclusion or recommendation, possibly using Were ... to or Should ...",
+        "At least four strong collocations (for example raise concerns, legitimate concern, widespread adoption, strike a balance)"
+      ],
+      "phrases": [
+        "Extract A argues that ... whereas Extract B ...",
+        "Both sources accept that ...",
+        "The strongest point made by ... is ...",
+        "This may well be ..., but ...",
+        "Were the council to ..., ...",
+        "On balance, ..."
+      ],
+      "targetWords": [
+        "mounting",
+        "blanket",
+        "infringe",
+        "allay",
+        "stringent",
+        "far-reaching",
+        "foreseeable",
+        "mandate"
+      ],
+      "sample": "The two extracts disagree less about the streetlights themselves than about what might follow from them.\n\nExtract A, from the city council, presents the lights as a practical improvement. They save energy, help emergency services and, according to the council, record only traffic, air quality and noise. Data is kept for thirty days, and an independent audit will be published each year. Extract B, from a residents' association, does not oppose better lighting, but raises concerns about the future. Its authors argue that a network of sensors makes later additions, such as cameras, easy, that nothing prevents data from being passed to the police or companies, and that the audit would check only what the council claims.\n\nBoth sources accept that better lighting is desirable and that some data will be collected. They disagree about who should set the limits. The council relies on its own policy and an annual audit; the residents want those limits fixed in law.\n\nThe council's strongest point is that its current design is modest: no faces or voices are recorded, and data is deleted quickly. This may well be true today, and it should allay some fears. However, the residents' strongest point is that a policy can be changed by the body that wrote it, and an audit of the council's own promises cannot guard against a change of promise. The council has not explained how the sensors could be prevented from recording more. That silence is a legitimate concern, because the technology could conceivably be extended at little cost.\n\nOn balance, the residents' proposal seems reasonable and not hostile to progress. A legal limit would not stop the lights from working; it would only fix their purpose. Were the council to accept such a limit, and to publish who can see the data, it would strike a balance between the benefits of the system and the privacy of residents, and public trust in the project would probably be higher."
+    },
+    "speaking": {
+      "id": "ts-future-technology",
+      "type": "presentation",
+      "prompt": "Presentation. Choose one technology (for example self-driving cars, AI tutors, wearable health monitors or home robots) and give a short talk of about two minutes on how it might change daily life over the next thirty years. Cover one likely benefit, one risk that could be serious and what society should do about it. Use at least three different degrees of certainty (for example will probably, may well, might conceivably, is unlikely to), at least one formal hypothetical (were it to or should), and some strong collocations.",
+      "points": [
+        "Introduce the technology and say why you chose it",
+        "Describe one benefit and use graded certainty (may well, is bound to, might conceivably)",
+        "Describe one risk, with a formal hypothetical (Were it to ..., Should ...)",
+        "Say what lawmakers, companies or users should do",
+        "Finish with a clear closing sentence"
+      ],
+      "phrases": [
+        "I'd like to talk about ...",
+        "In all likelihood, ...",
+        "It may well turn out that ...",
+        "Were this to happen, ...",
+        "The real challenge is ...",
+        "So, to sum up, ..."
+      ],
+      "targetWords": [
+        "augment",
+        "far-reaching",
+        "foreseeable",
+        "precautionary",
+        "pervasive",
+        "grave"
+      ],
+      "prepSeconds": 90,
+      "speakSeconds": 120,
+      "sample": "I'd like to talk about wearable health monitors, because I think they're a good example of a technology that is helpful and risky at the same time. In the next thirty years, these devices will probably become pervasive. They may well be able to warn people about heart problems days before any symptoms appear, and in that sense they could augment the work of doctors rather than replace it. It's also conceivable that doctors will stop doing routine check-ups altogether, although I think that's unlikely in the foreseeable future. The risk I'd highlight is privacy. Health data is highly sensitive, and were an insurer to gain access to it, people with a risky profile might be charged more or refused cover. That would have far-reaching consequences for fairness. So what should we do? I'd say lawmakers should take a precautionary approach: set stringent limits on who can see this data before the devices are everywhere, because once the habit has spread it will be hard to change. Users, for their part, should think twice before agreeing to share their data. So, to sum up: the benefits are real, the risks are serious, and the sensible response is to act early."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct and suitably formal?",
+        "options": [
+          "Should the server will fail, the backup system starts automatically.",
+          "Should the server to fail, the backup system will start automatically.",
+          "Would the server fail, the backup system will start automatically.",
+          "Should the server fail, the backup system will start automatically."
+        ],
+        "answer": 3,
+        "explanation": "Should + subject + infinitive is the inverted form for a possible event."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "It is very unlikely, but the message might ___ have been sent to the wrong address.",
+        "answers": [
+          "conceivably"
+        ],
+        "options": [
+          "conceivable",
+          "conceive",
+          "conceivably",
+          "conceived"
+        ],
+        "explanation": "An adverb is needed to modify the modal perfect: might conceivably have been sent."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "I'm certain she didn't see the notice: she was on leave all week. She ___ seen it.",
+        "answers": [
+          "can't have",
+          "couldn't have",
+          "cannot have",
+          "can't possibly have",
+          "couldn't possibly have"
+        ],
+        "explanation": "Negative deduction about the past: can't have / couldn't have + past participle."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "A historian says: \"The earliest customer databases would have been stored on magnetic tape.\" What is she doing?",
+        "options": [
+          "Making an informed reconstruction of a past period from general knowledge",
+          "Saying that she has personally seen the tapes",
+          "Criticising the people who built the databases",
+          "Predicting how data will be stored in the future"
+        ],
+        "answer": 0,
+        "explanation": "Would have been (without evidence in front of the speaker) is an informed reconstruction."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "Campaigners have called for a ___ ban on tracking children online, with no exceptions.",
+        "answers": [
+          "blanket"
+        ],
+        "options": [
+          "sheet",
+          "cover",
+          "towel",
+          "blanket"
+        ],
+        "explanation": "A blanket ban applies to every case, without exceptions."
+      },
+      {
+        "type": "gap",
+        "skill": "grammar",
+        "prompt": "The scandal has ___ serious concerns about the firm's honesty.",
+        "answers": [
+          "raised"
+        ],
+        "options": [
+          "risen",
+          "raised",
+          "rose",
+          "arisen"
+        ],
+        "explanation": "Raise concerns is the collocation; raise is transitive."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "If a company \"monetises\" its mobile app, it...",
+        "options": [
+          "closes the app for security reasons",
+          "finds a way to earn money from it",
+          "removes all advertising from it",
+          "lets users pay in more than one currency"
+        ],
+        "answer": 1,
+        "explanation": "Monetise = make money from something that did not earn money before."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The ___ of cheap cameras has made it much easier to watch public spaces all day.",
+        "answers": [
+          "proliferation"
+        ],
+        "options": [
+          "prediction",
+          "profession",
+          "protection",
+          "proliferation"
+        ],
+        "explanation": "The proliferation of = the rapid increase in the number of something."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Correct the sentence.",
+        "sentence": "Many residents rise concerns about the new cameras.",
+        "answers": [
+          "Many residents raise concerns about the new cameras."
+        ],
+        "explanation": "Raise (transitive) goes with concerns; rise has no object."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains the mistake.",
+        "segments": [
+          "The government is under",
+          "mounting pressure",
+          "for tighten",
+          "the rules on data brokers."
+        ],
+        "wrongIndex": 2,
+        "correction": "to tighten",
+        "explanation": "Pressure to + infinitive: under mounting pressure to tighten the rules."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using the keyword. Keep the meaning.",
+        "sentence": "It is quite likely that the error was caused by a power cut.",
+        "answers": [
+          "The error may well have been caused by a power cut.",
+          "The error might well have been caused by a power cut.",
+          "The error could well have been caused by a power cut."
+        ],
+        "explanation": "May well have + past participle = probable.",
+        "keyword": "well"
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence in a formal style, beginning with the word given.",
+        "sentence": "If the regulator found evidence of a leak, the firm would face a heavy fine.",
+        "answers": [
+          "Were the regulator to find evidence of a leak, the firm would face a heavy fine."
+        ],
+        "explanation": "Were + subject + to + infinitive.",
+        "keyword": "Were"
+      }
+    ]
+  }
+}
