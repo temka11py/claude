@@ -1,0 +1,3701 @@
+{
+  "id": "c1-10",
+  "level": "C1",
+  "order": 10,
+  "title": "Global Health & Society",
+  "topic": "Global Health",
+  "description": "Synthesise information on public health issues: read and discuss how outbreaks are measured, prevented and contained, explain complex, indirect and chained causes with precision (root causes, triggers, knock-on effects, vicious cycles), combine several sources into one coherent, balanced account, and use the vocabulary of public health and health policy in speech and in professional writing.",
+  "objectives": [
+    {
+      "text": "Read a long analytical article about how an outbreak is measured and contained, and identify its argument, its evidence and the writer's attitude",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ]
+    },
+    {
+      "text": "Explain multiple, indirect and chained causes accurately (give rise to, stem from, be attributable to, hinge on, a knock-on effect, a vicious cycle, thereby + -ing, hence) and distinguish root causes, triggers and contributing factors, and necessary from sufficient conditions",
+      "skills": [
+        "grammar",
+        "speaking"
+      ]
+    },
+    {
+      "text": "Combine information from several sources into one coherent account: show agreement, disagreement and weight (Both sources concur that ..., While X argues ..., Y maintains ..., Taken together, ...) and choose attribution verbs with care",
+      "skills": [
+        "grammar",
+        "writing"
+      ]
+    },
+    {
+      "text": "Follow a podcast interview and a ministry meeting about preparedness, public trust and the evaluation of a health programme",
+      "skills": [
+        "listening"
+      ]
+    },
+    {
+      "text": "Discuss and write about public health and health policy with precise vocabulary (prevalence, incidence, mortality, containment, equitable, preparedness, hesitancy, outreach, efficacy)",
+      "skills": [
+        "vocabulary",
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "text": "Write a synthesis of three short sources and a professional report that weighs two evaluations of a health programme",
+      "skills": [
+        "writing",
+        "grammar"
+      ]
+    },
+    {
+      "text": "Place the stress correctly in long Greek- and Latin-based words (epidemiology, morbidity, immunisation, asymptomatic) and hear how stress moves within a word family",
+      "skills": [
+        "pronunciation",
+        "listening"
+      ]
+    }
+  ],
+  "targets": {
+    "grammar": [
+      "Complex cause and effect: cause-first and effect-first verbs (give rise to, trigger, exacerbate; stem from, be attributable to, be traced back to), root causes, immediate triggers and contributing factors, necessary versus sufficient conditions (necessary but not sufficient, hinge on), chains and cycles (a knock-on effect, compound the problem, a vicious or virtuous cycle, which in turn), result links (thereby + -ing, hence, thus, consequently, with the result that) and the strength of a causal claim",
+      "Synthesis language: summary versus synthesis, expressing agreement (Both sources concur that ..., Taken together, ...), disagreement (While X argues ..., Y maintains ...; Whereas X attributes ..., Y places more weight on ...), attribution verbs by strength and stance, weighing sources (carries more weight, rests on, fails to account for), and linking devices for synthesis writing (the former / the latter, respectively, this discrepancy, admittedly, on balance)"
+    ],
+    "vocabulary": [
+      "measuring and spreading disease (epidemiology, prevalence, incidence, mortality, morbidity, endemic, pandemic, transmission, pathogen, containment, immunisation, asymptomatic)",
+      "causes and systems of ill-health (determinant, equitable, preventable, underlying, impoverished, malnutrition, overstretched, shortfall, backlog)",
+      "emergency response and public trust (stockpile, triage, quarantine, lockdown, compliance, complacency, preparedness, hesitancy, fallout)",
+      "global health and policy (outreach, efficacy, pharmaceutical, philanthropy, brain drain, regulator, inequity, upstream, sovereignty)"
+    ],
+    "reading": "A long analytical article on how an invented outbreak was counted and contained, and an editorial on donor-funded clinics in the test",
+    "listening": "A podcast interview on preparedness and public trust, and a ministry meeting about two evaluations of an outreach programme in the test",
+    "speaking": "A presentation tracing the causes of a public health problem, a roleplay with a health ministry spokesperson, and a comparison of two approaches in the test",
+    "writing": "A synthesis of three invented sources, and a professional briefing report weighing two evaluations in the test",
+    "pronunciation": "Word stress in long Greek- and Latin-based words, and how stress shifts in word families"
+  },
+  "status": "published",
+  "grammar": [
+    {
+      "id": "complex-causation",
+      "title": "Complex cause and effect: root causes, chains and contributing factors",
+      "level": "C1",
+      "summary": "Real problems rarely have one cause. This topic gives you the language of multiple, indirect and chained causation: verbs that run from cause to effect (give rise to, trigger) and from effect to cause (stem from, be attributable to), the words that separate a root cause from a trigger and a contributing factor, necessary from sufficient conditions, and the devices that link a result to what produced it (thereby, hence, consequently). It goes beyond because, so and therefore, which you already know.",
+      "structure": [
+        "Two directions of causal verbs. Cause-first verbs make the cause the subject: Chronic underfunding gave rise to long waiting lists. One contaminated well triggered the outbreak. Poor housing contributes to respiratory illness. Heavy rain exacerbated the shortage. Effect-first verbs make the effect the subject: The long waiting lists stem from chronic underfunding. The fall in deaths is attributable to better sanitation. Much of the delay can be traced back to one missing form. Choose the direction that puts the information you want to stress at the end of the sentence. Watch the prepositions: give rise to, lead to, contribute to, result in, but result from, stem from, arise from, be attributable to, hinge on. Stem from and arise from are not used in the passive (the delay stems from ..., never is stemmed from ...). The active verb attribute X to Y is used for people who make the claim: Analysts attribute the fall to better sanitation.",
+        "Levels of cause. A root cause is the deepest, underlying reason: decades of underinvestment in water systems. An immediate cause or trigger is the event that sets things off: a burst pipe. A contributing (or contributory) factor adds to the problem but would not produce it alone: overcrowding, late reporting. Useful phrases: the root cause of, the underlying cause, the immediate trigger, a major driver of, a significant contributor to, play a part in, a combination of factors. Account for has two meanings, to explain (nothing accounts for the delay) and to make up a proportion (poor diet accounts for a large share of the burden), so check which one you mean.",
+        "Necessary and sufficient conditions. X is necessary for Y if Y cannot happen without X. X is sufficient for Y if X alone is enough to produce Y. Something can be necessary but not sufficient (a pathogen is necessary for an infection, but exposure does not always cause illness), sufficient but not necessary (heavy rain is enough to close a road, but a landslide would close it too), both, or neither. Useful language: Y cannot occur without X; X is a prerequisite for / a precondition of Y; X alone is not enough to bring about Y; X is, on its own, enough to cause Y; the plan hinges on / depends on / is contingent on funding; the scheme works provided that / so long as / unless ... . These expressions let you say exactly how strong a causal link is.",
+        "Chains and cycles. Indirect causation runs A leads to B, which in turn leads to C. Useful nouns: a knock-on effect (a secondary result of a first change), a ripple effect, a chain reaction, a domino effect, a cascade of failures. To compound the problem means to make a bad situation worse by adding another difficulty. A vicious cycle (British English also vicious circle) is a loop in which each effect makes its own cause worse; a virtuous cycle is the opposite, where each success makes the next one more likely. Other verbs: feed into, reinforce, perpetuate, set in motion. Which in turn is the natural way to mark the next link: Poor nutrition weakens the immune system, which in turn makes infections more severe. A relative clause beginning with which can refer to a whole clause, never only to the last noun.",
+        "Linking the result: thereby, thus, hence, consequently. Thereby + -ing (formal, written) adds a result of the action in the main clause: The ministry abolished the fee, thereby widening access to care. After thereby you use an -ing form, not a finite verb and not to + infinitive. Thus works in the same way (thus widening access) and can also mean therefore at the start of a sentence. Hence is followed by a noun phrase (Funding was cut; hence the closure of two clinics) or, in formal writing, a clause. Consequently, as a result, accordingly and as a consequence are sentence adverbs followed by a comma: Consequently, waiting times rose. As a consequence of is a preposition: As a consequence of the cuts, waiting times rose. With the result that and so much so that introduce a clause that shows the size of the effect: Reporting was so slow that cases were counted two weeks late.",
+        "Many causes and strength of claim. Say how many causes there are: partly because ... and partly because ..., largely / partly attributable to, a multifactorial problem (academic), no single explanation. And say how strong the link is. On a scale from weak to strong: is associated with / linked to (no cause claimed), is a factor in, contributes to, is a major driver of, is the principal cause of, causes. Do not write the cause when you mean a cause. In a reliable text the verb you choose is a claim about the evidence.",
+        "Style. Long chains are easier to follow when each link has its own signpost (which in turn, as a result, hence) and each clause holds one step, not when because is repeated four times. Vary the structure: put the cause first in one sentence and the effect first in the next, so that the end of one sentence becomes the beginning of the next. Use strong verbs (trigger, perpetuate) sparingly and only when your evidence supports them."
+      ],
+      "usage": [
+        {
+          "use": "Naming the deepest cause of a problem as opposed to its trigger",
+          "example": "The immediate trigger was a burst water main, but the root cause was thirty years of underinvestment in the pipe network."
+        },
+        {
+          "use": "Tracing a result back to its source with effect-first verbs",
+          "example": "A large part of the difference in life expectancy between the two districts stems from differences in income and housing."
+        },
+        {
+          "use": "Describing a vicious or virtuous cycle",
+          "example": "Illness keeps children out of school, which limits their earnings as adults, which in turn leaves their own children more likely to fall ill."
+        },
+        {
+          "use": "Saying that a condition is needed but is not enough",
+          "example": "Clean water is necessary for good public health, but it is not sufficient: a population also needs food, housing and access to care."
+        },
+        {
+          "use": "Adding a result with a participle (formal writing)",
+          "example": "The government removed user fees, thereby increasing the number of women who gave birth in a clinic."
+        },
+        {
+          "use": "Describing a chain of secondary effects",
+          "example": "The closure of the village clinic had knock-on effects on the district hospital, which then had to cope with patients who would once have been treated locally."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Years of underfunding gave rise to a shortage of trained staff, which in turn compounded the problem of long waiting lists.",
+          "note": "Cause-first verb (give rise to) followed by which in turn to mark the next link. Compound the problem needs a first problem to add to."
+        },
+        {
+          "en": "The rise in recorded cases is attributable to better testing rather than to a new disease.",
+          "note": "Effect-first: be attributable to. Note the preposition to and the contrast with rather than."
+        },
+        {
+          "en": "The clinic network stems from a single pilot project begun in two villages.",
+          "note": "Stem from describes an origin. It is never passive."
+        },
+        {
+          "en": "The scheme hinges on whether local clinics can keep medicines in stock.",
+          "note": "Hinge on introduces the condition on which success depends, often with whether."
+        },
+        {
+          "en": "A trained midwife is necessary for a safe delivery, but not sufficient: she also needs equipment, medicines and a way to refer a mother to hospital.",
+          "note": "Necessary but not sufficient expressed in one sentence."
+        },
+        {
+          "en": "The authority published its data monthly, thereby enabling researchers to spot local patterns early.",
+          "note": "Thereby + -ing. The -ing form adds a result; the subject of enabling is the authority's action."
+        },
+        {
+          "en": "Reports from the districts arrived late; hence the surprise when the numbers were finally added up.",
+          "note": "Hence + noun phrase. In formal writing you can also use a clause: hence the figures were wrong."
+        },
+        {
+          "en": "Low incomes, poor housing and a lack of clean water are not separate causes of ill health; they reinforce one another in a vicious cycle.",
+          "note": "Reinforce one another, vicious cycle: several causes that feed into each other."
+        }
+      ],
+      "contrast": {
+        "with": "simple linkers and the language of complex causation",
+        "pairs": [
+          {
+            "a": "Funding was cut, so clinics closed, and so waiting times rose.",
+            "b": "Funding was cut, forcing clinics to close and thereby lengthening waiting times.",
+            "why": "So repeated twice sounds like a list of unrelated events. The participle version packs the chain into one sentence and puts each result in order. Thereby + -ing is formal and written; so is perfectly good in speech."
+          },
+          {
+            "a": "Poverty causes poor health.",
+            "b": "Poverty is a root cause of poor health, though not the only one: poor housing and limited access to care also contribute.",
+            "why": "The first sentence claims a single, complete cause. The second shows the level of the cause (root), admits that there are others, and so matches the evidence better."
+          },
+          {
+            "a": "The outbreak happened because of the heavy rains.",
+            "b": "Heavy rain triggered the outbreak, but it would not have spread so widely without overcrowded housing.",
+            "why": "Because of names one reason. Trigger names the event that set things off, and without ... would not have ... adds a necessary background condition, which is how analysts usually think about causes."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "The long waiting lists were stemmed from chronic underfunding.",
+          "right": "The long waiting lists stem from chronic underfunding.",
+          "why": "Stem from is always active. Be careful: the passive be stemmed exists, but it means something different (to stop): The spread of the disease was stemmed by early action."
+        },
+        {
+          "wrong": "The fall in deaths is attributable from better sanitation.",
+          "right": "The fall in deaths is attributable to better sanitation.",
+          "why": "Attributable is followed by to, like attribute X to Y. Many learners use from because of stem from and result from."
+        },
+        {
+          "wrong": "The ministry abolished the fee, thereby it widened access to care.",
+          "right": "The ministry abolished the fee, thereby widening access to care.",
+          "why": "Thereby is followed by an -ing form. It is not a conjunction, so it cannot introduce a finite clause (with it widened) or to + infinitive."
+        },
+        {
+          "wrong": "Consequently to the shortage of nurses, several wards closed.",
+          "right": "As a consequence of the shortage of nurses, several wards closed. / Consequently, several wards closed.",
+          "why": "Consequently is a sentence adverb and cannot be followed directly by to + noun. For a prepositional phrase use as a consequence of, as a result of or in consequence of."
+        },
+        {
+          "wrong": "The success of the programme hinges from whether clinics stay open.",
+          "right": "The success of the programme hinges on whether clinics stay open.",
+          "why": "The preposition is on, as in depend on and rely on. A common error with phrasal verbs of dependency."
+        },
+        {
+          "wrong": "The closure of the clinic had knock-on effects to other services.",
+          "right": "The closure of the clinic had knock-on effects on other services.",
+          "why": "Effect, impact and influence are followed by on, while contribute and lead are followed by to. Mixing up the prepositions is the commonest mistake in this area."
+        },
+        {
+          "wrong": "Clean water is a necessary cause, so it alone guarantees good health.",
+          "right": "Clean water is necessary but not sufficient for good health.",
+          "why": "Necessary means that the effect cannot happen without it; it does not mean that it is enough. Treating a necessary condition as a sufficient one is a classic reasoning error."
+        },
+        {
+          "wrong": "Poor diet contributes for many cases of illness.",
+          "right": "Poor diet contributes to many cases of illness.",
+          "why": "Contribute is followed by to. The error comes from translating the preposition from another language; learn contribute to as a block."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "A shortage of nurses hinges on long delays in treatment.",
+            "The shortage of nurses gave rise to long delays in treatment.",
+            "Long delays in treatment were attributable from a shortage of nurses.",
+            "Long delays in treatment were stemmed from a shortage of nurses."
+          ],
+          "answer": 1,
+          "explanation": "Give rise to is a cause-first verb. Stem from is never passive, attributable takes to, and hinge on means depend on, which reverses the meaning here."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The success of the vaccination drive ___ whether families can reach a clinic.",
+          "answers": [
+            "hinges on",
+            "depends on"
+          ],
+          "options": [
+            "hinges to",
+            "is hinged on",
+            "hinging at",
+            "hinges on"
+          ],
+          "explanation": "Hinge on (like depend on) introduces the condition on which success depends."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "A burst pipe contaminated a district's water, but the real problem was decades of neglect of the pipe network. How does the passage describe the neglect?",
+          "options": [
+            "It was a knock-on effect of the contamination.",
+            "It was the root cause of the contamination.",
+            "It was the immediate trigger of the contamination.",
+            "It was a virtuous cycle of the contamination."
+          ],
+          "answer": 1,
+          "explanation": "The burst pipe is the immediate trigger; the long neglect is the underlying, root cause."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "The ministry abolished the fee,",
+            "thereby",
+            "it widened",
+            "access to care."
+          ],
+          "wrongIndex": 2,
+          "correction": "widening",
+          "explanation": "Thereby is followed by an -ing form, not by a finite clause: thereby widening access to care."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "The rise in cases is attributable to improved testing.",
+          "distractors": [
+            "from",
+            "stemmed"
+          ],
+          "explanation": "Be attributable to + cause."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each expression with its meaning.",
+          "pairs": [
+            [
+              "a knock-on effect",
+              "a secondary result that follows from a first change"
+            ],
+            [
+              "a vicious cycle",
+              "a loop in which each effect makes its own cause worse"
+            ],
+            [
+              "compound the problem",
+              "make a bad situation worse by adding another difficulty"
+            ],
+            [
+              "a contributing factor",
+              "something that adds to a problem but would not cause it alone"
+            ],
+            [
+              "a precondition",
+              "something that must exist before something else can happen"
+            ]
+          ],
+          "explanation": "These are the key labels for describing chains and levels of cause."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence says that clean water is necessary but not sufficient for good health?",
+          "options": [
+            "Good health needs clean water, but clean water alone does not guarantee it.",
+            "Clean water alone is enough to guarantee good health, whatever else is missing.",
+            "Good health always follows as soon as clean water is provided to a district.",
+            "Clean water makes no difference to health at all, in any circumstances."
+          ],
+          "answer": 0,
+          "explanation": "Necessary: you cannot have good health without it. Not sufficient: it is not enough by itself."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "Poor diet weakens the immune system, ___ in turn makes infections more serious.",
+          "answers": [
+            "which"
+          ],
+          "explanation": "Which refers to the whole previous clause; in turn marks the next link in the chain."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence correctly.",
+          "sentence": "The decline in deaths was stemmed from better sanitation.",
+          "answers": [
+            "The decline in deaths stemmed from better sanitation.",
+            "The decline in deaths stems from better sanitation.",
+            "The decline in deaths was attributable to better sanitation.",
+            "The decline in deaths is attributable to better sanitation."
+          ],
+          "explanation": "Stem from is active only; or use be attributable to."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence correctly.",
+          "sentence": "The funding cut had knock-on effects to other clinics.",
+          "answers": [
+            "The funding cut had knock-on effects on other clinics.",
+            "The funding cut had a knock-on effect on other clinics."
+          ],
+          "explanation": "An effect on something."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using thereby. Keep the meaning.",
+          "sentence": "The council closed the clinic, and this reduced the number of patients treated.",
+          "keyword": "thereby",
+          "answers": [
+            "The council closed the clinic, thereby reducing the number of patients treated.",
+            "The council closed the clinic thereby reducing the number of patients treated.",
+            "The council closed the clinic, thereby reducing the number of patients who were treated."
+          ],
+          "explanation": "Thereby + -ing adds the result of the main clause."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using attributable. Keep the meaning.",
+          "sentence": "Much of the delay is due to missing paperwork.",
+          "keyword": "attributable",
+          "answers": [
+            "Much of the delay is attributable to missing paperwork.",
+            "Much of the delay is attributable to the missing paperwork."
+          ],
+          "explanation": "Be attributable to + cause."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Begin with The success of the programme and use hinges. Keep the meaning.",
+          "sentence": "The programme will succeed only if clinics stay open.",
+          "keyword": "hinges",
+          "answers": [
+            "The success of the programme hinges on whether clinics stay open.",
+            "The success of the programme hinges on clinics staying open.",
+            "The success of the programme hinges on whether clinics remain open.",
+            "The success of the programme hinges on clinics remaining open."
+          ],
+          "explanation": "Hinge on + whether clause or noun phrase."
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "synthesis-language",
+      "title": "Synthesis language: combining and weighing sources",
+      "level": "C1",
+      "summary": "A summary reports what one text says. A synthesis builds one new, organised account out of several texts: it groups the sources by idea, shows where they agree and disagree, weighs them, and reaches a conclusion of its own. This topic gives you the structures and the vocabulary (Both sources concur that ..., While X argues ..., Y maintains ..., Taken together, ...) and goes beyond reporting verbs and basic linkers.",
+      "structure": [
+        "Summary versus synthesis. A weak synthesis is a list of summaries: The Merrow study found X. The Calder audit found Y. The Hale letter says Z. A strong one is organised by idea. It begins with the writer's own point, brings in two or three sources as evidence, joins them with linkers, evaluates them, and finishes by linking to the next point. Test: if each sentence could be moved to a separate paragraph about one source, it is a list, not a synthesis. The writer, not the sources, controls each paragraph.",
+        "Agreement. Both sources concur that ...; The two studies converge on the finding that ...; This result is consistent with / corroborated by / borne out by the audit; The audit lends weight to the study's claim; This view is echoed by ... . To pool several sources: Taken together, these studies suggest that ...; Collectively, the evidence points to ...; The weight of evidence is in favour of ... . Neither source disputes that ... (neither takes a singular verb in formal writing). Both sources agree is followed by that, not about.",
+        "Disagreement and contrast. While / Whereas X argues that ..., Y maintains that ...; Where X sees a problem of funding, Y sees a problem of management; X attributes the fall to ..., whereas Y places more weight on ...; The sources differ on / over the cause of the rise, and diverge in the weight they give to ... . Make both halves parallel in form, with a comma between them. Do not add but: While X argues ..., but Y maintains ... is wrong. While can also mean at the same time, so a time reference can make a contrast unclear: put the contrast first and use whereas if there is any doubt.",
+        "Attribution verbs. They report what a source says and show how strongly it commits itself, and sometimes what you think of it. Neutral: states, reports, notes, observes, points out. Strong: maintains, insists, contends, asserts, argues. Tentative: suggests, proposes, speculates, hypothesises. Distancing: claims (the reader may think you doubt it), purports to. Admission: concedes, acknowledges, admits. Do not use claims for a source you trust, and never write according to me: use in my view. Tense: use the present for what a text says (the audit argues), the past for what researchers did or found in a particular study (the team surveyed 2,000 households).",
+        "Weighing sources. Say which account is more persuasive and why, using features of the sources, not your feelings: The audit carries more weight because it draws on a larger sample; The study rests on self-reported data; The report is limited by its short time frame; The letter fails to take account of costs; Both are open to the objection that .... Useful verbs: rest on, be based on, draw on, be limited by, overlook, fail to account for. Keep to what is in the texts. Compare sources, not just the claims.",
+        "Linking devices for synthesis. Refer back to sources with the former / the latter (only for two items; for three use the first / the last) and respectively (matching two lists in order: The study and the audit found rises of 12 and 18 per cent, respectively). Use signpost nouns to sum up a relationship: this discrepancy, this divergence, this shared finding, the same pattern. Link ideas with similarly, likewise, equally; by contrast, conversely, on the other hand (usually paired with on the one hand); admittedly, granted, even so; overall, on balance, what emerges is .... Do not begin every sentence with a linker; vary the position (This, however, is not the whole story).",
+        "Voice and accuracy. Paraphrase; do not copy phrases. Name the source (the Merrow study, the second report) rather than they or it when more than one source is in play. Keep each claim attached to the right source and do not add facts that are not in the sources. When the question gives labelled sources, name them in the text: According to Source B, ... . Finish with your own judgement: On balance, the stronger evidence supports ... ."
+      ],
+      "usage": [
+        {
+          "use": "Showing that two sources reach the same conclusion",
+          "example": "Both sources concur that outreach by community workers raises attendance, though they differ on how much."
+        },
+        {
+          "use": "Contrasting two views in a balanced, parallel sentence",
+          "example": "While the Merrow study attributes the fall in deaths mainly to vaccination, the Calder audit places more weight on better water supplies."
+        },
+        {
+          "use": "Pooling several studies into a single conclusion",
+          "example": "Taken together, these three studies suggest that the effect of the scheme is real but modest."
+        },
+        {
+          "use": "Weighing which source is more reliable",
+          "example": "The audit carries more weight on this point, since it rests on clinic records rather than on a small telephone survey."
+        },
+        {
+          "use": "Conceding a limitation before reaching a conclusion",
+          "example": "Admittedly, both sources cover only urban districts; even so, their findings point in the same direction."
+        },
+        {
+          "use": "Giving each source its place with the former / the latter and respectively",
+          "example": "The first report covers the north and the second the south; the former found a rise of nine per cent and the latter a rise of fourteen per cent."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both the Merrow study and the Calder audit concur that cost is the main barrier to treatment.",
+          "note": "Concur that + clause. The subject is plural, so the verb is concur, not concurs."
+        },
+        {
+          "en": "Whereas the study treats the scheme as a success, the audit regards it as a costly experiment.",
+          "note": "Whereas + clause, parallel in form with the main clause."
+        },
+        {
+          "en": "The audit's emphasis on management is not shared by the study, which places the blame on a lack of funds.",
+          "note": "A noun phrase (the audit's emphasis) can replace a clause when you compare sources."
+        },
+        {
+          "en": "This discrepancy may be explained by the fact that the two teams counted cases in different ways.",
+          "note": "This discrepancy is a signpost noun that sums up the difference you have just described."
+        },
+        {
+          "en": "The authors acknowledge that their sample is small, which limits how far the results can be generalised.",
+          "note": "Acknowledge is an admission verb; it shows the authors are honest about a weakness."
+        },
+        {
+          "en": "Neither source disputes that the programme reached more households; they disagree about whether it was worth the cost.",
+          "note": "Neither + singular verb, then a plural pronoun they when referring back to both."
+        },
+        {
+          "en": "The two reports found increases of 6 and 11 per cent, respectively.",
+          "note": "Respectively matches two items to two figures in the same order."
+        },
+        {
+          "en": "On balance, the audit's evidence is more persuasive, although the study raises one point that it cannot ignore.",
+          "note": "On balance signals a weighed judgement; although adds a concession."
+        }
+      ],
+      "contrast": {
+        "with": "summary of sources and synthesis",
+        "pairs": [
+          {
+            "a": "The Merrow study says vaccination matters. The Calder audit says water supply matters. The Hale letter says clinics matter.",
+            "b": "Three sources identify different drivers of the fall in deaths: the Merrow study stresses vaccination, the Calder audit water supply and the Hale letter local clinics, but none of them is able to say which counts for most.",
+            "why": "The first is a list with one sentence per source. The second begins from the writer's point (different drivers), places the three in one frame and ends with a judgement."
+          },
+          {
+            "a": "The study claims that the sample was large.",
+            "b": "The study reports that the sample was large.",
+            "why": "Claim suggests that the writer doubts the statement. Report is neutral. Choose the verb that matches your attitude to the source."
+          },
+          {
+            "a": "While the first report was published, the second report appeared.",
+            "b": "Whereas the first report was optimistic, the second was cautious.",
+            "why": "In the first sentence while is a time word (at the same time as). In the second, whereas contrasts. When you want contrast, whereas never has the time meaning, so it is the safer choice."
+          }
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "According to me, the audit is more reliable than the study.",
+          "right": "In my view, the audit is more reliable than the study.",
+          "why": "According to introduces another person's or text's opinion, so it cannot be used for your own. Use in my view, in my opinion or as I see it."
+        },
+        {
+          "wrong": "While the study argues that funding matters, but the audit maintains that management matters more.",
+          "right": "While the study argues that funding matters, the audit maintains that management matters more.",
+          "why": "While already signals the contrast. Adding but gives two linkers in one sentence, a frequent transfer error from languages that put a conjunction in both clauses."
+        },
+        {
+          "wrong": "Both sources do not agree on the cause of the rise.",
+          "right": "The two sources do not agree on the cause of the rise. / Neither source agrees with the other on the cause of the rise.",
+          "why": "Both ... not is unclear: it can sound as if both sources deny something. Use neither, or the two sources do not."
+        },
+        {
+          "wrong": "In contrast of the first report, the second report is cautious.",
+          "right": "In contrast to the first report, the second report is cautious.",
+          "why": "The fixed phrases are in contrast to (a noun) and by contrast (an adverb, with a comma)."
+        },
+        {
+          "wrong": "The two studies differ from the cause of the outbreak.",
+          "right": "The two studies differ on the cause of the outbreak.",
+          "why": "Differ on / over / about a question; differ from a thing. Differ in the way means in what way they are different."
+        },
+        {
+          "wrong": "Taking together, these studies suggest that outreach works.",
+          "right": "Taken together, these studies suggest that outreach works.",
+          "why": "The studies are taken, not taking. A past participle clause (Taken together) is the fixed expression."
+        },
+        {
+          "wrong": "The researchers claim that they surveyed four thousand households.",
+          "right": "The researchers report that they surveyed four thousand households.",
+          "why": "If you do not doubt the statement, use a neutral verb. Claim tells the reader that you do not quite believe it."
+        },
+        {
+          "wrong": "The Merrow and Calder teams found a rise of 12 per cent respectively.",
+          "right": "The Merrow and Calder teams found rises of 12 and 18 per cent, respectively.",
+          "why": "Respectively needs two items matched with two items in order. One figure cannot be matched, so the sentence needs both numbers."
+        }
+      ],
+      "guided": [
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is a correct synthesis of two sources?",
+          "options": [
+            "According to me, both sources agree about clean water and vaccination.",
+            "While the study attributes the fall to vaccination, the audit places more weight on clean water.",
+            "In contrast of the study, the audit places more weight on clean water.",
+            "While the study attributes the fall to vaccination, but the audit places more weight on clean water."
+          ],
+          "answer": 1,
+          "explanation": "While + clause, then the main clause with no but. The others contain a mistake (but, in contrast of, according to me)."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The study attributes the fall in deaths to vaccination, whereas the audit places more weight ___ better water supplies.",
+          "answers": [
+            "on"
+          ],
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "explanation": "Place weight on something."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which attribution verb suggests that the writer doubts what the source says?",
+          "options": [
+            "reports",
+            "claims",
+            "notes",
+            "observes"
+          ],
+          "answer": 1,
+          "explanation": "Claim can distance the writer from the source; the others are neutral."
+        },
+        {
+          "type": "error",
+          "skill": "grammar",
+          "prompt": "Tap the part of the sentence that contains a mistake.",
+          "segments": [
+            "In contrast of",
+            "the first report,",
+            "the second suggests",
+            "a different cause."
+          ],
+          "wrongIndex": 0,
+          "correction": "In contrast to",
+          "explanation": "The fixed phrase is in contrast to."
+        },
+        {
+          "type": "words",
+          "skill": "grammar",
+          "prompt": "Build the sentence.",
+          "answer": "Taken together, the two studies suggest that outreach matters.",
+          "distractors": [
+            "Taking",
+            "suggests"
+          ],
+          "explanation": "Taken together is a past participle clause."
+        },
+        {
+          "type": "match",
+          "skill": "grammar",
+          "prompt": "Match each synthesis expression with its function.",
+          "pairs": [
+            [
+              "Both sources concur that ...",
+              "showing agreement"
+            ],
+            [
+              "Where the audit sees a funding gap, the study sees ...",
+              "contrasting two views"
+            ],
+            [
+              "Admittedly, the sample is small; even so, ...",
+              "conceding a limitation"
+            ],
+            [
+              "This discrepancy may be explained by ...",
+              "commenting on a difference already described"
+            ],
+            [
+              "On balance, the audit is more persuasive.",
+              "reaching a weighed judgement"
+            ]
+          ],
+          "explanation": "Each device does a specific job in a synthesis."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which version is the stronger synthesis paragraph opening?",
+          "options": [
+            "The three sources identify different drivers of the decline, only one counting its cost.",
+            "Source A says one thing; Source B says another thing; Source C also says something else.",
+            "The first study is about vaccination, the second is about nurses, and the third is about clinics.",
+            "I will now tell you what each of the three sources says, in the order they were published."
+          ],
+          "answer": 0,
+          "explanation": "It makes a point of its own, groups the sources under one idea and hints at an evaluation."
+        }
+      ],
+      "free": [
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "The two reports differ ___ the cause of the delay.",
+          "answers": [
+            "on",
+            "over",
+            "about"
+          ],
+          "explanation": "Differ on / over / about a question."
+        },
+        {
+          "type": "gap",
+          "skill": "grammar",
+          "prompt": "___ together, these studies suggest that prevention is cheaper than treatment.",
+          "answers": [
+            "taken"
+          ],
+          "explanation": "Taken together."
+        },
+        {
+          "type": "correct",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence correctly.",
+          "sentence": "According to me, the audit is more reliable than the study.",
+          "answers": [
+            "In my view, the audit is more reliable than the study.",
+            "In my opinion, the audit is more reliable than the study.",
+            "As I see it, the audit is more reliable than the study."
+          ],
+          "explanation": "According to introduces someone else's view."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Combine the two sentences into one using whereas.",
+          "sentence": "The study says the programme worked. The audit says it did not.",
+          "keyword": "whereas",
+          "answers": [
+            "The study says the programme worked, whereas the audit says it did not.",
+            "Whereas the study says the programme worked, the audit says it did not."
+          ],
+          "explanation": "Whereas can come in the middle or at the start."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using concur.",
+          "sentence": "Both reports agree that outreach is essential.",
+          "keyword": "concur",
+          "answers": [
+            "Both reports concur that outreach is essential."
+          ],
+          "explanation": "Concur that + clause with a plural subject."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using the former and the latter.",
+          "sentence": "The first source is larger and the second is more recent.",
+          "keyword": "former",
+          "answers": [
+            "The former is larger and the latter is more recent.",
+            "The former is larger, and the latter is more recent."
+          ],
+          "explanation": "The former = the first of two; the latter = the second of two."
+        }
+      ],
+      "prerequisites": []
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "stress-in-long-words",
+      "title": "Word stress in long Greek- and Latin-based words",
+      "category": "word_stress",
+      "explanation": "Public health English is full of long words that come from Greek and Latin. Their stress is not random: it follows the ending. Words ending in -ology, -ity, -ation, -ic and -ical put the main stress on a fixed syllable (epidemiOLogy, morBIDity, immuniSAtion, asympToMATic), so the stress moves when the ending changes: epiDEMic, epidemiOLogy; imMUNE, imMUnity, immuniSAtion. Long words also have a secondary stress earlier in the word, which keeps the beginning clear (ˌepiˌdemiˈOLogy). Learners often stress the first syllable of every long word or flatten the whole word; the result is hard for listeners to understand. Learn the stress with the ending, say it clearly, and keep unstressed syllables short and weak (the schwa /ə/ appears in nearly every one: morBIDity /mɔːˈbɪdəti/).",
+      "items": [
+        {
+          "display": "epi-de-mi-OL-o-gy",
+          "say": "epidemiology",
+          "tip": "Main stress on OL, secondary stress on the first syllable. /ˌepɪˌdiːmiˈɒlədʒi/. All the syllables after OL are weak."
+        },
+        {
+          "display": "mor-TAL-i-ty / mor-BID-i-ty",
+          "say": "mortality, morbidity",
+          "tip": "Words ending in -ity put the stress on the syllable before it: /mɔːˈtæləti/, /mɔːˈbɪdəti/. Say the two words next to each other to hear the contrast."
+        },
+        {
+          "display": "im-mu-ni-SA-tion",
+          "say": "immunisation",
+          "tip": "Words ending in -ation stress the syllable before -tion: /ˌɪmjʊnaɪˈzeɪʃn/. Compare imMUNE and imMUnity."
+        },
+        {
+          "display": "a-symp-to-MAT-ic",
+          "say": "asymptomatic",
+          "tip": "Words ending in -ic stress the syllable before -ic: /ˌeɪsɪmptəˈmætɪk/. Compare SYMptom and sympto-MAT-ic."
+        },
+        {
+          "display": "EN-dem-ic / pan-DEM-ic",
+          "say": "endemic, pandemic",
+          "tip": "Both end in -demic with the stress on DEM: /enˈdemɪk/, /pænˈdemɪk/. The first syllable is weak."
+        },
+        {
+          "display": "com-PLA-cen-cy",
+          "say": "complacency",
+          "tip": "Stress on PLA: /kəmˈpleɪsnsi/. The word is compact: the middle syllable is almost swallowed."
+        },
+        {
+          "display": "fi-LAN-thro-py",
+          "say": "philanthropy",
+          "tip": "Stress on LAN: /fɪˈlænθrəpi/. The th is /θ/, as in think. Compare philANthropist."
+        },
+        {
+          "display": "SOV-reign-ty",
+          "say": "sovereignty",
+          "tip": "Only three syllables, stress on the first: /ˈsɒvrənti/. The g in reign is silent."
+        }
+      ],
+      "shadowing": [
+        {
+          "text": "Mortality tells us how many people died; morbidity tells us how many were made ill.",
+          "stress": "morTALity tells us how MAny people DIED | morBIDity tells us how MAny were made ILL.",
+          "tip": "The two key words are contrasted, so stress TAL and BID strongly. Keep tells us how many fast and weak.",
+          "difficult": [
+            "mortality",
+            "morbidity"
+          ]
+        },
+        {
+          "text": "Epidemiology depends on careful counting, and immunisation depends on public trust.",
+          "stress": "epidemiOLogy dePENDS on CAREful COUNTing | and immuniSAtion dePENDS on PUBlic TRUST.",
+          "tip": "Two parallel halves. Say epidemiology with a clear secondary stress at the start and OL as the peak. Do not rush immunisation.",
+          "difficult": [
+            "epidemiology",
+            "immunisation"
+          ]
+        },
+        {
+          "text": "Because many infections are asymptomatic, containment cannot rely on symptoms alone.",
+          "stress": "beCAUSE MAny inFECtions are asympto-MAtic | conTAINment CANnot reLY on SYMptoms aLONE.",
+          "tip": "Notice SYMptoms and asymptoMATic: the same root, but the stress moves. Pause after asymptomatic.",
+          "difficult": [
+            "asymptomatic",
+            "containment",
+            "symptoms"
+          ]
+        },
+        {
+          "text": "Complacency is the enemy of preparedness, and philanthropy cannot replace sovereignty over policy.",
+          "stress": "comPLAcency is the ENemy of prePAREDness | and fiLANthropy CANnot rePLACE SOVreignty OVer POLicy.",
+          "tip": "The last sentence is long and has two difficult words in close succession; breathe at the comma and give philanthropy and sovereignty clear peaks.",
+          "difficult": [
+            "complacency",
+            "preparedness",
+            "philanthropy",
+            "sovereignty"
+          ]
+        }
+      ],
+      "spokenForms": [
+        {
+          "written": "epidemiology",
+          "spoken": "ep-i-dee-mi-OL-uh-jee",
+          "note": "The last three syllables are very weak. Many speakers say the word with a clear secondary stress on the first syllable and a second one on dee."
+        },
+        {
+          "written": "morbidity",
+          "spoken": "mor-BID-uh-tee",
+          "note": "The first syllable is long, the vowel in the middle is a schwa, and the last syllable is a short /i/."
+        },
+        {
+          "written": "preparedness",
+          "spoken": "pri-PAIR-id-nuss",
+          "note": "Often three syllables in fast speech (pri-PAIRD-nuss), with the middle vowel dropped."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1-10-l1",
+      "title": "Counting disease: how epidemiologists measure and contain an outbreak",
+      "focus": "vocabulary",
+      "difficulty": 7,
+      "minutes": 45,
+      "objectives": [
+        "Read a long analytical article about how an outbreak is counted and contained, and follow its argument and evidence",
+        "Use 12 words for measuring and spreading disease (prevalence, incidence, mortality, morbidity, endemic, transmission, containment...) accurately",
+        "Recognise how public health writers separate similar-sounding measures and warn against reading numbers too quickly"
+      ],
+      "warmup": {
+        "intro": "Headlines about health are often built on a single number: cases, deaths, a rate. But a number means little until you know what was counted, over what period, and compared with what. Think of a news story you remember: 'cases have doubled'. Doubled since when? Were there simply more tests? Public health experts have a precise vocabulary for these questions, and this lesson introduces it.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "prompt": "A news report says that \"cases of an illness have doubled in a month\". What should a careful reader ask first?",
+            "options": [
+              "Which politician is responsible for the rise in cases this month?",
+              "Whether the illness will simply go away without any action by officials",
+              "How much more testing was done, and how were cases counted?",
+              "Why newspapers always seem to exaggerate health stories like this one"
+            ],
+            "answer": 2,
+            "explanation": "A rise in recorded cases can reflect more testing or a different way of counting, not only more illness."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A disease that is \"endemic\" in a region is one that",
+            "options": [
+              "has just appeared for the first time",
+              "is spreading across many continents at once",
+              "has been completely removed from the region",
+              "is regularly found there, year after year"
+            ],
+            "answer": 3,
+            "explanation": "Endemic means constantly present in a particular place or group. An epidemic is a sudden increase; a pandemic is a spread across many countries."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "epidemiology",
+          "pos": "noun",
+          "ipa": "/ˌepɪˌdiːmiˈɒlədʒi/",
+          "definition": "the scientific study of how and why diseases spread in a population and who they affect",
+          "mn": "тахлын эмгэг судлал, эпидемиологи (өвчин хүн амын дунд хэрхэн, яагаад тархдагийг судалдаг шинжлэх ухаан)",
+          "examples": [
+            "Epidemiology begins with careful counting: who is ill, where, and since when?",
+            "She trained in epidemiology before moving into health policy."
+          ],
+          "collocations": [
+            "field epidemiology",
+            "a professor of epidemiology",
+            "an epidemiology unit",
+            "the epidemiology of a disease"
+          ],
+          "synonyms": [],
+          "antonyms": [],
+          "mistake": "Do not confuse epidemiology (the study) with epidemic (an outbreak). The expert is an epidemiologist and the adjective is epidemiological: an epidemiological study. The stress is on the fourth syllable: ep-i-dee-mi-OL-o-gy.",
+          "note": "Academic and professional. Often used about how the pattern of a disease in a population is described, for example the epidemiology of diabetes.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "prevalence",
+          "pos": "noun",
+          "ipa": "/ˈprevələns/",
+          "definition": "the total number or proportion of people who have a condition at a particular time",
+          "mn": "тархалт, өвчлөлийн нийт түвшин (тодорхой цаг мөчид тухайн өвчтэй нийт хүмүүсийн тоо, эзлэх хувь)",
+          "examples": [
+            "The prevalence of the infection was estimated at four per cent of the adult population.",
+            "A survey of two thousand households found a high prevalence of anaemia among young women."
+          ],
+          "collocations": [
+            "the prevalence of",
+            "a high / low prevalence",
+            "prevalence rate",
+            "estimate the prevalence"
+          ],
+          "synonyms": [
+            "extent",
+            "commonness"
+          ],
+          "antonyms": [],
+          "mistake": "Prevalence is not the same as incidence. Prevalence counts everybody who has the condition now, old cases and new; incidence counts only new cases in a period. The adjective is prevalent (a prevalent disease).",
+          "note": "Technical in health, but also used generally for how common something is: the prevalence of fake news. Followed by of.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "incidence",
+          "pos": "noun",
+          "ipa": "/ˈɪnsɪdəns/",
+          "definition": "the number of new cases of a disease that appear in a population during a given period",
+          "mn": "шинэ тохиолдлын давтамж, өвчлөл (тодорхой хугацаанд шинээр өвчилсөн хүмүүсийн тоо)",
+          "examples": [
+            "The incidence of the fever fell by half after the wells were treated.",
+            "A low incidence can still mean a high prevalence if the illness lasts for many years."
+          ],
+          "collocations": [
+            "a high / low incidence of",
+            "the incidence rate",
+            "a rising incidence",
+            "incidence of the disease among"
+          ],
+          "synonyms": [
+            "frequency",
+            "rate of occurrence"
+          ],
+          "antonyms": [],
+          "mistake": "Do not confuse incidence with incident (a single event, such as a security incident). The plural incidences is rare; incidence is usually uncountable. Say the incidence of something.",
+          "note": "Technical in health and statistics; also general: the incidence of crime, a high incidence of errors.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "mortality",
+          "pos": "noun",
+          "ipa": "/mɔːˈtæləti/",
+          "definition": "the number of deaths in a population or from a cause, often given as a rate",
+          "mn": "нас баралт (хүн амын дунд эсвэл тодорхой шалтгаанаас үүдсэн үхлийн тоо, түвшин)",
+          "examples": [
+            "Child mortality has fallen sharply in many regions over the past few decades.",
+            "Mortality from the disease was low, but the number of people left weakened was large."
+          ],
+          "collocations": [
+            "infant / child mortality",
+            "mortality rate",
+            "reduce mortality",
+            "mortality from"
+          ],
+          "synonyms": [
+            "death rate"
+          ],
+          "antonyms": [
+            "survival"
+          ],
+          "mistake": "Mortality is the number of deaths; morbidity is illness. Mortality is usually uncountable (low mortality). The adjective is mortal, which describes someone who must die; the plain equivalent of mortality rate is death rate.",
+          "note": "Technical. Pairs with morbidity in the phrase morbidity and mortality. Also used for the fact of being mortal, in writing about life and death.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "morbidity",
+          "pos": "noun",
+          "ipa": "/mɔːˈbɪdəti/",
+          "definition": "illness or disability in a population, as opposed to death",
+          "mn": "өвчлөл, өвчин эмгэг (үхэлд хүргэхгүй өвчин, хөгжлийн бэрхшээлийн нийт ачаалал)",
+          "examples": [
+            "Mortality was low, but morbidity was high: thousands of children suffered repeated infections.",
+            "Reducing morbidity means more than preventing deaths; it means keeping people well enough to work and learn."
+          ],
+          "collocations": [
+            "morbidity and mortality",
+            "high morbidity",
+            "reduce morbidity",
+            "morbidity rates"
+          ],
+          "synonyms": [
+            "illness rate"
+          ],
+          "antonyms": [],
+          "mistake": "In health writing morbidity means illness, not a gloomy mood. In ordinary English the adjective morbid means having an unhealthy interest in death (a morbid fascination), which is quite different.",
+          "note": "Technical. Often used with mortality in the fixed phrase morbidity and mortality.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "endemic",
+          "pos": "adjective",
+          "ipa": "/enˈdemɪk/",
+          "definition": "regularly found in a particular place or among a particular group of people",
+          "mn": "нутгийн шинжтэй, тодорхой бүс нутагт байнга тохиолддог (өвчний тухайд)",
+          "examples": [
+            "Malaria remains endemic in many tropical regions.",
+            "The fever is endemic in the lower valley, where it returns almost every rainy season."
+          ],
+          "collocations": [
+            "endemic in",
+            "an endemic disease",
+            "become endemic",
+            "endemic to a region"
+          ],
+          "synonyms": [
+            "widespread",
+            "established"
+          ],
+          "antonyms": [
+            "epidemic",
+            "rare"
+          ],
+          "mistake": "Do not use endemic to mean simply very common everywhere. It means constantly present in a particular place. An epidemic is a sudden rise in cases; a pandemic is spread across many countries. Say endemic in the region or endemic to the region.",
+          "note": "Technical in health, but also used figuratively for a deep-rooted problem: endemic corruption, endemic poverty.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "pandemic",
+          "pos": "noun",
+          "ipa": "/pænˈdemɪk/",
+          "definition": "an outbreak of disease that spreads across many countries or continents",
+          "mn": "дэлхий нийтийн тахал, пандеми (олон улс, тив даяар тархсан өвчний дэгдэлт)",
+          "examples": [
+            "Planning for a future pandemic is one of the main tasks of national health agencies.",
+            "An illness is described as a pandemic once it is spreading in many parts of the world at the same time."
+          ],
+          "collocations": [
+            "a global pandemic",
+            "pandemic preparedness",
+            "declare a pandemic",
+            "a flu pandemic"
+          ],
+          "synonyms": [
+            "global outbreak"
+          ],
+          "antonyms": [],
+          "mistake": "Pandemic describes how widely an illness has spread, not how severe it is. A serious outbreak in one country is an epidemic, not a pandemic. As an adjective it comes before a noun: pandemic planning.",
+          "note": "Technical but also common in the news. The related adjective is pandemic too, not pandemical.",
+          "level": "C1",
+          "difficulty": 3
+        },
+        {
+          "word": "transmission",
+          "pos": "noun",
+          "ipa": "/trænzˈmɪʃn/",
+          "definition": "the passing of a disease or an infection from one person, animal or place to another",
+          "mn": "халдвар дамжих, дамжуулалт (өвчний нэгээс нөгөөд дамжих үйл явц)",
+          "examples": [
+            "Clean water cuts the route of transmission for waterborne infections.",
+            "Researchers are trying to understand which settings drive the transmission of the virus."
+          ],
+          "collocations": [
+            "the transmission of",
+            "break the chain of transmission",
+            "community transmission",
+            "a route of transmission"
+          ],
+          "synonyms": [
+            "spread"
+          ],
+          "antonyms": [],
+          "mistake": "The verb is transmit, and the disease is transmitted (not transmissed). Do not say transmission to mean the infection itself. Followed by of the disease or from X to Y.",
+          "note": "Technical in health. Also used for broadcasting and for the gears of a car, so in general English check the context.",
+          "level": "C1",
+          "difficulty": 3
+        },
+        {
+          "word": "pathogen",
+          "pos": "noun",
+          "ipa": "/ˈpæθədʒən/",
+          "definition": "a bacterium, virus or other organism that causes disease",
+          "mn": "өвчин үүсгэгч, эмгэг төрүүлэгч (нян, вирус гэх мэт)",
+          "examples": [
+            "A pathogen can spread quickly in crowded housing with poor drainage.",
+            "Laboratory staff identified the pathogen within two days of the first samples arriving."
+          ],
+          "collocations": [
+            "a bacterial / viral pathogen",
+            "identify the pathogen",
+            "a waterborne pathogen",
+            "an emerging pathogen"
+          ],
+          "synonyms": [
+            "germ",
+            "microbe"
+          ],
+          "antonyms": [],
+          "mistake": "A pathogen is the organism, not the illness and not the infected person: the pathogen causes the disease. The adjective is pathogenic (a pathogenic bacterium). Germ is the everyday word.",
+          "note": "Technical. Common in science writing and quality press.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "containment",
+          "pos": "noun",
+          "ipa": "/kənˈteɪnmənt/",
+          "definition": "action to stop something harmful from spreading beyond a limited area",
+          "mn": "хязгаарлах, тархалтыг хяналтад авах арга хэмжээ",
+          "examples": [
+            "Early containment depends on finding cases quickly.",
+            "The strategy shifted from containment to treatment once the disease had reached every province."
+          ],
+          "collocations": [
+            "containment measures",
+            "a containment strategy",
+            "the containment of an outbreak",
+            "efforts at containment"
+          ],
+          "synonyms": [
+            "control",
+            "limitation"
+          ],
+          "antonyms": [
+            "spread"
+          ],
+          "mistake": "The noun is containment, not container (a physical box) or containing. The verb is contain: officials hope to contain the outbreak. Do not use containment for treatment; it is about stopping spread.",
+          "note": "Formal-neutral. Used about disease, fires, conflicts and costs: cost containment.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "immunisation",
+          "pos": "noun",
+          "ipa": "/ˌɪmjʊnaɪˈzeɪʃn/",
+          "definition": "the process of making a person protected against an infectious disease, usually by a vaccine",
+          "mn": "дархлаажуулалт (вакцин хийлгэж халдварт өвчнөөс хамгаалах үйл явц)",
+          "examples": [
+            "Routine immunisation protects children against several serious diseases.",
+            "The campaign aims to raise immunisation rates in the poorest districts."
+          ],
+          "collocations": [
+            "childhood immunisation",
+            "an immunisation programme",
+            "immunisation coverage",
+            "routine immunisation"
+          ],
+          "synonyms": [
+            "vaccination"
+          ],
+          "antonyms": [],
+          "mistake": "Immunisation is the process; immunity is the state of being protected; a vaccine is the substance. Immunisation does not always mean vaccination, but in most uses they overlap. American spelling is immunization.",
+          "note": "Neutral to formal. Common in health policy and in the phrase immunisation programme.",
+          "level": "C1",
+          "difficulty": 3
+        },
+        {
+          "word": "asymptomatic",
+          "pos": "adjective",
+          "ipa": "/ˌeɪsɪmptəˈmætɪk/",
+          "definition": "having an infection or disease but showing no signs of being ill",
+          "mn": "шинж тэмдэггүй, шинж тэмдэг илрээгүй (халдвартай боловч өвчний шинжгүй)",
+          "examples": [
+            "Asymptomatic carriers can spread an infection without knowing they are ill.",
+            "Many people with the infection are asymptomatic and are found only through testing."
+          ],
+          "collocations": [
+            "asymptomatic carriers",
+            "an asymptomatic infection",
+            "remain asymptomatic",
+            "asymptomatic cases"
+          ],
+          "synonyms": [
+            "symptom-free"
+          ],
+          "antonyms": [
+            "symptomatic"
+          ],
+          "mistake": "Asymptomatic does not mean not infected: the person has the infection but feels well. Do not say asymptomatic for someone who has not been tested. The opposite is symptomatic.",
+          "note": "Technical, but common in news about infectious disease.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "reading": {
+        "id": "r-orsany-fever",
+        "title": "What the numbers hide: reading an outbreak in the Orsany Basin",
+        "genre": "article",
+        "source": "Written for this course in the style of a long-form health feature. The Orsany Basin, Orsany fever, Dr Nadia Brennick and all numbers are invented. The general public health ideas (incidence, prevalence, surveillance, containment) are standard.",
+        "glossary": [
+          {
+            "term": "artefact",
+            "meaning": "something that appears in the data because of the way it was collected, not because of what is really happening"
+          },
+          {
+            "term": "latrine",
+            "meaning": "a simple toilet, often a hole in the ground with a covered structure"
+          },
+          {
+            "term": "unglamorous",
+            "meaning": "not exciting or attractive; ordinary, hard work that gets little attention"
+          }
+        ],
+        "text": [
+          "In the third week of the rains, health officials in the Orsany Basin announced that cases of a feverish illness had doubled. Radio stations spoke of the start of a pandemic; market stalls emptied. Within days, however, the epidemiologist sent from the capital to investigate, Dr Nadia Brennick, was asking an unfashionable question. Doubled compared with what?",
+          "Epidemiology, the study of how disease is distributed in a population and why, begins with careful counting, and the counts are easily confused. The incidence of a disease is the number of new cases in a given period; its prevalence is the total number of people who have it at a given moment, new and old together. A long illness can have a low incidence but a high prevalence, because sufferers stay in the count for years. A short one can sweep through a town, with a very high incidence, and leave the prevalence close to zero a month later. Brennick's first task was to find out which of the two the headlines were quoting.",
+          "It was incidence, and the rise was real but smaller than reported. Until that spring the basin had one clinic that sent in weekly figures; after a donor-funded expansion it had nine. More clinics meant more tests, and more tests meant more cases found, a statistical artefact rather than a new disease. Brennick estimated that perhaps a third of the apparent increase was a result of better surveillance. The rest, she concluded, was genuine, and it was concentrated in villages that drew their drinking water from a single river.",
+          "The pathogen, a bacterium carried in contaminated water, was already known. The disease was endemic in the lower basin, where it caused seasonal illness in most years; what was unusual was its appearance in the highland towns, where almost nobody had ever been exposed. Transmission followed a familiar pattern: people who fell ill released the organism in their waste, which entered the water supply when latrines flooded. Complicating matters, many of the infected were asymptomatic. They felt well, carried on working and travelling, and went on spreading the pathogen without knowing it.",
+          "Mortality, the number of deaths, was low: fewer than one in a hundred of those with confirmed illness died, mostly infants and elderly people in remote villages. Brennick insisted, however, that mortality was only part of the story. Morbidity, the burden of illness and disability that does not end in death, was far greater. A child who survives repeated infections may miss school, grow more slowly and cost her family a month's income each time. A mortality figure on its own would have made the outbreak look minor; the full picture was of a region quietly losing ground.",
+          "Containment, she argued, depended on three things: finding cases early, cutting the route of transmission, and protecting those not yet infected. The first was a matter of tracing. The second meant chlorinating wells and repairing latrines, unglamorous work that nobody photographs. The third was an immunisation campaign: an oral vaccine, given in two doses, offered first to the highland towns where the population had no earlier exposure. No single measure was sufficient. Together, though, they turned the curve within six weeks.",
+          "Brennick is cautious about what the episode proves. Part of the success, she says, was luck: the rains ended early. Part was money, since the donor funding that built the new clinics also paid for the chlorine. And part was a decision to trust the numbers, however inconvenient they were. \"The danger in an outbreak is not only the pathogen,\" she told a regional meeting. \"It is the story we tell about it before we have counted properly.\""
+        ],
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "What is the main purpose of the article?",
+            "options": [
+              "To explain in detail how a bacterium is passed on through contaminated water",
+              "To criticise the local radio stations for reporting the outbreak so dramatically",
+              "To show how careful counting changes how an outbreak is understood and handled",
+              "To argue that donors should stop paying for clinics in poor regions of the world"
+            ],
+            "answer": 2,
+            "explanation": "The article follows Brennick's careful counting and shows how it altered the picture and the response."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "Brennick found that the reported rise in cases was entirely false.",
+            "answer": "false",
+            "explanation": "She found the rise was real but smaller than reported; about a third was due to better surveillance."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The disease had never been recorded in the Orsany Basin before this outbreak.",
+            "answer": "false",
+            "explanation": "It was endemic in the lower basin and caused seasonal illness in most years."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The donor funding that created new clinics also paid for chlorine.",
+            "answer": "true",
+            "explanation": "In the last paragraph: the donor funding that built the new clinics also paid for the chlorine."
+          },
+          {
+            "type": "tfng",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "The oral vaccine was first offered to children under five.",
+            "answer": "not_given",
+            "explanation": "The text says it was offered first to the highland towns; it does not mention children under five."
+          },
+          {
+            "type": "short",
+            "skill": "reading",
+            "tag": "detail",
+            "prompt": "How many clinics sent in figures after the expansion?",
+            "answers": [
+              "nine",
+              "9"
+            ],
+            "match": "keywords",
+            "explanation": "Until that spring there was one clinic; after the expansion, nine."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "inference",
+            "prompt": "In paragraph 3, why does the writer call part of the rise \"a statistical artefact\"?",
+            "options": [
+              "Because it came partly from how cases were found and counted",
+              "Because the clinics had made mistakes in their laboratory tests",
+              "Because the figures had been changed on purpose",
+              "Because the disease had changed its form"
+            ],
+            "answer": 0,
+            "explanation": "More clinics meant more tests, and more tests found more cases, so part of the increase came from the counting."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "attitude",
+            "prompt": "What is Brennick's attitude to the low mortality figure?",
+            "options": [
+              "She believes it will rise steadily as the rains continue into the autumn",
+              "She sees it as accurate but misleading when used alone",
+              "She doubts that it is accurate, since the data came from remote villages",
+              "She thinks it proves that the outbreak was really a minor one"
+            ],
+            "answer": 1,
+            "explanation": "She says mortality was only part of the story; morbidity was far greater."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "tone",
+            "prompt": "What is the tone of the final quotation, \"It is the story we tell about it before we have counted properly\"?",
+            "options": [
+              "Humorous and light-hearted about the radio reports and the empty markets",
+              "Hopeful: an outbreak is never as serious as it first appears to be",
+              "Angry and personal about the officials who made the first announcement",
+              "Cautious: a warning against drawing conclusions too soon"
+            ],
+            "answer": 3,
+            "explanation": "She is not blaming anyone; she is warning that the narrative can run ahead of the evidence."
+          },
+          {
+            "type": "mcq",
+            "skill": "reading",
+            "tag": "vocab_context",
+            "prompt": "In paragraph 6, \"turned the curve\" means that",
+            "options": [
+              "the number of new cases began to fall",
+              "the vaccine was given in two doses",
+              "the graph of cases was drawn again",
+              "the highland towns were reached by road"
+            ],
+            "answer": 0,
+            "explanation": "To turn the curve of an outbreak is to reverse the rise in cases."
+          },
+          {
+            "type": "match",
+            "skill": "reading",
+            "tag": "main_idea",
+            "prompt": "Match each paragraph with the heading that best sums it up.",
+            "pairs": [
+              [
+                "Paragraph 2",
+                "Two measures that are easy to mix up"
+              ],
+              [
+                "Paragraph 3",
+                "How better counting inflated the numbers"
+              ],
+              [
+                "Paragraph 4",
+                "Why the highland towns were at risk"
+              ],
+              [
+                "Paragraph 5",
+                "The harm that deaths alone do not show"
+              ],
+              [
+                "Paragraph 6",
+                "Three measures that worked together"
+              ]
+            ],
+            "explanation": "Each heading summarises the main point of one paragraph."
+          },
+          {
+            "type": "summary",
+            "skill": "reading",
+            "tag": "summary",
+            "prompt": "Complete the summary with words from the bank.",
+            "text": "Dr Brennick first worked out that the headlines were quoting {1}, the number of new cases, not the total number of people with the illness. The illness was {2} in the lower basin, but not in the highlands. People with no symptoms, who were {3}, helped to spread it. Counting only deaths would have hidden the {4} of the outbreak. The response combined tracing, water treatment and {5}.",
+            "bank": [
+              "incidence",
+              "endemic",
+              "asymptomatic",
+              "morbidity",
+              "immunisation",
+              "prevalence",
+              "mortality",
+              "pandemic"
+            ],
+            "answers": [
+              "incidence",
+              "endemic",
+              "asymptomatic",
+              "morbidity",
+              "immunisation"
+            ],
+            "explanation": "Paragraphs 2 to 6."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "A disease that lasts for decades but rarely infects anyone new has",
+          "options": [
+            "a low prevalence and a high incidence",
+            "no transmission and no pathogen",
+            "a high prevalence and a low incidence",
+            "a high mortality but no morbidity"
+          ],
+          "answer": 2,
+          "explanation": "Many people have it at any moment (high prevalence), but few new cases appear (low incidence)."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Breaking the chain of ___ is the first step in controlling a waterborne infection.",
+          "answers": [
+            "transmission"
+          ],
+          "options": [
+            "morbidity",
+            "epidemiology",
+            "transmission",
+            "prevalence"
+          ],
+          "explanation": "Transmission is the passing of a disease from one person to another."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Morbidity\" refers to",
+          "options": [
+            "the organism that causes an infectious disease",
+            "the number of deaths in a given population each year",
+            "the process of giving people vaccines at a clinic",
+            "illness and disability, as opposed to death"
+          ],
+          "answer": 3,
+          "explanation": "Morbidity is the amount of illness; mortality is the number of deaths."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Because he was ___, he felt perfectly well even though he was infected and could pass the infection on.",
+          "answers": [
+            "asymptomatic"
+          ],
+          "options": [
+            "asymptomatic",
+            "prevalent",
+            "endemic",
+            "contained"
+          ],
+          "explanation": "Asymptomatic means infected but showing no symptoms."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which statement uses \"pandemic\" correctly?",
+          "options": [
+            "A pandemic is a vaccine given to all children.",
+            "A pandemic is an illness that is always present in one region.",
+            "A pandemic is an outbreak spreading across many countries.",
+            "A pandemic is any serious outbreak in a single village."
+          ],
+          "answer": 2,
+          "explanation": "Pandemic refers to wide geographic spread, not to severity or to a single place."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its definition.",
+          "pairs": [
+            [
+              "containment",
+              "action to stop a harmful thing spreading"
+            ],
+            [
+              "pathogen",
+              "an organism that causes disease"
+            ],
+            [
+              "immunisation",
+              "the process of protecting people, usually with a vaccine"
+            ],
+            [
+              "mortality",
+              "the number of deaths in a population"
+            ],
+            [
+              "epidemiology",
+              "the study of how diseases spread in populations"
+            ]
+          ],
+          "explanation": "Core vocabulary of the lesson."
+        }
+      ]
+    },
+    {
+      "id": "c1-10-l2",
+      "title": "Roots, triggers and vicious cycles: the grammar of complex causation",
+      "focus": "grammar",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Use cause-first and effect-first verbs (give rise to, stem from, be attributable to, hinge on) with the right prepositions",
+        "Distinguish root causes, triggers and contributing factors, and necessary from sufficient conditions",
+        "Describe chains and cycles with knock-on effects, vicious cycles, thereby + -ing and hence",
+        "Give a short presentation that traces the causes of a public health problem"
+      ],
+      "warmup": {
+        "intro": "Why do people in one part of a city live several years less than people a few kilometres away? Ask ten people and you will hear ten answers: income, diet, housing, air, access to doctors. Experts usually say that the question has no single answer. The causes work together, some deep and some immediate, and they feed into one another. The grammar in this lesson lets you say exactly that.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "grammar",
+            "prompt": "Which sentence best expresses the idea that the problem has many causes that reinforce one another?",
+            "options": [
+              "Poor housing, low income and weak services feed into one another.",
+              "Illness is caused by poverty, and then the problem simply stops there.",
+              "Many people are ill in poor districts, which is a very sad fact.",
+              "Poverty causes illness, and nothing else needs to be considered."
+            ],
+            "answer": 0,
+            "explanation": "Feed into one another and vicious cycle describe several causes that reinforce each other."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "A \"determinant of health\" is",
+            "options": [
+              "a test that measures how seriously ill a patient has become",
+              "a law that requires everyone to be vaccinated against disease",
+              "a factor that strongly influences how healthy people are",
+              "a doctor who decides which patients may be treated first"
+            ],
+            "answer": 2,
+            "explanation": "Determinants such as income, education and housing shape health outcomes."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "determinant",
+          "pos": "noun",
+          "ipa": "/dɪˈtɜːmɪnənt/",
+          "definition": "a factor that decides or strongly influences an outcome",
+          "mn": "тодорхойлогч хүчин зүйл, шийдвэрлэх нөлөөтэй хүчин зүйл",
+          "examples": [
+            "Income, housing and education are powerful determinants of health.",
+            "Genes are only one determinant of how long people live."
+          ],
+          "collocations": [
+            "social determinants of health",
+            "a key determinant of",
+            "the main determinant",
+            "a major determinant"
+          ],
+          "synonyms": [
+            "factor",
+            "driver"
+          ],
+          "antonyms": [],
+          "mistake": "Say a determinant of health, not for or to. Do not confuse it with determination (resolve) or determiner (a grammar word such as the or my).",
+          "note": "Academic. The phrase social determinants of health is standard in public health and means the conditions in which people are born, live and work.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "equitable",
+          "pos": "adjective",
+          "ipa": "/ˈekwɪtəbl/",
+          "definition": "fair and reasonable, giving people what they need rather than exactly the same as everyone else",
+          "mn": "шударга, тэгш (хүн бүрт хэрэгцээнд нь тохирсон шударга хүртээмжтэй)",
+          "examples": [
+            "The government promised more equitable access to treatment in rural and urban areas.",
+            "An equitable system gives more help to those who start with the least."
+          ],
+          "collocations": [
+            "equitable access",
+            "an equitable distribution",
+            "a more equitable society",
+            "equitable treatment"
+          ],
+          "synonyms": [
+            "fair",
+            "just"
+          ],
+          "antonyms": [
+            "inequitable",
+            "unfair"
+          ],
+          "mistake": "Equitable is not the same as equal. Equal means the same for everyone; equitable means fair, which may mean giving different amounts to different people. The noun is equity. Do not confuse it with equable (calm).",
+          "note": "Formal. Very common in health, education and economics: equitable access to care.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "preventable",
+          "pos": "adjective",
+          "ipa": "/prɪˈventəbl/",
+          "definition": "able to be stopped from happening",
+          "mn": "урьдчилан сэргийлэх боломжтой",
+          "examples": [
+            "Millions of deaths each year come from preventable causes such as unsafe water.",
+            "The inquiry concluded that the outbreak had been preventable."
+          ],
+          "collocations": [
+            "preventable disease",
+            "preventable deaths",
+            "entirely preventable",
+            "a preventable cause"
+          ],
+          "synonyms": [
+            "avoidable"
+          ],
+          "antonyms": [
+            "unavoidable",
+            "inevitable"
+          ],
+          "mistake": "Preventable means that something could be stopped. Do not confuse it with preventive (intended to prevent: preventive care). The spelling keeps the e: preventable, not preventible.",
+          "note": "Neutral to formal. Common in news and policy writing about avoidable harm; the stronger word avoidable is more general.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "underlying",
+          "pos": "adjective",
+          "ipa": "/ˌʌndəˈlaɪɪŋ/",
+          "definition": "existing beneath the surface and being the real cause or basis of something",
+          "mn": "үндсэн, суурь, далд (гадаргуугийн ард оршиж буй жинхэнэ шалтгаан)",
+          "examples": [
+            "Treating the symptoms will not help unless the underlying cause is addressed.",
+            "Poor diet was an underlying factor in many of the deaths."
+          ],
+          "collocations": [
+            "an underlying cause",
+            "an underlying problem",
+            "an underlying health condition",
+            "an underlying trend"
+          ],
+          "synonyms": [
+            "root",
+            "fundamental"
+          ],
+          "antonyms": [
+            "superficial"
+          ],
+          "mistake": "It comes before the noun: the underlying cause. Do not confuse the adjective with the verb underline (to draw a line under, or to emphasise). Note the double l.",
+          "note": "Neutral to formal. An underlying condition in medical news means a pre-existing illness that makes another illness worse.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "impoverished",
+          "pos": "adjective",
+          "ipa": "/ɪmˈpɒvərɪʃt/",
+          "definition": "very poor, or made poor",
+          "mn": "ядуурсан, маш ядуу",
+          "examples": [
+            "Children in impoverished neighbourhoods are more likely to miss school through illness.",
+            "The war left the region impoverished and its hospitals without equipment."
+          ],
+          "collocations": [
+            "an impoverished community",
+            "impoverished families",
+            "an impoverished region",
+            "impoverished by war"
+          ],
+          "synonyms": [
+            "poverty-stricken",
+            "deprived"
+          ],
+          "antonyms": [
+            "affluent",
+            "prosperous"
+          ],
+          "mistake": "Impoverished often suggests that something took wealth away or that resources are lacking, so it is more formal than poor. It can also be used figuratively: an impoverished diet, impoverished soil. Do not use impoverish as an adjective.",
+          "note": "Formal. Used in reports and the press, often about whole communities or regions, not usually about one person.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "malnutrition",
+          "pos": "noun",
+          "ipa": "/ˌmælnjuːˈtrɪʃn/",
+          "definition": "a condition caused by not eating enough food, or not enough of the right kinds of food",
+          "mn": "тэжээлийн дутагдал (хоол тэжээл хүрэлцээгүй, эсвэл тэнцвэргүй байснаас үүсэх эрүүл мэндийн байдал)",
+          "examples": [
+            "Malnutrition weakens children's immune systems and makes infections more dangerous.",
+            "Malnutrition can also affect people who eat enough calories but lack vitamins and minerals."
+          ],
+          "collocations": [
+            "severe malnutrition",
+            "child malnutrition",
+            "suffer from malnutrition",
+            "tackle malnutrition"
+          ],
+          "synonyms": [
+            "undernourishment"
+          ],
+          "antonyms": [
+            "good nutrition"
+          ],
+          "mistake": "Malnutrition does not only mean too little food; it also covers an unbalanced diet. It is uncountable: suffer from malnutrition (no article, no plural). Starvation is a more extreme condition.",
+          "note": "Neutral to formal. Standard in global health reporting. The adjective is malnourished (a malnourished child).",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "overstretched",
+          "pos": "adjective",
+          "ipa": "/ˌəʊvəˈstretʃt/",
+          "definition": "having too much work to do or too few resources, so that people or services can hardly cope",
+          "mn": "хэт ачаалалтай, нөөц хүчин чадал нь хүрэлцэхээ больсон",
+          "examples": [
+            "Overstretched hospitals struggled to treat everyone who arrived.",
+            "Nurses in the overstretched district clinic often work double shifts."
+          ],
+          "collocations": [
+            "overstretched services",
+            "overstretched staff",
+            "an overstretched health system",
+            "become overstretched"
+          ],
+          "synonyms": [
+            "overburdened",
+            "stretched thin"
+          ],
+          "antonyms": [],
+          "mistake": "It is written as one word. It describes services, staff and budgets that face too many demands for their resources; it is not simply a word for a tired person. The verb is overstretch.",
+          "note": "Neutral. Very common in news about health, police and public services.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "shortfall",
+          "pos": "noun",
+          "ipa": "/ˈʃɔːtfɔːl/",
+          "definition": "the amount by which something is less than what is needed or expected",
+          "mn": "дутагдал, хүрэлцээгүй хэмжээ",
+          "examples": [
+            "A shortfall in funding forced the clinic to cut its opening hours.",
+            "The agency reported a shortfall of two thousand trained nurses."
+          ],
+          "collocations": [
+            "a funding shortfall",
+            "a shortfall in / of",
+            "make up the shortfall",
+            "a budget shortfall"
+          ],
+          "synonyms": [
+            "deficit",
+            "gap"
+          ],
+          "antonyms": [
+            "surplus"
+          ],
+          "mistake": "Use in for what is short (a shortfall in funding) and of for the amount (a shortfall of two million). It is a countable noun and one word: a shortfall, not a short fall.",
+          "note": "Neutral to formal. Common in business, health and government reports.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "backlog",
+          "pos": "noun",
+          "ipa": "/ˈbæklɒɡ/",
+          "definition": "an amount of work or a number of cases that has built up and still has to be dealt with",
+          "mn": "хуримтлагдсан, шийдэгдээгүй ажил, дараалал",
+          "examples": [
+            "The emergency left a huge backlog of operations that had been postponed.",
+            "Staff are working weekends to clear the backlog of test results."
+          ],
+          "collocations": [
+            "a backlog of",
+            "clear the backlog",
+            "a growing backlog",
+            "build up a backlog"
+          ],
+          "synonyms": [
+            "accumulation",
+            "pile-up"
+          ],
+          "antonyms": [],
+          "mistake": "It is followed by of: a backlog of cases, a backlog of repairs. It describes what has not yet been done, not the amount of work you have finished. It is a countable noun.",
+          "note": "Neutral. Used in health systems, courts, offices and customer services.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "grammar": "complex-causation",
+      "speaking": {
+        "id": "s-causal-chain",
+        "type": "presentation",
+        "prompt": "Presentation. Give a talk of about two minutes explaining the causes of one public health problem, real or invented. You could choose children missing school through illness, differences in life expectancy between neighbourhoods, overcrowded emergency departments, or a problem of your own. Do not claim that one thing is the only cause. Separate the root cause from the immediate trigger, show how at least one effect feeds back into its own cause (a vicious cycle), and say whether any single measure would be enough.",
+        "points": [
+          "The problem and why it matters",
+          "The immediate trigger and the root (underlying) cause",
+          "At least two contributing factors",
+          "A knock-on effect or a vicious cycle",
+          "Which conditions are necessary but not sufficient, and what you would do first"
+        ],
+        "phrases": [
+          "The immediate trigger is ..., but the underlying cause is ...",
+          "This stems from ...",
+          "... gives rise to ..., which in turn ...",
+          "This is a contributing factor, not the root cause.",
+          "..., thereby making ... worse.",
+          "X is necessary, but it is not sufficient."
+        ],
+        "targetWords": [
+          "determinant",
+          "underlying",
+          "impoverished",
+          "malnutrition",
+          "overstretched",
+          "backlog"
+        ],
+        "prepSeconds": 60,
+        "speakSeconds": 120,
+        "sample": "I'd like to explain why children in some impoverished districts miss so much school, because I think it's a good example of a problem with several causes, not one. The immediate trigger is usually illness: a child gets a fever or a stomach infection and stays at home. But that is only the surface. Underneath it is malnutrition, which weakens the immune system, so infections are more frequent and last longer. Malnutrition itself stems from low household income, and that, I'd argue, is the root cause. Poor water and sanitation are contributing factors: they would not be enough on their own, but they make every infection more likely. The result is a vicious cycle. Missed school limits what a child can earn as an adult, which keeps the next generation poor, which in turn leaves their own children more likely to fall ill. Overstretched clinics compound the problem, because they cannot treat every child quickly, hence the long absences. Is any single measure enough? I don't think so. Clean water is necessary, but it is not sufficient. So the lesson is that any solution has to work on several links in the chain at once, thereby breaking the cycle rather than just treating its symptoms."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word best completes the sentence? \"Doctors treated the fever, but the ___ cause was never found.\"",
+          "options": [
+            "underlying",
+            "equitable",
+            "preventable",
+            "impoverished"
+          ],
+          "answer": 0,
+          "explanation": "The underlying cause is the real, deeper cause behind a symptom."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A ___ in funding forced the clinic to close two days a week.",
+          "answers": [
+            "shortfall"
+          ],
+          "options": [
+            "malnutrition",
+            "determinant",
+            "shortfall",
+            "backlog"
+          ],
+          "explanation": "A shortfall is an amount that is lacking; a backlog is work that has built up."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence uses a causal expression correctly?",
+          "options": [
+            "The delays are hinged on a lack of staff.",
+            "The delays stem from a lack of staff.",
+            "The delays attributable from a lack of staff.",
+            "The delays are stemmed from a lack of staff."
+          ],
+          "answer": 1,
+          "explanation": "Stem from is active only. Attributable takes to."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Rewrite the sentence using hence.",
+          "sentence": "The reports were late, so there was a delay in the response.",
+          "keyword": "hence",
+          "answers": [
+            "The reports were late; hence the delay in the response.",
+            "The reports were late, hence the delay in the response.",
+            "The reports were late. Hence the delay in the response."
+          ],
+          "explanation": "Hence is followed by a noun phrase: hence the delay."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Staff worked at weekends to clear the ___ of postponed operations.",
+          "answers": [
+            "backlog"
+          ],
+          "options": [
+            "malnutrition",
+            "shortfall",
+            "determinant",
+            "backlog"
+          ],
+          "explanation": "A backlog is work that has built up."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "equitable",
+              "fair, giving people what they need"
+            ],
+            [
+              "preventable",
+              "able to be stopped from happening"
+            ],
+            [
+              "overstretched",
+              "having too little capacity for the demands made"
+            ],
+            [
+              "impoverished",
+              "made very poor"
+            ],
+            [
+              "determinant",
+              "a factor that strongly influences an outcome"
+            ]
+          ],
+          "explanation": "Core vocabulary of the lesson."
+        }
+      ]
+    },
+    {
+      "id": "c1-10-l3",
+      "title": "Are we ready? A podcast on preparedness, public trust and fallout",
+      "focus": "listening",
+      "difficulty": 8,
+      "minutes": 50,
+      "objectives": [
+        "Follow a long podcast interview about emergency response, public trust and the aftermath of an outbreak",
+        "Use 9 words for emergency response and public trust (stockpile, triage, lockdown, compliance, complacency, hesitancy...) accurately",
+        "Pronounce long Greek- and Latin-based words with the correct word stress",
+        "Answer a journalist's questions in a roleplay as a health ministry spokesperson"
+      ],
+      "warmup": {
+        "intro": "Emergencies test systems that have been quiet for years. Health agencies keep plans, stocks of equipment and trained staff in case of an outbreak, but plans are easily neglected when nothing seems to be going wrong. Before you listen, think: what would a well-prepared country have done in advance, and what could go wrong during a crisis even with a good plan?",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "Which sentence is the best example of \"complacency\"?",
+            "options": [
+              "The ministry cancelled all drills because the last outbreak was so long ago.",
+              "The ministry asked experts from other countries to review its plan.",
+              "The ministry ordered new equipment as soon as the first case was found.",
+              "The ministry tested its emergency plan twice a year and published the results."
+            ],
+            "answer": 0,
+            "explanation": "Complacency is feeling so safe that you stop taking care."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "\"Triage\" is the process of",
+            "options": [
+              "buying equipment before a crisis begins",
+              "sending infected people back to their homes",
+              "testing every person who arrives at a hospital",
+              "deciding who needs treatment most urgently"
+            ],
+            "answer": 3,
+            "explanation": "In triage, staff sort patients by how urgent their need is."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "stockpile",
+          "pos": "noun",
+          "ipa": "/ˈstɒkpaɪl/",
+          "definition": "a large supply of something that is kept for future use",
+          "mn": "нөөц, хуримтлуулсан нөөц",
+          "examples": [
+            "The government keeps a stockpile of protective equipment for emergencies.",
+            "A stockpile of medicine is worth little if nobody checks it and replaces it before it expires."
+          ],
+          "collocations": [
+            "a stockpile of",
+            "build up a stockpile",
+            "an emergency stockpile",
+            "a national stockpile"
+          ],
+          "synonyms": [
+            "reserve",
+            "store"
+          ],
+          "antonyms": [],
+          "mistake": "Stockpile is one word. It is also a verb, regular: governments stockpiled vaccines. Do not confuse it with stock, which is the goods a shop is selling.",
+          "note": "Neutral. The noun and the verb are used in news about health, food, fuel and weapons.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "triage",
+          "pos": "noun",
+          "ipa": "/ˈtriːɑːʒ/",
+          "definition": "the process of deciding which patients or problems must be dealt with first, according to how urgent they are",
+          "mn": "яаралтай байдлаар нь эрэмбэлэн ангилах (эмчлэх дарааллыг тогтоох)",
+          "examples": [
+            "In a crowded emergency department, nurses use triage to decide who needs treatment first.",
+            "With so many requests for help, the office had to triage them by urgency."
+          ],
+          "collocations": [
+            "a triage nurse",
+            "a triage system",
+            "emergency triage",
+            "triage patients"
+          ],
+          "synonyms": [
+            "prioritisation"
+          ],
+          "antonyms": [],
+          "mistake": "Triage is the sorting, not the treatment and not the place. In British English it is usually pronounced TREE-ahzh. It can also be used as a verb: to triage cases.",
+          "note": "Technical, from emergency medicine, but also used generally about deciding which problems to handle first.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "quarantine",
+          "pos": "noun",
+          "ipa": "/ˈkwɒrəntiːn/",
+          "definition": "a period of isolation for people or animals that may have been exposed to an infectious disease",
+          "mn": "карантин, тусгаарлах (халдвар авсан байж болзошгүй хүн, амьтныг тусгаарлах хугацаа)",
+          "examples": [
+            "Travellers from the affected region had to spend ten days in quarantine.",
+            "The ship was quarantined for a fortnight before anyone was allowed to leave."
+          ],
+          "collocations": [
+            "in quarantine",
+            "be placed in quarantine",
+            "a quarantine period",
+            "quarantine rules"
+          ],
+          "synonyms": [
+            "isolation"
+          ],
+          "antonyms": [],
+          "mistake": "Quarantine is for people who may be infected but are not known to be ill; isolation is for those who are confirmed to be ill. The stress is on the first syllable: KWOR-an-teen. It is also a verb: to quarantine someone.",
+          "note": "Neutral. The idea is very old (the word comes from the Italian for forty days) and is still standard in health regulation.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "lockdown",
+          "pos": "noun",
+          "ipa": "/ˈlɒkdaʊn/",
+          "definition": "a strict limit on people's movement and activity, imposed by authorities to stop a danger from spreading",
+          "mn": "хөл хорио, хатуу хязгаарлалт",
+          "examples": [
+            "The city went into lockdown for three weeks.",
+            "Many small businesses did not survive the long lockdown."
+          ],
+          "collocations": [
+            "go into lockdown",
+            "a strict lockdown",
+            "lift / ease a lockdown",
+            "a national lockdown"
+          ],
+          "synonyms": [
+            "stay-at-home order",
+            "restrictions"
+          ],
+          "antonyms": [],
+          "mistake": "The noun is one word (a lockdown); the verb is two words (the authorities locked down the city). Do not use lockdown for a short curfew, which is a time limit on being outside.",
+          "note": "Neutral. Common in news; also used for security measures in buildings, such as a school lockdown.",
+          "level": "C1",
+          "difficulty": 3
+        },
+        {
+          "word": "compliance",
+          "pos": "noun",
+          "ipa": "/kəmˈplaɪəns/",
+          "definition": "the act of following a rule, an instruction or a standard",
+          "mn": "дагаж мөрдөх байдал, дүрэм журамд захирагдах байдал",
+          "examples": [
+            "Compliance with the rules was high in the first week but fell as people grew tired.",
+            "Clear communication improves compliance more than the threat of fines."
+          ],
+          "collocations": [
+            "compliance with",
+            "ensure compliance",
+            "high / low compliance",
+            "in compliance with"
+          ],
+          "synonyms": [
+            "obedience",
+            "adherence"
+          ],
+          "antonyms": [
+            "non-compliance",
+            "defiance"
+          ],
+          "mistake": "Use compliance with the rules, not of or to. The verb is comply with. Do not confuse it with complaint (an expression of dissatisfaction) or compliment (praise).",
+          "note": "Formal. A compliance officer in a business checks that rules are followed. In health, compliance is sometimes replaced by adherence for treatment.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "complacency",
+          "pos": "noun",
+          "ipa": "/kəmˈpleɪsnsi/",
+          "definition": "a feeling of satisfaction with the situation that makes you stop taking care or making an effort",
+          "mn": "тайвширч хайхрамжгүй хандах байдал, өөрийгөө хэт өндөр дүгнэх байдал",
+          "examples": [
+            "A long period without an outbreak bred complacency, and the stockpile was neglected.",
+            "There is no room for complacency: the next outbreak may be harder to control."
+          ],
+          "collocations": [
+            "breed complacency",
+            "guard against complacency",
+            "a sense of complacency",
+            "no room for complacency"
+          ],
+          "synonyms": [
+            "smugness",
+            "self-satisfaction"
+          ],
+          "antonyms": [
+            "vigilance"
+          ],
+          "mistake": "Complacency is always negative: it is not the same as calm or contentment. The adjective is complacent (a complacent attitude). Do not confuse it with compliance.",
+          "note": "Formal-neutral. Common in editorials and speeches warning against relaxing too early.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "preparedness",
+          "pos": "noun",
+          "ipa": "/prɪˈpeərɪdnəs/",
+          "definition": "the state of being ready for something, especially an emergency",
+          "mn": "бэлэн байдал",
+          "examples": [
+            "The inquiry found that the country's preparedness for a pandemic was weak.",
+            "Regular drills are a cheap way of testing emergency preparedness."
+          ],
+          "collocations": [
+            "pandemic preparedness",
+            "emergency preparedness",
+            "a state of preparedness",
+            "level of preparedness"
+          ],
+          "synonyms": [
+            "readiness"
+          ],
+          "antonyms": [
+            "unpreparedness"
+          ],
+          "mistake": "Preparedness is the state of being ready; preparation is the act of getting ready. It is uncountable. In fast speech it often has three syllables: pri-PAIRD-ness.",
+          "note": "Formal. Standard in health, disaster management and defence.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "hesitancy",
+          "pos": "noun",
+          "ipa": "/ˈhezɪtənsi/",
+          "definition": "reluctance or unwillingness to do something, often from doubt",
+          "mn": "эргэлзээ, дургүйцэх байдал (хийхээс эргэлзэж, хойш тавих байдал)",
+          "examples": [
+            "Vaccine hesitancy covers a range of attitudes, from simple doubt to refusal.",
+            "Researchers found that inconvenience, not opposition, explained most of the hesitancy in the villages."
+          ],
+          "collocations": [
+            "vaccine hesitancy",
+            "public hesitancy",
+            "overcome hesitancy",
+            "show hesitancy"
+          ],
+          "synonyms": [
+            "reluctance"
+          ],
+          "antonyms": [
+            "eagerness"
+          ],
+          "mistake": "Hesitancy is a lasting attitude of doubt, often in a group of people; hesitation is a short pause before acting (without hesitation). Hesitancy does not mean refusal.",
+          "note": "Formal-neutral. Vaccine hesitancy is a standard public health term for delay or doubt about vaccination, not necessarily opposition.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "fallout",
+          "pos": "noun",
+          "ipa": "/ˈfɔːlaʊt/",
+          "definition": "the unpleasant results or effects of an event or a decision",
+          "mn": "үр дагавар, сөрөг нөлөө",
+          "examples": [
+            "The economic fallout from the outbreak lasted much longer than the outbreak itself.",
+            "Officials were criticised for failing to plan for the fallout on routine care."
+          ],
+          "collocations": [
+            "the fallout from",
+            "political fallout",
+            "economic fallout",
+            "deal with the fallout"
+          ],
+          "synonyms": [
+            "aftermath",
+            "consequences"
+          ],
+          "antonyms": [],
+          "mistake": "Fallout is uncountable and is followed by from. In news it is almost always negative; do not use it for good results. Its original meaning is radioactive dust.",
+          "note": "Neutral. A journalistic word for the wider damage that follows an event.",
+          "level": "C1",
+          "difficulty": 4
+        }
+      ],
+      "pronunciation": "stress-in-long-words",
+      "listening": {
+        "id": "l-preparedness-podcast",
+        "title": "Preparedness is something you keep doing",
+        "kind": "podcast",
+        "context": "On a health podcast, a presenter interviews an emergency-response researcher about how an invented country, Valmora, handled a respiratory outbreak.",
+        "speakers": [
+          {
+            "name": "Priya",
+            "voice": "female",
+            "accent": "en-GB"
+          },
+          {
+            "name": "Dr Okoro",
+            "voice": "male",
+            "accent": "en-GB"
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Priya",
+            "text": "Hello, and welcome to Health Matters. Today's question sounds simple: are we ready for the next outbreak? My guest is Dr Samuel Okoro, who studies emergency response, and who's spent the last year looking at how a country called Valmora handled a respiratory outbreak. Valmora is a made-up country, by the way, but the patterns are very real. Samuel, welcome."
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "Thanks, Priya. Well, the first thing I'd say is that preparedness isn't something you have, it's something you keep doing. Valmora had a plan on paper. It had a stockpile of masks and ventilators, too. But the stockpile had been built ten years earlier, and nobody had checked it since."
+          },
+          {
+            "speaker": "Priya",
+            "text": "So what happened when they finally opened the warehouse?"
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "About a third of the masks had deteriorated, and some of the ventilators needed spare parts that weren't made any more. That's classic complacency. A long quiet period creates a false sense of security, so the budget gets cut, which means nobody maintains the stockpile, which means the next crisis hits harder. It's a vicious cycle, really."
+          },
+          {
+            "speaker": "Priya",
+            "text": "And once the outbreak took hold, the hospitals were overwhelmed?"
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "Within three weeks, yes. And that's where triage came in. Staff had to decide, bed by bed, who needed intensive care first. Now, triage is a normal part of emergency medicine, but doing it week after week takes a heavy toll. A lot of nurses left the profession afterwards, and that's a knock-on effect the country is still feeling."
+          },
+          {
+            "speaker": "Priya",
+            "text": "Let's talk about the measures themselves. Valmora had a lockdown."
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "It did, for five weeks, and in the narrow sense it worked, because transmission fell sharply. But compliance was uneven. Travellers arriving from abroad also had a quarantine of ten days, and compliance there was actually better."
+          },
+          {
+            "speaker": "Priya",
+            "text": "Why was that?"
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "Because it was short, it was clearly explained, and people knew exactly when it would end. The lockdown was the opposite. The first announcement was confusing, the rules changed three times in a fortnight, and one minister was photographed breaking them. Trust fell, and compliance fell with it, so the lockdown ended up lasting longer than it might have done. Everything hinged on trust."
+          },
+          {
+            "speaker": "Priya",
+            "text": "Which brings us to hesitancy. When the vaccine arrived, not everyone queued up."
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "No, and I want to be careful with that word. Hesitancy covers a whole range, from people with genuine questions to a small group who reject vaccination outright. In Valmora the biggest group was the first: people who were unsure, often because the information was poor or because the clinic was a two-hour bus ride away. When the government sent mobile teams out to the villages, uptake rose within a month."
+          },
+          {
+            "speaker": "Priya",
+            "text": "So that's about access, not attitude."
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "In many cases, yes. Attitude was a contributing factor, but I wouldn't call it the root cause."
+          },
+          {
+            "speaker": "Priya",
+            "text": "What about the fallout once the emergency was over?"
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "That's the part people forget. While the hospitals dealt with the outbreak, routine care was postponed: screening, operations, check-ups for long-term conditions. Some of those delays will show up as worse health in a few years. The economic fallout was bigger and slower still. So, for a country, planning for the emergency isn't enough. You have to plan for the aftermath as well."
+          },
+          {
+            "speaker": "Priya",
+            "text": "If you could give governments one piece of advice?"
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "Three, if you'll allow me. Keep the plan and the stockpile alive, with regular exercises. Invest in clear communication long before a crisis, because trust can't be built in a week. And plan for the fallout, not just the emergency. Preparedness is boring, and that's exactly why it gets cut."
+          },
+          {
+            "speaker": "Priya",
+            "text": "Dr Samuel Okoro, thank you very much."
+          },
+          {
+            "speaker": "Dr Okoro",
+            "text": "My pleasure."
+          }
+        ],
+        "gist": [
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "main_idea",
+            "prompt": "What is the main point of the interview?",
+            "options": [
+              "Short quarantines are always better than lockdowns for every country",
+              "People who doubt vaccines should be treated more harshly by the state",
+              "Valmora's government made every possible wrong decision during the outbreak",
+              "Preparedness needs constant upkeep and planning for the aftermath"
+            ],
+            "answer": 3,
+            "explanation": "Okoro argues that preparedness is ongoing work, needs trust, and must include planning for the fallout."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "attitude",
+            "prompt": "How does Dr Okoro regard vaccine hesitancy in Valmora?",
+            "options": [
+              "As a sign that most people were strongly opposed to vaccination",
+              "As mainly doubt and poor access rather than firm opposition",
+              "As unimportant compared with the state of the stockpile of equipment",
+              "As a problem that the government could not possibly have solved"
+            ],
+            "answer": 1,
+            "explanation": "He says the biggest group was unsure, often because of poor information or distance, and that attitude was a contributing factor, not the root cause."
+          }
+        ],
+        "detail": [
+          {
+            "type": "short",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "How many weeks did the lockdown in Valmora last?",
+            "answers": [
+              "five",
+              "5"
+            ],
+            "match": "keywords",
+            "explanation": "He says the lockdown lasted five weeks."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "The stockpile in Valmora had been checked every year since it was built.",
+            "answer": "false",
+            "explanation": "It was built ten years earlier and nobody had checked it since."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Compliance with the ten-day quarantine for travellers was better than with the lockdown.",
+            "answer": "true",
+            "explanation": "He says compliance with the quarantine was actually better, because it was short and clearly explained."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "The rules of the lockdown changed three times in a fortnight.",
+            "answer": "true",
+            "explanation": "He says the rules changed three times in a fortnight."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Dr Okoro says that people's attitude was the root cause of low vaccination.",
+            "answer": "false",
+            "explanation": "He says attitude was a contributing factor but he would not call it the root cause."
+          },
+          {
+            "type": "tfng",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Valmora has now replaced its stockpile of masks and ventilators.",
+            "answer": "not_given",
+            "explanation": "The interview does not say whether the stockpile has been replaced."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What knock-on effect of triage does Dr Okoro mention?",
+            "options": [
+              "Routine care became cheaper",
+              "Hospital budgets were cut",
+              "Patients refused to attend hospital",
+              "Many nurses left the profession afterwards"
+            ],
+            "answer": 3,
+            "explanation": "He says a lot of nurses left the profession afterwards and the country is still feeling it."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "What happened when mobile teams visited the villages?",
+            "options": [
+              "The clinics closed because they were no longer needed",
+              "Uptake of the vaccine rose within a month",
+              "Public trust in the minister was restored at once",
+              "More people joined the lockdown"
+            ],
+            "answer": 1,
+            "explanation": "He says uptake rose within a month."
+          },
+          {
+            "type": "mcq",
+            "skill": "listening",
+            "tag": "inference",
+            "prompt": "Why does Dr Okoro say that \"preparedness is boring, and that's exactly why it gets cut\"?",
+            "options": [
+              "Because governments never have enough money for anything at all",
+              "Because the public prefers spending on hospitals and new buildings",
+              "Because experts find the subject uninteresting and do not study it",
+              "Because unexciting upkeep draws little attention, so it is easy to cut"
+            ],
+            "answer": 3,
+            "explanation": "The point is that unglamorous work gets little attention and is easy to cut when budgets are tight, which is how complacency starts."
+          },
+          {
+            "type": "gap",
+            "skill": "listening",
+            "tag": "detail",
+            "prompt": "Trust can't be built in a ___.",
+            "answers": [
+              "week"
+            ],
+            "explanation": "He says trust can't be built in a week, so communication has to be invested in long before a crisis."
+          }
+        ],
+        "expressions": [
+          {
+            "phrase": "on paper",
+            "meaning": "in theory or in writing, but not necessarily in practice"
+          },
+          {
+            "phrase": "a false sense of security",
+            "meaning": "a feeling of being safe when you are not"
+          },
+          {
+            "phrase": "take hold",
+            "meaning": "to become established and begin to spread"
+          },
+          {
+            "phrase": "take a heavy toll",
+            "meaning": "to cause a lot of damage or suffering over time"
+          },
+          {
+            "phrase": "hit harder",
+            "meaning": "to cause more serious damage"
+          },
+          {
+            "phrase": "Three, if you'll allow me.",
+            "meaning": "a polite way of giving more than the number asked for"
+          }
+        ]
+      },
+      "speaking": {
+        "id": "s-ministry-spokesperson",
+        "type": "roleplay",
+        "prompt": "Roleplay. You are the spokesperson for the Ministry of Health of Valmora (an invented country), being interviewed on the radio. The journalist says: \"The lockdown lasted five weeks, compliance fell, and some hospitals ran short of equipment. Was the country really prepared?\" Answer honestly and constructively for about 90 seconds. Accept what went wrong without making excuses, explain why compliance fell, say what will change, and answer a question about people who were hesitant about the vaccine. Use the vocabulary of the lesson and remember the stress in long words.",
+        "points": [
+          "An honest, direct answer to the question",
+          "What went wrong with the stockpile and why (complacency)",
+          "Why compliance fell (trust, changing rules) and what will be done",
+          "Your response to vaccine hesitancy (access as well as attitude)",
+          "A closing commitment to planning for the fallout"
+        ],
+        "phrases": [
+          "I think it's fair to say that ...",
+          "We were not as well prepared as we should have been.",
+          "Part of the problem stemmed from ...",
+          "That was a mistake, and we have learned from it.",
+          "What I would say to people who ...",
+          "Going forward, we will ..."
+        ],
+        "targetWords": [
+          "stockpile",
+          "preparedness",
+          "complacency",
+          "compliance",
+          "hesitancy",
+          "fallout"
+        ],
+        "prepSeconds": 45,
+        "speakSeconds": 90,
+        "sample": "I think it's fair to say that we were not as well prepared as we should have been, and I'd rather say that plainly than make excuses. Our stockpile had not been checked for ten years, and that was complacency: a long quiet period made us feel safe. Compliance with the lockdown also fell, and part of the problem stemmed from our own communication. The first announcement was unclear, and the rules changed several times, which damaged trust. That was a mistake, and we have learned from it. What I would say to people who were hesitant about the vaccine is that many of you had real questions and some of you simply lived too far from a clinic, so we are sending mobile teams and improving the information. Going forward, we will test the stockpile every year, publish the results and plan for the fallout, not just for the emergency itself: the postponed operations, the shortage of nurses and the damage to the economy. Preparedness is not glamorous, but it has to be a permanent part of the budget."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which word describes a large supply of equipment kept for an emergency?",
+          "options": [
+            "fallout",
+            "a stockpile",
+            "a quarantine",
+            "a lockdown"
+          ],
+          "answer": 1,
+          "explanation": "A stockpile is a reserve kept for future use."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "A long period without an outbreak can breed ___ among those who plan for emergencies.",
+          "answers": [
+            "complacency"
+          ],
+          "options": [
+            "triage",
+            "quarantine",
+            "complacency",
+            "hesitancy"
+          ],
+          "explanation": "Complacency is feeling so safe that you stop taking care."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "Which statement about quarantine is correct?",
+          "options": [
+            "A period of isolation for people who may have been exposed to an infection",
+            "It is a serious shortage of vaccines in one region of a country.",
+            "It is the process of deciding which patients are treated first in an emergency.",
+            "It is the total number of deaths from a disease in a year."
+          ],
+          "answer": 0,
+          "explanation": "Quarantine separates people who might be infected; isolation is for those known to be ill."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "Compliance ___ the new rules was low in the first week.",
+          "answers": [
+            "with"
+          ],
+          "options": [
+            "of",
+            "for",
+            "to",
+            "with"
+          ],
+          "explanation": "Compliance with rules; comply with."
+        },
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "\"Vaccine hesitancy\" is best described as",
+          "options": [
+            "a pause of a few seconds before an injection",
+            "refusing every vaccine for the whole of one's life",
+            "a shortage of vaccines in clinics",
+            "doubt or delay about being vaccinated"
+          ],
+          "answer": 3,
+          "explanation": "Hesitancy covers doubt and delay, and is not the same as outright refusal."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "lockdown",
+              "strict limits on movement to stop a danger spreading"
+            ],
+            [
+              "preparedness",
+              "the state of being ready for an emergency"
+            ],
+            [
+              "fallout",
+              "the unpleasant results that follow an event"
+            ],
+            [
+              "triage",
+              "sorting patients by urgency"
+            ],
+            [
+              "stockpile",
+              "a large supply kept for future use"
+            ]
+          ],
+          "explanation": "Core vocabulary of the lesson."
+        }
+      ]
+    },
+    {
+      "id": "c1-10-l4",
+      "title": "Weighing the sources: writing a synthesis on global health policy",
+      "focus": "writing",
+      "difficulty": 9,
+      "minutes": 55,
+      "objectives": [
+        "Use agreement, contrast and attribution language to combine information from several sources (Both sources concur that ..., While X argues ..., Y maintains ...)",
+        "Weigh sources and reach a conclusion with devices such as taken together, the former / the latter, respectively and on balance",
+        "Use 9 words for global health and policy (outreach, efficacy, philanthropy, brain drain, regulator, inequity, sovereignty...) accurately",
+        "Write a synthesis of three short sources in a formal, balanced register"
+      ],
+      "warmup": {
+        "intro": "A ministry asks three different bodies to evaluate the same health programme. A university team reports one result, an audit office another, and a local official sends a letter with a third view. A good adviser does not simply summarise each document in turn. The adviser decides what the sources agree on, where and why they differ, which should be trusted more, and what follows. That is synthesis.",
+        "questions": [
+          {
+            "type": "mcq",
+            "skill": "writing",
+            "prompt": "Which sentence is the best opening for a synthesis of three reports on a health programme?",
+            "options": [
+              "Report A says one thing, Report B says another thing and Report C is also about the programme.",
+              "The three reports agree the programme works but differ on cost and on its limits.",
+              "The programme is described in the reports, which were all written by different people.",
+              "I think the programme is interesting and I am going to describe each report one by one now."
+            ],
+            "answer": 1,
+            "explanation": "A synthesis opens with an organised point that brings the sources together and signals agreement and disagreement."
+          },
+          {
+            "type": "mcq",
+            "skill": "vocabulary",
+            "prompt": "In medicine, the \"efficacy\" of a vaccine refers to",
+            "options": [
+              "how many people have already heard of it in the news",
+              "how cheap it is to manufacture in large quantities",
+              "how well it produces protection in trials",
+              "how easy it is to deliver to remote areas by road"
+            ],
+            "answer": 2,
+            "explanation": "Efficacy is the ability to produce the intended result, usually measured under test conditions."
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "outreach",
+          "pos": "noun",
+          "ipa": "/ˈaʊtriːtʃ/",
+          "definition": "an effort to reach people who might not otherwise receive services, help or information",
+          "mn": "хүн амд хүрч ажиллах үйл ажиллагаа, нийгэмд чиглэсэн ажил",
+          "examples": [
+            "Community outreach workers visit remote villages to offer check-ups and advice.",
+            "The clinic's outreach programme reaches families who would never travel to the hospital."
+          ],
+          "collocations": [
+            "community outreach",
+            "an outreach programme",
+            "an outreach worker",
+            "outreach services"
+          ],
+          "synonyms": [
+            "community work"
+          ],
+          "antonyms": [],
+          "mistake": "Outreach is an uncountable noun (some outreach, not an outreach). It is not the same as reach (how far something extends). Using outreach as a verb (to outreach people) is jargon; say reach out to.",
+          "note": "Neutral. Very common in health, education and charities.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "efficacy",
+          "pos": "noun",
+          "ipa": "/ˈefɪkəsi/",
+          "definition": "the ability of a treatment or method to produce the intended result",
+          "mn": "үр нөлөө, үр дүнтэй байдал (эм, вакцин, аргын зорилгодоо хүрэх чадвар)",
+          "examples": [
+            "Trials measured the efficacy of the vaccine in preventing severe illness.",
+            "There is little evidence for the efficacy of the scheme in the poorest districts."
+          ],
+          "collocations": [
+            "the efficacy of",
+            "clinical efficacy",
+            "proven efficacy",
+            "vaccine efficacy"
+          ],
+          "synonyms": [
+            "effectiveness"
+          ],
+          "antonyms": [
+            "inefficacy"
+          ],
+          "mistake": "In medicine efficacy is how well something works under controlled trial conditions, while effectiveness is how well it works in everyday practice. Do not confuse either with efficiency, which is about not wasting resources.",
+          "note": "Formal and technical. Used in medicine and policy evaluation.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "pharmaceutical",
+          "pos": "adjective",
+          "ipa": "/ˌfɑːməˈsjuːtɪkl/",
+          "definition": "relating to the production and sale of medicines",
+          "mn": "эм зүйн, эм үйлдвэрлэл, худалдааны",
+          "examples": [
+            "Pharmaceutical companies invest heavily in research, but critics say diseases that mainly affect poor countries receive less attention.",
+            "The pharmaceutical industry is tightly regulated in most countries."
+          ],
+          "collocations": [
+            "the pharmaceutical industry",
+            "a pharmaceutical company",
+            "pharmaceutical products",
+            "pharmaceutical research"
+          ],
+          "synonyms": [
+            "medicinal"
+          ],
+          "antonyms": [],
+          "mistake": "Watch the spelling: pharmaceutical (ph, eu). It is also a noun in the plural, pharmaceuticals, meaning medicines as products. A pharmacy is the shop where medicines are sold.",
+          "note": "Formal-neutral. Often shortened to pharma in business English.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "philanthropy",
+          "pos": "noun",
+          "ipa": "/fɪˈlænθrəpi/",
+          "definition": "the giving of money, time or resources to help others, especially in large gifts to good causes",
+          "mn": "буяны үйл ажиллагаа, хандив тусламж (нийтийн сайн сайхны төлөө хөрөнгө зарцуулах)",
+          "examples": [
+            "Private philanthropy has paid for many vaccination campaigns, but critics ask who decides the priorities.",
+            "The foundation's philanthropy has supported clinics in forty villages."
+          ],
+          "collocations": [
+            "private philanthropy",
+            "a tradition of philanthropy",
+            "global philanthropy",
+            "philanthropy and aid"
+          ],
+          "synonyms": [
+            "charitable giving",
+            "generosity"
+          ],
+          "antonyms": [],
+          "mistake": "Philanthropy usually means large-scale giving by foundations or wealthy people, not small donations. The person is a philanthropist. Spelling: ph at the start, th in the middle.",
+          "note": "Formal. Used in debates about who should fund public health: governments, donors or philanthropic foundations.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "brain drain",
+          "pos": "noun",
+          "ipa": "/ˈbreɪn dreɪn/",
+          "definition": "the loss of many skilled and educated people from a country, who leave to work elsewhere",
+          "mn": "тархины урсгал (боловсролтой, мэргэшсэн хүмүүс эх орноосоо гадагш гарч ажиллах)",
+          "examples": [
+            "The brain drain of doctors and nurses leaves rural hospitals short of staff.",
+            "Poorer countries often train health workers who then leave for better-paid jobs abroad, which is a classic brain drain."
+          ],
+          "collocations": [
+            "suffer from a brain drain",
+            "reverse the brain drain",
+            "a medical brain drain",
+            "the brain drain of"
+          ],
+          "synonyms": [
+            "emigration of skilled workers"
+          ],
+          "antonyms": [
+            "brain gain"
+          ],
+          "mistake": "It is usually used with the (the brain drain) and is not plural. It has nothing to do with the damage to the brain. A hyphen is used only when it comes before a noun: a brain-drain problem.",
+          "note": "Neutral. The opposite idea, when skilled people return or arrive, is sometimes called brain gain.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "regulator",
+          "pos": "noun",
+          "ipa": "/ˈreɡjʊleɪtə/",
+          "definition": "an official body that makes sure companies and services follow the rules",
+          "mn": "зохицуулагч байгууллага, хяналтын байгууллага",
+          "examples": [
+            "The medicines regulator must approve a new drug before it can be sold.",
+            "The regulator fined the company for failing to report side effects."
+          ],
+          "collocations": [
+            "the health regulator",
+            "a medicines regulator",
+            "an independent regulator",
+            "approved by the regulator"
+          ],
+          "synonyms": [
+            "watchdog"
+          ],
+          "antonyms": [],
+          "mistake": "The regulator is the body; regulation is the rule; to regulate is the verb. Do not use regulator for the rule itself, and do not confuse regulate with regular.",
+          "note": "Formal. Used with the name of an industry or service: the financial regulator, the health regulator.",
+          "level": "C1",
+          "difficulty": 4
+        },
+        {
+          "word": "inequity",
+          "pos": "noun",
+          "ipa": "/ɪnˈekwəti/",
+          "definition": "unfairness; a difference between groups that is unjust and could be avoided",
+          "mn": "шударга бус байдал, тэгш бус байдал (зайлсхийж болох шударга бус ялгаа)",
+          "examples": [
+            "The report documents a deep inequity in access to clean water between towns and the countryside.",
+            "Many people regard differences in life expectancy between rich and poor districts as an inequity, not merely an inequality."
+          ],
+          "collocations": [
+            "health inequity",
+            "a deep inequity",
+            "address inequities",
+            "inequity in access"
+          ],
+          "synonyms": [
+            "injustice",
+            "unfairness"
+          ],
+          "antonyms": [
+            "equity",
+            "fairness"
+          ],
+          "mistake": "Inequity is not just any difference (that is inequality). It means a difference that is unfair and avoidable. Policy writers often choose inequity when they want to say that a difference is unjust, and inequality when they only describe it.",
+          "note": "Formal. Standard in global health: health inequities are avoidable differences in health between groups. The plural is inequities.",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "upstream",
+          "pos": "adjective",
+          "ipa": "/ˌʌpˈstriːm/",
+          "definition": "at an earlier stage of a process; in public health, dealing with the underlying causes of a problem rather than its effects",
+          "mn": "эх үүсвэр рүү чиглэсэн, шалтгааныг нь эрт шатанд нь арилгах (үр дагавраас илүү суурь шалтгаанд чиглэсэн)",
+          "examples": [
+            "Upstream measures such as housing and education can prevent illness before anyone reaches a clinic.",
+            "Rather than treating patients downstream, the programme works upstream by improving water supplies."
+          ],
+          "collocations": [
+            "upstream interventions",
+            "work upstream",
+            "upstream causes",
+            "move upstream"
+          ],
+          "synonyms": [
+            "preventive",
+            "root-level"
+          ],
+          "antonyms": [
+            "downstream"
+          ],
+          "mistake": "The image comes from a river. Upstream is earlier and nearer to the source; downstream is later and nearer to the effects. Do not confuse the adjective with the literal meaning (a boat travelling upstream) in a policy text.",
+          "note": "Formal-neutral. A standard metaphor in public health: treating the person who falls into the river (downstream) or stopping people from falling in (upstream).",
+          "level": "C1",
+          "difficulty": 5
+        },
+        {
+          "word": "sovereignty",
+          "pos": "noun",
+          "ipa": "/ˈsɒvrənti/",
+          "definition": "a country's right and power to govern itself without outside control",
+          "mn": "тусгаар тогтнол, бүрэн эрхт байдал",
+          "examples": [
+            "Some governments worry that global health rules might limit their sovereignty.",
+            "Respect for national sovereignty can sit uneasily with the need to share information quickly during an outbreak."
+          ],
+          "collocations": [
+            "national sovereignty",
+            "respect sovereignty",
+            "sovereignty over",
+            "give up sovereignty"
+          ],
+          "synonyms": [
+            "independence",
+            "self-government"
+          ],
+          "antonyms": [],
+          "mistake": "Watch the spelling (sovereignty, with ei) and the pronunciation: three syllables, with a silent g. The adjective is sovereign. It is not the same as independence in every context: it is about the authority to make decisions.",
+          "note": "Formal. Used in law, politics and international relations, including debates about global health agreements.",
+          "level": "C1",
+          "difficulty": 5
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "set (something) in motion",
+          "meaning": "to start a process or a chain of events that continues by itself",
+          "register": "neutral",
+          "whenToUse": "When you describe the start of a chain of consequences: The decision to close the clinic set in motion a chain of events. Do not use it for starting a machine; use start or switch on.",
+          "example": "The first funding cut set in motion a series of closures that nobody had foreseen."
+        },
+        {
+          "phrase": "the upshot (of this) is ...",
+          "meaning": "the final result or outcome of a situation or discussion",
+          "register": "neutral",
+          "whenToUse": "To sum up the result of a series of events in speech and in magazine-style writing. In very formal academic writing prefer the outcome or consequently.",
+          "example": "The upshot is that families in the north now travel two hours for care they once received in the village."
+        },
+        {
+          "phrase": "boil down to",
+          "meaning": "to be basically about; to be reduced to the main point",
+          "register": "neutral",
+          "whenToUse": "When you reduce a complicated argument to its essential point: It all boils down to trust. Common in speech and in analysis; avoid it in a legal or scientific method section.",
+          "example": "The difference between the two reports boils down to how each one counts a visit."
+        },
+        {
+          "phrase": "on the flip side",
+          "meaning": "from the opposite point of view; as the other aspect of the same situation",
+          "register": "informal",
+          "whenToUse": "In speech and informal writing to introduce a contrast. In a formal essay or report use on the other hand or conversely.",
+          "example": "Outreach reaches families who would otherwise be missed; on the flip side, it costs more per visit."
+        },
+        {
+          "phrase": "be borne out by",
+          "meaning": "to be confirmed or supported by evidence",
+          "register": "formal",
+          "whenToUse": "In academic and professional writing, when a later source supports a claim: This finding is borne out by the audit. Passive form is the normal one.",
+          "example": "The study's conclusion is borne out by the figures from the district registers."
+        },
+        {
+          "phrase": "at the root of",
+          "meaning": "being the basic or original cause of something",
+          "register": "neutral",
+          "whenToUse": "When you name the underlying cause, often with inversion: At the root of the dispute lies a disagreement about who should pay. It is stronger than a factor in.",
+          "example": "At the root of the shortage lies a decision, taken years ago, to stop training new nurses."
+        }
+      ],
+      "grammar": "synthesis-language",
+      "writing": {
+        "id": "w-outreach-synthesis",
+        "type": "synthesis",
+        "prompt": "Synthesis. A ministry of health has asked for a short briefing on a community outreach programme in which trained local workers visit villages to encourage and support clinic attendance. Three invented sources are summarised below.\n\nSource A (Merrow University study, 2,400 households in three districts): Villages visited by outreach workers saw clinic attendance rise by about a fifth. The effect was largest for women and smallest for the poorest households, who live furthest from a clinic. The scheme cost more per visit than running a fixed clinic.\n\nSource B (Calder Audit Office report on the national programme): Across the country the programme raised attendance by about a third, but the figures come from clinic registers, which count visits and not individual people. Cost per visit fell as outreach teams became better organised. The auditors conclude that management quality, not funding, explains most of the differences between districts.\n\nSource C (letter from Dr Hale, a district health officer): Outreach workers are trusted because they are local. However, about half leave within two years because they are paid late and have no career path. Dr Hale argues that money should go to keeping workers rather than to expanding the scheme.\n\nWrite a synthesis of 280 to 350 words in a formal register. Do not summarise the sources one by one: organise your account by idea. Show where the sources agree and disagree, suggest reasons for the differences, say which source carries more weight on each point and why, and end with a balanced conclusion. Use at least three of these devices: Both sources concur that ..., While / Whereas X argues ..., Y maintains ..., Taken together, ..., the former / the latter, respectively, Admittedly, ..., On balance, ... . Include at least two causal structures from this module (stem from, thereby + -ing, hinge on, a knock-on effect, a vicious cycle).",
+        "register": "formal",
+        "minWords": 280,
+        "maxWords": 350,
+        "points": [
+          "An opening sentence that states the overall pattern across the three sources",
+          "Agreement between sources, with a suitable linking device",
+          "Disagreement (attendance figures, cost) with a possible explanation",
+          "Weighing the sources: which is more reliable on which point and why",
+          "At least two causal structures",
+          "A balanced conclusion that returns to the ministry's question"
+        ],
+        "phrases": [
+          "Taken together, the sources suggest that ...",
+          "Both ... concur that ...",
+          "While Source A maintains that ..., Source B argues that ...",
+          "This discrepancy may stem from ...",
+          "carries more weight, since it rests on ...",
+          "Admittedly, ...; even so, ...",
+          "On balance, ..."
+        ],
+        "targetWords": [
+          "outreach",
+          "efficacy",
+          "inequity",
+          "regulator",
+          "upstream",
+          "brain drain"
+        ],
+        "sample": "Taken together, the three sources suggest that community outreach raises clinic attendance, but they disagree about how much it raises it, what it costs and what limits its success.\n\nAll three sources concur that outreach works in some sense. Source A, a university study of 2,400 households, reports a rise in attendance of about a fifth, whereas Source B, the national audit, reports a rise of about a third. This discrepancy may stem from the way the two teams counted: the former surveyed households, while the latter relied on clinic registers, which record visits rather than individuals and may therefore overstate the effect. On this point Source A carries more weight, since it rests on a direct sample of families.\n\nThe sources differ more sharply on cost. While Source A maintains that outreach costs more per visit than a fixed clinic, Source B argues that the cost falls as teams become better organised. The two views are not necessarily incompatible, because the audit may be describing a later stage of the programme. Admittedly, neither source gives enough information to settle the question.\n\nSource C identifies a further limit. Dr Hale observes that outreach workers are trusted because they are local, yet half leave within two years, thereby weakening the very trust on which the scheme hinges. This is consistent with the audit's view that management, not funding, explains the differences between districts, although a single district officer writes from a limited viewpoint. Source A adds that the poorest households, who live furthest away, benefit least, which suggests that late pay and distance may compound each other.\n\nOn balance, the evidence supports expanding outreach only if the programme first secures its workforce, since without trained and settled workers the gains described by Sources A and B are unlikely to last."
+      },
+      "quiz": [
+        {
+          "type": "mcq",
+          "skill": "vocabulary",
+          "prompt": "An \"upstream\" approach to public health tries to",
+          "options": [
+            "deal with the underlying causes before people fall ill",
+            "treat people only after they have become seriously ill",
+            "reduce the amount of money spent on health",
+            "move patients from one hospital to another"
+          ],
+          "answer": 0,
+          "explanation": "Upstream means dealing with the underlying causes, such as housing, income and clean water."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The medicines ___ must approve a new vaccine before it can be used.",
+          "answers": [
+            "regulator"
+          ],
+          "options": [
+            "philanthropy",
+            "sovereignty",
+            "regulator",
+            "outreach"
+          ],
+          "explanation": "A regulator is an official body that enforces rules."
+        },
+        {
+          "type": "mcq",
+          "skill": "grammar",
+          "prompt": "Which sentence is the best synthesis of two sources?",
+          "options": [
+            "While Source A concludes that the scheme works, Source B finds its benefits limited to cities.",
+            "Source A says the scheme works, and Source B says that it does not work, and that is all.",
+            "According to me, both of the sources are completely wrong about the scheme.",
+            "Source A is much more interesting than Source B, in my own opinion."
+          ],
+          "answer": 0,
+          "explanation": "The correct sentence compares the sources in one parallel structure with while and a clear point of difference."
+        },
+        {
+          "type": "transform",
+          "skill": "grammar",
+          "prompt": "Combine the two sentences into one using while.",
+          "sentence": "Source A says the scheme is cheap. Source B says it is expensive.",
+          "keyword": "while",
+          "answers": [
+            "While Source A says the scheme is cheap, Source B says it is expensive.",
+            "Source A says the scheme is cheap, while Source B says it is expensive."
+          ],
+          "explanation": "While + clause for contrast; no but."
+        },
+        {
+          "type": "gap",
+          "skill": "vocabulary",
+          "prompt": "The loss of many skilled doctors who move abroad is often called a \"___ drain\".",
+          "answers": [
+            "brain"
+          ],
+          "explanation": "Brain drain is the loss of skilled people who leave a country to work elsewhere."
+        },
+        {
+          "type": "match",
+          "skill": "vocabulary",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "inequity",
+              "unfairness that could be avoided"
+            ],
+            [
+              "efficacy",
+              "ability to produce the intended result"
+            ],
+            [
+              "philanthropy",
+              "large-scale giving to good causes"
+            ],
+            [
+              "sovereignty",
+              "a state's power to govern itself"
+            ],
+            [
+              "outreach",
+              "efforts to reach people who lack services"
+            ]
+          ],
+          "explanation": "Core vocabulary of the lesson."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "reading": {
+      "id": "t-riverbend-clinics",
+      "title": "When the money stops: the lesson of the Riverbend clinics",
+      "genre": "editorial",
+      "source": "Written for this course in the style of a newspaper editorial. Tesmar, the Riverbend Clinics Network, the foundation and all figures are invented. The general points about donor funding and health systems are standard and do not take a side in any real policy dispute.",
+      "glossary": [
+        {
+          "term": "grant",
+          "meaning": "a sum of money given by an organisation for a particular purpose"
+        },
+        {
+          "term": "costed plan",
+          "meaning": "a plan that sets out how much each part will cost and where the money will come from"
+        },
+        {
+          "term": "pilot",
+          "meaning": "a small trial of a scheme before it is introduced more widely"
+        }
+      ],
+      "text": [
+        "Five years ago the Riverbend Clinics Network was held up as a model. Funded by an overseas foundation and run in partnership with the health ministry of Tesmar, it opened thirty-one clinics in districts that had never had a permanent doctor. Within three years, recorded child immunisation coverage in those districts had risen sharply, and the number of women giving birth with a trained attendant had roughly doubled. Last month the foundation's grant ended. Twelve clinics have already closed, and the rest are open for fewer hours.",
+        "It would be easy to blame the foundation, and some commentators have done so. That would be a mistake. The grant was always described as temporary, and the foundation paid every penny it promised. The root of the trouble lies elsewhere: the network was built on the assumption that someone else would pay for it later. The ministry's plan for taking over the clinics existed on paper, but it hinged on a budget increase that was never approved, partly because the finance ministry, facing a shortfall elsewhere, regarded the clinics as the foundation's responsibility.",
+        "What happens next is easy to predict, because the chain of consequences is already visible. When a village clinic closes, patients travel to the district hospital, which was overstretched even before the closures. Waiting times lengthen, and families who cannot afford the journey or the time stay at home, so illnesses are treated late or not at all. Late treatment makes illness more severe and more expensive, which in turn adds to the hospital's burden: a vicious cycle. Meanwhile, nurses trained by the network are being recruited by agencies abroad, thereby deepening the country's shortage of skilled staff, a brain drain that no foundation intended to cause.",
+        "None of this means that philanthropy and foreign aid are mistakes. The clinics did what they were designed to do, and the improvement in immunisation was real. But the same evidence supports two conclusions. One, favoured by the foundation, is that the clinics worked and their closure is a failure of government. The other, put forward by some economists in the capital, is that a programme which cannot survive without outside money has not yet really worked. Both views contain a truth. A clinic is necessary for better health but not sufficient: it also needs staff, medicines, supply lines and a budget that does not depend on a single generous donor.",
+        "What should happen now? Three things would help. First, the ministry should publish a costed plan to take over the remaining clinics in stages, beginning with those serving the most remote districts, where inequity of access is greatest. Second, the foundation, which has said that it wishes to go on helping, could pay for the transition rather than for the clinics themselves, thereby giving the ministry time. Third, and most important, future projects should be designed from the first day with their own endings in mind: who will pay in year six, and who will be accountable?",
+        "Good intentions are not the problem. The problem is the belief, shared by donors and governments alike, that a successful pilot will somehow turn into a permanent service by itself. It rarely does. The Riverbend clinics deserved a better ending than the one they are getting, and the lesson boils down to a simple rule: do not start what you cannot afford to finish."
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "What is the writer's main argument?",
+          "options": [
+            "Foundations should not pay for health services in poor countries",
+            "Clinics are not an effective way to improve immunisation",
+            "Governments are always unwilling to take over donor projects",
+            "Short-term funding with no plan for the future can undo real progress"
+          ],
+          "answer": 3,
+          "explanation": "The editorial argues that the clinics worked but were built with no plan for who would pay later."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The foundation failed to pay all the money it had promised.",
+          "answer": "false",
+          "explanation": "The writer says the foundation paid every penny it promised."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "All thirty-one clinics have now closed.",
+          "answer": "false",
+          "explanation": "Twelve have closed and the rest are open for fewer hours."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The finance ministry approved the budget increase that the takeover plan needed.",
+          "answer": "false",
+          "explanation": "The plan hinged on a budget increase that was never approved."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The writer accepts that immunisation coverage really did improve because of the clinics.",
+          "answer": "true",
+          "explanation": "The writer says the improvement in immunisation was real."
+        },
+        {
+          "type": "tfng",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "The foundation has promised to fund the remaining clinics for another year.",
+          "answer": "not_given",
+          "explanation": "It says only that the foundation wishes to go on helping, not that it has promised a year of funding."
+        },
+        {
+          "type": "short",
+          "skill": "reading",
+          "tag": "detail",
+          "prompt": "How many clinics did the network open?",
+          "answers": [
+            "thirty-one",
+            "thirty one",
+            "31"
+          ],
+          "match": "keywords",
+          "explanation": "It opened thirty-one clinics."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "prompt": "Why does the writer suggest that the foundation could \"pay for the transition\"?",
+          "options": [
+            "Because it would give the ministry time to take over in stages",
+            "Because the ministry has refused to take any part in the project",
+            "Because clinics should always be paid for by donors",
+            "Because the foundation made a mistake in building the clinics"
+          ],
+          "answer": 0,
+          "explanation": "The writer says that paying for the transition gives the ministry time."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the two conclusions in paragraph 4?",
+          "options": [
+            "The foundation is clearly right and the economists are wrong",
+            "Both contain a truth, so neither should be dismissed",
+            "Neither is worth discussing",
+            "The economists are clearly right and the foundation is wrong"
+          ],
+          "answer": 1,
+          "explanation": "The writer says that both views contain a truth and uses the necessary / sufficient distinction to reconcile them."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "vocab_context",
+          "prompt": "In the last paragraph, \"the lesson boils down to a simple rule\" means that the lesson",
+          "options": [
+            "was learned only after a long and expensive process",
+            "is too simple to be useful",
+            "can be reduced to one basic principle",
+            "applies only to health projects"
+          ],
+          "answer": 2,
+          "explanation": "To boil down to is to be reduced to the essential point."
+        },
+        {
+          "type": "mcq",
+          "skill": "reading",
+          "tag": "inference",
+          "prompt": "What does \"a brain drain that no foundation intended to cause\" suggest?",
+          "options": [
+            "The foundation secretly wanted nurses to leave",
+            "Nurses leaving is a deliberate government policy",
+            "The loss of skilled staff is an unintended consequence of the closures",
+            "Foreign agencies are acting illegally"
+          ],
+          "answer": 2,
+          "explanation": "The phrase shows that nobody planned it; it is a side-effect, a knock-on effect of the closures."
+        },
+        {
+          "type": "match",
+          "skill": "reading",
+          "tag": "main_idea",
+          "prompt": "Match each paragraph with the heading that best sums it up.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "Why the foundation is not the real culprit"
+            ],
+            [
+              "Paragraph 3",
+              "How one closure leads to further problems"
+            ],
+            [
+              "Paragraph 4",
+              "Two readings of the same evidence"
+            ],
+            [
+              "Paragraph 5",
+              "A staged way forward"
+            ],
+            [
+              "Paragraph 6",
+              "A general lesson about pilots"
+            ]
+          ],
+          "explanation": "Each heading sums up the main point of one paragraph."
+        }
+      ]
+    },
+    "listening": {
+      "id": "t-handwashing-meeting",
+      "title": "Two evaluations of one scheme",
+      "kind": "meeting",
+      "context": "In a health ministry meeting, three colleagues compare two evaluations of an invented school handwashing scheme and decide what to recommend.",
+      "speakers": [
+        {
+          "name": "Ms Danso",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Karim",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Elena",
+          "voice": "female",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Ms Danso",
+          "text": "Right, let's make a start. We've got two evaluations of the school handwashing scheme on the table, and the minister wants one clear recommendation by Friday. Karim, could you give us the headline from the Kessel Institute report first?"
+        },
+        {
+          "speaker": "Karim",
+          "text": "Sure. The Institute compared forty schools in the scheme with forty similar schools outside it, over two school years. Absence because of stomach illness fell by about a fifth in the scheme schools. They say the scheme is clearly effective, and they recommend rolling it out nationally."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "And the ministry's own monitoring unit?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Well, that's where it gets complicated. The unit looked at the same scheme but found no clear change in absence. Their report calls the evidence inconclusive. Now, they didn't use a comparison group. They just tracked the scheme schools from before to after."
+        },
+        {
+          "speaker": "Karim",
+          "text": "Which is a weakness, isn't it? The second year was very dry, so water was scarce everywhere, and that could have affected every school, with or without the scheme."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Exactly. Without a comparison group you can't separate the effect of the scheme from the effect of the weather. So on that point, I'd say the Institute's design carries more weight."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "But the Institute's schools weren't chosen at random, were they?"
+        },
+        {
+          "speaker": "Karim",
+          "text": "No, and they admit it. The scheme schools volunteered, so they might have had keener head teachers to begin with. The report calls that a limitation, which is to its credit."
+        },
+        {
+          "speaker": "Elena",
+          "text": "So, taken together, I think we can say two things. Both reports concur that the scheme reached the schools it was meant to reach. And neither of them disputes that the handwashing stations were actually installed and used."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "Where they differ is on whether it made a difference."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Right, and that difference stems largely from method, not from the facts on the ground. The Institute compared like with like; the unit didn't. But the Institute's result could partly reflect which schools took part."
+        },
+        {
+          "speaker": "Karim",
+          "text": "There's one more thing, on cost. The Institute puts the cost per pupil at roughly the price of a school textbook, whereas the unit says maintenance has been underestimated, because half the soap dispensers had stopped working by the second year."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "That's a significant point. If the scheme hinges on equipment that breaks, the benefit might fade."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Which is a vicious circle, in a way. Broken equipment means fewer children washing their hands, so the scheme looks ineffective, so it loses funding, and then nobody repairs anything."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "So what do we recommend?"
+        },
+        {
+          "speaker": "Karim",
+          "text": "I'd suggest expanding in stages, thereby letting us collect better evidence, and putting a maintenance budget in from the start."
+        },
+        {
+          "speaker": "Elena",
+          "text": "I'd go along with that, but I'd add a proper comparison group to the next phase, so we're not arguing about method again in two years."
+        },
+        {
+          "speaker": "Ms Danso",
+          "text": "Good. Then, on balance, the evidence is encouraging but not conclusive, and the recommendation is a staged expansion with funded maintenance and a built-in evaluation. I'll draft it tonight."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "main_idea",
+          "prompt": "What does the meeting decide?",
+          "options": [
+            "To ask the minister for more time",
+            "To recommend a staged expansion with funded maintenance and a proper evaluation",
+            "To ask the Institute to repeat its study in all schools at once",
+            "To reject the scheme because the two reports disagree"
+          ],
+          "answer": 1,
+          "explanation": "Ms Danso sums up the recommendation: staged expansion, funded maintenance and a built-in evaluation."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "attitude",
+          "prompt": "How does Elena view the Institute's study compared with the unit's?",
+          "options": [
+            "She thinks it is perfect and the unit's is worthless",
+            "She thinks the two are equally reliable",
+            "She thinks both studies are too biased to be used",
+            "She finds the Institute's design stronger, though not free of problems"
+          ],
+          "answer": 3,
+          "explanation": "She says the Institute's design carries more weight but also notes that the participating schools might not be typical."
+        }
+      ],
+      "detail": [
+        {
+          "type": "short",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "How many schools in the scheme did the Institute study?",
+          "answers": [
+            "forty",
+            "40"
+          ],
+          "match": "keywords",
+          "explanation": "The Institute compared forty schools in the scheme with forty similar schools outside it."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "The ministry's monitoring unit used a comparison group.",
+          "answer": "false",
+          "explanation": "Elena says they did not use a comparison group."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "The schools in the Institute's study were chosen at random.",
+          "answer": "false",
+          "explanation": "The scheme schools volunteered."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "Both reports agree that the handwashing stations were installed and used.",
+          "answer": "true",
+          "explanation": "Elena says neither report disputes this."
+        },
+        {
+          "type": "tfng",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "The Institute's study was paid for by an overseas foundation.",
+          "answer": "not_given",
+          "explanation": "Nothing is said about who paid for the study."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "inference",
+          "prompt": "What does Elena mean by \"that difference stems largely from method\"?",
+          "options": [
+            "The scheme works in some schools but not in others",
+            "The reports disagree mainly because of how they were designed",
+            "The reports disagree because one of them is dishonest",
+            "The schools in the two studies were completely different"
+          ],
+          "answer": 1,
+          "explanation": "Her point is that the two reports reached different results because of design (comparison group or not), not because the situation was different."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What did the unit say about the cost of maintenance?",
+          "options": [
+            "It was paid entirely by the schools",
+            "It was lower than expected",
+            "It had been underestimated because many dispensers stopped working",
+            "It was not mentioned in the unit's report"
+          ],
+          "answer": 2,
+          "explanation": "Karim says the unit thinks maintenance was underestimated, as half the soap dispensers had stopped working by the second year."
+        },
+        {
+          "type": "mcq",
+          "skill": "listening",
+          "tag": "detail",
+          "prompt": "What does Elena want to add to the next phase of the scheme?",
+          "options": [
+            "A national publicity campaign",
+            "A larger maintenance team",
+            "A comparison group",
+            "A new group of volunteer schools"
+          ],
+          "answer": 2,
+          "explanation": "She says she would add a proper comparison group to the next phase."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "make a start",
+          "meaning": "begin"
+        },
+        {
+          "phrase": "to its credit",
+          "meaning": "used to say that something deserves praise, especially when it admits a weakness"
+        },
+        {
+          "phrase": "carry more weight",
+          "meaning": "be given more importance or be more convincing"
+        },
+        {
+          "phrase": "on the table",
+          "meaning": "available for discussion"
+        },
+        {
+          "phrase": "go along with",
+          "meaning": "to agree with a suggestion or plan"
+        },
+        {
+          "phrase": "like with like",
+          "meaning": "comparing things that are similar in the relevant ways"
+        }
+      ]
+    },
+    "writing": {
+      "id": "t-voucher-report",
+      "type": "report",
+      "prompt": "You are an adviser to the Minister of Health of Tesmar (an invented country). The ministry runs a transport voucher scheme that helps pregnant women reach a clinic or hospital for the birth. Two evaluations have reached the minister.\n\nSource A (Pellham Institute, an independent research group): It surveyed 1,800 households in four districts over two years. Births in a health facility rose by about a quarter. The poorest households used the vouchers least, because the voucher covered the fare but not the cost of food or somewhere to stay. The cost for each additional facility birth was high.\n\nSource B (the ministry's internal review): It analysed clinic registers. Births in clinics rose by about a half in the same period, at modest cost. The registers do not show where women live, and the two most remote districts were not included in the review.\n\nWrite a briefing report of 250 to 300 words for the minister. Use the headings Introduction, Findings and Recommendation. Synthesise the two sources rather than summarising them separately: show where they agree and differ, explain the difference, say which is more reliable on each point, and recommend what to do. Use a professional register and at least two of: Both sources concur that ..., While / Whereas ..., the former / the latter, respectively, hinges on, thereby + -ing.",
+      "register": "professional",
+      "minWords": 250,
+      "maxWords": 300,
+      "points": [
+        "A short introduction stating the purpose of the report",
+        "Agreement between the two sources",
+        "Differences (size of the rise, who benefits, cost) with a likely explanation",
+        "A judgement on which source is more reliable on which point",
+        "A clear recommendation, linked to the evidence"
+      ],
+      "phrases": [
+        "This report compares ...",
+        "Both sources concur that ...",
+        "While Source A ..., Source B ...",
+        "This discrepancy may stem from ...",
+        "On this point, ... carries more weight",
+        "It is recommended that ..."
+      ],
+      "targetWords": [
+        "inequity",
+        "equitable",
+        "shortfall",
+        "efficacy",
+        "outreach",
+        "upstream"
+      ],
+      "sample": "Introduction\nThis report compares two evaluations of the transport voucher scheme for pregnant women and recommends how the ministry should respond.\n\nFindings\nBoth sources concur that the scheme has increased the number of women giving birth in a health facility. They differ on the size of the increase: Source A, the Pellham Institute study, reports a rise of about a quarter, whereas Source B, the ministry's review, reports a rise of about a half. This discrepancy may stem from the data used. The former surveyed 1,800 households, while the latter relied on clinic registers, which record births but not where women live, and which excluded the two most remote districts. On this point, Source A carries more weight, since it rests on direct evidence from families.\n\nThe sources also differ on cost. Source B describes the cost as modest; Source A finds that each additional birth in a facility is expensive. Both claims may be true, since the review leaves out the districts where travel is hardest and therefore dearest.\n\nSource A adds that the poorest women use the vouchers least, because they cannot afford food or lodging near the clinic. This suggests an inequity within the scheme: those with the greatest need benefit least, which may in turn reproduce the very gap that the scheme was designed to close.\n\nRecommendation\nOn balance, the scheme is worth continuing, but its success hinges on reaching the poorest households. It is recommended that the voucher be extended to cover food and lodging in the most remote districts, and that the ministry commission a household survey in those districts, thereby obtaining reliable evidence of cost and effect."
+    },
+    "speaking": {
+      "id": "t-remote-access-compare",
+      "type": "compare",
+      "prompt": "Compare two approaches to bringing health care to people in remote areas. Approach 1: send mobile clinics, with a doctor and nurse in a vehicle, to visit each village once a month. Approach 2: train people from each village as community health workers who give basic care and advice every day and refer serious cases to a clinic. Speak for about two minutes. Describe the strengths and weaknesses of each, say which causes of poor health each one tackles (immediate or underlying), and say which you would choose for a poor, remote region and why. Use language of cause and effect and of comparison.",
+      "points": [
+        "A brief description of each approach",
+        "The main strengths of each",
+        "The main weaknesses or risks of each (cost, staff, trust, continuity)",
+        "Which would deal with underlying causes, and which with immediate ones",
+        "Your choice, with a reason, and a condition on which it hinges"
+      ],
+      "phrases": [
+        "While mobile clinics ..., community health workers ...",
+        "The former ..., whereas the latter ...",
+        "This stems from the fact that ...",
+        "The success of this approach hinges on ...",
+        "Admittedly, ...; even so, ...",
+        "On balance, I would choose ..."
+      ],
+      "targetWords": [
+        "outreach",
+        "upstream",
+        "equitable",
+        "shortfall",
+        "efficacy",
+        "preparedness"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "sample": "I'll compare the two approaches, because I think each answers a different problem. Mobile clinics bring expert care, so for a serious illness they are clearly better. However, they come only once a month, so a sick child may wait three weeks, which makes the illness worse, and that in turn adds to the burden on the district hospital. Community health workers, on the other hand, are there every day. They are local, so people trust them, and they can work upstream, advising on water, nutrition and hygiene before anyone falls ill. The former deals mostly with immediate problems, whereas the latter can also address underlying ones. Admittedly, community health workers have limits: they can only provide basic care, and if they are paid late or have no support, many will leave, which would compound the problem. So the success of that approach hinges on a reliable salary and regular supervision. On balance, for a poor and remote region I would choose community health workers, with a mobile clinic as a back-up for difficult cases, since trained, local staff are a more sustainable and more equitable use of limited money."
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "The backlog of operations is attributable from the closure of wards during the outbreak.",
+          "The backlog of operations is attributable to the closure of wards during the outbreak.",
+          "The backlog of operations hinges on the closure of wards that it caused.",
+          "The backlog of operations is stemmed from the closure of wards during the outbreak."
+        ],
+        "answer": 1,
+        "explanation": "Be attributable to + cause. Stem from is active only, and hinge on means depend on."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The inquiry found that most of the deaths were ___: simple measures such as clean water would have stopped them.",
+        "answers": [
+          "preventable"
+        ],
+        "options": [
+          "preventable",
+          "equitable",
+          "asymptomatic",
+          "endemic"
+        ],
+        "explanation": "Preventable means that something could have been stopped."
+      },
+      {
+        "type": "error",
+        "skill": "grammar",
+        "prompt": "Tap the part of the sentence that contains a mistake.",
+        "segments": [
+          "Poor sanitation contributed",
+          "for the spread of",
+          "the infection in",
+          "the crowded camp."
+        ],
+        "wrongIndex": 1,
+        "correction": "to the spread of",
+        "explanation": "Contribute is followed by to."
+      },
+      {
+        "type": "correct",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence correctly.",
+        "sentence": "Taking together, the two reports suggest that prevention is cheaper.",
+        "answers": [
+          "Taken together, the two reports suggest that prevention is cheaper."
+        ],
+        "explanation": "Taken together is the fixed past participle clause."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Rewrite the sentence using stems.",
+        "sentence": "The shortage of nurses is due to poor pay.",
+        "keyword": "stems",
+        "answers": [
+          "The shortage of nurses stems from poor pay."
+        ],
+        "explanation": "Stem from is active and followed by the cause."
+      },
+      {
+        "type": "transform",
+        "skill": "grammar",
+        "prompt": "Begin with Studies A and B and use respectively.",
+        "sentence": "Study A found a rise of 10 per cent and Study B found a rise of 15 per cent.",
+        "keyword": "respectively",
+        "answers": [
+          "Studies A and B found rises of 10 and 15 per cent, respectively.",
+          "Studies A and B found increases of 10 and 15 per cent, respectively.",
+          "Studies A and B found rises of 10 per cent and 15 per cent, respectively."
+        ],
+        "explanation": "Respectively matches two items with two figures in order."
+      },
+      {
+        "type": "gap",
+        "skill": "vocabulary",
+        "prompt": "The agency reported a ___ of three hundred nurses against its target.",
+        "answers": [
+          "shortfall"
+        ],
+        "options": [
+          "outreach",
+          "backlog",
+          "shortfall",
+          "stockpile"
+        ],
+        "explanation": "A shortfall is the amount by which something is less than needed."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "A district has clean water but still has a high level of child illness. Which statement does this support?",
+        "options": [
+          "Clean water is the only cause of illness in the district.",
+          "Clean water is necessary for health but not sufficient on its own.",
+          "Clean water is sufficient for health but not necessary.",
+          "Clean water is unimportant for health."
+        ],
+        "answer": 1,
+        "explanation": "Illness persists despite clean water, so clean water alone is not enough; other factors matter."
+      },
+      {
+        "type": "words",
+        "skill": "grammar",
+        "prompt": "Build the sentence.",
+        "answer": "Whereas the first source blames funding, the second blames management.",
+        "alternatives": [
+          "The first source blames funding, whereas the second blames management."
+        ],
+        "distractors": [
+          "but",
+          "former"
+        ],
+        "explanation": "Whereas + clause; no but."
+      },
+      {
+        "type": "match",
+        "skill": "vocabulary",
+        "prompt": "Match each word with the situation it describes.",
+        "pairs": [
+          [
+            "complacency",
+            "stopping emergency drills because there has been no outbreak for years"
+          ],
+          [
+            "compliance",
+            "most residents follow the stay-at-home rules"
+          ],
+          [
+            "philanthropy",
+            "a foundation pays for a vaccination campaign"
+          ],
+          [
+            "brain drain",
+            "trained doctors leave for richer countries"
+          ],
+          [
+            "inequity",
+            "poor villages have no clinic while wealthy towns have many"
+          ]
+        ],
+        "explanation": "Each word fits one situation."
+      },
+      {
+        "type": "mcq",
+        "skill": "vocabulary",
+        "prompt": "Which pair completes the sentence? \"The trial measured the ___ of the vaccine under controlled conditions, but its ___ in everyday use may be lower.\"",
+        "options": [
+          "efficacy ... effectiveness",
+          "incidence ... hesitancy",
+          "effectiveness ... efficacy",
+          "sovereignty ... compliance"
+        ],
+        "answer": 0,
+        "explanation": "Efficacy is performance in trials; effectiveness is performance in everyday practice."
+      },
+      {
+        "type": "mcq",
+        "skill": "grammar",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "The council built a new well, thereby reduced the need to buy bottled water.",
+          "The council built a new well, thereby it reduced the need to buy bottled water.",
+          "The council built a new well, thereby to reduce the need to buy bottled water.",
+          "The council built a new well, thereby reducing the need to buy bottled water."
+        ],
+        "answer": 3,
+        "explanation": "Thereby is followed by an -ing form."
+      }
+    ]
+  }
+}
