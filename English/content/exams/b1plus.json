@@ -1,0 +1,1242 @@
+{
+  "level": "B1+",
+  "title": "B1+ level exam",
+  "reading": [
+    {
+      "id": "b1px-tool-library",
+      "title": "Why buy a drill you'll use for ten minutes?",
+      "genre": "article",
+      "source": "Feature article written for this course. The Millbrook Tool Library and the people in it are fictional.",
+      "text": [
+        "There is an old joke that the average electric drill is used for about ten minutes in its whole life. Whether or not that is exactly true, most of us have a garage or a cupboard full of tools that we have used only once or twice. This is the idea behind tool libraries, where members borrow equipment instead of buying it.",
+        "The Millbrook Tool Library opened in a former bus garage three years ago. It was started by Hannah Cole, a carpenter who had become tired of watching her neighbours spend a lot of money on tools they would never use again. 'People were being put off simple repairs because they couldn't afford the equipment,' she explains. Today the library has more than 600 members and over 1,200 items, from ladders and lawnmowers to sewing machines and wallpaper strippers.",
+        "Membership costs £30 a year, and members can borrow up to three items at a time for a week. A late return costs £1 a day, which, according to Hannah, has been enough to keep most people honest. Before borrowing anything dangerous, such as a chainsaw, members have to attend a short training session. Volunteers also run free workshops on the first Saturday of every month, where beginners learn how to fix a leaking tap or put up a shelf.",
+        "Not everyone was convinced at the start. Dev Rana, who owns a hardware shop nearby, was worried that the library would take his customers away. In fact, he says the opposite has happened. 'People who have never done any DIY come to the workshops, discover that they enjoy it and then come to me for screws, paint and wood,' he says. 'Some of them even buy their own drill in the end.'",
+        "The library hasn't solved every problem. Popular items, such as pressure washers, are often booked weeks in advance, and a few tools have been returned damaged. Even so, Hannah is planning to open a second branch on the other side of town next spring. 'If we can save people money, reduce waste and bring neighbours together at the same time,' she says, 'I think that's a good deal.'"
+      ],
+      "glossary": [
+        {
+          "term": "carpenter",
+          "meaning": "a person whose job is making and repairing things made of wood",
+          "mn": "мужаан"
+        },
+        {
+          "term": "DIY",
+          "meaning": "doing repairs and building jobs at home yourself, without paying a professional",
+          "mn": "гэрийн засвар, барилгын ажлыг өөрөө хийх"
+        },
+        {
+          "term": "put off",
+          "meaning": "to make someone not want to do something",
+          "mn": "хүсэл сонирхлыг нь алдагдуулах, татгалзуулах"
+        },
+        {
+          "term": "branch",
+          "meaning": "one of the offices or shops of a larger organisation, in a different place",
+          "mn": "салбар"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "A hardware shop that sells cheap tools to local beginners",
+            "A carpenter's advice on which tools every home should buy first",
+            "A scheme that lets people borrow tools instead of buying them",
+            "A training course that teaches people how to repair their own homes"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Hannah Cole is a carpenter.",
+          "answer": "true",
+          "explanation": "The text says she is 'a carpenter who had become tired of watching her neighbours spend a lot of money on tools'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Members can borrow as many items as they like at one time.",
+          "answer": "false",
+          "explanation": "Members can borrow up to three items at a time."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The Millbrook Tool Library receives money from the town council.",
+          "answer": "not_given",
+          "explanation": "The text mentions membership fees and late fees, but it does not say where else the library's money comes from."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Dev Rana feel about the library now?",
+          "options": [
+            "He thinks it has been good for his shop.",
+            "He is still worried that he will lose customers.",
+            "He thinks the membership fee is too high.",
+            "He wants to open a tool library of his own."
+          ],
+          "answer": 0,
+          "explanation": "He says the opposite of what he feared has happened: workshop visitors come to his shop to buy materials."
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 3 that means 'people who work without being paid'.",
+          "answers": [
+            "volunteers",
+            "volunteer"
+          ]
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the box.",
+          "text": "The Millbrook Tool Library was started by a {1}. Members pay {2} a year, and they can borrow up to {3} items for one week. Dev Rana, who owns a local {4}, says that the library has been good for his business.",
+          "bank": [
+            "carpenter",
+            "plumber",
+            "£30",
+            "£13",
+            "three",
+            "five",
+            "hardware shop",
+            "bookshop"
+          ],
+          "answers": [
+            "carpenter",
+            "£30",
+            "three",
+            "hardware shop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1px-delayed-train",
+      "title": "The trip that went wrong — and turned out right",
+      "genre": "blog",
+      "text": [
+        "Last October, my friend Tomás and I took a four-day trip to Prague. We had planned everything carefully: we had booked a cheap hotel near the old town, bought tickets for a concert and even made a list of restaurants to try. What we hadn't planned for was the journey itself.",
+        "Our problems began at Vienna station, where we found out that our train had been cancelled because of a technical fault. By the time the next one arrived, three hours later, the platform was packed. We sat on our suitcases for the whole journey, and when we finally reached Prague, it was almost midnight. To make things worse, the hotel's reception had already closed, and nobody answered the phone.",
+        "While we were standing outside in the cold, wondering what to do, an elderly man walked past with his dog. He asked whether we were lost, and when we explained the situation, he told us that his daughter ran a small guesthouse around the corner. He rang her immediately, and ten minutes later we were drinking hot tea in a warm kitchen. She didn't even want to charge us for the first night, although we insisted on paying.",
+        "The next morning, the hotel called to apologise. They said they had sent us an email about the late check-in, but we hadn't seen it because it had gone into my spam folder. In the end, we stayed with the guesthouse family for the whole trip. They showed us places that no guidebook had mentioned, and we missed the concert because we were having too much fun in a tiny jazz bar instead.",
+        "Since then, I've learnt two lessons. First, always check your spam folder before you travel. Second, and more importantly, a plan that goes wrong can sometimes lead to a better experience than one that goes perfectly. We spent far more hours on trains than we had expected, but I wouldn't change anything. I have even stayed in touch with the family, and next summer they are coming to visit us."
+      ],
+      "glossary": [
+        {
+          "term": "technical fault",
+          "meaning": "a problem with a machine or system that stops it from working",
+          "mn": "техникийн саатал, гэмтэл"
+        },
+        {
+          "term": "packed",
+          "meaning": "completely full of people",
+          "mn": "дүүрэн, шахцалдсан"
+        },
+        {
+          "term": "guesthouse",
+          "meaning": "a small, private hotel, often run by a family",
+          "mn": "жижиг зочид буудал, зочны байр"
+        },
+        {
+          "term": "spam folder",
+          "meaning": "the place in your email where unwanted messages are stored",
+          "mn": "спам хавтас, хогийн имэйлийн хавтас"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why did the writer write this blog post?",
+          "options": [
+            "To warn readers about the problems of travelling by train in Europe",
+            "To advertise a small guesthouse in the centre of Prague",
+            "To explain how to find a cheap hotel before a long trip",
+            "To describe a trip that went wrong but ended well"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "match",
+          "tag": "main_idea",
+          "prompt": "Match each paragraph with the best heading.",
+          "pairs": [
+            [
+              "Paragraph 1",
+              "The plans the friends had made"
+            ],
+            [
+              "Paragraph 2",
+              "A cancelled train and a very late arrival"
+            ],
+            [
+              "Paragraph 3",
+              "An unexpected offer of help"
+            ],
+            [
+              "Paragraph 4",
+              "An apology and a change of plan"
+            ],
+            [
+              "Paragraph 5",
+              "What the writer learnt from the trip"
+            ]
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The hotel's reception was closed when the friends arrived in Prague.",
+          "answer": "true",
+          "explanation": "The text says the reception 'had already closed' when they got there."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The hotel never sent the friends any information about a late check-in.",
+          "answer": "false",
+          "explanation": "The hotel did send an email, but it went into the writer's spam folder."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Tomás had visited Prague before.",
+          "answer": "not_given",
+          "explanation": "The text does not say whether Tomás had been to Prague before."
+        },
+        {
+          "type": "order",
+          "tag": "detail",
+          "prompt": "Put these events in the order they happened.",
+          "items": [
+            "The train from Vienna was cancelled.",
+            "The friends reached Prague at almost midnight.",
+            "An elderly man offered to help.",
+            "The hotel phoned to apologise."
+          ]
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "Who ran the guesthouse?",
+          "answers": [
+            "the man's daughter",
+            "his daughter",
+            "the elderly man's daughter",
+            "the old man's daughter",
+            "an elderly man's daughter",
+            "daughter"
+          ]
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 2 that means 'completely full of people'.",
+          "answers": [
+            "packed"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does the writer feel about the trip now?",
+          "options": [
+            "Sorry that the plans changed",
+            "Glad that it happened",
+            "Angry with the hotel",
+            "Embarrassed about the mistakes"
+          ],
+          "answer": 1,
+          "explanation": "The writer says, 'I wouldn't change anything', and is still in touch with the family."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "b1px-new-job",
+      "title": "How's the new job?",
+      "kind": "conversation",
+      "context": "Jess meets her friend Omar in the street. She has recently started a new job.",
+      "speakers": [
+        {
+          "name": "Omar",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Jess",
+          "voice": "female",
+          "accent": "en-AU"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Omar",
+          "text": "Jess! I haven't seen you for ages. How's the new job going?"
+        },
+        {
+          "speaker": "Jess",
+          "text": "Hi, Omar! It's going well, thanks. I've been working there for six weeks now, and I'm finally getting used to it."
+        },
+        {
+          "speaker": "Omar",
+          "text": "That's good. What's the hardest part?"
+        },
+        {
+          "speaker": "Jess",
+          "text": "Honestly, the journey. I used to walk to my old office in ten minutes, but now I have to take two buses, and it takes about an hour each way."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Wow, that's a long time. Couldn't you cycle instead?"
+        },
+        {
+          "speaker": "Jess",
+          "text": "Well, I thought about it, but it's quite a dangerous road. Anyway, my manager said I could work from home on Fridays, so that helps a bit."
+        },
+        {
+          "speaker": "Omar",
+          "text": "That sounds like a good deal. And what are your colleagues like?"
+        },
+        {
+          "speaker": "Jess",
+          "text": "Really friendly. On my first day, they took me out for lunch, and now somebody always makes me a cup of tea in the morning. The only problem is the software. I still get confused, and I had to ask three people for help yesterday."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Don't worry, that's normal. When I started at the bank, I wrote every step down in a notebook. You should try that."
+        },
+        {
+          "speaker": "Jess",
+          "text": "Hmm, that's not a bad idea. Oh, by the way, there's a quiz night at the Red Lion on Thursday. My team needs one more person. Do you fancy coming?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "I'd love to, but I've got to work late on Thursday. We have a report to finish, and it's due on Monday morning."
+        },
+        {
+          "speaker": "Jess",
+          "text": "Oh, what a shame. Never mind, there's another quiz in two weeks."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Great, put my name down for that one. I'll bring my notebook, in case there's a question about software!"
+        },
+        {
+          "speaker": "Jess",
+          "text": "Ha! Very funny. See you then."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What are Jess and Omar mainly talking about?",
+          "options": [
+            "Where Omar works and what he does there",
+            "How Jess is getting on in her new job",
+            "How to get to the Red Lion on Thursday evening",
+            "Which software Jess should buy for the office"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "How does Jess feel about her new job overall?",
+          "options": [
+            "Very disappointed and thinking about leaving",
+            "Bored and tired of the same routine every day",
+            "Worried that she might lose her job soon",
+            "Generally happy, although a few things are difficult"
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Jess has been in her new job for ___ weeks.",
+          "answers": [
+            "six",
+            "6"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why doesn't Jess cycle to work?",
+          "options": [
+            "She thinks the road is dangerous.",
+            "She doesn't have a bike at the moment.",
+            "Her manager doesn't allow her to cycle.",
+            "The office is too far away to cycle there."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Jess is allowed to work from home on ___.",
+          "answers": [
+            "Fridays",
+            "Friday"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Jess's colleagues have not been very friendly to her.",
+          "answer": "false",
+          "explanation": "Jess says they are 'really friendly' and took her out for lunch on her first day."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Omar can't go to the quiz night this Thursday.",
+          "answer": "true",
+          "explanation": "He has to work late on Thursday to finish a report."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Omar has played in a quiz team at the Red Lion before.",
+          "answer": "not_given",
+          "explanation": "Omar never says whether he has been to the Red Lion or played in a quiz team before."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "I'm getting used to it",
+          "meaning": "it is slowly becoming normal and easier for me",
+          "mn": "аажмаар дасч байна, хэвшиж байна"
+        },
+        {
+          "phrase": "That sounds like a good deal",
+          "meaning": "that seems like a fair or helpful arrangement",
+          "mn": "сайн нөхцөл юм байна"
+        },
+        {
+          "phrase": "Do you fancy coming?",
+          "meaning": "would you like to come? (informal, British)",
+          "mn": "чи ирэх хүсэлтэй юу? (албан бус, Британи хэлц)"
+        },
+        {
+          "phrase": "put my name down",
+          "meaning": "add my name to a list because I want to take part",
+          "mn": "миний нэрийг жагсаалтад бичээрэй"
+        }
+      ]
+    },
+    {
+      "id": "b1px-pocket-gardens",
+      "title": "From empty car park to community garden",
+      "kind": "interview",
+      "context": "A radio presenter interviews Sara, who runs a project that turns unused car parks into gardens.",
+      "speakers": [
+        {
+          "name": "Rob",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Sara",
+          "voice": "female",
+          "accent": "en-IE"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Rob",
+          "text": "Good morning, and welcome to City Voices. Today I'm joined by Sara Doyle, who runs a project that has turned three empty car parks into small gardens. Sara, welcome."
+        },
+        {
+          "speaker": "Sara",
+          "text": "Thanks, Rob. It's lovely to be here."
+        },
+        {
+          "speaker": "Rob",
+          "text": "So, how did the idea start?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "Well, about four years ago I was walking home, and I noticed that the car park behind our street had been empty for years. It was full of rubbish, and nobody seemed to care. I thought, 'What if we planted vegetables there instead?'"
+        },
+        {
+          "speaker": "Rob",
+          "text": "And did the council agree straight away?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "Not exactly. At first they said it was impossible because of the insurance, but after we found a local company to sponsor us, they gave us permission for two years."
+        },
+        {
+          "speaker": "Rob",
+          "text": "What happened in those two years?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "More than we expected, really. Over eighty neighbours have joined, and some of the older residents, who used to feel lonely, now come every Saturday. We've even started selling our tomatoes and herbs to a café nearby, and that pays for seeds and tools."
+        },
+        {
+          "speaker": "Rob",
+          "text": "That's impressive. Have there been any problems?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "A few. Some people complained about the noise at our summer events, and in July somebody stole a lot of our equipment. But the neighbours were so upset that they raised the money to replace it all within a week."
+        },
+        {
+          "speaker": "Rob",
+          "text": "And what's next for the project?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "We've just heard that the council will let us keep the first garden for ten more years, as long as we keep it tidy and open to everyone. We're also hoping to start a gardening club at the local school in September."
+        },
+        {
+          "speaker": "Rob",
+          "text": "That sounds wonderful. If someone would like to get involved, what should they do?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "They can look at our website, or just turn up on a Saturday morning at ten. We'll give them gloves and a cup of tea. Honestly, you don't need to know anything about gardening."
+        },
+        {
+          "speaker": "Rob",
+          "text": "Sara Doyle, thank you very much."
+        },
+        {
+          "speaker": "Sara",
+          "text": "Thank you, Rob."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "A competition for growing the biggest vegetables in the city",
+            "How companies can get permission to build new car parks",
+            "A project that turns empty car parks into gardens",
+            "A new gardening course for children at a local school"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Sara feel about the project?",
+          "options": [
+            "Tired and disappointed",
+            "Doubtful about its future",
+            "Angry with the council",
+            "Proud and hopeful"
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Sara first had the idea about ___ years ago.",
+          "answers": [
+            "four",
+            "4"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why did the council say no at first?",
+          "options": [
+            "Because of the noise",
+            "Because of the insurance",
+            "Because they had no money",
+            "Because neighbours complained"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "More than eighty neighbours have joined the project.",
+          "answer": "true",
+          "explanation": "Sara says, 'Over eighty neighbours have joined'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The stolen equipment was never replaced.",
+          "answer": "false",
+          "explanation": "The neighbours raised the money to replace it all within a week."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What does the project sell to a nearby café?",
+          "answers": [
+            "tomatoes and herbs",
+            "herbs and tomatoes",
+            "its tomatoes and herbs",
+            "their tomatoes and herbs",
+            "tomatoes",
+            "herbs"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What must the project do to keep the first garden for ten more years?",
+          "options": [
+            "Pay the council a small fee every single year",
+            "Grow only vegetables and fruit for the café",
+            "Keep it tidy and open to everyone",
+            "Hold public events at least once a month"
+          ],
+          "answer": 2
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "Not exactly",
+          "meaning": "no, or not completely (a polite way to disagree)",
+          "mn": "яг тийм биш"
+        },
+        {
+          "phrase": "to sponsor",
+          "meaning": "to give money to support an event or project",
+          "mn": "ивээн тэтгэх"
+        },
+        {
+          "phrase": "as long as",
+          "meaning": "on the condition that",
+          "mn": "…гэсэн нөхцөлтэйгээр"
+        },
+        {
+          "phrase": "get involved",
+          "meaning": "to take part in an activity or project",
+          "mn": "оролцох, хамтрах"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "id": "b1px-faulty-headphones",
+    "type": "email_formal",
+    "prompt": "Three weeks ago you ordered a pair of wireless headphones from an online shop called SoundHub. They arrived last week, but one of the earphones doesn't work. You have already written to the shop once and have not had a reply. Write a formal email to the customer service manager (150–180 words). Explain what you ordered and what is wrong, say what you have already done, and say what you would like the company to do.",
+    "promptMn": "Гурван долоо хоногийн өмнө та SoundHub нэртэй онлайн дэлгүүрээс утасгүй чихэвч захиалсан. Тэр өнгөрсөн долоо хоногт ирсэн боловч нэг чихэвч нь ажиллахгүй байна. Та дэлгүүрт нэг удаа бичсэн ч хариу аваагүй байна. Үйлчилгээний менежерт албан ёсны имэйл (150–180 үг) бичээрэй: юу захиалсан, юу буруу байгааг тайлбарлаж, өөрөө юу хийснээ хэлж, компаниас юу хүсч байгаагаа бичээрэй.",
+    "register": "formal",
+    "minWords": 150,
+    "maxWords": 180,
+    "points": [
+      "Say why you are writing (I am writing to complain about…)",
+      "Describe the order and the problem (past simple, present perfect)",
+      "Say what you have already done and how long you have been waiting (present perfect continuous)",
+      "Say what you would like the company to do (I would be grateful if you could…)",
+      "Set a deadline and end politely (Yours faithfully,)"
+    ],
+    "phrases": [
+      "Dear Sir or Madam,",
+      "I am writing to complain about…",
+      "Unfortunately, …",
+      "I have been waiting for… since…",
+      "I would be grateful if you could…",
+      "Please reply within…",
+      "I look forward to hearing from you.",
+      "Yours faithfully,"
+    ],
+    "targetWords": [
+      "faulty",
+      "replacement",
+      "refund",
+      "order",
+      "reply"
+    ],
+    "sample": "Dear Sir or Madam,\n\nI am writing to complain about a pair of wireless headphones that I ordered from your website three weeks ago (order number 48215).\n\nThe headphones arrived last week, but unfortunately the left earphone is faulty. It doesn't produce any sound at all, although I have charged it fully several times. I contacted your customer service team by email ten days ago, and I have been waiting for a reply ever since. Nobody has answered my message or my two phone calls.\n\nI would be grateful if you could send me a replacement as soon as possible. If that is not possible, I would like a full refund. I am happy to return the faulty pair, provided that you send me a prepaid postage label.\n\nPlease reply within seven days. Otherwise, I will have to contact a consumer advice organisation.\n\nThank you for your help. I look forward to hearing from you.\n\nYours faithfully,\nDaniel Brooks"
+  },
+  "speaking": {
+    "id": "b1px-getting-used-to",
+    "type": "story",
+    "prompt": "Tell the story of a time when you had to get used to something new, for example a new school, a new job, a new city or a new skill. Say what had happened before, what difficulties you had, how you dealt with them and how you feel about it now.",
+    "promptMn": "Шинэ зүйлд дасахад хүрсэн нэгэн удаагаа ярьж өгнө үү. Жишээ нь: шинэ сургууль, шинэ ажил, шинэ хот эсвэл шинэ чадвар. Өмнө нь юу болсон, ямар бэрхшээл тулгарсан, түүнийг хэрхэн даван туулсан, одоо яаж бодож байгаагаа хэлээрэй.",
+    "points": [
+      "Set the scene: when and where it happened (past simple, time linkers)",
+      "What had happened before the change (past perfect)",
+      "Difficulties and how you got used to them (used to / get used to)",
+      "How things are now and a wish for the future (present perfect continuous, wish)"
+    ],
+    "phrases": [
+      "A few years ago, I…",
+      "By the time I arrived, I had already…",
+      "At first, I wasn't used to…",
+      "Little by little, I got used to…",
+      "Looking back, …",
+      "I wish I could…"
+    ],
+    "targetWords": [
+      "adapt",
+      "challenge",
+      "homesick",
+      "routine",
+      "progress"
+    ],
+    "prepSeconds": 45,
+    "speakSeconds": 120,
+    "sample": "When I was eighteen, I moved from my home village to Darkhan to study at university. I had never lived away from my family before, so everything felt strange. By the time I arrived, I had already found a small room to rent, but I didn't know anyone in the city. At first, I wasn't used to the noise, the traffic and the crowds, and I felt really homesick. I used to call my mother every evening and cry a little! After a few weeks, I joined a student football club while I was looking for new friends. That was the best decision I made. Little by little, I got used to my new routine, and I started to enjoy the city. Now I've been living here for four years, and I've been working part-time in a bookshop as well. Looking back, I'm proud that I coped with the change. The only thing I wish is that I could cook better, because my first meals were terrible!"
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "reported_speech",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "'I'll phone you tomorrow,' Anna said. → Anna said that she ___ me the next day.",
+      "options": [
+        "would phone",
+        "will phone",
+        "phones",
+        "had phoned"
+      ],
+      "answer": 0,
+      "explanation": "In reported speech we usually move one tense back: 'will' becomes 'would', and 'tomorrow' becomes 'the next day'.",
+      "explanationMn": "Шууд бусаар дамжуулахад цагийг нэг шатаар ухраана: 'will' нь 'would' болж, 'tomorrow' нь 'the next day' болно."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "reported_questions",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Rewrite the sentence in reported speech. Use the word given.",
+      "sentence": "'Where do you work?' she asked me.",
+      "keyword": "where",
+      "answers": [
+        "She asked me where I worked.",
+        "She asked where I worked."
+      ],
+      "explanation": "In a reported question we use normal word order (no 'do'), and the present simple moves back to the past simple.",
+      "explanationMn": "Шууд бусаар дамжуулсан асуултад энгийн өгүүлбэрийн үгийн дараалал (do хэрэглэхгүй) байх бөгөөд энгийн одоо цаг нь энгийн өнгөрсөн цаг болно."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "say_tell",
+      "difficulty": 2,
+      "level": "B1+",
+      "prompt": "My boss ___ me that the meeting had been cancelled.",
+      "answers": [
+        "told"
+      ],
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "explanation": "'Tell' is followed directly by a person (told me). 'Say' is not (said that…).",
+      "explanationMn": "'Tell' нь араасаа шууд хүн авна (told me). 'Say' шууд хүн авдаггүй (said that…)."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "present_perfect_continuous",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "My eyes hurt because I ___ (read) on my phone for two hours.",
+      "answers": [
+        "have been reading"
+      ],
+      "explanation": "Use the present perfect continuous with 'since' for an activity that started in the past and is still in progress or has just finished.",
+      "explanationMn": "'Since'-тэй хамт өнгөрсөнд эхэлж одоо хүртэл үргэлжилж буй (эсвэл дөнгөж дууссан) үйлдлийг одоо төгссөн үргэлжилсэн цагаар (have been studying) илэрхийлнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "get_used_to",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "It took me months to ___ living in such a noisy city.",
+      "options": [
+        "use to",
+        "be used to",
+        "get used to",
+        "used to"
+      ],
+      "answer": 2,
+      "explanation": "'Get used to + -ing' describes the process of becoming familiar with something. 'Used to' (without 'get') is for past habits.",
+      "explanationMn": "'Get used to + -ing' нь ямар нэг зүйлд дасах үйл явцыг илэрхийлнэ. 'Used to' нь өнгөрсөн үеийн зуршил."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "obligation_no_obligation",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "You ___ bring a packed lunch. The course fee includes food, but you can bring your own if you like.",
+      "answers": [
+        "don't have to",
+        "do not have to",
+        "don't need to",
+        "do not need to",
+        "needn't"
+      ],
+      "explanation": "'Don't have to' means it is not necessary. 'Mustn't' would mean it is forbidden, which is not the meaning here.",
+      "explanationMn": "'Don't have to' нь заавал хийх шаардлагагүй гэсэн утгатай. 'Mustn't' нь хориотой гэсэн утгатай тул энд тохирохгүй."
+    },
+    {
+      "type": "error",
+      "skill": "grammar",
+      "tag": "advice_modals",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Tap the part of the sentence with the mistake.",
+      "segments": [
+        "You look very tired.",
+        "You had better",
+        "to go home",
+        "and get some sleep."
+      ],
+      "wrongIndex": 2,
+      "correction": "go home",
+      "explanation": "'Had better' is followed by the infinitive without 'to': you had better go.",
+      "explanationMn": "'Had better' -ийн араас 'to'-гүй үйл үг ордог: you had better go."
+    },
+    {
+      "type": "words",
+      "skill": "grammar",
+      "tag": "past_perfect_time_linkers",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "answer": "After we had finished dinner, we went out for a walk.",
+      "alternatives": [
+        "We went out for a walk after we had finished dinner."
+      ],
+      "distractors": [
+        "have",
+        "was"
+      ],
+      "explanation": "Use the past perfect (had finished) for the action that happened first, and the past simple (went) for the later action. After 'after', both are possible, but the past perfect makes the order clear.",
+      "explanationMn": "Эхэлж болсон үйлдлийг өнгөрсөн төгссөн цагаар (had finished), дараа нь болсныг энгийн өнгөрсөн цагаар (went) илэрхийлнэ. Ингэснээр үйл явдлын дараалал тодорхой болно."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "relative_clauses",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "My sister, ___ lives in Canada, is visiting us next month.",
+      "answers": [
+        "who"
+      ],
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whose"
+      ],
+      "explanation": "This is a non-defining clause (extra information between commas) about a person, so use 'who'. 'That' is not used in non-defining clauses.",
+      "explanationMn": "Таслалын завсарх нэмэлт мэдээлэл (non-defining clause) бөгөөд хүний тухай тул 'who' хэрэглэнэ. Ийм өгүүлбэрт 'that' хэрэглэдэггүй."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "passive_all_tenses",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Rewrite the sentence in the passive. Use the word given.",
+      "sentence": "They are building a new library in the town centre.",
+      "keyword": "being",
+      "answers": [
+        "A new library is being built in the town centre.",
+        "In the town centre, a new library is being built.",
+        "A new library is being built in the centre of the town."
+      ],
+      "explanation": "The present continuous passive is 'is/are being + past participle'.",
+      "explanationMn": "Одоо үргэлжилж буй цагийн идэвхгүй хэв: 'is/are being + үйл үгийн 3-р хэлбэр'."
+    },
+    {
+      "type": "correct",
+      "skill": "grammar",
+      "tag": "have_something_done",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Correct the mistake in the sentence.",
+      "sentence": "Yesterday I had my car repair at the garage.",
+      "answers": [
+        "Yesterday I had my car repaired at the garage.",
+        "I had my car repaired at the garage yesterday."
+      ],
+      "explanation": "Use 'have + object + past participle' when someone else does a service for you.",
+      "explanationMn": "Өөр хүн танд үйлчилгээ үзүүлж байгааг 'have + зүйл + үйл үгийн 3-р хэлбэр' бүтцээр илэрхийлнэ (had my car repaired)."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "third_conditional",
+      "difficulty": 4,
+      "level": "B1+",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "We didn't book a table, so we had to wait an hour for dinner.",
+      "keyword": "if",
+      "answers": [
+        "If we had booked a table, we wouldn't have had to wait an hour for dinner.",
+        "If we had booked a table, we would not have had to wait an hour for dinner.",
+        "We wouldn't have had to wait an hour for dinner if we had booked a table.",
+        "We would not have had to wait an hour for dinner if we had booked a table."
+      ],
+      "explanation": "Third conditional for an unreal past situation: if + past perfect, would have + past participle.",
+      "explanationMn": "Өнгөрсөн үеийн бодит бус нөхцөл: if + өнгөрсөн төгссөн цаг, would have + үйл үгийн 3-р хэлбэр."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "wish_past_simple",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "I wish I ___ a bigger flat, but I can't afford one.",
+      "options": [
+        "have",
+        "will have",
+        "would have",
+        "had"
+      ],
+      "answer": 3,
+      "explanation": "To talk about an unreal present situation, use 'wish + past simple'.",
+      "explanationMn": "Одоогийн бодит бус нөхцөл байдлын талаар харамсахдаа 'wish + энгийн өнгөрсөн цаг' хэрэглэнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "modals_of_deduction",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Ben isn't answering his phone. He ___ be asleep — it's three o'clock in the morning.",
+      "options": [
+        "can't",
+        "needn't",
+        "must",
+        "mustn't"
+      ],
+      "answer": 2,
+      "explanation": "Use 'must' when you are almost certain something is true (a logical deduction).",
+      "explanationMn": "Ямар нэг зүйл үнэн гэдэгт бараг итгэлтэй байхдаа логик дүгнэлт хийхэд 'must' хэрэглэнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "articles",
+      "difficulty": 2,
+      "level": "B1+",
+      "prompt": "I'd like to be ___ engineer when I finish university.",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "(no article)"
+      ],
+      "answer": 0,
+      "explanation": "Use 'a/an' with jobs. 'Engineer' begins with a vowel sound, so we say 'an engineer'.",
+      "explanationMn": "Мэргэжлийн өмнө 'a/an' хэрэглэнэ. 'Engineer' эгшгээр эхэлдэг тул 'an engineer' гэнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "linkers_contrast_purpose",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "___ she had practised for weeks, she failed her driving test.",
+      "options": [
+        "However",
+        "Because",
+        "In order to",
+        "Although"
+      ],
+      "answer": 3,
+      "explanation": "'Although' introduces a contrast and joins two clauses in one sentence. 'However' is used at the start of a separate sentence.",
+      "explanationMn": "'Although' нь эсрэг утгыг илэрхийлж, хоёр өгүүлбэрийг нэгтгэнэ. 'However' нь тусдаа өгүүлбэрийн эхэнд хэрэглэгдэнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "question_tags",
+      "difficulty": 2,
+      "level": "B1+",
+      "prompt": "You haven't seen my keys, ___?",
+      "answers": [
+        "have you"
+      ],
+      "options": [
+        "do you",
+        "have you",
+        "haven't you",
+        "did you"
+      ],
+      "explanation": "After a negative statement, use a positive tag with the same auxiliary verb: haven't → have you?",
+      "explanationMn": "Үгүйсгэсэн өгүүлбэрийн дараа ижил туслах үйл үгтэй эерэг tag хэрэглэнэ: haven't → have you?"
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "social_media",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "If a video ___ viral, millions of people watch and share it within a few days.",
+      "answers": [
+        "goes"
+      ],
+      "options": [
+        "makes",
+        "goes",
+        "runs",
+        "takes"
+      ],
+      "explanation": "We say a video, photo or post 'goes viral' when it spreads very quickly online.",
+      "explanationMn": "Бичлэг, зураг, пост интернетээр маш хурдан тархахыг 'go viral' гэж хэлнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "habits",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "It took her months to ___ the habit of checking her phone in bed.",
+      "answers": [
+        "break",
+        "kick",
+        "get out of"
+      ],
+      "explanation": "To 'break a habit' (or 'kick the habit') means to stop doing something you do regularly.",
+      "explanationMn": "'Break a habit' (эсвэл 'kick the habit') — тогтмол хийдэг зуршлаа болих."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "mental_health",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "He worked such long hours that he suffered from ___ and had to take three months off.",
+      "answers": [
+        "burnout"
+      ],
+      "options": [
+        "stamina",
+        "diet",
+        "recovery",
+        "burnout"
+      ],
+      "explanation": "Burnout is extreme tiredness and stress caused by working too hard for too long.",
+      "explanationMn": "Burnout — удаан хугацаанд хэт их ажилласнаас үүдсэн хэт ядаргаа, стресс."
+    },
+    {
+      "type": "match",
+      "skill": "vocabulary",
+      "tag": "travel_problems",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Match each travel problem with its meaning.",
+      "pairs": [
+        [
+          "a delay",
+          "when a train or flight leaves later than planned"
+        ],
+        [
+          "lost luggage",
+          "bags that the airline cannot find"
+        ],
+        [
+          "a strike",
+          "when workers stop working to demand change"
+        ],
+        [
+          "a cancellation",
+          "when a planned journey does not happen at all"
+        ]
+      ],
+      "explanation": "These words describe common travel problems.",
+      "explanationMn": "Эдгээр нь аяллын үеийн түгээмэл асуудлыг илэрхийлэх үгс: хоцрогдол, алдагдсан ачаа, ажил хаялт, цуцлалт."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "culture",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "When you move to another country, you may experience culture ___, feeling confused or upset by the different customs.",
+      "options": [
+        "shock",
+        "crash",
+        "gap",
+        "break"
+      ],
+      "answer": 0,
+      "explanation": "'Culture shock' is the feeling of confusion you may have in a place where the customs are very different.",
+      "explanationMn": "'Culture shock' — заншил нь огт өөр газар очиход төрдөг будлиантай, таагүй мэдрэмж."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "recruitment",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Sadly, two hundred workers were made ___ when the factory closed down.",
+      "answers": [
+        "redundant"
+      ],
+      "options": [
+        "retired",
+        "resigned",
+        "redundant",
+        "dismissed"
+      ],
+      "explanation": "When a company no longer needs a worker's job, the worker is 'made redundant'.",
+      "explanationMn": "Компани тухайн ажлын байрыг шаардлагагүй болгосон тул ажилтныг халахыг 'made redundant' гэнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "office_life",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "The meeting has been ___ forward from Friday to Wednesday, so please check your calendar.",
+      "answers": [
+        "brought"
+      ],
+      "options": [
+        "put",
+        "taken",
+        "set",
+        "brought"
+      ],
+      "explanation": "To 'bring a meeting forward' means to make it happen earlier. 'Put back' means to make it later.",
+      "explanationMn": "'Bring forward' — уулзалтыг урагшлуулах (эрт болгох); 'put back' — хойшлуулах."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "banking",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "If you don't pay your credit card bill on time, you will be charged ___ on the money you owe.",
+      "options": [
+        "income",
+        "interest",
+        "profit",
+        "wages"
+      ],
+      "answer": 1,
+      "explanation": "Interest is the extra money you pay to a bank when you borrow from it.",
+      "explanationMn": "Interest — зээл авсан хүн банкинд нэмж төлдөг хүү."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "advertising",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "A catchy ___ is a short phrase that helps people remember a brand.",
+      "answers": [
+        "slogan"
+      ],
+      "options": [
+        "receipt",
+        "budget",
+        "slogan",
+        "logo"
+      ],
+      "explanation": "A slogan is a short, memorable phrase used in advertising. A logo is a picture or symbol.",
+      "explanationMn": "Slogan — сурталчилгаанд хэрэглэдэг товч, санахад хялбар уриа. Logo бол зураг, тэмдэг."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "science_research",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "The scientists carried out several ___ to test whether the new material is stronger than steel.",
+      "options": [
+        "experiments",
+        "theories",
+        "inventions",
+        "discoveries"
+      ],
+      "answer": 0,
+      "explanation": "You carry out an experiment to test an idea. A theory is an idea, and an invention or discovery is the result.",
+      "explanationMn": "Санаагаа шалгахын тулд туршилт (experiment) хийдэг. Theory — онол, invention — шинэ бүтээл, discovery — нээлт."
+    },
+    {
+      "type": "error",
+      "skill": "vocabulary",
+      "tag": "inventions_word_forms",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Tap the part of the sentence with the mistake.",
+      "segments": [
+        "She made",
+        "an important",
+        "discover",
+        "about how bees communicate."
+      ],
+      "wrongIndex": 2,
+      "correction": "discovery",
+      "explanation": "After 'an important' we need a noun: discovery. 'Discover' is a verb.",
+      "explanationMn": "'An important'-ийн дараа нэр үг шаардлагатай: discovery. 'Discover' бол үйл үг."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "urban_issues",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Traffic ___ in the city centre is so bad that buses are often late.",
+      "answers": [
+        "congestion"
+      ],
+      "explanation": "Traffic congestion means too many vehicles on the road, so traffic moves slowly.",
+      "explanationMn": "Traffic congestion — замд хэт олон машин байснаас үүдсэн түгжрэл."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "public_services",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Which of these is usually paid for by local taxes?",
+      "options": [
+        "A council-run library",
+        "A private taxi company",
+        "A shopping centre",
+        "A football club"
+      ],
+      "answer": 0,
+      "explanation": "Public services are provided for everyone and paid for by the government or local council.",
+      "explanationMn": "Нийтийн үйлчилгээг засгийн газар, орон нутгийн захиргаа санхүүжүүлж, бүх хүнд үзүүлдэг."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "news_headlines",
+      "difficulty": 3,
+      "level": "B1+",
+      "prompt": "Many people only read the ___ and never open the whole article.",
+      "answers": [
+        "headlines",
+        "headline"
+      ],
+      "explanation": "A headline is the title of a news story, printed in large letters above it.",
+      "explanationMn": "Headline — мэдээний гарчиг; мэдээний дээр том үсгээр бичигддэг."
+    }
+  ]
+}

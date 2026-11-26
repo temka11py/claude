@@ -1,0 +1,1244 @@
+{
+  "level": "B2+",
+  "title": "B2+ level exam",
+  "reading": [
+    {
+      "id": "b2px-open-plan",
+      "title": "The open-plan experiment",
+      "genre": "article",
+      "text": [
+        "Few ideas in office design have been as durable, or as divisive, as the open-plan floor. Its promise was simple: remove the walls and people will talk more, ideas will travel faster and the company will save money on space. Decades later, the promise is still repeated in glossy brochures, yet many employees will tell you that the reality involves headphones, whispered phone calls and a quiet longing for a door that closes.",
+        "Recently, the Hollins Workplace Institute (an invented organisation) set out to measure what actually happens. Researchers gave 140 employees at a software company small badges that recorded who spoke to whom, and for how long. The firm had just moved from cubicles to an open floor, so the team could compare the two arrangements within the same workforce. The results surprised the managers who had approved the move: face-to-face conversation fell by roughly a third, while email and instant messaging rose sharply.",
+        "How can that be? The researchers' favoured explanation is privacy. In a space where everyone can see and hear you, a conversation becomes a performance. Employees reported that they avoided talking to colleagues for fear of disturbing others, or of being overheard, and so they retreated into digital channels where they could choose the moment and the audience. Ironically, a design intended to bring people together had taught them to protect themselves from one another.",
+        "It would be a mistake, however, to conclude that open plans are always harmful. The same study found that junior staff, who had had little access to senior colleagues in the old layout, valued the chance to overhear how experienced people solved problems, and several said that it had accelerated their learning. Nor were all teams affected equally: groups whose work consisted mainly of short, unscheduled exchanges, such as the customer-support department, actually spoke to one another more after the move. The pattern, the authors suggest, is that open space helps work that depends on interruption and hinders work that depends on concentration.",
+        "Some companies have responded by abandoning the open plan altogether, but the more promising approach seems to be a mixture. 'Activity-based' offices offer a range of settings, such as quiet rooms for focused work, small booths for calls and larger tables for collaboration, and allow people to choose where to sit according to the task. Early evidence is encouraging, although it must be interpreted with care: most studies so far have been short, and employees who are given a choice may simply be happier because they feel trusted.",
+        "What the research does not support is the belief, still common among property managers, that an office's layout can be settled once and for all, like a piece of furniture. Work changes, teams change, and so do the people in them. The firms that cope best, the authors conclude, are the ones that treat their offices as an experiment: they measure, they ask their staff what works, and they are willing to rearrange the room when the answers are unwelcome."
+      ],
+      "source": "Written for this course. The Hollins Workplace Institute, the study and the software company are invented.",
+      "glossary": [
+        {
+          "term": "cubicle",
+          "meaning": "a small work area separated from others by low walls",
+          "mn": "намхан таславчаар тусгаарласан ажлын жижиг орон зай"
+        },
+        {
+          "term": "overhear",
+          "meaning": "to hear what other people are saying without them intending you to",
+          "mn": "санамсаргүй сонсох"
+        },
+        {
+          "term": "activity-based",
+          "meaning": "organised so that people choose a space to suit the kind of work they are doing",
+          "mn": "хийж буй ажлынхаа төрлөөр орон зайгаа сонгох зохион байгуулалттай"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main point of the article?",
+          "options": [
+            "Open-plan offices are cheaper than any other kind, which is why so many companies choose them",
+            "Employees should be allowed to work from home instead of being forced into any kind of office",
+            "Office layout can change how people communicate in unexpected ways, so it should be tested",
+            "Managers should never use badges to study how their employees behave while they are at work"
+          ],
+          "answer": 2,
+          "explanation": "The article describes a study in which open-plan working reduced face-to-face talk, and it concludes that firms should treat their offices as an experiment."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The study compared two office layouts using the same group of employees.",
+          "answer": "true",
+          "explanation": "Paragraph 2: the firm had just moved from cubicles to an open floor, so the team could compare the two arrangements within the same workforce."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Email and instant messaging increased after the move to the open floor.",
+          "answer": "true",
+          "explanation": "Paragraph 2: face-to-face conversation fell, 'while email and instant messaging rose sharply'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "People in the customer-support department spoke to each other less after the move.",
+          "answer": "false",
+          "explanation": "Paragraph 4: they 'actually spoke to one another more after the move'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The software company paid for the Hollins Workplace Institute's study.",
+          "answer": "not_given",
+          "explanation": "The article does not say who paid for the study."
+        },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why does the writer mention the customer-support department?",
+          "options": [
+            "To criticise the way that the software company has been managed over the years",
+            "To suggest that call centres are the best kind of workplace for open-plan design",
+            "To explain why the managers approved the move to the open floor in the first place",
+            "To show that the effect of an open plan was not the same for every team"
+          ],
+          "answer": 3,
+          "explanation": "The department is an example of a team whose work (short, unplanned exchanges) benefited from the open floor, unlike the pattern for the workforce as a whole."
+        },
+        {
+          "type": "match",
+          "tag": "main_idea",
+          "prompt": "Match each paragraph with the heading that describes it best.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "What the study measured and what it found"
+            ],
+            [
+              "Paragraph 3",
+              "A likely explanation: the loss of privacy"
+            ],
+            [
+              "Paragraph 4",
+              "Who gained from the change, and who did not"
+            ],
+            [
+              "Paragraph 5",
+              "A possible compromise, with a warning"
+            ]
+          ]
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 1 that means 'causing people to disagree strongly'.",
+          "answers": [
+            "divisive"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the evidence for 'activity-based' offices?",
+          "options": [
+            "Completely convinced that they solve the problem",
+            "Hopeful, but aware that the evidence is limited",
+            "Openly dismissive of the idea",
+            "Uninterested in whether they work"
+          ],
+          "answer": 1,
+          "explanation": "The writer calls the early evidence 'encouraging' but adds that it 'should be treated with caution' because the studies are short and the happiness may come from being trusted."
+        }
+      ]
+    },
+    {
+      "id": "b2px-maintenance",
+      "title": "Nobody ever won a prize for maintenance",
+      "genre": "opinion",
+      "text": [
+        "Every few years a city unveils a gleaming new bridge, a tram line or a museum, and the ribbon is cut by someone important. Nobody has ever been photographed cutting the ribbon on a repaired water pipe. Yet it is the pipe, not the museum, that decides whether a city works on an ordinary Tuesday. Our culture is fascinated by innovation and curiously indifferent to maintenance, and the cost of that indifference is growing.",
+        "The bias is easy to explain. New projects offer politicians and executives something visible and attributable: a name on a plaque, a story to tell voters. Maintenance offers the opposite. When it succeeds, nothing happens: the lights stay on, the trains run, the roof does not leak. Success is invisible and failure is delayed, which means that the person who postponed the work is usually long gone when the damage appears. Budgets, which reward whatever can be counted and announced, follow the same logic. A sensible organisation would spend money steadily on upkeep, but a typical one finds that upkeep is the first item to lose its funding when money is tight, because the consequences can be left to a successor.",
+        "The result is what engineers call a maintenance backlog, and it behaves rather like financial debt. Every year of delay makes the eventual repair more expensive, since small faults grow into large ones: a cracked gutter becomes a damp wall, then a rotten beam. A widely quoted rule of thumb among engineers holds that deferred repairs end up costing several times as much as timely ones, although the exact multiple depends on the kind of asset.",
+        "None of this is an argument against innovation. New technology can even make maintenance cheaper, as sensors that detect a failing component before it breaks are beginning to show. But the enthusiasm for novelty often hides a quiet assumption that the existing world looks after itself, and that is false. Even the most advanced system is, within a few years, a legacy system that somebody has to understand, patch and eventually replace. The people who do that work, the technicians, the cleaners and the inspectors, are rarely celebrated, and are often paid less than those who designed what they now keep alive.",
+        "What would a more balanced attitude look like? First, a change of language: 'investment' should include the upkeep of what we already own, not only the creation of something new. Second, budgets that protect maintenance by law or by rule, so that it cannot be quietly raided to fund a more glamorous scheme. Third, and hardest, a change of status. Hospitals honour their surgeons, and rightly so, but the engineer who prevents a power failure in the operating theatre deserves some of the applause too.",
+        "Admittedly, a campaign for better maintenance will never be as exciting as a launch. That is precisely the point. The things on which we most depend are the things we have learned to ignore, and civilisation, in the end, is mostly a large collection of dull tasks done on time."
+      ],
+      "source": "Written for this course as an opinion column. The ideas are general; no real organisation or study is quoted.",
+      "glossary": [
+        {
+          "term": "deferred",
+          "meaning": "delayed until a later time",
+          "mn": "хойшлуулсан"
+        },
+        {
+          "term": "legacy system",
+          "meaning": "old equipment or software that is still in use",
+          "mn": "хуучирсан ч одоо хүртэл ашиглагдаж буй систем"
+        },
+        {
+          "term": "raid",
+          "meaning": "to take money meant for one purpose and use it for another",
+          "mn": "нэг зориулалтын мөнгийг өөр зорилгод шилжүүлэн ашиглах"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the writer's main argument?",
+          "options": [
+            "New technology will soon make maintenance unnecessary in almost every modern city",
+            "Cities should stop building bridges, tram lines and museums until old ones are fixed",
+            "Maintenance workers should be paid far more than the engineers who design new systems",
+            "Societies undervalue upkeep, and this causes avoidable damage and extra cost"
+          ],
+          "answer": 3,
+          "explanation": "The whole column argues that maintenance is neglected because it is invisible, and that neglect makes problems bigger and more expensive."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer believes that new technology can never help with maintenance.",
+          "answer": "false",
+          "explanation": "Paragraph 4: new technology 'can even make maintenance cheaper', for example sensors that detect a failing component."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer states that deferred repairs always cost exactly three times as much as timely ones.",
+          "answer": "false",
+          "explanation": "Paragraph 3 says 'several times as much' and that 'the exact multiple depends on the kind of asset'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Most city councils have a separate department responsible for maintenance.",
+          "answer": "not_given",
+          "explanation": "The column says nothing about how councils are organised."
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 2 that means 'able to be linked to a particular person'.",
+          "answers": [
+            "attributable"
+          ]
+        },
+        {
+          "type": "order",
+          "tag": "detail",
+          "prompt": "Put the writer's three suggestions in the order in which they appear.",
+          "items": [
+            "Change the way we use the word 'investment'.",
+            "Protect maintenance budgets with a rule.",
+            "Give maintenance workers more respect."
+          ]
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the box. There are more words than you need.",
+          "text": "Societies prefer building new things to {1} existing ones, because new projects are {2} and bring credit to the people responsible, whereas the benefits of maintenance are {3}. Putting off repairs creates a {4} that becomes more expensive every year.",
+          "bank": [
+            "repairing",
+            "visible",
+            "invisible",
+            "backlog",
+            "announcing",
+            "legacy",
+            "dangerous",
+            "temporary"
+          ],
+          "answers": [
+            "repairing",
+            "visible",
+            "invisible",
+            "backlog"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer say 'That is precisely the point' in the last paragraph?",
+          "options": [
+            "Because a campaign for better maintenance really ought to be made exciting",
+            "Because the writer thinks that few people would ever be interested in a launch",
+            "Because maintenance is neglected precisely because it is not exciting",
+            "Because the writer wants to change the subject to something more exciting"
+          ],
+          "answer": 2,
+          "explanation": "Maintenance is unexciting, and that is the reason it gets ignored; the unexciting nature is the heart of the problem."
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "Which best describes the tone of the column?",
+          "options": [
+            "Serious, with touches of dry humour",
+            "Angry, bitter and openly accusing",
+            "Neutral, detached and purely factual",
+            "Sad and hopeless about the future"
+          ],
+          "answer": 0,
+          "explanation": "The writer makes a serious argument but uses wry images such as the ribbon cut on a water pipe."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "b2px-library-flood",
+      "title": "The library that came back",
+      "kind": "interview",
+      "context": "A radio presenter interviews the head librarian of a small town (invented) whose library was badly damaged in a flood two years ago.",
+      "speakers": [
+        {
+          "name": "Karen",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Tom",
+          "voice": "male",
+          "accent": "en-IE"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Karen",
+          "text": "Welcome back to the programme. Two winters ago, the river at Marlow Bridge burst its banks, and the town library, which had stood on the same spot for a hundred and thirty years, ended up under a metre of water. This morning it reopens. With me is its head librarian, Tom Ellery. Tom, congratulations."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Thank you, Karen. Well, it feels slightly unreal, to be honest. I keep expecting to wake up and find we're still carrying wet books out of the building."
+        },
+        {
+          "speaker": "Karen",
+          "text": "How much did you actually lose?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Roughly a third of the lending stock, so about eleven thousand books, and a lot of equipment. But what really kept me awake was the local history room. We had parish records and photographs going back to the eighteen-sixties, and none of it had been digitised."
+        },
+        {
+          "speaker": "Karen",
+          "text": "So was it all lost?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Not all of it, no, and that's down to a bit of luck and a lot of volunteers. The documents were on the upper shelves, so most of them only got damp. Within forty-eight hours we'd frozen them, which stops mould from growing, and we sent them off to a specialist conservation firm."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Frozen them? I'd never have thought of that."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Nor would I, before it happened! It buys you time, you see. Otherwise the mould takes hold within days. In the end we saved about ninety per cent of the archive, although some of the photographs are still badly faded."
+        },
+        {
+          "speaker": "Karen",
+          "text": "And who paid for the rebuilding? I imagine insurance only goes so far."
+        },
+        {
+          "speaker": "Tom",
+          "text": "It does, yes. Insurance covered the building, but not the contents. So we launched an appeal. I'd hoped for maybe twenty thousand pounds. We ended up with over a hundred and forty thousand, and I'd say more than half of it came in gifts of under twenty pounds. People who hadn't been inside the library for years suddenly wanted to help."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Why do you think that was?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I think the flood made people realise what they'd been taking for granted. A library isn't just books, is it? It's a warm place to sit for an hour, somewhere to use a computer, somewhere to bring a toddler on a wet morning. When it vanished, the gap was obvious."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Has the new library changed in any way?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Quite a lot, actually. Everything valuable is now stored above flood level, and the history room has moved upstairs. We've also scanned the whole archive, so a copy exists somewhere else. And the lending shelves are on wheels, which sounds silly, but if the water ever comes back, we can push them to the top floor in an afternoon."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Do you worry it will happen again?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Honestly, yes. The climate being what it is, I'd be foolish not to. But I worry rather less than I did, because now we're prepared, and because the town has shown me that it won't let the place disappear."
+        },
+        {
+          "speaker": "Karen",
+          "text": "Tom Ellery, thank you very much, and good luck with the reopening."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "A librarian who is retiring after many years",
+            "How a town's library recovered after a flood",
+            "The best way to protect old books from damp",
+            "A campaign to build a second library in the town"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Tom feel about the possibility of another flood?",
+          "options": [
+            "He is completely sure that it will never happen again.",
+            "He refuses to think about the possibility at all.",
+            "He blames the town council for failing to prepare.",
+            "He is concerned, but feels much better prepared."
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why did most of the local history documents survive?",
+          "options": [
+            "They were stored in waterproof boxes.",
+            "They were on high shelves and were frozen quickly.",
+            "They had already been scanned.",
+            "They were taken home by volunteers the night before."
+          ],
+          "answer": 1,
+          "explanation": "Tom says the documents were on the upper shelves, so most only got damp, and they were frozen within forty-eight hours."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "About ___ per cent of the archive was saved.",
+          "answers": [
+            "90",
+            "ninety"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The insurance paid for the lost books and equipment.",
+          "answer": "false",
+          "explanation": "Insurance covered the building, but not the contents."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "How much money did the appeal raise?",
+          "answers": [
+            "over £140,000",
+            "£140,000",
+            "140,000",
+            "140000",
+            "140,000 pounds",
+            "over 140,000 pounds",
+            "more than £140,000",
+            "over a hundred and forty thousand pounds",
+            "a hundred and forty thousand pounds",
+            "one hundred and forty thousand pounds"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The town council gave money to the appeal.",
+          "answer": "not_given",
+          "explanation": "Tom talks about gifts from ordinary people but does not mention the council."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Tom think the flood showed people?",
+          "options": [
+            "That the library building had been too old and badly designed",
+            "That rivers should be controlled more strictly by the council",
+            "That they had not appreciated what the library gave them",
+            "That books had become less useful to most people than computers"
+          ],
+          "answer": 2,
+          "explanation": "He says the flood 'made people realise what they'd been taking for granted'."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "it's down to",
+          "meaning": "it is the result of; it is thanks to",
+          "mn": "…ийн ачаар, …ээс шалтгаалсан"
+        },
+        {
+          "phrase": "it buys you time",
+          "meaning": "it gives you more time before something bad happens",
+          "mn": "цаг хожуулдаг, хугацаа олгодог"
+        },
+        {
+          "phrase": "taking something for granted",
+          "meaning": "not realising how valuable something is because you are used to having it",
+          "mn": "ямар үнэтэйг нь ойлгохгүй, жам ёсных гэж үзэх"
+        }
+      ]
+    },
+    {
+      "id": "b2px-oral-exams",
+      "title": "Essays or oral exams?",
+      "kind": "podcast",
+      "context": "On a university podcast, a presenter, a history lecturer and an engineering student (all invented) discuss whether take-home essays should be replaced by oral exams.",
+      "speakers": [
+        {
+          "name": "Mark",
+          "voice": "male",
+          "accent": "en-AU"
+        },
+        {
+          "name": "Hannah",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Jamal",
+          "voice": "male",
+          "accent": "en-US"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Mark",
+          "text": "Hello and welcome to Campus Voices. Today's question: should universities stop setting take-home essays and move to oral exams instead? Joining me are Dr Hannah Cole, who lectures in history, and Jamal Rahman, a final-year engineering student. Hannah, you've been running oral assessments for a year now. Why?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Well, mainly because I could no longer be sure whose work I was reading. With take-home essays there are chatbots, essay-writing services, a flatmate who happens to be good at writing... I'm not accusing anyone, but I couldn't vouch for the result. When a student talks to me for fifteen minutes, I know very quickly whether they understand the material."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "I get the logic, but honestly, I think it's a step backwards. I'm someone who thinks better on paper. Put me in front of a lecturer and my mind goes blank. And I don't think that's a flaw in my understanding, it's just how I'm wired."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "That's a fair point, and it's the objection I hear most. I'd say two things. First, we offer a practice session beforehand, and the anxiety does drop. Second, an oral exam lets me ask follow-up questions, so a nervous student who starts badly can recover. An essay doesn't give you a second chance."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Jamal, does that reassure you?"
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Partly. But there's the fairness issue. Some of us speak English as a second language, or we've got a stammer, or we're just quieter. Marks could end up rewarding confidence rather than knowledge."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Mm. That's the risk I worry about most, to be honest. We try to reduce it by using a clear marking scheme, which focuses on the argument rather than the delivery, and by recording every exam, so that a second examiner can check the mark."
+        },
+        {
+          "speaker": "Mark",
+          "text": "What about the time involved? Fifteen minutes each doesn't sound like much, but multiply it by two hundred students."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "It's about fifty hours, yes. But marking two hundred essays takes me far longer, and I'm not convinced my feedback on essays even gets read. Students tell me they just look at the grade."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "That's true, I'll admit. I do glance at the grade first, and sometimes that's all I read."
+        },
+        {
+          "speaker": "Mark",
+          "text": "So is there a middle way?"
+        },
+        {
+          "speaker": "Jamal",
+          "text": "I think so. What about a shorter written piece done in class, plus a brief conversation about it afterwards? You'd get the thinking on paper and the proof that it's yours."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Funnily enough, that's what our department is piloting next term. Students write for ninety minutes under supervision, then spend ten minutes discussing their argument. It's early days, but the pilot group seemed more engaged than I expected."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Hannah, if you could only keep one, essays or orals?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Ooh, that's unfair! If I had to choose, I'd say orals, but only because I can't think of another way to be certain. If I could trust essays again, I'd happily go back."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "And I'd keep the essays, as long as people could be trusted. Which is, sort of, the whole problem."
+        },
+        {
+          "speaker": "Mark",
+          "text": "A good place to stop. Hannah Cole, Jamal Rahman, thank you both."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the discussion mainly about?",
+          "options": [
+            "How to help students who are nervous about speaking English",
+            "Whether students should be allowed to use chatbots",
+            "The best way to mark two hundred essays quickly",
+            "Whether oral exams should replace take-home essays"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Hannah's attitude to Jamal's worries about fairness?",
+          "options": [
+            "She takes them seriously and has tried to reduce the risk.",
+            "She thinks they are exaggerated and unlikely to matter in practice.",
+            "She refuses to discuss them until the pilot is finished.",
+            "She says that they apply only to written essays, not to oral exams."
+          ],
+          "answer": 0
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why did Hannah start using oral exams?",
+          "options": [
+            "Students had asked her several times to stop setting any more essays.",
+            "She could no longer be sure that essays were the students' own work.",
+            "Her department wanted to save money on marking and administration.",
+            "She found essays too difficult and time-consuming to mark fairly."
+          ],
+          "answer": 1,
+          "explanation": "She says she 'could no longer be sure whose work I was reading'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Before the oral exam, students are offered a ___ session.",
+          "answers": [
+            "practice",
+            "practise"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Every oral exam is recorded so that a second examiner can check the mark.",
+          "answer": "true",
+          "explanation": "Hannah: 'by recording every exam, so that a second examiner can check the mark'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Hannah says that oral exams take longer overall than marking essays.",
+          "answer": "false",
+          "explanation": "She says the exams take about fifty hours, but marking two hundred essays 'takes me far longer'."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "How long does the written part of the department's pilot last?",
+          "answers": [
+            "ninety minutes",
+            "90 minutes",
+            "an hour and a half",
+            "one and a half hours",
+            "1.5 hours",
+            "1 hour 30 minutes"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The pilot has shown that students get higher marks with the new system.",
+          "answer": "not_given",
+          "explanation": "Hannah says only that the pilot group seemed more engaged than she expected; marks are not mentioned."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "I couldn't vouch for it",
+          "meaning": "I couldn't say with confidence that it is true or genuine",
+          "mn": "үнэн зөв гэдгийг нь батлан хэлж чадахгүй"
+        },
+        {
+          "phrase": "my mind goes blank",
+          "meaning": "I suddenly can't remember or think of anything",
+          "mn": "толгой хоосорч, юу ч санахгүй болох"
+        },
+        {
+          "phrase": "it's early days",
+          "meaning": "it is too soon to know how things will turn out",
+          "mn": "дүгнэхэд эрт байна"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "id": "b2px-tourist-limits",
+    "type": "essay_argument",
+    "prompt": "Some cities with very large numbers of tourists now limit the number of visitors or charge them an entry fee. Supporters say that this protects local residents and heritage; opponents say that it harms the local economy and makes travel something that only wealthy people can afford.\n\nWrite an essay of 250–300 words. Discuss both views and give your own opinion. Use at least one inversion, one hedging expression, one concession or contrast structure, and at least four words from this level.",
+    "promptMn": "Жуулчдын тоо маш их байдаг зарим хотууд зочдын тоог хязгаарлах эсвэл орох төлбөр авч эхэлж байна. Дэмжигчид үүнийг нутгийн оршин суугчид болон өвийг хамгаалдаг гэж үздэг бол эсэргүүцэгчид орон нутгийн эдийн засагт сөргөөр нөлөөлж, аялалыг зөвхөн чинээлэг хүмүүсийн боломж болгодог гэж үздэг. 250–300 үгтэй эсээ бич: хоёр байр суурийг хэлэлцэж, өөрийн санал бодлыг хэл. Дор хаяж нэг inversion, нэг hedging илэрхийлэл, нэг concession буюу contrast бүтэц болон энэ түвшний дор хаяж дөрвөн үг ашиглаарай.",
+    "register": "academic",
+    "minWords": 250,
+    "maxWords": 300,
+    "points": [
+      "An introduction that states the issue and your position",
+      "Arguments in favour of limiting visitor numbers (for example housing, damage to heritage)",
+      "Arguments against (for example jobs, fairness and access)",
+      "A concession and a response to it (Admittedly…, although…, that said…)",
+      "A balanced conclusion with a recommendation"
+    ],
+    "phrases": [
+      "It is often argued that…",
+      "Not only does…, but it also…",
+      "It would seem that…",
+      "Admittedly, …; nevertheless, …",
+      "Were nothing done, …",
+      "On balance, I believe that…"
+    ],
+    "targetWords": [
+      "burden",
+      "legitimate",
+      "pragmatic",
+      "outweigh",
+      "contentious",
+      "exacerbate",
+      "tangible"
+    ],
+    "sample": "Few topics divide opinion in popular destinations as sharply as the question of how many visitors is too many. While limiting tourist numbers can seem unfair, I would argue that, on balance, some form of control is justified.\n\nSupporters of restrictions have a strong case. In several historic centres, rents have risen so far that ordinary residents can no longer afford to live where their families have lived for generations. Not only does mass tourism put pressure on housing, but it also damages the very heritage that attracts visitors in the first place. An entry fee, or a daily limit, would arguably reduce the burden on fragile sites, and the money raised could pay for repairs and public services.\n\nCritics, however, raise legitimate concerns. Many local businesses, from small hotels to family restaurants, depend on visitors, and any fall in numbers could cost jobs. Moreover, if fees were set too high, visiting the world's best-known places would become a privilege of the wealthy, which seems hard to defend. Admittedly, a limit need not mean exclusion; it could be combined with cheaper tickets for students or for people who travel in quieter months.\n\nNevertheless, the real choice is not between restriction and freedom but between managed and unmanaged tourism. Were nothing done, the most popular places would probably become less pleasant for everyone, tourists included. A pragmatic approach, with limits that are reviewed regularly and fees that are fair, is therefore preferable.\n\nIn conclusion, although restrictions carry risks, the damage caused by doing nothing is likely to outweigh them."
+  },
+  "speaking": {
+    "id": "b2px-empty-building",
+    "type": "discussion",
+    "prompt": "A small town has an empty historic building in its centre. One group wants to turn it into a museum, another wants affordable flats, and a third wants an indoor market. Discuss which option you would support and why, weigh up at least one other option, and say how the town should make its final decision.",
+    "promptMn": "Жижиг хотын төвд хуучин түүхэт барилга хоосон зогсож байна. Нэг бүлэг музей болгохыг, хоёр дахь бүлэг хямд үнэтэй орон сууц болгохыг, гурав дахь бүлэг хаалттай зах болгохыг хүсч байна. Алийг нь дэмжих, яагаад гэдгээ тайлбарлаж, өөр ядаж нэг хувилбарыг харьцуулан дүгнээд, хот эцсийн шийдвэрээ хэрхэн гаргах ёстой талаар ярь.",
+    "points": [
+      "Your preferred option and your main reason",
+      "A concession: the strongest argument for another option (although…, whereas…)",
+      "Hedging when you are not certain (it seems that…, arguably…)",
+      "A condition (Were the town to…, provided that…)",
+      "How the decision should be made, and who should be consulted"
+    ],
+    "phrases": [
+      "On balance, I would support…",
+      "Admittedly, … has a strong case, but…",
+      "That said, …",
+      "Were the town to choose…, …",
+      "Arguably, the most important factor is…",
+      "Ultimately, the decision should rest with…"
+    ],
+    "targetWords": [
+      "feasible",
+      "viable",
+      "pragmatic",
+      "consensus",
+      "trade-off",
+      "legitimate"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 150,
+    "sample": "On balance, I would support the affordable flats. The town needs people to live in its centre, and a building that is lived in is likely to be looked after. Admittedly, the museum has a strong case: it would attract visitors, and the building deserves to be shown off. That said, museums are expensive to run, and it is not clear that a small town could keep one open for long. The market hall is more viable financially, but it would probably create noise and traffic, whereas flats would bring steady, everyday life to the area. Of course, there is a trade-off. Were the town to choose flats, it would lose a chance to celebrate its history. But that could be solved if the ground floor were kept as a small exhibition space, provided that the developer agreed. As for the decision, I think the council should not decide alone. Residents ought to be consulted properly, and the three groups should be asked to meet and look for a consensus. If they cannot agree, the council would have to take responsibility and explain its reasons clearly. Ultimately, a decision that people understand is better than one they simply accept."
+  },
+  "questions": [
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "inversion",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "As soon as the concert finished, the audience began to leave.",
+      "keyword": "sooner",
+      "answers": [
+        "No sooner had the concert finished than the audience began to leave."
+      ],
+      "explanation": "After a negative adverbial such as 'no sooner', the auxiliary comes before the subject: No sooner had + subject + past participle ... than + past simple.",
+      "explanationMn": "'No sooner' гэх мэт үгүйсгэх утгатай нөхцөлийн дараа туслах үйл үг нь өгүүлэгдэхүүний өмнө гарна: No sooner had + өгүүлэгдэхүүн + V3 ... than + энгийн өнгөрсөн цаг."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "so_such_inversion",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Such ___ the demand for tickets that the website crashed within minutes.",
+      "answers": [
+        "was"
+      ],
+      "explanation": "'Such' at the start of a sentence is followed by the verb and then the subject (Such was the demand ...). It is a formal, emphatic structure."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "neednt_have",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The meeting was cancelled at the last minute, so I ___ hurried to the station.",
+      "options": [
+        "didn't need",
+        "mustn't have",
+        "needn't have",
+        "needn't"
+      ],
+      "answer": 2,
+      "explanation": "Needn't have + past participle describes something you did that turned out to be unnecessary."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "supposed_to",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "I ___ call the bank yesterday, but I forgot all about it.",
+      "options": [
+        "was supposed to",
+        "am supposed to",
+        "had supposed to",
+        "supposed to"
+      ],
+      "answer": 0,
+      "explanation": "Was supposed to (or was meant to) + infinitive describes an expected action in the past that did not happen."
+    },
+    {
+      "type": "correct",
+      "skill": "grammar",
+      "tag": "on_the_verge",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Correct the mistake in the sentence.",
+      "sentence": "The country is on the verge to sign a historic trade agreement.",
+      "answers": [
+        "The country is on the verge of signing a historic trade agreement.",
+        "The country is about to sign a historic trade agreement.",
+        "The country is poised to sign a historic trade agreement.",
+        "The country is set to sign a historic trade agreement."
+      ],
+      "explanation": "'On the verge' is followed by 'of' + -ing. Be about to, be poised to and be set to are followed by the infinitive."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "hedging",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Which sentence is the most carefully hedged?",
+      "options": [
+        "The figures prove beyond any reasonable doubt that the new scheme has failed completely.",
+        "The figures would seem to suggest that the scheme has, to some extent, failed.",
+        "The scheme has obviously failed, and nobody can honestly say that it has not.",
+        "The scheme will undoubtedly be remembered by everybody as a total failure."
+      ],
+      "answer": 1,
+      "explanation": "'Would seem to suggest' and 'to some extent' soften the claim. The other options use strong, absolute language.",
+      "explanationMn": "'Would seem to suggest', 'to some extent' нь мэдэгдлийг зөөлрүүлж байна. Бусад хувилбарууд хэт тодорхой, туйлын хэллэг ашигласан."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "nominalisation",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "The government decided to reduce income tax, which surprised many economists.",
+      "keyword": "decision",
+      "answers": [
+        "The government's decision to reduce income tax surprised many economists.",
+        "The decision of the government to reduce income tax surprised many economists.",
+        "The decision by the government to reduce income tax surprised many economists.",
+        "The government's decision to cut income tax surprised many economists.",
+        "The government's decision to lower income tax surprised many economists."
+      ],
+      "explanation": "Nominalisation turns a verb (decided) into a noun (decision), so that the whole idea can become the subject of the new sentence."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "mixed_conditionals",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "If she had taken her doctor's advice last year, she ___ (not / be) so ill now.",
+      "answers": [
+        "wouldn't be",
+        "would not be"
+      ],
+      "explanation": "Mixed conditional: a past condition (if + past perfect) with a present result (would + infinitive)."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "conditionals_without_if",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "I'll lend you my car, but only if you promise to drive carefully.",
+      "keyword": "provided",
+      "answers": [
+        "I'll lend you my car provided you promise to drive carefully.",
+        "I will lend you my car provided you promise to drive carefully.",
+        "I'll lend you my car provided that you promise to drive carefully.",
+        "I will lend you my car provided that you promise to drive carefully."
+      ],
+      "explanation": "'Provided (that)' means 'only if' and is followed by a present tense for the future condition."
+    },
+    {
+      "type": "error",
+      "skill": "grammar",
+      "tag": "distancing_language",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Tap the part of the sentence with the mistake.",
+      "segments": [
+        "The author",
+        "seems writing",
+        "a sequel,",
+        "according to her publisher."
+      ],
+      "wrongIndex": 1,
+      "correction": "seems to be writing",
+      "explanation": "'Seem' is followed by 'to' + infinitive: seems to be writing (or seems to have written)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "ellipsis",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "'Is the new manager going to keep the old schedule?' 'I don't think ___.'",
+      "options": [
+        "it",
+        "that",
+        "to",
+        "so"
+      ],
+      "answer": 3,
+      "explanation": "'So' replaces a whole clause after verbs such as think, hope and expect: I don't think so."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "reduced_relative_clauses",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The images ___ by the telescope last year have changed our understanding of how galaxies form.",
+      "options": [
+        "taken",
+        "taking",
+        "which taking",
+        "having took"
+      ],
+      "answer": 0,
+      "explanation": "A passive relative clause can be reduced to a past participle: images (which were) taken by the telescope."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "passive_formal",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Rewrite the sentence in the passive. Use the word given.",
+      "sentence": "We will inform all applicants of the decision by 30 June.",
+      "keyword": "informed",
+      "answers": [
+        "All applicants will be informed of the decision by 30 June.",
+        "All applicants will be informed about the decision by 30 June."
+      ],
+      "explanation": "The agentless passive is common in formal writing because the focus is on the receivers of the action, not on who performs it."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "formal_register",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Which sentence is best suited to a formal complaint sent to a company?",
+      "options": [
+        "I'm absolutely fed up with how your staff dealt with my booking, to be honest.",
+        "Your people were useless, so I want my money back straight away.",
+        "Honestly, I can't believe how badly you guys handled my booking.",
+        "I wish to express my dissatisfaction with the way my booking was handled."
+      ],
+      "answer": 3,
+      "explanation": "The formal option uses 'I wish to express' and a passive construction, and avoids contractions, slang and emotional language."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "concession",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Sales rose sharply last year. ___, the company still made a loss because of higher costs.",
+      "answers": [
+        "Nevertheless"
+      ],
+      "options": [
+        "Consequently",
+        "Nevertheless",
+        "Moreover",
+        "Therefore"
+      ],
+      "explanation": "'Nevertheless' introduces a result that contrasts with what we would expect. The other options add or show cause."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "discourse_markers",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The proposal has several weaknesses. Firstly, it is far too expensive. ___, it ignores the needs of rural communities.",
+      "options": [
+        "Whereas",
+        "In conclusion",
+        "Moreover",
+        "Unless"
+      ],
+      "answer": 2,
+      "explanation": "'Moreover' adds a further point to an argument. 'In conclusion' ends an argument, 'whereas' contrasts, 'unless' introduces a condition."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "persuasion",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The campaign was so effective because it ___ parents' anxiety about their children's future.",
+      "options": [
+        "lured",
+        "tapped into",
+        "disseminated",
+        "rebranded"
+      ],
+      "answer": 1,
+      "explanation": "To tap into a feeling means to make use of it, especially to persuade people.",
+      "explanationMn": "Tap into — мэдрэмж, хэрэгцээг ашиглан (ихэвчлэн ятгахын тулд) нөлөөлөх."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "leadership",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The best managers ___ their staff by trusting them to make their own decisions.",
+      "answers": [
+        "empower"
+      ],
+      "options": [
+        "micromanage",
+        "sidetrack",
+        "escalate",
+        "empower"
+      ],
+      "explanation": "To empower people is to give them the confidence and authority to act for themselves; to micromanage is the opposite.",
+      "explanationMn": "Empower — хүмүүст өөрсдөө шийдвэр гаргах эрх, итгэл өгөх; micromanage нь эсрэгээрээ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "innovation",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Rather than one dramatic breakthrough, the firm's success came from a series of small, ___ improvements.",
+      "options": [
+        "incremental",
+        "proprietary",
+        "unforeseen",
+        "dystopian"
+      ],
+      "answer": 0,
+      "explanation": "Incremental changes happen in small steps, one after another.",
+      "explanationMn": "Incremental — жижиг алхмуудаар, аажмаар хийгдэх."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "global_issues",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Health officials hope that the vaccination campaign will ___ the disease completely within a decade.",
+      "answers": [
+        "eradicate"
+      ],
+      "options": [
+        "alleviate",
+        "exacerbate",
+        "eradicate",
+        "pledge"
+      ],
+      "explanation": "To eradicate something is to get rid of it completely. To alleviate means to make it less severe; to exacerbate means to make it worse.",
+      "explanationMn": "Eradicate — бүрмөсөн устгах; alleviate — хөнгөрүүлэх; exacerbate — улам дордуулах."
+    },
+    {
+      "type": "match",
+      "skill": "vocabulary",
+      "tag": "mind_behaviour",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "confirmation bias",
+          "noticing only the information that supports what you already believe"
+        ],
+        [
+          "anchoring",
+          "giving too much weight to the first number or fact you hear"
+        ],
+        [
+          "loss aversion",
+          "feeling the pain of losing something more strongly than the pleasure of gaining it"
+        ],
+        [
+          "groupthink",
+          "a group's wish for agreement that stops members from questioning a decision"
+        ]
+      ]
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "media",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "The newspaper was forced to ___ the story after it emerged that the photographs had been doctored.",
+      "answers": [
+        "retract"
+      ],
+      "options": [
+        "corroborate",
+        "retract",
+        "disseminate",
+        "vet"
+      ],
+      "explanation": "To retract a story is to publicly withdraw it because it was wrong or false.",
+      "explanationMn": "Retract — худал, буруу болох нь тогтоогдсон мэдээгээ олон нийтэд буцаан татах."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "space",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Engineers corrected the probe's ___ so that it would pass Jupiter at exactly the right distance.",
+      "options": [
+        "payload",
+        "constellation",
+        "booster",
+        "trajectory"
+      ],
+      "answer": 3,
+      "explanation": "A trajectory is the path that an object follows through space.",
+      "explanationMn": "Trajectory — сансарт объект явах зам, мөр."
+    },
+    {
+      "type": "error",
+      "skill": "vocabulary",
+      "tag": "professional_english",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Tap the part of the sentence with the mistake.",
+      "segments": [
+        "Staff are required",
+        "to enclose any conflict",
+        "of interest to their manager",
+        "before joining a project."
+      ],
+      "wrongIndex": 1,
+      "correction": "to disclose any conflict",
+      "explanation": "You disclose information (reveal it); you enclose a document with a letter or email.",
+      "explanationMn": "Disclose — мэдээллийг ил болгох; enclose — захидалд баримт хавсаргах."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "decision_idioms",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Priya announced the new product before the tests were complete. Her colleagues felt that she had ___.",
+      "options": [
+        "jumped the gun",
+        "bitten the bullet",
+        "sat on the fence",
+        "played it by ear"
+      ],
+      "answer": 0,
+      "explanation": "To jump the gun is to act too soon, before the right moment.",
+      "explanationMn": "Jump the gun — цаг нь болохоос өмнө түрүүлж үйлдэх."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "word_formation",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Her ___ (eloquent) as a speaker helped to win over the sceptical audience.",
+      "answers": [
+        "eloquence"
+      ],
+      "explanation": "The noun from 'eloquent' is 'eloquence'."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "word_formation",
+      "difficulty": 4,
+      "level": "B2+",
+      "prompt": "Aid agencies warn that the ___ (marginalise) of rural communities is making inequality worse.",
+      "answers": [
+        "marginalisation",
+        "marginalization"
+      ],
+      "explanation": "The noun from 'marginalise' is 'marginalisation' (British spelling; 'marginalization' is also accepted)."
+    },
+    {
+      "type": "words",
+      "skill": "vocabulary",
+      "tag": "collocation",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "answer": "The council eventually reached a consensus after a long and constructive meeting.",
+      "alternatives": [
+        "After a long and constructive meeting, the council eventually reached a consensus."
+      ],
+      "distractors": [
+        "consensual",
+        "agreed"
+      ],
+      "explanation": "We reach a consensus (a general agreement). 'Constructive' describes discussion that is helpful and positive."
+    },
+    {
+      "type": "correct",
+      "skill": "vocabulary",
+      "tag": "word_forms",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Correct the mistake in the sentence.",
+      "sentence": "Most economists remain sceptic about the plan's chances of success.",
+      "answers": [
+        "Most economists remain sceptical about the plan's chances of success.",
+        "Most economists remain skeptical about the plan's chances of success."
+      ],
+      "explanation": "'Sceptic' is a noun (a person who doubts); the adjective is 'sceptical'."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "space",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "It is simply not ___ to build a permanent settlement on Mars with today's technology.",
+      "answers": [
+        "feasible"
+      ],
+      "options": [
+        "luminous",
+        "celestial",
+        "feasible",
+        "terrestrial"
+      ],
+      "explanation": "Something feasible can realistically be done.",
+      "explanationMn": "Feasible — бодитоор хийж болохуйц."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "decision_making",
+      "difficulty": 3,
+      "level": "B2+",
+      "prompt": "Before you decide, you need to ___ up the advantages and disadvantages carefully.",
+      "answers": [
+        "weigh"
+      ],
+      "explanation": "To weigh up means to consider the good and bad points of something before making a decision.",
+      "explanationMn": "Weigh up — шийдвэр гаргахаасаа өмнө сайн, муу талыг нь тунгаан бодох."
+    }
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "level": "B2",
+  "title": "B2 level exam",
+  "reading": [
+    {
+      "id": "b2x-valmara-cruise",
+      "title": "Valmara votes to limit cruise ships as residents say 'enough'",
+      "genre": "news",
+      "source": "News report written for this course. Valmara, its council and all the people quoted are fictional.",
+      "text": [
+        "The coastal town of Valmara has voted to limit the number of cruise ships that can visit its harbour, in a decision that is being closely watched by other popular destinations. From next summer, no more than two ships a day will be allowed to dock, and none at all during the town's annual music festival in August.",
+        "The council's decision followed a public consultation in which 71% of residents said that the town had become 'too crowded'. On the busiest days last summer, as many as five ships arrived at once, bringing around ten thousand passengers into a town of just 18,000 inhabitants. Narrow streets that were built for carts and fishermen were blocked for hours, and several residents reported being unable to reach the doctor's surgery on time.",
+        "Local businesses are divided. Café owner Rosa Ibarra, whose family has worked on the harbour for three generations, is among those who welcome the change. 'Cruise passengers come for a few hours, take photographs and go back to the ship to eat,' she says. 'They hardly spend anything here, yet we all pay for the extra rubbish collection.' By contrast, souvenir seller Marcus Webb warns that the limit could cost the town hundreds of jobs. 'If the council had spoken to us first, we would have suggested a compromise,' he says. 'Now we could lose a third of our summer income.'",
+        "Supporters of the ban point out that the fees paid by cruise companies are far smaller than the cost of repairing roads and cleaning beaches. Mayor Elena Costa admits that the decision was not an easy one, but she insists that it was necessary. 'We are not against tourism,' she said. 'What we want is tourism that benefits the people who live here, not tourism that pushes them out.' The council plans to use part of a new visitor tax to improve public transport and to support small hotels, which, according to its own figures, keep a much larger share of their income in the local economy.",
+        "Not everyone believes that the plan will work. Tourism expert Dr Hannah Reyes argues that limits on ships alone may simply move the problem elsewhere, since visitors who arrive by coach or car are not covered by the new rules. 'Unless the town also manages the number of day-trippers on land, it could find that the crowds return by another route,' she said. The council has promised to review the policy after twelve months and to publish the results of a visitor survey next autumn."
+      ],
+      "glossary": [
+        {
+          "term": "dock",
+          "meaning": "(of a ship) to come into a harbour and stay there",
+          "mn": "боомтод ирж зогсох, бэхлэгдэх"
+        },
+        {
+          "term": "consultation",
+          "meaning": "a process of asking people for their opinions before making a decision",
+          "mn": "олон нийтийн санал асуулга, зөвлөлдөх"
+        },
+        {
+          "term": "souvenir",
+          "meaning": "something you buy to remember a place you have visited",
+          "mn": "дурсгалын зүйл"
+        },
+        {
+          "term": "day-tripper",
+          "meaning": "a visitor who comes to a place for one day and does not stay overnight",
+          "mn": "нэг өдрийн аялагч"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main idea of the article?",
+          "options": [
+            "Cruise companies are building new harbours to avoid local rules in small coastal towns.",
+            "A music festival has been moved to a different month because the harbour is too busy.",
+            "A coastal town has limited cruise ships, and people disagree about the decision.",
+            "Small hotels in coastal towns are closing because of competition from large cruise lines."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The limit on cruise ships will be stricter during the town's August music festival.",
+          "answer": "true",
+          "explanation": "No more than two ships a day are allowed in general, and none at all during the festival."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Fewer than half of the residents who were consulted said that the town had become too crowded.",
+          "answer": "false",
+          "explanation": "71% of the residents said the town was too crowded, which is far more than half."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The population of Valmara has grown over the last ten years.",
+          "answer": "not_given",
+          "explanation": "The article gives the present population (18,000) but says nothing about how it has changed."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does Rosa Ibarra welcome the change?",
+          "options": [
+            "She thinks passengers bring little but cost the town money.",
+            "She wants the harbour to be used only by local fishing boats.",
+            "She hopes to sell her café to one of the cruise companies.",
+            "She believes the festival will attract many more cruise passengers."
+          ],
+          "answer": 0,
+          "explanation": "She says passengers 'hardly spend anything here, yet we all pay for the extra rubbish collection'."
+        },
+        {
+          "type": "mcq",
+          "tag": "reference",
+          "prompt": "In the last paragraph, what does 'it' refer to in 'it could find that the crowds return by another route'?",
+          "options": [
+            "the council's policy",
+            "the cruise industry",
+            "the visitor survey",
+            "the town"
+          ],
+          "answer": 3,
+          "explanation": "The sentence begins 'Unless the town also manages…', so 'it' means the town."
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Dr Hannah Reyes's main point?",
+          "options": [
+            "Cruise ships should be banned from all harbours completely.",
+            "The new rules may not fully solve the problem.",
+            "Most tourists prefer to arrive by coach or by private car.",
+            "The council should not review its decision after one year."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 4 that means 'says something very firmly'.",
+          "answers": [
+            "insists"
+          ]
+        },
+        {
+          "type": "summary",
+          "tag": "summary",
+          "prompt": "Complete the summary with words from the box.",
+          "text": "Valmara has decided to allow no more than {1} cruise ships a day. In a public consultation, {2} of residents said that the town was too crowded. Café owner Rosa Ibarra says that passengers {3} very little money, but souvenir seller Marcus Webb is afraid that hundreds of {4} could be lost.",
+          "bank": [
+            "two",
+            "five",
+            "71%",
+            "17%",
+            "spend",
+            "waste",
+            "jobs",
+            "festivals"
+          ],
+          "answers": [
+            "two",
+            "71%",
+            "spend",
+            "jobs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2x-defence-of-boredom",
+      "title": "In defence of boredom",
+      "genre": "opinion",
+      "source": "Opinion column written for this course. The Northgate University study mentioned in it is invented.",
+      "text": [
+        "When did you last do nothing? I mean really nothing: no phone, no podcast, no book, just waiting for a bus or staring out of a train window. For most of us, those moments have almost disappeared. The instant we feel the first hint of boredom, our hand reaches for the phone, and the feeling is gone. This looks like progress. I want to argue that it is a loss.",
+        "Boredom has a bad reputation, and understandably so. It is uncomfortable, and nobody enjoys it. But it may serve a purpose. Psychologists have long suggested that a bored mind begins to wander, and that this kind of mind-wandering helps us to make connections between ideas, to plan ahead and to think creatively. In one small study at Northgate University, 120 volunteers were asked to sort a pile of coloured buttons for fifteen minutes and were then given a creative task: thinking of as many uses as possible for an old umbrella. Those who had been bored first produced about a third more ideas than a group who went straight to the task.",
+        "Of course, a single study proves very little, and I am not suggesting that boredom is the secret of genius. Critics also point out that long periods of boredom can be harmful, particularly for people who are lonely or out of work. That is a fair point. However, my argument is not that we should go looking for boredom, but that we should stop treating every quiet moment as a problem that needs to be solved.",
+        "What worries me most is children. Many parents hand their toddlers a tablet in the restaurant or on the bus, and I understand why: it keeps everyone calm. But a child who is never bored never has to invent a game, tell a story to herself or look closely at an ant on the pavement. These small acts of imagination are not a waste of time. They are how a mind learns to entertain itself.",
+        "I am not about to throw my phone into the river. I use it to read the news, to call my sister and to find my way around unfamiliar cities. But I have started a small experiment of my own: when I'm waiting in a queue, I leave the phone in my pocket. The first few days were irritating, to be honest. After two weeks, however, I noticed that I was having ideas in the shower, on the bus and in queues, the very places where I had previously been reading about other people's lives. If that is what boredom feels like, I would like a little more of it."
+      ],
+      "glossary": [
+        {
+          "term": "mind-wandering",
+          "meaning": "when your thoughts drift freely instead of focusing on one task",
+          "mn": "бодол зорилгогүй санаа хөврөх, хэсэх"
+        },
+        {
+          "term": "toddler",
+          "meaning": "a very young child who has just learnt to walk",
+          "mn": "бүдүүхэн алхаж сурсан балчир хүүхэд"
+        },
+        {
+          "term": "irritating",
+          "meaning": "making you feel slightly angry or annoyed",
+          "mn": "бухимдуулам, ихэд уурлуулам"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "What is the writer's main purpose?",
+          "options": [
+            "To describe a scientific experiment in great detail",
+            "To argue that we should accept moments of boredom",
+            "To warn parents about the dangers of giving tablets to children",
+            "To explain how to use a phone more effectively at work"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "In the Northgate study, the volunteers who had been bored produced more ideas than the control group.",
+          "answer": "true",
+          "explanation": "They produced about a third more ideas than the group who went straight to the creative task."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer believes that boredom is always good for people.",
+          "answer": "false",
+          "explanation": "The writer accepts that long periods of boredom can be harmful, especially for lonely or unemployed people."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer has two young children.",
+          "answer": "not_given",
+          "explanation": "The writer talks about children in general. We are not told whether the writer has any children."
+        },
+        {
+          "type": "mcq",
+          "tag": "reference",
+          "prompt": "In paragraph 3, what does 'That' refer to in 'That is a fair point'?",
+          "options": [
+            "The claim that boredom is the secret of genius and creativity",
+            "The suggestion that we should deliberately go looking for boredom",
+            "The idea that a single study proves very little about anything",
+            "The criticism that long periods of boredom can be harmful"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "Why does the writer mention toddlers and tablets?",
+          "options": [
+            "To suggest that children need some boredom to develop imagination",
+            "To suggest that restaurants should ban tablets for young children",
+            "To suggest that parents who use tablets are being lazy",
+            "To criticise the design of apps made for young children"
+          ],
+          "answer": 0,
+          "explanation": "The writer says a child who is never bored 'never has to invent a game' and that imagination is how a mind learns to entertain itself."
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 3 that means 'people who find fault with an idea'.",
+          "answers": [
+            "critics"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "What is the tone of the final paragraph?",
+          "options": [
+            "Angry and full of bitterness",
+            "Formal and strictly scientific",
+            "Personal and thoughtful",
+            "Cold and highly critical"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "tag": "detail",
+          "prompt": "Put these parts of the column in the order in which they appear.",
+          "items": [
+            "The writer describes how rarely we do nothing.",
+            "A study about bored volunteers is described.",
+            "The writer accepts that boredom can be harmful.",
+            "The writer expresses concern about children.",
+            "The writer describes a personal experiment."
+          ]
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "b2x-job-offer",
+      "title": "The job offer",
+      "kind": "conversation",
+      "context": "Two friends, Nina and Tom, meet for coffee. Tom has just made an important decision about his career.",
+      "speakers": [
+        {
+          "name": "Nina",
+          "voice": "female",
+          "accent": "en-US"
+        },
+        {
+          "name": "Tom",
+          "voice": "male",
+          "accent": "en-GB"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Nina",
+          "text": "So, did you hear back from Brightlane? You said they were going to let you know by Friday."
+        },
+        {
+          "speaker": "Tom",
+          "text": "They did. They offered me the job. Twice what I earn now, a better title, the works."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Tom, that's fantastic! Wait, though, you don't sound very thrilled."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Well, I turned it down. I rang them this morning."
+        },
+        {
+          "speaker": "Nina",
+          "text": "You did what? I thought you'd been desperate to leave Hartley's."
+        },
+        {
+          "speaker": "Tom",
+          "text": "I was, sort of. But the more I thought about it, the less sure I became. The new job would mean being in London four days a week, and I'd barely see Maya and the kids. I'd rather earn less and be home for dinner."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Fair enough, but it's a big decision. Did you talk it over with Maya first?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Honestly, no. I should have, I suppose. She admitted afterwards that she'd have supported me either way, which made me feel a bit silly."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Hmm. So she wouldn't have minded the commute?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "She said she'd have managed, as long as I did the school run on Fridays. But by then I'd already phoned them. If only I'd waited another day."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Couldn't you ring them back and explain?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I thought about it, but it would look unprofessional. Anyway, I'm not sure I made the wrong choice."
+        },
+        {
+          "speaker": "Nina",
+          "text": "So what happens at Hartley's now? You said your new manager was making your life miserable."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Funnily enough, he took me aside on Monday and apologised. He promised to give me more freedom with my projects, and he suggested that I lead the new team in the spring."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Well, that changes things! So you might end up with a promotion anyway."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That's what I'm hoping. If it hasn't happened by June, I'll start looking again. But this time I'll make sure Maya's in the loop before I pick up the phone."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Very wise. Come on, I'll buy you a coffee to celebrate. Or to commiserate. I haven't decided which."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What are Nina and Tom mainly discussing?",
+          "options": [
+            "Maya's plans to start a new career in London",
+            "How Nina can apply for a promotion at her company",
+            "Problems with the daily commute to London",
+            "Tom's decision to refuse a job offer"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "How does Tom feel about his decision?",
+          "options": [
+            "He is certain that he has made a terrible mistake and wants to undo it.",
+            "He is fairly sure it was right, but wishes he had told Maya first.",
+            "He is annoyed with Nina because she keeps criticising his choice.",
+            "He is delighted because Maya made the decision for him."
+          ],
+          "answer": 1
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "Why did Tom refuse the job?",
+          "options": [
+            "The salary was lower than he had hoped for.",
+            "The job title didn't seem important enough.",
+            "He wanted to spend more evenings with his family.",
+            "He didn't like the manager he had met at Brightlane."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "The new job would have meant working in London ___ days a week.",
+          "answers": [
+            "four",
+            "4"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Maya said that she would have supported Tom whichever decision he made.",
+          "answer": "true",
+          "explanation": "Tom says she admitted that she'd have supported him either way."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Tom plans to ring Brightlane back to change his mind.",
+          "answer": "false",
+          "explanation": "He thought about it, but he says it would look unprofessional."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Maya works in London.",
+          "answer": "not_given",
+          "explanation": "We are not told where Maya works."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What did Tom's manager at Hartley's do on Monday?",
+          "options": [
+            "He apologised and promised Tom more freedom.",
+            "He offered Tom a large pay rise and a new title.",
+            "He told Tom that he would have to leave the company.",
+            "He announced that Tom would now work from home."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "If nothing changes by ___, Tom will start looking for a new job.",
+          "answers": [
+            "June"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "the works",
+          "meaning": "everything that you could want or expect in a package",
+          "mn": "бүх зүйл багтсан, бүрэн багц"
+        },
+        {
+          "phrase": "talk it over",
+          "meaning": "to discuss something carefully with someone before deciding",
+          "mn": "ярилцан зөвлөлдөх"
+        },
+        {
+          "phrase": "take someone aside",
+          "meaning": "to speak to someone privately",
+          "mn": "хүнийг тусгаарлан хувийн яриа хийх"
+        },
+        {
+          "phrase": "in the loop",
+          "meaning": "informed about what is happening",
+          "mn": "мэдээлэлтэй, нөхцөл байдлаас хоцроогүй"
+        }
+      ]
+    },
+    {
+      "id": "b2x-teen-sleep",
+      "title": "Sleep, school and the teenage brain",
+      "kind": "interview",
+      "context": "A radio host interviews Dr Leila Hamid about a study on sleep and exam results. The researcher and the study are fictional.",
+      "speakers": [
+        {
+          "name": "Dan",
+          "voice": "male",
+          "accent": "en-AU"
+        },
+        {
+          "name": "Leila",
+          "voice": "female",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Dan",
+          "text": "Welcome to Science Hour. My guest today is Dr Leila Hamid, a sleep researcher at Eastbrook University, whose latest study has been getting a lot of attention. Dr Hamid, thanks for joining us."
+        },
+        {
+          "speaker": "Leila",
+          "text": "Thanks for having me, Dan."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Let's start with the headline. What did you find?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Well, we followed around nine hundred secondary school students for a year, and we found that those who slept less than seven hours on school nights scored, on average, ten per cent lower in maths tests than those who slept eight hours or more."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Ten per cent is quite a lot. Is that simply because tired students can't concentrate?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "That's part of it, but there's more to it. During deep sleep, the brain seems to sort through what we've learnt that day and store the important parts. If that process is cut short, the information isn't stored as effectively. It's a bit like closing a document without saving it."
+        },
+        {
+          "speaker": "Dan",
+          "text": "And teenagers, I gather, are particularly affected."
+        },
+        {
+          "speaker": "Leila",
+          "text": "Yes, because their body clocks naturally shift later during adolescence. A teenager who is wide awake at midnight isn't being lazy; their biology is telling them it's still early. The problem is that school often starts at eight, or even earlier."
+        },
+        {
+          "speaker": "Dan",
+          "text": "So should schools start later?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "In my view, yes, although it isn't a magic solution. We worked with two schools that moved their start time back by an hour. Attendance improved, and students said they felt less stressed, but test results only improved slightly in the first year."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Some parents say that later starts would make it difficult to organise work and childcare."
+        },
+        {
+          "speaker": "Leila",
+          "text": "That's a fair concern, and it's the main reason why many schools have been reluctant to change. It would need cooperation from employers and transport providers, which isn't easy to arrange."
+        },
+        {
+          "speaker": "Dan",
+          "text": "In the meantime, what can families do at home?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Quite simple things, really. Keep screens out of the bedroom, because the light from phones can delay the body clock. Stick to regular bedtimes, even at weekends. And avoid caffeine in the afternoon. None of this is revolutionary, but it does work."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Dr Hamid, thank you very much."
+        },
+        {
+          "speaker": "Leila",
+          "text": "My pleasure."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "How sleep loss affects exam results, and what might help",
+            "How teenagers can learn to study more quickly at school",
+            "Why maths tests have become too difficult for students today",
+            "A new method for treating sleep problems in older adults"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Dr Hamid's opinion about later school start times?",
+          "options": [
+            "They would make no difference to students' results.",
+            "They are impossible for any school to organise properly.",
+            "They are a good idea but not a complete solution.",
+            "They would solve every problem in the first year."
+          ],
+          "answer": 2
+        }
+      ],
+      "detail": [
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "The study followed about ___ secondary school students for a year.",
+          "answers": [
+            "900",
+            "nine hundred"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "According to Dr Hamid, why are teenagers often wide awake at midnight?",
+          "options": [
+            "They drink too much caffeine in the evening.",
+            "Their body clocks naturally shift later.",
+            "They have too much homework to finish at night.",
+            "They are too lazy to go to bed early."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "Dr Hamid compares cutting sleep short to closing a document without ___ it.",
+          "answers": [
+            "saving"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "At the two schools with later start times, students said they felt less stressed.",
+          "answer": "true",
+          "explanation": "Dr Hamid says that attendance improved and students said they felt less stressed."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Test results improved dramatically in the first year of the later start.",
+          "answer": "false",
+          "explanation": "Test results 'only improved slightly in the first year'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Dr Hamid has teenage children of her own.",
+          "answer": "not_given",
+          "explanation": "Dr Hamid never talks about her own family."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What does Dr Hamid say families should keep out of the bedroom?",
+          "answers": [
+            "screens",
+            "screen"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "there's more to it",
+          "meaning": "the explanation is more complicated than it seems",
+          "mn": "үүнээс илүү нарийн учир шалтгаан бий"
+        },
+        {
+          "phrase": "I gather",
+          "meaning": "I understand (from what I have heard or read)",
+          "mn": "миний ойлгосноор, сонссоноор"
+        },
+        {
+          "phrase": "a magic solution",
+          "meaning": "an easy answer that solves a problem completely",
+          "mn": "бүх асуудлыг шийдэх шидэт арга"
+        },
+        {
+          "phrase": "a fair concern",
+          "meaning": "a worry that is reasonable and understandable",
+          "mn": "үндэслэлтэй санаа зовнил"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "id": "b2x-ai-recruitment-essay",
+    "type": "essay_opinion",
+    "prompt": "Many companies now use artificial intelligence to screen job applications. Some people believe that this is fairer than decisions made by human recruiters; others think it is dangerous. Write an opinion essay (220–260 words). Give your view, support it with reasons and examples, consider the opposite opinion, and use at least two of: unless, provided that, as a result, owing to, reporting structures such as 'It is often said that…'.",
+    "promptMn": "Одоо олон компани ажлын өргөдлийг шүүхэд хиймэл оюун ухаан ашиглаж байна. Зарим хүн энэ нь хүн сонгон шалгаруулагчийн шийдвэрээс шударга гэж үздэг бол зарим нь аюултай гэж үздэг. Санал бодлоо илэрхийлсэн эсээ (220–260 үг) бичээрэй: үндэслэл, жишээгээр өөрийн байр сууриа дэмжиж, эсрэг талын үзлийг авч үзээрэй. Unless, provided that, as a result, owing to, мөн 'It is often said that…' гэх мэт дамжуулгын бүтцээс дор хаяж хоёрыг хэрэглээрэй.",
+    "register": "formal",
+    "minWords": 220,
+    "maxWords": 260,
+    "points": [
+      "An introduction that states the issue and your overall view",
+      "Arguments in favour of AI screening, with a reason or example",
+      "Arguments against, with a reason or example (cause and effect linkers)",
+      "A response to the opposite opinion (although, whereas)",
+      "A conclusion with a condition (unless, provided that)"
+    ],
+    "phrases": [
+      "It is often claimed that…",
+      "On the one hand, … On the other hand, …",
+      "As a result, …",
+      "Owing to…",
+      "Provided that…",
+      "Some people argue that…, but I would say that…",
+      "In conclusion, …"
+    ],
+    "targetWords": [
+      "bias",
+      "criteria",
+      "recruiter",
+      "algorithm",
+      "challenge"
+    ],
+    "sample": "It is often claimed that artificial intelligence can select job candidates more fairly than human recruiters. Although this view has some merit, I believe that companies should use such systems only with great care.\n\nOn the one hand, the argument in favour is easy to understand. A computer does not get tired, and it is not influenced by a candidate's accent or appearance. As a result, every CV can be assessed using the same criteria, and recruiters can save hundreds of hours. Provided that the software is designed properly, it may therefore reduce some kinds of unfairness.\n\nOn the other hand, there are serious risks. These programs learn from past decisions, so if a company has hired mostly men for a certain job in the past, the system may copy that pattern. In other words, it can repeat old prejudices on a much larger scale. Moreover, applicants are rarely told why they were rejected, which makes it almost impossible to challenge the result.\n\nSome people argue that human recruiters are just as biased. That is true, but a biased person can be questioned and trained, whereas a hidden algorithm cannot.\n\nIn conclusion, AI may help companies to deal with large numbers of applications, but it should never make the final decision. Unless there are clear rules and a human check, the risk of unfair treatment is simply too high."
+  },
+  "speaking": {
+    "id": "b2x-class-or-app",
+    "type": "compare",
+    "prompt": "Compare studying a language in a class with a teacher and studying on your own with apps, podcasts and books. Describe the advantages and disadvantages of each, say which you would recommend to a friend who works long hours, and explain why.",
+    "promptMn": "Багштай ангид хэл сурах ба апп, подкаст, номоор бие даан сурах хоёрыг харьцуулна уу. Тус бүрийн давуу болон сул талыг тайлбарлаж, удаан ажилладаг найздаа аль аргыг зөвлөх, яагаад гэдгээ хэлээрэй.",
+    "points": [
+      "Advantages and disadvantages of classes (comparatives)",
+      "Advantages and disadvantages of self-study",
+      "Your recommendation and a condition (would rather, provided that, unless)",
+      "A prediction about the learner's progress (future perfect: By next year, they will have…)"
+    ],
+    "phrases": [
+      "Both methods have their strengths, but…",
+      "Whereas a class gives you…, an app…",
+      "The more…, the more…",
+      "If I were you, I'd…",
+      "It's high time you…",
+      "All things considered, …"
+    ],
+    "targetWords": [
+      "flexible",
+      "motivation",
+      "feedback",
+      "routine",
+      "afford"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 150,
+    "sample": "Both methods can work, but they are very different experiences. A class gives you structure and a teacher who corrects your mistakes immediately. On the other hand, it is more expensive, and you have to fit your life around the timetable. An app is much cheaper and far more flexible, since you can practise on the bus or during a lunch break. However, it is easy to lose motivation, and an app can't really explain why your answer was wrong. Personally, I would rather combine the two. If I were advising a friend who works long hours, I'd say that a weekly class is worth paying for, provided that they also practise every day with an app or a podcast. By this time next year, a learner who follows that plan will have spent hundreds of hours with the language, and that is what really matters. It's high time we stopped asking which method is best and started asking which method suits each person. If someone's schedule is unpredictable, an app is probably the only realistic option. If they need speaking practice, a class is the obvious choice. All things considered, I'd recommend whatever keeps you studying regularly."
+  },
+  "questions": [
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "compound_adjectives",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "She is so ___ that she often forgets where she has put her keys.",
+      "options": [
+        "easy-going",
+        "strong-willed",
+        "hard-working",
+        "absent-minded"
+      ],
+      "answer": 3,
+      "explanation": "An absent-minded person forgets things easily because they are not paying attention.",
+      "explanationMn": "Absent-minded — анхаарал сарнисан тул юмаа амархан мартдаг хүн (мартамхай, сарнисан)."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "future_perfect",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "By the end of this year, I ___ (work) in this company for exactly ten years.",
+      "answers": [
+        "will have worked",
+        "will have been working"
+      ],
+      "explanation": "Use the future perfect (or the future perfect continuous) with 'by + a future time' to say that something will be completed or will have lasted a certain time by then.",
+      "explanationMn": "'By + ирээдүйн цаг'-тай хамт тухайн цагт хүртэл дуусах эсвэл үргэлжилсэн байх үйлдлийг ирээдүй төгссөн цагаар (will have worked / will have been working) илэрхийлнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "verb_patterns",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "I'll never forget ___ (meet) the president at that conference. It was an amazing day.",
+      "answers": [
+        "meeting",
+        "having met"
+      ],
+      "explanation": "'Forget + -ing' refers to forgetting a memory of something that happened. ('Forget + to + infinitive' would mean forgetting to do something.)",
+      "explanationMn": "'Forget + -ing' нь болсон явдлын дурсамжийг мартахгүй гэсэн утгатай. 'Forget + to + үйл үг' нь ямар нэг зүйлийг хийхээ мартах гэсэн өөр утгатай."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "passive_reporting",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "People say that the manager is planning to resign.",
+      "keyword": "said",
+      "answers": [
+        "The manager is said to be planning to resign.",
+        "It is said that the manager is planning to resign."
+      ],
+      "explanation": "Passive reporting structure: subject + is said + to-infinitive. For something happening now, use 'to be + -ing'.",
+      "explanationMn": "Идэвхгүй дамжуулгын бүтэц: тэмдэгдэх нэр + is said + to-үйл үг. Одоо болж буй зүйлд 'to be + -ing' хэрэглэнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "future_probability",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "With so much traffic on the motorway, we are ___ late.",
+      "options": [
+        "bound being",
+        "likely be",
+        "bound to be",
+        "probably to be"
+      ],
+      "answer": 2,
+      "explanation": "'Be bound to' + infinitive means something is certain to happen. 'Likely' needs 'to' (likely to be) or 'will probably be'.",
+      "explanationMn": "'Be bound to + үйл үг' нь ямар нэг зүйл гарцаагүй болно гэсэн утгатай. 'Likely' нь 'to' авна (likely to be)."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "unless_provided_that",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "You can borrow my laptop ___ you give it back by Monday.",
+      "answers": [
+        "provided that"
+      ],
+      "options": [
+        "provided that",
+        "unless",
+        "although",
+        "in case"
+      ],
+      "explanation": "'Provided that' means 'on condition that'. 'Unless' would mean 'if you don't', which does not make sense here.",
+      "explanationMn": "'Provided that' — 'зөвхөн … нөхцөлтэй' гэсэн утгатай. 'Unless' ('хэрэв … биш бол') энд утга зүйн хувьд тохирохгүй."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "cause_effect_linkers",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The match was cancelled ___ the heavy snow.",
+      "options": [
+        "because",
+        "as a result",
+        "consequently",
+        "owing to"
+      ],
+      "answer": 3,
+      "explanation": "'Owing to' (like 'because of') is followed by a noun phrase. 'Because' needs a clause; 'as a result' and 'consequently' begin a new sentence.",
+      "explanationMn": "'Owing to' (because of шиг) араасаа нэр үгийн хэллэг авна. 'Because' нь өгүүлбэр авна; 'as a result', 'consequently' шинэ өгүүлбэрийн эхэнд ордог."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "modals_of_deduction_past",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "The lights were off and nobody answered the door, so they ___ been at home.",
+      "options": [
+        "must",
+        "can't",
+        "should",
+        "needn't"
+      ],
+      "answer": 1,
+      "explanation": "Use 'can't have + past participle' when you are sure that something did not happen or was not true. 'Must have been at home' would contradict the evidence.",
+      "explanationMn": "Ямар нэг зүйл болоогүй гэдэгт итгэлтэй үедээ 'can't have + үйл үгийн 3-р хэлбэр' хэрэглэнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "should_have",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "She has terrible sunburn. She ___ stayed in the sun for so long.",
+      "answers": [
+        "shouldn't have",
+        "should not have",
+        "ought not to have"
+      ],
+      "explanation": "'Shouldn't have + past participle' expresses criticism or regret about a past action.",
+      "explanationMn": "'Shouldn't have + үйл үгийн 3-р хэлбэр' нь өнгөрсөн үйлдлийг шүүмжилсэн эсвэл харамссан утга илэрхийлнэ."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "reporting_verbs",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "Report the sentence with a suitable reporting verb. Use the word given.",
+      "sentence": "'I didn't take the money,' he said.",
+      "keyword": "denied",
+      "answers": [
+        "He denied taking the money.",
+        "He denied having taken the money.",
+        "He denied that he took the money.",
+        "He denied that he had taken the money."
+      ],
+      "explanation": "'Deny' is followed by the -ing form (denied taking / having taken) or by a that-clause (denied that he had taken it).",
+      "explanationMn": "'Deny' араасаа -ing хэлбэр (denied taking / having taken) эсвэл that-өгүүлбэр (denied that he had taken it) авна."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "relative_clauses_advanced",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "The colleague with ___ I share an office is extremely helpful.",
+      "answers": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "explanation": "After a preposition (with) we use 'whom' for people in a formal relative clause.",
+      "explanationMn": "Угтвар үгийн (with) дараа хүний хувьд албан ёсны харьцангуй өгүүлбэрт 'whom' хэрэглэнэ."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "participle_clauses",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "Rewrite the sentence with a participle clause. Use the word given.",
+      "sentence": "Because she felt tired, she went to bed early.",
+      "keyword": "feeling",
+      "answers": [
+        "Feeling tired, she went to bed early.",
+        "Feeling tired, she went early to bed."
+      ],
+      "explanation": "A present participle clause can replace a clause of reason when both actions have the same subject.",
+      "explanationMn": "Хоёр үйлдлийн үйлдэгч нь ижил бол шалтгааны өгүүлбэрийг одоо цагийн причастийн хэллэгээр (Feeling tired, …) орлуулж болно."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "wish_if_only",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "I wish I ___ the job offer last year. It would have changed everything.",
+      "options": [
+        "accepted",
+        "would accept",
+        "have accepted",
+        "had accepted"
+      ],
+      "answer": 3,
+      "explanation": "To express regret about the past, use 'wish + past perfect'.",
+      "explanationMn": "Өнгөрсөн үйл явдалд харамсахдаа 'wish + өнгөрсөн төгссөн цаг' хэрэглэнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "its_time_would_rather",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "It's about time you ___ (clean) your room. It's a complete mess!",
+      "answers": [
+        "cleaned"
+      ],
+      "explanation": "After 'It's (about/high) time + subject' we use the past simple, even though we mean now.",
+      "explanationMn": "'It's (about/high) time + өгүүлэгдэхүүн'-ийн дараа одоо цагийг хэлж байсан ч энгийн өнгөрсөн цаг хэрэглэнэ."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "causative_have",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "A dentist is going to check my teeth tomorrow.",
+      "keyword": "have",
+      "answers": [
+        "I am going to have my teeth checked tomorrow.",
+        "I'm going to have my teeth checked tomorrow.",
+        "Tomorrow I am going to have my teeth checked.",
+        "Tomorrow I'm going to have my teeth checked.",
+        "I am having my teeth checked tomorrow.",
+        "I'm having my teeth checked tomorrow."
+      ],
+      "explanation": "Use the causative 'have + object + past participle' when someone does a service for you.",
+      "explanationMn": "Өөр хүн танд үйлчилгээ үзүүлэхийг 'have + зүйл + үйл үгийн 3-р хэлбэр' бүтцээр илэрхийлнэ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "quantifiers",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "There are ___ people in the queue, so we'll probably have to wait a long time.",
+      "options": [
+        "a large number of",
+        "a great deal of",
+        "much",
+        "a little"
+      ],
+      "answer": 0,
+      "explanation": "'People' is countable, so use 'a large number of'. 'A great deal of', 'much' and 'a little' are used with uncountable nouns.",
+      "explanationMn": "'People' тоологдох нэр үг тул 'a large number of' хэрэглэнэ. 'A great deal of', 'much', 'a little' нь тоологддоггүй нэр үгтэй хэрэглэгдэнэ."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "advanced_comparisons",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The longer I live in this city, ___ I like it.",
+      "answers": [
+        "the more"
+      ],
+      "options": [
+        "more",
+        "the most",
+        "the more",
+        "most"
+      ],
+      "explanation": "Use 'the + comparative, the + comparative' to show that two things change together.",
+      "explanationMn": "Хоёр зүйл хамт өөрчлөгдөж байгааг 'the + харьцуулсан зэрэг, the + харьцуулсан зэрэг' бүтцээр илэрхийлнэ."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "cleft_sentences",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "Rewrite the sentence to emphasise the noise. Use the word given.",
+      "sentence": "The noise from the building site annoys me most.",
+      "keyword": "what",
+      "answers": [
+        "What annoys me most is the noise from the building site."
+      ],
+      "explanation": "A 'what-cleft' sentence puts the important information at the end: What annoys me most is …",
+      "explanationMn": "'What' бүхий cleft өгүүлбэр нь чухал мэдээллийг төгсгөлд нь тавьдаг: What annoys me most is …"
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "personality_phrasal_verbs",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "My brother really ___ our dad. He has the same laugh and the same sense of humour.",
+      "options": [
+        "looks up to",
+        "puts up with",
+        "gets on with",
+        "takes after"
+      ],
+      "answer": 3,
+      "explanation": "'Take after' means to be similar to an older relative in appearance or character.",
+      "explanationMn": "Take after — гадаад төрх, зан чанараараа эцэг эх, төрөл садангийнхаа хэн нэгэнтэй төстэй байх."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "learning_phrasal_verbs",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "I studied French at school, but I need to ___ up on it before our trip to Paris.",
+      "answers": [
+        "brush",
+        "swot",
+        "bone"
+      ],
+      "explanation": "To 'brush up on' a skill means to improve something you used to know well.",
+      "explanationMn": "'Brush up on' — өмнө сурсан мэдлэг, чадвараа сэргээн сайжруулах."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "productivity",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "Stop ___! If you keep delaying the report, you'll have to work all weekend.",
+      "options": [
+        "multitasking",
+        "procrastinating",
+        "delegating",
+        "prioritising"
+      ],
+      "answer": 1,
+      "explanation": "To procrastinate is to keep delaying something that you should do.",
+      "explanationMn": "Procrastinate — хийх ёстой зүйлээ байнга хойш тавих."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "artificial_intelligence",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The streaming service uses an ___ to recommend films based on what you have watched before.",
+      "answers": [
+        "algorithm"
+      ],
+      "options": [
+        "archive",
+        "avatar",
+        "algorithm",
+        "antenna"
+      ],
+      "explanation": "An algorithm is a set of rules that a computer follows to solve a problem or make a decision.",
+      "explanationMn": "Algorithm — компьютер асуудал шийдэх, шийдвэр гаргахдаа дагадаг дүрмийн цогц, алгоритм."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "climate_sustainability",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "Some airlines now let passengers ___ their carbon emissions by paying for tree-planting projects.",
+      "answers": [
+        "offset"
+      ],
+      "explanation": "To offset emissions means to balance them by doing something that reduces carbon elsewhere.",
+      "explanationMn": "Offset — ялгарсан хийг өөр газар бууруулах үйлдлээр нөхөх, тэнцүүлэх.",
+      "options": [
+        "offset",
+        "release",
+        "delay",
+        "adopt"
+      ]
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "medicine",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "Some patients experienced mild ___, such as headaches, after taking the new medicine.",
+      "options": [
+        "side effects",
+        "diagnoses",
+        "prescriptions",
+        "allergies"
+      ],
+      "answer": 0,
+      "explanation": "Side effects are unwanted reactions that a medicine can cause in addition to its main effect.",
+      "explanationMn": "Side effects — эмийн үндсэн үйлчилгээнээс гадна гарах хүсээгүй гаж нөлөө."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "business",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The two rival companies agreed to ___ and became one of the largest firms in the country.",
+      "answers": [
+        "merge"
+      ],
+      "options": [
+        "resign",
+        "invest",
+        "merge",
+        "compete"
+      ],
+      "explanation": "When two companies merge, they join together to form one company.",
+      "explanationMn": "Merge — хоёр компани нэгдэж нэг компани болох."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "negotiation",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The two companies spent months trying to ___ a deal that would suit both sides.",
+      "answers": [
+        "negotiate"
+      ],
+      "options": [
+        "narrate",
+        "negotiate",
+        "nominate",
+        "nurture"
+      ],
+      "explanation": "To negotiate a deal means to discuss it until both sides agree on the terms.",
+      "explanationMn": "Negotiate — хоёр тал нөхцөлөө тохиролцох хүртлээ ярилцан хэлэлцэх."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "arts_reviews",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The film's ___ is simple: a young chef tries to save her family's restaurant.",
+      "answers": [
+        "plot",
+        "storyline",
+        "premise"
+      ],
+      "explanation": "The plot (or storyline) is the series of events that make up the story of a film or book.",
+      "explanationMn": "Plot (storyline) — кино, номын үйл явдлын өрнөл."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "relationships_conflict",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "It took years for the two sisters to ___ after their argument about the inheritance.",
+      "options": [
+        "resolve",
+        "retreat",
+        "respond",
+        "reconcile"
+      ],
+      "answer": 3,
+      "explanation": "To reconcile means to become friendly again after a serious disagreement.",
+      "explanationMn": "Reconcile — ноцтой маргааны дараа дахин эвлэрэх, найрсаг харилцаатай болох."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "crime_law",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "The suspect was released because there was not enough ___ to prove that he had committed the burglary.",
+      "answers": [
+        "evidence"
+      ],
+      "options": [
+        "witness",
+        "verdict",
+        "evidence",
+        "sentence"
+      ],
+      "explanation": "Evidence is the facts or signs that show that something is true, for example that someone committed a crime.",
+      "explanationMn": "Evidence — ямар нэг зүйл үнэн гэдгийг (жишээ нь гэмт хэрэг үйлдсэнийг) нотлох баримт."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "tourism",
+      "difficulty": 3,
+      "level": "B2",
+      "prompt": "Before leaving, we spent hours planning our ___: which towns to visit and where to stay each night.",
+      "answers": [
+        "itinerary"
+      ],
+      "options": [
+        "itinerary",
+        "souvenir",
+        "excursion",
+        "passport"
+      ],
+      "explanation": "An itinerary is a detailed plan of a journey, including the places you will visit.",
+      "explanationMn": "Itinerary — аяллын нарийвчилсан төлөвлөгөө, очих газруудын жагсаалт."
+    },
+    {
+      "type": "match",
+      "skill": "vocabulary",
+      "tag": "economics_trends",
+      "difficulty": 4,
+      "level": "B2",
+      "prompt": "Match each verb for describing trends with its meaning.",
+      "pairs": [
+        [
+          "to soar",
+          "to rise very quickly and by a large amount"
+        ],
+        [
+          "to plummet",
+          "to fall suddenly and by a large amount"
+        ],
+        [
+          "to level off",
+          "to stop changing and stay at a steady level"
+        ],
+        [
+          "to fluctuate",
+          "to keep changing, going up and down"
+        ]
+      ],
+      "explanation": "These verbs are used to describe changes in graphs, prices and statistics.",
+      "explanationMn": "Эдгээр үйл үгийг график, үнэ, статистикийн өөрчлөлтийг тайлбарлахад хэрэглэнэ: soar — огцом өсөх, plummet — огцом унах, level off — тогтворжих, fluctuate — хэлбэлзэх."
+    }
+  ]
+}

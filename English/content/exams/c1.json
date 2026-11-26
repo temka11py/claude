@@ -1,0 +1,1278 @@
+{
+  "level": "C1",
+  "title": "C1 level exam",
+  "reading": [
+    {
+      "id": "c1x-counting-what-counts",
+      "title": "Counting what counts",
+      "genre": "academic",
+      "text": [
+        "When the economist Simon Kuznets presented the first national income accounts to the United States Senate in 1934, he attached a warning that has been quoted ever since: the welfare of a nation, he wrote, can 'scarcely be inferred' from a measure of its income. Nearly a century later, gross domestic product, the descendant of those accounts, is the figure that governments announce, markets react to and elections are fought over. It was designed to answer a narrow question, how much is being produced, and it has been promoted, largely by default, to answer a far larger one: how well are we doing?",
+        "The mismatch is not difficult to illustrate. GDP counts what is bought and sold, so an unpaid parent caring for a child adds nothing to it, while a paid nursery adds a great deal. A flood that destroys a town raises GDP once the rebuilding begins; a river cleaned up by volunteers does not. A country that fells its forests records the timber as income but never records the loss of the forest as a cost. None of this means that GDP is dishonest. It means that it is silent on much of what people care about, and that silence is easily mistaken for absence.",
+        "Attempts to fill the gap have multiplied. One approach, tried by researchers in the (invented) republic of Verdane, is to ask people directly. Over six years the team surveyed some 9,000 adults in twelve regions about their satisfaction with life, and set the results beside regional income. Satisfaction rose steeply with income among poorer households but flattened among richer ones, a pattern which, the authors cautiously suggest, may reflect the fact that money matters most when it buys security. They are careful to add that the survey cannot show whether income raises satisfaction or whether satisfied people simply earn more.",
+        "Critics of such surveys have several objections, and they are not trivial. People in different cultures describe their feelings in different ways, so that a score of seven may mean quite different things in different places. Respondents also adapt: someone who has lived in difficult conditions for years may report contentment because expectations have adjusted, which is hardly a reason for policymakers to relax. Composite indices, which combine health, education and income into a single score, face a different difficulty. Every such index embodies a judgement about how much each ingredient matters, yet the weights are usually chosen by a small group of experts and presented as though they were technical facts.",
+        "The temptation, then, is to conclude that no alternative to GDP is any better, and that its flaws are the price of a simple, comparable number. That conclusion is too comfortable. The realistic aim is not to find a better single figure but to abandon the idea that one is enough. A dashboard of a dozen indicators, covering health, environment, security and the distribution of income as well as output, would be harder to summarise in a headline, but it would make the trade-offs visible instead of hiding them. Some countries already publish such dashboards. Whether their governments will let them shape decisions, or merely decorate them, is still an open question.",
+        "Whatever form the reform takes, one point deserves emphasis. The saying that what gets measured gets managed is usually offered as an argument for measurement. It is at least as much an argument for caution about what we choose to measure, because that choice is not a technical matter but a political one. A society that counts only output should not be surprised if output is all it ends up pursuing."
+      ],
+      "source": "Written for this course in the style of a policy-journal essay. The Kuznets quotation is from his 1934 report; the republic of Verdane and its survey are invented.",
+      "glossary": [
+        {
+          "term": "gross domestic product (GDP)",
+          "meaning": "the total value of goods and services produced in a country in a given period"
+        },
+        {
+          "term": "fell",
+          "meaning": "to cut down (a tree)"
+        },
+        {
+          "term": "composite index",
+          "meaning": "a single score made by combining several different measures"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "Which statement best summarises the writer's argument?",
+          "options": [
+            "GDP is a dishonest figure that governments ought to stop publishing altogether",
+            "Surveys of life satisfaction are too unreliable to be of any use to policymakers",
+            "GDP answers only a narrow question, so wellbeing needs several carefully chosen indicators",
+            "Poorer countries should concentrate on raising incomes before they try to measure anything else"
+          ],
+          "answer": 2,
+          "explanation": "The writer argues that GDP was built for a narrow purpose, that single replacements have their own flaws, and that a dashboard of indicators is a more realistic aim."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Kuznets himself warned that a nation's welfare could not easily be judged from its income.",
+          "answer": "true",
+          "explanation": "Paragraph 1: he wrote that welfare can 'scarcely be inferred' from a measure of income."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer says that GDP is dishonest because it ignores the loss of forests.",
+          "answer": "false",
+          "explanation": "Paragraph 2: 'None of this means that GDP is dishonest.' The problem is that it is silent on many things."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The Verdane survey showed that higher income causes greater satisfaction with life.",
+          "answer": "false",
+          "explanation": "Paragraph 3: the authors say that the survey cannot show whether income raises satisfaction or the reverse."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The Verdane researchers questioned the same 9,000 people every year for six years.",
+          "answer": "not_given",
+          "explanation": "The text says that some 9,000 adults were surveyed over six years but does not say whether they were the same people."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does the writer imply by saying that contentment reported in difficult conditions 'is hardly a reason for policymakers to relax'?",
+          "options": [
+            "Policymakers usually ignore the results of surveys, however carefully they are designed",
+            "People who live in difficult conditions rarely tell researchers the truth about their lives",
+            "Satisfaction scores are usually higher in poorer regions than they are in richer ones",
+            "Reported contentment should not be taken as proof that nothing needs to improve"
+          ],
+          "answer": 3,
+          "explanation": "The writer argues that people may adjust their expectations, so a high satisfaction score does not show that conditions are acceptable."
+        },
+        {
+          "type": "short",
+          "tag": "vocab_context",
+          "prompt": "Find a word in paragraph 4 that means 'expresses or contains as a feature'.",
+          "answers": [
+            "embodies"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why does the writer say that the weights in composite indices are 'presented as though they were technical facts'?",
+          "options": [
+            "To suggest that value judgements are being disguised as objective decisions",
+            "To show that the experts who choose the weights are poorly trained for the work they do",
+            "To argue that technical facts are generally less reliable than informed opinions are",
+            "To explain why composite indices are much easier to calculate than GDP ever was"
+          ],
+          "answer": 0,
+          "explanation": "The point is that deciding how much health or income should count is a matter of values, even though it looks like a technical choice."
+        },
+        {
+          "type": "match",
+          "tag": "main_idea",
+          "prompt": "Match each paragraph with its function in the text.",
+          "pairs": [
+            [
+              "Paragraph 2",
+              "Gives examples of what GDP leaves out"
+            ],
+            [
+              "Paragraph 3",
+              "Describes an attempt to measure wellbeing directly"
+            ],
+            [
+              "Paragraph 4",
+              "Sets out objections to the alternatives"
+            ],
+            [
+              "Paragraph 5",
+              "Proposes a realistic way forward"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the writer's attitude to the governments that already publish dashboards of indicators?",
+          "options": [
+            "Admiring, because they have finally solved the problem of measuring wellbeing",
+            "Hopeful, but doubtful that the indicators will influence decisions",
+            "Hostile, because they have abandoned GDP in favour of something less reliable",
+            "Indifferent, because the dashboards are too complicated to matter"
+          ],
+          "answer": 1,
+          "explanation": "The open question about whether dashboards will 'shape decisions, or merely decorate them' expresses hope mixed with doubt."
+        }
+      ]
+    },
+    {
+      "id": "c1x-forgotten-victories",
+      "title": "When the campaign wins",
+      "genre": "editorial",
+      "text": [
+        "Every protest movement dreams of being remembered. Few anticipate the opposite fate: being forgotten precisely because they succeeded. Consider the campaign to save Tollgate Lane, a row of Victorian shops in the (invented) town of Harrowby that was once scheduled for demolition. For two years, residents held weekly vigils, wrote some six thousand letters and, in the end, persuaded the council to protect the street. Today the shops sell coffee and second-hand books, and the thousands who walk past them each week have no idea that they exist by the accident of a stubborn few.",
+        "This is the paradox of the successful campaign. Its aim is to change the world so thoroughly that the change looks like the natural order of things. A law once passed is quickly experienced as common sense; a right once granted is soon mistaken for a right that was always there. The people who secured it are first thanked, then admired and, as the memory of the struggle fades, treated as slightly eccentric figures of whom nobody can quite say what they wanted. The achievement erases the evidence of its own difficulty.",
+        "The consequences are more than sentimental. When a victory is forgotten, so are the methods that produced it, and each new generation of campaigners starts from nothing. Historians of social movements have noted how often the same mistakes recur: the same quarrels over tactics, the same exhaustion after the first year, the same sudden collapse once the leaders are tired. Movements, it seems, suffer from institutional amnesia. A company that lost all its records every decade would be considered negligent; reform movements do it routinely.",
+        "A second consequence is subtler. If success is invisible, then the most visible campaigns are those that have failed or have not yet finished. This gives the public a distorted impression of what protest achieves. Someone who sees only unresolved conflicts, the endless marches and the unanswered petitions, may reasonably conclude that campaigning is futile, when the truth is that the successful cases have simply been absorbed into the furniture of everyday life. Cynicism, in other words, is partly a sampling error.",
+        "There is a further irony for those who do the work. Campaigners tend to measure their efforts by what is still undone, so that even a win feels provisional and the next problem arrives before the celebrations are over. Veterans of successful campaigns often describe an odd emptiness afterwards: the cause that gave their lives a shape has been settled, and the public that might once have thanked them has moved on to other concerns.",
+        "What can be done? Not a great deal, perhaps, and it would be dishonest to pretend otherwise. Plaques and anniversaries help a little, though they tend to honour the famous and forget the foot-soldiers. Better, perhaps, are the small acts of record-keeping that rarely attract attention: the local archive that accepts a box of letters, the teacher who sets a project on how the town's park was saved, the campaign that writes down what it did while its participants can still remember. These measures are unglamorous, but they have the merit of preserving the one thing that every future campaigner will need, which is evidence that it can be done.",
+        "In Harrowby, incidentally, a former organiser now gives short talks to schools about the fight for Tollgate Lane. She says that the children usually ask the same question: 'But why would anyone want to knock it down?' She takes this as her highest compliment."
+      ],
+      "source": "Written for this course as an editorial. Tollgate Lane, Harrowby and its campaign are invented.",
+      "glossary": [
+        {
+          "term": "vigil",
+          "meaning": "a period of staying in a place, often at night or in silence, to protest or to remember"
+        },
+        {
+          "term": "foot-soldier",
+          "meaning": "an ordinary member of a movement who does the routine work without recognition"
+        },
+        {
+          "term": "sampling error",
+          "meaning": "a false impression caused by looking at examples that are not typical of the whole"
+        }
+      ],
+      "questions": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main argument of the editorial?",
+          "options": [
+            "Protest movements rarely achieve their aims, however hard and however long they campaign for them",
+            "Historians should record the lives of famous campaigners far more carefully than they have done so far",
+            "Successful campaigns are forgotten, which handicaps later movements and misleads the public",
+            "Local councils ought to protect historic buildings far more often than most of them currently do"
+          ],
+          "answer": 2,
+          "explanation": "The editorial argues that success erases the memory of the struggle, with consequences for later campaigners and for public attitudes."
+        },
+        {
+          "type": "mcq",
+          "tag": "purpose",
+          "prompt": "Why does the writer begin with the example of Tollgate Lane?",
+          "options": [
+            "To argue that old shops should never be demolished",
+            "To criticise the council for acting too slowly",
+            "To show that local campaigns are more effective than national ones",
+            "To illustrate the paradox that is explained in the next paragraph"
+          ],
+          "answer": 3,
+          "explanation": "The street is a concrete case of a success that people now take for granted, which is the paradox explained in paragraph 2."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The shops on Tollgate Lane were eventually demolished.",
+          "answer": "false",
+          "explanation": "Paragraph 1: the campaign persuaded the council to protect the street, and the shops are still there."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The council gave money to the campaign to save Tollgate Lane.",
+          "answer": "not_given",
+          "explanation": "The text says only that the council was persuaded to protect the street."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The writer compares movements that forget their history with a company that would be considered negligent.",
+          "answer": "true",
+          "explanation": "Paragraph 3: 'A company that lost all its records every decade would be considered negligent; reform movements do it routinely.'"
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "In paragraph 3, which two-word phrase describes the way in which movements forget their own history?",
+          "answers": [
+            "institutional amnesia"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "vocab_context",
+          "prompt": "In paragraph 4, the phrase 'absorbed into the furniture of everyday life' suggests that successful reforms have become",
+          "options": [
+            "so familiar that people no longer notice them",
+            "unpopular with the people they were meant to help",
+            "difficult to change because they are so expensive",
+            "less important than the campaigns that preceded them"
+          ],
+          "answer": 0,
+          "explanation": "Furniture is something we stop noticing because it is always there."
+        },
+        {
+          "type": "mcq",
+          "tag": "tone",
+          "prompt": "Which best describes the writer's tone in paragraph 6?",
+          "options": [
+            "Optimistic and enthusiastic about large-scale solutions",
+            "Realistic and slightly rueful, but constructive",
+            "Angry about the way historians treat campaigners",
+            "Detached and uninterested in practical measures"
+          ],
+          "answer": 1,
+          "explanation": "The writer admits that little can be done, but still recommends small, practical steps."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does the last sentence suggest about the former organiser's feelings?",
+          "options": [
+            "She is frustrated that the children do not take the history of the campaign seriously.",
+            "She is worried that the shops on the street may be threatened with demolition again.",
+            "She is proud that the children cannot imagine the street being destroyed.",
+            "She regrets that the campaign received so little attention from the local newspapers."
+          ],
+          "answer": 2,
+          "explanation": "The children's surprise shows that the victory now seems natural, and she regards this as the best evidence of her success."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "c1x-forecast-uncertainty",
+      "title": "How to say 'probably'",
+      "kind": "lecture",
+      "context": "A university lecturer gives a talk on how probabilities are communicated to the public, and a student asks questions.",
+      "speakers": [
+        {
+          "name": "Dr Hale",
+          "voice": "female",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Ravi",
+          "voice": "male",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Dr Hale",
+          "text": "Okay, morning, everybody. We spent last week on how risk is calculated. This morning I'd like to turn to something that gets far less attention, namely how risk is communicated, and I'll begin with a deceptively simple sentence: 'There's a thirty per cent chance of rain tomorrow.'"
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Now, what does that actually mean? When researchers have put that question to the public, in a number of different countries, they get a surprising spread of answers. Some people think it will rain for thirty per cent of the day. Others think it will rain over thirty per cent of the region. Only a minority understand what the meteorologists mean, which is that on days with conditions like tomorrow's, it rains on roughly three days out of ten."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "What interests me, though, isn't the public's confusion. It's the fact that forecasters used that phrase for decades and nobody thought to check how it was being understood. The experts had a perfectly clear meaning in their heads, and they assumed it was shared. It's a classic case of what's sometimes called the curse of knowledge."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "So the problem is on the sending side, not the receiving side?"
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Largely, yes, though not entirely, as we'll see. There's a second problem, and it's rather more subtle. Imagine a forecaster who says seventy per cent, and it stays dry. Was the forecaster wrong? Plenty of people would say so."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "But a seventy per cent forecast is perfectly consistent with dry weather three times in ten. To judge a probabilistic forecast properly, you'd need to look at hundreds of them, and ask whether, of all the days forecast at seventy per cent, it rained on about seventy per cent of them. That's called calibration, and good forecasters are well calibrated."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Sorry, can I just check something? If the public judges each forecast on its own, doesn't that tempt forecasters to be less honest? Like, always saying a hundred per cent or zero, so that they can't be accused of being wrong?"
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "That's a very good question, and it's exactly the incentive problem. In fact, there's some evidence, though I should stress that it comes from a limited number of studies, so I'd treat it with caution, that certain commercial forecasters exaggerate the chance of rain. It's sometimes called a wet bias, and the reasoning is that people are far angrier about a ruined picnic than they are delighted by a pleasant surprise."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Public weather services, which are judged on their accuracy over time, tend to be better calibrated. So, what's the lesson? There are three things I'd like you to take away."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Firstly, always say what the percentage refers to. 'Thirty per cent of days like this one' is clearer than just 'thirty per cent'."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Secondly, use natural frequencies rather than percentages where you can. Saying 'three out of ten' instead of 'thirty per cent' has been found to improve understanding quite consistently, and that's true in medicine too, where doctors and patients alike misread risk figures."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "And thirdly, and this is the one I think is most neglected, say how sure you are of your own estimate. A forecast of thirty per cent based on decades of data is a very different animal from thirty per cent produced by a new model that's never been tested."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Doesn't telling people about the uncertainty just make them trust you less?"
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "That's the common fear, and, interestingly, the evidence I know of points the other way. In an experiment I'll describe next week, people who were told the range of possible outcomes trusted the forecaster more after the forecast turned out wrong, presumably because the forecaster had never promised certainty in the first place."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Now, one caveat. All of this assumes that the audience wants the information. If I'm deciding whether to take an umbrella, I don't want a lecture on calibration; I want a simple recommendation. So the real skill is layering: a clear headline for people in a hurry, and the fuller picture for those who want it."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Like a headline and then the small print, but the small print is actually readable."
+        },
+        {
+          "speaker": "Dr Hale",
+          "text": "Exactly that. Right, before you go: the two papers on the reading list are due for next week, and please bring along one example of a risk statement from the news that you think is badly worded. Thank you."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the lecture mainly about?",
+          "options": [
+            "How weather forecasts are produced by meteorologists using computer models",
+            "Why commercial weather forecasters are consistently less accurate than public services are",
+            "Why people misunderstand probabilities and how experts could communicate them better",
+            "How to calculate the risk of rain more accurately than meteorologists do at present"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is the lecturer's attitude to the evidence for a 'wet bias'?",
+          "options": [
+            "She is completely convinced that it is true and says it should be widely known.",
+            "She considers it a serious scandal that ought to be investigated without any delay.",
+            "She thinks that it has probably been invented by members of the public themselves.",
+            "She finds it interesting but warns that it should be treated with caution."
+          ],
+          "answer": 3
+        }
+      ],
+      "detail": [
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "According to the meteorologists' meaning, in conditions like tomorrow's it rains on roughly ___ days out of ten.",
+          "answers": [
+            "three",
+            "3"
+          ]
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What does the lecturer mean by 'calibration'?",
+          "options": [
+            "Whether forecasts are published in a form that ordinary people find clear and simple",
+            "Whether events forecast at a given probability happen about that often",
+            "Whether any single forecast turns out to be right or wrong on the day itself",
+            "Whether the forecasters have been properly trained by the public weather service"
+          ],
+          "answer": 1,
+          "explanation": "Of all the days forecast at seventy per cent, it should rain on about seventy per cent of them."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The lecturer says that a seventy per cent forecast is proved wrong if the day stays dry.",
+          "answer": "false",
+          "explanation": "She says that a seventy per cent forecast is 'perfectly consistent with dry weather three times in ten'."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Commercial forecasters earn more money than public weather services.",
+          "answer": "not_given",
+          "explanation": "The lecturer compares their calibration, not their income."
+        },
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What is the lecturer's third recommendation?",
+          "options": [
+            "Always say what the percentage refers to.",
+            "Use natural frequencies instead of percentages.",
+            "Give a short headline before the full explanation.",
+            "Say how confident you are in the estimate itself."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "How does the lecturer respond to the fear that admitting uncertainty makes people distrust you?",
+          "options": [
+            "She agrees that it is a serious danger and advises forecasters to avoid it.",
+            "She says that the evidence she knows suggests the opposite.",
+            "She says that nobody has ever carried out a proper study of the question.",
+            "She advises forecasters to avoid the subject of uncertainty wherever possible."
+          ],
+          "answer": 1,
+          "explanation": "She says the evidence she knows of 'points the other way': people trusted the forecaster more after a wrong forecast."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What does the lecturer ask the students to bring next week?",
+          "answers": [
+            "risk statement",
+            "badly worded risk statement",
+            "an example of a badly worded risk statement"
+          ],
+          "match": "keywords"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "the curse of knowledge",
+          "meaning": "the difficulty of imagining that other people do not know what you know"
+        },
+        {
+          "phrase": "a very different animal",
+          "meaning": "something of a completely different kind, even though it looks similar"
+        },
+        {
+          "phrase": "I'd treat it with caution",
+          "meaning": "I wouldn't rely on it too heavily, because it may not be reliable"
+        }
+      ]
+    },
+    {
+      "id": "c1x-museum-fees",
+      "title": "Should museums be free?",
+      "kind": "debate",
+      "context": "A chair and two speakers (all invented) debate the motion that national museums should be free to enter.",
+      "speakers": [
+        {
+          "name": "Nadia",
+          "voice": "female",
+          "accent": "en-CA"
+        },
+        {
+          "name": "Gareth",
+          "voice": "male",
+          "accent": "en-GB"
+        },
+        {
+          "name": "Priya",
+          "voice": "female",
+          "accent": "en-IN"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Nadia",
+          "text": "Good evening, and welcome to tonight's debate. The motion is: 'This house believes that national museums should be free to enter.' Speaking for the motion is Gareth Lloyd, a former museum director. Against is Dr Priya Nair, an economist who advises cultural organisations. Gareth, you have the floor."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Thank you. I'll begin with a principle and then move on to evidence. The principle is that a nation's collections belong to its citizens. They were gathered, in large part, with public money and public authority. To charge people to see their own heritage is, I'd argue, a little like charging them to enter a library full of their own books."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Now, the evidence. In the country I'm describing, visitor numbers rose by more than half within a year of free entry being introduced. Critics predicted that the newcomers would be the same affluent people, simply coming more often, and that was partly true. But the biggest increases were among families on modest incomes and among young adults. A fee, even a modest one, is a barrier. Free entry removes it."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thank you, Chair. May I begin by agreeing with Gareth on one thing: access matters. Where we part company is on how best to secure it. My argument is simply this: nothing is free. Someone pays, and under a free-entry policy it's the taxpayer, including the many taxpayers who never set foot in a museum."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Let me give you a figure. In a typical national museum, entry fees bring in about nine million pounds a year, roughly a fifth of the budget. Abolish them, and either the government replaces that money, taking it from hospitals or schools, or the museum cuts back, which means fewer exhibitions, less conservation and shorter opening hours. Free admission that comes with half the galleries closed isn't much of a gift."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "Might I respond to that? The comparison with hospitals is a false dichotomy. We don't ask whether parks or libraries should be funded at the expense of hospitals. Culture is a public good, rather like clean air: the benefits reach well beyond the people standing in front of the paintings. Cities with thriving museums attract businesses, students and visitors who spend money elsewhere."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I accept that, to a degree. But that argument supports public funding, not free admission. And the tourists, who account for much of the queue, can perfectly well afford a ticket. A sensible compromise is free entry for residents and for children, and a charge for everyone else. Several countries already do just that."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "In theory, yes. In practice, you need ticket offices, proof of residence and staff to check it. The administration swallows a good share of the revenue. And there's something faintly corrosive about asking visitors to prove that they belong."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'd say that's overstated. Museums already have ticketing systems, and a digital pass costs very little to run. What's more, there's a view that people value more highly what they've paid for, even if it's only a little."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "With respect, that's precisely the kind of claim that sounds plausible but doesn't survive scrutiny. Nobody values a public park less because they didn't pay at the gate."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Let me bring in a question from the floor. If a museum can't afford both, which should come first: free entry, or the quality of the collection?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "For me, the collection, without hesitation. A free museum with crumbling galleries is a false economy."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "And for me, it depends what the museum is for. If the aim is a museum for everybody, then access has to come first, because a collection that only some people can see is only half used. But I'd concede that the funding has to be guaranteed, and that's where governments have too often been careless."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thank you. Closing statements now, and briefly, please. Priya?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "To sum up: we all want museums that are open to everyone. The question is whether the best way to achieve that is to give up a fifth of the budget. I say it isn't. Target the help where it's needed, and keep the money."
+        },
+        {
+          "speaker": "Gareth",
+          "text": "And I'd say this. A fee is a small cost to each person, but it sends a large message to all of them: that this place isn't quite yours. Take the fee away, fund the museums properly, and let the public decide what they're worth."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thank you both. Members of the audience, you may now vote."
+        }
+      ],
+      "gist": [
+        {
+          "type": "mcq",
+          "tag": "main_idea",
+          "prompt": "What is the main issue that the speakers disagree about?",
+          "options": [
+            "Whether new museums should be built in more of the country's towns",
+            "Whether museums should be run by economists instead of curators",
+            "Whether tourists should be allowed to enter national museums at all",
+            "Whether national museums should charge their visitors an entry fee"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "mcq",
+          "tag": "attitude",
+          "prompt": "What is Gareth's attitude to the idea of free entry for residents only?",
+          "options": [
+            "He accepts that it could work in theory but doubts that it is practical.",
+            "He thinks it is a perfect solution that every museum should adopt immediately.",
+            "He believes that it would be against the law in most countries.",
+            "He refuses to discuss it because he considers the matter closed."
+          ],
+          "answer": 0
+        }
+      ],
+      "detail": [
+        {
+          "type": "mcq",
+          "tag": "detail",
+          "prompt": "What is Priya's main objection to free entry?",
+          "options": [
+            "Visitors do not value what they do not pay for, so they will treat it badly.",
+            "Museums would become so crowded that visitors could no longer enjoy the exhibits.",
+            "Someone has to pay, so money is taken from elsewhere or services are cut.",
+            "Tourists would no longer want to visit national museums if entry were free."
+          ],
+          "answer": 2,
+          "explanation": "She says that 'nothing is free': either the government finds the money elsewhere or the museum cuts exhibitions, conservation and opening hours."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Gareth admits that wealthy visitors benefited to some extent from free entry.",
+          "answer": "true",
+          "explanation": "He says that the critics' prediction about the same affluent people 'was partly true'."
+        },
+        {
+          "type": "gap",
+          "tag": "detail",
+          "prompt": "According to Priya, entry fees bring in roughly a ___ of the museum's budget.",
+          "answers": [
+            "fifth",
+            "a fifth",
+            "one fifth",
+            "20%",
+            "20 per cent",
+            "twenty per cent",
+            "20 percent",
+            "twenty percent"
+          ]
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "Priya rejects the idea of free entry for children.",
+          "answer": "false",
+          "explanation": "She proposes free entry for residents and for children as a compromise."
+        },
+        {
+          "type": "mcq",
+          "tag": "inference",
+          "prompt": "What does Gareth imply when he says that there is 'something faintly corrosive about asking visitors to prove that they belong'?",
+          "options": [
+            "Checking residence would cost too much for most of the museums involved to bear.",
+            "Residence checks would slowly damage the welcoming spirit of a public museum.",
+            "Visitors would simply refuse to show their documents to the museum staff on duty.",
+            "Museum staff are not properly trained to check documents of that kind."
+          ],
+          "answer": 1,
+          "explanation": "'Corrosive' suggests a gradual harmful effect; the harm is to the feeling that the museum belongs to everyone."
+        },
+        {
+          "type": "tfng",
+          "tag": "detail",
+          "prompt": "The audience voted in favour of the motion.",
+          "answer": "not_given",
+          "explanation": "The debate ends just as the audience is invited to vote; the result is not given."
+        },
+        {
+          "type": "short",
+          "tag": "detail",
+          "prompt": "What does Priya call 'a false economy'?",
+          "answers": [
+            "a free museum with crumbling galleries",
+            "free museum with crumbling galleries",
+            "crumbling galleries"
+          ],
+          "match": "keywords"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "you have the floor",
+          "meaning": "it is your turn to speak"
+        },
+        {
+          "phrase": "where we part company",
+          "meaning": "the point at which our opinions begin to differ"
+        },
+        {
+          "phrase": "doesn't survive scrutiny",
+          "meaning": "turns out to be weak when it is examined carefully"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "id": "c1x-bus-report",
+    "type": "report",
+    "prompt": "You are an analyst at the council of the (invented) town of Aldwick. The council ran a one-year pilot of free bus travel for under-18s. Write a report of 280–320 words for the council's transport committee. Summarise the findings, evaluate how far they support extending the scheme, and make a recommendation. Use an impersonal, professional style, precise data language and appropriate hedging.\n\nFindings of the pilot:\n- Journeys by under-18s rose from 410,000 to 590,000.\n- In a survey of 600 teenagers, 31% said they now make journeys that they would not have made before, and 12% said they are no longer driven to school.\n- On the routes most used by teenagers, punctuality fell from 91% to 86%.\n- The net cost to the council was £1.2 million.\n- No data were collected on car use or on journeys by people over 18.",
+    "register": "professional",
+    "minWords": 280,
+    "maxWords": 320,
+    "points": [
+      "A clear structure with headings: introduction, findings, evaluation, recommendation",
+      "Accurate data language (a rise of roughly 44 per cent; five percentage points)",
+      "A hedged evaluation of what the data can and cannot show (the data suggest, may, is not sufficient to confirm)",
+      "Reference to missing evidence and the limits of the survey",
+      "A recommendation with a conditional commitment (provided that…, Should the evidence…)"
+    ],
+    "phrases": [
+      "This report evaluates…",
+      "an increase of roughly… per cent",
+      "a fall of five percentage points",
+      "The data suggest that…, although they do not show…",
+      "should be treated with caution",
+      "It is recommended that the committee approve…",
+      "Should the evidence show…, …"
+    ],
+    "targetWords": [
+      "representative",
+      "attributable",
+      "discrepancy",
+      "outlay",
+      "unintended consequences",
+      "interim",
+      "feasibility"
+    ],
+    "sample": "Introduction\nThis report evaluates the findings of the year-long free bus travel scheme for under-18s in Aldwick and recommends whether it should be extended.\n\nFindings\nJourneys made by under-18s rose from 410,000 to 590,000, an increase of roughly 44 per cent. In a survey of 600 teenagers, 31 per cent said that they now make journeys they would not previously have made, and 12 per cent reported that they are no longer driven to school. Against this, punctuality on the busiest routes fell from 91 to 86 per cent, a fall of five percentage points. The net cost to the council was £1.2 million.\n\nEvaluation\nThe data suggest that the scheme has widened young people's mobility, although they do not show how many of the additional journeys replaced walking or cycling rather than car trips. The survey figure of 12 per cent, drawn from only 600 respondents, is encouraging but should be treated with caution, since the sample may not be representative. Similarly, the decline in punctuality is probably attributable, at least in part, to overcrowding, but the available evidence is not sufficient to confirm this. A further limitation is that the pilot lasted only one year, so seasonal and one-off effects cannot be ruled out. As no information was collected on car use or on travel by older residents, the wider benefits remain uncertain.\n\nRecommendation\nIt is recommended that the scheme be extended for a further year, provided that the council uses that time to gather the missing data and adds services on the most crowded routes. Should the evidence then show a significant reduction in car journeys, a permanent scheme could be justified. Should it not, the money might be better spent elsewhere.\n\nThe committee is therefore asked to approve the extension at its next meeting."
+  },
+  "speaking": {
+    "id": "c1x-learning-to-learn",
+    "type": "debate",
+    "prompt": "The motion is: 'Schools should spend less time teaching facts and more time teaching students how to learn.' You are speaking for the motion. Make your case for about two minutes. Anticipate the strongest objection to your position and rebut it, concede one point in order to strengthen your argument, and use at least two rhetorical devices (for example a tricolon, antithesis or a rhetorical question).",
+    "points": [
+      "A clear opening that states your position and your main claim",
+      "Two supporting arguments, one with a concrete example",
+      "The strongest objection (for example, that you cannot think critically without knowledge) and your rebuttal",
+      "A purposeful concession (Admittedly…, It is true that…, but…)",
+      "A memorable close that uses a rhetorical device"
+    ],
+    "phrases": [
+      "I'd like to make a simple case…",
+      "It would be easy to assume that…, but…",
+      "My opponents will say that…; however, …",
+      "I'll grant that…, but that does not mean…",
+      "Not only…, but…",
+      "So the question is not whether…, but how…"
+    ],
+    "targetWords": [
+      "premise",
+      "concede",
+      "rebuttal",
+      "specious",
+      "proponent",
+      "rhetoric",
+      "tenable"
+    ],
+    "prepSeconds": 90,
+    "speakSeconds": 150,
+    "sample": "I'd like to make a simple case. Facts expire; the ability to learn does not. A student who leaves school with a head full of dates and formulae has a store that begins to age on the day she graduates, whereas a student who leaves knowing how to find, test and remember new information has something that grows with every year. My first argument is therefore one of time: the world changes faster than any syllabus. My second is one of fairness. Students with educated parents pick up learning habits at home, so if school teaches only content, the gap between them and everyone else simply widens. Teaching how to learn is the most democratic thing a school can do. Now, my opponents will say that you cannot think critically about a subject you know nothing about, and I'll grant that they are right. But that does not mean we must choose between knowledge and skill; it means that the best way to teach skill is through content, and that is exactly my point. The question is not whether schools should teach facts, but what they should teach them for. Should it be for the exam, for the next week, or for life? Give students the habit of curiosity, the discipline of practice and the humility to be corrected, and they will acquire every fact they need. Teach facts alone, and they will forget them. Teach them how to learn, and they will never stop."
+  },
+  "questions": [
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "discourse_markers",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The policy has been widely praised. ___, it has failed to reach the poorest households, which was its main aim.",
+      "answers": [
+        "That said"
+      ],
+      "options": [
+        "By the way",
+        "That said",
+        "As a result",
+        "In other words"
+      ],
+      "explanation": "'That said' introduces a qualification or contrast to what has just been stated. 'As a result' would suggest a consequence, and 'in other words' a restatement."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "subjunctive",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The committee insisted that the chairman ___ (resign) with immediate effect.",
+      "answers": [
+        "resign",
+        "should resign"
+      ],
+      "explanation": "After verbs of insisting, recommending or demanding, the mandative subjunctive uses the bare infinitive (he resign). British English often uses 'should resign' instead."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "nominalisation",
+      "difficulty": 5,
+      "level": "C1",
+      "prompt": "Which sentence expresses the idea 'People no longer trust politicians because politicians keep breaking their promises' in the most compact and formal way?",
+      "options": [
+        "People have stopped trusting politicians, who go on breaking their promises all the time.",
+        "Politicians keep on breaking promises, and that is why people have lost their trust in them.",
+        "People's loss of trust comes from the fact that politicians are always breaking promises.",
+        "Politicians' repeated failure to keep their promises has eroded public trust."
+      ],
+      "answer": 3,
+      "explanation": "Nominalisation packs the actions into noun phrases ('repeated failure to keep their promises', 'public trust') so that one clause carries the whole idea."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "cleft_sentences",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Rewrite the sentence beginning with the word given.",
+      "sentence": "I admired her honesty most.",
+      "keyword": "What",
+      "answers": [
+        "What I admired most was her honesty.",
+        "What I admired most about her was her honesty.",
+        "What I most admired was her honesty.",
+        "What I most admired about her was her honesty."
+      ],
+      "explanation": "A wh-cleft (What I admired most was ...) puts the new or important information at the end of the sentence for emphasis."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "data_language",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The proportion of households with broadband rose from 62% to 71%, an increase of nine percentage ___.",
+      "answers": [
+        "points"
+      ],
+      "explanation": "A change between two percentages is described in percentage points. An increase of nine per cent would be a different figure (about 5.6 points)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "academic_hedging",
+      "difficulty": 5,
+      "level": "C1",
+      "prompt": "A study of 40 patients found that those who walked daily recovered slightly faster. Which conclusion is best supported by this evidence?",
+      "options": [
+        "Daily walking may be associated with somewhat faster recovery, although the sample is small.",
+        "Daily walking speeds up recovery in all patients and should therefore be prescribed routinely.",
+        "Daily walking is the single most effective way for any patient to recover from an illness.",
+        "Daily walking has no real effect on how quickly patients recover from an illness."
+      ],
+      "answer": 0,
+      "explanation": "A small sample and a slight difference justify only a cautious claim: 'may be associated with', 'somewhat', and an acknowledgement of the limitation."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "impersonal_structures",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Rewrite the sentence so that it means the same. Use the word given.",
+      "sentence": "People believe that the manuscript dates from the twelfth century.",
+      "keyword": "believed",
+      "answers": [
+        "The manuscript is believed to date from the twelfth century.",
+        "The manuscript is believed to date back to the twelfth century.",
+        "The manuscript is believed to be from the twelfth century."
+      ],
+      "explanation": "The impersonal passive (is believed to + infinitive) puts the topic first and leaves the source of the belief unstated."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "evaluating_evidence",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The figures ___ the claim that the policy reduced crime, since crime had already begun to fall before it was introduced.",
+      "answers": [
+        "fail to support"
+      ],
+      "options": [
+        "lend weight to",
+        "corroborate",
+        "fail to support",
+        "are consistent with"
+      ],
+      "explanation": "If the trend began before the policy, the data do not back up the claim: they 'fail to support' it. The other options all express support."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "speculation",
+      "difficulty": 5,
+      "level": "C1",
+      "prompt": "Rewrite the sentence beginning with the word given.",
+      "sentence": "If the law were passed, many small firms would close.",
+      "keyword": "Were",
+      "answers": [
+        "Were the law to be passed, many small firms would close.",
+        "Were the law to pass, many small firms would close.",
+        "Were the law passed, many small firms would close."
+      ],
+      "explanation": "In formal speculation, 'were' + subject (+ to-infinitive) replaces 'if': Were the law to pass, ..."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "fronting",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "___, the two sides could not agree on a wording that both could accept.",
+      "options": [
+        "Try as they might",
+        "Try as might they",
+        "Trying as they might",
+        "As they might try"
+      ],
+      "answer": 0,
+      "explanation": "'Try as they might' is a fixed concessive structure meaning 'however hard they tried'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "participle_clauses",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Having been warned about the flood, ___.",
+      "options": [
+        "the village was evacuated by the council",
+        "the villagers left before dawn",
+        "the river rose overnight",
+        "the evacuation began quickly"
+      ],
+      "answer": 1,
+      "explanation": "The subject of the main clause must be the person or people who were warned. 'The village', 'the river' and 'the evacuation' were not warned, so they would create a dangling participle."
+    },
+    {
+      "type": "transform",
+      "skill": "grammar",
+      "tag": "reporting",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Report the statement using the verb given.",
+      "sentence": "'I did not know about the payments,' the minister said.",
+      "keyword": "denied",
+      "answers": [
+        "The minister denied knowing about the payments.",
+        "The minister denied having known about the payments.",
+        "The minister denied any knowledge of the payments.",
+        "The minister denied having any knowledge of the payments."
+      ],
+      "explanation": "'Deny' is followed by an -ing form (denied knowing / having known) or by a noun phrase (denied any knowledge of)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "negotiation_language",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "In a negotiation, which is the most tactful way of declining an offer?",
+      "options": [
+        "We simply can't agree to that, and there is really no point in discussing it any further.",
+        "That offer is not acceptable to us, so you will need to come back with something much better.",
+        "I'm afraid we couldn't accept that at this stage, but we'd be glad to explore alternatives.",
+        "No. We have already told you several times what our position is, and it has not changed."
+      ],
+      "answer": 2,
+      "explanation": "The tactful refusal softens the message ('I'm afraid', 'couldn't', 'at this stage') and keeps the discussion open by offering to explore alternatives."
+    },
+    {
+      "type": "gap",
+      "skill": "grammar",
+      "tag": "nuance_qualification",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The performance was impressive, ___ occasionally overwrought.",
+      "answers": [
+        "albeit"
+      ],
+      "options": [
+        "despite",
+        "whereas",
+        "unless",
+        "albeit"
+      ],
+      "explanation": "'Albeit' introduces a qualifying phrase or adjective, meaning 'although it was'. 'Despite' needs a noun, 'whereas' needs a full clause and 'unless' introduces a condition."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "synthesis_language",
+      "difficulty": 5,
+      "level": "C1",
+      "prompt": "Source A says that hospital waiting times have grown because of staff shortages. Source B says that they have grown because of an ageing population. Which sentence synthesises the two sources most effectively?",
+      "options": [
+        "Source A is right and Source B is wrong, because staff shortages are the only real cause of the problem in hospitals.",
+        "Although A blames staffing and B blames demography, the explanations are compatible and may reinforce each other.",
+        "Both sources discuss hospital waiting times, and each of them offers one possible cause for the increase in them.",
+        "The sources contradict each other completely, so it is impossible to say anything useful about why waiting times grew."
+      ],
+      "answer": 1,
+      "explanation": "Synthesis does not just list sources or choose one; it relates them, here by recognising that the explanations are not mutually exclusive."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "formal_proposals",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Which sentence expresses a conditional commitment most appropriately in a formal proposal?",
+      "options": [
+        "We'll go ahead as soon as you give us all the money we asked for, and not before then.",
+        "We might maybe finish the first phase by March, if everything goes fine for us.",
+        "The first phase will be finished by March no matter what problems may happen along the way.",
+        "Subject to approval of the full budget, the team will complete phase one by March."
+      ],
+      "answer": 3,
+      "explanation": "'Subject to' is the standard formal way of making a commitment depend on a condition. The other options are too informal, too vague or too absolute."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "tag": "rhetorical_devices",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "'We choose evidence over anecdote, and patience over panic.' Which rhetorical device is used most clearly in this sentence?",
+      "options": [
+        "hyperbole",
+        "understatement",
+        "antithesis",
+        "rhetorical question"
+      ],
+      "answer": 2,
+      "explanation": "Antithesis sets contrasting ideas (evidence / anecdote, patience / panic) side by side in parallel structure."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "language_communication",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The report said that four hundred workers had been 'released to pursue other opportunities'. This phrase is a ___ for being dismissed.",
+      "options": [
+        "neologism",
+        "loanword",
+        "euphemism",
+        "understatement"
+      ],
+      "answer": 2,
+      "explanation": "A euphemism is a mild or indirect expression used instead of one that sounds harsh."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "ethics",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The minister was ___ of any wrongdoing after the inquiry found no evidence against her.",
+      "answers": [
+        "exonerated"
+      ],
+      "options": [
+        "exonerated",
+        "condemned",
+        "complicit",
+        "reprehensible"
+      ],
+      "explanation": "To exonerate someone is to officially declare that they are not guilty or not to blame."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "philosophy",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Someone who argues that our choices are entirely fixed by earlier causes, leaving no room for free will, is defending ___.",
+      "options": [
+        "scepticism",
+        "determinism",
+        "reciprocity",
+        "humility"
+      ],
+      "answer": 1,
+      "explanation": "Determinism is the belief that all events, including human actions, are the necessary result of earlier causes."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "economics",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Because the figures included a few extreme ___, the average was misleading, and the median gave a fairer picture.",
+      "answers": [
+        "outliers"
+      ],
+      "options": [
+        "quintiles",
+        "baselines",
+        "levies",
+        "outliers"
+      ],
+      "explanation": "Outliers are values that lie far from the rest of the data and can distort an average."
+    },
+    {
+      "type": "match",
+      "skill": "vocabulary",
+      "tag": "research_methods",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "confounding variable",
+          "an unmeasured factor that influences both of the things being compared"
+        ],
+        [
+          "cohort",
+          "a group of people followed over a period of time in a study"
+        ],
+        [
+          "spurious",
+          "appearing to be genuine or significant, but actually not"
+        ],
+        [
+          "reproducible",
+          "able to give the same result when other researchers repeat it"
+        ]
+      ]
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "strong_collocations",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The new regulation could have far-___ consequences for small businesses.",
+      "answers": [
+        "reaching"
+      ],
+      "explanation": "'Far-reaching' is a strong collocation: far-reaching consequences, changes or implications."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "social_change",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "A growing ___ of public support for reform eventually forced the government to act.",
+      "options": [
+        "upheaval",
+        "groundswell",
+        "disenfranchisement",
+        "precedent"
+      ],
+      "answer": 1,
+      "explanation": "A groundswell is a gradual build-up of public feeling or opinion."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "negotiation",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "After months of ___, the talks collapsed because neither side would move from its position.",
+      "answers": [
+        "stalemate"
+      ],
+      "options": [
+        "leeway",
+        "settlement",
+        "fallback",
+        "stalemate"
+      ],
+      "explanation": "A stalemate is a situation in which neither side can make progress."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocabulary",
+      "tag": "arts_criticism",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "If a critic calls a novel 'derivative', she means that it",
+      "options": [
+        "borrows heavily from other works without adding anything new",
+        "is so original that most readers find it difficult to follow",
+        "is deliberately shocking in order to attract attention",
+        "contains too many characters and too many separate plots"
+      ],
+      "answer": 0,
+      "explanation": "Derivative work is copied from, or too closely based on, earlier work."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "word_formation",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Public-health officials are alarmed by the rising ___ (prevalent) of the disease in coastal towns.",
+      "answers": [
+        "prevalence"
+      ],
+      "explanation": "The noun from 'prevalent' is 'prevalence': the proportion of a population affected at a given time."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "decision_making",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The board decided to ___ the expansion plan until market conditions improved.",
+      "answers": [
+        "shelve"
+      ],
+      "options": [
+        "ratify",
+        "procure",
+        "shelve",
+        "earmark"
+      ],
+      "explanation": "To shelve a plan is to postpone it or stop work on it, usually without a fixed date to resume."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "debate",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Her ___ reply, which dismissed a serious question in a single sentence, annoyed the audience.",
+      "answers": [
+        "glib"
+      ],
+      "options": [
+        "glib",
+        "grudging",
+        "impassioned",
+        "vehement"
+      ],
+      "explanation": "A glib answer is smooth and quick but shows little real thought or sincerity."
+    },
+    {
+      "type": "words",
+      "skill": "vocabulary",
+      "tag": "debate",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Put the words in the correct order to make a sentence.",
+      "answer": "The moderator urged both speakers not to belabour the point.",
+      "distractors": [
+        "belabouring",
+        "too"
+      ],
+      "explanation": "To belabour a point is to explain it at excessive length. 'Urge somebody not to + infinitive' is the pattern."
+    },
+    {
+      "type": "error",
+      "skill": "vocabulary",
+      "tag": "idioms",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "Tap the part of the sentence with the mistake.",
+      "segments": [
+        "Asked about the merger,",
+        "the chairman did not",
+        "mince his opinions;",
+        "he called it a disaster."
+      ],
+      "wrongIndex": 2,
+      "correction": "mince his words",
+      "explanation": "The idiom is 'not to mince one's words': to speak frankly, without softening the message."
+    },
+    {
+      "type": "gap",
+      "skill": "vocabulary",
+      "tag": "professional_decisions",
+      "difficulty": 4,
+      "level": "C1",
+      "prompt": "The government has ___ £50 million of next year's budget for flood defences.",
+      "answers": [
+        "earmarked"
+      ],
+      "options": [
+        "itemised",
+        "earmarked",
+        "forgone",
+        "underestimated"
+      ],
+      "explanation": "To earmark money is to set it aside for a particular purpose."
+    }
+  ]
+}
