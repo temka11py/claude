@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { useQuery } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, Check, Layers, RotateCcw, Shuffle, X } from 'lucide-react';
 import { get } from '../../lib/api';
+import { postOrQueue } from '../../lib/offline';
 import type { Word } from '../../lib/types';
 import { Button, Card, ErrorState, ProgressBar, Segmented, Spinner, SpeakButton, clsx } from '../ui';
 import { WordCard } from './WordCard';
@@ -79,7 +80,7 @@ function SetupScreen({ setup, onChange, onStart, onClose }: { setup: Setup; onCh
           <Layers className="size-5 text-primary" />
           <h2 className="text-lg font-bold">Word cards</h2>
         </div>
-        <p className="mb-4 text-sm text-muted">Check yourself on words from the whole course. Look at a card, say the answer to yourself, flip it, then tell the app if you knew it. This does not change your spaced-repetition progress.</p>
+        <p className="mb-4 text-sm text-muted">Check yourself on words from the whole course. Look at a card, say the answer to yourself, flip it, then tell the app if you knew it. Words you mark “I knew it” count as a review and move forward in your spaced-repetition progress; “Not yet” changes nothing.</p>
 
         <div className="space-y-4">
           <div>
@@ -177,12 +178,21 @@ function Deck({ words, direction, title, onExit, onRetry, onNewRound }: { words:
   const [missed, setMissed] = useState<Word[]>([]);
   const done = index >= words.length;
   const word = words[index];
+  const qc = useQueryClient();
+
+  // When a round ends, refresh the word counts and lists so the new progress shows up.
+  useEffect(() => {
+    if (done) void qc.invalidateQueries({ queryKey: ['vocab'] });
+  }, [done, qc]);
 
   const answer = useCallback(
     (knew: boolean) => {
       if (!word) return;
-      if (knew) setKnown((k) => new Set(k).add(word.id));
-      else setMissed((m) => (m.some((x) => x.id === word.id) ? m : [...m, word]));
+      if (knew) {
+        setKnown((k) => new Set(k).add(word.id));
+        // "I knew it" counts as a good review: the word joins (or moves forward in) spaced repetition.
+        void postOrQueue('/review/grade', { vocabId: word.id, grade: 'good', mode: 'flashcard', source: 'review' }).catch(() => undefined);
+      } else setMissed((m) => (m.some((x) => x.id === word.id) ? m : [...m, word]));
       setFlipped(false);
       setIndex((i) => i + 1);
     },

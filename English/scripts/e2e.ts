@@ -202,6 +202,8 @@ try {
   await page.goto(`${base}/vocabulary`);
   await check(page, 'vocabulary-after-lesson', 'desktop');
   // Word cards: random words from the whole course, flip, self-check, finish a round.
+  const vocabTotal = () => page.evaluate(async () => ((await (await fetch('/api/vocab/stats', { credentials: 'same-origin' })).json()) as { total: number }).total);
+  const wordsBefore = await vocabTotal();
   await page.getByRole('button', { name: 'Word cards' }).click();
   await page.getByRole('button', { name: 'Start cards' }).waitFor();
   await check(page, 'word-cards-setup', 'desktop');
@@ -215,6 +217,10 @@ try {
     await page.getByRole('button', { name: i % 3 === 0 ? 'Not yet' : 'I knew it' }).click();
   }
   await page.getByText('Round finished').waitFor();
+  // "I knew it" answers (6 of the 10) must have been recorded as reviews of words from the whole course.
+  await page.waitForTimeout(500);
+  const wordsAfter = await vocabTotal();
+  if (wordsAfter - wordsBefore < 5) problems.push(`word cards: expected about 6 newly reviewed words after "I knew it", got ${wordsAfter - wordsBefore}`);
   await check(page, 'word-cards-done', 'desktop');
   await page.getByRole('button', { name: 'Practise missed words' }).click();
   await page.getByRole('button', { name: 'Show the answer' }).waitFor();
