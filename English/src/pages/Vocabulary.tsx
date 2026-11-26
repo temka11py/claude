@@ -1,10 +1,11 @@
 import { useState, type FormEvent } from 'react';
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { NotebookPen, Pencil, Plus, Search, Trash, X } from 'lucide-react';
+import { Layers, NotebookPen, Pencil, Plus, Search, Trash, X } from 'lucide-react';
 import { del, get, post, put } from '../lib/api';
 import { useToast } from '../lib/context';
 import type { ActivityResult, VocabCounts, Word } from '../lib/types';
 import { StateBadge, WordCard } from '../components/vocab/WordCard';
+import { CourseCards } from '../components/vocab/CourseCards';
 import { Badge, Button, Card, EmptyState, ErrorState, Field, Input, PageHeader, ProgressBar, Spinner, Tabs, Textarea, clsx, useDocumentTitle } from '../components/ui';
 
 type Filter = 'all' | 'due' | 'LEARNING' | 'FAMILIAR' | 'MASTERED' | 'REVIEW' | 'difficult' | 'custom' | 'course';
@@ -172,6 +173,7 @@ export default function Vocabulary() {
   const [adding, setAdding] = useState(false);
   const [selected, setSelected] = useState<Word | null>(null);
   const [editing, setEditing] = useState<Word | null>(null);
+  const [cards, setCards] = useState(false);
   useDocumentTitle('My words');
   const stats = useQuery({ queryKey: ['vocab', 'stats'], queryFn: () => get<VocabCounts>('/vocab/stats') });
 
@@ -190,15 +192,22 @@ export default function Vocabulary() {
   });
   const words = list.data?.pages.flatMap((p) => p.words) ?? [];
 
+  if (cards) return <CourseCards onClose={() => setCards(false)} />;
+
   return (
     <div>
       <PageHeader
         title="My words"
         subtitle={stats.data ? `${stats.data.total} words met · ${stats.data.learned} learned · ${stats.data.byState.MASTERED} mastered` : 'Your vocabulary notebook'}
         actions={
-          <Button icon={<Plus className="size-4" />} onClick={() => setAdding(true)}>
-            Add word
-          </Button>
+          <div className="flex gap-2">
+            <Button variant="secondary" icon={<Layers className="size-4" />} onClick={() => setCards(true)}>
+              Word cards
+            </Button>
+            <Button icon={<Plus className="size-4" />} onClick={() => setAdding(true)}>
+              Add word
+            </Button>
+          </div>
         }
       />
       {adding && (

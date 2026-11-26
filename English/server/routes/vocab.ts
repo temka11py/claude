@@ -4,6 +4,7 @@ import { notFound, nowFor, parse, userId } from '../http';
 import { XP } from '@shared/gamification';
 import { getSettings } from '../services/users';
 import {
+  courseCards,
   createCustomWord,
   deleteCustomWord,
   getCard,
@@ -50,6 +51,20 @@ export async function vocabRoutes(app: FastifyInstance): Promise<void> {
     const uid = userId(req);
     const now = nowFor(req);
     return listWords(db, uid, q, now, getSettings(db, uid).schedule);
+  });
+
+  // Word cards: course words only, random or in course order. Read-only, no progress changes.
+  app.get('/vocab/course-cards', async (req) => {
+    const q = parse(
+      z.object({
+        mode: z.enum(['random', 'all']).default('random'),
+        level: z.enum(['B1', 'B1+', 'B2', 'B2+', 'C1']).optional(),
+        moduleId: z.string().max(40).optional(),
+        count: z.coerce.number().int().min(1).max(500).optional(),
+      }),
+      req.query,
+    );
+    return courseCards(db, q);
   });
 
   app.get('/vocab/stats', async (req) => {

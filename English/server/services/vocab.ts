@@ -16,7 +16,7 @@ import {
   type VocabState,
 } from '@shared/srs';
 import { exerciseFor, interleave, MODE_DIMENSION, type VocabExercise, type VocabItem, type VocabMode } from '@shared/vocabExercises';
-import { seededRandom, slugify } from '@shared/text';
+import { seededRandom, shuffle, slugify } from '@shared/text';
 import { XP } from '@shared/gamification';
 import { awardXp } from './activity';
 
@@ -372,6 +372,35 @@ export function listWords(db: DB, userId: number, f: WordListFilter, now: Date, 
     words: rows.slice(0, limit).map((r) => wordView(r, r.uv_state ? rowToCard(r) : null)),
     hasMore,
   };
+}
+
+/**
+ * Word cards: words from the published course (not the learner's own notebook), for self-checking.
+ * `random` picks `count` words at random; `all` returns every matching word in course order
+ * (level, module, lesson, position in the lesson). Nothing here touches spaced-repetition state.
+ */
+export function courseCards(db: DB, f: { mode: 'random' | 'all'; level?: string; moduleId?: string; count?: number }) {
+  const where = [`v.owner_user_id IS NULL`, `m.status = 'published'`];
+  const params: unknown[] = [];
+  if (f.level) {
+    where.push('m.level_code = ?');
+    params.push(f.level);
+  }
+  if (f.moduleId) {
+    where.push('v.module_id = ?');
+    params.push(f.moduleId);
+  }
+  const rows = db
+    .prepare(
+      `SELECT v.* FROM vocabulary v JOIN modules m ON m.id = v.module_id
+       WHERE ${where.join(' AND ')}
+       ORDER BY CASE m.level_code WHEN 'B1' THEN 1 WHEN 'B1+' THEN 2 WHEN 'B2' THEN 3 WHEN 'B2+' THEN 4 WHEN 'C1' THEN 5 ELSE 6 END,
+                m.ord, v.lesson_id, v.ord, v.word`,
+    )
+    .all(...params) as VocabRow[];
+  const total = rows.length;
+  const chosen = f.mode === 'random' ? shuffle(rows).slice(0, Math.min(f.count ?? 20, 500)) : rows;
+  return { total, words: chosen.map((r) => wordView(r, null)) };
 }
 
 export function vocabCounts(db: DB, userId: number, now: Date, schedule: StudySchedule) {

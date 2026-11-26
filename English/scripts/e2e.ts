@@ -201,6 +201,23 @@ try {
   await check(page, 'review-after-lesson', 'desktop');
   await page.goto(`${base}/vocabulary`);
   await check(page, 'vocabulary-after-lesson', 'desktop');
+  // Word cards: random words from the whole course, flip, self-check, finish a round.
+  await page.getByRole('button', { name: 'Word cards' }).click();
+  await page.getByRole('button', { name: 'Start cards' }).waitFor();
+  await check(page, 'word-cards-setup', 'desktop');
+  await page.getByRole('radio', { name: /^10 cards/ }).click();
+  await page.getByRole('button', { name: 'Start cards' }).click();
+  await page.getByRole('button', { name: 'Show the answer' }).waitFor();
+  await check(page, 'word-cards-front', 'desktop');
+  for (let i = 0; i < 10; i++) {
+    await page.getByRole('button', { name: 'Show answer' }).click();
+    if (i === 0) await check(page, 'word-cards-back', 'desktop');
+    await page.getByRole('button', { name: i % 3 === 0 ? 'Not yet' : 'I knew it' }).click();
+  }
+  await page.getByText('Round finished').waitFor();
+  await check(page, 'word-cards-done', 'desktop');
+  await page.getByRole('button', { name: 'Practise missed words' }).click();
+  await page.getByRole('button', { name: 'Show the answer' }).waitFor();
   await page.goto(`${base}/`);
   await check(page, 'dashboard-after-lesson', 'desktop');
   // Games unlock once 8+ words are known.
